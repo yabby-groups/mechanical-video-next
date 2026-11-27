@@ -1,0 +1,40 @@
+{
+  "render_route": "2.5d",
+  "mechanical_role": "support",
+  "seconds": 3.3666666666666667,
+  "background": "#26363e",
+  "camera_motion": {
+    "from": {
+      "x": -0.035,
+      "y": 0.018,
+      "zoom": 0.96
+    },
+    "to": {
+      "x": 0.022,
+      "y": -0.012,
+      "zoom": 1.05
+    }
+  },
+  "layers": [
+    {
+      "path": "productions/paris-pepper/assets/husk.png",
+      "sha256": "dc489fe07070cf9a16dcb72716aa5de534a45309fbb75f4bab903af2300568dc",
+      "depth": 1.0,
+      "from": {
+        "x": 0.29,
+        "y": 0.54,
+        "width": 0.42
+      }
+    },
+    {
+      "path": "productions/paris-pepper/assets/pink.png",
+      "sha256": "daa76256c47b25aef861ee235ed1e698138474873d87938cc9a9e2f3f836d924",
+      "depth": 0.35,
+      "from": {
+        "x": 0.72,
+        "y": 0.46,
+        "width": 0.37
+      }
+    }
+  ]
+}

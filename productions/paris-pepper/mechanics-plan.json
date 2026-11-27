@@ -1,0 +1,458 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "efe49433736b0f69b658f9816470bd27bf3eb28743f7f28ec77d21fe435e0a36"
+  },
+  "verifier_sha256": "ecb1c99a02a0bcf0be44c91d26f4bcf958fb0952097783f387467d4e881301bb",
+  "claims": {
+    "selector": {
+      "quote": "底圈设定从一到六，出料从细变粗",
+      "source": "https://us.peugeot-saveurs.com/en_us/paris-moulin-poivre-manuel-bois-u-select-laque-rouge-passion-22-cm-1.html",
+      "expectation": "六个编号随底圈转，瓶体指针不动"
+    },
+    "drive": {
+      "quote": "中央内芯随轴旋转，外侧磨圈提供固定的研磨面",
+      "source": "https://www.reddit.com/r/KitchenTools/comments/15veif2/peugeot_uselect_pepper_mill_disassembly/",
+      "expectation": "轴接至木盖与内磨芯，中央内芯同轴同转，外侧磨圈固定"
+    },
+    "mount": {
+      "quote": "浅色固定环、对角双螺钉和槽",
+      "source": "https://www.reddit.com/r/KitchenTools/comments/15veif2/peugeot_uselect_pepper_mill_disassembly/",
+      "expectation": "固定环和对角双螺钉作为一组留在瓶身侧"
+    },
+    "crush": {
+      "quote": "内芯与外圈上段的齿把整粒切开",
+      "source": "https://us.peugeot-saveurs.com/en_us/paris-moulin-poivre-manuel-bois-u-select-laque-rouge-passion-22-cm-1.html",
+      "expectation": "定性表现整体到碎块的状态变化与向下通过"
+    },
+    "cap": {
+      "quote": "旋顶驱动贯穿木质料仓的轴",
+      "source": "https://www.reddit.com/r/KitchenTools/comments/15veif2/peugeot_uselect_pepper_mill_disassembly/",
+      "expectation": "松开上部螺帽，移开木盖，露出带轴的顶端开口"
+    },
+    "gap": {
+      "quote": "大间隙可通过较大碎粒，小间隙压低可直接通过的碎块尺寸",
+      "source": "https://us.peugeot-saveurs.com/en_us/paris-moulin-poivre-manuel-bois-u-select-laque-rouge-passion-22-cm-1.html",
+      "expectation": "同宽度的碎片在较宽间隙通过，在较窄间隙被挡，使用等效试件"
+    }
+  },
+  "shots": {
+    "53d62eaf1fe3b2751e29f6b93b4a779e5240db6becee509163be6efc71d244db": {
+      "kind": "display",
+      "basis": "porcelain 展示外观、用途、落料样本或原料比例，核心传动关系在对应剖面镜中求值。"
+    },
+    "2d1885caebd3c25edc791ef47103a42042221c6e053ac6eab6656a11a1b829f8": {
+      "kind": "display",
+      "basis": "overhead-grinds 展示外观、用途、落料样本或原料比例，核心传动关系在对应剖面镜中求值。"
+    },
+    "5131212af6a0ad873a378d2eb48506d9aa712d54b6cc208616f1d8b29125c591": {
+      "kind": "core",
+      "relations": {
+        "selector": {
+          "channels": [
+            "angle"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "angle": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "angle": [
+                  1.274,
+                  1.276
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "b499dab0cf54e02b60c89db235bab2b8d95f76a67a0140661a25aa091dad599c": {
+      "kind": "core",
+      "relations": {
+        "selector": {
+          "channels": [
+            "angle"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "angle": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "angle": [
+                  1.274,
+                  1.276
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "3c1c38630f67e1f74e8b8cb2fc4d9b0ebe1b6e08f612e8b051881db8245d8f05": {
+      "kind": "core",
+      "relations": {
+        "cap": {
+          "channels": [
+            "nut_lift",
+            "head_lift"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "head_lift": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "nut_lift": [
+                  0.279,
+                  0.281
+                ],
+                "head_lift": [
+                  0.77,
+                  0.79
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "735288ac7717455e1b95917706ea49742fb6e6eb08b23173916649104f58947e": {
+      "kind": "display",
+      "basis": "用开口特写展示装料，颗粒运动为重建。轴的传动及磨芯约束在连续剖面镜中求值。"
+    },
+    "560cebf0903f62b58d2991e95408f19ff998f57d9a0f05cd184c93b7d2db19b9": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "angle"
+          ]
+        }
+      }
+    },
+    "83d62f5d2f7db2f99fccba0ea327ac569df5958ee1d516f932ae63cc45180fca": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "angle"
+          ]
+        }
+      }
+    },
+    "cf1c9def7dfe80f6ee06e1b5d03b39b33502868ed53acd3d7f4c810657b7eecf": {
+      "kind": "core",
+      "relations": {
+        "mount": {
+          "channels": [
+            "separation"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "separation": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "separation": [
+                  1.455,
+                  1.465
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "baba58e0edcd2a984495d5967bc812efa97e4a57a27e43f66ba7c99f86e1214f": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "angle"
+          ]
+        },
+        "crush": {
+          "channels": [
+            "whole",
+            "lead_height"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "whole": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "whole": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "lead_height": [
+                  -0.04,
+                  0.06
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "6e4a9306dfd5ca6bf2da6c34b30cc15cfa28cd348acd57d0080b51df6194fff7": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "angle"
+          ]
+        },
+        "crush": {
+          "channels": [
+            "whole",
+            "lead_height"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "whole": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "whole": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "lead_height": [
+                  -0.04,
+                  0.06
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "b03df6ee6bf5bd085417f6ed65af5461547d0a01d6bdc5ae21e67a2658a1dcff": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "angle"
+          ]
+        }
+      }
+    },
+    "a875f1410ab26e1df89fed85f1b8ba9539c639beeb185801938b47e5f8429ee4": {
+      "kind": "core",
+      "relations": {
+        "gap": {
+          "channels": [
+            "blocked",
+            "passing"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "blocked": [
+                  0.55,
+                  1.1
+                ],
+                "passing": [
+                  2.1,
+                  2.5
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "blocked": [
+                  -0.025,
+                  0.15
+                ],
+                "passing": [
+                  -0.3,
+                  -0.03
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "8bf960c42a10eab8d98014b509f894104a8a72557716139dbdd07bb82c0b6318": {
+      "kind": "core",
+      "relations": {
+        "selector": {
+          "channels": [
+            "angle"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "angle": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "angle": [
+                  1.274,
+                  1.276
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "5c6b523684228c9b089e27c52f8e6b7272349c38872ec498267e7bb6fc93d7e2": {
+      "kind": "display",
+      "basis": "control-the-ingredient 展示外观、用途、落料样本或原料比例，核心传动关系在对应剖面镜中求值。"
+    },
+    "de213cedcbb1a5821e2c4d64fed996b724990301e16477a56003362420555205": {
+      "kind": "display",
+      "basis": "purge-the-first-grind 展示外观、用途、落料样本或原料比例，核心传动关系在对应剖面镜中求值。"
+    },
+    "eec0f7632b50011ed6dd3548d28af7ab917d8ac72c6ce2615ae4dd7526692925": {
+      "kind": "display",
+      "basis": "spread-on-paper 展示外观、用途、落料样本或原料比例，核心传动关系在对应剖面镜中求值。"
+    },
+    "03d8b8369c9e6a23848c0fc2d3721dd194ab8af8a973470ddc11d02cddc32c2f": {
+      "kind": "display",
+      "basis": "look-at-skin-and-core 展示外观、用途、落料样本或原料比例，核心传动关系在对应剖面镜中求值。"
+    },
+    "27f1dbe8a4700373caa26a6856682ed7c93b32db9b5b2b2ec525222f26e4337c": {
+      "kind": "display",
+      "basis": "fine-for-soup 展示外观、用途、落料样本或原料比例，核心传动关系在对应剖面镜中求值。"
+    },
+    "1e27e370c435ad5e16aae771f45685d8ea8ffa1b630866d402b0ce573800b0c7": {
+      "kind": "display",
+      "basis": "coarse-for-roast 展示外观、用途、落料样本或原料比例，核心传动关系在对应剖面镜中求值。"
+    },
+    "bc65729a00765a2c1787965f482cff6b092371ed9b43fd5b13c30bbdf1245bb7": {
+      "kind": "display",
+      "basis": "ingredient-tray 展示外观、用途、落料样本或原料比例，核心传动关系在对应剖面镜中求值。"
+    },
+    "5934f224154e4348994e574b6cd94ac0d458191a503f5e4a6845ec625a2dc610": {
+      "kind": "display",
+      "basis": "配料展示。原创黑胡椒与粉红胡椒瓷碟各成一层，透过不同深度的视差移动展示外观。"
+    },
+    "58112d06fbd9ded9720c50715d856e24da7f7c5584972078e3e0659649030bfe": {
+      "kind": "auxiliary",
+      "basis": "mixing-limit 展示外观、用途、落料样本或原料比例，核心传动关系在对应剖面镜中求值。"
+    },
+    "9dd316a776d016d52b7a2da9b1b9b46458625ab47909e600e74e169ae50a7870": {
+      "kind": "core",
+      "relations": {
+        "selector": {
+          "channels": [
+            "angle"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "angle": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "angle": [
+                  1.274,
+                  1.276
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        },
+        "drive": {
+          "channels": [
+            "angle"
+          ]
+        }
+      }
+    },
+    "34510e100fe62cb3c4535cc678346d2daba1b2c20c7d424918b4055870cc7676": {
+      "kind": "display",
+      "basis": "return-to-the-table 展示外观、用途、落料样本或原料比例，核心传动关系在对应剖面镜中求值。"
+    }
+  },
+  "presentation": {
+    "171f8c9222fb43e7789de358f710f4cdaa29cc7b17e821da6a14e266df4cfd0e": {
+      "2": "7.23、13.07 秒，固定三角标记下的底圈从一档转到六档，木瓶仍保留在构图中。",
+      "3": "14.67、18.67 秒，整瓶留在厨房台面构图内，可区分独立的圆顶和底部刻度环。",
+      "4": "20.87、23.00、24.60 秒，螺帽抬离圆顶，圆顶移开时露出长轴、装料口和相邻的木壁。",
+      "6": "37.67、42.53 秒，沿纵剖的料仓可跟踪从顶盖通到底部的钢轴，胡椒颗粒位于轴侧。",
+      "7": "47.33、51.67 秒，长轴以下的内芯齿面相对外圈改变角位置，能看见外圈和木壳的关系。",
+      "8": "54.50 秒可见磨齿组件与底部固定环分离。56.23、57.60、60.33 秒从底部能同时辨认浅色固定环上的两颗对角螺钉及其与木壳的接合位置。",
+      "9": "65.00 秒整粒位于进料齿边缘，65.07 秒同一区域出现浅色碎块，跨过 65.03 秒的破碎事件。",
+      "10": "67.97、68.00 秒切换三维机位时，碎粒仍在磨芯右侧较下方的齿边。71.33 秒已有碎粒落到下缘外。",
+      "11": "76.67、82.67 秒，从下往上看时碎粒位于外圈和磨芯之间，沿外缘下落，中央金属端面可辨。",
+      "12": "89.17、90.33 秒，同宽碎粒在左侧停留于窄口，右侧碎粒完整越过宽口并落到对照块下缘。",
+      "13": "95.33、99.67 秒，以瓶身三角标记为参照，分别看见一档和六档。",
+      "23": "152.87、155.00、156.50 秒，整瓶剖面把顶盖、贯穿料仓的轴、底圈与内芯放回同一构图。"
+    }
+  }
+}

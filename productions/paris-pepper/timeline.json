@@ -1,0 +1,650 @@
+{
+  "plan": {
+    "frame_count": 4893,
+    "shots": [
+      {
+        "id": "porcelain",
+        "start_frame": 0,
+        "end_frame": 88,
+        "source_start_frame": 0
+      },
+      {
+        "id": "overhead-grinds",
+        "start_frame": 88,
+        "end_frame": 209,
+        "source_start_frame": 0
+      },
+      {
+        "id": "six-settings",
+        "start_frame": 209,
+        "end_frame": 422,
+        "source_start_frame": 0,
+        "action_views": {
+          "select": 0
+        }
+      },
+      {
+        "id": "two-controls",
+        "start_frame": 422,
+        "end_frame": 626,
+        "source_start_frame": 0
+      },
+      {
+        "id": "lift-the-cap",
+        "start_frame": 626,
+        "end_frame": 764,
+        "source_start_frame": 0,
+        "action_views": {
+          "remove-cap": 0
+        }
+      },
+      {
+        "id": "fill-neck",
+        "start_frame": 764,
+        "end_frame": 1082,
+        "source_start_frame": 0
+      },
+      {
+        "id": "hopper-section",
+        "start_frame": 1082,
+        "end_frame": 1290,
+        "source_start_frame": 0
+      },
+      {
+        "id": "drive-section",
+        "start_frame": 1290,
+        "end_frame": 1570,
+        "source_start_frame": 0,
+        "action_views": {
+          "turn-drive": 0
+        }
+      },
+      {
+        "id": "mounting-screws",
+        "start_frame": 1570,
+        "end_frame": 1831,
+        "source_start_frame": 0,
+        "action_views": {
+          "separate-base": 0
+        }
+      },
+      {
+        "id": "entry-teeth",
+        "start_frame": 1831,
+        "end_frame": 2040,
+        "source_start_frame": 0,
+        "action_views": {
+          "crush-and-finish": 0
+        }
+      },
+      {
+        "id": "finishing-teeth",
+        "start_frame": 2040,
+        "end_frame": 2267,
+        "source_start_frame": 209,
+        "action_views": {
+          "crush-and-finish": 209
+        }
+      },
+      {
+        "id": "outlet",
+        "start_frame": 2267,
+        "end_frame": 2552,
+        "source_start_frame": 0
+      },
+      {
+        "id": "compare-gaps",
+        "start_frame": 2552,
+        "end_frame": 2842,
+        "source_start_frame": 0,
+        "action_views": {
+          "gap-trial": 0
+        }
+      },
+      {
+        "id": "scale-again",
+        "start_frame": 2842,
+        "end_frame": 3010,
+        "source_start_frame": 0
+      },
+      {
+        "id": "control-the-ingredient",
+        "start_frame": 3010,
+        "end_frame": 3160,
+        "source_start_frame": 0
+      },
+      {
+        "id": "purge-the-first-grind",
+        "start_frame": 3160,
+        "end_frame": 3419,
+        "source_start_frame": 0
+      },
+      {
+        "id": "spread-on-paper",
+        "start_frame": 3419,
+        "end_frame": 3587,
+        "source_start_frame": 0
+      },
+      {
+        "id": "look-at-skin-and-core",
+        "start_frame": 3587,
+        "end_frame": 3762,
+        "source_start_frame": 0
+      },
+      {
+        "id": "fine-for-soup",
+        "start_frame": 3762,
+        "end_frame": 3918,
+        "source_start_frame": 0
+      },
+      {
+        "id": "coarse-for-roast",
+        "start_frame": 3918,
+        "end_frame": 4053,
+        "source_start_frame": 90
+      },
+      {
+        "id": "ingredient-tray",
+        "start_frame": 4053,
+        "end_frame": 4331,
+        "source_start_frame": 0
+      },
+      {
+        "id": "pink-pepper",
+        "start_frame": 4331,
+        "end_frame": 4432,
+        "source_start_frame": 0
+      },
+      {
+        "id": "mixing-limit",
+        "start_frame": 4432,
+        "end_frame": 4585,
+        "source_start_frame": 0
+      },
+      {
+        "id": "follow-the-two-actions",
+        "start_frame": 4585,
+        "end_frame": 4715,
+        "source_start_frame": 0
+      },
+      {
+        "id": "return-to-the-table",
+        "start_frame": 4715,
+        "end_frame": 4893,
+        "source_start_frame": 0
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "start_frame": 6,
+        "deadline_frame": 81,
+        "text": "这两堆胡椒，出自同一个瓶子。",
+        "knowledge_ids": [
+          "porcelain"
+        ]
+      },
+      {
+        "id": "line-02",
+        "start_frame": 90,
+        "deadline_frame": 201,
+        "text": "左边像粉，右边还看得见黑皮和浅色的碎芯。",
+        "knowledge_ids": [
+          "overhead-grinds"
+        ]
+      },
+      {
+        "id": "line-03",
+        "start_frame": 211,
+        "deadline_frame": 298,
+        "text": "旋的是同一个顶盖，变化藏在瓶底。",
+        "knowledge_ids": [
+          "six-settings"
+        ]
+      },
+      {
+        "id": "line-04",
+        "start_frame": 304,
+        "deadline_frame": 415,
+        "text": "看这一圈刻度，从一到六，磨出来会越来越粗。",
+        "knowledge_ids": [
+          "six-settings"
+        ]
+      },
+      {
+        "id": "line-05",
+        "start_frame": 424,
+        "deadline_frame": 509,
+        "text": "下边选粗细，上边才负责磨。",
+        "knowledge_ids": [
+          "two-controls"
+        ]
+      },
+      {
+        "id": "line-06",
+        "start_frame": 515,
+        "deadline_frame": 619,
+        "text": "所以手都在转，两只手做的事完全不同。",
+        "knowledge_ids": [
+          "two-controls"
+        ]
+      },
+      {
+        "id": "line-07",
+        "start_frame": 628,
+        "deadline_frame": 730,
+        "text": "先把顶上的小螺帽取下来，再抬起木盖。",
+        "knowledge_ids": [
+          "lift-the-cap"
+        ]
+      },
+      {
+        "id": "line-08",
+        "start_frame": 766,
+        "deadline_frame": 858,
+        "text": "整颗胡椒，就是从这个窄口进去的。",
+        "knowledge_ids": [
+          "fill-neck"
+        ]
+      },
+      {
+        "id": "line-09",
+        "start_frame": 864,
+        "deadline_frame": 977,
+        "text": "从上往下看，洞中间还站着一根钢轴。",
+        "knowledge_ids": [
+          "fill-neck"
+        ]
+      },
+      {
+        "id": "line-10",
+        "start_frame": 983,
+        "deadline_frame": 1075,
+        "text": "胡椒沿着轴和木壁之间的空间装进去。",
+        "knowledge_ids": [
+          "fill-neck"
+        ]
+      },
+      {
+        "id": "line-11",
+        "start_frame": 1084,
+        "deadline_frame": 1173,
+        "text": "把瓶身切开，里面一直通到最底下。",
+        "knowledge_ids": [
+          "hopper-section"
+        ]
+      },
+      {
+        "id": "line-12",
+        "start_frame": 1179,
+        "deadline_frame": 1283,
+        "text": "这根轴传的是扭力，胡椒走的是它旁边。",
+        "knowledge_ids": [
+          "hopper-section"
+        ]
+      },
+      {
+        "id": "line-13",
+        "start_frame": 1292,
+        "deadline_frame": 1417,
+        "text": "顶盖一转，长轴和底下的内磨芯跟着一起转。",
+        "knowledge_ids": [
+          "drive-section"
+        ]
+      },
+      {
+        "id": "line-14",
+        "start_frame": 1423,
+        "deadline_frame": 1563,
+        "text": "外面的磨圈留在原处，一圈齿从另一圈齿边上经过。",
+        "knowledge_ids": [
+          "drive-section"
+        ]
+      },
+      {
+        "id": "line-15",
+        "start_frame": 1572,
+        "deadline_frame": 1678,
+        "text": "拆下底座，还能认出一个浅色的固定环。",
+        "knowledge_ids": [
+          "mounting-screws"
+        ]
+      },
+      {
+        "id": "line-16",
+        "start_frame": 1684,
+        "deadline_frame": 1824,
+        "text": "两颗对角的螺钉把它留在木瓶底，研磨组件装在中间。",
+        "knowledge_ids": [
+          "mounting-screws"
+        ]
+      },
+      {
+        "id": "line-17",
+        "start_frame": 1833,
+        "deadline_frame": 1922,
+        "text": "再凑近看，入口和出口的牙不一样。",
+        "knowledge_ids": [
+          "entry-teeth"
+        ]
+      },
+      {
+        "id": "line-18",
+        "start_frame": 1928,
+        "deadline_frame": 2020,
+        "text": "上面的齿先咬住整粒，把它切成碎块。",
+        "knowledge_ids": [
+          "entry-teeth"
+        ]
+      },
+      {
+        "id": "line-19",
+        "start_frame": 2027,
+        "deadline_frame": 2131,
+        "text": "跟着碎块继续往下，下面这道更窄。",
+        "knowledge_ids": [
+          "finishing-teeth"
+        ]
+      },
+      {
+        "id": "line-20",
+        "start_frame": 2137,
+        "deadline_frame": 2260,
+        "text": "过不去的大块，还会在两层钢面之间继续变小。",
+        "knowledge_ids": [
+          "finishing-teeth"
+        ]
+      },
+      {
+        "id": "line-21",
+        "start_frame": 2269,
+        "deadline_frame": 2392,
+        "text": "翻到出料口，碎粒是沿着磨芯外面掉下来的。",
+        "knowledge_ids": [
+          "outlet"
+        ]
+      },
+      {
+        "id": "line-22",
+        "start_frame": 2398,
+        "deadline_frame": 2545,
+        "text": "中间那根轴占着中心，真正工作的地方围着它一整圈。",
+        "knowledge_ids": [
+          "outlet"
+        ]
+      },
+      {
+        "id": "line-23",
+        "start_frame": 2554,
+        "deadline_frame": 2701,
+        "text": "用两块剖面看间隙。同样这块碎粒，宽的一侧能过去。",
+        "knowledge_ids": [
+          "compare-gaps"
+        ]
+      },
+      {
+        "id": "line-24",
+        "start_frame": 2707,
+        "deadline_frame": 2835,
+        "text": "窄的一侧还卡在入口，要继续磨小才能落下去。",
+        "knowledge_ids": [
+          "compare-gaps"
+        ]
+      },
+      {
+        "id": "line-25",
+        "start_frame": 2844,
+        "deadline_frame": 3003,
+        "text": "回到瓶底。一档和六档能比粗细，刻度本身没有粒径单位。",
+        "knowledge_ids": [
+          "scale-again"
+        ]
+      },
+      {
+        "id": "line-26",
+        "start_frame": 3012,
+        "deadline_frame": 3135,
+        "text": "要看差别，拿两张白纸，用同一批胡椒来磨。",
+        "knowledge_ids": [
+          "control-the-ingredient"
+        ]
+      },
+      {
+        "id": "line-27",
+        "start_frame": 3162,
+        "deadline_frame": 3271,
+        "text": "换好档位，先把最早掉下的小撮单独接出来。",
+        "knowledge_ids": [
+          "purge-the-first-grind"
+        ]
+      },
+      {
+        "id": "line-28",
+        "start_frame": 3277,
+        "deadline_frame": 3412,
+        "text": "底下可能留有上一档的碎屑，分开收更容易比较。",
+        "knowledge_ids": [
+          "purge-the-first-grind"
+        ]
+      },
+      {
+        "id": "line-29",
+        "start_frame": 3421,
+        "deadline_frame": 3580,
+        "text": "然后各接一份，把它们摊开。先看碎块能有多大。",
+        "knowledge_ids": [
+          "spread-on-paper"
+        ]
+      },
+      {
+        "id": "line-30",
+        "start_frame": 3589,
+        "deadline_frame": 3755,
+        "text": "细档也有大小不一的颗粒，胡椒的皮和芯会沿不同方向裂开。",
+        "knowledge_ids": [
+          "look-at-skin-and-core"
+        ]
+      },
+      {
+        "id": "line-31",
+        "start_frame": 3764,
+        "deadline_frame": 3911,
+        "text": "再看它们落到菜里。细粒适合撒进浓汤，容易分散开。",
+        "knowledge_ids": [
+          "fine-for-soup"
+        ]
+      },
+      {
+        "id": "line-32",
+        "start_frame": 3920,
+        "deadline_frame": 4046,
+        "text": "粗粒撒在烤蔬菜上，吃的时候会碰到一小块胡椒。",
+        "knowledge_ids": [
+          "coarse-for-roast"
+        ]
+      },
+      {
+        "id": "line-33",
+        "start_frame": 4055,
+        "deadline_frame": 4152,
+        "text": "往瓶里添料，也有个容易忽略的细节。",
+        "knowledge_ids": [
+          "ingredient-tray"
+        ]
+      },
+      {
+        "id": "line-34",
+        "start_frame": 4158,
+        "deadline_frame": 4324,
+        "text": "这款说明列了黑、白、绿、红胡椒，还可以磨芫荽籽。",
+        "knowledge_ids": [
+          "ingredient-tray"
+        ]
+      },
+      {
+        "id": "line-35",
+        "start_frame": 4333,
+        "deadline_frame": 4415,
+        "text": "长得很像的粉红胡椒要混着用。",
+        "knowledge_ids": [
+          "pink-pepper"
+        ]
+      },
+      {
+        "id": "line-36",
+        "start_frame": 4434,
+        "deadline_frame": 4576,
+        "text": "按这款的说明，一份混合料里，粉红胡椒最多占百分之十五。",
+        "knowledge_ids": [
+          "mixing-limit"
+        ]
+      },
+      {
+        "id": "line-37",
+        "start_frame": 4587,
+        "deadline_frame": 4698,
+        "text": "下次看到粗细不同的两堆，先找瓶底那个圈。",
+        "knowledge_ids": [
+          "follow-the-two-actions"
+        ]
+      },
+      {
+        "id": "line-38",
+        "start_frame": 4717,
+        "deadline_frame": 4886,
+        "text": "底下选你想要的颗粒，上面的每一次转动，才把整粒变成碎末。",
+        "knowledge_ids": [
+          "return-to-the-table"
+        ],
+        "subtitles": [
+          {
+            "text": "底下选你想要的颗粒，",
+            "offset_samples": 0
+          },
+          {
+            "text": "上面的每一次转动，才把整粒变成碎末。",
+            "offset_samples": 84000
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "select",
+        "start_frame": 209,
+        "end_frame": 422,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0e6a5a322bb916c4a56b4865a6fa3932187e518bcc371fc07e37e5281af06a2a"
+        },
+        "start_state": "指针在一档",
+        "end_state": "六档转到指针",
+        "curve": "平滑转档",
+        "constraints": [
+          "下圈绕瓶身旋转，指针固定"
+        ]
+      },
+      {
+        "id": "remove-cap",
+        "start_frame": 626,
+        "end_frame": 764,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0e6a5a322bb916c4a56b4865a6fa3932187e518bcc371fc07e37e5281af06a2a"
+        },
+        "start_state": "螺帽压住木盖",
+        "end_state": "木盖已抬起",
+        "curve": "先取螺帽后抬木盖",
+        "constraints": [
+          "头盖分两步移走"
+        ]
+      },
+      {
+        "id": "turn-drive",
+        "start_frame": 1290,
+        "end_frame": 1570,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0e6a5a322bb916c4a56b4865a6fa3932187e518bcc371fc07e37e5281af06a2a"
+        },
+        "start_state": "轴与磨芯静止",
+        "end_state": "轴与磨芯转过一圈",
+        "curve": "同轴同转",
+        "constraints": [
+          "外圈固定"
+        ]
+      },
+      {
+        "id": "separate-base",
+        "start_frame": 1570,
+        "end_frame": 1831,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0e6a5a322bb916c4a56b4865a6fa3932187e518bcc371fc07e37e5281af06a2a"
+        },
+        "start_state": "底部零件装在一起",
+        "end_state": "固定环与钢组件分离",
+        "curve": "顺轴向展示",
+        "constraints": [
+          "固定环和螺钉随木件"
+        ]
+      },
+      {
+        "id": "crush-and-finish",
+        "start_frame": 1831,
+        "end_frame": 2267,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0e6a5a322bb916c4a56b4865a6fa3932187e518bcc371fc07e37e5281af06a2a"
+        },
+        "start_state": "入口一颗整粒",
+        "end_state": "下段有碎片落出",
+        "curve": "同一动作原速换机位",
+        "constraints": [
+          "碎片过两级磨面，定性示意"
+        ]
+      },
+      {
+        "id": "gap-trial",
+        "start_frame": 2552,
+        "end_frame": 2842,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0e6a5a322bb916c4a56b4865a6fa3932187e518bcc371fc07e37e5281af06a2a"
+        },
+        "start_state": "两份等宽碎片在上方",
+        "end_state": "一块被挡而一块通过",
+        "curve": "分别沿竖直方向靠近间隙",
+        "constraints": [
+          "宽度约束来自已求值的网格"
+        ]
+      }
+    ]
+  },
+  "sounds": [
+    {
+      "action_id": "crush-and-finish",
+      "start_frame": 1951,
+      "end_frame": 1960,
+      "kind": "contact",
+      "event": "整粒被切开的示意帧",
+      "witness": {
+        "channel": "review.crush.whole",
+        "previous_range": [
+          1,
+          1
+        ],
+        "range": [
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}
