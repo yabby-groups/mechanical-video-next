@@ -1,0 +1,445 @@
+{
+  "title": "",
+  "timeline": "optimized-timeline.json",
+  "output": "paris-pepper-optimized.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/starter/quiet-link-technology.flac",
+  "preview_step": 5,
+  "shots": [
+    {
+      "scene": "paired_dishes.py",
+      "scene_inputs": [
+        "scene.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "id": "two-grinds",
+      "scene_shot": 0,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "frames": 88
+    },
+    {
+      "id": "six-settings",
+      "frames": 120,
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.23,
+          3.8,
+          "1 细  →  6 粗"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 213
+    },
+    {
+      "id": "gap-teaser",
+      "frames": 105,
+      "scene_shot": 11,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          2.5,
+          "等效间隙"
+        ],
+        [
+          2.55,
+          3.5,
+          "左卡 · 右过"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 290
+    },
+    {
+      "id": "lift-the-cap",
+      "frames": 138,
+      "scene_shot": 3,
+      "scene_inputs": [
+        "scene.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene": "fill_neck.py"
+    },
+    {
+      "id": "fill-neck",
+      "frames": 318,
+      "scene_shot": 4,
+      "scene_inputs": [
+        "scene.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.4,
+          5.1,
+          "装料口"
+        ]
+      ],
+      "scene": "fill_neck.py"
+    },
+    {
+      "id": "hopper-section",
+      "frames": 208,
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.4,
+          5.1,
+          "钢轴穿过木质料仓"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "drive-section",
+      "frames": 280,
+      "scene_shot": 6,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.4,
+          5.1,
+          "中央内芯转 · 外磨圈固定"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "mounting-screws",
+      "frames": 261,
+      "scene_shot": 7,
+      "scene_inputs": [
+        "scene.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.4,
+          5.1,
+          "浅色固定环 · 对角双螺钉"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene": "mount_detail.py"
+    },
+    {
+      "id": "entry-teeth",
+      "frames": 209,
+      "scene_shot": 8,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.4,
+          5.1,
+          "上段先切开 · 颗粒轨迹示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 436
+    },
+    {
+      "id": "finishing-teeth",
+      "frames": 227,
+      "scene_shot": 9,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.4,
+          5.1,
+          "下段继续细磨 · 颗粒轨迹示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 436
+    },
+    {
+      "id": "outlet",
+      "frames": 285,
+      "scene_shot": 10,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.4,
+          5.1,
+          "碎粒从轴外的一圈落下"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "compare-gaps",
+      "frames": 290,
+      "scene_shot": 11,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.4,
+          5.1,
+          "等效间隙"
+        ],
+        [
+          5.65,
+          9.5,
+          "左侧卡住 · 右侧通过"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "scale-again",
+      "frames": 168,
+      "scene_shot": 12,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.4,
+          5.1,
+          "刻度只表示档位"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "control-the-ingredient",
+      "frames": 150,
+      "scene_shot": 13,
+      "scene_inputs": [
+        "scene.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.4,
+          4.85,
+          "同一批胡椒 · 定性演示"
+        ]
+      ],
+      "scene": "serving.py"
+    },
+    {
+      "id": "purge-the-first-grind",
+      "frames": 259,
+      "scene_shot": 14,
+      "scene_inputs": [
+        "scene.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.4,
+          5.1,
+          "先接出换档后的第一小撮"
+        ]
+      ],
+      "scene": "serving.py"
+    },
+    {
+      "id": "spread-on-paper",
+      "frames": 168,
+      "scene_shot": 15,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.4,
+          5.1,
+          "同一批胡椒"
+        ]
+      ]
+    },
+    {
+      "id": "look-at-skin-and-core",
+      "frames": 175,
+      "scene_shot": 22,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.4,
+          5.1,
+          "碎皮和浅色芯"
+        ]
+      ]
+    },
+    {
+      "id": "fine-for-soup",
+      "frames": 156,
+      "scene_shot": 16,
+      "scene_inputs": [
+        "scene.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.4,
+          5.05,
+          "细粒 · 浓汤"
+        ]
+      ],
+      "scene": "serving.py"
+    },
+    {
+      "id": "coarse-for-roast",
+      "frames": 135,
+      "scene_shot": 23,
+      "scene_inputs": [
+        "scene.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "source_frames": 225,
+      "labels": [
+        [
+          0.4,
+          4.35,
+          "粗粒 · 烤蔬菜"
+        ]
+      ],
+      "scene": "serving.py"
+    },
+    {
+      "id": "ingredient-tray",
+      "frames": 278,
+      "scene_shot": 17,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.4,
+          5.1,
+          "黑 · 白 · 绿 · 红胡椒 · 芫荽籽"
+        ]
+      ]
+    },
+    {
+      "id": "pink-pepper",
+      "frames": 101,
+      "labels": [
+        [
+          0.4,
+          3.216666666666667,
+          "粉红胡椒 · 混用"
+        ]
+      ],
+      "picture": {
+        "path": "assets/ingredient-parallax.mp4",
+        "sha256": "6b540242ca2348dfcb31ff32d9ccb567ed15a23452d72d651c70108bcaa6f9ce"
+      }
+    },
+    {
+      "id": "mixing-limit",
+      "frames": 153,
+      "graphic": {
+        "type": "data_animation",
+        "title": "粉红胡椒最多占混合料的 15%",
+        "unit": "%",
+        "domainMax": 100,
+        "formula": "适用型号：Paris u’Select",
+        "items": [
+          {
+            "label": "粉红胡椒",
+            "detail": "最多 15%",
+            "keyframes": [
+              [
+                0,
+                0
+              ],
+              [
+                1.1,
+                0
+              ],
+              [
+                2.6,
+                15
+              ],
+              [
+                4,
+                15
+              ]
+            ]
+          },
+          {
+            "label": "其余胡椒",
+            "detail": "至少 85%",
+            "keyframes": [
+              [
+                0,
+                100
+              ],
+              [
+                1.1,
+                100
+              ],
+              [
+                2.6,
+                85
+              ],
+              [
+                4,
+                85
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scene": "paired_dishes.py",
+      "scene_inputs": [
+        "scene.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "id": "back-to-both-dishes",
+      "scene_shot": 1,
+      "frames": 118
+    }
+  ]
+}
