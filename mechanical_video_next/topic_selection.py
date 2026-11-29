@@ -14,6 +14,9 @@ from .workflow import filehash
 REGISTER = Path('docs/topics/register.json')
 OBSERVATIONS = Path('output/creation-upgrade/operations-observations.json')
 ACCOUNT_EVIDENCE = Path('output/audience-selection/latest.json')
+ACCOUNT_EVIDENCE_VERSION = 3
+PRIMARY_PLATFORM = 'douyin'
+PORTFOLIO_ROLES = {'core', 'adjacent', 'exploration'}
 ACTIVE = {'candidate', 'researching', 'selected'}
 STATUSES = ACTIVE | {'in_production', 'completed', 'published', 'deferred'}
 DIMENSIONS = ('applications', 'principles')
@@ -202,7 +205,7 @@ def read_account_evidence(path):
 
     path = path.resolve()
     evidence = json.loads(path.read_text())
-    if evidence.get('version') != 1:
+    if evidence.get('version') not in (1, 2, ACCOUNT_EVIDENCE_VERSION):
         raise ValueError('Unsupported account evidence version')
     observed = datetime.fromisoformat(evidence['observed_at'])
     if observed.utcoffset() is None:
@@ -240,6 +243,44 @@ def validate_decision(decision, evidence, topics=None):
         raise ValueError('Open topic selection needs competing topics and their disposition')
     if len(ids) != len(options) or (topics is not None and not ids <= topics.keys()):
         raise ValueError('Duplicate or unknown topics in comparison')
+
+    if (evidence or {}).get('version') == ACCOUNT_EVIDENCE_VERSION:
+        validate_unified_decision(decision, sources, topics)
+
+
+def validate_unified_decision(decision, sources, topics):
+    from .pacing import text_fields
+
+    def has_sources(row):
+        references = row.get('evidence_ids')
+        return (isinstance(references, list) and bool(references)
+                and all(isinstance(reference, str) and reference in sources for reference in references))
+
+    if decision.get('primary_platform') != PRIMARY_PLATFORM or 'operating_goals' in decision:
+        raise ValueError('Record one topic and one Douyin operating goal')
+    goal = decision.get('operating_goal')
+    if (not text_fields(goal, ('stage', 'objective', 'core_audience_evidence', 'metric', 'reason'))
+            or not has_sources(goal)):
+        raise ValueError('Bind the Douyin operating goal, audience evidence and rationale')
+    supporting = decision.get('supporting_observations', [])
+    if not isinstance(supporting, list) or any(
+        not text_fields(row, ('platform', 'finding')) or row['platform'] == PRIMARY_PLATFORM
+        or set(row) != {'platform', 'finding', 'evidence_ids'} or not has_sources(row)
+        for row in supporting
+    ):
+        raise ValueError('Supporting platforms contribute evidence only')
+    portfolio = decision.get('portfolio')
+    if not isinstance(portfolio, list) or not portfolio or any(
+        not text_fields(row, ('topic', 'role', 'stock_hypothesis', 'growth_hypothesis',
+                             'mechanical_discovery', 'verification'))
+        or row['role'] not in PORTFOLIO_ROLES for row in portfolio
+    ):
+        raise ValueError('Record one ordered candidate portfolio with hypotheses and verification')
+    planned = [row['topic'] for row in portfolio]
+    if planned[0] != decision['topic'] or len(set(planned)) != len(planned):
+        raise ValueError('The selected topic must lead the single candidate portfolio')
+    if topics is not None and any(topic not in topics or topics[topic]['status'] not in ACTIVE for topic in planned):
+        raise ValueError('The candidate portfolio must reference active topics')
 
 
 def validate_episode_selection(selection, *, episode):
@@ -319,8 +360,20 @@ def review(args):
     candidate_ids = {row['id'] for row in proposed}
     if decision:
         validate_decision(decision, evidence, topics)
-    current = bool(decision and decision['topic'] in candidate_ids
-                   and channel_day(evidence['observed_at']) == as_of)
+    unified = bool(decision and evidence.get('version') == ACCOUNT_EVIDENCE_VERSION)
+    current = False
+    if unified:
+        cutoff = datetime.fromisoformat(evidence['observed_at'])
+        current = bool(
+            decision['topic'] in candidate_ids
+            and channel_day(evidence['observed_at']) <= as_of
+            and all(row['platform'] != PRIMARY_PLATFORM or not row.get('observed_at')
+                    or datetime.fromisoformat(row['observed_at']) <= cutoff
+                    for row in records)
+        )
+    if decision and not unified:
+        decision = {key: decision[key] for key in ('topic', 'decided_at')}
+        result['audience_strategy'] = 'UNKNOWN'
     result.update(mode='open_discovery', last_decision=decision or 'UNKNOWN',
                   decision_needs_review=not current,
                   candidates=proposed,

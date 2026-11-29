@@ -251,10 +251,10 @@
       "finding": "找到 A4CSG 等原厂技术资料入口。需选真实泵，并核斜盘、滑靴和配流盘。"
     },
     "ifixit_paper": {
-      "kind": "search_lead",
+      "kind": "user_question",
       "title": "iFixit 打印机无法取纸的用户问答线索",
       "location": "https://www.ifixit.com/Answers/View/833325/Printer+seems+not+to+grab+paper.",
-      "finding": "搜索命中问题页。型号适配、页面正文和故障归因待核。"
+      "finding": "用户描述 HP Color LaserJet CP2025 取纸时发声却未进纸。其故障原因、分离垫适用和整体搜索需求仍待核。"
     },
     "yt_hdd": {
       "kind": "search_lead",
@@ -315,6 +315,18 @@
       "title": "抖音精选信息流 · 手工三轴 CNC 雕刻机",
       "location": "https://www.douyin.com/jingxuan?modal_id=7700180234150104356",
       "finding": "11 月 29 日核对信息流与详情，页面日 10-24，媒体时长约 4:29。可见评论问能否做路亚模具，并讨论自制与购买成本。原片连续覆盖、首发年份、播放、粉丝及官方单条精选标记 UNKNOWN。"
+    },
+    "prusa_mmu3": {
+      "kind": "manufacturer_checked",
+      "title": "Prusa Original MMU3",
+      "location": "https://www.prusa3d.com/product/original-prusa-mmu3/",
+      "finding": "产品页说明可自动换选五种耗材。选择器、压紧和推送时序须按适配机型实测。"
+    },
+    "sony_tape_deck": {
+      "kind": "manufacturer_checked",
+      "title": "Sony TC-WE475 资料入口",
+      "location": "https://www.sony.com/electronics/support/audio-components-tape-decks/tc-we475/manuals",
+      "finding": "索尼型号文档页可读。主导轴、压带轮和收卷传动需按同版机芯查服务资料或实物。"
     }
   },
   "future": [
@@ -337,7 +349,9 @@
     "dual-pinion-eps",
     "belt-tensioner",
     "breaker",
-    "selectric"
+    "selectric",
+    "multi-filament",
+    "cassette-transport"
   ],
   "topics": [
     {
@@ -1538,7 +1552,7 @@
       ],
       "technical_evidence": "Park Tool TW-5.2 原厂指南确认偏转、预载及低档可能不响。触发面、止挡、支点和回位需同件证据。",
       "production_risk": "可沿用原有工具剖视和接触动画。小位移容易被忽略，开场须先做有外形参照的同件实验，再用特写复核。",
-      "portfolio_role": "工具核心延伸",
+      "portfolio_role": "工具相邻受众的实用转化试验",
       "similar": [
         {
           "topic": "ratchet",
@@ -1994,7 +2008,7 @@
         "ops"
       ],
       "audience": "用过打印机、发生过多页进纸的观众",
-      "audience_evidence": "iFixit 搜索命中取纸故障问答。用户正文、规模和同型号原因 UNKNOWN。",
+      "audience_evidence": "iFixit 原帖记录 HP Color LaserJet CP2025 有试图取纸的响动却未进纸。公开搜索另见同型号搓纸轮和分离垫维修视频线索。双张进纸的需求总量、故障归因和账号当前活跃需求 UNKNOWN。",
       "first_discovery": "给靠上的三张印不同颜色，剖视观察只有第一张穿过分离口。",
       "depth": [
         "取纸摩擦",
@@ -2619,6 +2633,71 @@
           "topic": "toaster",
           "overlap": "月度计划留题。须核型号的计时、响铃两条传力链和既有弹出片的内容差异。",
           "new_value": "待进一步核实"
+        }
+      ]
+    },
+    {
+      "id": "multi-filament",
+      "name": "3D 打印自动多色换料",
+      "aliases": [
+        "Prusa MMU3 自动换料",
+        "多材料送料选择器"
+      ],
+      "status": "candidate",
+      "applications": [
+        "数码设备"
+      ],
+      "principles": [
+        "传动",
+        "导向限位",
+        "精密控制"
+      ],
+      "question": "五路线材怎样轮流进入一条送料路径？",
+      "sources": [
+        "prusa_mmu3",
+        "ops"
+      ],
+      "audience_evidence": "原厂说明可自动切换五种耗材。本账号同题的直接需求和当前活跃受众 UNKNOWN。",
+      "first_discovery": "同机位看到一根耗材退出，选择器转移到另一路并送入新耗材。具体时序待核。",
+      "technical_evidence": "限定一个 MMU3 与打印机组合，核选择器、压紧和推送时序。",
+      "similar": [
+        {
+          "topic": "printer-feed",
+          "overlap": "都讲线材送料",
+          "new_value": "不同入口之间的机械选线与换线"
+        }
+      ]
+    },
+    {
+      "id": "cassette-transport",
+      "name": "磁带恒速走带",
+      "aliases": [
+        "卡座主导轴",
+        "盒式录音带输带"
+      ],
+      "status": "candidate",
+      "applications": [
+        "数码设备",
+        "精密仪器"
+      ],
+      "principles": [
+        "传动",
+        "摩擦耦合",
+        "精密控制"
+      ],
+      "question": "磁带卷径越卷越大，为什么过磁头的速度能维持稳定？",
+      "sources": [
+        "sony_tape_deck",
+        "ops"
+      ],
+      "audience_evidence": "修正带回卷有本账号相邻机械反馈。磁带同题需求与活跃证据 UNKNOWN。",
+      "first_discovery": "并置大小卷径的走带阶段，比较卷盘变化和磁头处带速。",
+      "technical_evidence": "先核同款主导轴、压带轮和收卷路径，实拍验证适用条件。",
+      "similar": [
+        {
+          "topic": "correction",
+          "overlap": "卷径变化与收卷",
+          "new_value": "主导轴定线速度，收卷机构承担张力"
         }
       ]
     }
