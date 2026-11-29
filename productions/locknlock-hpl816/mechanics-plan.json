@@ -1,0 +1,677 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "554428e1b18dc5ad04230295e23e1ba4547fdfaf508d7e4dc3a47aec2d7f6b88"
+  },
+  "verifier_sha256": "05f0cfa410d1f24d93edf352aeae47494d1569ac665583ded3759bb2fa8a3581",
+  "claims": {
+    "gasket": {
+      "quote": "硅胶圈在盖槽和盒口之间变矮",
+      "source": "https://www.locknlock.com.ph/products/locknlock-classic-airtight-container-800ml-hpl816",
+      "expectation": "受压时胶圈变薄，卸载后回到自由截面"
+    },
+    "hook": {
+      "quote": "钩面经过凸沿外缘后贴在其下方",
+      "source": "https://golagausa.com/products/hpl816",
+      "expectation": "扣钩从凸沿外侧进入下方，扣住时限制盖缘上移"
+    },
+    "chambers": {
+      "quote": "把空心型材画成上下两道空腔",
+      "source": "https://www.locknlock.com.ph/products/locknlock-classic-airtight-container-800ml-hpl816",
+      "expectation": "相同视角显示上下两孔及中间隔壁，压缩前后核对胶圈高度"
+    },
+    "perimeter": {
+      "quote": "长、短侧各一对扣片，共四片",
+      "source": "https://www.locknlock.com.ph/products/locknlock-classic-airtight-container-800ml-hpl816",
+      "expectation": "四个扣点分属四侧，胶圈轮廓连续"
+    },
+    "obstruction": {
+      "quote": "若留下跨过接触带的连通缝隙，液体可能沿缝通过",
+      "source": "https://www.locknlock.com.ph/products/locknlock-classic-airtight-container-800ml-hpl816",
+      "expectation": "胶圈局部抬高时路径穿过盒口上方，在擦去异物后回到接触位置"
+    }
+  },
+  "shots": {
+    "02eee0bc0ca864fd543bad77ab7df36dbacd4ec24e190bca76d2ad59e5b33e2a": {
+      "kind": "core",
+      "relations": {
+        "gasket": {
+          "channels": [
+            "gap",
+            "thickness"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "thickness": [
+                  0.384,
+                  0.387
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "thickness": [
+                  0.253,
+                  0.257
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        },
+        "hook": {
+          "channels": [
+            "angle",
+            "reach",
+            "seat",
+            "locked"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "locked": [
+                  0,
+                  0
+                ],
+                "reach": [
+                  -0.53,
+                  -0.05
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "locked": [
+                  1,
+                  1
+                ],
+                "seat": [
+                  -0.001,
+                  0.002
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "fc74490353bc825781b43e1edb33424fb7a01d6b928179030a8e16d61784be4a": {
+      "kind": "core",
+      "relations": {
+        "gasket": {
+          "channels": [
+            "gap",
+            "thickness"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "thickness": [
+                  0.253,
+                  0.257
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "thickness": [
+                  0.384,
+                  0.387
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        },
+        "hook": {
+          "channels": [
+            "angle",
+            "reach",
+            "seat",
+            "locked"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "locked": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "locked": [
+                  0,
+                  0
+                ],
+                "reach": [
+                  -0.53,
+                  -0.05
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "f271caa5a7dfe57c6d40fff166236b112bffd4b0be06e710962b75f9d99c8c4f": {
+      "kind": "display",
+      "basis": "分离盒盖并从盒盖下方看周向硅胶圈的位置。"
+    },
+    "5c3dc3938d7cb018df0b2b23722e25c9d8e679b503bc0f5ff827211e7a1b8a1f": {
+      "kind": "core",
+      "relations": {
+        "gasket": {
+          "channels": [
+            "gap",
+            "thickness"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gap": [
+                  0.5,
+                  0.6
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "gap": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "d42521b204bd7791151d848dd82180601c00e776f50442d7233e45df07c6a847": {
+      "kind": "core",
+      "relations": {
+        "gasket": {
+          "channels": [
+            "gap",
+            "thickness"
+          ]
+        },
+        "hook": {
+          "channels": [
+            "angle",
+            "reach",
+            "seat",
+            "locked"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "reach": [
+                  -0.53,
+                  -0.05
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "reach": [
+                  -0.015,
+                  0.018
+                ],
+                "angle": [
+                  0.3,
+                  0.34
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "f7f39c2f242454d7ee212c7cda7f5d56a588155d498f8b2c68e13dff312b90ed": {
+      "kind": "core",
+      "relations": {
+        "gasket": {
+          "channels": [
+            "gap",
+            "thickness"
+          ]
+        },
+        "hook": {
+          "channels": [
+            "angle",
+            "reach",
+            "seat",
+            "locked"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "locked": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "locked": [
+                  1,
+                  1
+                ],
+                "seat": [
+                  -0.001,
+                  0.002
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "a0ba9f9c9cb8a3bc2e968bf0769096fc09c61a85e7ee064038a2fb7d6455713a": {
+      "kind": "core",
+      "relations": {
+        "gasket": {
+          "channels": [
+            "gap",
+            "thickness"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "thickness": [
+                  0.253,
+                  0.257
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        },
+        "hook": {
+          "channels": [
+            "angle",
+            "reach",
+            "seat",
+            "locked"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "locked": [
+                  1,
+                  1
+                ],
+                "seat": [
+                  -0.001,
+                  0.002
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "dc1980eb1a2bfd0cf6cafc6c0744797785023fdc4e39ed97a58db297ead9bd11": {
+      "kind": "core",
+      "relations": {
+        "gasket": {
+          "channels": [
+            "gap",
+            "thickness"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "thickness": [
+                  0.253,
+                  0.257
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "gap": [
+                  0.5,
+                  0.6
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        },
+        "hook": {
+          "channels": [
+            "angle",
+            "reach",
+            "seat",
+            "locked"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "locked": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "locked": [
+                  0,
+                  0
+                ],
+                "reach": [
+                  -0.53,
+                  -0.05
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "476953f01b2dfcd2970258c87aee9e2e5f5f6d3ed0fda830cc604aa7e3a7cf8f": {
+      "kind": "core",
+      "relations": {
+        "chambers": {
+          "channels": [
+            "gap",
+            "thickness"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "thickness": [
+                  0.384,
+                  0.387
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "8d71a168431031b3abdd7ac0e7e80c49b3036eec33995397ed89b6669f6ae954": {
+      "kind": "core",
+      "relations": {
+        "chambers": {
+          "channels": [
+            "gap",
+            "thickness"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "thickness": [
+                  0.384,
+                  0.387
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "thickness": [
+                  0.253,
+                  0.257
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "829b5988032d9847d1fb3e3c288e8b579f37cdfce2b6cfe288fec5940cd32a98": {
+      "kind": "core",
+      "relations": {
+        "perimeter": {
+          "channels": [
+            "closed",
+            "gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "closed": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "closed": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "4313a84853a89857b4e89145f6e9654f8031d0ede6d634660bbaa9fde8d036d4": {
+      "kind": "core",
+      "relations": {
+        "perimeter": {
+          "channels": [
+            "closed",
+            "gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "closed": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "closed": [
+                  4,
+                  4
+                ],
+                "gap": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "736b049f5bb48b329c87541a760fcc8dddafd2e73863fec0001b4221bfbc90b3": {
+      "kind": "core",
+      "relations": {
+        "obstruction": {
+          "channels": [
+            "gap",
+            "route"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gap": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "gap": [
+                  0.1,
+                  0.18
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "ca0f0e7dabbb506a86c6b8c2e83fb3e26bf5597cb78d1d90d5e15c462ae1caa2": {
+      "kind": "core",
+      "relations": {
+        "obstruction": {
+          "channels": [
+            "gap",
+            "route"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "route": [
+                  0,
+                  0
+                ],
+                "gap": [
+                  0.1,
+                  0.18
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "route": [
+                  1,
+                  1
+                ],
+                "gap": [
+                  0.1,
+                  0.18
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "a5a6a48742f472ea053352fdddb55b336ef473510e52258bd3e1e030b97d9fa3": {
+      "kind": "core",
+      "relations": {
+        "obstruction": {
+          "channels": [
+            "gap",
+            "route"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gap": [
+                  0.1,
+                  0.18
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "gap": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "1dd21eda29d51e0429273219612bc6e72169589400d744d52e878a3bfa928cac": {
+      "kind": "core",
+      "relations": {
+        "gasket": {
+          "channels": [
+            "gap",
+            "thickness"
+          ]
+        },
+        "hook": {
+          "channels": [
+            "angle",
+            "reach",
+            "seat",
+            "locked"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "locked": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "locked": [
+                  1,
+                  1
+                ],
+                "seat": [
+                  -0.001,
+                  0.002
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    }
+  },
+  "presentation": {
+    "b185969284f3e4f5f84eda001b140a8fd408e2f1a24c051795675cd8209b9812": {
+      "0": "抽帧 00:00.00、00:01.23、00:02.50。由整盒切到同侧扣钩剖面，橙色钩头挂到浅灰凸沿下方，蓝圈留在盒口内侧。",
+      "1": "抽帧 00:04.10、00:07.40、00:09.65。合扣时蓝色截面较矮，扣片外掰后截面回弹变高。",
+      "3": "抽帧 00:17.50。斜视剖面保留盖角、蓝圈和白色盒沿，能定位圈与盒口的接触位置和外侧扣片。",
+      "4": "抽帧 00:19.35、00:23.30。橙色钩头随扣片向下转，经过浅灰盒沿的外侧。",
+      "5": "抽帧 00:25.15、00:29.50。钩头由外侧转入凸沿下方，闭合时盒沿在钩头正上方。",
+      "6": "抽帧 00:35.20、00:41.50。接触剖面保留盒口、圈、盖和扣钩，箭头依次标出蓝圈及钩头附近的受力位置。",
+      "7": "抽帧 00:44.10、00:45.20、00:46.20、00:47.40。橙色钩头先向外离开凸沿，随后可见盖与盒口分开。",
+      "8": "抽帧 00:50.50、00:55.70。蓝圈截面上、下各有一腔，屏幕文字注明依据品牌示意图。",
+      "9": "抽帧 00:58.35、01:03.83。浅灰盒口与蓝圈接触，两个空腔随蓝圈变矮，画面标出压缩幅度放大。",
+      "10": "抽帧 01:07.10。第一片扣合镜保留整盖轮廓和四边的扣片位置。",
+      "11": "抽帧 01:10.50、01:14.80、01:17.50。能从四边扣片识别扣点，再看到连续蓝线随圆角闭合一圈。",
+      "12": "抽帧 01:18.10、01:20.40、01:21.90。橙色硬渣进入接触区，蓝圈与盖缘在它附近向上弯，旁侧出现缝隙。",
+      "13": "抽帧 01:24.50、01:25.50、01:28.90。剖面保留撑起的缝隙，青色示意路径从碎屑旁跨过接触带，画面写明为可能的液体路径。",
+      "14": "抽帧 01:32.60、01:35.90。硬渣离开贴合面后，蓝圈恢复连续贴合盒口，盖槽轮廓可辨。",
+      "15": "抽帧 01:36.60、01:40.40、01:42.01、01:43.62。由整盒推进到扣合剖面，终态同时看见外钩挂底与内圈贴合。"
+    }
+  }
+}

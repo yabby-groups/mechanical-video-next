@@ -1,0 +1,303 @@
+{
+  "title": "",
+  "timeline": "timeline.json",
+  "output": "保鲜盒的扣子怎么把密封圈压紧.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/starter/quiet-link-technology.flac",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "hook-first",
+      "scene_shot": 0,
+      "frames": 99,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.33,
+          3.2,
+          "扣片和密封圈 · 定性剖面"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "release-preview",
+      "scene_shot": 1,
+      "frames": 212,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.707,
+          6.967,
+          "蓝色硅胶圈"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "under-lid",
+      "scene_shot": 2,
+      "frames": 137,
+      "scene_inputs": [
+        "scene.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.457,
+          4.467,
+          "LocknLock Classic HPL816"
+        ]
+      ],
+      "scene": "scene_details.py"
+    },
+    {
+      "id": "lid-and-lip",
+      "scene_shot": 3,
+      "frames": 130,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.433,
+          4.233,
+          "盖槽里的胶圈 · 对着盒口"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "around-the-flange",
+      "scene_shot": 4,
+      "frames": 158,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.527,
+          5.167,
+          "扣钩绕到凸沿外侧"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "latch-below",
+      "scene_shot": 5,
+      "frames": 265,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.883,
+          8.733,
+          "钩头卡在凸沿下方"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "force-path",
+      "scene_shot": 6,
+      "frames": 298,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.993,
+          9.833,
+          "盒口  →  胶圈  →  盒盖  →  扣钩"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "lift-after-release",
+      "scene_shot": 7,
+      "frames": 156,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.52,
+          5.1,
+          "先脱钩，再提盖"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "two-chambers",
+      "scene_shot": 14,
+      "frames": 246,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.82,
+          8.1,
+          "双空腔 · 依据品牌示意图"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "compress-chambers",
+      "scene_shot": 8,
+      "frames": 279,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          4.557,
+          9.2,
+          "压缩幅度放大"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "first-side",
+      "scene_shot": 9,
+      "frames": 101,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.337,
+          3.267,
+          "第一片扣合"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "four-corners",
+      "scene_shot": 10,
+      "frames": 260,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          4.593,
+          8.567,
+          "连续接触带"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "a-crumb",
+      "scene_shot": 11,
+      "frames": 146,
+      "scene_inputs": [
+        "scene.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.487,
+          4.767,
+          "硬渣支起局部盖缘"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene": "scene_details.py"
+    },
+    {
+      "id": "the-gap",
+      "scene_shot": 12,
+      "frames": 213,
+      "scene_inputs": [
+        "scene.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          3.834,
+          7.0,
+          "可能的液体路径"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene": "scene_details.py"
+    },
+    {
+      "id": "clean-the-seal",
+      "scene_shot": 15,
+      "frames": 195,
+      "scene_inputs": [
+        "scene.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.65,
+          6.4,
+          "清理盒沿和胶圈 · 胶圈坐回槽内"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene": "scene_details.py"
+    },
+    {
+      "id": "close-on-the-answer",
+      "scene_shot": 13,
+      "frames": 229,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          5.343,
+          7.533,
+          "钩挂盒沿 · 圈贴盒口"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}
