@@ -1,0 +1,552 @@
+{
+  "plan": {
+    "frame_count": 3124,
+    "shots": [
+      {
+        "id": "hook-first",
+        "start_frame": 0,
+        "end_frame": 99,
+        "source_start_frame": 0,
+        "action_views": {
+          "hook-first-motion": 0
+        }
+      },
+      {
+        "id": "release-preview",
+        "start_frame": 99,
+        "end_frame": 311,
+        "source_start_frame": 0,
+        "action_views": {
+          "release-preview-motion": 0
+        }
+      },
+      {
+        "id": "under-lid",
+        "start_frame": 311,
+        "end_frame": 448,
+        "source_start_frame": 0
+      },
+      {
+        "id": "lid-and-lip",
+        "start_frame": 448,
+        "end_frame": 578,
+        "source_start_frame": 0
+      },
+      {
+        "id": "around-the-flange",
+        "start_frame": 578,
+        "end_frame": 736,
+        "source_start_frame": 0
+      },
+      {
+        "id": "latch-below",
+        "start_frame": 736,
+        "end_frame": 1001,
+        "source_start_frame": 0,
+        "action_views": {
+          "latch-below-motion": 0
+        }
+      },
+      {
+        "id": "force-path",
+        "start_frame": 1001,
+        "end_frame": 1299,
+        "source_start_frame": 0
+      },
+      {
+        "id": "lift-after-release",
+        "start_frame": 1299,
+        "end_frame": 1455,
+        "source_start_frame": 0,
+        "action_views": {
+          "lift-after-release-motion": 0
+        }
+      },
+      {
+        "id": "two-chambers",
+        "start_frame": 1455,
+        "end_frame": 1701,
+        "source_start_frame": 0
+      },
+      {
+        "id": "compress-chambers",
+        "start_frame": 1701,
+        "end_frame": 1980,
+        "source_start_frame": 0,
+        "action_views": {
+          "compress-chambers-motion": 0
+        }
+      },
+      {
+        "id": "first-side",
+        "start_frame": 1980,
+        "end_frame": 2081,
+        "source_start_frame": 0
+      },
+      {
+        "id": "four-corners",
+        "start_frame": 2081,
+        "end_frame": 2341,
+        "source_start_frame": 0,
+        "action_views": {
+          "four-corners-motion": 0
+        }
+      },
+      {
+        "id": "a-crumb",
+        "start_frame": 2341,
+        "end_frame": 2487,
+        "source_start_frame": 0
+      },
+      {
+        "id": "the-gap",
+        "start_frame": 2487,
+        "end_frame": 2700,
+        "source_start_frame": 0,
+        "action_views": {
+          "the-gap-motion": 0
+        }
+      },
+      {
+        "id": "clean-the-seal",
+        "start_frame": 2700,
+        "end_frame": 2895,
+        "source_start_frame": 0
+      },
+      {
+        "id": "close-on-the-answer",
+        "start_frame": 2895,
+        "end_frame": 3124,
+        "source_start_frame": 0,
+        "action_views": {
+          "close-on-the-answer-motion": 0
+        }
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "start_frame": 2,
+        "deadline_frame": 92,
+        "text": "扣子在外面，怎么把里面的密封圈压紧？",
+        "knowledge_ids": [
+          "hook-first"
+        ]
+      },
+      {
+        "id": "line-02",
+        "start_frame": 101,
+        "deadline_frame": 224,
+        "text": "看这条蓝线。扣住时，盒口把软圈顶扁了一点。",
+        "knowledge_ids": [
+          "release-preview"
+        ]
+      },
+      {
+        "id": "line-03",
+        "start_frame": 229,
+        "deadline_frame": 304,
+        "text": "松开扣片，软圈就又鼓起来。",
+        "knowledge_ids": [
+          "release-preview"
+        ]
+      },
+      {
+        "id": "line-04",
+        "start_frame": 313,
+        "deadline_frame": 441,
+        "text": "翻过盒盖，蓝色硅胶圈沿着凹槽绕了一整圈。",
+        "knowledge_ids": [
+          "under-lid"
+        ]
+      },
+      {
+        "id": "line-05",
+        "start_frame": 450,
+        "deadline_frame": 571,
+        "text": "盒身口沿正好对着它，四片扣子分布在外侧。",
+        "knowledge_ids": [
+          "lid-and-lip"
+        ]
+      },
+      {
+        "id": "line-06",
+        "start_frame": 580,
+        "deadline_frame": 729,
+        "text": "把这一边切开。扣片从盖边翻下去，小钩绕过盒沿。",
+        "knowledge_ids": [
+          "around-the-flange"
+        ]
+      },
+      {
+        "id": "line-07",
+        "start_frame": 738,
+        "deadline_frame": 832,
+        "text": "再往里一扣，钩头来到凸边底下。",
+        "knowledge_ids": [
+          "latch-below"
+        ]
+      },
+      {
+        "id": "line-08",
+        "start_frame": 837,
+        "deadline_frame": 994,
+        "text": "这时手松开，软圈想把盖子顶起来，小钩被凸边挡住。",
+        "knowledge_ids": [
+          "latch-below"
+        ]
+      },
+      {
+        "id": "line-09",
+        "start_frame": 1003,
+        "deadline_frame": 1157,
+        "text": "顺着这股力找一圈。盒口顶住软圈，软圈顶着盖。",
+        "knowledge_ids": [
+          "force-path"
+        ]
+      },
+      {
+        "id": "line-10",
+        "start_frame": 1162,
+        "deadline_frame": 1292,
+        "text": "盖又拉着外面的扣钩，扣钩卡在同一个盒口的下方。",
+        "knowledge_ids": [
+          "force-path"
+        ]
+      },
+      {
+        "id": "line-11",
+        "start_frame": 1301,
+        "deadline_frame": 1448,
+        "text": "所以掰开扣片时，要先让小钩离开盒沿，盖才能提起来。",
+        "knowledge_ids": [
+          "lift-after-release"
+        ]
+      },
+      {
+        "id": "line-12",
+        "start_frame": 1457,
+        "deadline_frame": 1611,
+        "text": "还有个藏在蓝圈里的细节。把它横着切开，里面是空的。",
+        "knowledge_ids": [
+          "two-chambers"
+        ]
+      },
+      {
+        "id": "line-13",
+        "start_frame": 1616,
+        "deadline_frame": 1694,
+        "text": "原厂图里画了上下两道空腔。",
+        "knowledge_ids": [
+          "two-chambers"
+        ]
+      },
+      {
+        "id": "line-14",
+        "start_frame": 1703,
+        "deadline_frame": 1874,
+        "text": "盒口压过来时，空腔跟着变矮。蓝圈可以用这点变形贴住盒口。",
+        "knowledge_ids": [
+          "compress-chambers"
+        ],
+        "subtitles": [
+          {
+            "text": "盒口压过来时，空腔跟着变矮。",
+            "offset_samples": 0
+          },
+          {
+            "text": "蓝圈可以用这点变形贴住盒口。",
+            "offset_samples": 135633
+          }
+        ]
+      },
+      {
+        "id": "line-15",
+        "start_frame": 1879,
+        "deadline_frame": 1973,
+        "text": "这一小段压缩放大了，方便看清变化。",
+        "knowledge_ids": [
+          "compress-chambers"
+        ]
+      },
+      {
+        "id": "line-16",
+        "start_frame": 1982,
+        "deadline_frame": 2074,
+        "text": "一片扣上的时候，钩只卡住附近的盖边。",
+        "knowledge_ids": [
+          "first-side"
+        ]
+      },
+      {
+        "id": "line-17",
+        "start_frame": 2083,
+        "deadline_frame": 2194,
+        "text": "接着扣上另外三片，盒盖的四边都有扣点。",
+        "knowledge_ids": [
+          "four-corners"
+        ]
+      },
+      {
+        "id": "line-18",
+        "start_frame": 2199,
+        "deadline_frame": 2334,
+        "text": "真正隔开盒里和盒外的，是那条绕过四个角的接触带。",
+        "knowledge_ids": [
+          "four-corners"
+        ]
+      },
+      {
+        "id": "line-19",
+        "start_frame": 2343,
+        "deadline_frame": 2480,
+        "text": "为什么扣紧了还要看一眼盒口？想象这里卡了一小粒硬渣。",
+        "knowledge_ids": [
+          "a-crumb"
+        ]
+      },
+      {
+        "id": "line-20",
+        "start_frame": 2489,
+        "deadline_frame": 2693,
+        "text": "渣子把这一小段顶开。如果两侧形成一道连通的缝，液体就有路可走。",
+        "knowledge_ids": [
+          "the-gap"
+        ],
+        "subtitles": [
+          {
+            "text": "渣子把这一小段顶开。",
+            "offset_samples": 0
+          },
+          {
+            "text": "如果两侧形成一道连通的缝，液体就有路可走。",
+            "offset_samples": 104733
+          }
+        ]
+      },
+      {
+        "id": "line-21",
+        "start_frame": 2702,
+        "deadline_frame": 2888,
+        "text": "合盖前，把盒沿和密封圈贴合的那一面擦干净，看看蓝圈有没有坐进槽里。",
+        "knowledge_ids": [
+          "clean-the-seal"
+        ],
+        "subtitles": [
+          {
+            "text": "合盖前，把盒沿和密封圈贴合的那一面擦干净，",
+            "offset_samples": 0
+          },
+          {
+            "text": "看看蓝圈有没有坐进槽里。",
+            "offset_samples": 187372
+          }
+        ]
+      },
+      {
+        "id": "line-22",
+        "start_frame": 2897,
+        "deadline_frame": 2991,
+        "text": "以后听到这声咔哒，可以想起两个位置。",
+        "knowledge_ids": [
+          "close-on-the-answer"
+        ]
+      },
+      {
+        "id": "line-23",
+        "start_frame": 2996,
+        "deadline_frame": 3109,
+        "text": "外面的钩挂住盒沿，里面的软圈贴紧一整圈。",
+        "knowledge_ids": [
+          "close-on-the-answer"
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "hook-first-motion",
+        "start_frame": 0,
+        "end_frame": 99,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "7c7a839cc6cce29167dbc26cf0048a7adccda66c488b6fc490e95edeb77a26ba"
+        },
+        "start_state": "扣片打开，胶圈未缩短",
+        "end_state": "扣钩贴住凸沿下面",
+        "curve": "连续缓动",
+        "constraints": [
+          "扣片和密封圈 · 定性剖面"
+        ]
+      },
+      {
+        "id": "release-preview-motion",
+        "start_frame": 99,
+        "end_frame": 311,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "7c7a839cc6cce29167dbc26cf0048a7adccda66c488b6fc490e95edeb77a26ba"
+        },
+        "start_state": "扣钩挂在凸沿下",
+        "end_state": "扣钩脱离，硅胶圈回弹",
+        "curve": "连续缓动",
+        "constraints": [
+          "蓝色硅胶圈"
+        ]
+      },
+      {
+        "id": "latch-below-motion",
+        "start_frame": 736,
+        "end_frame": 1001,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "7c7a839cc6cce29167dbc26cf0048a7adccda66c488b6fc490e95edeb77a26ba"
+        },
+        "start_state": "扣钩贴近凸沿外缘",
+        "end_state": "凸沿下表面限制扣钩上移",
+        "curve": "连续缓动",
+        "constraints": [
+          "钩头卡在凸沿下方"
+        ]
+      },
+      {
+        "id": "lift-after-release-motion",
+        "start_frame": 1299,
+        "end_frame": 1455,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "7c7a839cc6cce29167dbc26cf0048a7adccda66c488b6fc490e95edeb77a26ba"
+        },
+        "start_state": "扣钩勾在凸沿下",
+        "end_state": "脱钩后提盖",
+        "curve": "连续缓动",
+        "constraints": [
+          "先脱钩，再提盖"
+        ]
+      },
+      {
+        "id": "compress-chambers-motion",
+        "start_frame": 1701,
+        "end_frame": 1980,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "7c7a839cc6cce29167dbc26cf0048a7adccda66c488b6fc490e95edeb77a26ba"
+        },
+        "start_state": "双空腔处于自由厚度",
+        "end_state": "上下空腔随胶圈压缩",
+        "curve": "连续缓动",
+        "constraints": [
+          "压缩幅度放大"
+        ]
+      },
+      {
+        "id": "four-corners-motion",
+        "start_frame": 2081,
+        "end_frame": 2341,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "7c7a839cc6cce29167dbc26cf0048a7adccda66c488b6fc490e95edeb77a26ba"
+        },
+        "start_state": "只有第一片已扣合",
+        "end_state": "四边扣完，接触带绕过四角",
+        "curve": "连续缓动",
+        "constraints": [
+          "连续接触带"
+        ]
+      },
+      {
+        "id": "the-gap-motion",
+        "start_frame": 2487,
+        "end_frame": 2700,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene_details.py",
+          "sha256": "b0593d2573050651fce03521a4d31eb4338d86adf55f512bad6bddb28a3b4507"
+        },
+        "start_state": "硬渣旁存在缝隙",
+        "end_state": "标记跨过盒口的可能路径",
+        "curve": "连续缓动",
+        "constraints": [
+          "可能的液体路径"
+        ]
+      },
+      {
+        "id": "close-on-the-answer-motion",
+        "start_frame": 2895,
+        "end_frame": 3124,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "7c7a839cc6cce29167dbc26cf0048a7adccda66c488b6fc490e95edeb77a26ba"
+        },
+        "start_state": "扣片打开",
+        "end_state": "扣钩抵住凸沿，胶圈压缩",
+        "curve": "连续缓动",
+        "constraints": [
+          "钩挂盒沿 · 圈贴盒口"
+        ]
+      }
+    ]
+  },
+  "sounds": [
+    {
+      "action_id": "hook-first-motion",
+      "start_frame": 36,
+      "end_frame": 41,
+      "kind": "contact",
+      "event": "钩头落到盒沿下方的拟音",
+      "witness": {
+        "channel": "review.hook.locked",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "action_id": "latch-below-motion",
+      "start_frame": 866,
+      "end_frame": 871,
+      "kind": "contact",
+      "event": "钩头落到盒沿下方的拟音",
+      "witness": {
+        "channel": "review.hook.locked",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "action_id": "close-on-the-answer-motion",
+      "start_frame": 3053,
+      "end_frame": 3058,
+      "kind": "contact",
+      "event": "钩头落到盒沿下方的拟音",
+      "witness": {
+        "channel": "review.hook.locked",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    }
+  ]
+}
