@@ -45,6 +45,10 @@ def episode_direction(document, *, episode):
     if 'selection_domain' in direction and not pacing.text_fields(
             direction['selection_domain'], ('primary', 'basis', 'intended_audience')):
         raise ValueError('Describe the domain, its basis and the audience for this episode')
+    if 'topic_selection' in direction:
+        from .topic_selection import validate_episode_selection
+
+        validate_episode_selection(direction['topic_selection'], episode=episode)
     source = direction['research']
     joint.bound(source, root=episode)
     options = direction['alternatives']

@@ -1,0 +1,2626 @@
+{
+  "version": 1,
+  "updated_at": "2026-11-29",
+  "operations_as_of": "2026-11-28",
+  "applications": [
+    "工业制造",
+    "工程建筑",
+    "汽车交通",
+    "骑行户外",
+    "五金工具",
+    "数码设备",
+    "家居生活",
+    "办公文教",
+    "精密仪器",
+    "UNKNOWN"
+  ],
+  "principles": [
+    "传动",
+    "运动转换",
+    "锁止",
+    "储能释放",
+    "精密控制",
+    "力的转换",
+    "流体机械",
+    "导向限位",
+    "阻尼",
+    "摩擦耦合",
+    "材料成形",
+    "切削",
+    "热交换",
+    "密封",
+    "机械信号",
+    "UNKNOWN"
+  ],
+  "sources": {
+    "history": {
+      "kind": "local",
+      "title": "11 月 24 日历史查重",
+      "location": "../plans/mechanical-history-audit-20261124.md",
+      "finding": "覆盖旧账本、成片、发布包和双平台作品快照。"
+    },
+    "pool": {
+      "kind": "local",
+      "title": "运营选题池与 11 月 27 日确认批次",
+      "location": "../../../xiaohongshu-workflow/02_选题池.md",
+      "finding": "车铃、胡椒、保鲜盒已确认执行。削皮器留备片。"
+    },
+    "month": {
+      "kind": "local",
+      "title": "运营月度规划",
+      "location": "../../../xiaohongshu-workflow/07_运营/日常机械_月度规划_20261109-20261208.md",
+      "finding": "含缝纫机、后拨、打印机取纸、进水阀、机械定时器等。"
+    },
+    "calendar": {
+      "kind": "local",
+      "title": "运营四周排期",
+      "location": "../../../xiaohongshu-workflow/07_运营/四周排期.md",
+      "finding": "历史规划用于追踪候选来源和去向。"
+    },
+    "dedup": {
+      "kind": "local",
+      "title": "11 月 24 日候选查重与型号资料",
+      "location": "../plans/mechanical-next-topic-dedup-20261124.md",
+      "finding": "包含四分之一转阀芯、编码器、抽屉轨及 Fluidmaster 进水阀等。"
+    },
+    "ops": {
+      "kind": "own_feedback",
+      "title": "11 月 28 日双平台运营观察",
+      "location": "../../output/creation-upgrade/operations-observations.json",
+      "sha256": "852fa55b0da56f2156aa50c1d791cb80626f486c45f675b77a0d36fcb6cdb84c",
+      "finding": "读取授权工作区的独立平台快照。"
+    },
+    "ops_report": {
+      "kind": "local",
+      "title": "双平台运营报告",
+      "location": "../../output/creation-upgrade/operations-full-report.md",
+      "finding": "按平台和已观察到的实际龄期、形式与领域比较。"
+    },
+    "peer": {
+      "kind": "local",
+      "title": "11 月 6 日同行研究及评论证据",
+      "location": "../../../xiaohongshu-workflow/07_运营/机械系列_同行选题研究_20261106.md",
+      "finding": "含抽样画面、评论摘要和详情证据目录。"
+    },
+    "zipper_low": {
+      "kind": "local",
+      "title": "B 站低粉高播放历史对照",
+      "location": "../plans/zipper-breakout-shortlist-20261111.md",
+      "finding": "小作者拉链作品有播放和粉丝量，以及同作者普通作品对照。频道已发拉链。"
+    },
+    "yt_torque": {
+      "kind": "peer_work",
+      "title": "Deconstructed · How a torque wrench works",
+      "location": "https://www.youtube.com/watch?v=0BtXgE6NSYE",
+      "finding": "11 月 29 日详情约 385 万观看、44.5 万订阅、10 万赞、1241 评，2023-12-02 发布。评论正文和播放覆盖 UNKNOWN。",
+      "observation": {
+        "observed_on": "2026-11-29",
+        "published_on": "2023-12-02",
+        "views_approx": 3850000,
+        "followers_approx": 445000,
+        "likes_approx": 100000,
+        "comments": 1241
+      }
+    },
+    "bili_torque": {
+      "kind": "peer_work",
+      "title": "B 站 · 扭力扳手不响或者响一声不回位",
+      "location": "https://www.bilibili.com/video/BV1wEsJzuENH/",
+      "finding": "11 月 29 日详情 2310 播放、2351 粉、2025-10-24 14:15:25 发布、评论计数 1。评论内容 UNKNOWN，播放器定位约 3 秒。",
+      "observation": {
+        "observed_on": "2026-11-29",
+        "published_on": "2025-10-24",
+        "views": 2310,
+        "followers": 2351,
+        "comments": 1
+      }
+    },
+    "xhs_torque": {
+      "kind": "search_lead",
+      "title": "小红书 · 扭矩扳手响到底代表什么",
+      "location": "https://www.xiaohongshu.com/explore/6acd8a2e000000001403a9e9",
+      "finding": "搜索卡可见相近问题。直接访问详情受限，播放、粉丝、完整发布日期、评论内容 UNKNOWN。"
+    },
+    "dy_sync": {
+      "kind": "peer_work",
+      "title": "抖音 · 汽车手动挡变速箱的工作原理",
+      "location": "https://www.douyin.com/video/7437026634655386892",
+      "finding": "11 月 29 日原页 4.4 万赞、1.0 万藏、834 评、119.2 万粉，2024-11-14 20:43 发布，播放和精选标记 UNKNOWN。11 月 6 日档案有换挡提问和画面抽样。",
+      "observation": {
+        "observed_on": "2026-11-29",
+        "published_on": "2024-11-14",
+        "views": null,
+        "followers_approx": 1192000,
+        "likes_approx": 44000,
+        "saves_approx": 10000,
+        "comments": 834
+      }
+    },
+    "dy_sync_small": {
+      "kind": "peer_work",
+      "title": "抖音 · 手动变速箱三维演示",
+      "location": "https://www.douyin.com/video/7439655448195763496",
+      "finding": "11 月 6 日 415 粉、24 赞、21 藏、1 评，2024-11-21 发布，评论问软件。播放和精选标记 UNKNOWN。",
+      "observation": {
+        "observed_on": "2026-11-06",
+        "published_on": "2024-11-21",
+        "views": null,
+        "followers": 415,
+        "likes": 24,
+        "saves": 21,
+        "comments": 1
+      }
+    },
+    "dy_sewing": {
+      "kind": "peer_work",
+      "title": "抖音 · 缝纫机工作原理",
+      "location": "https://www.douyin.com/video/7463093852379876658",
+      "finding": "11 月 6 日 112.8 万粉、5467 赞、1576 藏、114 评，2025-01-23 发布。播放、评论正文和精选标记 UNKNOWN。",
+      "observation": {
+        "observed_on": "2026-11-06",
+        "published_on": "2025-01-23",
+        "views": null,
+        "followers_approx": 1128000,
+        "likes": 5467,
+        "saves": 1576,
+        "comments": 114
+      }
+    },
+    "dy_hook_recent": {
+      "kind": "search_lead",
+      "title": "抖音搜索 · 老式缝纫机如何勾线",
+      "location": "https://www.douyin.com/video/7711291792968256783",
+      "finding": "11 月 29 日检索卡出现同一核心问题。独立详情计数、作者体量、绝对发布日期及评论 UNKNOWN。"
+    },
+    "xhs_mech": {
+      "kind": "peer_work",
+      "title": "小红书 · 趣味原理",
+      "location": "https://www.xiaohongshu.com/explore/68611e5d000000000d018934",
+      "finding": "11 月 6 日存档 6.5 万赞、3.2 万藏、272 评。编辑于 2025-06-29，首发日、播放、粉丝 UNKNOWN。有锁止及自行车机构运动的个别追问。"
+    },
+    "xhs_lift": {
+      "kind": "peer_work",
+      "title": "小红书 · 螺旋式扶梯",
+      "location": "https://www.xiaohongshu.com/explore/6acf5964000000001a028577",
+      "finding": "11 月 6 日存档 767 赞、916 藏、6 评。页面 10-14，年份、播放、粉丝、评论正文 UNKNOWN。画面采样含踏板机构。"
+    },
+    "featured": {
+      "kind": "discovery_channel",
+      "title": "抖音精选电脑端",
+      "location": "https://www.douyin.com/jingxuan",
+      "finding": "11 月 29 日页面出现救生艇、气割等工作原理作品。信息流出现与单条作品正式标记分别记录。"
+    },
+    "park": {
+      "kind": "manufacturer_checked",
+      "title": "Park Tool · Torque Wrench Use and Care",
+      "location": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+      "finding": "TW-5.2、TW-6.2 明确有预压弹簧和偏转头，低档声音可能很轻，过偏转继续用力可拧过设定值。内部触发块几何待拆同型号。"
+    },
+    "eaton_diff": {
+      "kind": "manufacturer_checked",
+      "title": "Eaton · What is an open differential?",
+      "location": "https://www.eaton.com/us/en-us/products/differentials-traction-control/open-differential.html",
+      "finding": "原厂页确认转弯差速及一轮低附着现象。需结合拆件解释轮端扭矩上限。"
+    },
+    "gkn": {
+      "kind": "manufacturer_checked",
+      "title": "GKN · Constant velocity joints",
+      "location": "https://www.gknautomotive.com/en/aftermarket/portfolio/constant-velocity-joints/",
+      "finding": "原页区分固定球笼、伸缩等内外端和转向工况。钢球轨道可见实证待补。"
+    },
+    "blum": {
+      "kind": "manufacturer_checked",
+      "title": "Blum · CLIP top BLUMOTION",
+      "location": "https://www.blum.com/xk/en/products/hingesystems/clip-top-blumotion/overview/",
+      "finding": "确认阻尼集成于铰杯、可停用以及 110° 版转动支点与柜前沿避让。连杆尺寸需实物。"
+    },
+    "tremec": {
+      "kind": "manufacturer_checked",
+      "title": "TREMEC · T-5 Service Manual",
+      "location": "https://tremec.com/wp-content/uploads/2023/05/TRSM-T5-0510-R1_173.pdf",
+      "finding": "从 T-5 原厂产品页进入。WC 版第 6 节图 6-1 和 6-6 节确认三四挡滑套、毂、嵌块与弹簧，第 6-11 节确认两侧阻挡环的装配。具体实物、摩擦锥开始与齿接合的实际运动待核。"
+    },
+    "brother": {
+      "kind": "search_lead",
+      "title": "Brother 缝纫机操作手册线索",
+      "location": "http://www.brother.com/pub/ism/pdf/311g_in.pdf",
+      "finding": "返回多个工业机型手册。应找旋梭、挑线和送料同一机型维修或慢动作。"
+    },
+    "shimano_rd": {
+      "kind": "search_lead",
+      "title": "Shimano 后拨维修手册线索",
+      "location": "https://si.shimano.com/en/pdfs/dm/RARD010/DM-RARD010-03-ENG.pdf",
+      "finding": "定位维修手册入口。需锁定后拨型号、容量及不同组合下的连续姿态。"
+    },
+    "mitsubishi": {
+      "kind": "search_lead",
+      "title": "三菱螺旋扶梯原厂产品资料线索",
+      "location": "https://co.mitsubishielectric.com/es/products-solutions/building/pdf/catalogo_escaleras_electricas_en_espiral.pdf",
+      "finding": "搜索返回原厂目录。内外侧运行路径、台阶姿态和真实结构待核。"
+    },
+    "copeland": {
+      "kind": "search_lead",
+      "title": "Copeland 涡旋压缩机资料线索",
+      "location": "https://www.copeland.com/en-us/products-solutions/compression-technologies-systems/scroll-compressors",
+      "finding": "搜索定位产品页。需核完整吸入到排出与防自转件。"
+    },
+    "rexroth": {
+      "kind": "search_lead",
+      "title": "Bosch Rexroth 斜盘轴向柱塞泵资料线索",
+      "location": "https://www.boschrexroth.com/media/5233d013-40b6-4e74-9f94-ea466fded6d1",
+      "finding": "找到 A4CSG 等原厂技术资料入口。需选真实泵，并核斜盘、滑靴和配流盘。"
+    },
+    "ifixit_paper": {
+      "kind": "search_lead",
+      "title": "iFixit 打印机无法取纸的用户问答线索",
+      "location": "https://www.ifixit.com/Answers/View/833325/Printer+seems+not+to+grab+paper.",
+      "finding": "搜索命中问题页。型号适配、页面正文和故障归因待核。"
+    },
+    "yt_hdd": {
+      "kind": "search_lead",
+      "title": "Branch Education · How do Hard Disk Drives Work?",
+      "location": "https://www.youtube.com/watch?v=wtdnatmVdIg",
+      "finding": "搜索定位视频链接。其播放、订阅、发布日期、评论正文和实际播放覆盖 UNKNOWN。"
+    },
+    "shimano_reel": {
+      "kind": "search_lead",
+      "title": "Shimano 纺车轮产品系列线索",
+      "location": "https://fish.shimano.com/en-SG/product/reels/spinning/a075f000042oo94qac.html",
+      "finding": "原厂页面和型号搜索线索，须查同型爆炸图、丝杆或滑块及往复曲线。"
+    },
+    "seiko": {
+      "kind": "search_lead",
+      "title": "Seiko 机芯原厂资料线索",
+      "location": "https://www.seikowatches.com/us-en/products/presage/presage-movement-info",
+      "finding": "型号与擒纵资料待核。另核是否和旧航海钟讲解重叠。"
+    },
+    "yt_geneva": {
+      "kind": "search_lead",
+      "title": "Internal Geneva Mechanism 原片线索",
+      "location": "https://www.youtube.com/watch?v=eoTKtihCtyI",
+      "finding": "搜索定位作品。播放、粉丝、日期、评论和观察覆盖 UNKNOWN。"
+    },
+    "bosch_eps": {
+      "kind": "search_lead",
+      "title": "Bosch 第二小齿轮转向助力方案线索",
+      "location": "https://www.bosch-mobility.com/en/solutions/steering-systems/electric-power-steering-servo-unit-on-a-second-pinion/",
+      "finding": "搜索定位厂商方案，内部传力与同件结构待核。"
+    },
+    "gates": {
+      "kind": "search_lead",
+      "title": "Gates 张紧器原厂资料线索",
+      "location": "https://www.gates.com/content/gates/au/en/power-transmission/power-transmission-kits/serpentine-kits.p.7808-000000-000000.html",
+      "finding": "定位 DriveAlign 和张紧器故障技术通报。按型号核实阻尼及失效结论。"
+    },
+    "eaton_breaker": {
+      "kind": "search_lead",
+      "title": "Eaton 热磁脱扣单元说明线索",
+      "location": "https://www.eaton.com/content/dam/eaton/products/electrical-circuit-protection/molded-case-circuit-breakers/series-c-molded-case-circuit-breakers/k-frame-thermal-mag-tu-il29c603e.pdf",
+      "finding": "有两种脱扣路径的原厂说明待查。动画须遵从选型证据。"
+    },
+    "waterloo": {
+      "kind": "search_lead",
+      "title": "滑铁卢计算机博物馆 IBM 字球线索",
+      "location": "https://uwaterloo.ca/computer-museum/blog/type-ball-test",
+      "finding": "定位历史资料。选定代际及字球转动和倾斜的机械路径待核。"
+    },
+    "fluidmaster": {
+      "kind": "historical_research",
+      "title": "Fluidmaster 进水阀历史候选",
+      "location": "../plans/mechanical-next-topic-dedup-20261124.md",
+      "finding": "旧研究找到安装、调水位、清理流道资料。不同版本的膜片和先导孔尚待拆检。"
+    },
+    "dy_cnc": {
+      "kind": "peer_work",
+      "title": "抖音精选信息流 · 手工三轴 CNC 雕刻机",
+      "location": "https://www.douyin.com/jingxuan?modal_id=7700180234150104356",
+      "finding": "11 月 29 日核对信息流与详情，页面日 10-24，媒体时长约 4:29。可见评论问能否做路亚模具，并讨论自制与购买成本。原片连续覆盖、首发年份、播放、粉丝及官方单条精选标记 UNKNOWN。"
+    }
+  },
+  "future": [
+    "torque",
+    "synchronizer",
+    "lockstitch",
+    "open-differential",
+    "cv-joint",
+    "rear-derailleur",
+    "spiral-escalator",
+    "scroll-compressor",
+    "swashplate",
+    "fill-valve",
+    "paper-feed",
+    "hard-drive",
+    "blum-hinge",
+    "spinning-reel",
+    "watch-escapement",
+    "geneva",
+    "dual-pinion-eps",
+    "belt-tensioner",
+    "breaker",
+    "selectric"
+  ],
+  "topics": [
+    {
+      "id": "printer-feed",
+      "name": "Voron EP01 送料与热端",
+      "aliases": [
+        "3D打印机的线材，是怎么送进喷嘴的",
+        "线材送料与热端"
+      ],
+      "status": "published",
+      "applications": [
+        "数码设备"
+      ],
+      "principles": [
+        "传动",
+        "热交换"
+      ],
+      "question": "线材怎样从挤出轮运动到喷嘴并熔化？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "送料齿轮和喷嘴的路径",
+      "status_evidence": "历史作品表、双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "printer-fast",
+      "name": "Voron EP02 高速定位",
+      "aliases": [
+        "3D打印机跑这么快，为什么还能打准",
+        "高速打印定位"
+      ],
+      "status": "published",
+      "applications": [
+        "数码设备"
+      ],
+      "principles": [
+        "精密控制",
+        "导向限位"
+      ],
+      "question": "高速运动怎样仍按路径定位？",
+      "sources": [
+        "history",
+        "ops",
+        "dy_cnc"
+      ],
+      "previous_visual": "高速喷头沿路径运动",
+      "status_evidence": "历史作品表、双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ],
+      "series_notes": "抖音精选信息流的三轴 CNC 有加工用途和成本追问。单讲空间定位与现有 Voron 有重合。日后有真实样件时，可转向三爪卡盘怎样自定心、跳动如何影响实际加工。"
+    },
+    {
+      "id": "corexy",
+      "name": "Voron CoreXY XY 传动",
+      "aliases": [
+        "只转一台电机，喷头竟然斜着走",
+        "两个方向配合，滑块就能走斜线",
+        "CoreXY 20 秒短作",
+        "EP03"
+      ],
+      "status": "published",
+      "applications": [
+        "数码设备"
+      ],
+      "principles": [
+        "传动",
+        "运动转换"
+      ],
+      "question": "两电机怎样共享皮带系统合成直线和斜向运动？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "标记两条皮带与移动喷头，EP03 和短版归同一核心知识",
+      "status_evidence": "历史作品表、双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "printer-z",
+      "name": "Voron EP04 四角升降",
+      "aliases": [
+        "床没动，谁把整圈龙门提起来了",
+        "四角升降"
+      ],
+      "status": "published",
+      "applications": [
+        "数码设备"
+      ],
+      "principles": [
+        "传动",
+        "运动转换"
+      ],
+      "question": "打印床不动时龙门怎样升降？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "龙门四角随升降机构移动",
+      "status_evidence": "历史作品表、双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "printer-cooling",
+      "name": "Voron EP05 双路冷却",
+      "aliases": [
+        "喷嘴一边加热，旁边为什么还要冷却",
+        "双路冷却"
+      ],
+      "status": "published",
+      "applications": [
+        "数码设备"
+      ],
+      "principles": [
+        "热交换",
+        "流体机械"
+      ],
+      "question": "冷端和成型件各由哪路冷却？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "冷端与成型件两条气流路径",
+      "status_evidence": "历史作品表、双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "printer-bed",
+      "name": "Voron EP06 热床支撑",
+      "aliases": [
+        "3D打印机的床，下面到底靠什么托住",
+        "热床支撑"
+      ],
+      "status": "published",
+      "applications": [
+        "数码设备"
+      ],
+      "principles": [
+        "导向限位",
+        "精密控制"
+      ],
+      "question": "热床怎样被托住并建立第一层间距？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "托床及支撑装配",
+      "status_evidence": "历史作品表、双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "printer-belt",
+      "name": "Voron EP07 皮带张紧总成",
+      "aliases": [
+        "这两根螺丝，为什么不能当成一回事",
+        "皮带张紧总成"
+      ],
+      "status": "published",
+      "applications": [
+        "数码设备"
+      ],
+      "principles": [
+        "传动",
+        "导向限位"
+      ],
+      "question": "调节螺丝与轮轴如何产生并维持张紧？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "调节螺丝与皮带轮呈现位置差",
+      "status_evidence": "历史作品表、双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "printer-rail",
+      "name": "Voron EP08 直线导轨",
+      "aliases": [
+        "皮带拉着喷头走，谁来管住方向",
+        "滑架与直线导轨"
+      ],
+      "status": "published",
+      "applications": [
+        "数码设备"
+      ],
+      "principles": [
+        "传动",
+        "导向限位"
+      ],
+      "question": "皮带牵引时谁约束运动方向？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "滑架受皮带牵引沿导轨运动",
+      "status_evidence": "历史作品表、双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "printer-extruder",
+      "name": "Voron EP09 挤出机压紧",
+      "aliases": [
+        "一个电机，怎样让两侧轮子一起送料",
+        "挤出机传动与压紧"
+      ],
+      "status": "published",
+      "applications": [
+        "数码设备"
+      ],
+      "principles": [
+        "传动",
+        "摩擦耦合"
+      ],
+      "question": "两侧送料轮怎样同时夹持并送进线材？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "成对送料轮与线材夹紧",
+      "status_evidence": "历史作品表、双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "ratchet",
+      "name": "棘轮扳手",
+      "aliases": [
+        "棘轮",
+        "棘轮扳手怎么做到一程传力、一程空回"
+      ],
+      "status": "published",
+      "applications": [
+        "五金工具"
+      ],
+      "principles": [
+        "传动",
+        "锁止"
+      ],
+      "question": "棘爪怎样实现一程传力、一程空回？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "棘爪跨齿与咬合逐步切换",
+      "status_evidence": "11 月 7 日历史发布、双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "pen",
+      "name": "按动笔",
+      "aliases": [
+        "按压式圆珠笔",
+        "按动圆珠笔",
+        "按一下伸出，再按一下缩回，笔里谁在换位",
+        "圆珠笔按一下，笔尖为什么能锁住",
+        "乔特",
+        "Jotter"
+      ],
+      "status": "published",
+      "applications": [
+        "办公文教"
+      ],
+      "principles": [
+        "锁止",
+        "运动转换"
+      ],
+      "question": "两次相同按压怎样保持和复位？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "两次按压并列展示转位件与槽",
+      "status_evidence": "11 月 8 日原题及 11 月 24 日改版双平台，productions/jotter",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "tape",
+      "name": "卷尺",
+      "aliases": [
+        "收卷式卷尺",
+        "伸缩尺",
+        "卷尺一推就停，里面是谁在刹车"
+      ],
+      "status": "published",
+      "applications": [
+        "五金工具"
+      ],
+      "principles": [
+        "储能释放",
+        "锁止"
+      ],
+      "question": "卷簧一直回拉时怎样把尺带停住？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "压脚锁尺带与卷簧回卷",
+      "status_evidence": "11 月 10 日发布及尺头局部，历史作品表",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "zipper",
+      "name": "拉链",
+      "aliases": [
+        "拉锁",
+        "拉链一拉就合上，里面发生了什么"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "导向限位",
+        "锁止"
+      ],
+      "question": "拉头两道槽怎样让链牙合上和分开？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "拉头剖视，链牙随槽横移咬合",
+      "status_evidence": "11 月 11 日已发，后续重制失败分支保留",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "clipper",
+      "name": "指甲刀",
+      "aliases": [
+        "指甲钳"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "力的转换",
+        "切削"
+      ],
+      "question": "长按压行程怎样换取短刀口行程？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "压柄杠杆与刀口同框",
+      "status_evidence": "11 月 12 日发布，早期失败与后续正式片归同题",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "latch",
+      "name": "门锁斜舌",
+      "aliases": [
+        "门闩斜舌",
+        "门锁一推就缩，关好为什么拉不开"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "锁止",
+        "力的转换"
+      ],
+      "question": "同一斜舌为什么能推进去却拉不开？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "冲向门框的斜面与反向承力面",
+      "status_evidence": "历史作品表含同题诊断片",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "whisk",
+      "name": "手摇打蛋器",
+      "aliases": [
+        "手摇搅拌器",
+        "手柄转一圈，搅拌头怎么转了好几圈"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "传动"
+      ],
+      "question": "手柄慢转怎样得到两个反向快转？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "手柄和双搅拌轴转数对照",
+      "status_evidence": "11 月 13 日双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "stapler",
+      "name": "订书机",
+      "aliases": [
+        "订书器",
+        "订书机一按，钉脚为什么会弯"
+      ],
+      "status": "published",
+      "applications": [
+        "办公文教"
+      ],
+      "principles": [
+        "材料成形",
+        "力的转换"
+      ],
+      "question": "底座怎样折弯穿出纸的钉脚？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "钉脚沿底座沟槽变形",
+      "status_evidence": "11 月 14 日双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "pencil",
+      "name": "自动铅笔",
+      "aliases": [
+        "活动铅笔",
+        "松手都往回走，自动铅笔怎么还会出芯"
+      ],
+      "status": "published",
+      "applications": [
+        "办公文教"
+      ],
+      "principles": [
+        "锁止",
+        "摩擦耦合"
+      ],
+      "question": "回程中怎样保留前进的一小段铅芯？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "夹持和松开交替，笔芯位移对照",
+      "status_evidence": "11 月 14 日双平台导出，合并早期诊断",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "pullback",
+      "name": "回力车",
+      "aliases": [
+        "后拉玩具车",
+        "往后拉，松手却往前跑，回力车里藏着什么"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "储能释放",
+        "传动"
+      ],
+      "question": "为什么往后拉却向前跑？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "上弦和释能两段轮转",
+      "status_evidence": "11 月 15 日双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "mop",
+      "name": "旋转拖把",
+      "aliases": [
+        "手压甩干拖把",
+        "手没拧，拖把怎么转了"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "运动转换",
+        "传动"
+      ],
+      "question": "下压怎么变旋转，上提时怎么空回？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "螺旋转换和单向耦合",
+      "status_evidence": "11 月 16 日双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "sharpener",
+      "name": "手摇卷笔刀",
+      "aliases": [
+        "摇柄削笔机",
+        "铅笔没转，怎么削尖"
+      ],
+      "status": "published",
+      "applications": [
+        "办公文教"
+      ],
+      "principles": [
+        "传动",
+        "切削"
+      ],
+      "question": "铅笔静止时滚刀怎样把它削尖？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "滚刀自转与绕笔公转",
+      "status_evidence": "11 月 17 日双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "can-opener",
+      "name": "手摇开罐器",
+      "aliases": [
+        "滚轮开罐刀",
+        "没有拉环，怎么打开"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "传动",
+        "切削"
+      ],
+      "question": "进给轮与刀轮怎样同时走完罐沿？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "罐沿进给与切盖接触",
+      "status_evidence": "11 月 18 日双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "correction",
+      "name": "修正带",
+      "aliases": [
+        "涂改带",
+        "修正带没有电机，谁在收底膜"
+      ],
+      "status": "published",
+      "applications": [
+        "办公文教"
+      ],
+      "principles": [
+        "传动",
+        "摩擦耦合"
+      ],
+      "question": "卷径变化时如何持续收回底膜？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "放带卷和回收卷的变化与底膜张力",
+      "status_evidence": "11 月 19 日双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "umbrella",
+      "name": "手动直杆雨伞",
+      "aliases": [
+        "手开伞",
+        "伞骨",
+        "手松开了，雨伞怎么还撑着"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "运动转换",
+        "锁止"
+      ],
+      "question": "滑环怎样展开伞骨，卡舌怎样撑住滑环？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "滑环、卡舌与伞骨连续对照",
+      "status_evidence": "11 月 20 日双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "soap",
+      "name": "皂液泵",
+      "aliases": [
+        "洗手液泵头",
+        "手一松，皂液怎么往上走"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "流体机械",
+        "密封"
+      ],
+      "question": "往复活塞和两个单向阀怎样交替输液？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "两颗阀球分相开合，液体箭头沿同一轴",
+      "status_evidence": "11 月 21 日双平台导出，归并泵头变体版本",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "door-handle",
+      "name": "门把手回正",
+      "aliases": [
+        "执手回位",
+        "手一松，把手怎么回正",
+        "手一松，门把手怎么回正"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "储能释放",
+        "运动转换"
+      ],
+      "question": "松手后谁让把手回水平？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "拨片、方轴、弹簧和回程",
+      "status_evidence": "11 月 22 日双平台视频，抖音另有同题图文",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "trash",
+      "name": "脚踩垃圾桶",
+      "aliases": [
+        "脚踏翻盖桶",
+        "脚踩垃圾桶，明明往下踩，盖子怎么往上抬"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "力的转换",
+        "运动转换",
+        "阻尼"
+      ],
+      "question": "踏板怎样拉开桶盖，收尾怎样慢关？",
+      "sources": [
+        "history",
+        "ops"
+      ],
+      "previous_visual": "踏板、竖杆、盖与末端缓降",
+      "status_evidence": "11 月 23 日双平台导出",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "faucet",
+      "name": "四分之一转水龙头",
+      "aliases": [
+        "陶瓷阀芯",
+        "水龙头一拧，水怎么就停了"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "流体机械",
+        "密封"
+      ],
+      "question": "旋转陶瓷片怎样改变通水截面？",
+      "sources": [
+        "history",
+        "ops",
+        "dedup"
+      ],
+      "previous_visual": "阀口逐步错开，水柱停止",
+      "status_evidence": "11 月 25 日双平台导出，productions/quarter-turn-faucet",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ],
+      "local_film": "output/quarter-turn-faucet/水龙头只转一点，水为什么就停了-出水口修正版.mp4",
+      "local_film_on": "2026-11-25"
+    },
+    {
+      "id": "mouse",
+      "name": "鼠标滚轮",
+      "aliases": [
+        "Logitech M185",
+        "鼠标滚轮怎么知道你往哪边滚"
+      ],
+      "status": "published",
+      "applications": [
+        "数码设备"
+      ],
+      "principles": [
+        "机械信号",
+        "精密控制"
+      ],
+      "question": "滚动方向怎样变成不同触发顺序？",
+      "sources": [
+        "history",
+        "ops",
+        "dedup"
+      ],
+      "previous_visual": "轮与 A/B 两路先后亮灭",
+      "status_evidence": "11 月 26 日双平台导出，productions/m185-wheel",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ],
+      "local_film": "output/m185-wheel/鼠标滚轮怎么知道你往哪边滚-观众优化版.mp4",
+      "local_film_on": "2026-11-26"
+    },
+    {
+      "id": "drawer",
+      "name": "抽屉滑轨",
+      "aliases": [
+        "三节滑轨",
+        "抽屉拉到底，三节滑轨怎么托住它"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "导向限位",
+        "力的转换"
+      ],
+      "question": "抽屉伸出边界后怎样传回重量并止挡？",
+      "sources": [
+        "history",
+        "ops",
+        "dedup"
+      ],
+      "previous_visual": "内中外轨搭接、滚珠与柜口对照",
+      "status_evidence": "11 月 27 日双平台导出，productions/drawer-slide",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ],
+      "local_film": "output/drawer-slide/抽屉拉到柜口外，为什么还能托得住.mp4",
+      "local_film_on": "2026-11-25"
+    },
+    {
+      "id": "pepper",
+      "name": "胡椒研磨瓶",
+      "aliases": [
+        "胡椒研磨器",
+        "拧一下瓶底，胡椒为什么就磨粗了",
+        "Peugeot Paris"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "精密控制",
+        "切削"
+      ],
+      "question": "底圈怎样调节磨隙，改变出料粒度？",
+      "sources": [
+        "history",
+        "ops",
+        "pool"
+      ],
+      "previous_visual": "两档粗细和调节位置对照",
+      "status_evidence": "11 月 28 日双平台导出，productions/paris-pepper",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ],
+      "local_film": "output/paris-pepper/paris-pepper.mp4",
+      "local_film_on": "2026-11-27"
+    },
+    {
+      "id": "wrench",
+      "name": "活动扳手",
+      "aliases": [
+        "活口扳手",
+        "一圈螺旋，怎样推动钳口"
+      ],
+      "status": "completed",
+      "applications": [
+        "五金工具"
+      ],
+      "principles": [
+        "运动转换",
+        "力的转换"
+      ],
+      "question": "螺旋运动怎样推开钳口？",
+      "sources": [
+        "history"
+      ],
+      "previous_visual": "螺旋与可调钳口位置对照",
+      "status_evidence": "output/adjustable-wrench 有整片，平台发布 UNKNOWN",
+      "publication": "UNKNOWN",
+      "local_film": "output/adjustable-wrench/活动扳手｜一圈螺旋，怎样推动钳口.mp4",
+      "local_film_on": "2026-11-26"
+    },
+    {
+      "id": "key-switch",
+      "name": "青轴键盘轴",
+      "aliases": [
+        "MX Blue",
+        "青轴的咔哒声从哪里来"
+      ],
+      "status": "completed",
+      "applications": [
+        "数码设备"
+      ],
+      "principles": [
+        "储能释放",
+        "机械信号"
+      ],
+      "question": "按键机构在什么时候分离并发声？",
+      "sources": [
+        "history"
+      ],
+      "previous_visual": "键帽下轴体偏移与声音触发",
+      "status_evidence": "output/mx-blue-switch 有整片，平台发布 UNKNOWN",
+      "publication": "UNKNOWN",
+      "local_film": "output/mx-blue-switch/青轴的咔哒声从哪里来.mp4",
+      "local_film_on": "2026-11-29"
+    },
+    {
+      "id": "toaster",
+      "name": "弹跳烤面包机",
+      "aliases": [
+        "面包烤好以后，是谁把它弹上来的"
+      ],
+      "status": "completed",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "锁止",
+        "储能释放"
+      ],
+      "question": "托架怎样压住，怎样在结束时释放？",
+      "sources": [
+        "history"
+      ],
+      "previous_visual": "两片吐司与托架一起弹起",
+      "status_evidence": "output/pop-up-toaster 有优化版整片，平台发布 UNKNOWN",
+      "publication": "UNKNOWN",
+      "local_film": "output/pop-up-toaster/弹跳烤面包机｜两片吐司是谁抬起来的-优化版.mp4",
+      "local_film_on": "2026-11-26"
+    },
+    {
+      "id": "peeler",
+      "name": "摆头削皮器",
+      "aliases": [
+        "削皮刀",
+        "OXO Good Grips Swivel Peeler"
+      ],
+      "status": "completed",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "导向限位",
+        "切削"
+      ],
+      "question": "刀片怎样顺着苹果弧面摆动？",
+      "sources": [
+        "history",
+        "pool"
+      ],
+      "previous_visual": "切削中的刀向、转轴和限位",
+      "status_evidence": "output/oxo-swivel-peeler 有苹果与刀向修订版，备片，平台发布 UNKNOWN",
+      "publication": "UNKNOWN",
+      "local_film": "output/oxo-swivel-peeler/削皮刀一碰到苹果，为什么会自己摆过去？-苹果与刀向修订.mp4",
+      "local_film_on": "2026-11-25"
+    },
+    {
+      "id": "bell",
+      "name": "旋转自行车铃",
+      "aliases": [
+        "Crane Riten",
+        "自行车铃",
+        "拨一下自行车铃，为什么会连响好几声"
+      ],
+      "status": "completed",
+      "applications": [
+        "骑行户外"
+      ],
+      "principles": [
+        "传动",
+        "储能释放"
+      ],
+      "question": "一次拨动怎样产生多次敲击？",
+      "sources": [
+        "history",
+        "pool"
+      ],
+      "previous_visual": "铃罩与敲击件同框",
+      "status_evidence": "已确认批次，output/crane-riten/crane-riten.mp4，平台发布 UNKNOWN",
+      "publication": "UNKNOWN",
+      "local_film": "output/crane-riten/crane-riten.mp4",
+      "local_film_on": "2026-11-27"
+    },
+    {
+      "id": "container",
+      "name": "四边扣保鲜盒",
+      "aliases": [
+        "LocknLock Classic HPL816",
+        "保鲜盒的扣子怎么把密封圈压紧"
+      ],
+      "status": "completed",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "锁止",
+        "密封",
+        "力的转换"
+      ],
+      "question": "外扣怎样在内侧压实密封圈？",
+      "sources": [
+        "history",
+        "pool"
+      ],
+      "previous_visual": "扣钩、盒沿、密封圈的同一截面",
+      "status_evidence": "已确认批次，output/locknlock-hpl816 有整片，平台发布 UNKNOWN",
+      "publication": "UNKNOWN",
+      "local_film": "output/locknlock-hpl816/保鲜盒的扣子怎么把密封圈压紧.mp4",
+      "local_film_on": "2026-11-29"
+    },
+    {
+      "id": "rice",
+      "name": "电饭煲弹盖",
+      "aliases": [
+        "电饭锅弹盖"
+      ],
+      "status": "in_production",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "锁止",
+        "储能释放"
+      ],
+      "question": "按键怎样让盖子脱扣弹开？",
+      "sources": [
+        "history"
+      ],
+      "previous_visual": "v1–v6 动稿，后铰链与释放待核",
+      "status_evidence": "output/tasks/rice-cooker-lid-20261123"
+    },
+    {
+      "id": "closer",
+      "name": "液压闭门器",
+      "aliases": [],
+      "status": "deferred",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "储能释放",
+        "阻尼",
+        "流体机械"
+      ],
+      "question": "开门储能后怎样控制闭门速度？",
+      "sources": [
+        "history"
+      ],
+      "previous_visual": "历史动稿的门体末段缓降",
+      "status_evidence": "output/tasks/creative-blind-closer，诊断归档"
+    },
+    {
+      "id": "key-lock",
+      "name": "弹子门锁",
+      "aliases": [
+        "锁芯剪切线",
+        "钥匙与锁芯"
+      ],
+      "status": "deferred",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "锁止",
+        "精密控制"
+      ],
+      "question": "钥匙怎样让多组弹子对齐剪切线？",
+      "sources": [
+        "history"
+      ],
+      "previous_visual": "已有钥匙与弹子位置对照动态预演",
+      "status_evidence": "output/story-development-door-lock/v3，诊断要求修订"
+    },
+    {
+      "id": "marine-clock",
+      "name": "航海钟",
+      "aliases": [
+        "海上经度"
+      ],
+      "status": "deferred",
+      "applications": [
+        "精密仪器"
+      ],
+      "principles": [
+        "精密控制"
+      ],
+      "question": "怎样用稳定的时间参照推算经度？",
+      "sources": [
+        "history"
+      ],
+      "previous_visual": "地球与时差示意，机械内部具体覆盖 UNKNOWN",
+      "status_evidence": "output/science-creation-20261120/longitude-v2 含完整工作稿，正式成片与平台发布 UNKNOWN",
+      "publication": "UNKNOWN"
+    },
+    {
+      "id": "kettle",
+      "name": "电热水壶断电",
+      "aliases": [
+        "蒸汽开关"
+      ],
+      "status": "researching",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "热交换",
+        "运动转换"
+      ],
+      "question": "蒸汽怎样触发开关切断加热？",
+      "sources": [
+        "history"
+      ],
+      "previous_visual": "UNKNOWN",
+      "status_evidence": "output/tasks/kettle-editorial-research 与 kettle-steam-switch，归并研究任务",
+      "portfolio_role": "已有任务的研究储备"
+    },
+    {
+      "id": "cart",
+      "name": "超市手推车",
+      "aliases": [],
+      "status": "researching",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "导向限位",
+        "运动转换"
+      ],
+      "question": "推车怎样嵌套？",
+      "sources": [
+        "history"
+      ],
+      "previous_visual": "UNKNOWN",
+      "status_evidence": "output/tasks/shopping-cart-editorial-research",
+      "portfolio_role": "已有任务的研究储备"
+    },
+    {
+      "id": "clamp",
+      "name": "大力钳",
+      "aliases": [
+        "锁紧钳"
+      ],
+      "status": "deferred",
+      "applications": [
+        "五金工具"
+      ],
+      "principles": [
+        "锁止",
+        "力的转换"
+      ],
+      "question": "越过死点后钳口怎样保持夹紧？",
+      "sources": [
+        "history",
+        "dedup"
+      ],
+      "previous_visual": "UNKNOWN",
+      "status_evidence": "docs/plans/mechanical-topic-selection-20261124.md，后轮撤出首选"
+    },
+    {
+      "id": "torque",
+      "name": "咔嗒式扭矩扳手",
+      "aliases": [
+        "响声式扭力扳手",
+        "可调式力矩扳手",
+        "Park Tool TW-5.2"
+      ],
+      "status": "researching",
+      "applications": [
+        "五金工具"
+      ],
+      "principles": [
+        "精密控制",
+        "力的转换",
+        "储能释放"
+      ],
+      "question": "拧到设定扭矩，为什么扳手会跳一下，继续拧又会怎样？",
+      "sources": [
+        "yt_torque",
+        "bili_torque",
+        "xhs_torque",
+        "park",
+        "ops"
+      ],
+      "audience": "骑行装配、家庭维修与想看明白扳手动作的普通观众",
+      "audience_evidence": "YouTube 同问题原页约 385 万观看，B 站同类维修实际播放 2310。自家棘轮工具反馈见本地账号证据。小红书搜到同问，详情 UNKNOWN。",
+      "first_discovery": "同一装配、同一机位，扳手第一次偏转后继续加力，读数还能往上走。静音也能看懂。",
+      "depth": [
+        "弹簧预载怎样改变触发值",
+        "不同设定下偏转与回位",
+        "手握位置与力臂",
+        "咔嗒提示与滑脱限扭两种设计的使用差异"
+      ],
+      "technical_evidence": "Park Tool TW-5.2 原厂指南确认偏转、预载及低档可能不响。触发面、止挡、支点和回位需同件证据。",
+      "production_risk": "可沿用原有工具剖视和接触动画。小位移容易被忽略，开场须先做有外形参照的同件实验，再用特写复核。",
+      "portfolio_role": "工具核心延伸",
+      "similar": [
+        {
+          "topic": "ratchet",
+          "overlap": "工具外形和扳手棘轮头接近，历史画面强调棘爪越齿",
+          "new_value": "跟踪手柄预载、脱扣偏转及继续加力"
+        },
+        {
+          "topic": "key-switch",
+          "overlap": "都有咔嗒触发反馈",
+          "new_value": "比较可调扭矩阈值和静音也可见的偏转"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "synchronizer",
+      "name": "手动变速箱同步器",
+      "aliases": [
+        "同步环",
+        "挂挡同步器",
+        "手排变速箱"
+      ],
+      "status": "researching",
+      "applications": [
+        "汽车交通"
+      ],
+      "principles": [
+        "传动",
+        "摩擦耦合",
+        "锁止",
+        "精密控制"
+      ],
+      "question": "两边齿转速不同，为什么挂挡前可以先让它们同速？",
+      "sources": [
+        "dy_sync",
+        "dy_sync_small",
+        "peer",
+        "tremec"
+      ],
+      "audience": "开过手动挡、有机械传动兴趣的观众",
+      "audience_evidence": "抖音同题 4.4 万赞、1 万藏，历史真评论问齿轮位置不一致如何换挡。415 粉同对象工业展示只见 24 赞，播放均 UNKNOWN。",
+      "first_discovery": "同轴摆出可数的两个转速，相同拨套动作下先停在阻挡位置，再接上。",
+      "depth": [
+        "常啮合齿轮在哪空转",
+        "摩擦锥面同步",
+        "阻挡环与接合套次序",
+        "回空挡和无同步接合的区别"
+      ],
+      "technical_evidence": "TREMEC T-5 原厂维修手册已核 WC 版三四挡环、毂、滑套及其装配。具体版本铭牌、速度差下的接触顺序和连续动作待核。",
+      "production_risk": "需要关键的速度相位与轴向次序。可用现有齿轮剖视，但锁环约束、同步后接齿需要实测或维修级资料。",
+      "portfolio_role": "汽车传动探索",
+      "similar": [
+        {
+          "topic": "sharpener",
+          "overlap": "已有齿轮相对旋转特写",
+          "new_value": "解释摩擦先同步、接合后传力及空挡，没有把齿轮缩成单一增速展示"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "lockstitch",
+      "name": "缝纫机锁式线迹",
+      "aliases": [
+        "旋梭勾线",
+        "梭芯底线",
+        "老式缝纫机勾线"
+      ],
+      "status": "researching",
+      "applications": [
+        "家居生活",
+        "工业制造"
+      ],
+      "principles": [
+        "运动转换",
+        "精密控制",
+        "锁止"
+      ],
+      "question": "机针只往复，为什么上线会绕底线一整圈？",
+      "sources": [
+        "dy_sewing",
+        "dy_hook_recent",
+        "peer",
+        "month",
+        "brother"
+      ],
+      "audience": "缝补、手工、对两根线如何互锁好奇的观众",
+      "audience_evidence": "抖音旧详情 5467 赞、1576 藏、114 评。11 月 29 日搜索命中同一问法，新增条目详情指标 UNKNOWN。",
+      "first_discovery": "布两边同时可见，机针刚离开下止点，旋梭尖抓起一只线环。",
+      "depth": [
+        "针眼与针槽如何造环",
+        "旋梭把上线路径绕过梭芯",
+        "挑线收紧",
+        "送布与针距何时发生"
+      ],
+      "technical_evidence": "Brother 工业机手册是来源候选。应先锁定能拍到旋梭、上线、挑线和送料的同台可拆机。",
+      "production_risk": "已有硬构件联动，与线圈连续几何不同。要验证线环在每个角度避让、收紧和相邻针脚。",
+      "portfolio_role": "家用与工业交叉",
+      "similar": [
+        {
+          "topic": "stapler",
+          "overlap": "都涉及穿过材料和背面的闭合动作",
+          "new_value": "讲柔性两线成环、穿绕和收紧，没有底座折弯"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "open-differential",
+      "name": "开放式差速器",
+      "aliases": [
+        "汽车差速器",
+        "锥齿轮差速器"
+      ],
+      "status": "candidate",
+      "applications": [
+        "汽车交通"
+      ],
+      "principles": [
+        "传动",
+        "运动转换"
+      ],
+      "question": "一个输入为什么能让两个轮子各自转得不一样快？",
+      "sources": [
+        "eaton_diff",
+        "dy_sync"
+      ],
+      "audience": "开车、骑车和对传动好奇的观众",
+      "audience_evidence": "同平台汽车传动个别评论有兴趣。差速器单题在本账号需求 UNKNOWN。",
+      "first_discovery": "原位标记两个轮胎，弯道内外轮同步走过但转数不同，再切虚拟桥壳。",
+      "depth": [
+        "转弯路径不同",
+        "行星锥齿轮自转",
+        "双轮速度关系",
+        "低附着时轮端扭矩受限"
+      ],
+      "technical_evidence": "Eaton 原厂明确转弯差速和失去附着的外部表现，真实样件几何与可复用授权待查。",
+      "production_risk": "需要两侧轮速严格一致于传动关系。表述要区分速度、扭矩和附着，避免把低附着说成全部扭矩给空转侧。",
+      "portfolio_role": "汽车传动探索",
+      "similar": [
+        {
+          "topic": "corexy",
+          "overlap": "都呈现多条运动路径及合成关系，历史是平面皮带图",
+          "new_value": "一个桥壳输入容许左右差速"
+        },
+        {
+          "topic": "sharpener",
+          "overlap": "都有自转伴随公转画面",
+          "new_value": "夹持条件和两个输出端速度关系"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "cv-joint",
+      "name": "外球笼等速万向节",
+      "aliases": [
+        "CV joint",
+        "Rzeppa 接头",
+        "半轴球笼"
+      ],
+      "status": "candidate",
+      "applications": [
+        "汽车交通"
+      ],
+      "principles": [
+        "传动",
+        "导向限位",
+        "精密控制"
+      ],
+      "question": "车轮已经转向，半轴为什么还能匀速传力？",
+      "sources": [
+        "gkn",
+        "dy_sync"
+      ],
+      "audience": "关注汽车底盘、发现防尘套里面有钢球的观众",
+      "audience_evidence": "半轴机构直接观众需求 UNKNOWN。汽车传动旧样本仅作邻域参照。",
+      "first_discovery": "折弯半轴同时保留标记，剖开露出钢球在斜角轨道内滚动。",
+      "depth": [
+        "内外节功能差异",
+        "球沟与保持架",
+        "角度变化时同步转速",
+        "与单十字轴的等条件对照"
+      ],
+      "technical_evidence": "GKN 原页区分固定端与伸缩端及车型工况，需确认实际 AC 固定球笼剖视件。",
+      "production_risk": "等速与折半平面等关系必须用几何或实拍验证，多球轨迹和遮挡复杂。",
+      "portfolio_role": "汽车传动探索",
+      "similar": [
+        {
+          "topic": "sharpener",
+          "overlap": "都要辨认同时发生的相对旋转",
+          "new_value": "说明转向角变化下持续等速传力"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "rear-derailleur",
+      "name": "自行车后拨链长补偿",
+      "aliases": [
+        "自行车后变速器",
+        "后拨导轮",
+        "张链器"
+      ],
+      "status": "candidate",
+      "applications": [
+        "骑行户外"
+      ],
+      "principles": [
+        "传动",
+        "储能释放",
+        "导向限位"
+      ],
+      "question": "换大飞轮时，多出来的链长从哪里来？",
+      "sources": [
+        "xhs_mech",
+        "month",
+        "shimano_rd"
+      ],
+      "audience": "常骑变速自行车、会遇到跳链和链垂的观众",
+      "audience_evidence": "小红书历史机构混剪有自行车侧动作追问。后拨长度补偿问题的直接反馈 UNKNOWN。",
+      "first_discovery": "固定脚踏和后轮的位置，切两个飞轮片，导轮臂明显转动并给出链段长短差。",
+      "depth": [
+        "后拨横移与导轮架转动",
+        "不同齿数组合",
+        "弹簧储链",
+        "带离合器型号如何抑制链摆"
+      ],
+      "technical_evidence": "已有月度候选和 Shimano 维修手册入口，先核同一车传动容量和极端齿比组合。",
+      "production_risk": "链节与多个齿轮持续啮合成本高。优先真实换挡和固定侧拍测量。",
+      "portfolio_role": "从骑行设备探索传动",
+      "similar": [
+        {
+          "topic": "ratchet",
+          "overlap": "旧题和历史飞轮计划都涉及单向爪",
+          "new_value": "本题讲链路长度，飞轮只作为齿数变化参照"
+        },
+        {
+          "topic": "correction",
+          "overlap": "历史底膜卷径变化带来张力变化",
+          "new_value": "弹簧导轮架按选用齿比补偿链长"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "spiral-escalator",
+      "name": "螺旋扶梯",
+      "aliases": [
+        "弧形自动扶梯",
+        "曲线扶梯"
+      ],
+      "status": "researching",
+      "applications": [
+        "工程建筑"
+      ],
+      "principles": [
+        "传动",
+        "导向限位",
+        "精密控制"
+      ],
+      "question": "转弯又爬升，宽台阶内外两侧怎样走不同路程？",
+      "sources": [
+        "xhs_lift",
+        "peer",
+        "mitsubishi"
+      ],
+      "audience": "逛商场见过扶梯、对大尺度机械有兴趣的观众",
+      "audience_evidence": "小红书同题旧页 767 赞、916 藏、6 评。相对同期同行高互动样本较低，播放与需求强度 UNKNOWN。",
+      "first_discovery": "俯视两边描不同曲线，同时看正面踏板保持所需姿态。",
+      "depth": [
+        "弧线内外路程",
+        "梯级与导轨的相对姿态",
+        "过渡段所需约束",
+        "厂家如何限制布局"
+      ],
+      "technical_evidence": "找到三菱原厂目录入口和外部实拍抽样，内外路径、牵引和回程需同型号图。",
+      "production_risk": "需整机尺度参照和细部一致。轨迹与踏板不碰撞是难点，不能用平面均匀弧线替代实际运行。",
+      "portfolio_role": "大型工程机构探索",
+      "similar": [
+        {
+          "topic": "drawer",
+          "overlap": "都观察运动件相对导轨的位置",
+          "new_value": "曲线与高度同步变化，需要给出梯级姿态约束"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "scroll-compressor",
+      "name": "涡旋压缩机",
+      "aliases": [
+        "空调涡旋压缩机",
+        "双涡旋盘"
+      ],
+      "status": "candidate",
+      "applications": [
+        "工业制造",
+        "家居生活"
+      ],
+      "principles": [
+        "流体机械",
+        "运动转换",
+        "密封"
+      ],
+      "question": "两条涡旋怎样把一团气困住并一路挤小？",
+      "sources": [
+        "ops",
+        "copeland"
+      ],
+      "audience": "空调使用者与想看到看不见的气体体积变化的观众",
+      "audience_evidence": "同账号皂液泵显示部分观众会关注流体机构，但空调压缩单题需求 UNKNOWN。",
+      "first_discovery": "同一剖面把一袋气室染色，转一周时可见封闭气室朝中央变小。",
+      "depth": [
+        "公转盘与固定盘",
+        "防自转",
+        "多气室并行",
+        "吸气、压缩和排气",
+        "与往复泵差别"
+      ],
+      "technical_evidence": "定位 Copeland 原厂产品页线索，需落实一台压缩机的双盘、防转件和排气口。",
+      "production_risk": "需连续无穿插的涡旋接触。压力与气室体积可用图示，计算量和实际泄漏另查。",
+      "portfolio_role": "流体机械延伸至热管理",
+      "similar": [
+        {
+          "topic": "soap",
+          "overlap": "已发活塞泵也讲流体腔与开闭时序",
+          "new_value": "改用移动密封气室，解释气体连贯体积变化"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "swashplate",
+      "name": "挖掘机轴向柱塞泵",
+      "aliases": [
+        "斜盘泵",
+        "变量柱塞泵"
+      ],
+      "status": "candidate",
+      "applications": [
+        "工程建筑",
+        "工业制造"
+      ],
+      "principles": [
+        "流体机械",
+        "运动转换",
+        "精密控制"
+      ],
+      "question": "轴转速不变，为什么动一动斜盘就能改变油量？",
+      "sources": [
+        "rexroth",
+        "peer",
+        "ops"
+      ],
+      "audience": "见过挖掘机动作、想理解液压速度从哪调的人",
+      "audience_evidence": "小红书历史加油站评论出现管路疑问，仅邻域信号。机械泵单题需求 UNKNOWN。",
+      "first_discovery": "保持转速，切换两个斜盘角，并排看到柱塞行程和示意流量变化。",
+      "depth": [
+        "滑靴怎样把旋转变往复",
+        "配流盘如何分开进出",
+        "斜盘改行程",
+        "对执行机构速度的影响"
+      ],
+      "technical_evidence": "Bosch Rexroth A4CSG 等文档有候选线索，液压回路和挖掘机适配需按实际型号重选。",
+      "production_risk": "泵内部接触和外部液压回路都要成立。先用单机和去标签观察验证排量变化，再进入系统场景。",
+      "portfolio_role": "工业与工程液压探索",
+      "similar": [
+        {
+          "topic": "soap",
+          "overlap": "旧题演示一只活塞和阀球交替",
+          "new_value": "解释多柱塞相位及可变行程"
+        },
+        {
+          "topic": "faucet",
+          "overlap": "都能改变流量",
+          "new_value": "区分节流面积与每转输出排量"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "fill-valve",
+      "name": "马桶进水阀",
+      "aliases": [
+        "马桶水箱浮阀",
+        "Fluidmaster 400A 浮杯阀"
+      ],
+      "status": "researching",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "流体机械",
+        "力的转换",
+        "密封"
+      ],
+      "question": "小浮杯为什么能关掉有水压的进水阀？",
+      "sources": [
+        "ops",
+        "month",
+        "dedup",
+        "fluidmaster"
+      ],
+      "audience": "遇过水箱持续上水、好奇水阀自停的观众",
+      "audience_evidence": "皂液泵和水龙头有本账号流体兴趣旁证。进水阀直接需求 UNKNOWN。",
+      "first_discovery": "水面抬起浮杯，出水停止。同一剖面看到控制水路与主阀相继变化。",
+      "depth": [
+        "浮杯感知水位",
+        "先导流道怎样放大动作",
+        "膜片两侧压力",
+        "不同型号检修边界"
+      ],
+      "technical_evidence": "历史研究已见安装与清洗说明，控制孔、主膜片与密封接触待同件拆检。",
+      "production_risk": "膜片变形和压力方向可能画反。先做原位填水双状态，画面中显式区别真实路径和示意水流。",
+      "portfolio_role": "家居流体延伸",
+      "similar": [
+        {
+          "topic": "faucet",
+          "overlap": "都有肉眼可见的关水结果",
+          "new_value": "解释水位反馈、先导与主阀压力"
+        },
+        {
+          "topic": "soap",
+          "overlap": "都用压力改变流向",
+          "new_value": "水位反馈和压差闭阀"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "paper-feed",
+      "name": "打印机单张分纸",
+      "aliases": [
+        "搓纸轮",
+        "分离垫",
+        "单页送纸"
+      ],
+      "status": "candidate",
+      "applications": [
+        "数码设备",
+        "办公文教"
+      ],
+      "principles": [
+        "摩擦耦合",
+        "导向限位",
+        "精密控制"
+      ],
+      "question": "一摞纸一起受压，为什么每次只被带走一张？",
+      "sources": [
+        "ifixit_paper",
+        "month",
+        "ops"
+      ],
+      "audience": "用过打印机、发生过多页进纸的观众",
+      "audience_evidence": "iFixit 搜索命中取纸故障问答。用户正文、规模和同型号原因 UNKNOWN。",
+      "first_discovery": "给靠上的三张印不同颜色，剖视观察只有第一张穿过分离口。",
+      "depth": [
+        "取纸摩擦",
+        "分离垫或反转分离轮的不同设计",
+        "纸堆压力",
+        "多张进纸的适用条件"
+      ],
+      "technical_evidence": "已有运营候选与维修线索。锁定同一型号，查服务手册、拆下的分离件和完整送纸动作。",
+      "production_risk": "摩擦关系要拍到，有纸片柔性和遮挡。先实物定机位再考虑动画中的材料表现。",
+      "portfolio_role": "数码设备核心延伸",
+      "similar": [
+        {
+          "topic": "printer-extruder",
+          "overlap": "都用轮和摩擦送料，旧片看的是一根线材",
+          "new_value": "区分接触层并分离多张薄纸"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "hard-drive",
+      "name": "机械硬盘磁头执行器",
+      "aliases": [
+        "HDD 摇臂",
+        "硬盘磁头寻道"
+      ],
+      "status": "candidate",
+      "applications": [
+        "数码设备"
+      ],
+      "principles": [
+        "精密控制",
+        "机械信号",
+        "导向限位"
+      ],
+      "question": "盘片高速旋转，磁头如何只去指定的一圈？",
+      "sources": [
+        "yt_hdd",
+        "ops"
+      ],
+      "audience": "用过硬盘、看过硬盘拆机却想理解读写动作的观众",
+      "audience_evidence": "定位 YouTube 同题原作，原页指标、评论和本账号需求 UNKNOWN。",
+      "first_discovery": "保留盘片高速标记，摇臂横过多个同心圈后稳定停在目标圈。",
+      "depth": [
+        "音圈执行器",
+        "盘面伺服反馈",
+        "工作时飞行间隙",
+        "停机停泊与工作位置"
+      ],
+      "technical_evidence": "需要同一代硬盘的拆解和执行器/伺服资料，精确间隙和速度待型号证据。",
+      "production_risk": "微距读写尺度和整机尺度跨度大。要避免用夸张距离当真实比例，或将定位依赖解释为机械齿槽。",
+      "portfolio_role": "数码精密控制探索",
+      "similar": [
+        {
+          "topic": "mouse",
+          "overlap": "都讲机械运动与可读信号",
+          "new_value": "信号用于闭环定位，非滚动方向识别"
+        },
+        {
+          "topic": "printer-fast",
+          "overlap": "都有高速定位",
+          "new_value": "改用旋转记录面和音圈伺服"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "blum-hinge",
+      "name": "柜门多连杆铰链",
+      "aliases": [
+        "杯式铰链",
+        "CLIP top BLUMOTION",
+        "隐藏铰链"
+      ],
+      "status": "researching",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "运动转换",
+        "导向限位",
+        "阻尼"
+      ],
+      "question": "厚柜门边缘为什么能先让开柜体再转出去？",
+      "sources": [
+        "blum",
+        "ops"
+      ],
+      "audience": "换过橱柜门、遇到柜门擦边的人",
+      "audience_evidence": "本账号抽屉和门把手有应用相关信号。柜门避让问题直接需求 UNKNOWN。",
+      "first_discovery": "画出柜门边缘扫过的路径，和单轴铰链的实际干涉位置并排。",
+      "depth": [
+        "移动的瞬时转动中心",
+        "门厚和安装位置",
+        "可停用软关的作用区间",
+        "不同开角和净空"
+      ],
+      "technical_evidence": "Blum 已核厂商型号页，110° 铰链支点与前缘避让、软关闭可停用。需实际四杆节点测绘。",
+      "production_risk": "关门末段可能遮住铰杯，必须保持同一柜口参照。避让表现要先核 110° 具体 SKU。",
+      "portfolio_role": "家具五金连续内容",
+      "similar": [
+        {
+          "topic": "trash",
+          "overlap": "已有缓关画面",
+          "new_value": "本题主问题是多连杆避让轨迹"
+        },
+        {
+          "topic": "closer",
+          "overlap": "末段阻尼已有诊断",
+          "new_value": "阻尼仅辅助比较，替换为厚门净空"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "spinning-reel",
+      "name": "纺车轮交叉排线",
+      "aliases": [
+        "纺车式渔轮",
+        "往复丝杆",
+        "排线机构"
+      ],
+      "status": "candidate",
+      "applications": [
+        "骑行户外"
+      ],
+      "principles": [
+        "传动",
+        "运动转换",
+        "导向限位"
+      ],
+      "question": "线杯来回动，为什么钓线能一层层交叉铺开？",
+      "sources": [
+        "shimano_reel",
+        "ops"
+      ],
+      "audience": "使用纺车轮、想弄明白搭线和放线的钓鱼人",
+      "audience_evidence": "平台直接需求 UNKNOWN。依据真实可拍的交叉排线及户外知识做探索。",
+      "first_discovery": "固定摄影拍回收，彩色线依次斜跨上一圈，保护线杯两端都在画面里。",
+      "depth": [
+        "绕线架旋转与线杯往复",
+        "慢速排线",
+        "排线曲线与两端补偿",
+        "放线的实际条件"
+      ],
+      "technical_evidence": "原厂系列线索需查钓轮具体型号的部件图，确认丝杆式或滑块式。",
+      "production_risk": "线的一维路径和层叠要可见。轮转速与线杯行程不同步会让交叉角失真。",
+      "portfolio_role": "户外机械探索",
+      "similar": [
+        {
+          "topic": "correction",
+          "overlap": "历史画面已有卷绕和卷径变化",
+          "new_value": "用轴向往复解释横向铺线"
+        },
+        {
+          "topic": "printer-z",
+          "overlap": "有旋转变直线",
+          "new_value": "用往复轨迹与叠层约束联系起来"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "watch-escapement",
+      "name": "机械表擒纵与摆轮",
+      "aliases": [
+        "机械表擒纵叉",
+        "瑞士杠杆擒纵"
+      ],
+      "status": "candidate",
+      "applications": [
+        "精密仪器"
+      ],
+      "principles": [
+        "精密控制",
+        "锁止",
+        "储能释放"
+      ],
+      "question": "发条一直想放松，为什么齿轮只能一齿一齿走？",
+      "sources": [
+        "seiko",
+        "peer"
+      ],
+      "audience": "见过机械表扫秒、好奇滴答声和精度的人",
+      "audience_evidence": "同行机构混剪出现对时和机构问题。机械表单题实际需求 UNKNOWN。",
+      "first_discovery": "摆轮左右摇，擒纵轮每次只前进一步，停住的时间看得见。",
+      "depth": [
+        "储能到轮系",
+        "锁止、解锁与冲量",
+        "摆轮游丝如何维持节拍",
+        "走时与动力传递"
+      ],
+      "technical_evidence": "Seiko 原厂机芯线索。需核同一机芯的擒纵叉、锁面和擒纵关系，复看历史航海钟镜头。",
+      "production_risk": "表现微小角差与快节奏，需真实机芯宏拍和几何复核。",
+      "portfolio_role": "精密机构探索",
+      "similar": [
+        {
+          "topic": "marine-clock",
+          "overlap": "都关联计时和稳定时间，旧工作片内部覆盖 UNKNOWN",
+          "new_value": "以该机芯完整锁止与冲量作新增知识"
+        },
+        {
+          "topic": "ratchet",
+          "overlap": "都有齿间停顿",
+          "new_value": "解锁和冲量由摆轮节拍触发"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "geneva",
+      "name": "槽轮分度机构",
+      "aliases": [
+        "日内瓦机构",
+        "马耳他十字槽轮"
+      ],
+      "status": "candidate",
+      "applications": [
+        "工业制造"
+      ],
+      "principles": [
+        "传动",
+        "运动转换",
+        "锁止"
+      ],
+      "question": "输入轴一直转，输出为什么走一步就稳稳停住？",
+      "sources": [
+        "yt_geneva",
+        "peer"
+      ],
+      "audience": "看过流水线逐工位停顿、想理解连续到间歇运动的人",
+      "audience_evidence": "搜索定位一条演示，历史机构问答只有邻域线索。原片画面、直接需求与播放 UNKNOWN。",
+      "first_discovery": "连续转动的驱动盘与停走输出同框，标记停歇时拨销和锁止圆弧。",
+      "depth": [
+        "拨销入槽与出槽",
+        "锁止弧保持工位",
+        "速度变化",
+        "和棘轮分度的差异"
+      ],
+      "technical_evidence": "有实物演示线索，选带明确锁止圆弧的工业工位或可拍教学机构。",
+      "production_risk": "单机构动画已可表达，仍须核进出槽速度连续性和真正的工业用途。",
+      "portfolio_role": "工业分度探索",
+      "similar": [
+        {
+          "topic": "pen",
+          "overlap": "圆珠笔同样做间歇转位，历史是按压方向和保持槽",
+          "new_value": "连续输入、输出固定角度、能承受工位停歇"
+        },
+        {
+          "topic": "ratchet",
+          "overlap": "都涉及分步动作",
+          "new_value": "用槽数和连续回转定工位"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "dual-pinion-eps",
+      "name": "双小齿轮电动助力转向",
+      "aliases": [
+        "双小齿轮 EPS",
+        "第二小齿轮助力"
+      ],
+      "status": "candidate",
+      "applications": [
+        "汽车交通"
+      ],
+      "principles": [
+        "传动",
+        "力的转换",
+        "精密控制"
+      ],
+      "question": "司机转方向盘时，另一套齿轮怎样同向帮忙推齿条？",
+      "sources": [
+        "bosch_eps",
+        "dy_sync"
+      ],
+      "audience": "驾驶者及对方向盘手感好奇的人",
+      "audience_evidence": "汽车传动已有抖音直接兴趣，仅跨子题旁证。转向助力需求 UNKNOWN。",
+      "first_discovery": "同一段齿条分别标司机小齿轮和助力小齿轮，两处力沿同一方向汇合。",
+      "depth": [
+        "转向轴力矩输入",
+        "传感器与 ECU 何时介入",
+        "第二小齿轮助力路径",
+        "不同 EPS 布局比较"
+      ],
+      "technical_evidence": "Bosch 原厂方案线索可核型号，仍须同一代装配图、传感器和输出动作。",
+      "production_risk": "机械受力与控制关系都需来源，不能把二者简化为两齿轮随意叠力。",
+      "portfolio_role": "汽车力学探索",
+      "similar": [
+        {
+          "topic": "wrench",
+          "overlap": "历史是螺旋移动钳口，都是可见转动推动平移",
+          "new_value": "双输入汇合并引入闭环助力"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "belt-tensioner",
+      "name": "汽车附件皮带自动张紧器",
+      "aliases": [
+        "多楔带张紧器",
+        "DriveAlign"
+      ],
+      "status": "candidate",
+      "applications": [
+        "汽车交通"
+      ],
+      "principles": [
+        "储能释放",
+        "阻尼",
+        "传动"
+      ],
+      "question": "车速忽快忽慢的时候，皮带为什么没有一直打拍？",
+      "sources": [
+        "gates",
+        "ops"
+      ],
+      "audience": "关注机舱异响和附件传动的用户",
+      "audience_evidence": "自家 EP07 有一定观看，但属于打印机，汽车张紧器单题需求 UNKNOWN。",
+      "first_discovery": "实物比较固定轮与会偏摆的张紧臂，皮带受扰后回稳。",
+      "depth": [
+        "预载弥补使用条件变化",
+        "张紧臂吸收波动",
+        "阻尼怎样区别于弹簧",
+        "维修观察按厂家适用条件"
+      ],
+      "technical_evidence": "Gates 产品和诊断通报线索。核原厂系统、张紧臂阻尼和稳定的实拍样本。",
+      "production_risk": "需证明同车型路径和张紧臂反应，动作速度来自拍摄。动画不仿真无依据的波动。",
+      "portfolio_role": "传动系列延伸至汽车",
+      "similar": [
+        {
+          "topic": "printer-belt",
+          "overlap": "旧片讲打印机手调张力，画面也是皮带轮",
+          "new_value": "发动机动态张紧、弹簧预载和回摆阻尼"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "breaker",
+      "name": "热磁断路器机械脱扣",
+      "aliases": [
+        "微型断路器",
+        "空气开关脱扣"
+      ],
+      "status": "candidate",
+      "applications": [
+        "工程建筑",
+        "工业制造"
+      ],
+      "principles": [
+        "锁止",
+        "储能释放",
+        "热交换"
+      ],
+      "question": "为什么慢慢过载和瞬间大电流都能拉下同一个脱扣点？",
+      "sources": [
+        "eaton_breaker",
+        "ops"
+      ],
+      "audience": "日常见过配电箱、想看懂跳闸机械过程的观众",
+      "audience_evidence": "直接需求 UNKNOWN。历史流体和锁止有不同场景的频道反馈。",
+      "first_discovery": "明确区分两个输入示意，两个执行件都触发同一脱扣杆，触点快速打开。",
+      "depth": [
+        "双金属片延时",
+        "电磁快速脱扣",
+        "同一锁扣与弹簧",
+        "额定值、保护条件和局部动作范围"
+      ],
+      "technical_evidence": "Eaton 热磁脱扣资料入口，需对应实际断路器版本、机械触点动作与厂商参数。",
+      "production_risk": "只用断电样品、资料和动画取得内部动作证据。热变形示意需和电流条件配套。",
+      "portfolio_role": "跨机械与电气探索",
+      "similar": [
+        {
+          "topic": "toaster",
+          "overlap": "旧题也有触发后弹跳回程",
+          "new_value": "双感知路径共用脱扣，触点有快速分闸需求"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "selectric",
+      "name": "IBM 打字机字球",
+      "aliases": [
+        "Selectric 字球",
+        "高尔夫球头打字机"
+      ],
+      "status": "candidate",
+      "applications": [
+        "办公文教",
+        "精密仪器"
+      ],
+      "principles": [
+        "传动",
+        "运动转换",
+        "精密控制"
+      ],
+      "question": "按下任何字键，小球怎样先对准字符再敲一下？",
+      "sources": [
+        "waterloo",
+        "ops"
+      ],
+      "audience": "喜欢复古办公用品和机械计算的观众",
+      "audience_evidence": "找到博物馆资料线索。播放、评论和本账号直接反馈 UNKNOWN。",
+      "first_discovery": "字球选不同字符时倾斜和转动可同时看到，落锤瞬间保留纸和色带。",
+      "depth": [
+        "键输入怎样编码两轴",
+        "各级选择机构",
+        "敲印与字车运动",
+        "换球后的字体对照"
+      ],
+      "technical_evidence": "滑铁卢计算机博物馆页面线索，需确认机型代际、杠杆逻辑与一次完整运动。",
+      "production_risk": "机械编码接点多且难遮挡，需较完整实物和逐步校验。简化解释须与真实运动对应。",
+      "portfolio_role": "机械计算与精密机构探索",
+      "similar": [
+        {
+          "topic": "corexy",
+          "overlap": "已有两路输入分别影响正交方向",
+          "new_value": "换成字符的离散选择和两轴定位"
+        },
+        {
+          "topic": "mouse",
+          "overlap": "都有关联于编码",
+          "new_value": "机械输入生成输出姿态，而非电子方向判读"
+        }
+      ],
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+    },
+    {
+      "id": "clothespin",
+      "name": "晾衣夹",
+      "aliases": [
+        "弹簧木夹"
+      ],
+      "status": "deferred",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "力的转换",
+        "储能释放"
+      ],
+      "question": "手放开了，夹口为什么还能压住衣物？",
+      "sources": [
+        "month",
+        "history"
+      ],
+      "status_evidence": "历史月度计划，成片及平台发布 UNKNOWN。同为容易看懂的短行程压合。暂缺可延伸的真实结构或使用差异。",
+      "similar": [
+        {
+          "topic": "clipper",
+          "overlap": "同为容易看懂的短行程压合。暂缺可延伸的真实结构或使用差异。",
+          "new_value": "待进一步核实"
+        }
+      ]
+    },
+    {
+      "id": "utility-knife",
+      "name": "美工刀刀片定位",
+      "aliases": [
+        "美工刀"
+      ],
+      "status": "deferred",
+      "applications": [
+        "五金工具"
+      ],
+      "principles": [
+        "锁止",
+        "导向限位"
+      ],
+      "question": "刀片拉出到几档，哪一处承受切削的反推力？",
+      "sources": [
+        "month",
+        "history"
+      ],
+      "status_evidence": "历史月度计划，成片及平台发布 UNKNOWN。已有滑钮锁止。须先核型号在档位锁止和轴向承载上的增量。",
+      "similar": [
+        {
+          "topic": "tape",
+          "overlap": "已有滑钮锁止。须先核型号在档位锁止和轴向承载上的增量。",
+          "new_value": "待进一步核实"
+        }
+      ]
+    },
+    {
+      "id": "sprayer",
+      "name": "喷壶手泵",
+      "aliases": [
+        "扳机喷壶"
+      ],
+      "status": "deferred",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "流体机械",
+        "运动转换"
+      ],
+      "question": "扳机来回动，液体为什么单向向外走？",
+      "sources": [
+        "month",
+        "history"
+      ],
+      "status_evidence": "历史月度计划，成片及平台发布 UNKNOWN。泵液与两道单向阀接近。能查到喷嘴成雾或压力预充差异后再比较。",
+      "similar": [
+        {
+          "topic": "soap",
+          "overlap": "泵液与两道单向阀接近。能查到喷嘴成雾或压力预充差异后再比较。",
+          "new_value": "待进一步核实"
+        }
+      ]
+    },
+    {
+      "id": "tape-dispenser",
+      "name": "胶带座",
+      "aliases": [
+        "胶台"
+      ],
+      "status": "deferred",
+      "applications": [
+        "办公文教"
+      ],
+      "principles": [
+        "切削",
+        "力的转换"
+      ],
+      "question": "胶带遇到锯齿，为什么容易从一处开始断？",
+      "sources": [
+        "month",
+        "history"
+      ],
+      "status_evidence": "历史月度计划，成片及平台发布 UNKNOWN。切口和刃口表达已有先例。胶带张紧、齿间裂口和材料差异需要实测。",
+      "similar": [
+        {
+          "topic": "can-opener",
+          "overlap": "切口和刃口表达已有先例。胶带张紧、齿间裂口和材料差异需要实测。",
+          "new_value": "待进一步核实"
+        }
+      ]
+    },
+    {
+      "id": "ratchet-driver",
+      "name": "换向棘轮螺丝刀",
+      "aliases": [
+        "棘轮螺丝刀"
+      ],
+      "status": "deferred",
+      "applications": [
+        "五金工具"
+      ],
+      "principles": [
+        "传动",
+        "锁止"
+      ],
+      "question": "拨动选择环，为什么可以反向传力？",
+      "sources": [
+        "month",
+        "history"
+      ],
+      "status_evidence": "历史月度计划，成片及平台发布 UNKNOWN。空回与棘轮扳手重合。先核双爪如何切换和直连的独立价值。",
+      "similar": [
+        {
+          "topic": "ratchet",
+          "overlap": "空回与棘轮扳手重合。先核双爪如何切换和直连的独立价值。",
+          "new_value": "待进一步核实"
+        }
+      ]
+    },
+    {
+      "id": "bike-freewheel",
+      "name": "自行车飞轮空回",
+      "aliases": [
+        "花鼓棘轮"
+      ],
+      "status": "deferred",
+      "applications": [
+        "骑行户外"
+      ],
+      "principles": [
+        "传动",
+        "锁止"
+      ],
+      "question": "停止蹬踏，为什么后轮还能带着车向前走？",
+      "sources": [
+        "month",
+        "history"
+      ],
+      "status_evidence": "历史月度计划，成片及平台发布 UNKNOWN。只讲棘爪空回与棘轮扳手重合。可再查不同花鼓的空程角或结合后拨形成系列。",
+      "similar": [
+        {
+          "topic": "ratchet",
+          "overlap": "只讲棘爪空回与棘轮扳手重合。可再查不同花鼓的空程角或结合后拨形成系列。",
+          "new_value": "待进一步核实"
+        }
+      ]
+    },
+    {
+      "id": "mechanical-timer",
+      "name": "发条机械定时器",
+      "aliases": [
+        "机械定时器"
+      ],
+      "status": "deferred",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "精密控制",
+        "储能释放"
+      ],
+      "question": "不通电时，怎么按时释放响铃机构？",
+      "sources": [
+        "month",
+        "history"
+      ],
+      "status_evidence": "历史月度计划，成片及平台发布 UNKNOWN。月度计划留题。须核型号的计时、响铃两条传力链和既有弹出片的内容差异。",
+      "similar": [
+        {
+          "topic": "toaster",
+          "overlap": "月度计划留题。须核型号的计时、响铃两条传力链和既有弹出片的内容差异。",
+          "new_value": "待进一步核实"
+        }
+      ]
+    }
+  ]
+}
