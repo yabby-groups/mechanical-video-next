@@ -41,12 +41,22 @@ class AudienceSelectionTests(unittest.TestCase):
             document = root / 'account.json'
             decision = dict(mode='open_discovery', topic='torque',
                             decided_at='2026-11-29T09:00:00+08:00', evidence_ids=['detail'],
+                            primary_platform='douyin',
+                            operating_goal=dict(stage='Recovery', objective='Reach', metric='7-day views',
+                                                core_audience_evidence='Prior work', reason='Audience evidence',
+                                                evidence_ids=['detail']),
+                            supporting_observations=[dict(platform='xiaohongshu', finding='Related demand',
+                                                          evidence_ids=['detail'])],
+                            portfolio=[dict(topic=topic, role='core', stock_hypothesis='Stock audience',
+                                            growth_hypothesis='New viewers', mechanical_discovery='Moving parts',
+                                            verification='Viewers by age')
+                                       for topic in ('torque', 'paper-feed')],
                             stock_hypothesis='Stock audience', growth_hypothesis='New viewers',
                             verification='Read same-age snapshots', uncertainty='Traffic unknown',
                             compared=[dict(topic=topic, content='Value', feasibility='Evidence',
                                            disposition='Compare') for topic in ('torque', 'paper-feed')])
             document.write_text(json.dumps(dict(
-                version=1, observed_at='2026-11-29T08:00:00+08:00',
+                version=3, observed_at='2026-11-29T08:00:00+08:00',
                 sources={'detail': dict(path=source.name, sha256=filehash(source))},
                 observations=[dict(path=obs.name, sha256=filehash(obs))],
                 decision=decision)))
@@ -54,12 +64,44 @@ class AudienceSelectionTests(unittest.TestCase):
                                    as_of=None, next_topic='')
             result = topic_selection.review(args)
             self.assertFalse(result['decision_needs_review'])
+            self.assertEqual(result['last_decision']['topic'], 'torque')
+            self.assertEqual(result['last_decision']['portfolio'][0]['topic'], 'torque')
             self.assertGreater(len(result['candidates']), 10)
             self.assertEqual(result['research_handoff']['topic_id'], 'torque')
             self.assertTrue(all(lead['status'] == 'UNKNOWN'
                                 for lead in result['research_handoff']['leads']))
             selection = result['episode_topic_selection']
             topic_selection.validate_episode_selection(selection, episode=root)
+            evidence, _ = topic_selection.read_account_evidence(document)
+            with self.assertRaisesRegex(ValueError, 'lead the single candidate portfolio'):
+                topic_selection.validate_decision(dict(decision, topic='paper-feed'), evidence)
+            with self.assertRaisesRegex(ValueError, 'Douyin operating goal'):
+                topic_selection.validate_decision(dict(decision, primary_platform='xiaohongshu'), evidence)
+            with self.assertRaisesRegex(ValueError, 'evidence only'):
+                topic_selection.validate_decision(dict(decision, supporting_observations=[
+                    dict(decision['supporting_observations'][0], preferred_topic='paper-feed'),
+                ]), evidence)
+            old_document = root / 'old.json'
+            legacy = dict(decision, operating_goals={'xiaohongshu': {'preferred_topic': 'paper-feed'}})
+            old_document.write_text(json.dumps(dict(evidence, version=2, decision=legacy)))
+            args.account_evidence = old_document
+            archived = topic_selection.review(args)
+            self.assertTrue(archived['decision_needs_review'])
+            self.assertEqual(set(archived['last_decision']), {'topic', 'decided_at'})
+            topic_selection.validate_episode_selection(dict(
+                decision=legacy, account_evidence=dict(path=old_document.name, sha256=filehash(old_document)),
+            ), episode=root)
+            args.account_evidence = document
+            newer = root / 'newer.json'
+            args.observations = [newer]
+            newer.write_text(json.dumps([dict(platform='xiaohongshu', video_id='two',
+                                              observed_at='2026-11-30T08:30:00+08:00')]))
+            self.assertFalse(topic_selection.review(args)['decision_needs_review'])
+            newer.write_text(json.dumps([dict(platform='douyin', video_id='two',
+                                              observed_at='2026-11-29T08:30:00+08:00')]))
+            stale = topic_selection.review(args)
+            self.assertTrue(stale['decision_needs_review'])
+            self.assertNotIn('episode_topic_selection', stale)
             source.write_text('changed')
             with self.assertRaisesRegex(ValueError, 'missing or changed'):
                 topic_selection.validate_episode_selection(selection, episode=root)

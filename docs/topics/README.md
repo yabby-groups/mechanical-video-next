@@ -1,14 +1,14 @@
 # 君哥拆机器选题台账
 
-频道定位是拆开机器，看懂它怎么工作。Producer 从账号证据进入开放选题，在确定题材之后核具体型号和单集讲法。 [选题台账](register.json)
+频道定位是拆开机器，看懂它怎么工作。抖音为主运营平台，小红书为辅助分发平台。Producer 依据抖音定一个题，两平台共用同一条原创成片。标题、文案、封面和标签可按平台调整。 [选题台账](register.json)
 
 ## 每轮选题
 
 1. 收集同一平台、同一账号的全部可获取历史作品以及账号画像、趋势和来源。作品累计归因、账号新增与净增、当前存量和活跃度各按平台原口径记录。
 2. 用粉丝端的观看、互动、回访和取关观察存量。用非粉丝触达、留存、推荐与搜索、传播及归因关注观察增量。保留那些高播放低转化、较低观看高转化、粉丝占比高但规模小的对照。比较同平台同龄、相近片长和形式的样本，记录缺测和来源窗口。
-3. 从自身评论、同行原页、真实检索、原厂演示和拆解发现候选。保留原页、观察日期、实际画面或评论范围，以及页面可得的播放和作者量级。行业资料属于机械可行性证据，候选需求可来自直接问题、相邻话题或明确欠缺的探索假设。
-4. 更新应用和原理两轴及已有制作、已发布和在研状态。用核心问题、可见因果、已解释知识和历史画面查重。系列选题写出可见的新发现。内容价值和生产可行性分别比较，再定题、记录后移原因和分平台验证计划。
-5. 按实际证据将候选作为核心、相邻、探索或待复验。6/3/1 可以作为首批十集的试验起点。分平台更新优先级，避免连续偏出有证据的主题。实际归因和当前兴趣发生分化时分别保留。
+3. 用近期抖音证据确定当前阶段、优先运营目标和验证指标，再比较候选。小红书及其他平台补充问题需求和表现反例。历史归因用于比较历史题材，当前粉丝响应使用独立的分层观测。
+4. 从自身评论、同行原页、真实检索、原厂演示和拆解发现候选。分别记录历史匹配、活跃证据、需求、潜在新观众、触达、转化和机械可行性。用核心问题、可见因果、已解释知识和历史画面查重。写出可见的新发现、题材与当前目标的关系及候选后移原因。
+5. 按抖音当前目标排一份核心、相邻和探索候选。每条记录存量与增量假设、机械发现和发布后验证指标。流量恢复阶段可先试 7/2/1，按抖音同龄结果调整。
 6. 用户点题时以所指定的题为入口，记录可查的历史关系及受众假设。开放选题缺平台字段时可用 `exploration`，记录缺证与实质竞争。
 
 ## 默认入口与本地证据
@@ -21,11 +21,15 @@ uv run python -m mechanical_video_next produce --next-topic --account-evidence p
 
 默认读取本地 `output/audience-selection/latest.json`。建议将它指向日期目录下保留的 `account-evidence.json`。可重复传入 `--observations` 以纳入新快照，`--as-of` 按上海时区筛选。没有账号证据时仍给出候选和历史比较，并显示当轮决定需复查。旧 `output/creation-upgrade/operations-observations.json` 仍可作为部分观察。
 
-账号证据文件 `version` 为 1，`observed_at` 使用带时区的时间。 `sources` 将可引用的来源 ID 映射到 `{path, sha256}`。 `observations` 是绑定同类引用的逐篇反馈文件列表。 `accounts` 保存以平台为单位的账号观察和指标口径。 `strategy` 保存内容分层及组合假设。 `decision` 包含候选 `topic`、`mode`、`decided_at`、`evidence_ids`、`stock_hypothesis`、`growth_hypothesis`、`verification` 和 `uncertainty`。开放竞争的 `compared` 每项分别记录 `topic`、`content`、`feasibility` 与 `disposition`。
+账号证据新版本为 3，继续使用带时区的 `observed_at`，以及以 `{path, sha256}` 绑定的 `sources` 和 `observations`。`accounts` 保存分平台观测和指标口径。
+
+`decision` 记录唯一 `topic`、`primary_platform: "douyin"`、`mode`、`decided_at`、`evidence_ids`、`stock_hypothesis`、`growth_hypothesis`、`verification` 和 `uncertainty`。`operating_goal` 记录 `stage`、`objective`、`core_audience_evidence`、`metric`、`reason` 和 `evidence_ids`。`supporting_observations` 按 `platform`、`finding` 和 `evidence_ids` 记录辅助观察。`compared` 每项记录 `topic`、`content`、`feasibility` 和 `disposition`。单份 `portfolio` 以最终选题开头，每项含 `topic`、`role`、`stock_hypothesis`、`growth_hypothesis`、`mechanical_discovery` 和 `verification`。
+
+旧版证据仍可验证历史单集。默认选题入口遇到旧决定会提示复审，新增抖音观测晚于已审证据也会提示复审。较新的辅助平台观察可继续供复盘参考。
 
 调用从 `workflow.main` 到 `topic_selection.review`，由 `feedback` 读取并汇总完整历史、两周组合及 24/72/168 小时实测窗口。选中后 `product_research.topic_handoff` 保留可用公开资料线索，具体型号及动作仍需按实际来源核实。将入口返回的 `episode_topic_selection` 放入新片联合时间轴的 `creative.topic_selection`。正式入口在 `load_joint_edit` 校验决定、证据内容和哈希。历史时间轴仍按原契约运行。
 
-发布后为每个平台和作品追加约 24、72 小时、7 天快照。保留原发布时刻、平台 ID、来源时间和各字段自己的统计窗口。指标缺失用 `null` 或 `UNKNOWN`。总量和分层数据时点与分母一致时再计算关注效率。每轮复查核心与相邻组，保留历史证据版本。本地原档、后台数值、粉丝信息和当前决策版本放在 Git 忽略的运营目录。
+发布后以同一正式 MP4 关联两平台作品，分别追加约 24、72 小时、7 天快照。抖音优先采粉丝观看和互动、非粉丝触达和留存、两秒跳出、五秒留存、均播、推荐、归因关注效率、取关和净增。用抖音同龄结果推进统一选题，小红书结果单独作参考。保留原发布时刻、平台 ID、来源时间和各字段自己的统计窗口。指标缺失用 `null` 或 `UNKNOWN`。总量和分层数据时点与分母一致时再计算关注效率。每轮复查核心与相邻组，保留历史证据版本。本地原档、后台数值、粉丝信息和当前决策版本放在 Git 忽略的运营目录。
 
 ## 后续候选
 
@@ -51,3 +55,5 @@ uv run python -m mechanical_video_next produce --next-topic --account-evidence p
 | 汽车附件皮带自动张紧器 | 汽车交通 | 皮带受扰时张紧臂偏摆后回稳，比较定位张紧与运行补偿 | 有 Gates 资料线索。与 Voron 张紧总成查增量，需同件阻尼实证 |
 | 热磁断路器机械脱扣 | 工程、工业 | 慢热过载和瞬时电磁动作触发同一释放点 | 有 Eaton 型号资料入口。需核两路脱扣结构，表达用可证的非带电机构演示 |
 | IBM 打字机字球 | 办公、精密仪器 | 字球转动又倾斜，选择字符后才打到纸上，展开编码与回位 | 博物馆资料线索。具体代际、实际传力与单题需求待核 |
+| 3D 打印自动多色换料 | 数码 | 旧线退出、选择器对准另一路、送入新线 | Prusa 确认自动五色换料。同机型内部时序待核 |
+| 磁带恒速走带 | 精密设备 | 卷径改变时，磁头处的磁带仍等速 | Sony 卡座有型号资料入口。主导轴与收卷路径待核 |
