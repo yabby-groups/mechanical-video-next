@@ -4009,10 +4009,14 @@ def main():
     sub = parser.add_subparsers(dest='command', required=True)
     from . import pacing
     pacing.opening_arguments(sub.add_parser('opening-analysis', help='Inspect the opening of an actual MP4'))
-    p = sub.add_parser('produce', help='Render an authored episode to MP4')
+    p = sub.add_parser('produce', help='Review the next topic, render an episode or resume production')
     source = p.add_mutually_exclusive_group(required=True)
     source.add_argument('--episode', type=Path, help='Directory containing the scene, narration and edit')
     source.add_argument('--resume', type=Path, help='Inspect the continuation of an existing ledger task')
+    source.add_argument('--next-topic', nargs='?', const='', metavar='TOPIC',
+                        help='Review the topic portfolio or look up a user-specified topic')
+    from . import topic_selection
+    topic_selection.add_arguments(p)
     p.add_argument('--work-dir', type=Path, help='Keep reusable picture clips in this directory')
     p.add_argument('--env-file', type=Path, help='Use local speech credentials')
     p.add_argument('--edit', type=Path, help='Alternate edit JSON, relative to the episode directory')
@@ -4093,9 +4097,20 @@ def main():
         print(json.dumps(continuation(args.task),ensure_ascii=False,indent=2))
         return
     if args.command == 'produce':
+        if args.next_topic is None and any((args.topic_register, args.observations, args.as_of,
+                                            args.account_evidence)):
+            parser.error('Topic evidence options apply to --next-topic')
+        if args.episode is None and any((args.work_dir, args.env_file, args.edit,
+                                        args.preview_shots is not None, args.allow_short)):
+            parser.error('--work-dir, --env-file, --edit, --preview-shots and --allow-short apply to --episode')
+        if args.next_topic is not None:
+            try:
+                result = topic_selection.review(args)
+            except (OSError, ValueError) as exc:
+                parser.error(str(exc))
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+            return
         if args.resume:
-            if args.work_dir or args.env_file or args.edit or args.preview_shots is not None or args.allow_short:
-                parser.error('--work-dir, --env-file, --edit, --preview-shots and --allow-short apply to --episode')
             event(args.resume, 'producer_resumed', dispatch_mode='current_native_codex_session')
             print(json.dumps(continuation(args.resume), ensure_ascii=False, indent=2))
         else:

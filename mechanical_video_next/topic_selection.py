@@ -1,0 +1,337 @@
+"""Review the channel's topic register and its observed publication mix."""
+
+from collections import Counter, defaultdict
+from datetime import date, datetime, timedelta
+import json
+from pathlib import Path
+from statistics import median
+import unicodedata
+from zoneinfo import ZoneInfo
+
+from . import feedback, product_research
+from .workflow import filehash
+
+REGISTER = Path('docs/topics/register.json')
+OBSERVATIONS = Path('output/creation-upgrade/operations-observations.json')
+ACCOUNT_EVIDENCE = Path('output/audience-selection/latest.json')
+ACTIVE = {'candidate', 'researching', 'selected'}
+STATUSES = ACTIVE | {'in_production', 'completed', 'published', 'deferred'}
+DIMENSIONS = ('applications', 'principles')
+METRICS = ('views', 'bounce_2s', 'retention_5s', 'average_watch_seconds', 'completion_rate',
+           'likes', 'comments', 'saves', 'shares', 'attributed_followers')
+CHANNEL_TIMEZONE = ZoneInfo('Asia/Shanghai')
+
+
+def add_arguments(parser):
+    parser.add_argument('--topic-register', type=Path, help='Use a different topic register')
+    parser.add_argument('--observations', type=Path, action='append',
+                        help='Read a feedback JSON export. Repeat to combine snapshots')
+    parser.add_argument('--as-of', type=date.fromisoformat,
+                        help='Last calendar day in the portfolio comparison (YYYY-MM-DD)')
+    parser.add_argument('--account-evidence', type=Path,
+                        help='Versioned local account evidence and editorial selection')
+
+
+def normalized(name):
+    return ''.join(c for c in unicodedata.normalize('NFKC', name).casefold() if c.isalnum())
+
+
+def names_for(topics):
+    names = defaultdict(set)
+    for topic in topics.values():
+        for name in [topic['id'], topic['name'], *topic.get('aliases', [])]:
+            if key := normalized(name):
+                names[key].add(topic['id'])
+    return names
+
+
+def name_matches(name, names):
+    key = normalized(name)
+    if key in names:
+        return names[key]
+    matches = [(len(alias), ids) for alias, ids in names.items() if len(alias) >= 4 and alias in key]
+    if not matches and len(key) >= 4:
+        return {topic_id for alias, ids in names.items() if key in alias for topic_id in ids}
+    longest = max((length for length, _ in matches), default=0)
+    return {topic_id for length, ids in matches if length == longest for topic_id in ids}
+
+
+def load_register(path):
+    register = json.loads(path.read_text())
+    if register.get('version') != 1:
+        raise ValueError('Unsupported topic register version')
+    topics = {row['id']: row for row in register['topics']}
+    if len(topics) != len(register['topics']):
+        raise ValueError('Duplicate topic IDs')
+    sources = register['sources']
+    for topic in topics.values():
+        if topic['status'] not in STATUSES:
+            raise ValueError(f"{topic['id']} has an invalid status")
+        for dimension in DIMENSIONS:
+            labels = topic[dimension]
+            if not labels or len(set(labels)) != len(labels) or set(labels) - set(register[dimension]):
+                raise ValueError(f"{topic['id']} has invalid {dimension}")
+        related = [row['topic'] for row in topic.get('similar', [])]
+        if topic['id'] in related or set(related) - topics.keys():
+            raise ValueError(f"{topic['id']} has invalid history links")
+        if set(topic['sources']) - sources.keys():
+            raise ValueError(f"{topic['id']} has unknown evidence sources")
+    future = register['future']
+    if len(future) != len(set(future)) or set(future) - topics.keys():
+        raise ValueError('The candidate list contains duplicate or unknown topic IDs')
+    return register, topics
+
+
+def compare_history(topic, history):
+    """Surface written comparisons and possible matches for a Producer to judge."""
+    annotated = {row['topic']: row for row in topic.get('similar', [])}
+    results = []
+    for previous in history:
+        if previous['id'] == topic.get('id'):
+            continue
+        entry = annotated.get(previous['id'])
+        shared = sorted(set(previous['principles']) & set(topic.get('principles', [])) - {'UNKNOWN'})
+        previous_visual = previous.get('previous_visual', previous.get('first_discovery', 'UNKNOWN'))
+        same_question = normalized(previous['question']) == normalized(topic['question'])
+        same_visual = (previous_visual != 'UNKNOWN' and previous_visual ==
+                       topic.get('first_discovery', topic.get('previous_visual')))
+        shared_knowledge = sorted(set(previous.get('depth', [])) & set(topic.get('depth', [])))
+        if entry or shared or same_question or same_visual or shared_knowledge:
+            results.append(dict(topic=previous['id'], name=previous['name'], status=previous['status'],
+                                shared_principles=shared, previous_question=previous['question'],
+                                previous_visual=previous_visual, same_question=same_question,
+                                same_visual=same_visual, shared_knowledge=shared_knowledge,
+                                comparison=entry))
+    return sorted(results, key=lambda row: (row['comparison'] is None, row['topic']))
+
+
+def summarize(rows):
+    metrics = {}
+    for metric in METRICS:
+        values = [row[metric] for row in rows if row.get(metric) is not None]
+        metrics[metric] = dict(n=len(values), median=median(values) if values else None)
+    return dict(posts=len(rows), metrics=metrics)
+
+
+def label_counts(rows):
+    return {dimension: dict(sorted(Counter(label for topic in rows for label in topic[dimension]).items()))
+            for dimension in DIMENSIONS}
+
+
+def channel_day(timestamp):
+    return datetime.fromisoformat(timestamp).astimezone(CHANNEL_TIMEZONE).date()
+
+
+def production_mix(topics, as_of):
+    first = as_of - timedelta(days=13)
+    recent = as_of - timedelta(days=6)
+    periods = {'prior': [], 'recent': []}
+    for topic in topics.values():
+        if completed_on := topic.get('local_film_on'):
+            completed = date.fromisoformat(completed_on)
+            if first <= completed <= as_of:
+                periods['recent' if completed >= recent else 'prior'].append(topic)
+    return dict(as_of=as_of.isoformat(), **{
+        period: dict(topics=[row['id'] for row in rows], **label_counts(rows))
+        for period, rows in periods.items()
+    })
+
+
+def publication_mix(records, topics, as_of):
+    """Two seven-day publication periods with platform-specific age windows."""
+    names = names_for(topics)
+    first = as_of - timedelta(days=13)
+    recent = as_of - timedelta(days=6)
+    latest = {}
+    eligible = []
+    for row in records:
+        if not row.get('published_at') or not row.get('observed_at'):
+            continue
+        published = channel_day(row['published_at'])
+        observed = channel_day(row['observed_at'])
+        if first <= published <= as_of and observed <= as_of:
+            eligible.append(row)
+            key = (row['platform'], row.get('account_id'), row['video_id'])
+            if key not in latest or row['age_hours'] >= latest[key]['age_hours']:
+                latest[key] = row
+    windows = feedback.observation_windows(eligible)
+    groups = defaultdict(list)
+    coverage = defaultdict(lambda: dict(classified=0, unresolved=[]))
+    publications = []
+    for key, row in latest.items():
+        period = 'recent' if channel_day(row['published_at']) >= recent else 'prior'
+        cohort = (row['platform'], row.get('account_id') or 'UNKNOWN', row.get('format') or 'UNKNOWN', period)
+        topic_id = row.get('topic_id')
+        if not topic_id:
+            matches = name_matches(row.get('topic') or '', names)
+            if not matches:
+                matches = name_matches(row.get('title') or '', names)
+            if len(matches) == 1:
+                topic_id = next(iter(matches))
+        publications.append(dict(platform=cohort[0], account_id=cohort[1], format=cohort[2], period=period,
+                                 video_id=row['video_id'], topic=topic_id if topic_id in topics else 'UNKNOWN',
+                                 published_at=row['published_at'], observed_at=row['observed_at']))
+        if topic_id not in topics:
+            coverage[cohort]['unresolved'].append(row['video_id'])
+            continue
+        coverage[cohort]['classified'] += 1
+        topic = topics[topic_id]
+        for dimension in DIMENSIONS:
+            for label in topic[dimension]:
+                groups[(*cohort, dimension, label)].append((key, row))
+
+    cohorts = []
+    for keys, items in sorted(groups.items()):
+        platform, account, form, period, dimension, label = keys
+        counts = coverage[keys[:4]]
+        cohorts.append(dict(platform=platform, account_id=account, format=form, period=period,
+                            dimension=dimension, label=label,
+                            share=len(items) / (counts['classified'] + len(counts['unresolved'])),
+                            latest=summarize([row for _, row in items]),
+                            by_age_hours={hour: summarize([windows[(*key, hour)] for key, _ in items
+                                                           if (*key, hour) in windows])
+                                          for hour in feedback.FOLLOW_UP_HOURS}))
+    return dict(prior=[first.isoformat(), (recent - timedelta(days=1)).isoformat()],
+                recent=[recent.isoformat(), as_of.isoformat()], cohorts=cohorts, publications=publications,
+                coverage=[dict(platform=p, account_id=a, format=f, period=w, **counts)
+                          for (p, a, f, w), counts in sorted(coverage.items())])
+
+
+def read_account_evidence(path):
+    from .joint_timeline import bound
+
+    path = path.resolve()
+    evidence = json.loads(path.read_text())
+    if evidence.get('version') != 1:
+        raise ValueError('Unsupported account evidence version')
+    observed = datetime.fromisoformat(evidence['observed_at'])
+    if observed.utcoffset() is None:
+        raise ValueError('Account evidence timestamp needs timezone')
+    for source in evidence['sources'].values():
+        bound(source, root=path.parent)
+    observations = [bound(source, root=path.parent) for source in evidence['observations']]
+    return evidence, observations
+
+
+def validate_decision(decision, evidence, topics=None):
+    from .pacing import text_fields
+
+    if not text_fields(decision, ('topic', 'mode', 'decided_at', 'stock_hypothesis',
+                                  'growth_hypothesis', 'verification', 'uncertainty')):
+        raise ValueError('Record both audience hypotheses, verification and evidence gaps')
+    mode = decision['mode']
+    if mode not in {'open_discovery', 'user_specified', 'exploration'}:
+        raise ValueError('Invalid topic decision mode')
+    made = datetime.fromisoformat(decision['decided_at'])
+    if made.utcoffset() is None or (evidence and made < datetime.fromisoformat(evidence['observed_at'])):
+        raise ValueError('The topic decision must follow the evidence it uses')
+    sources = (evidence or {}).get('sources', {})
+    if mode == 'open_discovery' and not decision.get('evidence_ids'):
+        raise ValueError('An audience-based decision needs evidence references')
+    if not set(decision.get('evidence_ids', [])) <= sources.keys():
+        raise ValueError('Unknown audience evidence reference')
+    options = decision.get('compared', [])
+    if not isinstance(options, list) or any(
+        not text_fields(row, ('topic', 'content', 'feasibility', 'disposition')) for row in options
+    ):
+        raise ValueError('Compare content and production feasibility separately')
+    ids = {row['topic'] for row in options}
+    if mode != 'user_specified' and (len(ids) < 2 or decision['topic'] not in ids):
+        raise ValueError('Open topic selection needs competing topics and their disposition')
+    if len(ids) != len(options) or (topics is not None and not ids <= topics.keys()):
+        raise ValueError('Duplicate or unknown topics in comparison')
+
+
+def validate_episode_selection(selection, *, episode):
+    from .joint_timeline import bound
+
+    evidence = None
+    if source := selection.get('account_evidence'):
+        evidence, _ = read_account_evidence(bound(source, root=episode))
+    decision = selection['decision']
+    if evidence and decision['mode'] == 'open_discovery' and decision != evidence.get('decision'):
+        raise ValueError('The episode topic decision differs from the versioned account decision')
+    validate_decision(decision, evidence)
+
+
+def review(args):
+    path = args.topic_register or REGISTER
+    register, topics = load_register(path)
+    evidence_path = args.account_evidence or (ACCOUNT_EVIDENCE if ACCOUNT_EVIDENCE.is_file() else None)
+    evidence, evidence_observations = read_account_evidence(evidence_path) if evidence_path else ({}, [])
+    roots = {source.resolve(): source.parent for source in evidence_observations}
+    paths = {source.resolve(): source for source in [*evidence_observations, *(args.observations or [])]}
+    if not paths and OBSERVATIONS.is_file():
+        paths = {OBSERVATIONS.resolve(): OBSERVATIONS}
+    records = []
+    seen = set()
+    for resolved, source in paths.items():
+        data = json.loads(source.read_text())
+        if not isinstance(data, list):
+            raise ValueError(f'{source} must contain a list of feedback observations')
+        for row in data:
+            observation = feedback.ingest(row, root=roots.get(resolved, Path('.')))
+            key = json.dumps(observation, sort_keys=True, ensure_ascii=False)
+            if key not in seen:
+                records.append(observation)
+                seen.add(key)
+    names = names_for(topics)
+    for row in records:
+        topic_id = row.get('topic_id')
+        if not topic_id:
+            matches = name_matches(row.get('topic') or row.get('title') or '', names)
+            if len(matches) == 1:
+                topic_id = next(iter(matches))
+        if (topic := topics.get(topic_id)) and row.get('content_family') in (None, '机械系列'):
+            row.update(topic_id=topic_id, **{dimension: topic[dimension] for dimension in DIMENSIONS})
+    observation_days = [channel_day(row['observed_at']) for row in records if row.get('observed_at')]
+    as_of = args.as_of or max(observation_days, default=date.fromisoformat(register['operations_as_of']))
+    records = [row for row in records
+               if not row.get('observed_at') or channel_day(row['observed_at']) <= as_of]
+    film_as_of = args.as_of or max(as_of, date.fromisoformat(register['updated_at']))
+    proposed = [topics[topic_id] for topic_id in register['future'] if topics[topic_id]['status'] in ACTIVE]
+    history = [row for row in topics.values() if row['id'] not in register['future']
+               or row['status'] not in ACTIVE]
+    status_groups = defaultdict(list)
+    for row in topics.values():
+        status_groups[row['status']].append(row)
+    result = dict(register=str(path), register_updated_at=register['updated_at'],
+                  observations=[str(path) for path in paths.values()] or 'UNKNOWN',
+                  observation_count=len(records),
+                  publication_mix=publication_mix(records, topics, as_of),
+                  documented_local_films=production_mix(topics, film_as_of),
+                  register_mix={status: dict(topics=len(rows), **label_counts(rows))
+                                for status, rows in sorted(status_groups.items())},
+                  sources=register['sources'], account_history=list(feedback.account_history(records)),
+                  account_observations=evidence.get('accounts', 'UNKNOWN'),
+                  audience_strategy=evidence.get('strategy', 'UNKNOWN'))
+    if args.next_topic:
+        matches = name_matches(args.next_topic, names_for(topics))
+        matched = [topics[topic_id] for topic_id in sorted(matches)]
+        match_status = {0: 'UNKNOWN', 1: 'matched'}.get(len(matched), 'ambiguous')
+        result.update(mode='user_specified', requested_topic=args.next_topic, matches=matched,
+                      match_status=match_status,
+                      history={row['id']: compare_history(row, history) for row in matched},
+                      research_handoff=[product_research.topic_handoff(row, register['sources'])
+                                        for row in matched])
+        return result
+    decision = evidence.get('decision')
+    candidate_ids = {row['id'] for row in proposed}
+    if decision:
+        validate_decision(decision, evidence, topics)
+    current = bool(decision and decision['topic'] in candidate_ids
+                   and channel_day(evidence['observed_at']) == as_of)
+    result.update(mode='open_discovery', last_decision=decision or 'UNKNOWN',
+                  decision_needs_review=not current,
+                  candidates=proposed,
+                  candidate_mix=label_counts(proposed),
+                  existing_research=[row for row in history if row['status'] in ACTIVE],
+                  historical_comparisons={row['id']: compare_history(row, history) for row in proposed})
+    if current:
+        result['episode_topic_selection'] = dict(
+            decision=decision,
+            account_evidence=dict(path=str(evidence_path.resolve()), sha256=filehash(evidence_path)),
+        )
+        result['research_handoff'] = product_research.topic_handoff(
+            topics[decision['topic']], register['sources'])
+    return result

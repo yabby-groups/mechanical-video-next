@@ -4,6 +4,15 @@
 
 从选题出发，查清具体型号的结构与动作，联合编写旁白、分镜和动画，再完成配音、字幕、剪辑和混音。新片以原创三维机械画面为主，按知识表达需要使用二维和分层动画。 [制作契约](docs/production-contract.md)
 
+## 发现和选择下一题
+
+```sh
+uv run python -m mechanical_video_next produce --next-topic
+uv run python -m mechanical_video_next produce --next-topic '咔嗒式扭矩扳手'
+```
+
+第一条命令读取候选、历史比较、上次取舍和双平台选题组合。Producer 用近期运营和外部研究更新证据，完成本轮比较后定题。第二条用于用户已点题的情况。台账维护、最新研究和 20 条候选见 [选题台账](docs/topics/README.md)。
+
 ## 生产一集
 
 安装已锁定的 Python 和 Remotion 依赖。机器需要 Blender、FFmpeg、FFprobe 和现有 Remotion 渲染器使用的 Chrome。Neil 配音读取环境变量或通过 `--env-file` 指定本地凭据文件，格式见 `.env.example`。
