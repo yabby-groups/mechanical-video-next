@@ -1,0 +1,250 @@
+{
+  "title": "拨一下自行车铃，为什么会连响好几声？",
+  "narration": "narration.txt",
+  "composition": "ffmpeg",
+  "output": "crane-riten.mp4",
+  "bgm": "work/crane-riten/soundtrack-aligned.flac",
+  "preview_step": 5,
+  "shots": [
+    {
+      "tail": 0.42,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.0,
+          0.43,
+          "右侧同类示意 · 拨一次"
+        ],
+        [
+          0.43,
+          0.69,
+          "右侧同类示意 · 第 1 下"
+        ],
+        [
+          0.69,
+          1.13,
+          "右侧同类示意 · 第 2 下"
+        ],
+        [
+          1.13,
+          3.86,
+          "左侧 Riten · 右侧同类旋转铃示意"
+        ],
+        [
+          3.86,
+          6.82,
+          "同类旋转铃示意 · 一拨多响"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "tail": 0.42,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.0,
+          3.15,
+          "Crane Riten 旋转车铃"
+        ],
+        [
+          3.15,
+          7.6,
+          "57 mm 黄铜罩"
+        ],
+        [
+          7.6,
+          12.38,
+          "车把上的拇指拨片"
+        ]
+      ]
+    },
+    {
+      "tail": 0.42,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          5.28,
+          "同类旋转铃 · 铜色拨片"
+        ],
+        [
+          5.28,
+          9.7,
+          "同类旋转铃 · 两级齿轮"
+        ],
+        [
+          9.7,
+          15.12,
+          "同类旋转铃 · 小幅摆动 → 大角度转动"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "tail": 0.42,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          5.62,
+          "同类旋转铃 · 两枚活动敲击件"
+        ],
+        [
+          5.62,
+          6.18,
+          "同类旋转铃 · 慢放"
+        ],
+        [
+          6.18,
+          7.19,
+          "同类旋转铃 · 第 1 下"
+        ],
+        [
+          7.19,
+          8.18,
+          "同类旋转铃 · 转向接触点"
+        ],
+        [
+          8.18,
+          9.36,
+          "同类旋转铃 · 第 2 下"
+        ],
+        [
+          9.36,
+          14.58,
+          "同类旋转铃 · 同一个接触点"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "tail": 0.42,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          3.71,
+          "同类旋转铃 · 回位弹簧"
+        ],
+        [
+          3.71,
+          6.1,
+          "同类旋转铃 · 拨动拉长"
+        ],
+        [
+          6.1,
+          12.35,
+          "同类旋转铃 · 卸力回缩"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "tail": 0.42,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          2.64,
+          "拨动去程 · 钟罩振动示意"
+        ],
+        [
+          2.64,
+          4.91,
+          "拨动去程 · 敲击激发振动"
+        ],
+        [
+          4.91,
+          8.73,
+          "同类旋转铃 · 振动逐渐衰减"
+        ],
+        [
+          8.73,
+          13.81,
+          "同类旋转铃 · 两声尾音叠加"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "tail": 0.42,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          5.73,
+          "同类车铃对照 · 左侧外置拨锤"
+        ],
+        [
+          5.73,
+          12.0,
+          "同类车铃对照 · 右侧旋转敲击"
+        ],
+        [
+          12.0,
+          15.88,
+          "同类车铃对照 · 单击与连击"
+        ]
+      ],
+      "subtitle_breaks": {
+        "2": [
+          [
+            8.64,
+            "旋转式车铃把拨片接到齿轮上，"
+          ]
+        ]
+      },
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "tail": 0.42,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          2.5,
+          "Crane Riten · 轻拨"
+        ],
+        [
+          2.5,
+          5.3,
+          "Crane Riten · 拨满"
+        ],
+        [
+          7.59,
+          13.78,
+          "拨片 → 敲击件 → 钟罩"
+        ]
+      ]
+    }
+  ]
+}

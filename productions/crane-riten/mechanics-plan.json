@@ -1,0 +1,323 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "13ac5c0cfbdd0efbf1efca15d10506ff04e7d5045b7f1a84c652b2d6f0df1ac3"
+  },
+  "verifier_sha256": "baf3bfdd37304bfc1e7429cae048ab752732e55b9156421786e8630ae7ee61b1",
+  "claims": {
+    "gears": {
+      "quote": "两级外啮合把拨片摆动转换成敲击架的较大角度转动。",
+      "expectation": "两级外啮合把拨片摆动转换成敲击架的较大角度转动。",
+      "source": "https://www.youtube.com/shorts/5nifdXibFVc"
+    },
+    "strikes": {
+      "quote": "敲击架两端的活动敲击件依次经过同一个钟罩接触点。",
+      "expectation": "敲击架两端的活动敲击件依次经过同一个钟罩接触点。",
+      "source": "https://www.youtube.com/shorts/5nifdXibFVc"
+    },
+    "spring": {
+      "quote": "弹簧的一端留在底座，另一端随拨片转动。",
+      "expectation": "弹簧的一端留在底座，另一端随拨片转动。",
+      "source": "https://www.youtube.com/shorts/5nifdXibFVc"
+    },
+    "hammer": {
+      "quote": "外置拨锤回弹直接撞击钟罩。",
+      "expectation": "外置拨锤回弹直接撞击钟罩。",
+      "source": "https://www.cranebellco.com/suzu-bell"
+    }
+  },
+  "shots": {
+    "aba393687fa155675765fadd1bac8d71cf607c7bdbc4f94ba820ce4596abf3b6": {
+      "kind": "core",
+      "relations": {
+        "gears": {
+          "channels": [
+            "input",
+            "output"
+          ],
+          "events": []
+        },
+        "strikes": {
+          "channels": [
+            "first_gap",
+            "second_gap"
+          ],
+          "events": [
+            {
+              "window": [
+                12,
+                17
+              ],
+              "ranges": {
+                "first_gap": [
+                  -0.005,
+                  0.003
+                ]
+              }
+            },
+            {
+              "window": [
+                20,
+                25
+              ],
+              "ranges": {
+                "second_gap": [
+                  -0.005,
+                  0.003
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b6f23d768af9e18111c5ad623a8cef0de023f5a2f410ec3085e0b77e366bf671": {
+      "kind": "exterior",
+      "basis": "Crane Riten 实物外观、安装与外部拨片操作。铃声为合成示意。"
+    },
+    "2ee649f525e513f5b8d19ceb6303a35adc961033959f1a94008069b63136e05c": {
+      "kind": "core",
+      "relations": {
+        "gears": {
+          "channels": [
+            "input",
+            "output"
+          ],
+          "events": [
+            {
+              "window": [
+                290,
+                295
+              ],
+              "ranges": {
+                "output": [
+                  4.7,
+                  4.73
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "58c5f54c0d7c1d2222874d3ddd9446ad0f453c6c34bf2e1776f3e11aad719860": {
+      "kind": "core",
+      "relations": {
+        "gears": {
+          "channels": [
+            "input",
+            "output"
+          ],
+          "events": []
+        },
+        "strikes": {
+          "channels": [
+            "first_gap",
+            "second_gap"
+          ],
+          "events": [
+            {
+              "window": [
+                185,
+                190
+              ],
+              "ranges": {
+                "first_gap": [
+                  -0.005,
+                  0.003
+                ]
+              }
+            },
+            {
+              "window": [
+                246,
+                251
+              ],
+              "ranges": {
+                "second_gap": [
+                  -0.005,
+                  0.003
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "d1462a589dfb09933e6b519ab52ffd3427cafc4a4550a748f33755816d00040f": {
+      "kind": "core",
+      "relations": {
+        "gears": {
+          "channels": [
+            "input",
+            "output"
+          ],
+          "events": []
+        },
+        "spring": {
+          "channels": [
+            "length",
+            "input"
+          ],
+          "events": [
+            {
+              "window": [
+                28,
+                33
+              ],
+              "ranges": {
+                "length": [
+                  1.35,
+                  1.38
+                ]
+              }
+            },
+            {
+              "window": [
+                163,
+                168
+              ],
+              "ranges": {
+                "length": [
+                  1.59,
+                  1.65
+                ]
+              }
+            },
+            {
+              "window": [
+                246,
+                251
+              ],
+              "ranges": {
+                "length": [
+                  1.35,
+                  1.38
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "fcd4eb3ee5e4bad8a631c98d2f0398a1c58dd19ecc618b52e553fbf32122d97a": {
+      "kind": "core",
+      "relations": {
+        "strikes": {
+          "channels": [
+            "first_gap",
+            "second_gap"
+          ],
+          "events": [
+            {
+              "window": [
+                79,
+                84
+              ],
+              "ranges": {
+                "first_gap": [
+                  -0.005,
+                  0.003
+                ]
+              }
+            },
+            {
+              "window": [
+                91,
+                96
+              ],
+              "ranges": {
+                "second_gap": [
+                  -0.005,
+                  0.003
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "32dd9ee827ad30c1ae62cad290a204abe26539dce14071196eaaee447a240d70": {
+      "kind": "core",
+      "relations": {
+        "strikes": {
+          "channels": [
+            "first_gap",
+            "second_gap"
+          ],
+          "events": [
+            {
+              "window": [
+                229,
+                234
+              ],
+              "ranges": {
+                "first_gap": [
+                  -0.005,
+                  0.003
+                ]
+              }
+            },
+            {
+              "window": [
+                238,
+                243
+              ],
+              "ranges": {
+                "second_gap": [
+                  -0.005,
+                  0.003
+                ]
+              }
+            }
+          ]
+        },
+        "hammer": {
+          "channels": [
+            "gap"
+          ],
+          "events": [
+            {
+              "window": [
+                101,
+                106
+              ],
+              "ranges": {
+                "gap": [
+                  0.14,
+                  0.6
+                ]
+              }
+            },
+            {
+              "window": [
+                115,
+                120
+              ],
+              "ranges": {
+                "gap": [
+                  -0.004,
+                  0.009
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "d819cfed98c9d08903ecfb273fecfa467d41bee519d6692b1fc9e70bd49a15c3": {
+      "kind": "exterior",
+      "basis": "Crane Riten 实物外观、安装与外部拨片操作。铃声为合成示意。"
+    }
+  },
+  "presentation": {
+    "ac01b7272d3088afd8a1f1bb4a3d37f7bec5b4e7812cfd756a0bffc426aae0a6": {
+      "0": "00:00.23 右侧敲击架在起始位置。00:00.47、00:00.73，两枚活动环先后到达罩缘同一接触点，每次均出现冲击标记。左侧可见外部拨片摆动，右侧标明同类机构示意。",
+      "2": "00:23.90–00:28.97，铜色输入扇齿、银色复合中间轮、蓝色小齿轮和敲击架可辨，敲击架跨过的角度大于拨片。",
+      "3": "00:40.63 橙环抵达右侧凸台并出现冲击标记，00:40.80 离开。00:42.63 绿环抵达同一凸台并出现冲击标记。00:44.23–00:44.57 回程经过两环接触位置后归位。",
+      "4": "00:49.97 可见弹簧起始位置，00:54.47 拉长，00:55.43 缩回中，00:57.20 归位。底座锚点固定，另一端随拨片走。",
+      "5": "01:04.00 曲线近乎平直，01:04.23 出现首个衰减波包，01:04.63 第二个波包叠入，01:05.20 继续衰减。01:10.40–01:11.40 重复对照。",
+      "6": "01:18.60 左侧外置拨锤与罩缘有间隙，01:18.93 回到罩缘。01:22.87、01:23.17，右侧橙环、绿环先后抵达同一凸台并出现冲击标记。解码音轨的窄带测量也定位到相应铃声起点。"
+    }
+  }
+}
