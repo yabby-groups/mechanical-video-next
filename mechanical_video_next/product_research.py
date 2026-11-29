@@ -17,6 +17,20 @@ VERSION = 1
 MAX_RESPONSE = 1024 * 1024
 
 
+def topic_handoff(topic, sources):
+    """Carry public leads forward for model and movement inspection."""
+    leads = []
+    for source_id in topic['sources']:
+        source = sources[source_id]
+        url = source['location']
+        if urlsplit(url).scheme not in {'http', 'https'}:
+            continue
+        leads.append(dict(url=url, title=source['title'], status='UNKNOWN',
+                          license='REFERENCE_ONLY'))
+    return dict(topic_id=topic['id'], product=topic['name'], question=topic['question'],
+                evidence_to_check=topic.get('technical_evidence', 'UNKNOWN'), leads=leads)
+
+
 def search(query):
     if query['category'] == 'ifixit':
         url = 'https://www.ifixit.com/api/2.0/search/' + quote(query['query'], safe='') + '?limit=6'

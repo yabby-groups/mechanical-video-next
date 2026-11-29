@@ -1,0 +1,76 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from types import SimpleNamespace
+
+from mechanical_video_next import feedback, topic_selection
+from scripts.common import filehash
+
+
+class AudienceSelectionTests(unittest.TestCase):
+    def test_separate_lifetime_and_segmented_same_age(self):
+        start = dict(video_id='id', account_id='a', platform='douyin',
+                     published_at='2026-11-01T10:00:00+08:00',
+                     observed_at='2026-11-02T10:00:00+08:00',
+                     views=80, attributed_followers=2, fan_view_share=.1,
+                     recommendation_share=.75, applications=['工具'], principles=['锁止'])
+        later = dict(start, observed_at='2026-11-03T10:00:00+08:00', views=100,
+                     attributed_followers='UNKNOWN', fan_view_share=None, recommendation_share=None)
+        other = dict(start, platform='xiaohongshu', attributed_followers=0, nonfan_views=72)
+        accounts = list(feedback.account_history(map(feedback.ingest, [start, later, other])))
+        douyin, xiaohongshu = accounts
+        self.assertEqual(douyin['lifetime']['attributed_followers'], 2)
+        self.assertEqual(douyin['lifetime']['follows_per_thousand_views'], 25)
+        self.assertEqual(douyin['contribution']['principles']['锁止']['attributed_followers'], 2)
+        self.assertEqual(douyin['latest_metrics']['views']['median'], 100)
+        self.assertEqual(douyin['windows'][24]['fan_vs_recommendation']['n'], 1)
+        self.assertEqual(douyin['windows'][72]['posts'], 0)
+        self.assertEqual(xiaohongshu['lifetime']['attributed_followers'], 0)
+        self.assertEqual(xiaohongshu['latest_metrics']['follows_per_thousand_nonfan_views']['median'], 0)
+        self.assertIsNone(feedback.ingest(start)['follows_per_thousand_nonfan_views'])
+
+    def test_producer_uses_a_versioned_decision_and_protects_binding(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            source = root / 'detail.txt'
+            source.write_text('platform evidence')
+            obs = root / 'observations.json'
+            obs.write_text(json.dumps([dict(platform='douyin', video_id='one',
+                                            observed_at='2026-11-29T08:00:00+08:00')]))
+            document = root / 'account.json'
+            decision = dict(mode='open_discovery', topic='torque',
+                            decided_at='2026-11-29T09:00:00+08:00', evidence_ids=['detail'],
+                            stock_hypothesis='Stock audience', growth_hypothesis='New viewers',
+                            verification='Read same-age snapshots', uncertainty='Traffic unknown',
+                            compared=[dict(topic=topic, content='Value', feasibility='Evidence',
+                                           disposition='Compare') for topic in ('torque', 'paper-feed')])
+            document.write_text(json.dumps(dict(
+                version=1, observed_at='2026-11-29T08:00:00+08:00',
+                sources={'detail': dict(path=source.name, sha256=filehash(source))},
+                observations=[dict(path=obs.name, sha256=filehash(obs))],
+                decision=decision)))
+            args = SimpleNamespace(topic_register=None, account_evidence=document, observations=[],
+                                   as_of=None, next_topic='')
+            result = topic_selection.review(args)
+            self.assertFalse(result['decision_needs_review'])
+            self.assertGreater(len(result['candidates']), 10)
+            self.assertEqual(result['research_handoff']['topic_id'], 'torque')
+            self.assertTrue(all(lead['status'] == 'UNKNOWN'
+                                for lead in result['research_handoff']['leads']))
+            selection = result['episode_topic_selection']
+            topic_selection.validate_episode_selection(selection, episode=root)
+            source.write_text('changed')
+            with self.assertRaisesRegex(ValueError, 'missing or changed'):
+                topic_selection.validate_episode_selection(selection, episode=root)
+
+    def test_exploration_and_user_choice_can_proceed_with_unknown_data(self):
+        decision = dict(mode='user_specified', topic='any machine',
+                        decided_at='2026-11-29T09:00:00+08:00',
+                        stock_hypothesis='UNKNOWN', growth_hypothesis='UNKNOWN',
+                        verification='Compare after publishing', uncertainty='Missing evidence')
+        topic_selection.validate_decision(decision, {})
+        with self.assertRaisesRegex(ValueError, 'competing topics'):
+            topic_selection.validate_decision(dict(decision, mode='exploration'), {})
+        with self.assertRaisesRegex(ValueError, 'references'):
+            topic_selection.validate_decision(dict(decision, mode='open_discovery'), {})

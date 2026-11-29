@@ -13,6 +13,18 @@ METRICS = ('views', 'bounce_2s', 'retention_3s', 'retention_5s', 'average_watch_
            'impressions', 'cover_impressions', 'cover_clicks', 'cover_click_rate')
 RATES = {'bounce_2s', 'retention_3s', 'retention_5s', 'completion_rate',
          'like_rate', 'comment_rate', 'save_rate', 'share_rate', 'cover_click_rate'}
+AUDIENCE_COUNTS = ('unfollows', 'net_followers', 'fan_views', 'nonfan_views',
+                   'fan_impressions', 'nonfan_impressions', 'returning_fans',
+                   'fan_likes', 'nonfan_likes', 'fan_comments', 'nonfan_comments',
+                   'fan_saves', 'nonfan_saves', 'fan_shares', 'nonfan_shares')
+AUDIENCE_RATES = ('fan_view_share', 'nonfan_view_share', 'fan_impression_share',
+                  'nonfan_impression_share', 'fan_cover_click_rate', 'nonfan_cover_click_rate',
+                  'fan_bounce_2s', 'nonfan_bounce_2s', 'fan_retention_5s',
+                  'nonfan_retention_5s', 'fan_completion_rate', 'nonfan_completion_rate',
+                  'fan_like_share', 'fan_comment_share', 'fan_save_share', 'fan_share_share',
+                  'recommendation_share', 'search_share', 'profile_share', 'following_share')
+AUDIENCE_SECONDS = ('fan_average_watch_seconds', 'nonfan_average_watch_seconds')
+AUDIENCE_METRICS = AUDIENCE_COUNTS + AUDIENCE_RATES + AUDIENCE_SECONDS
 FOLLOW_UP_HOURS = (24, 72, 168)
 ENGAGEMENT = ('likes', 'comments', 'saves', 'shares', 'new_followers', 'attributed_followers')
 DOMAIN_DIMENSIONS = ('complexity', 'phenomenon', 'familiarity', 'visual_expression',
@@ -58,11 +70,13 @@ def ingest(data, *, root=Path('.')):
     for key in ('published_at', 'observed_at'):
         if data.get(key) and datetime.fromisoformat(data[key]).tzinfo is None:
             raise ValueError('Timestamp needs timezone')
-    for key in (*METRICS, *sorted(RATES - set(METRICS))):
+    for key in (*METRICS, *sorted(RATES - set(METRICS)), *AUDIENCE_METRICS):
         value = data.get(key)
-        if value is not None and (not finite(value) or value < 0):
+        if value == 'UNKNOWN':
+            value = None
+        if value is not None and (not finite(value) or (value < 0 and key != 'net_followers')):
             raise ValueError('Invalid metric: '+key)
-        if key in RATES and value is not None and value > 1:
+        if (key in RATES or key in AUDIENCE_RATES) and value is not None and value > 1:
             raise ValueError('Rates use 0–1')
         result[key] = value
 
@@ -123,6 +137,11 @@ def ingest(data, *, root=Path('.')):
         k: result[k] * 1000 / views if views and result[k] is not None else None
         for k in ENGAGEMENT
     }
+    nonfan_views = result['nonfan_views']
+    result['follows_per_thousand_nonfan_views'] = (
+        result['attributed_followers'] * 1000 / nonfan_views
+        if nonfan_views and result['attributed_followers'] is not None else None
+    )
     result['comparison_policy'] = ('Compare within a platform and account at matching ages. '
                                    'Keep differences in duration, topic and traffic source visible.')
     return result
@@ -214,6 +233,101 @@ def comparable_observations(records, target, *, duration_tolerance, age_toleranc
         if distance <= age_tolerance and (row['video_id'] not in selected or distance < selected[row['video_id']][0]):
             selected[row['video_id']] = (distance, row)
     return [row for _, row in sorted(selected.values(), key=lambda item: (item[0], item[1]['video_id']))]
+
+
+def observed_metrics(rows, metrics):
+    result = {}
+    for metric in metrics:
+        values = [row[metric] for row in rows if row.get(metric) is not None]
+        result[metric] = dict(n=len(values), median=median(values) if values else None)
+    return result
+
+
+def follower_contribution(rows):
+    known = [row for row in rows if row['attributed_followers'] is not None]
+    total = sum(row['attributed_followers'] for row in known) if known else None
+    paired = [row for row in known if row['views']]
+    rate = (1000 * sum(row['attributed_followers'] for row in paired) /
+            sum(row['views'] for row in paired)) if paired else None
+    return dict(posts=len(rows), attributed_posts=len(known), attributed_followers=total,
+                unknown_posts=len(rows) - len(known), rate_posts=len(paired),
+                follows_per_thousand_views=rate)
+
+
+def paired_metrics(rows, left, right):
+    paired = [row for row in rows if row.get(left) is not None and row.get(right) is not None]
+    return dict(n=len(paired), posts=[
+        {key: row.get(key) for key in ('video_id', 'published_at', 'age_hours', 'duration_seconds',
+                                      'format', 'retention_5s', 'bounce_2s', left, right)}
+        for row in paired
+    ])
+
+
+def account_history(records):
+    """Keep lifetime contribution, segmented observations and same-age samples separate."""
+    history = defaultdict(list)
+    for row in records:
+        history[(row['platform'], row.get('account_id') or 'UNKNOWN')].append(row)
+
+    for (platform, account), rows in sorted(history.items()):
+        latest = {}
+        latest_attributed = {}
+        for row in sorted(rows, key=lambda item: datetime.fromisoformat(item['observed_at']).timestamp()
+                          if item.get('observed_at') else float('-inf')):
+            latest[row['video_id']] = row
+            if (row.get('attribution_scope', 'lifetime') == 'lifetime'
+                    and row['attributed_followers'] is not None):
+                latest_attributed[row['video_id']] = row
+        posts = list(latest.values())
+        attribution = list(latest_attributed.values())
+        total = follower_contribution(attribution)
+        total['unknown_posts'] += len(posts) - len(attribution)
+        total['posts'] = len(posts)
+        buckets = defaultdict(list)
+        for row in posts:
+            observed = latest_attributed.get(row['video_id'])
+            row = dict(row, attributed_followers=observed['attributed_followers'] if observed else None,
+                       views=observed['views'] if observed else None)
+            period = (row.get('published_at') or 'UNKNOWN')[:7]
+            for key, tags in (
+                ('content', [row.get('content_family') or 'UNKNOWN']),
+                ('applications', row.get('applications') or ['UNKNOWN']),
+                ('principles', row.get('principles') or ['UNKNOWN']),
+                ('period', [period]),
+            ):
+                for label in set(tags):
+                    buckets[key, label].append(row)
+        contribution = defaultdict(dict)
+        for (dimension, label), group in sorted(buckets.items()):
+            contribution[dimension][label] = follower_contribution(group)
+
+        by_contribution = sorted(attribution, key=lambda row: -row['attributed_followers'])
+        by_efficiency = sorted((row for row in attribution if row['views']),
+                               key=lambda row: -row['per_thousand_views']['attributed_followers'])
+        # A latest catalog refresh can omit segmented fields. Use the last real
+        # segmented snapshot independently and keep its own observation clock.
+        segmented = {}
+        for row in sorted(rows, key=lambda row: row.get('age_hours') or 0):
+            if any(row.get(metric) is not None for metric in AUDIENCE_METRICS):
+                segmented[row['video_id']] = row
+        segment_rows = list(segmented.values())
+        windows = observation_windows(rows)
+        metrics = (*METRICS, *AUDIENCE_METRICS, 'follows_per_thousand_nonfan_views')
+        yield dict(
+            platform=platform, account_id=account, publications=len(posts), snapshots=len(rows),
+            lifetime=total, contribution=dict(contribution),
+            top_attributed=[row['video_id'] for row in by_contribution[:10]],
+            top_efficiency=[row['video_id'] for row in by_efficiency[:10]],
+            latest_metrics=observed_metrics(posts, metrics),
+            segmented_metrics=observed_metrics(segment_rows, metrics),
+            windows={hour: dict(posts=len(matched), metrics=observed_metrics(matched, metrics),
+                                fan_vs_recommendation=paired_metrics(
+                                    matched, 'fan_view_share', 'recommendation_share'),
+                                fan_vs_nonfan_views=paired_metrics(
+                                    matched, 'fan_views', 'nonfan_views'))
+                     for hour in FOLLOW_UP_HOURS
+                     for matched in [[row for key, row in windows.items() if key[-1] == hour]]},
+        )
 
 
 def main():
