@@ -66,6 +66,9 @@ class GrowthReportTests(unittest.TestCase):
                                       answers=dict.fromkeys(pacing.OPENING_QUESTIONS, 'UNKNOWN'),
                                       third_second_evidence=[],
                                       revision=dict(focus='Input', method='Show handle', candidate='Split view')),
+                  'opening_context': {'product_context': dict(
+                      status='OBSERVED', coverage='sampled_picture', time_range=[0, 0],
+                      observation='The first sampled frame shows a handle.')},
                   'knowledge_progression': dict(
                       coverage='sampled_picture', conclusion='Ports stay visible as the valve turns',
                       evidence=[
@@ -86,6 +89,8 @@ class GrowthReportTests(unittest.TestCase):
         self.assertEqual(goals['retention_2s']['editorial_review'][0]['revision']['candidate'], 'Split view')
         self.assertIsNone(goals['retention_5s']['editorial_review'])
         self.assertIsNone(goals['retention_2s']['actual_platform_rate'])
+        self.assertEqual(len(goals['opening_context']['editorial_review']), 1)
+        self.assertEqual(goals['opening_context']['audience_understanding'], 'UNKNOWN')
         route['opening_retention'] = goals
         text = gr.render_markdown(report)
         self.assertIn('首个潜在点赞点（sampled_picture） 0.25–0.5 秒。Overlap explains the flow', text)

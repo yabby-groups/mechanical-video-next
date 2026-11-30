@@ -226,8 +226,8 @@ def validate_product_plan(data, research=None):
     opening = data.get('subject_opening' if physical else 'product_opening', {})
     _required(opening, ('shot_id', 'time_range', 'subject_reveal' if physical else 'product_reveal', 'real_action', 'why_question', 'answer_promise'), 'Subject opening')
     first = shots[0]
-    if opening['shot_id'] != first['shot_id'] or not _interval(opening['time_range'], first['time_range']) or opening['time_range'][1] > 5:
-        raise ValueError('Product identity, real action and why must appear within first five seconds')
+    if opening['shot_id'] != first['shot_id'] or not _interval(opening['time_range'], first['time_range']):
+        raise ValueError('Bind the opening context to the first shot on the plan clock')
     if not ({'phenomenon','conditions'} if physical else {'whole_product', 'operation'}) <= set(first['comprehension']['recognition_relations']):
         raise ValueError('Opening cannot consist only of abstract moving parts')
     from .production_contract import creative_first
