@@ -309,6 +309,75 @@
           ]
         }
       }
+    },
+    "ef22f315695dca7d2b8ff9f49d3cf6ad1be26b83059d90d7818ad1b2e04cda96": {
+      "kind": "core",
+      "relations": {
+        "selector": {
+          "channels": [
+            "selector_x",
+            "old_tip",
+            "new_tip",
+            "ball_z",
+            "idler_angle"
+          ],
+          "events": [
+            {
+              "window": [
+                1,
+                120
+              ],
+              "ranges": {
+                "selector_x": [
+                  -2.17,
+                  -2.15
+                ],
+                "old_tip": [
+                  -2.33,
+                  -2.3
+                ]
+              }
+            },
+            {
+              "window": [
+                275,
+                330
+              ],
+              "ranges": {
+                "selector_x": [
+                  -0.005,
+                  0.005
+                ],
+                "new_tip": [
+                  -2.33,
+                  -2.25
+                ]
+              }
+            }
+          ]
+        },
+        "intro_deposition": {
+          "channels": [
+            "head_x",
+            "bed_y",
+            "depositing"
+          ],
+          "events": [
+            {
+              "window": [
+                30,
+                110
+              ],
+              "ranges": {
+                "depositing": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      }
     }
   },
   "presentation": {

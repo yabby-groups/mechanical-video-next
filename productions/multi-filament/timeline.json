@@ -38,20 +38,21 @@
         "id": "one-nozzle-1",
         "start_frame": 4,
         "deadline_frame": 152,
-        "text": "这台三维打印机只有一个喷嘴，怎么能在同一层里换好几种颜色？",
+        "text": "这台3D打印机只有一个喷嘴，怎么在同一层换几种颜色？",
         "knowledge_ids": [
           "one-nozzle"
         ],
         "subtitles": [
           {
-            "text": "这台三维打印机只有一个喷嘴，",
+            "text": "这台3D打印机只有一个喷嘴，",
             "offset_samples": 0
           },
           {
-            "text": "怎么能在同一层里换好几种颜色？",
-            "offset_samples": 112470
+            "text": "怎么在同一层换几种颜色？",
+            "offset_samples": 114182
           }
-        ]
+        ],
+        "spoken_text": "这台三滴打印机只有一个喷嘴，怎么在同一层换几种颜色？"
       },
       {
         "id": "one-nozzle-2",
