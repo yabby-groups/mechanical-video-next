@@ -1,0 +1,529 @@
+{
+  "creative": {
+    "phenomenon": "飞轮慢下来时，后轮仍向前转",
+    "question": "后轮为什么可以甩开飞轮继续向前？",
+    "decision": "同车轮建立空间参照，直接进轴心，两圈同转后同机位看越齿与重新接住。",
+    "research": {
+      "path": "research.md",
+      "sha256": "047cd3eea556a5012cc965d608d950262982313af53ced8a408efb7d2d43332c"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "cc47f4c41903abdb0e2161ac4877f7cbf2a06135d4d4482884866353523ae307"
+    },
+    "topic_selection": {
+      "decision": {
+        "topic": "bike-freewheel",
+        "mode": "exploration",
+        "decided_at": "2026-11-30T15:14:00+08:00",
+        "stock_hypothesis": "过往棘轮、传动题已见播放和收藏。自行车受众的现有兴趣 UNKNOWN。",
+        "growth_hypothesis": "能从骑行使用进入，借后轮超越和端面齿的轴向退让获得继续观看及分享。",
+        "verification": "按 24、72、168 小时同龄样本看播放、后段留存、收藏、分享和千播归因关注。",
+        "uncertainty": "题材需求与分发、观看时长影响仍需发布后验证。",
+        "compared": [
+          {
+            "topic": "bike-freewheel",
+            "content": "后轮和飞轮的速度反差让人先察觉，再看两圈齿怎样越齿",
+            "feasibility": "原厂 350 型号与 Ratchet 技术片覆盖结构关系，便于同轴建模和验证",
+            "disposition": "选择做完整流程试片"
+          },
+          {
+            "topic": "open-differential",
+            "content": "先看两轮不同路程，再揭示壳内一组齿如何同时公转和自转",
+            "feasibility": "同款桥壳、齿轮和实拍动作待核",
+            "disposition": "作为精妙机械对照"
+          },
+          {
+            "topic": "printer-bed-contact",
+            "content": "喷嘴碰床之后由哪处受力变化确认触点",
+            "feasibility": "待核具体 Nextruder 的模型和同代探测过程",
+            "disposition": "作为现代设备对照"
+          },
+          {
+            "topic": "lockstitch",
+            "content": "针回升时线竟被旋梭从下方接走，可继续看收环和送布",
+            "feasibility": "同机型柔性线运动和遮挡要求更高",
+            "disposition": "作为反直觉日常机构对照"
+          }
+        ]
+      }
+    },
+    "alternatives": [
+      {
+        "approach": "从爆炸拆解起步",
+        "decision": "把实际越过的运动摆在前面，再到轴心。"
+      }
+    ],
+    "selection_domain": {
+      "primary": "机械传动与精密机构",
+      "basis": "端面棘轮和超越离合",
+      "intended_audience": "骑车或对棘轮精巧设计好奇的观众"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "treatment.md",
+            "sha256": "cc47f4c41903abdb0e2161ac4877f7cbf2a06135d4d4482884866353523ae307"
+          },
+          "location": "末段",
+          "finding": "棘轮扳手和 CoreXY 在用户提供样本中累计播放高，皂液泵累计未过线但有归因关注。",
+          "implication": "保留熟悉的车轮作为参照，越齿后的轴向动作承担第二个发现。"
+        }
+      ],
+      "hypothesis": "由车轮进入棘轮接触的连续定位，与两种状态的同景别对照，能支持发现后的继续观看。",
+      "uncertainty": "该题材需求、分层兴趣、推荐及归因因果 UNKNOWN。",
+      "verification": "采抖音 24/72/168 小时的均播、后段曲线（可取得时）、收藏、分享、归因关注和累计播放。",
+      "shot_ids": [
+        "roll",
+        "position",
+        "drive",
+        "coast",
+        "rejoin"
+      ],
+      "experience": {
+        "source": {
+          "path": "learning.json",
+          "sha256": "991cf35bd3f2104ca2ee7722194755f9fa39e40bcd04dd487de0a89db1b804f4"
+        },
+        "strategy": "state-contrast-20261130",
+        "decision": "先展示两侧相对运动，再用相同尺度给出越齿与接合。"
+      }
+    }
+  },
+  "pacing": {
+    "roll": {
+      "watch_task": "飞轮慢下来时，后轮仍向前转",
+      "mechanical_event": "飞轮慢下来时，后轮仍向前转",
+      "camera_reason": "保留可比较的轮、载体或接触处。",
+      "exit_condition": "下一镜提供新的观察对象或比较状态。",
+      "increments": [
+        {
+          "id": "roll",
+          "discovery": "飞轮慢下来时，后轮仍向前转",
+          "evidence": "research.md",
+          "frames": [
+            39,
+            174
+          ],
+          "knowledge_id": "roll"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "roll-answer",
+          "kind": "answer",
+          "description": "飞轮慢下来时，后轮仍向前转",
+          "frames": [
+            39,
+            40
+          ],
+          "opening": true
+        }
+      ]
+    },
+    "position": {
+      "watch_task": "后轮和飞轮在花鼓内靠两圈端面齿相接",
+      "mechanical_event": "后轮和飞轮在花鼓内靠两圈端面齿相接",
+      "camera_reason": "保留可比较的轮、载体或接触处。",
+      "exit_condition": "下一镜提供新的观察对象或比较状态。",
+      "increments": [
+        {
+          "id": "position",
+          "discovery": "后轮和飞轮在花鼓内靠两圈端面齿相接",
+          "evidence": "research.md",
+          "frames": [
+            190,
+            351
+          ],
+          "knowledge_id": "position"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "position-answer",
+          "kind": "answer",
+          "description": "后轮和飞轮在花鼓内靠两圈端面齿相接",
+          "frames": [
+            190,
+            191
+          ],
+          "opening": true
+        }
+      ]
+    },
+    "parts": {
+      "watch_task": "拆出两圈棘轮和沿同一根轴摆放的弹簧",
+      "mechanical_event": "拆出两圈棘轮和沿同一根轴摆放的弹簧",
+      "camera_reason": "保留可比较的轮、载体或接触处。",
+      "exit_condition": "下一镜提供新的观察对象或比较状态。",
+      "increments": [
+        {
+          "id": "parts",
+          "discovery": "拆出两圈棘轮和沿同一根轴摆放的弹簧",
+          "evidence": "research.md",
+          "frames": [
+            367,
+            522
+          ],
+          "knowledge_id": "parts"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "parts-answer",
+          "kind": "answer",
+          "description": "拆出两圈棘轮和沿同一根轴摆放的弹簧",
+          "frames": [
+            367,
+            368
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "drive": {
+      "watch_task": "同相接合时橙圈带着蓝圈同转",
+      "mechanical_event": "同相接合时橙圈带着蓝圈同转",
+      "camera_reason": "保留可比较的轮、载体或接触处。",
+      "exit_condition": "下一镜提供新的观察对象或比较状态。",
+      "increments": [
+        {
+          "id": "drive",
+          "discovery": "同相接合时橙圈带着蓝圈同转",
+          "evidence": "research.md",
+          "frames": [
+            538,
+            717
+          ],
+          "knowledge_id": "drive"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "drive-answer",
+          "kind": "answer",
+          "description": "同相接合时橙圈带着蓝圈同转",
+          "frames": [
+            538,
+            539
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "coast": {
+      "watch_task": "后轮反超后，相对越齿让橙圈沿轴退让又复位",
+      "mechanical_event": "后轮反超后，相对越齿让橙圈沿轴退让又复位",
+      "camera_reason": "保留可比较的轮、载体或接触处。",
+      "exit_condition": "下一镜提供新的观察对象或比较状态。",
+      "increments": [
+        {
+          "id": "coast",
+          "discovery": "后轮反超后，相对越齿让橙圈沿轴退让又复位",
+          "evidence": "research.md",
+          "frames": [
+            733,
+            930
+          ],
+          "knowledge_id": "coast"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "coast-answer",
+          "kind": "answer",
+          "description": "后轮反超后，相对越齿让橙圈沿轴退让又复位",
+          "frames": [
+            733,
+            734
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "rejoin": {
+      "watch_task": "相位差缩小至两圈落座，从追赶转为共同传动",
+      "mechanical_event": "相位差缩小至两圈落座，从追赶转为共同传动",
+      "camera_reason": "保留可比较的轮、载体或接触处。",
+      "exit_condition": "下一镜提供新的观察对象或比较状态。",
+      "increments": [
+        {
+          "id": "rejoin",
+          "discovery": "相位差缩小至两圈落座，从追赶转为共同传动",
+          "evidence": "research.md",
+          "frames": [
+            946,
+            1116
+          ],
+          "knowledge_id": "rejoin"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "rejoin-answer",
+          "kind": "answer",
+          "description": "相位差缩小至两圈落座，从追赶转为共同传动",
+          "frames": [
+            946,
+            947
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "return": {
+      "watch_task": "回到后轮检查轮与飞轮在滑行中的相对运动",
+      "mechanical_event": "回到后轮检查轮与飞轮在滑行中的相对运动",
+      "camera_reason": "保留可比较的轮、载体或接触处。",
+      "exit_condition": "下一镜提供新的观察对象或比较状态。",
+      "increments": [
+        {
+          "id": "return",
+          "discovery": "回到后轮检查轮与飞轮在滑行中的相对运动",
+          "evidence": "research.md",
+          "frames": [
+            1132,
+            1311
+          ],
+          "knowledge_id": "return"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "return-answer",
+          "kind": "answer",
+          "description": "回到后轮检查轮与飞轮在滑行中的相对运动",
+          "frames": [
+            1132,
+            1133
+          ],
+          "opening": false
+        }
+      ]
+    }
+  },
+  "plan": {
+    "shots": [
+      {
+        "id": "roll",
+        "start_frame": 0,
+        "end_frame": 174,
+        "source_start_frame": 0,
+        "action_views": {
+          "roll": 0
+        }
+      },
+      {
+        "id": "position",
+        "start_frame": 174,
+        "end_frame": 351,
+        "source_start_frame": 0,
+        "action_views": {
+          "position": 0
+        }
+      },
+      {
+        "id": "parts",
+        "start_frame": 351,
+        "end_frame": 522,
+        "source_start_frame": 0
+      },
+      {
+        "id": "drive",
+        "start_frame": 522,
+        "end_frame": 717,
+        "source_start_frame": 0,
+        "action_views": {
+          "drive": 0
+        }
+      },
+      {
+        "id": "coast",
+        "start_frame": 717,
+        "end_frame": 930,
+        "source_start_frame": 0,
+        "action_views": {
+          "coast": 0
+        }
+      },
+      {
+        "id": "rejoin",
+        "start_frame": 930,
+        "end_frame": 1116,
+        "source_start_frame": 0,
+        "action_views": {
+          "rejoin": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 1116,
+        "end_frame": 1311,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "roll",
+        "start_frame": 0,
+        "end_frame": 174,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "218d51896c3326302c2cb201ced34533bef9cd5e2f4c67e496cca407f110e5eb"
+        },
+        "start_state": "可见起始装配",
+        "end_state": "飞轮慢下来时，后轮仍向前转",
+        "curve": "当前机械状态连续推进",
+        "constraints": "保持轴线和载体跟随关系。"
+      },
+      {
+        "id": "position",
+        "start_frame": 174,
+        "end_frame": 351,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "218d51896c3326302c2cb201ced34533bef9cd5e2f4c67e496cca407f110e5eb"
+        },
+        "start_state": "可见起始装配",
+        "end_state": "后轮和飞轮在花鼓内靠两圈端面齿相接",
+        "curve": "当前机械状态连续推进",
+        "constraints": "保持轴线和载体跟随关系。"
+      },
+      {
+        "id": "drive",
+        "start_frame": 522,
+        "end_frame": 717,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "218d51896c3326302c2cb201ced34533bef9cd5e2f4c67e496cca407f110e5eb"
+        },
+        "start_state": "可见起始装配",
+        "end_state": "同相接合时橙圈带着蓝圈同转",
+        "curve": "当前机械状态连续推进",
+        "constraints": "保持轴线和载体跟随关系。"
+      },
+      {
+        "id": "coast",
+        "start_frame": 717,
+        "end_frame": 930,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "218d51896c3326302c2cb201ced34533bef9cd5e2f4c67e496cca407f110e5eb"
+        },
+        "start_state": "可见起始装配",
+        "end_state": "后轮反超后，相对越齿让橙圈沿轴退让又复位",
+        "curve": "当前机械状态连续推进",
+        "constraints": "保持轴线和载体跟随关系。"
+      },
+      {
+        "id": "rejoin",
+        "start_frame": 930,
+        "end_frame": 1116,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "218d51896c3326302c2cb201ced34533bef9cd5e2f4c67e496cca407f110e5eb"
+        },
+        "start_state": "可见起始装配",
+        "end_state": "相位差缩小至两圈落座，从追赶转为共同传动",
+        "curve": "当前机械状态连续推进",
+        "constraints": "保持轴线和载体跟随关系。"
+      },
+      {
+        "id": "return",
+        "start_frame": 1116,
+        "end_frame": 1311,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "218d51896c3326302c2cb201ced34533bef9cd5e2f4c67e496cca407f110e5eb"
+        },
+        "start_state": "可见起始装配",
+        "end_state": "回到后轮检查轮与飞轮在滑行中的相对运动",
+        "curve": "当前机械状态连续推进",
+        "constraints": "保持轴线和载体跟随关系。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "roll-0",
+        "text": "自行车松开脚，后轮还在转，飞轮却能慢下来。",
+        "start_frame": 4,
+        "deadline_frame": 162,
+        "knowledge_ids": [
+          "roll"
+        ]
+      },
+      {
+        "id": "position-0",
+        "text": "答案就在后轮轴心，两圈齿分别连着飞轮和后轮。",
+        "start_frame": 178,
+        "deadline_frame": 340,
+        "knowledge_ids": [
+          "position"
+        ]
+      },
+      {
+        "id": "parts-0",
+        "text": "从轴上取出来，每一圈背后，都有一个弹簧往中间推。",
+        "start_frame": 363,
+        "deadline_frame": 512,
+        "knowledge_ids": [
+          "parts"
+        ]
+      },
+      {
+        "id": "drive-0",
+        "text": "一踩，橙圈的齿同时咬住，带蓝圈一起转。",
+        "start_frame": 527,
+        "deadline_frame": 700,
+        "knowledge_ids": [
+          "drive"
+        ]
+      },
+      {
+        "id": "coast-0",
+        "text": "蓝圈超过橙圈，斜面就顶开橙圈，越过一齿再弹回。",
+        "start_frame": 719,
+        "deadline_frame": 926,
+        "knowledge_ids": [
+          "coast"
+        ]
+      },
+      {
+        "id": "rejoin-0",
+        "text": "重新踩，橙圈追上就咬住，后轮又被带动。",
+        "start_frame": 934,
+        "deadline_frame": 1101,
+        "knowledge_ids": [
+          "rejoin"
+        ]
+      },
+      {
+        "id": "return-0",
+        "text": "这款有三十六个齿。每越过一齿，棘轮就起落一次。",
+        "start_frame": 1122,
+        "deadline_frame": 1293,
+        "knowledge_ids": [
+          "return"
+        ]
+      }
+    ],
+    "frame_count": 1311
+  }
+}

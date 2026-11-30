@@ -1,0 +1,106 @@
+{
+  "title": "松开脚后，自行车后轮为什么还能转？",
+  "output": "自行车后轮为什么还能转.mp4",
+  "timeline": "timeline.json",
+  "composition": "ffmpeg",
+  "preview_step": 5,
+  "bgm": "assets/audio/bgm/starter/quiet-link-discovery.flac",
+  "shots": [
+    {
+      "id": "roll",
+      "frames": 174,
+      "source_frames": 174,
+      "scene_shot": 0,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "position",
+      "frames": 177,
+      "source_frames": 177,
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "parts",
+      "frames": 171,
+      "source_frames": 171,
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "scene.py"
+      ],
+      "scene": "exploded_scene.py",
+      "labels": [
+        [
+          0.25,
+          5.2,
+          "两圈端面齿 · 两枚弹簧"
+        ]
+      ]
+    },
+    {
+      "id": "drive",
+      "frames": 195,
+      "source_frames": 195,
+      "scene_shot": 3,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "scene.py"
+      ],
+      "scene": "exploded_scene.py",
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "coast",
+      "frames": 213,
+      "source_frames": 213,
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "scene.py"
+      ],
+      "scene": "exploded_scene.py",
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "rejoin",
+      "frames": 186,
+      "source_frames": 186,
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "scene.py"
+      ],
+      "scene": "exploded_scene.py",
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "return",
+      "frames": 195,
+      "source_frames": 195,
+      "scene_shot": 6,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

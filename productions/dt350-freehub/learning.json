@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "built_at": "2026-11-30T07:50:20.898437+00:00",
+  "evidence_policy": "同龄组用于描述相关性。累计榜单与未知龄期样本用于发掘案例。创作假设由实际发布数据复验。",
+  "coverage": [
+    {
+      "account": "channel-export",
+      "format": "video",
+      "snapshots": 387,
+      "age_windows": {
+        "24": {
+          "posts": 2,
+          "views": {
+            "n": 2,
+            "median": 1527.0
+          },
+          "follows_per_thousand_views": {
+            "n": 2,
+            "median": 2.2388823835203553
+          }
+        },
+        "72": {
+          "posts": 2,
+          "views": {
+            "n": 2,
+            "median": 2901.5
+          },
+          "follows_per_thousand_views": {
+            "n": 2,
+            "median": 1.0192157595184441
+          }
+        },
+        "168": {
+          "posts": 2,
+          "views": {
+            "n": 2,
+            "median": 2127.5
+          },
+          "follows_per_thousand_views": {
+            "n": 2,
+            "median": 2.8128647925214683
+          }
+        }
+      },
+      "unknown_collection_time_posts": 0
+    }
+  ],
+  "observations": [
+    {
+      "account": "channel-export",
+      "format": "UNKNOWN",
+      "ranking_scope": "collection_time_unknown",
+      "cases": {
+        "high_views": [
+          {
+            "video_id": "export:d6e4ceed66dcec35a0b06783",
+            "topic": "CoreXY运动原理",
+            "content_family": null,
+            "age_hours": null,
+            "views": 22931.0,
+            "title": "CoreXY运动原理"
+          },
+          {
+            "video_id": "export:97cdfb7985e65a3a4422168d",
+            "topic": "棘轮扳手",
+            "content_family": null,
+            "age_hours": null,
+            "views": 8671.0,
+            "title": "棘轮扳手"
+          }
+        ],
+        "high_follows": [
+          {
+            "video_id": "export:d6e4ceed66dcec35a0b06783",
+            "topic": "CoreXY运动原理",
+            "content_family": null,
+            "age_hours": null,
+            "attributed_followers": 37.0,
+            "title": "CoreXY运动原理"
+          },
+          {
+            "video_id": "export:074530fed6745e61ed46dd8d",
+            "topic": "旋转拖把",
+            "content_family": null,
+            "age_hours": null,
+            "attributed_followers": 9.0,
+            "title": "旋转拖把"
+          }
+        ],
+        "high_saves": [],
+        "low_views": [
+          {
+            "video_id": "export:2d66c77179766e9f3a19691a",
+            "topic": "打印机取纸",
+            "content_family": null,
+            "age_hours": null,
+            "views": 479.0,
+            "title": "打印机取纸"
+          },
+          {
+            "video_id": "export:803b2eb865137a895fb144df",
+            "topic": "门把手",
+            "content_family": null,
+            "age_hours": null,
+            "views": 566.0,
+            "title": "门把手"
+          }
+        ]
+      },
+      "case_characteristics": {
+        "high_views": {
+          "domain": {},
+          "principle": {},
+          "strategy": {}
+        },
+        "high_follows": {
+          "domain": {},
+          "principle": {},
+          "strategy": {}
+        },
+        "high_saves": {
+          "domain": {},
+          "principle": {},
+          "strategy": {}
+        },
+        "low_views": {
+          "domain": {},
+          "principle": {},
+          "strategy": {}
+        }
+      },
+      "recent_same_age_weeks": {
+        "24": {},
+        "72": {},
+        "168": {}
+      }
+    },
+    {
+      "account": "channel-export",
+      "format": "video",
+      "ranking_scope": "cumulative_varied_age",
+      "cases": {
+        "high_views": [
+          {
+            "video_id": "7702807987345214754",
+            "topic": "只转一台电机，喷头竟然斜着走",
+            "content_family": "机械系列",
+            "age_hours": 684.1395263888888,
+            "views": 22880.0,
+            "title": "只转一台电机，喷头竟然斜着走？ 一台管左右，一台管前后？CoreXY 的两台电机可不是这样分工的。沿着皮带，看两路输入怎样配合，让喷头从斜线走成直线。 君哥拆机器 EP0"
+          },
+          {
+            "video_id": "7705404463594474793",
+            "topic": "棘轮扳手怎么做到一程传力、一程空回",
+            "content_family": "机械系列",
+            "age_hours": 516.2111930555556,
+            "views": 8654.0,
+            "title": "棘轮扳手怎么做到一程传力、一程空回？ 咬住时传力，回扳时越齿，再重新咬合。 看懂棘爪，才明白棘轮扳手为什么能来回拧。 日常机械01｜原理教学三维重建，非特定商品实测。AI"
+          }
+        ],
+        "high_follows": [
+          {
+            "video_id": "7702807987345214754",
+            "topic": "只转一台电机，喷头竟然斜着走",
+            "content_family": "机械系列",
+            "age_hours": 684.1395263888888,
+            "attributed_followers": 36.0,
+            "title": "只转一台电机，喷头竟然斜着走？ 一台管左右，一台管前后？CoreXY 的两台电机可不是这样分工的。沿着皮带，看两路输入怎样配合，让喷头从斜线走成直线。 君哥拆机器 EP0"
+          },
+          {
+            "video_id": "7708765655507406115",
+            "topic": "手没拧，拖把怎么转了",
+            "content_family": "机械系列",
+            "age_hours": 298.8264708333333,
+            "attributed_followers": 9.0,
+            "title": "手没拧，拖把怎么转了？上提为何不倒转？ 往下压会转，往上提却不把拖把头带着倒转，关键是两步：螺旋配合把直线运动变成旋转，单向传动负责下压传力、上提允许相对转动。用三维动画"
+          }
+        ],
+        "high_saves": [
+          {
+            "video_id": "7702807987345214754",
+            "topic": "只转一台电机，喷头竟然斜着走",
+            "content_family": "机械系列",
+            "age_hours": 684.1395263888888,
+            "saves": 222.0,
+            "title": "只转一台电机，喷头竟然斜着走？ 一台管左右，一台管前后？CoreXY 的两台电机可不是这样分工的。沿着皮带，看两路输入怎样配合，让喷头从斜线走成直线。 君哥拆机器 EP0"
+          },
+          {
+            "video_id": "7705404463594474793",
+            "topic": "棘轮扳手怎么做到一程传力、一程空回",
+            "content_family": "机械系列",
+            "age_hours": 516.2111930555556,
+            "saves": 29.0,
+            "title": "棘轮扳手怎么做到一程传力、一程空回？ 咬住时传力，回扳时越齿，再重新咬合。 看懂棘爪，才明白棘轮扳手为什么能来回拧。 日常机械01｜原理教学三维重建，非特定商品实测。AI"
+          }
+        ],
+        "low_views": [
+          {
+            "video_id": "7710950478116310299",
+            "topic": "手一松，把手怎么回正",
+            "content_family": "机械系列",
+            "age_hours": 184.7475,
+            "views": 566.0,
+            "title": "手一松，把手怎么回正？ 门把手按下去以后，谁把它推回水平？拆开底座，看看这根只占半圈的压簧，怎么借一片拨片把方轴转回去。 \n君哥拆机器｜原创三维动画，AI 合成配音。 \n"
+          },
+          {
+            "video_id": "7713199830771846440",
+            "topic": "拧一下瓶底，胡椒为什么就磨粗了",
+            "content_family": "机械系列",
+            "age_hours": 39.25972222222222,
+            "views": 573.0,
+            "title": "拧一下瓶底，胡椒为什么就磨粗了？ 同一瓶胡椒，一档像细砂，六档却能磨出碎块。把瓶底切开，看看同样大的碎粒，为什么能从一边掉下去，在另一边还得再磨一轮。 \n你撒胡椒时喜欢细"
+          }
+        ]
+      },
+      "case_characteristics": {
+        "high_views": {
+          "domain": {
+            "五金工具": 2,
+            "机械传动与精密机构": 1,
+            "精巧日常机构": 1,
+            "家居生活": 1
+          },
+          "principle": {
+            "传动": 4,
+            "锁止": 2,
+            "运动转换": 1,
+            "摩擦耦合": 1,
+            "储能释放": 1
+          },
+          "strategy": {}
+        },
+        "high_follows": {
+          "domain": {
+            "机械传动与精密机构": 2,
+            "家居生活": 2,
+            "精巧日常机构": 1
+          },
+          "principle": {
+            "传动": 4,
+            "运动转换": 2,
+            "密封": 1,
+            "流体机械": 1,
+            "热交换": 1
+          },
+          "strategy": {}
+        },
+        "high_saves": {
+          "domain": {
+            "家居生活": 3,
+            "机械传动与精密机构": 1,
+            "五金工具": 1
+          },
+          "principle": {
+            "运动转换": 3,
+            "传动": 3,
+            "锁止": 1,
+            "阻尼": 1,
+            "力的转换": 1
+          },
+          "strategy": {}
+        },
+        "low_views": {
+          "domain": {
+            "建筑家具五金": 2,
+            "精巧日常机构": 2,
+            "家居生活": 1
+          },
+          "principle": {
+            "运动转换": 2,
+            "储能释放": 1,
+            "切削": 1,
+            "精密控制": 1,
+            "锁止": 1
+          },
+          "strategy": {}
+        }
+      },
+      "recent_same_age_weeks": {
+        "24": {
+          "2026-W47": {
+            "n": 1,
+            "median": 2426.0
+          },
+          "2026-W48": {
+            "n": 1,
+            "median": 628.0
+          }
+        },
+        "72": {
+          "2026-W46": {
+            "n": 2,
+            "median": 2901.5
+          }
+        },
+        "168": {
+          "2026-W46": {
+            "n": 1,
+            "median": 2434.0
+          },
+          "2026-W47": {
+            "n": 1,
+            "median": 1821.0
+          }
+        }
+      }
+    }
+  ],
+  "experiments": [
+    {
+      "id": "state-contrast-20261130",
+      "status": "hypothesis",
+      "topics": [
+        "bike-freewheel",
+        "open-differential",
+        "lockstitch",
+        "printer-bed-contact"
+      ],
+      "hypothesis": "用可以辨认的使用动作展示相对运动，把首层因果放在局部运动中揭晓，之后对照另一种工作状态，能提高第一层答案以后的观看和收藏。",
+      "basis": "用户快照中 CoreXY 有 22931 播放和 37 涨粉，棘轮扳手有 8671 播放和 7 涨粉。原厂星形棘轮动画提供同轴接合与越齿的结构依据。各历史样本龄期、曝光、观众组成有缺口。",
+      "decision": "先测试 DT Swiss 350 的轮与飞轮追赶，之后对比接合和越齿。保留皂液泵在 1848 播放获得 8 涨粉这一反例，继续测试可见的使用问题。",
+      "measure": "24、72、168 小时按视频时长分组比较均播、达到首层答案后的留存曲线、收藏、分享及千次播放归因关注。",
+      "recorded_at": "2026-11-30T07:50:20.898437+00:00"
+    },
+    {
+      "id": "early-retention-only-20261130",
+      "status": "mixed",
+      "topics": [],
+      "hypothesis": "改善前五秒会同时改善触达和涨粉。",
+      "basis": "11 月 29 日账号平均观看与 5 秒完播好于前一日，同时播放减少。胡椒的 2 秒与 5 秒指标好于历史过线组中位数，11 月 30 日仅采到累计 573 播放。",
+      "decision": "继续看前段，同时在后段设定独立的观看假设，记录推荐曝光和来源。",
+      "measure": "同龄同类视频的推荐曝光、5 秒后留存、7 日播放和归因关注。",
+      "outcome_evidence": "docs/plans/operations-growth-review-20261130.md，逐篇对照跨龄期，结论为混合观测，因果未知。",
+      "recorded_at": "2026-11-30T07:33:42.238445+00:00"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "047cd3eea556a5012cc965d608d950262982313af53ced8a408efb7d2d43332c"
+  },
+  "claims": {
+    "ratchet": {
+      "quote": "两圈齿的驱动面在接合状态同时传力",
+      "source": "https://www.dtswiss.com/en/wheels/wheels-technology/ratchet-technology",
+      "expectation": "起步、超越和重新接合时保持两圈齿与对应载体的角相位及正确轴向间隙。"
+    }
+  },
+  "shots": {
+    "5854c59af956af8aa8d43be91605f1a90ddd3fa9bde21c765a495d108b68ed48": {
+      "kind": "core",
+      "relations": {
+        "ratchet": {
+          "channels": [
+            "gap",
+            "phase"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gap": [
+                  0,
+                  1e-06
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "gap": [
+                  0.055,
+                  0.106
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "830c2eb5b0c85ce6a5f8715427bc61049f8143e945e7ee31fd0869f576d0fe76": {
+      "kind": "core",
+      "relations": {
+        "ratchet": {
+          "channels": [
+            "gap",
+            "phase"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gap": [
+                  0,
+                  1e-06
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "7aac79c3e466f48ca3a2077d0cba7eb305d8dab1cef908601281687441402a5e": {
+      "kind": "auxiliary",
+      "basis": "爆炸图为教学拆解，无运转和接触声明。"
+    },
+    "98acdd34e1121bf9d2c69caad5a242b6b031c82227deefd6bb048cd6e0715538": {
+      "kind": "core",
+      "relations": {
+        "ratchet": {
+          "channels": [
+            "gap",
+            "phase"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gap": [
+                  0,
+                  1e-06
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "78813ccbb4c5cb98ec97045be4e6444ffd64d49a43057b81d63dd98bf31e313b": {
+      "kind": "core",
+      "relations": {
+        "ratchet": {
+          "channels": [
+            "gap",
+            "phase"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gap": [
+                  0.055,
+                  0.106
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "da849bd5feaa7b86bcaa9d3ba426d6702a276cb9d022d18157b990ce17daabd4": {
+      "kind": "core",
+      "relations": {
+        "ratchet": {
+          "channels": [
+            "gap",
+            "phase"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gap": [
+                  0.075,
+                  0.095
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "gap": [
+                  0,
+                  1e-06
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "4d8ec178b100c78a91d3bfc93a007b82219c7530eb273cf05a26387775cb3d03": {
+      "kind": "core",
+      "relations": {
+        "ratchet": {
+          "channels": [
+            "gap",
+            "phase"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gap": [
+                  0.055,
+                  0.106
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  },
+  "verifier_sha256": "ac639dba70005a20dd6b2de4bf759ad4b2930c8601c269fd7f112ab7d0bcfe0b",
+  "presentation": {
+    "677ac02628fe336c267d30582b9790aeed8da16ab4dcba47ea3bd5c25b56dcd2": {
+      "0": "独立 0.3 秒帧辨认后轮及飞轮。源动作对同转及车轮越过飞轮作逐子帧检查。",
+      "1": "独立 7 秒帧见壳体剖面、飞轮组、共同轴线及接合位置的蓝橙齿圈。",
+      "3": "17.4、17.5 秒高清帧中双齿圈交齿、外侧弹簧就位。独立求值显示两载体同相转动。",
+      "4": "24、29 秒高清帧中两色齿圈可见且齿面错开。独立逐子帧轨迹检查轴向退让及恢复。",
+      "5": "35 秒高清帧中橙、蓝齿圈重新靠拢。独立轨迹检查从退让到归零，齿面接触见射线检查。",
+      "6": "41 秒独立帧回到轮、飞轮及各自位置参照。原厂 36 SL 版本确认齿数。"
+    }
+  }
+}
