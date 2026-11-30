@@ -160,7 +160,17 @@ def load_joint_edit(episode, edit):
 def measure_joint_narration(episode, edit, plan, output):
     if 'voice_direction' not in edit:
         profile = effective_profile({'narration_profile': 'config/narration-neil.json'})
-        return joint.measure(plan, lambda words: sentence(words, profile), output, source_root=episode)
+
+        def speak(row):
+            text = row.get('spoken_text', row['text'])
+            if not isinstance(text, str) or not text.strip():
+                raise ValueError(f"Invalid Neil synthesis text for {row['id']}")
+            audio, cache = sentence(text, profile)
+            if text != row['text']:
+                cache = dict(cache, spoken_text=text)
+            return audio, cache, 0, 0
+
+        return joint.measure(plan, None, output, directed_sentence=speak, source_root=episode)
 
     from .directed_narration import measure
     from .voice_engines import Synthesizer, load_profile
