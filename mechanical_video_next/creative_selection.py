@@ -36,7 +36,7 @@ MECHANICAL_CRITERIA = ('positioning', 'mechanical_object', 'core_question', 'int
 
 def episode_direction(document, *, episode):
     """Consume the lightweight editorial decision on the executable edit."""
-    from . import joint_timeline as joint, pacing
+    from . import content_experience, joint_timeline as joint, pacing
 
     direction = document['creative']
     if (not pacing.text_fields(direction, ('phenomenon', 'question', 'decision'))
@@ -57,6 +57,9 @@ def episode_direction(document, *, episode):
         raise ValueError('Record the editorial tradeoff for each alternative explored')
 
     history = direction['operations']
+    content_experience.check_episode(history, episode=episode)
+    if 'treatment' in direction:
+        joint.bound(direction['treatment'], root=episode)
     observations = history['observations']
     if not isinstance(observations, list):
         raise ValueError('Operations observations must be a list')

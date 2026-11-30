@@ -58,7 +58,7 @@ CONTENT_REVIEW_FIELDS = {
     'padding': '无效延长',
     'formal_duration_fit': '成片时长与内容定位',
 }
-OPPORTUNITIES = {'like': '点赞', 'follow': '关注', 'comment': '评论', 'save': '收藏'}
+OPPORTUNITIES = {'like': '点赞', 'follow': '关注', 'comment': '评论', 'save': '收藏', 'share': '分享'}
 
 
 def opening_goals(duration, review=None):

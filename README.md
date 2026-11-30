@@ -1,6 +1,6 @@
 # Mechanical Video Next
 
-「君哥拆机器」的机械拆解与工作原理科普视频生产工具。
+「君哥拆机器」拆开机器，发现那些不可思议的机械设计。
 
 从选题出发，查清具体型号的结构与动作，联合编写旁白、分镜和动画，再完成配音、字幕、剪辑和混音。新片以原创三维机械画面为主，按知识表达需要使用二维和分层动画。 [制作契约](docs/production-contract.md)
 
@@ -25,7 +25,7 @@ uv run python -m mechanical_video_next produce --episode productions/mx-blue-swi
 
 青轴示例从白色滑块突跳切入，继续追声源、触点、回位、红轴对比及触发行程。用剪辑 JSON 的 `timeline` 引入联合时间轴。画面切点、逐句 Neil 配音、机械动作源及拟音各用自己的区间。`creative` 存放选题、研究、运营证据与创意取舍，`pacing` 记录镜头给观众的新发现。历史剪辑仍可将旁白按空行分镜、每行一条字幕。 [示例时间轴](productions/mx-blue-switch/timeline.json)
 
-正式入口在渲染前检查实测时间轴，导出后复核画面流。默认至少 60 秒，常规参考 120–180 秒，知识丰富的复杂题材参考 180–300 秒。动稿可短于 60 秒，用户明确要求超短成片时使用 `--allow-short`。
+正式入口在渲染前检查实测时间轴，导出后复核画面流。当前单集入口根据故事、动作和观察时间确定成片长度。旧剪辑和历史账本沿用各自的版本规则。
 
 成片和字幕输出至 `output/<本集目录名>/`。可用 `--work-dir` 指定逐镜头缓存来复用渲染结果，有 `creative` 的新片默认将预演和缓存保存在 `work/<本集目录名>/episode/`，历史剪辑未指定时用临时工作目录。模型、已完成视频与生产缓存按 [配置边界](config/README.md) 保存。CAD 工具可用 `uv sync --extra cad --locked` 安装。
 
@@ -34,6 +34,16 @@ uv run python -m mechanical_video_next produce --episode productions/mx-blue-swi
 ## 发布后运营复盘
 
 使用 `uv run --locked python -m mechanical_video_next.feedback --input observations.json --output cohorts.json --cohorts` 汇总真实记录。输入为 JSON 列表，每条代表一个作品在一个平台及一个时刻的快照。使用 `platform`、`account_id`、`video_id`、带时区的 `published_at` 和 `observed_at` 匹配，给 `selection_domain` 写领域和依据。累计快照和同龄窗口分别输出，缺失指标保留空值及样本量。历史记录可只附实际现存的运营证据。本机私有数据保存在仓库外或忽略目录。Producer 从相关复盘选择证据，将其定位、影响和发布验证方式记入本集 `creative.operations`。
+
+```sh
+uv run python -m mechanical_video_next import-operations ~/Downloads/douyin-works.csv \
+  --observed-at '2026-11-30T11:51:00+08:00' \
+  --source 'https://creator.douyin.com/creator-micro/content/manage'
+uv run python -m mechanical_video_next produce --next-topic
+uv run python -m mechanical_video_next import-operations --topic-id bike-freewheel --excerpt work/experience.json
+```
+
+`import-operations` 读取 CSV、XLSX、Markdown 或既有反馈 JSON。填写实际后台采集时间，缺失时省略参数。使用 `--sheet` 选择多工作表中的作品页，`--mapping` JSON 指定非标准字段，`--columns` JSON 数组声明无表头文件已确认的列。未映射原值保存为 `unmapped_fields`。复查 24、72、168 小时窗口及字段样本量。平台 ID 用文本保存。可通过现有反馈 JSON 的 `local_media`、`published_media`、`timeline`、`blueprint` 哈希及 `production_task`、`upload_version`、`creative_strategy` 关联制作。将本集用到的摘要固定在 `creative.operations.experience`，填写 `source`、实验 ID `strategy` 与具体修改 `decision`，并用现有 `shot_ids` 标明镜头。后续通过 `--experiments` 追加实验状态和证据。存储及字段说明见 [内容学习](docs/content-experience.md)。
 
 ## 比较动稿并局部换镜
 
@@ -44,7 +54,7 @@ uv run python -m mechanical_video_next produce --episode productions/drawer-slid
 uv run python -m mechanical_video_next opening-analysis "开场动稿.mp4" --clips work/opening --through 12 --phone-preview work/opening --output work/opening/analysis.json
 ```
 
-备选剪辑 JSON 可指定 `narration`。逐镜可用 `scene` 换 Blender 脚本、`scene_shot` 选用源脚本的镜号、`scene_inputs` 声明影响画面的相对路径依赖。场景接收 `--preview` 时按固定间隔输出低分辨率帧，默认每 5 帧采样，必要时用 `preview_step` 与场景约定匹配。相同工作目录优先复用已有高清镜头，预演的剪辑文件单独写入 `preview/`。新片省略 `--preview-shots` 时进入全片预演及复查流程。正式成片通常至少 60 秒，按题材深度决定片长。60 秒以下在当前入口提示复核内容，既有账本的时长版本继续用于原任务。旧剪辑可按原方式省略该参数渲染成片。
+备选剪辑 JSON 可指定 `narration`。逐镜可用 `scene` 换 Blender 脚本、`scene_shot` 选用源脚本的镜号、`scene_inputs` 声明影响画面的相对路径依赖。场景接收 `--preview` 时按固定间隔输出低分辨率帧，默认每 5 帧采样，必要时用 `preview_step` 与场景约定匹配。相同工作目录优先复用已有高清镜头，预演的剪辑文件单独写入 `preview/`。新片省略 `--preview-shots` 时进入全片预演及复查流程。旧剪辑可按原方式省略该参数渲染成片。
 
 解释镜头可在 `shots[]` 写入 `graphic`，使用现有 Remotion 的 `diagram`、`comparison`、`chart`、`timeline` 或 `data_animation`。动态图的关键帧时间以本镜秒数为基准。联合剪辑按预定的画面区间渲染图解，连续旁白可跨越图解切点。图解按参数、镜长及 Remotion 源文件复用缓存，同时支持 Remotion 和 FFmpeg 剪辑。
 
@@ -54,7 +64,7 @@ uv run python -m mechanical_video_next opening-analysis "开场动稿.mp4" --cli
 
 `opening-analysis` 绑定 MP4 SHA-256，定位默认音轨和字幕流，导出 2、5、10 秒及 `--through` 指定区间。`--phone-preview` 另存全长 384 像素宽的原速 MP4，保留默认音轨和已有字幕，报告记录预览分辨率和文件哈希。高清制作前用它检查主体、接触、状态对照和字幕。用 `--sha256` 核对版本，用 `--review` 导入同一 MP4 的带时码观察。用 `opening_context` 记录跨窗的实看片段。各问题填 `"UNKNOWN"` 或带 `observation`、`status`、`coverage`、`time_range` 的观察。可用 `sampled_picture`、`continuous_picture`、`continuous_av`、`listening` 和手机尺寸的 `phone_sampled_picture`、`phone_continuous_picture` 标注相应覆盖。首段旁白用实际听审，动作观察时间与因果次序用连续看片。确认要修的问题填 `ISSUE` 和 `next_step`，进入原有 Producer 问题复查。其他有据观察用 `OBSERVED`。手动 `audience-review` 检查实际开场语境、前段知识、潜在互动及整片兑现。旧账本的 `python -m mechanical_video_next.growth_report` 可引用与该版本绑定的 `opening-review*.json`。 [活动扳手与摆头削皮器的画面验证](docs/productions/visual-expression-validation-20261126.md)
 
-在 `knowledge_progression.evidence` 记录原片时间区间和可见依据。`opportunities` 用 `kind`、证据下标 `evidence` 和 `reason` 记录潜在赞、评、藏、关。`takeaways` 沿用证据下标和理由，可记录获得感 `gain`、惊喜感 `surprise`、表达力 `expression`、感染力 `resonance`、后段发现 `later_discovery`、删减 `over_trimmed`、无效延长 `padding` 和正式时长 `formal_duration_fit`。原有知识、实用、丰富度、总结、系列和收藏字段仍可用，缺少依据时写 `UNKNOWN`。 [发布后复盘模板](docs/douyin-post-review.md) · [滑轨和滚轮回归](docs/productions/audience-growth-regression.md) · [水龙头开场回归](docs/productions/faucet-opening-retention-regression.md)
+在 `knowledge_progression.evidence` 记录原片时间区间和可见依据。`opportunities` 用 `kind`、证据下标 `evidence` 和 `reason` 记录潜在赞、评、藏、分享和关注。`takeaways` 沿用证据下标和理由，可记录获得感 `gain`、惊喜感 `surprise`、表达力 `expression`、感染力 `resonance`、后段发现 `later_discovery`、删减 `over_trimmed`、无效延长 `padding` 和正式时长 `formal_duration_fit`。原有知识、实用、丰富度、总结、系列和收藏字段仍可用，缺少依据时写 `UNKNOWN`。 [发布后复盘模板](docs/douyin-post-review.md) · [滑轨和滚轮回归](docs/productions/audience-growth-regression.md) · [水龙头开场回归](docs/productions/faucet-opening-retention-regression.md)
 
 ## 导演式配音
 

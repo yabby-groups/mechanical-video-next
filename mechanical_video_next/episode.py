@@ -14,7 +14,7 @@ from mechanical_video_next.audio_acceptance import decode_aac
 from mechanical_video_next.blender_runtime import BlenderFailure, blender_executable, run_blender
 from mechanical_video_next.director_audio import aac_hash, mux_picture
 from mechanical_video_next.production_contract import (
-    FORMAL_DURATION_FIELD, FORMAL_DURATION_TARGET, FORMAL_DURATION_VERSION,
+    FORMAL_DURATION_FIELD, FORMAL_DURATION_VERSION,
     validate_formal_duration,
 )
 from mechanical_video_next.remotion_build import VISUAL_SOURCES, render
@@ -1013,9 +1013,6 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
             return preview
         if review['unobserved']:
             print('Producer observation coverage incomplete: ' + ', '.join(review['unobserved']))
-        if not allow_short and document['plan']['frame_count'] < FORMAL_DURATION_TARGET * FPS:
-            print(f'Editorial review: the complete film is shorter than the usual {FORMAL_DURATION_TARGET} seconds. '
-                  'Check whether the subject supports further relevant discoveries.')
         output = render_into(work, None)
         writejson(output.with_suffix('.audience.json'),
                   dict(review, final_media=joint.binding(output), creative=document['creative']))

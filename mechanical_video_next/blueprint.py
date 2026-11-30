@@ -75,7 +75,7 @@ def validate_story_preview(data, media, *, treatment=None, task=None):
         joint.validate_rendered_audio(films[0], plan, measured)
 
 
-def validate(data):
+def validate(data, *, source_root=Path('.')):
     """Validate the executable subset; no claim of scientific/media acceptance."""
     from .three_d import validate_config
     validate_config(data)
@@ -112,6 +112,10 @@ def validate(data):
         validate_product_plan(data)
     if not isinstance(data.get('shots'), list) or not data['shots']:
         raise ValueError('Nonempty structured shots required')
+    if 'operations' in data:
+        from .content_experience import check_episode
+
+        check_episode(data['operations'], episode=source_root)
     if data.get('content_policy_version') == 1:
         from .growth import validate_contract
         validate_contract(data)
@@ -182,7 +186,7 @@ def compile_config(blueprint, base, output, draft=False):
     data, cfg = json.loads(blueprint.read_text()), json.loads(base.read_text())
     from .three_d import validate_config
     validate_config(cfg)
-    validate(data)
+    validate(data, source_root=blueprint.parent)
     from . import joint_timeline as joint
     from . import director
     shared = joint.enabled(data)
@@ -289,6 +293,8 @@ def compile_config(blueprint, base, output, draft=False):
     else:
         for key in (joint.FIELD, 'timeline', 'measured_timeline'):
             result.pop(key, None)
+    if 'operations' in data:
+        result['operations'] = copy.deepcopy(data['operations'])
     from . import director_audio
     for key in director_audio.POLICY_FIELDS:
         result.pop(key, None)
@@ -446,7 +452,7 @@ def sampled_run(args, log, metrics):
 
 def animatic(blueprint, output):
     blueprint, output = Path(blueprint).resolve(), Path(output).resolve()
-    data = json.loads(blueprint.read_text()); duration = validate(data)
+    data = json.loads(blueprint.read_text()); duration = validate(data, source_root=blueprint.parent)
     sources = [image_source(s, blueprint.parent) for s in data['shots']]
     if any(abs(t*15-round(t*15)) > 1e-6 for s in data['shots'] for t in s['time_range']):
         raise ValueError('Animatic boundaries must fall on 15fps frames')
