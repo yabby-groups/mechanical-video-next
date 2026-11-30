@@ -1,0 +1,799 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "1470b9131ba2896ae288b9fe7d6bea5c5aa169ccf2a8a7a4ff0363d4aee496c9"
+  },
+  "verifier_sha256": "b68a95e6e52ac3bb8aeefe0f68c767d67f9d4838c79b4ce9be34b95259a80e1b",
+  "claims": {
+    "drive": {
+      "quote": "盘片和摇臂绕各自轴线运动",
+      "source": "https://cml.berkeley.edu/wp-content/uploads/gold-reports/G11004.pdf#page=13",
+      "expectation": "两张盘片共轴，四只滑块保持各自盘面通道，音圈和臂刚性共运动。"
+    },
+    "servo": {
+      "quote": "读取磁道编号和偏离中心的量",
+      "source": "https://cml.berkeley.edu/wp-content/uploads/gold-reports/G11004.pdf#page=14",
+      "expectation": "放大图读头的径向偏差缩小直至回到中心。"
+    },
+    "air": {
+      "quote": "空气轴承使运行中的滑块维持盘面间隙",
+      "source": "https://cml.berkeley.edu/wp-content/uploads/gold-reports/G11004.pdf#page=13",
+      "expectation": "放大图中滑块末端与盘面始终保持正间隙。"
+    }
+  },
+  "shots": {
+    "9db94f79d4ebbf809fb40d98028e7877f14cc9eb800504ad9e94dd0fd2dca52b": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "radius": [
+                  3.25,
+                  3.35
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "radius": [
+                  1.02,
+                  1.08
+                ],
+                "disk": [
+                  3.9,
+                  8.3
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "96178727287d7d7d44b8fd6124c10963e1d9bbbcae7b5d0de5f6c0e3ce2349b3": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "9f83220bb15addefbb77472db922606251605daf04fc2b89b48cdd47c2bbd143": {
+      "kind": "exterior",
+      "basis": "只揭开外盖定位内部，静态盘片与执行器。"
+    },
+    "50883f45d4293dadc68641cfb112cbeb73bfb48bf0a65aeaab595c604b3a089e": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "866e6118bfb778f8fc87743ebaf424030234e3329d99093a6fe6d70133c04d60": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "3150392f73a8c36fcf9b1acf7b2f94ab947d5652ee8c9f5c10a0944cb7feb26d": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "angle": [
+                  0.135,
+                  0.145
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "angle": [
+                  -0.505,
+                  -0.495
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "angle": [
+                  -0.175,
+                  -0.165
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "978cade80cd5cda64602a57a5d64298db03b9d786bd2477924731bde302e8394": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "f8d133570c981b0fcbab68b433f992ef0710bd50afbd524bba2fcac3a487f49c": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "0475b92244c49b819b3ea1fd119410cca5f53b4a753d69d15c61f7f9cd6c196a": {
+      "kind": "core",
+      "relations": {
+        "servo": {
+          "channels": [
+            "offset"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "offset": [
+                  0.9,
+                  0.97
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "offset": [
+                  0,
+                  0.015
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "8e163ac73e08e7c17e6bf677ffeb4f05bb18265cbf4d863aca91789b1ad7874b": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "5440e698b7b81cb32776dab4dabb34894a9c758f7fbd7c2748a6f76729c22c8c": {
+      "kind": "core",
+      "relations": {
+        "air": {
+          "channels": [
+            "gap"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "774886e8f5a6e6ae42fc3ce6c7a1d31c8d4a1e49a2507f68f7320e421d42f557": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "angle": [
+                  -0.175,
+                  -0.165
+                ],
+                "gap": [
+                  0.03,
+                  0.033
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "angle": [
+                  0.245,
+                  0.255
+                ],
+                "gap": [
+                  -0.0001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "d15cb4c6f5bf0d7ba40da6c5329efbddb0b78d66a82bbeb929d291e16c2c3ece": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "9de8411df5edb76db6e806c4141faecb5f25a85cc14e9884e763246a3fb18bc1": {
+      "kind": "exterior",
+      "basis": "只揭开外盖定位内部，静态盘片与执行器。"
+    },
+    "16de0d388b4ac150de9c080ff45e25350c27a3ec38310b34afa27f165db3b882": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "radius": [
+                  3.25,
+                  3.35
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "radius": [
+                  1.02,
+                  1.08
+                ],
+                "disk": [
+                  3.9,
+                  8.3
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "30333a0bcc22fcef232963fba2aad3c44e0d77237803ba5788f2ad8a8b45f0bf": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "da5605c83325e18eb5d4af5f745231e963f5960204596aaa1004246f88afe66b": {
+      "kind": "exterior",
+      "basis": "只揭开外盖定位内部，静态盘片与执行器。"
+    },
+    "4219e9580bd408eb1a651164db4d6d30ae7847c9f02e4fe31b3971b42e1c7bea": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "2719731d99f375297540f921b06216be039eddca312d94f6062dd42c8f197681": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "38dc20a62144d49d2914b0fe103b0450b1581babb16795906f08bf17519b1e34": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "angle": [
+                  0.135,
+                  0.145
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "angle": [
+                  -0.505,
+                  -0.495
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "angle": [
+                  -0.175,
+                  -0.165
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "5c10d19625e508f152b2a4d6a1bd1868863f9402886a503d8df59769e807fdd9": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "47b5f9ba61f222591ce7b40efd6c06b2ff3291e00b4d71492267d3b66618b9e1": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "206840823b59ed024e14614f8118d60be1681c9c6d6e3d33af4ac494f8c9e15a": {
+      "kind": "core",
+      "relations": {
+        "servo": {
+          "channels": [
+            "offset"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "offset": [
+                  0.9,
+                  0.97
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "offset": [
+                  0,
+                  0.015
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "d759678d97e42e5ea3655efc65110887593ddd90ce1f40e922e9e027a43c3628": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "c9ae06bb075102d611b14336a5ed8cd81b7d116036e02873e76901e541526ed2": {
+      "kind": "core",
+      "relations": {
+        "air": {
+          "channels": [
+            "gap"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "2995eb18d8c5e97a61449b19b71b1207426a1221345d931d08dea7ed4523e78f": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "angle": [
+                  -0.175,
+                  -0.165
+                ],
+                "gap": [
+                  0.03,
+                  0.033
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "angle": [
+                  0.245,
+                  0.255
+                ],
+                "gap": [
+                  -0.0001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "08437dcfb3a231ca93a89e60d0f3ae9e7adcc6cea9c8b9d0aee39f7e7954e45a": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "83a25b88f21a3568ede8825e74b29b491836c7a8e561c9309d584c9727ca6885": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "radius": [
+                  3.25,
+                  3.35
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "radius": [
+                  1.02,
+                  1.08
+                ],
+                "disk": [
+                  3.9,
+                  8.3
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "baa0dc8460234c76dcf1995cd61fea51aa5c7813485600111b11b6dad12d5062": {
+      "kind": "exterior",
+      "basis": "只揭开外盖定位内部，静态盘片与执行器。"
+    },
+    "a1b3f7aaa8186a19c6595c93878c7874a5c4c4fcbf01d8aab7307aa696652096": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "angle": [
+                  0.135,
+                  0.145
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "angle": [
+                  -0.505,
+                  -0.495
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "angle": [
+                  -0.175,
+                  -0.165
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "36b85bdae611297e71530aa17ddcc1432296aea7b0bef9dca10b726245e3e397": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "876edc00fc7eadc98a1f70b73643b22e0f54a2a9e58654d1b42013d7d12e39f3": {
+      "kind": "core",
+      "relations": {
+        "servo": {
+          "channels": [
+            "offset"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "offset": [
+                  0.297,
+                  0.303
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "offset": [
+                  0,
+                  0.008
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    },
+    "6407d1ff6065eb85a5cd6029db17a7f74bf3d64435d2abbd2f250982688c7b5a": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "radius",
+            "disk",
+            "angle",
+            "gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "angle": [
+                  0.135,
+                  0.145
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "angle": [
+                  -0.505,
+                  -0.495
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "angle": [
+                  -0.175,
+                  -0.165
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "4670b9c59f9b99d3735e8606d1c3b2b3fd00ad3a583e3a4863a86684350d6236": {
+      "kind": "core",
+      "relations": {
+        "servo": {
+          "channels": [
+            "offset"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "offset": [
+                  0.297,
+                  0.303
+                ]
+              },
+              "hold_frames": 4
+            },
+            {
+              "ranges": {
+                "offset": [
+                  0,
+                  0.008
+                ]
+              },
+              "hold_frames": 4
+            }
+          ]
+        }
+      }
+    }
+  },
+  "presentation": {
+    "b6f33a8c8c09b2dc57799fd8786fc42b08b809dc5cb3401400131e8cdac69902": {
+      "0": "0.1、0.8、1.8 秒。金色磁头跨越圆环，盘边刻度同时移位。",
+      "1": "4.8 秒。磁头在另一条蓝色目标圈，盘片与枢轴分开。",
+      "3": "17.8 秒。两个盘面层和四支悬架可辨，下侧滑块由场景几何核对。",
+      "4": "24.8 秒。上磁轭离开，露出仍与枢轴相连的铜色音圈和下方磁轭。",
+      "5": "28.5 和 31.5 秒。两向箭头、铜色线圈和摇臂远端均入画。",
+      "6": "36.9 秒。金色磁头在目标圈，盘片标记与原时间轴旋转相符。",
+      "7": "45.3 秒。紫色径向伺服标记扫过蓝色磁道。叠加标签声明比例为示意。",
+      "8": "49.9 与 53.0 秒。金色磁头由上方偏离位置移动至蓝色中心线。",
+      "9": "56.7、58.2、59.6 秒。中心线明确，磁头先偏向内侧并回中，再向外侧轻偏。",
+      "10": "64.8 秒。盘面和滑块之间保留间隙，蓝色箭头位于侧视间隙。",
+      "11": "71.5 与 74.4 秒。磁头从专用区外移入橙色停泊区。连续位置及间隙由 Blender 求值核对。",
+      "12": "80.5 秒。磁头与蓝色磁道对准，盘边仍有旋转标记。"
+    },
+    "d81fb3711a6b6828beb578b57644570d90f401ae589ac4985aae683ead6db93c": {
+      "0": "0.1、0.8、1.8 秒。金色磁头跨越圆环，盘边刻度同时移位。",
+      "1": "4.8 秒。磁头在另一条蓝色目标圈，盘片与枢轴分开。",
+      "3": "17.8 秒。两个盘面层和四支悬架可辨，下侧滑块由场景几何核对。",
+      "4": "24.8 秒。上磁轭离开，露出仍与枢轴相连的铜色音圈和下方磁轭。",
+      "5": "28.5 和 31.5 秒。两向箭头、铜色线圈和摇臂远端均入画。",
+      "6": "36.9 秒。金色磁头在目标圈，盘片标记与原时间轴旋转相符。",
+      "7": "45.3 秒。紫色径向伺服标记扫过蓝色磁道，与底部讲解字幕对应。",
+      "8": "49.9 与 53.0 秒。金色磁头由上方偏离位置移动至蓝色中心线。",
+      "9": "56.7、58.2、59.6 秒。中心线明确，磁头先偏向内侧并回中，再向外侧轻偏。",
+      "10": "64.8 秒。盘面和滑块之间保留间隙，蓝色箭头位于侧视间隙。",
+      "11": "71.5 与 74.4 秒。磁头从专用区外移入橙色停泊区。连续位置及间隙由 Blender 求值核对。",
+      "12": "80.5 秒。磁头与蓝色磁道对准，盘边仍有旋转标记。"
+    },
+    "4ae07a869b2762bdfcd4b58bfc03a1cb12ed2438fe008f9e6fc36fb97ea0cf7b": {
+      "0": "0.12 至 1.5 秒抽样。磁头从外圈靠近中心目标，盘边标记处于不同角度。",
+      "1": "4.85 秒见橙色磁头落在另一条蓝圈，底部字幕描述摇臂换圈。",
+      "2": "7.82 与 11.5 秒见紫色定位标记和橙色磁头同框，标记相对头部位置不同。",
+      "4": "23 秒侧视中仍能辨认两张盘片与四片悬架，滑块间隙由求值核证。",
+      "5": "28.7 秒铜色线圈位于抬起的上磁轭下方，与枢轴相连。",
+      "6": "33.4 与 36.6 秒抽样均在线圈上方可见方向示意，远端悬架和底部字幕也能区分。",
+      "7": "38.9 秒后的转速镜头沿用核证画面源，逐帧画面对比通过。",
+      "8": "42.9、43.7、46.2、48.8 秒。紫色块扫过橙色磁头，偏离时两条读数不等，回中后两条读数相等。",
+      "9": "49.2 至 55.9 秒沿用核证的循道源画面，逐帧对比通过。",
+      "10": "55.9 至 62.767 秒沿用核证的运行间隙源画面，逐帧对比通过。",
+      "11": "67.4 秒磁头落在内圈橙色停泊区，停泊行程由求值及合成对比核对。",
+      "12": "73.8 秒回到俯视，磁头与目标圈对齐，盘边标记仍可见。"
+    }
+  }
+}
