@@ -1,6 +1,6 @@
 # 君哥拆机器选题台账
 
-频道定位是拆开机器，看懂它怎么工作。抖音为主运营平台，小红书为辅助分发平台。Producer 依据抖音定一个题，两平台共用同一条原创成片。标题、文案、封面和标签可按平台调整。 [选题台账](register.json)
+频道定位是拆开机器，发现那些不可思议的机械设计。抖音为主运营平台，小红书为辅助分发平台。Producer 依据抖音定一个题，两平台共用同一条原创成片。标题、文案、封面和标签可按平台调整。 [选题台账](register.json)
 
 ## 每轮选题
 
@@ -8,7 +8,7 @@
 2. 用粉丝端的观看、互动、回访和取关观察存量。用非粉丝触达、留存、推荐与搜索、传播及归因关注观察增量。保留那些高播放低转化、较低观看高转化、粉丝占比高但规模小的对照。比较同平台同龄、相近片长和形式的样本，记录缺测和来源窗口。
 3. 用近期抖音证据确定当前阶段、优先运营目标和验证指标，再比较候选。小红书及其他平台补充问题需求和表现反例。历史归因用于比较历史题材，当前粉丝响应使用独立的分层观测。
 4. 从自身评论、同行原页、真实检索、原厂演示和拆解发现候选。分别记录历史匹配、活跃证据、需求、潜在新观众、触达、转化和机械可行性。用核心问题、可见因果、已解释知识和历史画面查重。写出可见的新发现、题材与当前目标的关系及候选后移原因。
-5. 按抖音当前目标排一份核心、相邻和探索候选。每条记录存量与增量假设、机械发现和发布后验证指标。流量恢复阶段可先试 7/2/1，按抖音同龄结果调整。
+5. 按抖音当前目标排一份核心、相邻和探索候选。每条记录存量与增量假设、机械发现和发布后验证指标。比例随本轮问题和同龄结果调整。 [首轮实验](../plans/content-experiments-20261130.md)
 6. 用户点题时以所指定的题为入口，记录可查的历史关系及受众假设。开放选题缺平台字段时可用 `exploration`，记录缺证与实质竞争。
 
 ## 默认入口与本地证据
@@ -19,7 +19,7 @@ uv run python -m mechanical_video_next produce --next-topic '咔嗒式扭矩扳�
 uv run python -m mechanical_video_next produce --next-topic --account-evidence path/to/account-evidence.json
 ```
 
-默认读取本地 `output/audience-selection/latest.json`。建议将它指向日期目录下保留的 `account-evidence.json`。可重复传入 `--observations` 以纳入新快照，`--as-of` 按上海时区筛选。没有账号证据时仍给出候选和历史比较，并显示当轮决定需复查。旧 `output/creation-upgrade/operations-observations.json` 仍可作为部分观察。
+先用 `import-operations` 导入最近的抖音作品表。入口将同龄样本、案例与相关实验纳入选题证据。默认读取本地 `output/audience-selection/latest.json`。建议将它指向日期目录下保留的 `account-evidence.json`。可重复传入 `--observations` 以纳入新快照，`--as-of` 按上海时区筛选。没有账号证据时仍给出候选和历史比较，并显示当轮决定需复查。旧 `output/creation-upgrade/operations-observations.json` 仍可作为部分观察。
 
 账号证据新版本为 3，继续使用带时区的 `observed_at`，以及以 `{path, sha256}` 绑定的 `sources` 和 `observations`。`accounts` 保存分平台观测和指标口径。
 

@@ -133,10 +133,15 @@ def ingest(data, *, root=Path('.')):
     if watch_seconds is not None and duration is not None:
         result['average_watch_ratio'] = watch_seconds / duration
     views = result['views']
+    for metric, rate in (('likes', 'like_rate'), ('comments', 'comment_rate'),
+                         ('saves', 'save_rate'), ('shares', 'share_rate')):
+        if views and result[metric] is not None:
+            result[rate] = result[metric] / views
     result['per_thousand_views'] = {
         k: result[k] * 1000 / views if views and result[k] is not None else None
         for k in ENGAGEMENT
     }
+    result['follows_per_thousand_views'] = result['per_thousand_views']['attributed_followers']
     nonfan_views = result['nonfan_views']
     result['follows_per_thousand_nonfan_views'] = (
         result['attributed_followers'] * 1000 / nonfan_views

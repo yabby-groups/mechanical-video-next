@@ -105,7 +105,7 @@ class FormalDurationTests(unittest.TestCase):
         self.assertEqual(growth.duration_bounds(self.old), (120, 300))
         self.assertEqual(growth.duration_bounds(self.new), (1/30, 300))
 
-    def test_default_episode_short_runtime_gets_editorial_prompt(self):
+    def test_default_episode_short_runtime_follows_authored_timeline(self):
         clip = self.root / 'film.mp4'
         clip.write_bytes(b'fixture')
         source = joint_timeline.binding(clip)
@@ -129,7 +129,7 @@ class FormalDurationTests(unittest.TestCase):
         self.assertEqual(assemble.call_count, 2)
         self.assertIsNone(assemble.call_args.kwargs['preview_shots'])
         self.assertEqual(assemble.call_args.kwargs['duration_policy'], {})
-        self.assertIn('shorter than the usual 60 seconds', messages.getvalue())
+        self.assertNotIn('60 seconds', messages.getvalue())
 
     def test_encoded_short_formal_media_passes_existing_quality_checks(self):
         from scripts.produce import validate_video

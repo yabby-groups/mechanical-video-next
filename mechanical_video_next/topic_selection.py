@@ -8,7 +8,7 @@ from statistics import median
 import unicodedata
 from zoneinfo import ZoneInfo
 
-from . import feedback, product_research
+from . import content_experience, feedback, product_research
 from .workflow import filehash
 
 REGISTER = Path('docs/topics/register.json')
@@ -33,6 +33,7 @@ def add_arguments(parser):
                         help='Last calendar day in the portfolio comparison (YYYY-MM-DD)')
     parser.add_argument('--account-evidence', type=Path,
                         help='Versioned local account evidence and editorial selection')
+    parser.add_argument('--content-experience', type=Path, help='Use a different local operations store')
 
 
 def normalized(name):
@@ -279,8 +280,8 @@ def validate_unified_decision(decision, sources, topics):
     planned = [row['topic'] for row in portfolio]
     if planned[0] != decision['topic'] or len(set(planned)) != len(planned):
         raise ValueError('The selected topic must lead the single candidate portfolio')
-    if topics is not None and any(topic not in topics or topics[topic]['status'] not in ACTIVE for topic in planned):
-        raise ValueError('The candidate portfolio must reference active topics')
+    if topics is not None and any(topic not in topics for topic in planned):
+        raise ValueError('The candidate portfolio must reference known topics')
 
 
 def validate_episode_selection(selection, *, episode):
@@ -346,6 +347,19 @@ def review(args):
                   sources=register['sources'], account_history=list(feedback.account_history(records)),
                   account_observations=evidence.get('accounts', 'UNKNOWN'),
                   audience_strategy=evidence.get('strategy', 'UNKNOWN'))
+    experience_path = getattr(args, 'content_experience', None) or content_experience.STORE
+    experience_rows = []
+    if experience_path.is_file():
+        known_topics = name_matches(args.next_topic, names) if args.next_topic else ()
+        experience = content_experience.read(experience_path)
+        experience_rows = [row for row in experience['snapshots']
+                           if not row.get('observed_at') or channel_day(row['observed_at']) <=
+                           (args.as_of or date.max)]
+        if args.as_of:
+            experience = dict(experience, analysis=content_experience.analyze(experience_rows),
+                              experiments=[row for row in experience['experiments']
+                                           if channel_day(row['recorded_at']) <= args.as_of])
+        result['content_experience'] = content_experience.editorial_digest(experience, topics=known_topics)
     if args.next_topic:
         matches = name_matches(args.next_topic, names_for(topics))
         matched = [topics[topic_id] for topic_id in sorted(matches)]
@@ -366,10 +380,11 @@ def review(args):
         cutoff = datetime.fromisoformat(evidence['observed_at'])
         current = bool(
             decision['topic'] in candidate_ids
+            and all(row['topic'] in candidate_ids for row in decision['portfolio'])
             and channel_day(evidence['observed_at']) <= as_of
             and all(row['platform'] != PRIMARY_PLATFORM or not row.get('observed_at')
                     or datetime.fromisoformat(row['observed_at']) <= cutoff
-                    for row in records)
+                    for row in [*records, *experience_rows])
         )
     if decision and not unified:
         decision = {key: decision[key] for key in ('topic', 'decided_at')}
