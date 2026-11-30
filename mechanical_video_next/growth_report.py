@@ -344,11 +344,8 @@ def render_markdown(report):
                     for kind, label in OPPORTUNITIES.items():
                         points = [(review['evidence'][point['evidence']]['time_range'], point['reason'])
                                   for point in review.get('opportunities', ()) if point['kind'] == kind]
-                        if points:
-                            (start, end), reason = min(points, key=lambda point: point[0])
-                            lines.append(f'- 首个潜在{label}点（{review["coverage"]}） {start:g}–{end:g} 秒。{reason}')
-                        else:
-                            lines.append(f'- 首个潜在{label}点 UNKNOWN')
+                        for (start, end), reason in sorted(points, key=lambda point: point[0]):
+                            lines.append(f'- 潜在{label}机会（{review["coverage"]}） {start:g}–{end:g} 秒。{reason}')
                     for field, label in CONTENT_REVIEW_FIELDS.items():
                         point = review.get('takeaways', {}).get(field, 'UNKNOWN')
                         if point == 'UNKNOWN':

@@ -62,7 +62,7 @@ def read_json(path):
     return json.loads(path.read_text())
 
 
-def toilet_reference(source, folder):
+def toilet_reference(source, folder, *, end=None):
     """Add a labeled schematic of the tank's location beside the 3D cutaway."""
     graphic = Image.new('RGBA', (320, 360))
     draw = ImageDraw.Draw(graphic)
@@ -82,12 +82,13 @@ def toilet_reference(source, folder):
     label = folder / 'tank-location.png'
     graphic.save(label)
     picture = folder / 'tank-context.mp4'
-    ffmpeg('-i', source, '-i', label, '-filter_complex', 'overlay=94:267',
-           '-an', '-c:v', 'libx264', '-threads', '3', '-crf', '16', picture)
+    expression = 'overlay=94:267' if end is None else f"overlay=94:267:enable='lt(t,{end})'"
+    ffmpeg('-i', source, '-i', label, '-filter_complex', expression,
+           '-map', '0:a?', '-c:a', 'copy', '-c:v', 'libx264', '-threads', '3', '-crf', '16', picture)
     return picture
 
 
-def recut(name, config, folder):
+def recut(name, config, folder, *, variant="B"):
     baseline = ROOT / 'output' / name / (config['baseline'] + '.mp4')
     qa = read_json(baseline.with_suffix('.mechanics.json'))
     baseline_media = pacing.opening_analysis(baseline, expected_sha=qa['media']['sha256'])
@@ -107,7 +108,7 @@ def recut(name, config, folder):
     profile = effective_profile({'narration_profile': 'config/narration-neil.json'})
     shots, cues, annotations, evidence = [], [], [], []
     cursor = 0
-    master = OUTPUT / f'{name}-B-voice.wav'
+    master = OUTPUT / f'{name}-{variant}-voice.wav'
     with wave.open(str(master), 'wb') as output:
         output.setparams((1, 2, joint.SAMPLE_RATE, 0, 'NONE', 'not compressed'))
         for shot, start, frames, line in config['shots']:
@@ -160,10 +161,11 @@ def recut(name, config, folder):
     a_end = (join + bridge) / FPS
     b_end = (cursor + bridge) / FPS
     clip_a = OUTPUT / f'{name}-A.mp4'
-    clip_b = OUTPUT / f'{name}-B.mp4'
+    clip_b = OUTPUT / f'{name}-{variant}.mp4'
     video_options = ['-c:v', 'libx264', '-threads', '4', '-crf', '19',
                      '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart']
-    ffmpeg('-i', baseline, '-t', a_end, '-map', '0:v:0', '-map', '0:a:0', *video_options, clip_a)
+    if variant == 'B' or not clip_a.is_file():
+        ffmpeg('-i', baseline, '-t', a_end, '-map', '0:v:0', '-map', '0:a:0', *video_options, clip_a)
     join_filter = (
         f'[1:a]atrim=end_sample={cursor * SAMPLES},asetpts=PTS-STARTPTS[u];'
         f'[2:v]trim=end_frame={bridge},setpts=PTS-STARTPTS[q];'
@@ -172,14 +174,14 @@ def recut(name, config, folder):
     )
     ffmpeg('-i', silent_mix, '-i', soundtrack, '-ss', join / FPS, '-i', baseline,
            '-filter_complex', join_filter, '-map', '[v]', '-map', '[a]', *video_options, clip_b)
-    comparison = OUTPUT / f'{name}-AB.mp4'
+    comparison = OUTPUT / f'{name}-A{variant}.mp4'
     label_filter = (f"drawtext=fontfile='{text_layout.font_path()}':text='%s':fontcolor=white:"
                     "fontsize=46:box=1:boxcolor=black@0.75:boxborderw=12:x=w-105:y=52")
     ffmpeg('-i', clip_a, '-i', clip_b, '-filter_complex',
-           '[0:v]' + label_filter % 'A' + '[av];[1:v]' + label_filter % 'B'
+           '[0:v]' + label_filter % 'A' + '[av];[1:v]' + label_filter % variant
            + '[bv];[av][0:a][bv][1:a]concat=n=2:v=1:a=1[v][a]',
            '-map', '[v]', '-map', '[a]', *video_options, comparison)
-    expected = (('A', clip_a, a_end), ('B', clip_b, b_end), ('AB', comparison, a_end + b_end))
+    expected = (('A', clip_a, a_end), (variant, clip_b, b_end), ('A'+variant, comparison, a_end + b_end))
     for _, path, duration in expected:
         ffmpeg('-i', path, '-map', '0:v:0', '-map', '0:a:0', '-f', 'null', '-')
         video = probe(path)['streams'][0]
@@ -192,18 +194,49 @@ def recut(name, config, folder):
     clip_b.with_suffix('.srt').write_text('\n'.join(
         f"{i}\n{srt_time(cue['start'])} --> {srt_time(cue['end'])}\n{cue['text']}\n"
         for i, cue in enumerate(cues, 1)))
-    writejson(OUTPUT / f'{name}-evidence.json',
+    writejson(OUTPUT / (f'{name}-evidence.json' if variant == 'B' else f'{name}-{variant}-evidence.json'),
               dict(baseline=baseline_media['media'], opening=joint.binding(master),
                    sources=evidence, bgm=joint.binding(bgm), join_a_frame=join, join_b_frame=cursor,
                    bridge_frames=bridge, clips={key: joint.binding(path) for key, path, _ in expected},
                    perceptual_listening='UNKNOWN', audience_understanding='UNKNOWN', platform_outcome='UNKNOWN'))
-    print(f'{name} A {a_end:.3f}s B {b_end:.3f}s', flush=True)
+    print(f'{name} A {a_end:.3f}s {variant} {b_end:.3f}s', flush=True)
+
+
+def valve_c(folder):
+    source = OUTPUT / 'fill-valve-A.mp4'
+    target = OUTPUT / 'fill-valve-C.mp4'
+    toilet_reference(source, folder, end=3.033).replace(target)
+    versions = {label: OUTPUT / f'fill-valve-{label}.mp4' for label in ('A', 'B', 'C')}
+    comparison = OUTPUT / 'fill-valve-ABC.mp4'
+    label_filter = (f"drawtext=fontfile='{text_layout.font_path()}':fontcolor=white:"
+                    "fontsize=46:box=1:boxcolor=black@0.75:boxborderw=12:x=w-105:y=52")
+    labels = [f'[{i}:v]{label_filter}:text={label}[v{i}]' for i, label in enumerate(versions)]
+    tracks = ''.join(f'[v{i}][{i}:a]' for i in range(len(versions)))
+    ffmpeg(*(arg for path in versions.values() for arg in ('-i', path)), '-filter_complex',
+           ';'.join([*labels, tracks + 'concat=n=3:v=1:a=1[v][a]']),
+           '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-threads', '4', '-crf', '19',
+           '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', comparison)
+    for path in (target, comparison):
+        ffmpeg('-i', path, '-map', '0:v:0', '-map', '0:a:0', '-f', 'null', '-')
+    writejson(OUTPUT / 'fill-valve-C-evidence.json',
+              {'clips': {label: joint.binding(path) for label, path in versions.items()},
+               'comparison': joint.binding(comparison), 'location_overlay_seconds': [0, 3.033]})
 
 
 if __name__ == '__main__':
     OUTPUT.mkdir(parents=True, exist_ok=True)
     for name in sys.argv[1:] or EPISODES:
+        topic, variant = name.removesuffix('-C'), 'C' if name.endswith('-C') else 'B'
         scratch = ROOT / 'work/opening-context' / name
         scratch.mkdir(parents=True, exist_ok=True)
         with TemporaryDirectory(dir=scratch) as temporary:
-            recut(name, EPISODES[name], Path(temporary))
+            folder = Path(temporary)
+            if name == 'fill-valve-C':
+                valve_c(folder)
+            elif name == 'paper-feed-C':
+                config = EPISODES[topic]
+                first, *other = config['shots']
+                recut(topic, dict(config, shots=[(first[0], 30, 84, first[3]), *other]),
+                      folder, variant=variant)
+            else:
+                recut(topic, EPISODES[topic], folder)
