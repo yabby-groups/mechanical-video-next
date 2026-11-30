@@ -1,0 +1,217 @@
+{
+  "title": "马桶水箱水满了，谁把进水关掉？",
+  "output": "马桶水箱水满了，谁把进水关掉-开场修订版.mp4",
+  "timeline": "timeline-opening-line.json",
+  "composition": "ffmpeg",
+  "preview_step": 5,
+  "bgm": "assets/audio/bgm/starter/quiet-link-discovery.flac",
+  "shots": [
+    {
+      "id": "hook",
+      "frames": 183,
+      "source_frames": 183,
+      "scene_shot": 0,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "cycle",
+      "frames": 219,
+      "source_frames": 219,
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "outside",
+      "frames": 226,
+      "source_frames": 226,
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          7.533333333333333,
+          "Fluidmaster 400A"
+        ]
+      ]
+    },
+    {
+      "id": "explode",
+      "frames": 234,
+      "source_frames": 234,
+      "scene_shot": 3,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          7.8,
+          "阀盖与膜片"
+        ]
+      ]
+    },
+    {
+      "id": "open",
+      "frames": 232,
+      "source_frames": 232,
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          7.733333333333333,
+          "原理示意 · 主水路"
+        ]
+      ]
+    },
+    {
+      "id": "bleed",
+      "frames": 249,
+      "source_frames": 249,
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          8.3,
+          "原理示意 · 上腔泄压"
+        ]
+      ]
+    },
+    {
+      "id": "trigger",
+      "frames": 257,
+      "source_frames": 257,
+      "scene_shot": 6,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          8.566666666666666,
+          "原理示意 · 关闭泄压口"
+        ]
+      ]
+    },
+    {
+      "id": "seal",
+      "frames": 269,
+      "source_frames": 269,
+      "scene_shot": 7,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          8.966666666666667,
+          "原理示意 · 水压关主阀"
+        ]
+      ]
+    },
+    {
+      "id": "reset",
+      "frames": 225,
+      "source_frames": 225,
+      "scene_shot": 8,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          7.5,
+          "原理示意 · 泄压后复位"
+        ]
+      ]
+    },
+    {
+      "id": "overflow",
+      "frames": 269,
+      "source_frames": 269,
+      "scene_shot": 9,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          8.966666666666667,
+          "故障对照 · 水越过溢流口"
+        ]
+      ]
+    },
+    {
+      "id": "leak",
+      "frames": 250,
+      "source_frames": 250,
+      "scene_shot": 10,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          8.333333333333334,
+          "故障对照 · 水面逐渐下降"
+        ]
+      ]
+    },
+    {
+      "id": "recap",
+      "frames": 159,
+      "source_frames": 159,
+      "scene_shot": 11,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

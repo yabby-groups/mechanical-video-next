@@ -1,0 +1,1084 @@
+{
+  "creative": {
+    "phenomenon": "水位升起时浮杯只动一点，水箱内两条可见补水流都停下。",
+    "question": "关住自来水的力从哪里来？",
+    "decision": "开场保留敞开的陶瓷水箱、浮杯与溢流口，先看到停水。放大阀盖再用同向剖面对照泄压、关阀和复位。",
+    "research": {
+      "path": "research.md",
+      "sha256": "b4611561e5e319069aa7de8e83c63b31181382f0a90589b5611b0a28b6e5bfa4"
+    },
+    "alternatives": [
+      {
+        "approach": "先拆阀盖",
+        "decision": "将拆解放到第四镜，先交代水位与浮杯的动作。"
+      }
+    ],
+    "selection_domain": {
+      "primary": "家居生活与流体机械",
+      "basis": "浮力控制水位，先导压差控制膜片",
+      "intended_audience": "用过马桶、遇过水箱持续进水或间歇响声、对机构好奇的观众"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "operations.md",
+            "sha256": "3a3fcb0c910c386769f377f878ffa7f86504a8a50870b6ee570518aa6fe51c6d"
+          },
+          "location": "第二段皂液泵和陶瓷阀芯对照",
+          "finding": "皂液泵有收藏与归因关注旁证，四分之一转阀芯与本片核心问题不同。",
+          "implication": "用停水和故障对照验证新题的早段留存与搜索、收藏。"
+        }
+      ],
+      "hypothesis": "先看到水停再看到原因，能帮助泛观众进入并理解后续剖面。",
+      "uncertainty": "同题需求及流量归因 UNKNOWN。",
+      "verification": "抖音观察同龄 2 秒、5 秒、均播、收藏、搜索和 7 日播放过线。小红书单独核对。",
+      "shot_ids": [
+        "hook",
+        "trigger",
+        "seal",
+        "overflow",
+        "leak"
+      ]
+    },
+    "topic_selection": {
+      "account_evidence": {
+        "path": "../../output/audience-selection/2026-11-29-unified/account-evidence.json",
+        "sha256": "8a8f62240ca19f13ec2a9ae8c06336e7931d0567a685fab7f1e13ab348d2d373"
+      },
+      "decision": {
+        "mode": "user_specified",
+        "topic": "fill-valve",
+        "primary_platform": "douyin",
+        "decided_at": "2026-11-29T23:06:12.665791+08:00",
+        "operating_goal": {
+          "stage": "流量与推荐触达恢复优先，存量匹配同步验证，关注效率和新增受众作为次级结果，小量探索。",
+          "objective": "验证家居流体题能否提高抖音前五秒留存与实用收藏，并扩展搜索触达。",
+          "core_audience_evidence": "前 3 周过线 13/23，最近一周 0/7，传动或精密控制标签由 5/8 到 1/7。CoreXY 主作 36 次归因占机械系列 132 次归因的 27.3%。历史归因与当前活跃粉丝反应分别观察。",
+          "metric": "抖音约 7 日累计播放严格超过 2,000 的比例和播放中位数。辅以同期分层观看、互动、前两秒和五秒、均播、推荐和归因关注效率。",
+          "reason": "用户指定统一候选中的马桶进水阀。水位自停作为首屏发现，溢流和间歇补水作为同一水箱的诊断对照。",
+          "evidence_ids": [
+            "douyin_daily",
+            "douyin_works_export",
+            "douyin_work_history",
+            "unified_review"
+          ]
+        },
+        "supporting_observations": [
+          {
+            "platform": "xiaohongshu",
+            "finding": "3D 打印送料的观看与归因是数码主题旁证。皂液泵收藏和关注支持把进水阀纳入实用性对照。",
+            "evidence_ids": [
+              "xhs_daily",
+              "xhs_notes",
+              "unified_review"
+            ]
+          },
+          {
+            "platform": "ifixit",
+            "finding": "CP2025 原帖有取纸故障提问。同型维护线索存在，分离失效因果和整体需求量 UNKNOWN。",
+            "evidence_ids": [
+              "public_recheck"
+            ]
+          }
+        ],
+        "stock_hypothesis": "皂液泵的归因提供实用流体题旁证。进水阀粉丝需求 UNKNOWN。",
+        "growth_hypothesis": "遇到持续上水的维修读者可能搜索或收藏。",
+        "verification": "抖音、小红书分别在约 24、72、168 小时采样。抖音监测粉丝观看和互动、非粉丝触达和留存、2 秒跳出、5 秒留存、均播、推荐、同窗归因效率、取关和净增。小红书单独记录同龄观看、收藏、归因及可见分层。",
+        "uncertainty": "同题粉丝兴趣、搜索增长和分发因果 UNKNOWN。",
+        "evidence_ids": [
+          "douyin_work_history",
+          "douyin_works_export",
+          "public_recheck",
+          "unified_review"
+        ],
+        "compared": [
+          {
+            "topic": "paper-feed",
+            "content": "抖音曾过线的数码送料和定位直接关联。三色纸只过一张可让泛观众识别。iFixit 确认取纸失败原帖，同型有分离垫维修线索。同题存量兴趣和需求规模 UNKNOWN。",
+            "feasibility": "核同型号完整送纸与分离动作，和旧单条线材送料画面区分。",
+            "disposition": "保留原运营比较"
+          },
+          {
+            "topic": "hard-drive",
+            "content": "高速定位贴近历史数码系列。近期鼠标只有相邻表现，真实硬盘需求及转化待测。",
+            "feasibility": "同代闭环、尺度和运动需要进一步核实。",
+            "disposition": "保留原运营比较"
+          },
+          {
+            "topic": "torque",
+            "content": "棘轮有工具触达和较低归因效率。装配与维修是可能增量。活跃粉丝同题兴趣 UNKNOWN。",
+            "feasibility": "原厂证明轻微偏转及过扭边界，内部动作与低档实拍待补。与空回棘轮画面不同。",
+            "disposition": "保留原运营比较"
+          },
+          {
+            "topic": "synchronizer",
+            "content": "有具体挂挡追问，传动原理匹配，汽车应用离历史主应用较远。",
+            "feasibility": "以同版本锥面和套筒动作核对完整同步路径。",
+            "disposition": "保留原运营比较"
+          },
+          {
+            "topic": "fill-valve",
+            "content": "抖音皂液泵有未过线而较强转化的反例，小红书同类实用性反馈提供旁证。",
+            "feasibility": "核浮杯与先导到膜片的压力路径。和旧水龙头区别为水位反馈。",
+            "disposition": "用户指定制作"
+          },
+          {
+            "topic": "geneva",
+            "content": "拨销分度能承接核心传动表达，工业应用需求及本账号活跃证据 UNKNOWN。",
+            "feasibility": "核槽轮和锁止弧，区分棘轮空回。",
+            "disposition": "保留原运营比较"
+          }
+        ],
+        "portfolio": [
+          {
+            "topic": "fill-valve",
+            "role": "adjacent",
+            "stock_hypothesis": "皂液泵的归因提供实用流体题旁证。进水阀粉丝需求 UNKNOWN。",
+            "growth_hypothesis": "遇到持续上水的维修读者可能搜索或收藏。",
+            "mechanical_discovery": "水位推动浮杯，控制水路随后改变主阀状态。",
+            "verification": "过线、搜索、收藏与同窗归因。"
+          },
+          {
+            "topic": "paper-feed",
+            "role": "core",
+            "stock_hypothesis": "历史数码设备与可见送料相关。现有粉丝的分纸兴趣 UNKNOWN。",
+            "growth_hypothesis": "办公或家用打印的用户可能从双张进纸问题进入。市场规模与转化未知。",
+            "mechanical_discovery": "一摞彩纸受压时，只有顶张通过分离口。",
+            "verification": "抖音七日过线、七日播放、前五秒与可见的分层留存。"
+          },
+          {
+            "topic": "hard-drive",
+            "role": "core",
+            "stock_hypothesis": "高速定位和精密设备邻近，硬盘同题活跃证据 UNKNOWN。",
+            "growth_hypothesis": "电脑硬件观众可能被可见的跨道和定位吸引。",
+            "mechanical_discovery": "盘片持续旋转，磁头摇臂跨道后定位。",
+            "verification": "均播、推荐、有数据时分层留存。"
+          },
+          {
+            "topic": "multi-filament",
+            "role": "core",
+            "stock_hypothesis": "延续 3D 打印系列。对自动换料的当前兴趣 UNKNOWN。",
+            "growth_hypothesis": "多色打印用户可能关注不同入口的切换次序。",
+            "mechanical_discovery": "旧线退出、选择器移到下一路、新线送入。",
+            "verification": "七日过线、五秒留存和换料相关评论。"
+          },
+          {
+            "topic": "watch-escapement",
+            "role": "core",
+            "stock_hypothesis": "锁止与精密控制读者可能响应，当前腕表同题证据 UNKNOWN。",
+            "growth_hypothesis": "机械表使用者可能从滴答声进入。",
+            "mechanical_discovery": "每次摆动控制锁止、解锁和补冲量。",
+            "verification": "五秒及后段留存、可得的粉丝互动。"
+          },
+          {
+            "topic": "cassette-transport",
+            "role": "core",
+            "stock_hypothesis": "修正带的回卷反馈可作机构类比，磁带活跃证据 UNKNOWN。",
+            "growth_hypothesis": "老音响与维修受众可能分享。",
+            "mechanical_discovery": "卷径变化，磁头处仍等速过带。",
+            "verification": "平均观看、分享和收藏效率。"
+          },
+          {
+            "topic": "torque",
+            "role": "adjacent",
+            "stock_hypothesis": "棘轮与卷尺有已知触达，当前扭矩工具兴趣 UNKNOWN。",
+            "growth_hypothesis": "维修和骑行装配用户可能收藏过扭问题。",
+            "mechanical_discovery": "咔嗒后继续施力，读数仍能增加。",
+            "verification": "同窗归因关注与收藏效率及七日过线。"
+          },
+          {
+            "topic": "geneva",
+            "role": "core",
+            "stock_hypothesis": "可见运动转换和锁止贴近历史原理，工业同题活跃证据 UNKNOWN。",
+            "growth_hypothesis": "自动化与工业机构用户可能响应清晰的停走关系。",
+            "mechanical_discovery": "驱动连续转，从动按工位停走。",
+            "verification": "五秒留存、推荐与分享效率。"
+          },
+          {
+            "topic": "selectric",
+            "role": "core",
+            "stock_hypothesis": "CoreXY 双输入读者可能继续关注字符离散定位，同题需求 UNKNOWN。",
+            "growth_hypothesis": "复古设备读者可能因按键和落印的关系停留。",
+            "mechanical_discovery": "按键后，字球先转动并倾斜，再落印。",
+            "verification": "均播、后段留存、七日过线。"
+          },
+          {
+            "topic": "synchronizer",
+            "role": "exploration",
+            "stock_hypothesis": "传动原理相关，当前汽车应用的粉丝兴趣 UNKNOWN。",
+            "growth_hypothesis": "手动挡驾驶和维修用户已公开提问如何挂挡，可能引入相关读者。",
+            "mechanical_discovery": "摩擦先缩小转速差，套筒随后啮合。",
+            "verification": "七日过线、推荐和搜索、有效新问题。"
+          }
+        ]
+      }
+    }
+  },
+  "pacing": {
+    "hook": {
+      "watch_task": "水面升起，浮杯上移，出水随后停止。",
+      "mechanical_event": "水面升起，浮杯上移，出水随后停止。",
+      "camera_reason": "保留动作部件和相邻参照，用状态变化引导视线。",
+      "exit_condition": "动作已见，下一镜进入另一处接触或对照。",
+      "increments": [
+        {
+          "id": "hook",
+          "discovery": "水面升起，浮杯上移，出水随后停止。",
+          "evidence": "research.md",
+          "frames": [
+            38,
+            183
+          ],
+          "knowledge_id": "hook"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "hook-answer",
+          "kind": "answer",
+          "description": "水面升起，浮杯上移，出水随后停止。",
+          "frames": [
+            38,
+            39
+          ],
+          "opening": true
+        }
+      ]
+    },
+    "cycle": {
+      "watch_task": "敞开的水箱露出进水阀和另一侧的溢流管，水位落下后重新补水。",
+      "mechanical_event": "敞开的水箱露出进水阀和另一侧的溢流管，水位落下后重新补水。",
+      "camera_reason": "保留动作部件和相邻参照，用状态变化引导视线。",
+      "exit_condition": "动作已见，下一镜进入另一处接触或对照。",
+      "increments": [
+        {
+          "id": "cycle",
+          "discovery": "敞开的水箱露出进水阀和另一侧的溢流管，水位落下后重新补水。",
+          "evidence": "research.md",
+          "frames": [
+            198,
+            402
+          ],
+          "knowledge_id": "cycle"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "cycle-answer",
+          "kind": "answer",
+          "description": "敞开的水箱露出进水阀和另一侧的溢流管，水位落下后重新补水。",
+          "frames": [
+            198,
+            199
+          ],
+          "opening": true
+        }
+      ]
+    },
+    "outside": {
+      "watch_task": "从外形跟到浮杯侧面的调节杆与阀盖摇臂。",
+      "mechanical_event": "从外形跟到浮杯侧面的调节杆与阀盖摇臂。",
+      "camera_reason": "保留动作部件和相邻参照，用状态变化引导视线。",
+      "exit_condition": "动作已见，下一镜进入另一处接触或对照。",
+      "increments": [
+        {
+          "id": "outside",
+          "discovery": "从外形跟到浮杯侧面的调节杆与阀盖摇臂。",
+          "evidence": "research.md",
+          "frames": [
+            417,
+            628
+          ],
+          "knowledge_id": "outside"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "outside-answer",
+          "kind": "answer",
+          "description": "从外形跟到浮杯侧面的调节杆与阀盖摇臂。",
+          "frames": [
+            417,
+            418
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "explode": {
+      "watch_task": "阀盖掀起，圆形膜片升离阀座，露出下方水道。",
+      "mechanical_event": "阀盖掀起，圆形膜片升离阀座，露出下方水道。",
+      "camera_reason": "保留动作部件和相邻参照，用状态变化引导视线。",
+      "exit_condition": "动作已见，下一镜进入另一处接触或对照。",
+      "increments": [
+        {
+          "id": "explode",
+          "discovery": "阀盖掀起，圆形膜片升离阀座，露出下方水道。",
+          "evidence": "research.md",
+          "frames": [
+            643,
+            862
+          ],
+          "knowledge_id": "explode"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "explode-answer",
+          "kind": "answer",
+          "description": "阀盖掀起，圆形膜片升离阀座，露出下方水道。",
+          "frames": [
+            643,
+            644
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "open": {
+      "watch_task": "剖面中膜片翘起，蓝色主水流越过阀座流向水箱。",
+      "mechanical_event": "剖面中膜片翘起，蓝色主水流越过阀座流向水箱。",
+      "camera_reason": "保留动作部件和相邻参照，用状态变化引导视线。",
+      "exit_condition": "动作已见，下一镜进入另一处接触或对照。",
+      "increments": [
+        {
+          "id": "open",
+          "discovery": "剖面中膜片翘起，蓝色主水流越过阀座流向水箱。",
+          "evidence": "research.md",
+          "frames": [
+            877,
+            1094
+          ],
+          "knowledge_id": "open"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "open-answer",
+          "kind": "answer",
+          "description": "剖面中膜片翘起，蓝色主水流越过阀座流向水箱。",
+          "frames": [
+            877,
+            878
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "bleed": {
+      "watch_task": "放大上腔，细支路进水，中央泄压口排水。",
+      "mechanical_event": "放大上腔，细支路进水，中央泄压口排水。",
+      "camera_reason": "保留动作部件和相邻参照，用状态变化引导视线。",
+      "exit_condition": "动作已见，下一镜进入另一处接触或对照。",
+      "increments": [
+        {
+          "id": "bleed",
+          "discovery": "放大上腔，细支路进水，中央泄压口排水。",
+          "evidence": "research.md",
+          "frames": [
+            1109,
+            1343
+          ],
+          "knowledge_id": "bleed"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "bleed-answer",
+          "kind": "answer",
+          "description": "放大上腔，细支路进水，中央泄压口排水。",
+          "frames": [
+            1109,
+            1110
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "trigger": {
+      "watch_task": "摇臂绕轴翻转，左端压住泄压口，主水路随后收窄。",
+      "mechanical_event": "摇臂绕轴翻转，左端压住泄压口，主水路随后收窄。",
+      "camera_reason": "保留动作部件和相邻参照，用状态变化引导视线。",
+      "exit_condition": "动作已见，下一镜进入另一处接触或对照。",
+      "increments": [
+        {
+          "id": "trigger",
+          "discovery": "摇臂绕轴翻转，左端压住泄压口，主水路随后收窄。",
+          "evidence": "research.md",
+          "frames": [
+            1358,
+            1600
+          ],
+          "knowledge_id": "trigger"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "trigger-answer",
+          "kind": "answer",
+          "description": "摇臂绕轴翻转，左端压住泄压口，主水路随后收窄。",
+          "frames": [
+            1358,
+            1359
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "seal": {
+      "watch_task": "上下压力作用面叠在同一片膜片上，膜片贴回阀座。",
+      "mechanical_event": "上下压力作用面叠在同一片膜片上，膜片贴回阀座。",
+      "camera_reason": "保留动作部件和相邻参照，用状态变化引导视线。",
+      "exit_condition": "动作已见，下一镜进入另一处接触或对照。",
+      "increments": [
+        {
+          "id": "seal",
+          "discovery": "上下压力作用面叠在同一片膜片上，膜片贴回阀座。",
+          "evidence": "research.md",
+          "frames": [
+            1615,
+            1869
+          ],
+          "knowledge_id": "seal"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "seal-answer",
+          "kind": "answer",
+          "description": "上下压力作用面叠在同一片膜片上，膜片贴回阀座。",
+          "frames": [
+            1615,
+            1616
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "reset": {
+      "watch_task": "泄压口重新打开，上腔卸压，膜片离座，主水恢复。",
+      "mechanical_event": "泄压口重新打开，上腔卸压，膜片离座，主水恢复。",
+      "camera_reason": "保留动作部件和相邻参照，用状态变化引导视线。",
+      "exit_condition": "动作已见，下一镜进入另一处接触或对照。",
+      "increments": [
+        {
+          "id": "reset",
+          "discovery": "泄压口重新打开，上腔卸压，膜片离座，主水恢复。",
+          "evidence": "research.md",
+          "frames": [
+            1884,
+            2094
+          ],
+          "knowledge_id": "reset"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "reset-answer",
+          "kind": "answer",
+          "description": "泄压口重新打开，上腔卸压，膜片离座，主水恢复。",
+          "frames": [
+            1884,
+            1885
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "overflow": {
+      "watch_task": "水面升过溢流口，水翻进管口，形成连续流动。",
+      "mechanical_event": "水面升过溢流口，水翻进管口，形成连续流动。",
+      "camera_reason": "保留动作部件和相邻参照，用状态变化引导视线。",
+      "exit_condition": "动作已见，下一镜进入另一处接触或对照。",
+      "increments": [
+        {
+          "id": "overflow",
+          "discovery": "水面升过溢流口，水翻进管口，形成连续流动。",
+          "evidence": "research.md",
+          "frames": [
+            2109,
+            2363
+          ],
+          "knowledge_id": "overflow"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "overflow-answer",
+          "kind": "answer",
+          "description": "水面升过溢流口，水翻进管口，形成连续流动。",
+          "frames": [
+            2109,
+            2110
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "leak": {
+      "watch_task": "水位在溢流口下，底部密封处渗水，浮杯逐渐回落。",
+      "mechanical_event": "水位在溢流口下，底部密封处渗水，浮杯逐渐回落。",
+      "camera_reason": "保留动作部件和相邻参照，用状态变化引导视线。",
+      "exit_condition": "动作已见，下一镜进入另一处接触或对照。",
+      "increments": [
+        {
+          "id": "leak",
+          "discovery": "水位在溢流口下，底部密封处渗水，浮杯逐渐回落。",
+          "evidence": "research.md",
+          "frames": [
+            2378,
+            2613
+          ],
+          "knowledge_id": "leak"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "leak-answer",
+          "kind": "answer",
+          "description": "水位在溢流口下，底部密封处渗水，浮杯逐渐回落。",
+          "frames": [
+            2378,
+            2379
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "recap": {
+      "watch_task": "再次看到水位、浮杯和停止的水流，保留溢流管作参照。",
+      "mechanical_event": "再次看到水位、浮杯和停止的水流，保留溢流管作参照。",
+      "camera_reason": "保留动作部件和相邻参照，用状态变化引导视线。",
+      "exit_condition": "动作已见，下一镜进入另一处接触或对照。",
+      "increments": [
+        {
+          "id": "recap",
+          "discovery": "再次看到水位、浮杯和停止的水流，保留溢流管作参照。",
+          "evidence": "research.md",
+          "frames": [
+            2628,
+            2772
+          ],
+          "knowledge_id": "recap"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "recap-answer",
+          "kind": "answer",
+          "description": "再次看到水位、浮杯和停止的水流，保留溢流管作参照。",
+          "frames": [
+            2628,
+            2629
+          ],
+          "opening": false
+        }
+      ]
+    }
+  },
+  "plan": {
+    "shots": [
+      {
+        "id": "hook",
+        "start_frame": 0,
+        "end_frame": 183,
+        "source_start_frame": 0,
+        "action_views": {
+          "hook": 0
+        }
+      },
+      {
+        "id": "cycle",
+        "start_frame": 183,
+        "end_frame": 402,
+        "source_start_frame": 0,
+        "action_views": {
+          "cycle": 0
+        }
+      },
+      {
+        "id": "outside",
+        "start_frame": 402,
+        "end_frame": 628,
+        "source_start_frame": 0,
+        "action_views": {
+          "outside": 0
+        }
+      },
+      {
+        "id": "explode",
+        "start_frame": 628,
+        "end_frame": 862,
+        "source_start_frame": 0,
+        "action_views": {
+          "explode": 0
+        }
+      },
+      {
+        "id": "open",
+        "start_frame": 862,
+        "end_frame": 1094,
+        "source_start_frame": 0,
+        "action_views": {
+          "open": 0
+        }
+      },
+      {
+        "id": "bleed",
+        "start_frame": 1094,
+        "end_frame": 1343,
+        "source_start_frame": 0,
+        "action_views": {
+          "bleed": 0
+        }
+      },
+      {
+        "id": "trigger",
+        "start_frame": 1343,
+        "end_frame": 1600,
+        "source_start_frame": 0,
+        "action_views": {
+          "trigger": 0
+        }
+      },
+      {
+        "id": "seal",
+        "start_frame": 1600,
+        "end_frame": 1869,
+        "source_start_frame": 0,
+        "action_views": {
+          "seal": 0
+        }
+      },
+      {
+        "id": "reset",
+        "start_frame": 1869,
+        "end_frame": 2094,
+        "source_start_frame": 0,
+        "action_views": {
+          "reset": 0
+        }
+      },
+      {
+        "id": "overflow",
+        "start_frame": 2094,
+        "end_frame": 2363,
+        "source_start_frame": 0,
+        "action_views": {
+          "overflow": 0
+        }
+      },
+      {
+        "id": "leak",
+        "start_frame": 2363,
+        "end_frame": 2613,
+        "source_start_frame": 0,
+        "action_views": {
+          "leak": 0
+        }
+      },
+      {
+        "id": "recap",
+        "start_frame": 2613,
+        "end_frame": 2772,
+        "source_start_frame": 0,
+        "action_views": {
+          "recap": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "hook",
+        "start_frame": 0,
+        "end_frame": 183,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "27e3ca44db6f8fb728d7c10a7769cd2379d0eaf61aa509b7d9c091f6ffb981b5"
+        },
+        "start_state": "见本镜初始状态",
+        "end_state": "水面升起，浮杯上移，出水随后停止。",
+        "curve": "按动作观察时间编排",
+        "constraints": "根据机械研究和源场景实际状态核验。"
+      },
+      {
+        "id": "cycle",
+        "start_frame": 183,
+        "end_frame": 402,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "27e3ca44db6f8fb728d7c10a7769cd2379d0eaf61aa509b7d9c091f6ffb981b5"
+        },
+        "start_state": "见本镜初始状态",
+        "end_state": "敞开的水箱露出进水阀和另一侧的溢流管，水位落下后重新补水。",
+        "curve": "按动作观察时间编排",
+        "constraints": "根据机械研究和源场景实际状态核验。"
+      },
+      {
+        "id": "outside",
+        "start_frame": 402,
+        "end_frame": 628,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "27e3ca44db6f8fb728d7c10a7769cd2379d0eaf61aa509b7d9c091f6ffb981b5"
+        },
+        "start_state": "见本镜初始状态",
+        "end_state": "从外形跟到浮杯侧面的调节杆与阀盖摇臂。",
+        "curve": "按动作观察时间编排",
+        "constraints": "根据机械研究和源场景实际状态核验。"
+      },
+      {
+        "id": "explode",
+        "start_frame": 628,
+        "end_frame": 862,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "27e3ca44db6f8fb728d7c10a7769cd2379d0eaf61aa509b7d9c091f6ffb981b5"
+        },
+        "start_state": "见本镜初始状态",
+        "end_state": "阀盖掀起，圆形膜片升离阀座，露出下方水道。",
+        "curve": "按动作观察时间编排",
+        "constraints": "根据机械研究和源场景实际状态核验。"
+      },
+      {
+        "id": "open",
+        "start_frame": 862,
+        "end_frame": 1094,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "27e3ca44db6f8fb728d7c10a7769cd2379d0eaf61aa509b7d9c091f6ffb981b5"
+        },
+        "start_state": "见本镜初始状态",
+        "end_state": "剖面中膜片翘起，蓝色主水流越过阀座流向水箱。",
+        "curve": "按动作观察时间编排",
+        "constraints": "根据机械研究和源场景实际状态核验。"
+      },
+      {
+        "id": "bleed",
+        "start_frame": 1094,
+        "end_frame": 1343,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "27e3ca44db6f8fb728d7c10a7769cd2379d0eaf61aa509b7d9c091f6ffb981b5"
+        },
+        "start_state": "见本镜初始状态",
+        "end_state": "放大上腔，细支路进水，中央泄压口排水。",
+        "curve": "按动作观察时间编排",
+        "constraints": "根据机械研究和源场景实际状态核验。"
+      },
+      {
+        "id": "trigger",
+        "start_frame": 1343,
+        "end_frame": 1600,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "27e3ca44db6f8fb728d7c10a7769cd2379d0eaf61aa509b7d9c091f6ffb981b5"
+        },
+        "start_state": "见本镜初始状态",
+        "end_state": "摇臂绕轴翻转，左端压住泄压口，主水路随后收窄。",
+        "curve": "按动作观察时间编排",
+        "constraints": "根据机械研究和源场景实际状态核验。"
+      },
+      {
+        "id": "seal",
+        "start_frame": 1600,
+        "end_frame": 1869,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "27e3ca44db6f8fb728d7c10a7769cd2379d0eaf61aa509b7d9c091f6ffb981b5"
+        },
+        "start_state": "见本镜初始状态",
+        "end_state": "上下压力作用面叠在同一片膜片上，膜片贴回阀座。",
+        "curve": "按动作观察时间编排",
+        "constraints": "根据机械研究和源场景实际状态核验。"
+      },
+      {
+        "id": "reset",
+        "start_frame": 1869,
+        "end_frame": 2094,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "27e3ca44db6f8fb728d7c10a7769cd2379d0eaf61aa509b7d9c091f6ffb981b5"
+        },
+        "start_state": "见本镜初始状态",
+        "end_state": "泄压口重新打开，上腔卸压，膜片离座，主水恢复。",
+        "curve": "按动作观察时间编排",
+        "constraints": "根据机械研究和源场景实际状态核验。"
+      },
+      {
+        "id": "overflow",
+        "start_frame": 2094,
+        "end_frame": 2363,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "27e3ca44db6f8fb728d7c10a7769cd2379d0eaf61aa509b7d9c091f6ffb981b5"
+        },
+        "start_state": "见本镜初始状态",
+        "end_state": "水面升过溢流口，水翻进管口，形成连续流动。",
+        "curve": "按动作观察时间编排",
+        "constraints": "根据机械研究和源场景实际状态核验。"
+      },
+      {
+        "id": "leak",
+        "start_frame": 2363,
+        "end_frame": 2613,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "27e3ca44db6f8fb728d7c10a7769cd2379d0eaf61aa509b7d9c091f6ffb981b5"
+        },
+        "start_state": "见本镜初始状态",
+        "end_state": "水位在溢流口下，底部密封处渗水，浮杯逐渐回落。",
+        "curve": "按动作观察时间编排",
+        "constraints": "根据机械研究和源场景实际状态核验。"
+      },
+      {
+        "id": "recap",
+        "start_frame": 2613,
+        "end_frame": 2772,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "27e3ca44db6f8fb728d7c10a7769cd2379d0eaf61aa509b7d9c091f6ffb981b5"
+        },
+        "start_state": "见本镜初始状态",
+        "end_state": "再次看到水位、浮杯和停止的水流，保留溢流管作参照。",
+        "curve": "按动作观察时间编排",
+        "constraints": "根据机械研究和源场景实际状态核验。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "hook-1",
+        "text": "马桶水箱一满，进水阀就自己关了。",
+        "start_frame": 2,
+        "deadline_frame": 86,
+        "knowledge_ids": [
+          "hook"
+        ]
+      },
+      {
+        "id": "hook-2",
+        "text": "关住这股水的力，是哪儿来的？",
+        "start_frame": 91,
+        "deadline_frame": 179,
+        "knowledge_ids": [
+          "hook"
+        ]
+      },
+      {
+        "id": "cycle-1",
+        "text": "冲水时，水箱里的水位先降下来。",
+        "start_frame": 187,
+        "deadline_frame": 287,
+        "knowledge_ids": [
+          "cycle"
+        ]
+      },
+      {
+        "id": "cycle-2",
+        "text": "浮杯沿着立管往下走，进水阀重新打开。",
+        "start_frame": 292,
+        "deadline_frame": 397,
+        "knowledge_ids": [
+          "cycle"
+        ]
+      },
+      {
+        "id": "outside-1",
+        "text": "看浮杯旁边那根调节杆。",
+        "start_frame": 405,
+        "deadline_frame": 497,
+        "knowledge_ids": [
+          "outside"
+        ]
+      },
+      {
+        "id": "outside-2",
+        "text": "浮杯往上推这根杆，阀盖上的小摇臂就转动。",
+        "start_frame": 499,
+        "deadline_frame": 625,
+        "knowledge_ids": [
+          "outside"
+        ]
+      },
+      {
+        "id": "explode-1",
+        "text": "掀开阀盖，里面有一片圆形的橡胶膜片。",
+        "start_frame": 632,
+        "deadline_frame": 742,
+        "knowledge_ids": [
+          "explode"
+        ]
+      },
+      {
+        "id": "explode-2",
+        "text": "回装以后，膜片边缘夹住，中间可以上下挠动。",
+        "start_frame": 745,
+        "deadline_frame": 859,
+        "knowledge_ids": [
+          "explode"
+        ]
+      },
+      {
+        "id": "open-1",
+        "text": "水从立管中央上来，顶开膜片的中间。",
+        "start_frame": 865,
+        "deadline_frame": 968,
+        "knowledge_ids": [
+          "open"
+        ]
+      },
+      {
+        "id": "open-2",
+        "text": "越过这一圈阀座，主水流就能进入水箱。",
+        "start_frame": 972,
+        "deadline_frame": 1091,
+        "knowledge_ids": [
+          "open"
+        ]
+      },
+      {
+        "id": "bleed-1",
+        "text": "还有一小股水，经过细通道进入膜片上方。",
+        "start_frame": 1097,
+        "deadline_frame": 1203,
+        "knowledge_ids": [
+          "bleed"
+        ]
+      },
+      {
+        "id": "bleed-2",
+        "text": "泄压口开着，水从这里排走，上腔压力就低。",
+        "start_frame": 1207,
+        "deadline_frame": 1340,
+        "knowledge_ids": [
+          "bleed"
+        ]
+      },
+      {
+        "id": "trigger-1",
+        "text": "水位够高了。浮杯抬杆，摇臂压住泄压口。",
+        "start_frame": 1347,
+        "deadline_frame": 1463,
+        "knowledge_ids": [
+          "trigger"
+        ]
+      },
+      {
+        "id": "trigger-2",
+        "text": "水还能从小通道进来，上腔的压力就升起来。",
+        "start_frame": 1467,
+        "deadline_frame": 1597,
+        "knowledge_ids": [
+          "trigger"
+        ]
+      },
+      {
+        "id": "seal-1",
+        "text": "上面的水压，能作用在膜片更大的一片面积上。",
+        "start_frame": 1603,
+        "deadline_frame": 1727,
+        "knowledge_ids": [
+          "seal"
+        ]
+      },
+      {
+        "id": "seal-2",
+        "text": "膜片被压回阀座。真正关住进水的，是水压。",
+        "start_frame": 1730,
+        "deadline_frame": 1866,
+        "knowledge_ids": [
+          "seal"
+        ]
+      },
+      {
+        "id": "reset-1",
+        "text": "再冲一次，浮杯一降，泄压口又打开。",
+        "start_frame": 1872,
+        "deadline_frame": 1976,
+        "knowledge_ids": [
+          "reset"
+        ]
+      },
+      {
+        "id": "reset-2",
+        "text": "上腔压力降下来，进水又能顶开膜片。",
+        "start_frame": 1978,
+        "deadline_frame": 2091,
+        "knowledge_ids": [
+          "reset"
+        ]
+      },
+      {
+        "id": "overflow-1",
+        "text": "水箱一直有水声，先看水面有没有越过溢流口。",
+        "start_frame": 2097,
+        "deadline_frame": 2228,
+        "knowledge_ids": [
+          "overflow"
+        ]
+      },
+      {
+        "id": "overflow-2",
+        "text": "水正流进管口，就先检查进水阀能不能关住。",
+        "start_frame": 2232,
+        "deadline_frame": 2360,
+        "knowledge_ids": [
+          "overflow"
+        ]
+      },
+      {
+        "id": "leak-1",
+        "text": "水面低于管口，过一会儿却自己补一次。",
+        "start_frame": 2366,
+        "deadline_frame": 2473,
+        "knowledge_ids": [
+          "leak"
+        ]
+      },
+      {
+        "id": "leak-2",
+        "text": "这时也要检查排水阀的密封，水可能从底下漏了。",
+        "start_frame": 2476,
+        "deadline_frame": 2610,
+        "knowledge_ids": [
+          "leak"
+        ]
+      },
+      {
+        "id": "recap-1",
+        "text": "浮杯管的是泄压口，水压管的是主阀。",
+        "start_frame": 2618,
+        "deadline_frame": 2749,
+        "knowledge_ids": [
+          "recap"
+        ]
+      }
+    ],
+    "frame_count": 2772
+  }
+}
