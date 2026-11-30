@@ -1,0 +1,298 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "d099d9cd9f173c75327d095d0f0b3d96dad289af9215d937fb12631afa41dd65"
+  },
+  "claims": {
+    "selector": {
+      "quote": "活动选择器对准所选入口",
+      "source": "Prusa FeedToFinda::Reset、ToolChange::StepInner、RetractFromFinda",
+      "expectation": "旧线退出后才能横移，选择器到位并压住新线才送料，经过检测点时钢珠抬起。"
+    },
+    "purge": {
+      "quote": "单喷嘴换线后仍需挤掉混合颜色",
+      "source": "PrusaSlicer Wipe Tower",
+      "expectation": "打印头沿 X 轴移动，打印床提供 Y 向动作，并在回到零件前示意清料。"
+    }
+  },
+  "verifier_sha256": "91f53216612f38aef85e90e088ac4e452b164eaf6d763831cfd11431a540d58f",
+  "shots": {
+    "e393c0cd9146276220f9c233398ba5835aadba5f5f75fc0eb9964c75c48ba749": {
+      "kind": "core",
+      "relations": {
+        "selector": {
+          "channels": [
+            "selector_x",
+            "old_tip",
+            "new_tip",
+            "ball_z",
+            "idler_angle"
+          ],
+          "events": [
+            {
+              "window": [
+                1,
+                120
+              ],
+              "ranges": {
+                "selector_x": [
+                  -2.17,
+                  -2.15
+                ],
+                "old_tip": [
+                  -2.33,
+                  -2.3
+                ]
+              }
+            },
+            {
+              "window": [
+                275,
+                330
+              ],
+              "ranges": {
+                "selector_x": [
+                  -0.005,
+                  0.005
+                ],
+                "new_tip": [
+                  -2.33,
+                  -2.25
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "d112dad37a8bcb808bc6a8a9dc1fd6d15c86ff5b9ed729697d7f37c18324f25e": {
+      "kind": "core",
+      "relations": {
+        "selector": {
+          "channels": [
+            "selector_x",
+            "old_tip",
+            "new_tip",
+            "ball_z",
+            "idler_angle"
+          ],
+          "events": [
+            {
+              "window": [
+                208,
+                400
+              ],
+              "ranges": {
+                "selector_x": [
+                  -0.005,
+                  0.005
+                ],
+                "old_tip": [
+                  -0.35,
+                  -0.33
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "8422448d334219967bd245801f6419f4b98876f65534c7958d7b4ce9b6db853d": {
+      "kind": "core",
+      "relations": {
+        "selector": {
+          "channels": [
+            "selector_x",
+            "old_tip",
+            "new_tip",
+            "ball_z",
+            "idler_angle"
+          ],
+          "events": [
+            {
+              "window": [
+                420,
+                500
+              ],
+              "ranges": {
+                "idler_angle": [
+                  -0.002,
+                  0.002
+                ],
+                "new_tip": [
+                  -1.85,
+                  -1.79
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "a11db21c6b72aa0ae2a60e910873b612c91fcdbcf170299ebfc2f895438c160f": {
+      "kind": "core",
+      "relations": {
+        "selector": {
+          "channels": [
+            "selector_x",
+            "old_tip",
+            "new_tip",
+            "ball_z",
+            "idler_angle"
+          ],
+          "events": [
+            {
+              "window": [
+                174,
+                250
+              ],
+              "ranges": {
+                "selector_x": [
+                  -2.17,
+                  -2.15
+                ],
+                "old_tip": [
+                  -0.35,
+                  -0.33
+                ]
+              }
+            },
+            {
+              "window": [
+                288,
+                430
+              ],
+              "ranges": {
+                "selector_x": [
+                  -0.005,
+                  0.005
+                ],
+                "old_tip": [
+                  -0.35,
+                  -0.33
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "2f94a43944929bae12a6dc8753f27b450ddc5396d070083187b8ac34148a34d0": {
+      "kind": "core",
+      "relations": {
+        "purge": {
+          "channels": [
+            "head_x",
+            "bed_y",
+            "purged"
+          ],
+          "events": [
+            {
+              "window": [
+                350,
+                368
+              ],
+              "ranges": {
+                "head_x": [
+                  1.18,
+                  1.85
+                ],
+                "purged": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "window": [
+                425,
+                455
+              ],
+              "ranges": {
+                "head_x": [
+                  -1.19,
+                  -1.17
+                ],
+                "purged": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "d6c1cd17cd4e314cea8bcdd41b23f5ce06723046395be2dd65a85a36404ed119": {
+      "kind": "core",
+      "relations": {
+        "selector": {
+          "channels": [
+            "selector_x",
+            "old_tip",
+            "new_tip",
+            "ball_z",
+            "idler_angle",
+            "extruder_tip_z"
+          ],
+          "events": [
+            {
+              "window": [
+                50,
+                180
+              ],
+              "ranges": {
+                "ball_z": [
+                  0.078,
+                  0.082
+                ],
+                "new_tip": [
+                  -1.17,
+                  -1.09
+                ]
+              }
+            },
+            {
+              "window": [
+                271,
+                380
+              ],
+              "ranges": {
+                "ball_z": [
+                  0.078,
+                  0.082
+                ],
+                "new_tip": [
+                  -2.33,
+                  -2.28
+                ]
+              }
+            },
+            {
+              "window": [
+                340,
+                385
+              ],
+              "ranges": {
+                "extruder_tip_z": [
+                  -0.421,
+                  -0.4
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "presentation": {
+    "e324eaf180bfcb411eaad7aeabc70f6bcd30b2c06ea72ffedb26d62fd7643dc2": {
+      "0": "0.20、5.50、7.90、10.40 秒。相同的打印头与双色件提供整机位置。橙线从连接管退出，选择器横移后再见蓝线沿同一管进入。",
+      "1": "21.20 秒。橙色选择器对着中间蓝线入口，前端只有一个跟随式出口。五个有独立颜色的入口同时可定位。",
+      "2": "35.10 和 39.00 秒。与同一根轴相关的各个送料轮保持并排，第三路压料轴承下移后蓝线从选择器出口伸出。",
+      "3": "49.30 秒。橙线在横移界面后方，滑块出口保持开放。此后滑块向第三路移动，预演 52.00 秒及本片子帧事件记录确认次序。",
+      "4": "60.50 和 68.90 秒。检测处钢珠位于选择器和探头之间，蓝线沿出料管伸入打印头可见送料轮处。",
+      "5": "81.80 和 84.80 秒。打印头在清料塔上方保持管端连接，随后回到较大的双色打印件。"
+    }
+  }
+}

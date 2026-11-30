@@ -1,0 +1,249 @@
+{
+  "media_sha256": "93aea010604dd0ac3024caf05fdc5acb9c87905e1cfa575a2e3b3ff5b8ce3e59",
+  "retention_2s": {
+    "coverage": "sampled_picture",
+    "conclusion": "开架打印机、热床、一个打印头和彩色打印件同画面。上方可看到进料器和通向喷头的管。",
+    "evidence": [
+      {
+        "time_range": [
+          0.2,
+          0.2
+        ],
+        "observation": "打印头位于双色打印件上方，橙线在出料管中。"
+      },
+      {
+        "time_range": [
+          1.5,
+          1.5
+        ],
+        "observation": "打印头相对零件轻微移动，连接关系保持。"
+      }
+    ],
+    "answers": {
+      "product": "带热床和单打印头的开放框架",
+      "third_second": "同一打印头打印双色件，上面却接了多路输入。"
+    },
+    "third_second_evidence": [
+      0,
+      1
+    ]
+  },
+  "retention_5s": {
+    "coverage": "sampled_picture",
+    "conclusion": "整机在单喷嘴问题的第一句中持续作为参照，先看到正在打印的双色件和橙色线路。",
+    "evidence": [
+      {
+        "time_range": [
+          1.5,
+          1.5
+        ],
+        "observation": "打印头、热床、双色件同框。"
+      },
+      {
+        "time_range": [
+          4.65,
+          4.65
+        ],
+        "observation": "紫、蓝等其他入口在主线后方，橙线仍进入打印头。"
+      }
+    ]
+  },
+  "opening_context": {
+    "product_context": {
+      "time_range": [
+        0.2,
+        1.5
+      ],
+      "observation": "机架、热床、单打印头和双色打印件同时可辨。",
+      "status": "OBSERVED",
+      "coverage": "sampled_picture"
+    },
+    "first_narration": {
+      "time_range": [
+        0.133,
+        4.987
+      ],
+      "observation": "首句指明三维打印机与单喷嘴。后半句从双色打印件提出换色问题。",
+      "status": "OBSERVED",
+      "coverage": "text_timeline"
+    },
+    "mechanism_location": {
+      "time_range": [
+        10.4,
+        11.05
+      ],
+      "observation": "从上置送料模块切入相同方向的模块剖视，选择器、入口与线色保留参照。",
+      "status": "OBSERVED",
+      "coverage": "sampled_picture"
+    },
+    "terminology": {
+      "time_range": [
+        13,
+        18.7
+      ],
+      "observation": "字幕先叫换料器，再用常见词小滑块和五个入口，对应现有部件标记。",
+      "status": "OBSERVED",
+      "coverage": "text_timeline"
+    },
+    "phenomenon": {
+      "time_range": [
+        4.65,
+        10.4
+      ],
+      "observation": "可抽到橙线有、退空、蓝线到达三个状态，整机和打印头留在同一镜头。",
+      "status": "OBSERVED",
+      "coverage": "sampled_picture"
+    },
+    "muted_phone": {
+      "time_range": [
+        0.2,
+        10.4
+      ],
+      "observation": "在 384 像素静音样张中可辨橙线和蓝线，也能从首句分行字幕和打印件认出用途。",
+      "status": "OBSERVED",
+      "coverage": "phone_sampled_picture"
+    }
+  },
+  "knowledge_progression": {
+    "coverage": "sampled_picture",
+    "conclusion": "从整机试看片段越过各个切点检查六镜。压紧和清料塔各提供独立的解释。",
+    "evidence": [
+      {
+        "time_range": [
+          4.65,
+          10.4
+        ],
+        "observation": "整机保留同一个喷头，橙线退空后才横移并接入蓝线。"
+      },
+      {
+        "time_range": [
+          13,
+          18.7
+        ],
+        "observation": "五个入口和一个随滑块移动的出口同时可定位。"
+      },
+      {
+        "time_range": [
+          26,
+          39
+        ],
+        "observation": "共轴轮和单路轴承组成压紧位置，蓝线前进而其余线材留在入口。"
+      },
+      {
+        "time_range": [
+          43,
+          56.2
+        ],
+        "observation": "橙线先离开检测区，横移时线头已在界面之后。"
+      },
+      {
+        "time_range": [
+          57.8,
+          68.9
+        ],
+        "observation": "放大检测器与钢珠，跟到蓝线越过管端并进入打印头送料轮。"
+      },
+      {
+        "time_range": [
+          78.4,
+          84.8
+        ],
+        "observation": "打印头经过旁边的小塔，后回到彩色打印件。"
+      }
+    ],
+    "opportunities": [
+      {
+        "kind": "like",
+        "evidence": 2,
+        "reason": "同轴转动的五个轮，只送走压紧的一路。"
+      },
+      {
+        "kind": "save",
+        "evidence": 5,
+        "reason": "从同框操作看懂清料塔与成品的区别。"
+      }
+    ],
+    "takeaways": {
+      "later_discovery": {
+        "evidence": 5,
+        "reason": "换线完成后另有清除混色材料的步骤。"
+      }
+    }
+  },
+  "issues": [
+    {
+      "status": "FIXED",
+      "time_range": [
+        0,
+        11
+      ],
+      "before_sha256": "3eabad86a26302776ca488a37f1c69e337e846aeb1198c43314fd2c45103a689",
+      "finding": "首版料管悬空，不能追踪料线到打印头。",
+      "next_step": "使接头随打印头移动，并用颜色逐段显示进退。",
+      "recheck": "0.20、5.50、7.95、10.40 秒可见同一根管连接到打印头，换线过程先退出后接入。"
+    },
+    {
+      "status": "FIXED",
+      "time_range": [
+        56.97,
+        70.03
+      ],
+      "before_sha256": "3eabad86a26302776ca488a37f1c69e337e846aeb1198c43314fd2c45103a689",
+      "finding": "首版检测点太小，后半句到打印头的交接没有可见对象。",
+      "next_step": "放大选择器开口，再跟到打印头送料轮。",
+      "recheck": "57.80、61.00、68.90 秒抽帧展示钢珠位置并沿管路看到打印头。"
+    },
+    {
+      "status": "FIXED",
+      "time_range": [
+        70.03,
+        85.3
+      ],
+      "before_sha256": "3eabad86a26302776ca488a37f1c69e337e846aeb1198c43314fd2c45103a689",
+      "finding": "首版清料发生于提到清料塔前，喷头和出料管失去连接。",
+      "next_step": "调整清料轨迹与语句区间，令管端跟随喷头。",
+      "recheck": "78.40、81.80、84.80 秒抽帧检查移入塔、清料及返回，管路维持连接。"
+    },
+    {
+      "status": "FIXED",
+      "time_range": [
+        66.0,
+        70.03
+      ],
+      "before_sha256": "1ae58222d068a81185328ae377a2f51e91cbb711f4c15407702862ec6081b77d",
+      "finding": "中间预演的蓝线只画到打印头入口，下一段的送料接触看不清。",
+      "next_step": "跟到管端后将画面中心移到打印头，并继续画出蓝线进入送料轮。",
+      "recheck": "66.20、68.90、69.70 秒抽帧对比，蓝线从管端继续进入可见送料轮。子帧验证线材位于送料轮间的中心路径。"
+    },
+    {
+      "status": "FIXED",
+      "time_range": [
+        5.26,
+        7.74
+      ],
+      "before_sha256": "1ae58222d068a81185328ae377a2f51e91cbb711f4c15407702862ec6081b77d",
+      "finding": "“你看”单独一屏停留约半秒，打断同一句的阅读。",
+      "next_step": "保持原 Neil 发声时钟，把短起句合到同一条字幕。",
+      "recheck": "5.50 秒实片显示“你看，进喷嘴的这根线退出来，”完整一条字幕。"
+    }
+  ],
+  "coverage_gaps": {
+    "observation_time": "可定位实际切点、发声区间和多个动作状态。此执行器无连续实时观看输入。",
+    "causal_order": "机械顺序用子帧数据和编码抽帧核对。首次观众是否能跟上仍需实看。",
+    "interaction": "现有抽帧和全片旁白文本可查是否有突兀口播，持续观看体验未验证。",
+    "perceptual_listening": "Neil 实测音轨已参与合成并可完整解码。此执行器无实际听审输入。"
+  },
+  "user_participation": {
+    "before_first_complete_film": {
+      "episode_feedback": 0,
+      "error_prompts": 0,
+      "screenshots": 0,
+      "detailed_repair_guidance": 0
+    },
+    "after_user_review": null,
+    "self_found_preview_issues": 5,
+    "self_repaired_preview_issues": 5,
+    "repeat_repairs": 1,
+    "final_user_acceptance": "PENDING"
+  }
+}
