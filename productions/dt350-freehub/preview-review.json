@@ -1,0 +1,143 @@
+{
+  "media_sha256": "4f49133846e0d6a763483e8f913a736885d826df6d35bf9e770e450232a2d5c4",
+  "retention_2s": {
+    "coverage": "sampled_picture",
+    "conclusion": "可从轮胎、轮辐与多片飞轮辨认自行车后轮。",
+    "evidence": [
+      {
+        "time_range": [
+          1.55,
+          1.55
+        ],
+        "observation": "蓝色轮缘参照靠画面右侧，金色飞轮标记在近侧齿片下。"
+      }
+    ]
+  },
+  "retention_5s": {
+    "coverage": "sampled_picture",
+    "conclusion": "相邻抽帧的轮缘参照跨过固定位置，飞轮标记角度变化较少。",
+    "evidence": [
+      {
+        "time_range": [
+          2.05,
+          2.05
+        ],
+        "observation": "金色标记仍在同一侧，蓝色轮缘参照进入右下侧。"
+      }
+    ]
+  },
+  "opening_context": {
+    "product_context": {
+      "status": "OBSERVED",
+      "coverage": "sampled_picture",
+      "time_range": [
+        1.55,
+        1.55
+      ],
+      "observation": "轮胎、辐条、花鼓、多片飞轮同框。"
+    },
+    "phenomenon": {
+      "status": "OBSERVED",
+      "coverage": "sampled_picture",
+      "time_range": [
+        1.55,
+        2.05
+      ],
+      "observation": "两帧中轮缘与飞轮标记的运动差可辨。"
+    },
+    "mechanism_location": {
+      "status": "OBSERVED",
+      "coverage": "sampled_picture",
+      "time_range": [
+        8,
+        8
+      ],
+      "observation": "从飞轮组延伸到后轮轴线；剖面露出蓝和橙色齿圈。"
+    }
+  },
+  "knowledge_progression": {
+    "coverage": "sampled_picture",
+    "conclusion": "轮超越飞轮、轴上双圈和双弹簧、越齿、重新咬合依次出现。",
+    "evidence": [
+      {
+        "time_range": [
+          8,
+          8
+        ],
+        "observation": "剖面保留飞轮组与轮轴并显示两齿圈。"
+      },
+      {
+        "time_range": [
+          16,
+          16
+        ],
+        "observation": "爆炸图中两枚弹簧、两圈棘轮和共同轴线均可见。"
+      },
+      {
+        "time_range": [
+          25.1,
+          25.1
+        ],
+        "observation": "轴向近景中，橙圈和蓝圈初现相对偏移，齿背斜面可辨。"
+      },
+      {
+        "time_range": [
+          35.3,
+          35.3
+        ],
+        "observation": "橙、蓝齿圈重新落座，正对齿面互相贴合。"
+      }
+    ],
+    "opportunities": [
+      {
+        "kind": "save",
+        "evidence": 1,
+        "reason": "一张画面可以复习棘轮与两枚压簧的相对安装关系。"
+      },
+      {
+        "kind": "share",
+        "evidence": 2,
+        "reason": "同一对彩色齿圈能让朋友看到轮超过飞轮时内部怎样越齿。"
+      }
+    ]
+  },
+  "issues": [
+    {
+      "status": "FIXED",
+      "finding": "初版花鼓/飞轮遮挡齿圈，爆炸图蓝圈和弹簧藏在外壳中。",
+      "next_step": "机位贴近轴线垂直方向，开口面对镜头并移开外壳。",
+      "time_range": [
+        5.8,
+        17.4
+      ],
+      "before_sha256": "c5d58fe9fd52e1c00d99016f34f8b28edc56a284734b246b088689297bc3bd22",
+      "recheck": "在修订稿 8.0 秒确认两圈位于剖面开口，16.0 秒确认两圈和两弹簧都可见。"
+    },
+    {
+      "status": "FIXED",
+      "finding": "爆炸视图仍遗留跟踪飞轮用的橙色方块。",
+      "next_step": "仅在爆炸镜隐藏飞轮的跟踪标记，复用其他六镜。",
+      "time_range": [
+        11.7,
+        17.4
+      ],
+      "before_sha256": "4d398d5cf4a59e4a36a2cd03841acf5b74246b04c76bbae4c2276ac05e0cf76f",
+      "recheck": "新版 12.1 和 16.0 秒保持双圈、双弹簧和轴，移除了漂浮橙块。"
+    },
+    {
+      "status": "FIXED",
+      "finding": "高清核查发现同一个飞轮标记在隔离镜的左下角也可见。",
+      "next_step": "沿用相同显隐修法，只重做同转、越齿、重新咬合的三镜。",
+      "time_range": [
+        17.4,
+        37.2
+      ],
+      "before_sha256": "e80f36ad87e0715c3fde22846f9d1fa43227fe942e614e3121a22aa74fea720a",
+      "recheck": "新版 17.5、24.0、30.9、34.0 秒左下方可见区域没有飞轮跟踪块，齿圈与弹簧仍可辨。"
+    }
+  ],
+  "coverage_gaps": {
+    "continuous_av": "本轮观察为抽帧、时间轴和可解码音轨。实听与连续观看 UNKNOWN。",
+    "handset": "存在 384 px 手机预演，手机实机体验 UNKNOWN。"
+  }
+}

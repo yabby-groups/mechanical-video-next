@@ -2584,9 +2584,11 @@
       "id": "bike-freewheel",
       "name": "自行车飞轮空回",
       "aliases": [
-        "花鼓棘轮"
+        "花鼓棘轮",
+        "星形棘轮",
+        "DT Swiss 350"
       ],
-      "status": "deferred",
+      "status": "completed",
       "applications": [
         "骑行户外"
       ],
@@ -2599,14 +2601,22 @@
         "month",
         "history"
       ],
-      "status_evidence": "历史月度计划，成片及平台发布 UNKNOWN。只讲棘爪空回与棘轮扳手重合。可再查不同花鼓的空程角或结合后拨形成系列。",
+      "status_evidence": "DT Swiss 350 MTB Ratchet System 36 SL 原创三维成片已本地通过机械检查；发布与平台读数 UNKNOWN。",
       "similar": [
         {
           "topic": "ratchet",
-          "overlap": "只讲棘爪空回与棘轮扳手重合。可再查不同花鼓的空程角或结合后拨形成系列。",
-          "new_value": "待进一步核实"
+          "overlap": "两者都有单向传动。",
+          "new_value": "两圈端面齿通过轴向退让越齿，区别于扳手的单棘爪径向越齿。"
         }
-      ]
+      ],
+      "first_discovery": "后轮、飞轮同框，两个位置标记显示后轮超越。",
+      "depth": [
+        "两圈端面齿同转",
+        "斜面越齿和轴向退让",
+        "再次踩踏后的同步接合"
+      ],
+      "local_film": "output/dt350-freehub/自行车后轮为什么还能转.mp4",
+      "local_film_on": "2026-11-30"
     },
     {
       "id": "mechanical-timer",
