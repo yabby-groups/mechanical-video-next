@@ -33,15 +33,13 @@ class PacingTests(unittest.TestCase):
         self.plan['shots'][0]['action_views'] = {'move': first}
         return action
 
-    def test_empty_camera_move_and_missing_opening_flagged_even_if_pixels_move(self):
+    def test_empty_camera_move_is_located_without_an_opening_deadline(self):
         self.row['pixel_motion'] = [1] * 180
         result = self.audit()
         codes = {row['code'] for row in result['findings']}
-        self.assertTrue({'no_directed_progress', 'camera_without_demonstration',
-                         'opening_event_missing', 'early_progress_missing'} <= codes)
-        timing_only = [row for row in result['findings']
-                       if row['code'] in {'opening_event_missing', 'early_progress_missing'}]
-        self.assertTrue(all(row['status'] == 'UNKNOWN' and 'repair' not in row for row in timing_only))
+        self.assertEqual(codes, {'no_directed_progress', 'camera_without_demonstration'})
+        self.assertEqual(result['retention_2s']['time_range'], [0, 2])
+        self.assertEqual(result['retention_5s']['time_range'], [0, 5])
         self.assertEqual(result['sensory_status'], 'UNKNOWN')
 
     def test_necessary_static_comparison_keeps_its_registered_observation_time(self):
@@ -74,7 +72,7 @@ class PacingTests(unittest.TestCase):
             states=[dict(shot_id='one', action_id='move', id='throw', samples=samples, source=self.media)])
         findings = {row['code']: row for row in result['findings']}
         self.assertEqual(findings['speech_action_mismatch']['status'], 'MEASURED')
-        self.assertIn('opening_event_missing', findings)
+        self.assertNotIn('opening_event_missing', findings)
         motion = result['shots'][0]['native_tracks'][0]
         self.assertEqual((motion['start_frame'], motion['completion_frame']), (62, 114))
 
@@ -162,6 +160,21 @@ class PacingTests(unittest.TestCase):
         self.picture.write_bytes(b'revised picture fixture')
         with self.assertRaisesRegex(ValueError, 'exact MP4 hash'):
             pacing.producer_observations(review, dict(analysis, media=joint.binding(self.picture)))
+
+    def test_text_review_and_capability_gap_survive_without_sensory_credit(self):
+        review = dict(media_sha256=self.media['sha256'],
+                      opening_context={'first_narration': {
+                          'status': 'OBSERVED', 'time_range': [.2, 3],
+                          'coverage': 'text_timeline', 'observation': 'The line identifies the product.'}},
+                      coverage_gaps={'perceptual_listening': 'No audio playback in this executor'})
+        result = pacing.producer_observations(review, dict(media=self.media, picture_duration=6))
+        self.assertEqual(result['observations']['opening_context']['first_narration']['coverage'],
+                         'text_timeline')
+        self.assertNotIn('first_narration', result['unobserved'])
+        self.assertIn('knowledge_progression', result['unobserved'])
+        self.assertEqual(result['perceptual_listening'], 'UNKNOWN')
+        self.assertEqual(result['user_acceptance'], 'PENDING')
+        self.assertIsNone(result['human_interventions'])
 
     def test_two_second_review_cannot_cite_the_later_reveal_or_claim_missing_coverage(self):
         evidence = [{'time_range': [0, .25], 'observation': 'Open ports are visible'}]

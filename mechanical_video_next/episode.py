@@ -14,7 +14,8 @@ from mechanical_video_next.audio_acceptance import decode_aac
 from mechanical_video_next.blender_runtime import BlenderFailure, blender_executable, run_blender
 from mechanical_video_next.director_audio import aac_hash, mux_picture
 from mechanical_video_next.production_contract import (
-    FORMAL_DURATION_FIELD, FORMAL_DURATION_VERSION, validate_formal_duration,
+    FORMAL_DURATION_FIELD, FORMAL_DURATION_TARGET, FORMAL_DURATION_VERSION,
+    validate_formal_duration,
 )
 from mechanical_video_next.remotion_build import VISUAL_SOURCES, render
 from mechanical_video_next.visual_narrative import validate_graphic
@@ -826,6 +827,7 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
     if Path(edit['output']).name != edit['output'] or not edit['output'].endswith('.mp4'):
         raise ValueError('Episode output must be an MP4 filename')
     document, cuts = load_joint_edit(episode, edit) if 'timeline' in edit else (None, edit['shots'])
+    modern = document is not None and 'creative' in document
     for cut in cuts:
         if 'mechanics' in cut:
             mechanical = cut['mechanics']
@@ -844,7 +846,7 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
     load_env(env_file)
     if preview_shots is not None and not 1 <= preview_shots <= len(edit['shots']):
         raise ValueError('preview_shots must select a nonempty prefix of the episode')
-    duration_policy = {} if allow_short else {FORMAL_DURATION_FIELD: FORMAL_DURATION_VERSION}
+    duration_policy = {} if allow_short or modern else {FORMAL_DURATION_FIELD: FORMAL_DURATION_VERSION}
 
     def render_into(work, preview_shots):
         assembly = work / 'preview' if preview_shots is not None else work
@@ -892,8 +894,6 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
                         duration_policy=duration_policy, coverage=coverage, mechanical_plan=plan,
                         document=document, measured=measured, counts=counts)
 
-    modern = document is not None and 'creative' in document
-
     def produce_into(work):
         if not modern or (preview_shots is not None and preview_shots < len(cuts)):
             return render_into(work, preview_shots)
@@ -937,7 +937,9 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
             return preview
         review_file = preview_root / 'audience-review.json'
         if not review_file.is_file():
-            print(f'Producer preview ready. Record timed observations in {review_file}')
+            print(f'Producer preview ready. Inspect {preview} and its phone copy in {preview_root}. '
+                  f'Use the decoded picture, subtitles and measured narration to record timed '
+                  f'observations, repairs and coverage gaps in {review_file}')
             return preview
         raw = json.loads(review_file.read_text())
         if raw.get('media_sha256') != analysis['media']['sha256']:
@@ -947,6 +949,11 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
         if any(issue['status'] == 'OPEN' for issue in review['issues']):
             print(f'Producer preview has open issues in {review_file}')
             return preview
+        if review['unobserved']:
+            print('Producer observation coverage incomplete: ' + ', '.join(review['unobserved']))
+        if not allow_short and document['plan']['frame_count'] < FORMAL_DURATION_TARGET * FPS:
+            print(f'Editorial review: the complete film is shorter than the usual {FORMAL_DURATION_TARGET} seconds. '
+                  'Check whether the subject supports further relevant discoveries.')
         output = render_into(work, None)
         writejson(output.with_suffix('.audience.json'),
                   dict(review, final_media=joint.binding(output), creative=document['creative']))

@@ -93,11 +93,11 @@ class GrowthReportTests(unittest.TestCase):
         self.assertEqual(goals['opening_context']['audience_understanding'], 'UNKNOWN')
         route['opening_retention'] = goals
         text = gr.render_markdown(report)
-        self.assertIn('首个潜在点赞点（sampled_picture） 0.25–0.5 秒。Overlap explains the flow', text)
-        self.assertIn('首个潜在关注点（sampled_picture） 1–1.5 秒。The cutaway shows a hidden moving part', text)
+        self.assertIn('潜在点赞机会（sampled_picture） 0.25–0.5 秒。Overlap explains the flow', text)
+        self.assertIn('潜在关注机会（sampled_picture） 1–1.5 秒。The cutaway shows a hidden moving part', text)
         self.assertEqual(gr.snapshot(self.task), report['sources'])
         self.assertNotEqual(gr.snapshot(self.task, include_opening=True), report['sources'])
-        self.assertIn('首个潜在评论点（sampled_picture） 1–1.5 秒。Compare the two handle positions', text)
+        self.assertIn('潜在评论机会（sampled_picture） 1–1.5 秒。Compare the two handle positions', text)
         self.assertIn('0.25–0.5 秒。Overlap explains flow', text)
 
     def test_platform_feedback_matches_only_the_published_media(self):

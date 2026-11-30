@@ -51,7 +51,7 @@ def episode_direction(document, *, episode):
         validate_episode_selection(direction['topic_selection'], episode=episode)
     source = direction['research']
     joint.bound(source, root=episode)
-    options = direction['alternatives']
+    options = direction.get('alternatives', [])
     if not isinstance(options, list) or any(
             not pacing.text_fields(row, ('approach', 'decision')) for row in options):
         raise ValueError('Record the editorial tradeoff for each alternative explored')
@@ -69,9 +69,9 @@ def episode_direction(document, *, episode):
     if not pacing.text_fields(history, ('hypothesis', 'verification')):
         raise ValueError('Record a hypothesis and how to observe it after publication')
     known = {shot['id'] for shot in document['plan']['shots']}
-    affected = history.get('shot_ids')
-    if not isinstance(affected, list) or not affected or not set(affected) <= known:
-        raise ValueError('Connect the hypothesis to the shots that express it')
+    affected = history.get('shot_ids', [])
+    if not isinstance(affected, list) or not all(isinstance(shot, str) and shot in known for shot in affected):
+        raise ValueError('Use existing shot IDs when a hypothesis concerns specific shots')
     return direction
 
 

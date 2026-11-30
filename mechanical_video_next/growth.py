@@ -21,7 +21,7 @@ GOALS_V2 = {
 AUDIENCE_GOALS = {
     'retention_2s': '2 秒留存专项检查',
     'retention_5s': '5 秒留存检查',
-    'early_series_value': '前 10 秒的账号价值',
+    'early_series_value': '前 10 秒观察',
     'opening_context': '开场认知与语境',
     'knowledge_progression': '知识推进与潜在互动机会',
     'completion': '整片完播检查',
@@ -88,7 +88,7 @@ def goal_schema(data):
 
 
 def validate_growth_design(design):
-    """The Producer's Treatment gives one concrete decision for each goal."""
+    """Validate a versioned ledger Treatment's existing five goal decisions."""
     if (not isinstance(design, dict) or design.keys() != GOALS_V2.keys()
             or not all(isinstance(decision, str) and decision.strip() for decision in design.values())):
         raise ValueError('Treatment requires retention, like, save, comment and follow decisions')

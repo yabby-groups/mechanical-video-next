@@ -29,7 +29,7 @@ uv run python -m mechanical_video_next produce --episode productions/mx-blue-swi
 
 成片和字幕输出至 `output/<本集目录名>/`。可用 `--work-dir` 指定逐镜头缓存来复用渲染结果，有 `creative` 的新片默认将预演和缓存保存在 `work/<本集目录名>/episode/`，历史剪辑未指定时用临时工作目录。模型、已完成视频与生产缓存按 [配置边界](config/README.md) 保存。CAD 工具可用 `uv sync --extra cad --locked` 安装。
 
-首轮生成全长动态预演及其手机预览。Producer 查看实际视频和音轨，在工作目录的 `preview/audience-review.json` 记录同一个 MP4 哈希、前 2 秒、前 5 秒、开场认知、全片推进及问题复查。按实际覆盖写观察，连续视听缺证时记 UNKNOWN。修复后复查受影响区间和连接，再跑相同命令进入高清。 [动稿记录样例](productions/mx-blue-switch/preview-review.json)
+首轮生成全长动态预演及其手机预览。Producer 查看实际视频和音轨，在工作目录的 `preview/audience-review.json` 记录同一个 MP4 哈希、前 2 秒、前 5 秒、开场认知、全片推进及问题复查。使用解码画面、字幕、旁白文本和时间轴检查可观察项目。注明观察方式，连续视听缺证时记 UNKNOWN，并在 `coverage_gaps` 写明能力缺口。修复后复查受影响区间和连接，再跑相同命令进入高清。 [动稿记录样例](productions/mx-blue-switch/preview-review.json)
 
 ## 发布后运营复盘
 
@@ -44,7 +44,7 @@ uv run python -m mechanical_video_next produce --episode productions/drawer-slid
 uv run python -m mechanical_video_next opening-analysis "开场动稿.mp4" --clips work/opening --through 12 --phone-preview work/opening --output work/opening/analysis.json
 ```
 
-备选剪辑 JSON 可指定 `narration`。逐镜可用 `scene` 换 Blender 脚本、`scene_shot` 选用源脚本的镜号、`scene_inputs` 声明影响画面的相对路径依赖。场景接收 `--preview` 时按固定间隔输出低分辨率帧，默认每 5 帧采样，必要时用 `preview_step` 与场景约定匹配。相同工作目录优先复用已有高清镜头，预演的剪辑文件单独写入 `preview/`。新片省略 `--preview-shots` 时进入全片预演及复查流程。旧剪辑可按原方式省略该参数渲染成片。
+备选剪辑 JSON 可指定 `narration`。逐镜可用 `scene` 换 Blender 脚本、`scene_shot` 选用源脚本的镜号、`scene_inputs` 声明影响画面的相对路径依赖。场景接收 `--preview` 时按固定间隔输出低分辨率帧，默认每 5 帧采样，必要时用 `preview_step` 与场景约定匹配。相同工作目录优先复用已有高清镜头，预演的剪辑文件单独写入 `preview/`。新片省略 `--preview-shots` 时进入全片预演及复查流程。正式成片通常至少 60 秒，按题材深度决定片长。60 秒以下在当前入口提示复核内容，既有账本的时长版本继续用于原任务。旧剪辑可按原方式省略该参数渲染成片。
 
 解释镜头可在 `shots[]` 写入 `graphic`，使用现有 Remotion 的 `diagram`、`comparison`、`chart`、`timeline` 或 `data_animation`。动态图的关键帧时间以本镜秒数为基准。联合剪辑按预定的画面区间渲染图解，连续旁白可跨越图解切点。图解按参数、镜长及 Remotion 源文件复用缓存，同时支持 Remotion 和 FFmpeg 剪辑。
 

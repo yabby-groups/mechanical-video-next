@@ -139,9 +139,6 @@ def producer_observations(review, analysis):
     """Record Producer observations without assigning independent sensory acceptance."""
     duration = analysis['picture_duration']
     checked = opening_review(review, analysis['media'], duration)
-    required = {'retention_2s', 'retention_5s', 'knowledge_progression'}
-    if not required <= checked.keys():
-        raise ValueError('Record the two- and five-second observations and full preview progression')
     issues = review.get('issues', [])
     if not isinstance(issues, list) or any(
             not text_fields(issue, ('finding', 'next_step'))
@@ -163,7 +160,17 @@ def producer_observations(review, analysis):
         for key, row in context.items() if isinstance(row, dict) and row['status'] == 'ISSUE'
     ]
     checked['opening_context'] = {key: context.get(key, 'UNKNOWN') for key in OPENING_CONTEXT_QUESTIONS}
+    gaps = review.get('coverage_gaps', {})
+    if not isinstance(gaps, dict) or any(
+            not isinstance(reason, str) or not reason.strip() for reason in gaps.values()):
+        raise ValueError('Coverage gaps need a reason describing the unavailable observation')
+    unobserved = [key for key, row in checked['opening_context'].items() if row == 'UNKNOWN']
+    unobserved.extend(key for key in ('retention_2s', 'retention_5s', 'knowledge_progression')
+                      if key not in checked or checked[key]['coverage'] == 'UNKNOWN')
     return dict(media=analysis['media'], observations=checked, issues=issues,
+                coverage_gaps=gaps, unobserved=unobserved,
+                user_participation=review.get('user_participation'),
+                human_interventions=None, user_acceptance='PENDING',
                 continuous_viewing='UNKNOWN', perceptual_listening='UNKNOWN',
                 audience_acceptance='UNKNOWN', platform_outcome='UNKNOWN')
 
@@ -178,7 +185,7 @@ def opening_review(review, media, duration):
             continue
         row = review[key]
         if not text_fields(row, ('conclusion',)) or row.get('coverage') not in (
-                'continuous_picture', 'continuous_av', 'sampled_picture', 'UNKNOWN'):
+                'continuous_picture', 'continuous_av', 'sampled_picture', 'text_timeline', 'UNKNOWN'):
             raise ValueError(f'{key} requires an editorial conclusion and picture/listening coverage')
         references = row.get('evidence', [])
         if not isinstance(references, list) or (not references and row['coverage'] != 'UNKNOWN'):
@@ -201,12 +208,15 @@ def opening_review(review, media, duration):
             if covered < end:
                 raise ValueError(f'{key} continuous coverage requires evidence spanning the window')
         if key == 'retention_2s' and row['coverage'] != 'UNKNOWN':
-            if not text_fields(row.get('answers'), OPENING_QUESTIONS):
-                raise ValueError('Two-second review requires answers to the opening questions (UNKNOWN where needed)')
-            cited = row.get('third_second_evidence')
+            answers = row.get('answers', {})
+            if (not isinstance(answers, dict) or answers.keys() - OPENING_QUESTIONS.keys()
+                    or not text_fields(answers, answers)):
+                raise ValueError('Opening answers must address known observation questions')
+            cited = row.get('third_second_evidence', [])
             if (not isinstance(cited, list)
                     or any(type(index) is not int or not 0 <= index < len(references) for index in cited)
-                    or not cited and row['answers']['third_second'] != 'UNKNOWN'):
+                    or (answers.get('third_second', 'UNKNOWN') != 'UNKNOWN'
+                        and (not cited or row['coverage'] == 'text_timeline'))):
                 raise ValueError('Third-second judgment must cite evidence from the two-second window')
             if 'revision' in row and not text_fields(row['revision'], ('focus', 'method', 'candidate')):
                 raise ValueError('Opening revision requires a focus, method and candidate design')
@@ -215,7 +225,7 @@ def opening_review(review, media, duration):
                 return (text_fields(point, ('reason',))
                         and type(point.get('evidence')) is int
                         and 0 <= point['evidence'] < len(references)
-                        and row['coverage'] != 'UNKNOWN')
+                        and row['coverage'] not in ('text_timeline', 'UNKNOWN'))
 
             opportunities = row.get('opportunities', [])
             if not isinstance(opportunities, list) or any(
@@ -251,7 +261,9 @@ def context_observations(observations, duration):
         continuous = {'continuous_picture', 'continuous_av', 'listening'}
         allowed = continuous | {'sampled_picture'}
         if key == 'first_narration':
-            allowed = {'continuous_av', 'listening'}
+            allowed = {'continuous_av', 'listening', 'text_timeline'}
+        if key == 'terminology':
+            allowed.add('text_timeline')
         if key in {'observation_time', 'causal_order'}:
             allowed = {'continuous_picture', 'continuous_av'}
         if key == 'muted_phone':
@@ -545,22 +557,9 @@ def analyze(media, plan, design, *, measured=None, states=(), inputs=None, wait_
                           exit_condition=row['exit_condition'], mechanical_event=row['mechanical_event'],
                           information_increments=increments, measured_speech=speech,
                           observation=row['observation'], events=shot_events, native_tracks=native_tracks))
-    early = [event for event in events if event.get('opening') and event['kind'] != 'answer']
     results = sorted((event for event in events if event['kind'] == 'output'), key=lambda e: e['frames'][0])
     answers = sorted((event for event in events if event['kind'] == 'answer'), key=lambda e: e['frames'][0])
-    advances = results + [event for event in events if event['kind'] in {'contact', 'transmission', 'answer'}]
-    def first_frame(event):
-        motion = (event['native'] or {}).get('motion_ranges', [])
-        return motion[0][0] if motion else event['frames'][0]
-
     end = plan['frame_count']
-    for code, seconds, candidates, detail in (
-        ('opening_event_missing', 2, early, 'No opening event located in this window. Check what the audience can identify and observe'),
-        ('early_progress_missing', 5, advances, 'No causal event located in this window. Review the actual question, context and progression'),
-    ):
-        limit = min(seconds * joint.FPS, end)
-        if not any(first_frame(event) < limit for event in candidates):
-            flag(code, [0, limit], detail, sid=plan['shots'][0]['id'], status='UNKNOWN')
     return {'schema_version': VERSION, 'media': media, 'frame_count': end,
             'duration_seconds': end / joint.FPS, 'design_sha256': digest(design),
             'inputs': inputs or {}, 'shots': shots, 'findings': findings,
