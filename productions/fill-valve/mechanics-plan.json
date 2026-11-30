@@ -1,0 +1,504 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "b4611561e5e319069aa7de8e83c63b31181382f0a90589b5611b0a28b6e5bfa4"
+  },
+  "verifier_sha256": "3827fba850ac7798842b6ec0ad10361f46b2831497ce03098a6515f424e70f74",
+  "shots": {
+    "131081af510c7751be40a75e88a7f53b16204b2a76fdc4fd76f9141818db4278": {
+      "kind": "core",
+      "relations": {
+        "exterior": {
+          "channels": [
+            "cup",
+            "water"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "cup": [
+                  3.66,
+                  3.7
+                ],
+                "water": [
+                  3.33,
+                  3.38
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "cup": [
+                  4.01,
+                  4.04
+                ],
+                "water": [
+                  3.95,
+                  4.0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "968baf82ca177247f35340328bdd28e89c5d995e031e8c2c26816ddc51741c01": {
+      "kind": "core",
+      "relations": {
+        "exterior": {
+          "channels": [
+            "cup",
+            "water"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "cup": [
+                  4.01,
+                  4.04
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "cup": [
+                  3.66,
+                  3.7
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "0abe07089473a7e8c9dbec261a45f633de2d6e1c487aec69fa31858c4f47c6ae": {
+      "kind": "core",
+      "relations": {
+        "exterior": {
+          "channels": [
+            "cup",
+            "water"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "cup": [
+                  3.66,
+                  3.7
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "cup": [
+                  4.01,
+                  4.04
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "2331314d46ad2e77b669dc426dbe7ac3824332972a17dafc7eae6878c366eb66": {
+      "kind": "core",
+      "relations": {
+        "service": {
+          "channels": [
+            "cover",
+            "seal"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "cover": [
+                  1.5,
+                  1.56
+                ],
+                "seal": [
+                  0.72,
+                  0.77
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "cover": [
+                  0,
+                  0.01
+                ],
+                "seal": [
+                  0,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "dc7f56307297b3e5ab1b74305d12965af690d26537db90e3faa148088dd70aaf": {
+      "kind": "core",
+      "relations": {
+        "hydraulics": {
+          "channels": [
+            "lift",
+            "pilot",
+            "main",
+            "vent"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "lift": [
+                  0.27,
+                  0.29
+                ],
+                "main": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "967392d96463c5471be895275dc4a17eb057bfff6544a0f0064656152dac6fe3": {
+      "kind": "core",
+      "relations": {
+        "hydraulics": {
+          "channels": [
+            "lift",
+            "pilot",
+            "main",
+            "vent"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "lift": [
+                  0.27,
+                  0.29
+                ],
+                "main": [
+                  1,
+                  1
+                ],
+                "vent": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "cd6d3e0fdcce5a1667274ed85045c014c056230d21ba9572032c24d6bc46da27": {
+      "kind": "core",
+      "relations": {
+        "hydraulics": {
+          "channels": [
+            "lift",
+            "pilot",
+            "main",
+            "vent"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "pilot": [
+                  0.15,
+                  0.18
+                ],
+                "lift": [
+                  0.27,
+                  0.29
+                ],
+                "vent": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "pilot": [
+                  -0.0001,
+                  0.01
+                ],
+                "lift": [
+                  0.22,
+                  0.29
+                ],
+                "vent": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "pilot": [
+                  -0.0001,
+                  0.01
+                ],
+                "lift": [
+                  0.07,
+                  0.09
+                ],
+                "main": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "2c6959f0fd0070b6a468c8ca6a48e1baea3eeec001065e2a8a5c7f586160272d": {
+      "kind": "core",
+      "relations": {
+        "hydraulics": {
+          "channels": [
+            "lift",
+            "pilot",
+            "main",
+            "vent"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "lift": [
+                  0.07,
+                  0.09
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "pilot": [
+                  -0.0001,
+                  0.01
+                ],
+                "lift": [
+                  -0.0001,
+                  0.01
+                ],
+                "main": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "c1ed46a64be1ebfb9bea93ca89ad2c155f23a4cd14545c17f2310ad373aa7850": {
+      "kind": "core",
+      "relations": {
+        "hydraulics": {
+          "channels": [
+            "lift",
+            "pilot",
+            "main",
+            "vent"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "lift": [
+                  -0.0001,
+                  0.01
+                ],
+                "vent": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "lift": [
+                  -0.0001,
+                  0.02
+                ],
+                "vent": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "lift": [
+                  0.27,
+                  0.29
+                ],
+                "main": [
+                  1,
+                  1
+                ],
+                "vent": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "f41c71e9ddbdc4bce53fbd47f8a5e040dfd70d1ca875d6f041a14d47fedc9a43": {
+      "kind": "core",
+      "relations": {
+        "exterior": {
+          "channels": [
+            "cup",
+            "water"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "water": [
+                  3.81,
+                  3.9
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "water": [
+                  4.24,
+                  4.34
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "feb704b990d9fdb8c8bfa9d5cb8fb4c7cfadf2f2999e837167ab35dfb1e8befd": {
+      "kind": "core",
+      "relations": {
+        "exterior": {
+          "channels": [
+            "cup",
+            "water"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "water": [
+                  3.78,
+                  3.83
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "water": [
+                  1.78,
+                  1.88
+                ],
+                "cup": [
+                  3.66,
+                  3.7
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "bb8a18a1172492f9877c6a3f1684569632f51d51629aa2cbe0c78e7f01d226e4": {
+      "kind": "core",
+      "relations": {
+        "exterior": {
+          "channels": [
+            "cup",
+            "water"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "water": [
+                  3.33,
+                  3.38
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "water": [
+                  3.95,
+                  4.0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  },
+  "claims": {
+    "exterior": {
+      "quote": "浮杯沿立管上下移动，外置调节杆与阀盖摇臂相连",
+      "source": "https://www.plumbingsupply.com/images/fluidmaster400a.jpg",
+      "expectation": "浮杯与侧面调节杆保持同步，摇臂绕阀盖旁的固定轴摆动。"
+    },
+    "service": {
+      "quote": "242 阀封为带中心孔的圆形橡胶组件",
+      "source": "https://www.plumbingsupply.com/images/fluidmaster-seal-242.jpg",
+      "expectation": "拆盖释放橡胶膜片，膜片由阀体上方抬出，再沿原轴返回。"
+    },
+    "hydraulics": {
+      "quote": "关闭后主膜片贴合阀座，隔断主进水到水箱的路径",
+      "source": "research.md#剖面模型",
+      "expectation": "上缘受夹持的膜片中央挠动，泄压口关闭后膜片落座，开启时反向复位。"
+    }
+  },
+  "presentation": {
+    "a1db9d6a08b52a54dbc7a2a79f7cd4596c3b9921c1176437104f584ad09bd9d1": {
+      "0": "00.08、00.76、01.57 秒。水位线和浮杯同向上移，蓝色细水柱由出现到消失。",
+      "1": "09.50、12.20 秒。水箱低水位，浮杯相对立管下移，补水可见。",
+      "2": "17.90 秒。浮杯环抱立管，旁边调节杆随动，阀盖摇臂绕轴。",
+      "3": "24.80 秒。阀盖抬起后，圆形橙色阀封位于盖与阀体之间。",
+      "4": "32.20 秒。蓝色主进水越过离座后的间隙，在阀座外围转向出口。",
+      "5": "40.90 秒。紫色细水路显示上腔补水和泄压，蓝色主流同时存在。",
+      "6": "46.00、47.90、51.40 秒。摇臂转动后先失去紫色泄压流，膜片随后下压，蓝色主流缩窄。",
+      "7": "55.00、59.60 秒。上下箭头作用范围不同，橙色膜片最终与阀座贴合。",
+      "8": "68.90 秒。紫色泄压线和蓝色主水流均重新出现。",
+      "9": "72.50、75.20 秒。水位从溢流管口边缘升至管口上方。",
+      "10": "82.20、86.00 秒。水位低于管口，排水阀底部有蓝色漏水示意，稍后补水恢复。",
+      "11": "90.20 秒。浮杯维持在高位，补水柱消失，字幕总结浮杯和水压的分工。"
+    }
+  }
+}
