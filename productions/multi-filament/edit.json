@@ -1,6 +1,6 @@
 {
   "title": "3D打印机只有一个喷嘴，怎么自动换色？",
-  "output": "3D打印机只有一个喷嘴，怎么自动换色.mp4",
+  "output": "3D打印机只有一个喷嘴，怎么自动换色-修复版.mp4",
   "timeline": "timeline.json",
   "composition": "ffmpeg",
   "preview_step": 5,
@@ -32,9 +32,9 @@
       },
       "labels": [
         [
-          0.4,
+          0,
           5.3,
-          "五路入口"
+          "剖视回看 · 五路入口"
         ],
         [
           6.2,
@@ -79,6 +79,11 @@
         "evidence": "research.md"
       },
       "labels": [
+        [
+          0,
+          2.25,
+          "换色回看 · 退旧线"
+        ],
         [
           2.3,
           6.0,
