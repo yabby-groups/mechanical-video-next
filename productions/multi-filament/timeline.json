@@ -1,0 +1,463 @@
+{
+  "plan": {
+    "frame_count": 2559,
+    "shots": [
+      {
+        "id": "one-nozzle",
+        "start_frame": 0,
+        "end_frame": 330
+      },
+      {
+        "id": "selector",
+        "start_frame": 330,
+        "end_frame": 735
+      },
+      {
+        "id": "idler",
+        "start_frame": 735,
+        "end_frame": 1242
+      },
+      {
+        "id": "clearance",
+        "start_frame": 1242,
+        "end_frame": 1709
+      },
+      {
+        "id": "handoff",
+        "start_frame": 1709,
+        "end_frame": 2101
+      },
+      {
+        "id": "purge",
+        "start_frame": 2101,
+        "end_frame": 2559
+      }
+    ],
+    "narration": [
+      {
+        "id": "one-nozzle-1",
+        "start_frame": 4,
+        "deadline_frame": 152,
+        "text": "这台三维打印机只有一个喷嘴，怎么能在同一层里换好几种颜色？",
+        "knowledge_ids": [
+          "one-nozzle"
+        ],
+        "subtitles": [
+          {
+            "text": "这台三维打印机只有一个喷嘴，",
+            "offset_samples": 0
+          },
+          {
+            "text": "怎么能在同一层里换好几种颜色？",
+            "offset_samples": 112470
+          }
+        ]
+      },
+      {
+        "id": "one-nozzle-2",
+        "start_frame": 158,
+        "deadline_frame": 282,
+        "text": "你看，进喷嘴的这根线退出来，另一根才有路可走。",
+        "knowledge_ids": [
+          "one-nozzle"
+        ],
+        "subtitles": [
+          {
+            "text": "你看，进喷嘴的这根线退出来，",
+            "offset_samples": 0
+          },
+          {
+            "text": "另一根才有路可走。",
+            "offset_samples": 118279
+          }
+        ]
+      },
+      {
+        "id": "selector-1",
+        "start_frame": 336,
+        "deadline_frame": 491,
+        "text": "线盘各走各的管子，到了换料器，五个入口排成一列。",
+        "knowledge_ids": [
+          "selector"
+        ],
+        "subtitles": [
+          {
+            "text": "线盘各走各的管子，",
+            "offset_samples": 0
+          },
+          {
+            "text": "到了换料器，",
+            "offset_samples": 91765
+          },
+          {
+            "text": "五个入口排成一列。",
+            "offset_samples": 152942
+          }
+        ]
+      },
+      {
+        "id": "selector-2",
+        "start_frame": 494,
+        "deadline_frame": 707,
+        "text": "上面的小滑块只有一个出口，它横着走，对准哪一路，哪根线就能通往打印头。",
+        "knowledge_ids": [
+          "selector"
+        ],
+        "subtitles": [
+          {
+            "text": "上面的小滑块只有一个出口，",
+            "offset_samples": 0
+          },
+          {
+            "text": "它横着走，",
+            "offset_samples": 125102
+          },
+          {
+            "text": "对准哪一路，",
+            "offset_samples": 173218
+          },
+          {
+            "text": "哪根线就能通往打印头。",
+            "offset_samples": 230957
+          }
+        ]
+      },
+      {
+        "id": "idler-1",
+        "start_frame": 738,
+        "deadline_frame": 828,
+        "text": "但光把孔对上，线还不会自己往前走。",
+        "knowledge_ids": [
+          "idler"
+        ]
+      },
+      {
+        "id": "idler-2",
+        "start_frame": 836,
+        "deadline_frame": 1010,
+        "text": "同一根轴上的五个送料轮会一起转，真正被带走的是压紧的那一根。",
+        "knowledge_ids": [
+          "idler"
+        ],
+        "subtitles": [
+          {
+            "text": "同一根轴上的五个送料轮会一起转，",
+            "offset_samples": 0
+          },
+          {
+            "text": "真正被带走的是压紧的那一根。",
+            "offset_samples": 146642
+          }
+        ]
+      },
+      {
+        "id": "idler-3",
+        "start_frame": 1015,
+        "deadline_frame": 1221,
+        "text": "上面那组轴承转到合适的位置，把线压到齿轮上，齿轮这才抓得住它。",
+        "knowledge_ids": [
+          "idler"
+        ],
+        "subtitles": [
+          {
+            "text": "上面那组轴承转到合适的位置，",
+            "offset_samples": 0
+          },
+          {
+            "text": "把线压到齿轮上，",
+            "offset_samples": 146936
+          },
+          {
+            "text": "齿轮这才抓得住它。",
+            "offset_samples": 230899
+          }
+        ]
+      },
+      {
+        "id": "clearance-1",
+        "start_frame": 1245,
+        "deadline_frame": 1496,
+        "text": "换色时，旧线沿着原路退。线头离开检测点之后，还要继续退一小段，给滑块让出横移空间。",
+        "knowledge_ids": [
+          "clearance"
+        ],
+        "subtitles": [
+          {
+            "text": "换色时，旧线沿着原路退。",
+            "offset_samples": 0
+          },
+          {
+            "text": "线头离开检测点之后，",
+            "offset_samples": 116566
+          },
+          {
+            "text": "还要继续退一小段，",
+            "offset_samples": 213705
+          },
+          {
+            "text": "给滑块让出横移空间。",
+            "offset_samples": 301129
+          }
+        ]
+      },
+      {
+        "id": "clearance-2",
+        "start_frame": 1500,
+        "deadline_frame": 1691,
+        "text": "如果它还横在接口里，滑块就过不去。这一步完成，新的一路才接上。",
+        "knowledge_ids": [
+          "clearance"
+        ],
+        "subtitles": [
+          {
+            "text": "如果它还横在接口里，",
+            "offset_samples": 0
+          },
+          {
+            "text": "滑块就过不去。",
+            "offset_samples": 97343
+          },
+          {
+            "text": "这一步完成，",
+            "offset_samples": 165482
+          },
+          {
+            "text": "新的一路才接上。",
+            "offset_samples": 223888
+          }
+        ]
+      },
+      {
+        "id": "handoff-1",
+        "start_frame": 1712,
+        "deadline_frame": 1867,
+        "text": "新线把探头下的小钢珠顶起来，换料器就知道线头到了这里。",
+        "knowledge_ids": [
+          "handoff"
+        ],
+        "subtitles": [
+          {
+            "text": "新线把探头下的小钢珠顶起来，",
+            "offset_samples": 0
+          },
+          {
+            "text": "换料器就知道线头到了这里。",
+            "offset_samples": 126901
+          }
+        ]
+      },
+      {
+        "id": "handoff-2",
+        "start_frame": 1878,
+        "deadline_frame": 2079,
+        "text": "这时离喷嘴还远。线还得穿过这根管子，交到打印头自己的送料轮手里。",
+        "knowledge_ids": [
+          "handoff"
+        ],
+        "subtitles": [
+          {
+            "text": "这时离喷嘴还远。",
+            "offset_samples": 0
+          },
+          {
+            "text": "线还得穿过这根管子，",
+            "offset_samples": 79334
+          },
+          {
+            "text": "交到打印头自己的送料轮手里。",
+            "offset_samples": 178500
+          }
+        ]
+      },
+      {
+        "id": "purge-1",
+        "start_frame": 2104,
+        "deadline_frame": 2288,
+        "text": "线换好了，喷出来的颜色也不会立刻变干净。喷嘴里还有上一种材料。",
+        "knowledge_ids": [
+          "purge"
+        ],
+        "subtitles": [
+          {
+            "text": "线换好了，",
+            "offset_samples": 0
+          },
+          {
+            "text": "喷出来的颜色也不会立刻变干净。",
+            "offset_samples": 46904
+          },
+          {
+            "text": "喷嘴里还有上一种材料。",
+            "offset_samples": 187614
+          }
+        ]
+      },
+      {
+        "id": "purge-2",
+        "start_frame": 2293,
+        "deadline_frame": 2523,
+        "text": "所以常能在模型旁边看到一座小塔。换色后先在那儿挤掉混色的一段，再回到零件上继续打印。",
+        "knowledge_ids": [
+          "purge"
+        ],
+        "subtitles": [
+          {
+            "text": "所以常能在模型旁边看到一座小塔。",
+            "offset_samples": 0
+          },
+          {
+            "text": "换色后先在那儿挤掉混色的一段，",
+            "offset_samples": 138564
+          },
+          {
+            "text": "再回到零件上继续打印。",
+            "offset_samples": 268467
+          }
+        ]
+      }
+    ],
+    "actions": []
+  },
+  "pacing": {
+    "one-nozzle": {
+      "watch_task": "整机、喷嘴和换料器同画面观察",
+      "mechanical_event": "单喷嘴前的料线先退后进",
+      "camera_reason": "整机、喷嘴和换料器同画面观察",
+      "exit_condition": "退线后看到新线接入。",
+      "increments": [
+        {
+          "id": "one-nozzle",
+          "discovery": "单喷嘴前的料线先退后进",
+          "evidence": "整机、喷嘴和换料器同画面观察",
+          "frames": [
+            0,
+            330
+          ]
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "selector": {
+      "watch_task": "俯视五路线、导杆和滑块开口",
+      "mechanical_event": "五个入口轮流对一个出口",
+      "camera_reason": "俯视五路线、导杆和滑块开口",
+      "exit_condition": "对准第三路后留出观察时间。",
+      "increments": [
+        {
+          "id": "selector",
+          "discovery": "五个入口轮流对一个出口",
+          "evidence": "俯视五路线、导杆和滑块开口",
+          "frames": [
+            330,
+            735
+          ]
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "idler": {
+      "watch_task": "保持清楚的轴线和线材接触",
+      "mechanical_event": "送料轮共轴，轴承只压住一路",
+      "camera_reason": "保持清楚的轴线和线材接触",
+      "exit_condition": "跟到蓝线推进，其他几根线留在原处。",
+      "increments": [
+        {
+          "id": "idler",
+          "discovery": "送料轮共轴，轴承只压住一路",
+          "evidence": "保持清楚的轴线和线材接触",
+          "frames": [
+            735,
+            1242
+          ]
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "clearance": {
+      "watch_task": "俯角下同时保留两个入口和料线末端",
+      "mechanical_event": "旧线退出检测点后仍需退出横移界面",
+      "camera_reason": "俯角下同时保留两个入口和料线末端",
+      "exit_condition": "滑块移到第三路。",
+      "increments": [
+        {
+          "id": "clearance",
+          "discovery": "旧线退出检测点后仍需退出横移界面",
+          "evidence": "俯角下同时保留两个入口和料线末端",
+          "frames": [
+            1242,
+            1709
+          ]
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "handoff": {
+      "watch_task": "从滑块放大检测点，保留同一根蓝线",
+      "mechanical_event": "钢珠检测到新线，送料继续交接给打印头",
+      "camera_reason": "从滑块放大检测点，保留同一根蓝线",
+      "exit_condition": "蓝线通过检测点沿出口继续前行。",
+      "increments": [
+        {
+          "id": "handoff",
+          "discovery": "钢珠检测到新线，送料继续交接给打印头",
+          "evidence": "从滑块放大检测点，保留同一根蓝线",
+          "frames": [
+            1709,
+            2101
+          ]
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "purge": {
+      "watch_task": "回到喷头和热床同框",
+      "mechanical_event": "换色后喷嘴先在旁边清掉混色材料",
+      "camera_reason": "回到喷头和热床同框",
+      "exit_condition": "同场看到塔与成品，喷头返回成品。",
+      "increments": [
+        {
+          "id": "purge",
+          "discovery": "换色后喷嘴先在旁边清掉混色材料",
+          "evidence": "回到喷头和热床同框",
+          "frames": [
+            2101,
+            2559
+          ]
+        }
+      ],
+      "observation": [],
+      "events": []
+    }
+  },
+  "creative": {
+    "phenomenon": "同一个喷嘴把两种颜色印在同一件模型上。",
+    "question": "五路耗材怎样换入同一根通往打印头的管？",
+    "decision": "先在开架打印机上看旧线退出再换线，从通路追到压紧、退线余量和两段检测，最后回到热床说明清料塔。",
+    "research": {
+      "path": "research.md",
+      "sha256": "d099d9cd9f173c75327d095d0f0b3d96dad289af9215d937fb12631afa41dd65"
+    },
+    "alternatives": [
+      {
+        "approach": "直接切到模块内部",
+        "decision": "把内部特写留到单喷嘴和换料器完成空间定位之后。"
+      }
+    ],
+    "selection_domain": {
+      "primary": "数码设备",
+      "basis": "多路定向送料和接触",
+      "intended_audience": "对多色打印好奇的泛观众与已有3D打印用户"
+    },
+    "operations": {
+      "observations": [],
+      "uncertainty": "逐段观看效果无本集实际数据，现阶段按预演可见证据检查。",
+      "hypothesis": "整机和管路可帮助观众定位换料装置，后续剖视用于解释接触和传动。",
+      "verification": "实际预演核对整机、管路、退线、压紧和接力。播出反馈用于回看。"
+    }
+  }
+}
