@@ -1,5 +1,5 @@
 {
-  "media_sha256": "932b567fe1917dd960a712a427cf84855226945162144fc9a2784344945c1ce0",
+  "media_sha256": "7b81622eab0b88f2134c2457f00d3833aca46361f9ae5df3ed9bb3433528e1d6",
   "retention_2s": {
     "coverage": "sampled_picture",
     "conclusion": "开架打印机、热床、一个打印头和彩色打印件同画面。上方可看到进料器和通向喷头的管。",
@@ -60,10 +60,10 @@
     },
     "first_narration": {
       "time_range": [
-        0.133,
-        4.987
+        0.13333333333333333,
+        5.060833333333333
       ],
-      "observation": "首句指明三维打印机与单喷嘴。后半句从双色打印件提出换色问题。",
+      "observation": "首句字幕改为3D打印机。采用 Neil 新生成的首句音频，按发声段安排两条字幕。单句实际听感待确认。",
       "status": "OBSERVED",
       "coverage": "text_timeline"
     },
@@ -225,6 +225,17 @@
       "finding": "清料塔的料条按时钟整条显隐，材料位置与喷嘴扫过的路径分离。",
       "next_step": "使喷嘴、热床与挤出前沿共享一个板面坐标系，逐段画出过渡色和恢复蓝色打印。",
       "recheck": "78.50、79.60、80.50、81.60、84.80 秒检查靠近、挤出、离开和恢复打印。求值核对出料前沿、喷嘴以及料条端点轨迹。"
+    },
+    {
+      "status": "FIXED",
+      "time_range": [
+        0.13333333333333333,
+        5.060833333333333
+      ],
+      "before_sha256": "c15f0af6ec09ca5c48c7f2ed6d76b667bbf6c41b34a177db17004ee9a60ac4f2",
+      "finding": "用户指出开场3D打印机的读法有误。",
+      "next_step": "Neil 按“三 D”的读音另配开场，字幕使用3D打印机。",
+      "recheck": "发音提示输入、新音频哈希和整片预演绑定；预演画面核对了两条开场字幕。听感待确认。"
     }
   ],
   "coverage_gaps": {
@@ -241,8 +252,8 @@
       "detailed_repair_guidance": 0
     },
     "after_user_review": {
-      "episode_feedback": 1,
-      "error_prompts": 1,
+      "episode_feedback": 2,
+      "error_prompts": 2,
       "screenshots": 0,
       "detailed_repair_guidance": 0
     },
