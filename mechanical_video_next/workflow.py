@@ -2024,7 +2024,7 @@ def previous_creative_input(task, ledger, review_name, input_name, statuses):
 
 def treatment_content(payload):
     return {key: payload[key] for key in ('question', *editorial_policy.TREATMENT_FIELDS, 'scenes', 'growth_design',
-                                        'pacing_brief', 'reference_principles')
+                                        'pacing_brief', 'reference_principles', 'operations')
             if key in payload}
 
 
@@ -2038,6 +2038,10 @@ def validate_development_handoff(task, data, name, payload):
         if mechanism_first(data) and payload.get('question') != research['science']['question']:
             raise ValueError('Treatment must preserve the researched core question')
         editorial_policy.validate_treatment(payload, validate_research(research), mechanics=mechanism_first(data))
+        if 'operations' in payload:
+            from .content_experience import check_episode
+
+            check_episode(payload['operations'], episode=ROOT)
         if mechanism_first(data) and data.get('reference_search_plan'):
             from .viral import validate_reference_direction
             validate_reference_direction(payload, artifact(task, 'viral-analysis'))
@@ -2331,6 +2335,8 @@ def put_handoff(task, role, name, payload, dependencies=None):
                         raise ValueError('Blueprint must carry the five approved growth decisions')
                     if pacing.enabled(data) and payload.get('pacing_brief') != treatment['pacing_brief']:
                         raise ValueError('Blueprint must carry the approved pacing brief')
+                    if 'operations' in treatment and payload.get('operations') != treatment['operations']:
+                        raise ValueError('Blueprint must carry the Treatment operations evidence')
                     if mechanism_first(data) and data.get('reference_search_plan'):
                         from .viral import reference_shot_map
                         reference_shot_map(treatment, payload)
@@ -4007,8 +4013,9 @@ def select_route(task, route, reason):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
-    from . import pacing
+    from . import content_experience, pacing
     pacing.opening_arguments(sub.add_parser('opening-analysis', help='Inspect the opening of an actual MP4'))
+    content_experience.add_arguments(sub.add_parser('import-operations', help='Import and analyze Douyin work snapshots'))
     p = sub.add_parser('produce', help='Review the next topic, render an episode or resume production')
     source = p.add_mutually_exclusive_group(required=True)
     source.add_argument('--episode', type=Path, help='Directory containing the scene, narration and edit')
@@ -4088,6 +4095,12 @@ def main():
             p.add_argument('--success', choices=['true', 'false'])
             p.add_argument('--retries', type=int)
     args = parser.parse_args()
+    if args.command == 'import-operations':
+        try:
+            content_experience.run(args)
+        except (OSError, ValueError, KeyError) as exc:
+            parser.error(str(exc))
+        return
     if args.command == 'opening-analysis':
         pacing.run_opening(args)
         return
@@ -4098,7 +4111,7 @@ def main():
         return
     if args.command == 'produce':
         if args.next_topic is None and any((args.topic_register, args.observations, args.as_of,
-                                            args.account_evidence)):
+                                            args.account_evidence, args.content_experience)):
             parser.error('Topic evidence options apply to --next-topic')
         if args.episode is None and any((args.work_dir, args.env_file, args.edit,
                                         args.preview_shots is not None, args.allow_short)):
