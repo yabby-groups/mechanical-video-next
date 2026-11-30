@@ -92,6 +92,10 @@ class ComprehensionContracts(unittest.TestCase):
 
     def test_normal_plan_is_only_planning_validation(self):
         self.assertEqual(c.validate_product_plan(valid_plan())['status'], 'PLAN_VALIDATED_NOT_MEDIA_ACCEPTED')
+        plan = valid_plan()
+        plan['shots'][0]['time_range'] = [0, 8]
+        plan['product_opening']['time_range'] = [0, 7]
+        self.assertEqual(c.validate_product_plan(plan)['status'], 'PLAN_VALIDATED_NOT_MEDIA_ACCEPTED')
 
     def test_reference_and_product_counterexamples(self):
         mutations = [

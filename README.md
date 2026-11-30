@@ -29,7 +29,7 @@ uv run python -m mechanical_video_next produce --episode productions/mx-blue-swi
 
 成片和字幕输出至 `output/<本集目录名>/`。可用 `--work-dir` 指定逐镜头缓存来复用渲染结果，有 `creative` 的新片默认将预演和缓存保存在 `work/<本集目录名>/episode/`，历史剪辑未指定时用临时工作目录。模型、已完成视频与生产缓存按 [配置边界](config/README.md) 保存。CAD 工具可用 `uv sync --extra cad --locked` 安装。
 
-首轮生成全长动态预演及其手机预览。Producer 查看实际视频和音轨，在工作目录的 `preview/audience-review.json` 记录同一个 MP4 哈希、前 2 秒、前 5 秒、全片推进及问题复查。按实际覆盖写观察，连续视听缺证时记 UNKNOWN。修复后复查受影响区间和连接，再跑相同命令进入高清。 [动稿记录样例](productions/mx-blue-switch/preview-review.json)
+首轮生成全长动态预演及其手机预览。Producer 查看实际视频和音轨，在工作目录的 `preview/audience-review.json` 记录同一个 MP4 哈希、前 2 秒、前 5 秒、开场认知、全片推进及问题复查。按实际覆盖写观察，连续视听缺证时记 UNKNOWN。修复后复查受影响区间和连接，再跑相同命令进入高清。 [动稿记录样例](productions/mx-blue-switch/preview-review.json)
 
 ## 发布后运营复盘
 
@@ -37,7 +37,7 @@ uv run python -m mechanical_video_next produce --episode productions/mx-blue-swi
 
 ## 比较动稿并局部换镜
 
-从已核实的机械现象选第一帧。复用原场景和缓存，在低成本动稿里比较可见的机械关系、最早能看懂的答案，以及什么时候能看出本集和系列的价值。根据实际表达选择要预演的镜头数。
+把可识别的产品或使用场景与已核实的现象一起编排。复用原场景和缓存，在低成本动稿里比较对象何时能辨认、问题何时明确、局部结构能否定位和第一项知识何时兑现。根据实际表达选择要预演的镜头数。
 
 ```sh
 uv run python -m mechanical_video_next produce --episode productions/drawer-slide --edit growth-edit.json --work-dir work/drawer-slide/episode --preview-shots 1
@@ -52,7 +52,7 @@ uv run python -m mechanical_video_next opening-analysis "开场动稿.mp4" --cli
 
 局部剪辑可为单镜指定 `picture` 的 `path`、`sha256` 和可选 `start_frame`。路径相对本集目录，按原速截取 1080p30 源画面，可引用已有三维镜头、SVG 动画的导出视频或分层动画。用 `uv run python scripts/layered.py PROGRAM OUTPUT` 导出分层源，节目配置填写 `mechanical_role: "support"`。随本集保留了该镜头的 Blender 场景源时，可以用 `"fallback_to_scene": true` 在原速缓存缺失时重渲染。可选 `frames` 固定画面长度，保留足够的实测语音时长与尾部留白。`"composition": "ffmpeg"` 使用同一时间轴合成字幕、部件标注和实测配音。
 
-`opening-analysis` 绑定 MP4 SHA-256，定位默认音轨和字幕流，导出 2、5、10 秒及 `--through` 指定区间。`--phone-preview` 另存全长 384 像素宽的原速 MP4，保留默认音轨和已有字幕，报告记录预览分辨率和文件哈希。高清制作前用它检查主体、接触、状态对照和字幕。用 `--sha256` 核对版本，用 `--review` 导入同一 MP4 的带时码观察。手动 `audience-review` 检查前段知识、首个潜在赞评关及整片兑现。旧账本的 `python -m mechanical_video_next.growth_report` 可引用与该版本绑定的 `opening-review*.json`。 [活动扳手与摆头削皮器的画面验证](docs/productions/visual-expression-validation-20261126.md)
+`opening-analysis` 绑定 MP4 SHA-256，定位默认音轨和字幕流，导出 2、5、10 秒及 `--through` 指定区间。`--phone-preview` 另存全长 384 像素宽的原速 MP4，保留默认音轨和已有字幕，报告记录预览分辨率和文件哈希。高清制作前用它检查主体、接触、状态对照和字幕。用 `--sha256` 核对版本，用 `--review` 导入同一 MP4 的带时码观察。用 `opening_context` 记录跨窗的实看片段。各问题填 `"UNKNOWN"` 或带 `observation`、`status`、`coverage`、`time_range` 的观察。可用 `sampled_picture`、`continuous_picture`、`continuous_av`、`listening` 和手机尺寸的 `phone_sampled_picture`、`phone_continuous_picture` 标注相应覆盖。首段旁白用实际听审，动作观察时间与因果次序用连续看片。确认要修的问题填 `ISSUE` 和 `next_step`，进入原有 Producer 问题复查。其他有据观察用 `OBSERVED`。手动 `audience-review` 检查实际开场语境、前段知识、潜在互动及整片兑现。旧账本的 `python -m mechanical_video_next.growth_report` 可引用与该版本绑定的 `opening-review*.json`。 [活动扳手与摆头削皮器的画面验证](docs/productions/visual-expression-validation-20261126.md)
 
 在 `knowledge_progression.evidence` 记录原片时间区间和可见依据。`opportunities` 用 `kind`、证据下标 `evidence` 和 `reason` 记录潜在赞、评、藏、关。`takeaways` 沿用证据下标和理由，可记录获得感 `gain`、惊喜感 `surprise`、表达力 `expression`、感染力 `resonance`、后段发现 `later_discovery`、删减 `over_trimmed`、无效延长 `padding` 和正式时长 `formal_duration_fit`。原有知识、实用、丰富度、总结、系列和收藏字段仍可用，缺少依据时写 `UNKNOWN`。 [发布后复盘模板](docs/douyin-post-review.md) · [滑轨和滚轮回归](docs/productions/audience-growth-regression.md) · [水龙头开场回归](docs/productions/faucet-opening-retention-regression.md)
 

@@ -8,7 +8,8 @@ from tempfile import TemporaryDirectory
 
 from scripts.common import digest, probe, run
 from . import joint_timeline as joint
-from .growth import CONTENT_REVIEW_FIELDS, OPENING_GOAL_SECONDS, OPPORTUNITIES
+from .growth import (CONTENT_REVIEW_FIELDS, OPENING_CONTEXT_QUESTIONS, OPENING_GOAL_SECONDS,
+                     OPPORTUNITIES, opening_goals)
 from .production_contract import (
     FORMAL_DURATION_FIELD, FORMAL_DURATION_VERSION, SHORT_FORMAL_DURATION_VERSION,
 )
@@ -65,9 +66,7 @@ def opening_analysis(path, *, expected_sha=None):
         'subtitle_streams': [row['index'] for row in info['streams'] if row['codec_type'] == 'subtitle'],
         'continuous_viewing': 'UNKNOWN', 'perceptual_listening': 'UNKNOWN',
     }
-    analysis.update({key: {'time_range': [0, min(seconds, duration)], 'editorial_review': None}
-                     for key, seconds in OPENING_GOAL_SECONDS.items()})
-    analysis['knowledge_progression'] = {'time_range': [0, duration], 'editorial_review': None}
+    analysis.update(opening_goals(duration))
     analysis['retention_2s'].update(
         checkpoints=[[start, min(end, duration)] for start, end in OPENING_WINDOWS if start < duration],
         questions=OPENING_QUESTIONS.copy(),
@@ -142,7 +141,7 @@ def producer_observations(review, analysis):
     checked = opening_review(review, analysis['media'], duration)
     required = {'retention_2s', 'retention_5s', 'knowledge_progression'}
     if not required <= checked.keys():
-        raise ValueError('Check the first two seconds, first answer and full preview')
+        raise ValueError('Record the two- and five-second observations and full preview progression')
     issues = review.get('issues', [])
     if not isinstance(issues, list) or any(
             not text_fields(issue, ('finding', 'next_step'))
@@ -157,6 +156,13 @@ def producer_observations(review, analysis):
                 or not 0 <= span[0] < span[1] <= duration
                 or issue.get('before_sha256') == analysis['media']['sha256']):
             raise ValueError('Locate the issue on the preview clock and identify any prior version')
+    context = checked.setdefault('opening_context', {})
+    issues = issues + [
+        {'finding': row['observation'], 'next_step': row['next_step'],
+         'time_range': row['time_range'], 'status': 'OPEN', 'opening_context': key}
+        for key, row in context.items() if isinstance(row, dict) and row['status'] == 'ISSUE'
+    ]
+    checked['opening_context'] = {key: context.get(key, 'UNKNOWN') for key in OPENING_CONTEXT_QUESTIONS}
     return dict(media=analysis['media'], observations=checked, issues=issues,
                 continuous_viewing='UNKNOWN', perceptual_listening='UNKNOWN',
                 audience_acceptance='UNKNOWN', platform_outcome='UNKNOWN')
@@ -226,7 +232,38 @@ def opening_review(review, media, duration):
             ):
                 raise ValueError('Content takeaways require observed, timed evidence or UNKNOWN')
         result[key] = row
+    if 'opening_context' in review:
+        result['opening_context'] = context_observations(review['opening_context'], duration)
     return result
+
+
+def context_observations(observations, duration):
+    """Validate the scope of editorial observations on the source MP4 clock."""
+    if not isinstance(observations, dict) or observations.keys() - OPENING_CONTEXT_QUESTIONS.keys():
+        raise ValueError('Unknown opening context observation')
+    for key, row in observations.items():
+        if row == 'UNKNOWN':
+            continue
+        if not text_fields(row, ('observation', 'status', 'coverage')):
+            raise ValueError(f'{key} requires a scoped observation or UNKNOWN')
+        coverage = row['coverage']
+        span = row.get('time_range')
+        continuous = {'continuous_picture', 'continuous_av', 'listening'}
+        allowed = continuous | {'sampled_picture'}
+        if key == 'first_narration':
+            allowed = {'continuous_av', 'listening'}
+        if key in {'observation_time', 'causal_order'}:
+            allowed = {'continuous_picture', 'continuous_av'}
+        if key == 'muted_phone':
+            allowed = {'phone_sampled_picture', 'phone_continuous_picture'}
+        if (row['status'] not in {'OBSERVED', 'ISSUE'} or coverage not in allowed
+                or not isinstance(span, list) or len(span) != 2
+                or any(type(value) not in (int, float) or not math.isfinite(value) for value in span)
+                or not 0 <= span[0] <= span[1] <= duration or span[0] == duration
+                or (coverage in continuous | {'phone_continuous_picture'} and span[0] == span[1])
+                or (row['status'] == 'ISSUE' and (span[0] == span[1] or not text_fields(row, ('next_step',))))):
+            raise ValueError(f'{key} requires timed evidence with matching coverage and a repair for confirmed issues')
+    return observations
 
 
 def opening_arguments(parser):
@@ -411,9 +448,11 @@ def analyze(media, plan, design, *, measured=None, states=(), inputs=None, wait_
     wait_frames = math.ceil(wait_seconds * joint.FPS)
     action_by_id = {row['id']: row for row in plan['actions']}
 
-    def flag(code, frames, detail, fix, sid=None, status='REVIEW'):
-        findings.append(dict(finding(code, *frames, detail, shot=sid, status=status),
-                             repair=fix, repair_order=REPAIR_ORDER.index(fix) + 1))
+    def flag(code, frames, detail, fix=None, sid=None, status='REVIEW'):
+        row = finding(code, *frames, detail, shot=sid, status=status)
+        if fix is not None:
+            row.update(repair=fix, repair_order=REPAIR_ORDER.index(fix) + 1)
+        findings.append(row)
 
     for cut in plan['shots']:
         sid, start, end = cut['id'], cut['start_frame'], cut['end_frame']
@@ -493,8 +532,7 @@ def analyze(media, plan, design, *, measured=None, states=(), inputs=None, wait_
                 code = 'pre_action_wait'
             if activity and frames[0] >= max(b for _, b in activity):
                 code = 'post_action_wait'
-            threshold = min(wait_frames, joint.FPS // 2) if frames[0] == 0 and code == 'pre_action_wait' else wait_frames
-            if frames[1] - frames[0] < threshold:
+            if frames[1] - frames[0] < wait_frames:
                 continue
             flag(code, frames, row['watch_task'], 'trim_wait', sid)
         if not increments and not row['observation'] and not shot_events:
@@ -517,16 +555,17 @@ def analyze(media, plan, design, *, measured=None, states=(), inputs=None, wait_
 
     end = plan['frame_count']
     for code, seconds, candidates, detail in (
-        ('opening_event_missing', 2, early, 'Locate the planned opening event or review the value of the opening state'),
-        ('early_progress_missing', 5, advances, 'Show the first result or a meaningful causal step'),
+        ('opening_event_missing', 2, early, 'No opening event located in this window. Check what the audience can identify and observe'),
+        ('early_progress_missing', 5, advances, 'No causal event located in this window. Review the actual question, context and progression'),
     ):
         limit = min(seconds * joint.FPS, end)
         if not any(first_frame(event) < limit for event in candidates):
-            flag(code, [0, limit], detail, 'reorder', plan['shots'][0]['id'])
+            flag(code, [0, limit], detail, sid=plan['shots'][0]['id'], status='UNKNOWN')
     return {'schema_version': VERSION, 'media': media, 'frame_count': end,
             'duration_seconds': end / joint.FPS, 'design_sha256': digest(design),
             'inputs': inputs or {}, 'shots': shots, 'findings': findings,
             'first_result': next(iter(results), None), 'first_answer': next(iter(answers), None),
+            'opening_context': opening_goals(end / joint.FPS)['opening_context'],
             'retention_2s': {'purpose': 'opening interest', 'status': 'UNKNOWN',
                              'time_range': [0, min(2, end / joint.FPS)]},
             'retention_5s': {'purpose': 'opening continuation', 'status': 'UNKNOWN',

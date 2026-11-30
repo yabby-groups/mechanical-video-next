@@ -22,6 +22,7 @@ AUDIENCE_GOALS = {
     'retention_2s': '2 秒留存专项检查',
     'retention_5s': '5 秒留存检查',
     'early_series_value': '前 10 秒的账号价值',
+    'opening_context': '开场认知与语境',
     'knowledge_progression': '知识推进与潜在互动机会',
     'completion': '整片完播检查',
     'like': '点赞检查',
@@ -30,6 +31,17 @@ AUDIENCE_GOALS = {
     'follow': '关注检查',
 }
 OPENING_GOAL_SECONDS = {'retention_2s': 2, 'retention_5s': 5, 'early_series_value': 10}
+OPENING_CONTEXT_QUESTIONS = {
+    'product_context': '独立播放时，第一眼能辨认什么？何时通过整机、用途或操作确定对象？',
+    'first_narration': '第一段有效旁白如何自然交代对象和问题？画面先交代了什么？',
+    'mechanism_location': '进入局部时，靠什么看出零件在产品的哪里？',
+    'terminology': '术语或指代在出现时能对应哪个可见对象或已知概念？',
+    'phenomenon': '何时看到值得追问的现象？已有语境怎样赋予它意义？',
+    'muted_phone': '静音、缩至手机尺寸时，哪些线索和字幕仍可读？',
+    'observation_time': '动作、信息和语句是否有足够的观察与理解时间？',
+    'interaction': '互动安排对自然观看有什么影响？',
+    'causal_order': '何时知道要解释什么？解释和结果怎样承接这个问题？',
+}
 CONTENT_REVIEW_FIELDS = {
     'early_knowledge': '前十秒的知识收获',
     'practical': '生活关联与实用知识',
@@ -56,6 +68,11 @@ def opening_goals(duration, review=None):
              for key, seconds in OPENING_GOAL_SECONDS.items()}
     for key in ('retention_2s', 'retention_5s'):
         goals[key]['actual_platform_rate'] = None
+    goals['opening_context'] = {
+        'questions': OPENING_CONTEXT_QUESTIONS.copy(),
+        'editorial_review': review.get('opening_context'),
+        'audience_understanding': 'UNKNOWN',
+    }
     goals['knowledge_progression'] = {'time_range': [0, duration],
                                      'editorial_review': review.get('knowledge_progression')}
     return goals
@@ -123,8 +140,6 @@ def validate_goal_bindings(data):
                     raise ValueError('Growth PASS requires actual media evidence')
                 if row.get('qa_status') not in {'PLANNED','UNKNOWN','FAIL','PASS'}:
                     raise ValueError('Invalid growth qa_status')
-                if key == 'product_opening' and (shot is not data['shots'][0] or t[1] > 5):
-                    raise ValueError('Product/action/why/payoff opening must occur within five seconds')
                 if key == 'grounded_discussion':
                     if row.get('discussion_relation') != 'same-product-observable-question' or row.get('misleading') is not False:
                         raise ValueError('Comment requires relevant non-misleading discussion')
