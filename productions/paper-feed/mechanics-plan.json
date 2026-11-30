@@ -1,0 +1,1333 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "1418a82bcef7a2cf4af4cfdff0dc686369c768a4983ecb71a0701bcc71653339"
+  },
+  "verifier_sha256": "c0234723799e1aabfe060621c3db4a3e631fb4c3a8ed0d93db9cb908cd5af059",
+  "claims": {
+    "paper": {
+      "quote": "单张由轮带过垫，叠成两张时",
+      "source": "https://manualmachine.com/hp/colorlaserjetcp2025/195612-service-manual/#123",
+      "expectation": "轮轴同心，纸与取纸轮相切，垫单独留住第二张，双张时均穿过，打滑时轮转而纸未到下游。"
+    },
+    "drive": {
+      "quote": "电机提供转动，电磁铁控制取纸时机",
+      "source": "https://manualmachine.com/hp/colorlaserjetcp2025/195612-service-manual/#123",
+      "expectation": "控制件先动，输出轴与轮同轴。驱动转动期间轮随动。"
+    },
+    "guides": {
+      "quote": "导纸板按纸宽调整",
+      "source": "https://manualmachine.com/hp/colorlaserjetcp2025/195612-service-manual/#47",
+      "expectation": "纸边平齐，左右导纸板贴近纸边。"
+    },
+    "cassette": {
+      "quote": "2 号纸盒的分离件在对应路径上画成轮",
+      "source": "https://manualmachine.com/hp/colorlaserjetcp2025/195612-service-manual/#123",
+      "expectation": "能看到从机底抽出的纸盒与单独滚轮。"
+    }
+  },
+  "shots": {
+    "d257f166d3d438a1c1f20ea7d3f6d931b3d7e56780f47da3c4338af8be45aa19": {
+      "kind": "core",
+      "relations": {
+        "paper": {
+          "channels": [
+            "first",
+            "second",
+            "pickup",
+            "downstream",
+            "pad"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "first": [
+                  0.03,
+                  0.04
+                ],
+                "second": [
+                  -0.445,
+                  -0.435
+                ],
+                "pickup": [
+                  -0.002,
+                  0.002
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "first": [
+                  1.4,
+                  2.14
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "pad": [
+                  -0.111,
+                  -0.109
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  5.4,
+                  6.35
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "downstream": [
+                  -12,
+                  -8
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "9192fe8add894d47d57665ea1a4522c512ceca9c1bdf67b44b4944cee7744e13": {
+      "kind": "exterior",
+      "basis": "原厂前视图和托盘翻开步骤。此镜只定位纸盘。"
+    },
+    "0d2b11aaa6e31bc7420d6eaecaa2098b9b734f323de64a332e7049551f0f8d93": {
+      "kind": "core",
+      "relations": {
+        "paper": {
+          "channels": [
+            "first",
+            "second",
+            "pickup",
+            "downstream",
+            "pad"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "first": [
+                  0.03,
+                  0.04
+                ],
+                "second": [
+                  -0.445,
+                  -0.435
+                ],
+                "pickup": [
+                  -0.002,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  1.4,
+                  2.14
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "pad": [
+                  -0.111,
+                  -0.109
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  5.4,
+                  6.35
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "downstream": [
+                  -12,
+                  -8
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "ec6fce976f7f65fbce65d5a0bf9998b4ad9a4d4bc1872f313cca7eeb77a78fe5": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "first",
+            "second",
+            "pickup",
+            "downstream",
+            "pad",
+            "motor",
+            "control"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "control": [
+                  -0.4,
+                  -0.38
+                ],
+                "pickup": [
+                  -0.001,
+                  0.001
+                ],
+                "motor": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "pickup": [
+                  -3.65,
+                  -2.5
+                ],
+                "motor": [
+                  -5.041,
+                  -3.45
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "control": [
+                  -0.551,
+                  -0.549
+                ],
+                "pickup": [
+                  -7.657,
+                  -7.65
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "b71813dfbc5167751cfb1873a57a9c61c67037aa1f78ac634fdf0e0a5cdf76a9": {
+      "kind": "core",
+      "relations": {
+        "paper": {
+          "channels": [
+            "first",
+            "second",
+            "pickup",
+            "downstream",
+            "pad"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "first": [
+                  0.03,
+                  0.04
+                ],
+                "second": [
+                  -0.445,
+                  -0.435
+                ],
+                "pickup": [
+                  -0.002,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  1.4,
+                  2.14
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "pad": [
+                  -0.111,
+                  -0.109
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  5.4,
+                  6.35
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "downstream": [
+                  -12,
+                  -8
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "7197ac29169ed273b5e0df207a3a80bbf99c86b8d7b1bc86aef6cd7c872b3eb1": {
+      "kind": "core",
+      "relations": {
+        "paper": {
+          "channels": [
+            "first",
+            "second",
+            "pickup",
+            "downstream",
+            "pad"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "first": [
+                  0.03,
+                  0.04
+                ],
+                "second": [
+                  -0.445,
+                  -0.435
+                ],
+                "pickup": [
+                  -0.002,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  1.4,
+                  2.14
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "pad": [
+                  -0.111,
+                  -0.109
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  5.4,
+                  6.35
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "downstream": [
+                  -12,
+                  -8
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "762e2afa204d103444d3d6e582e62095e656935d59ccb99f6f69f2156b354e22": {
+      "kind": "core",
+      "relations": {
+        "paper": {
+          "channels": [
+            "first",
+            "second",
+            "pickup",
+            "downstream",
+            "pad"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "first": [
+                  0.03,
+                  0.04
+                ],
+                "second": [
+                  -0.445,
+                  -0.435
+                ],
+                "pickup": [
+                  -0.002,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  1.4,
+                  2.14
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "pad": [
+                  -0.111,
+                  -0.109
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  5.4,
+                  6.35
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "downstream": [
+                  -12,
+                  -8
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "d0507c69f500a075ff2103e15afab595e6eba8d77811b4a10022b3867c7ad3b3": {
+      "kind": "core",
+      "relations": {
+        "paper": {
+          "channels": [
+            "first",
+            "second",
+            "pickup",
+            "downstream",
+            "pad"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "first": [
+                  0.03,
+                  0.04
+                ],
+                "second": [
+                  -0.445,
+                  -0.435
+                ],
+                "pickup": [
+                  -0.002,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  2.2,
+                  5.7
+                ],
+                "second": [
+                  2.2,
+                  5.7
+                ],
+                "pad": [
+                  -0.111,
+                  -0.109
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "84d7f7850d7892354ade832b736e09b15f638f1c0c1a43000bb4e2565c761990": {
+      "kind": "core",
+      "relations": {
+        "paper": {
+          "channels": [
+            "first",
+            "second",
+            "pickup",
+            "downstream",
+            "pad"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "first": [
+                  0.03,
+                  0.04
+                ],
+                "second": [
+                  -0.445,
+                  -0.435
+                ],
+                "pickup": [
+                  -0.002,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  0.14,
+                  0.17
+                ],
+                "second": [
+                  -0.445,
+                  -0.435
+                ],
+                "pickup": [
+                  -3.651,
+                  -3.649
+                ],
+                "downstream": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "8107acd8d204ea54a49aeceb74e8be0b5fe457213168c115ac5dac4c039450c0": {
+      "kind": "core",
+      "relations": {
+        "guides": {
+          "channels": [
+            "gap",
+            "skew"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "skew": [
+                  0.095,
+                  0.105
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "gap": [
+                  0.02,
+                  0.035
+                ],
+                "skew": [
+                  -0.002,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "20e8583cb9bc8cdaa7980d36a6dac0021ca4fc2e3fba486f51ee69e34d3da5b1": {
+      "kind": "core",
+      "relations": {
+        "cassette": {
+          "channels": [
+            "drawer",
+            "separator_height"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "drawer": [
+                  -0.0001,
+                  0.0001
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "drawer": [
+                  -2.401,
+                  -2.399
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "36637765b63cb2bada026f4e24104acf4cba6def32ee1f260c4fb7fbb1090a50": {
+      "kind": "core",
+      "relations": {
+        "paper": {
+          "channels": [
+            "first",
+            "second",
+            "pickup",
+            "downstream",
+            "pad"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "first": [
+                  0.03,
+                  0.04
+                ],
+                "second": [
+                  -0.445,
+                  -0.435
+                ],
+                "pickup": [
+                  -0.002,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  1.4,
+                  2.14
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "pad": [
+                  -0.111,
+                  -0.109
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  5.4,
+                  6.35
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "downstream": [
+                  -12,
+                  -8
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "c4be17f1b69b3cd96746693becdc0c79615c74aa1eaedcbf9252f9484878b664": {
+      "kind": "core",
+      "relations": {
+        "paper": {
+          "channels": [
+            "first",
+            "second",
+            "pickup",
+            "downstream",
+            "pad"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "first": [
+                  0.03,
+                  0.04
+                ],
+                "second": [
+                  -0.445,
+                  -0.435
+                ],
+                "pickup": [
+                  -0.002,
+                  0.002
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "first": [
+                  1.4,
+                  2.14
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "pad": [
+                  -0.111,
+                  -0.109
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  5.4,
+                  6.35
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "downstream": [
+                  -12,
+                  -8
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "37ae937e095ec4815de6a38997e1c2fc5f6ed66f8300fd4b6f3222cbae20dab8": {
+      "kind": "core",
+      "relations": {
+        "paper": {
+          "channels": [
+            "first",
+            "second",
+            "pickup",
+            "downstream",
+            "pad"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "first": [
+                  0.03,
+                  0.04
+                ],
+                "second": [
+                  -0.445,
+                  -0.435
+                ],
+                "pickup": [
+                  -0.002,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  1.4,
+                  2.14
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "pad": [
+                  -0.111,
+                  -0.109
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  5.4,
+                  6.35
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "downstream": [
+                  -12,
+                  -8
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "c729ab77044e87ab5412f30702d1d88cf1deef5f4fdf20d3b9b117a252489473": {
+      "kind": "exterior",
+      "basis": "原厂前视图和托盘翻开步骤。此镜只定位纸盘。"
+    },
+    "54330dd0b04a9593b6fae5944eae70a224322ce83d715e1a5c8c0caa22d7c513": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "first",
+            "second",
+            "pickup",
+            "downstream",
+            "pad",
+            "motor",
+            "control"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "control": [
+                  -0.4,
+                  -0.38
+                ],
+                "pickup": [
+                  -0.001,
+                  0.001
+                ],
+                "motor": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "pickup": [
+                  -3.65,
+                  -2.5
+                ],
+                "motor": [
+                  -5.041,
+                  -3.45
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "control": [
+                  -0.551,
+                  -0.549
+                ],
+                "pickup": [
+                  -7.657,
+                  -7.65
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "e9027200bb54db965b964c6457cf8c018a61000ac0099756ec80c150e8bd15bf": {
+      "kind": "core",
+      "relations": {
+        "paper": {
+          "channels": [
+            "first",
+            "second",
+            "pickup",
+            "downstream",
+            "pad"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "first": [
+                  0.03,
+                  0.04
+                ],
+                "second": [
+                  -0.445,
+                  -0.435
+                ],
+                "pickup": [
+                  -0.002,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  1.4,
+                  2.14
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "pad": [
+                  -0.111,
+                  -0.109
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  5.4,
+                  6.35
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "downstream": [
+                  -12,
+                  -8
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "8a1fcfabc9f86e0fa26ad2bd100a36917e4aaa504df7fde922b168c0a83f86f3": {
+      "kind": "core",
+      "relations": {
+        "paper": {
+          "channels": [
+            "first",
+            "second",
+            "pickup",
+            "downstream",
+            "pad"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "first": [
+                  0.03,
+                  0.04
+                ],
+                "second": [
+                  -0.445,
+                  -0.435
+                ],
+                "pickup": [
+                  -0.002,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  1.4,
+                  2.14
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "pad": [
+                  -0.111,
+                  -0.109
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  5.4,
+                  6.35
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "downstream": [
+                  -12,
+                  -8
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "e2737c8f06f6f375819f60ae779adf343491bcafab1cc6996cdf48d138f1ad42": {
+      "kind": "core",
+      "relations": {
+        "paper": {
+          "channels": [
+            "first",
+            "second",
+            "pickup",
+            "downstream",
+            "pad"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "first": [
+                  0.03,
+                  0.04
+                ],
+                "second": [
+                  -0.445,
+                  -0.435
+                ],
+                "pickup": [
+                  -0.002,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  1.4,
+                  2.14
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "pad": [
+                  -0.111,
+                  -0.109
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  5.4,
+                  6.35
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "downstream": [
+                  -12,
+                  -8
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "a3f08c3e58d4a09da3d0fe9997cc46ed048c7d8dbaaeeba533f8c53e4bfe9a43": {
+      "kind": "core",
+      "relations": {
+        "paper": {
+          "channels": [
+            "first",
+            "second",
+            "pickup",
+            "downstream",
+            "pad"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "first": [
+                  0.03,
+                  0.04
+                ],
+                "second": [
+                  -0.445,
+                  -0.435
+                ],
+                "pickup": [
+                  -0.002,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  2.2,
+                  5.7
+                ],
+                "second": [
+                  2.2,
+                  5.7
+                ],
+                "pad": [
+                  -0.111,
+                  -0.109
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "a393204d72e9730a1dcccd32a3be79cb1c0aa05fa860470249b543e8240a1bcc": {
+      "kind": "core",
+      "relations": {
+        "paper": {
+          "channels": [
+            "first",
+            "second",
+            "pickup",
+            "downstream",
+            "pad"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "first": [
+                  0.03,
+                  0.04
+                ],
+                "second": [
+                  -0.445,
+                  -0.435
+                ],
+                "pickup": [
+                  -0.002,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  0.14,
+                  0.17
+                ],
+                "second": [
+                  -0.445,
+                  -0.435
+                ],
+                "pickup": [
+                  -3.651,
+                  -3.649
+                ],
+                "downstream": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "a7fb3cff2eb74bc444e1911b9b643612756c872d1cf2ae4d910ae5a5a4897c4f": {
+      "kind": "core",
+      "relations": {
+        "guides": {
+          "channels": [
+            "gap",
+            "skew"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "skew": [
+                  0.095,
+                  0.105
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "gap": [
+                  0.02,
+                  0.035
+                ],
+                "skew": [
+                  -0.002,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "2ed44ed32d6f89c3a4a4a4f136bcaeaeda6222c0c08487bf1e961107f0d44191": {
+      "kind": "core",
+      "relations": {
+        "cassette": {
+          "channels": [
+            "drawer",
+            "separator_height"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "drawer": [
+                  -0.0001,
+                  0.0001
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "drawer": [
+                  -2.401,
+                  -2.399
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "322b6edcd2b1a1de9be7ea3bc7f5bcac15b8c35d77de57f46e8f620da6b8ca8d": {
+      "kind": "core",
+      "relations": {
+        "paper": {
+          "channels": [
+            "first",
+            "second",
+            "pickup",
+            "downstream",
+            "pad"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "first": [
+                  0.03,
+                  0.04
+                ],
+                "second": [
+                  -0.445,
+                  -0.435
+                ],
+                "pickup": [
+                  -0.002,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  1.4,
+                  2.14
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "pad": [
+                  -0.111,
+                  -0.109
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "first": [
+                  5.4,
+                  6.35
+                ],
+                "second": [
+                  -0.185,
+                  -0.165
+                ],
+                "downstream": [
+                  -12,
+                  -8
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  "presentation": {
+    "7264fc7ee89e60c1c5072d18470844623b6865922004b281e3662dd7c64fb61f": {
+      "0": "0.25、0.50、1.00、1.50、1.90 秒，蓝纸向内过轮，黄纸保留在原侧. 轴线方向稳定。",
+      "2": "11.00、11.55、14.20 秒，顶纸贴住上方轮，纸堆与轴的相对位置保留。",
+      "3": "17.70、20.85、22.10、25.55 秒，电机与控制件留在画面中，随后轴轮旋转并带走纸。箭头表示定性关系。",
+      "4": "25.80、28.75、30.00、33.25 秒，低位剖视能辨出轮下的分离垫和停在入口的黄纸。",
+      "5": "33.50、37.27、38.52、42.58 秒，作用方向与纸层相对位移相符。",
+      "6": "42.83、45.63、46.88、49.98 秒，前缘越过下游辊口，顶纸沿同一路径上弯。",
+      "7": "50.23、53.43、54.68、58.18 秒，蓝纸及它下方的黄纸共同过辊口，剩余纸留在入口。",
+      "8": "58.43、60.63、61.88、64.38 秒，取纸轮标记转角变化，蓝纸前缘留在上游。",
+      "9": "64.63、68.75、70.00、74.42 秒，三色纸边对齐，两侧导纸板收向纸边。",
+      "10": "74.67、78.33、79.58、83.55 秒，下部纸盒沿机身底层抽出，分离件在对应纸路画成轮。",
+      "11": "83.80、85.40、86.65、88.55 秒，回到原方向复核单张通过及黄纸停留。"
+    },
+    "e70471c95837aaa1cc0c638c7ae32f6d76090aeb931ca59d0fef255c3df1d896": {
+      "0": "0.57、1.93 秒，蓝纸越过入口，黄纸留在原侧。",
+      "1": "2.17、3.13、4.47 秒，低位可见分离垫与黄色纸边，蓝纸继续沿入口向内。",
+      "3": "12.8、14.2 秒，电机和控制件位于取纸轴侧，接着有轴轮及顶纸位移。",
+      "4": "18.6、20.6 秒，垫处保留黄纸，蓝纸相对滑离。",
+      "5": "25.5、28.1 秒，反向箭头与蓝黄两纸的相对位移对应。",
+      "6": "32.8、34.8 秒，蓝纸前缘经过下游辊口并向上弯。",
+      "7": "37.0、39.6、41.8 秒，两层颜色及标记随前缘一起过辊口。",
+      "8": "42.3、43.7、45.8 秒，橙色轮侧标记位置变化，纸头留在入口。",
+      "9": "47.2、50.8 秒，纸边整齐后导纸板向纸边靠拢。",
+      "10": "54.4、57 秒，纸盒抽出，所示底部纸路用轮，并保留前盘位置参照。",
+      "11": "59.7、62.1 秒，蓝纸离开入口，黄纸留下。"
+    }
+  }
+}

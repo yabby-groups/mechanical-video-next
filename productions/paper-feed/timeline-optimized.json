@@ -1,0 +1,1003 @@
+{
+  "plan": {
+    "frame_count": 1880,
+    "shots": [
+      {
+        "id": "one-sheet",
+        "start_frame": 0,
+        "end_frame": 63,
+        "source_start_frame": 0,
+        "action_views": {
+          "move-one-sheet": 0
+        }
+      },
+      {
+        "id": "answer-first",
+        "start_frame": 63,
+        "end_frame": 151,
+        "source_start_frame": 59,
+        "action_views": {
+          "move-answer-first": 59
+        }
+      },
+      {
+        "id": "front-tray",
+        "start_frame": 151,
+        "end_frame": 286,
+        "source_start_frame": 0
+      },
+      {
+        "id": "drive",
+        "start_frame": 286,
+        "end_frame": 503,
+        "source_start_frame": 0,
+        "action_views": {
+          "move-drive": 0
+        }
+      },
+      {
+        "id": "pad",
+        "start_frame": 503,
+        "end_frame": 698,
+        "source_start_frame": 16,
+        "action_views": {
+          "move-pad": 16
+        }
+      },
+      {
+        "id": "why",
+        "start_frame": 698,
+        "end_frame": 931,
+        "source_start_frame": 30,
+        "action_views": {
+          "move-why": 30
+        }
+      },
+      {
+        "id": "handoff",
+        "start_frame": 931,
+        "end_frame": 1089,
+        "source_start_frame": 16,
+        "action_views": {
+          "move-handoff": 16
+        }
+      },
+      {
+        "id": "double",
+        "start_frame": 1089,
+        "end_frame": 1261,
+        "source_start_frame": 17,
+        "action_views": {
+          "move-double": 17
+        }
+      },
+      {
+        "id": "slip",
+        "start_frame": 1261,
+        "end_frame": 1399,
+        "source_start_frame": 23,
+        "action_views": {
+          "move-slip": 23
+        }
+      },
+      {
+        "id": "load",
+        "start_frame": 1399,
+        "end_frame": 1625,
+        "source_start_frame": 0,
+        "action_views": {
+          "move-load": 0
+        }
+      },
+      {
+        "id": "other-tray",
+        "start_frame": 1625,
+        "end_frame": 1770,
+        "source_start_frame": 14,
+        "action_views": {
+          "move-other-tray": 14
+        }
+      },
+      {
+        "id": "recap",
+        "start_frame": 1770,
+        "end_frame": 1880,
+        "source_start_frame": 0,
+        "action_views": {
+          "move-recap": 0
+        }
+      }
+    ],
+    "narration": [
+      {
+        "id": "one-sheet-1",
+        "text": "一摞纸，只走一张。",
+        "start_frame": 2,
+        "deadline_frame": 59,
+        "knowledge_ids": [
+          "one-sheet"
+        ]
+      },
+      {
+        "id": "answer-first-1",
+        "text": "上面的轮拉，下面的垫留。",
+        "start_frame": 65,
+        "deadline_frame": 130,
+        "knowledge_ids": [
+          "answer-first"
+        ]
+      },
+      {
+        "id": "front-tray-1",
+        "text": "它就藏在前面翻下来的纸盘里。",
+        "start_frame": 160,
+        "deadline_frame": 229,
+        "knowledge_ids": [
+          "front-tray"
+        ]
+      },
+      {
+        "id": "drive-1",
+        "text": "电机提供转动，电磁铁控制什么时候取纸。",
+        "start_frame": 290,
+        "deadline_frame": 388,
+        "knowledge_ids": [
+          "drive"
+        ]
+      },
+      {
+        "id": "drive-2",
+        "text": "轮面一转，就把纸往里带。",
+        "start_frame": 395,
+        "deadline_frame": 452,
+        "knowledge_ids": [
+          "drive"
+        ]
+      },
+      {
+        "id": "pad-1",
+        "text": "纸蹭着纸，第二张也可能被带动一点。",
+        "start_frame": 505,
+        "deadline_frame": 601,
+        "knowledge_ids": [
+          "pad"
+        ]
+      },
+      {
+        "id": "pad-2",
+        "text": "它一碰到下方的分离垫，就被拖住了。",
+        "start_frame": 607,
+        "deadline_frame": 693,
+        "knowledge_ids": [
+          "pad"
+        ]
+      },
+      {
+        "id": "why-1",
+        "text": "单张通过时，上面的轮能克服下面的阻力。",
+        "start_frame": 702,
+        "deadline_frame": 817,
+        "knowledge_ids": [
+          "why"
+        ]
+      },
+      {
+        "id": "why-2",
+        "text": "叠成两张，中间更容易滑开。",
+        "start_frame": 822,
+        "deadline_frame": 896,
+        "knowledge_ids": [
+          "why"
+        ]
+      },
+      {
+        "id": "handoff-1",
+        "text": "下游的送纸轮接住前缘，继续往定位滚轮送。",
+        "start_frame": 939,
+        "deadline_frame": 1061,
+        "knowledge_ids": [
+          "handoff"
+        ]
+      },
+      {
+        "id": "double-1",
+        "text": "纸间带得太紧，黄纸也过了分离口。",
+        "start_frame": 1114,
+        "deadline_frame": 1212,
+        "knowledge_ids": [
+          "double"
+        ]
+      },
+      {
+        "id": "slip-1",
+        "text": "轮在转，纸却还在原地。",
+        "start_frame": 1279,
+        "deadline_frame": 1348,
+        "knowledge_ids": [
+          "slip"
+        ]
+      },
+      {
+        "id": "load-1",
+        "text": "遇到进纸问题，先取出纸叠，把纸边理齐。",
+        "start_frame": 1402,
+        "deadline_frame": 1514,
+        "knowledge_ids": [
+          "load"
+        ]
+      },
+      {
+        "id": "load-2",
+        "text": "纸放平，两侧导纸板调到纸宽。",
+        "start_frame": 1521,
+        "deadline_frame": 1614,
+        "knowledge_ids": [
+          "load"
+        ]
+      },
+      {
+        "id": "other-tray-1",
+        "text": "同一台机器，一号盘用垫，二号盒用轮。",
+        "start_frame": 1633,
+        "deadline_frame": 1743,
+        "knowledge_ids": [
+          "other-tray"
+        ]
+      },
+      {
+        "id": "recap-1",
+        "text": "上面拉走第一张，下面留住下一张。",
+        "start_frame": 1774,
+        "deadline_frame": 1863,
+        "knowledge_ids": [
+          "recap"
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "move-one-sheet",
+        "start_frame": 0,
+        "end_frame": 63,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "1eddc40c97c8ff65e5c3492613e0ead55b78d7348c1b9b5d6073c03d2d9f5f49"
+        },
+        "start_state": "原速取纸片段的进入状态",
+        "end_state": "蓝纸先通过，黄纸前缘留在入口",
+        "curve": "保留原有定性动作时钟",
+        "constraints": "沿同一纸路辨别轮、垫、顶纸及第二张"
+      },
+      {
+        "id": "move-answer-first",
+        "start_frame": 63,
+        "end_frame": 151,
+        "source_start_frame": 59,
+        "source": {
+          "path": "scene.py",
+          "sha256": "1eddc40c97c8ff65e5c3492613e0ead55b78d7348c1b9b5d6073c03d2d9f5f49"
+        },
+        "start_state": "原速取纸片段的进入状态",
+        "end_state": "低位回看黄纸停在分离垫，蓝纸继续前进",
+        "curve": "保留原有定性动作时钟",
+        "constraints": "沿同一纸路辨别轮、垫、顶纸及第二张"
+      },
+      {
+        "id": "move-drive",
+        "start_frame": 286,
+        "end_frame": 503,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "1eddc40c97c8ff65e5c3492613e0ead55b78d7348c1b9b5d6073c03d2d9f5f49"
+        },
+        "start_state": "原速取纸片段的进入状态",
+        "end_state": "取纸电机、控制件与轮轴的作用",
+        "curve": "保留原有定性动作时钟",
+        "constraints": "沿同一纸路辨别轮、垫、顶纸及第二张"
+      },
+      {
+        "id": "move-pad",
+        "start_frame": 503,
+        "end_frame": 698,
+        "source_start_frame": 16,
+        "source": {
+          "path": "scene.py",
+          "sha256": "1eddc40c97c8ff65e5c3492613e0ead55b78d7348c1b9b5d6073c03d2d9f5f49"
+        },
+        "start_state": "原速取纸片段的进入状态",
+        "end_state": "第二张到达入口后被分离垫拖住",
+        "curve": "保留原有定性动作时钟",
+        "constraints": "沿同一纸路辨别轮、垫、顶纸及第二张"
+      },
+      {
+        "id": "move-why",
+        "start_frame": 698,
+        "end_frame": 931,
+        "source_start_frame": 30,
+        "source": {
+          "path": "scene.py",
+          "sha256": "1eddc40c97c8ff65e5c3492613e0ead55b78d7348c1b9b5d6073c03d2d9f5f49"
+        },
+        "start_state": "原速取纸片段的进入状态",
+        "end_state": "轮、纸、垫三处接触决定分离",
+        "curve": "保留原有定性动作时钟",
+        "constraints": "沿同一纸路辨别轮、垫、顶纸及第二张"
+      },
+      {
+        "id": "move-handoff",
+        "start_frame": 931,
+        "end_frame": 1089,
+        "source_start_frame": 16,
+        "source": {
+          "path": "scene.py",
+          "sha256": "1eddc40c97c8ff65e5c3492613e0ead55b78d7348c1b9b5d6073c03d2d9f5f49"
+        },
+        "start_state": "原速取纸片段的进入状态",
+        "end_state": "取纸轮起头，后面的滚轮接力",
+        "curve": "保留原有定性动作时钟",
+        "constraints": "沿同一纸路辨别轮、垫、顶纸及第二张"
+      },
+      {
+        "id": "move-double",
+        "start_frame": 1089,
+        "end_frame": 1261,
+        "source_start_frame": 17,
+        "source": {
+          "path": "scene.py",
+          "sha256": "1eddc40c97c8ff65e5c3492613e0ead55b78d7348c1b9b5d6073c03d2d9f5f49"
+        },
+        "start_state": "原速取纸片段的进入状态",
+        "end_state": "两张纸的彩色前缘标记一同越过辊口",
+        "curve": "保留原有定性动作时钟",
+        "constraints": "沿同一纸路辨别轮、垫、顶纸及第二张"
+      },
+      {
+        "id": "move-slip",
+        "start_frame": 1261,
+        "end_frame": 1399,
+        "source_start_frame": 23,
+        "source": {
+          "path": "scene.py",
+          "sha256": "1eddc40c97c8ff65e5c3492613e0ead55b78d7348c1b9b5d6073c03d2d9f5f49"
+        },
+        "start_state": "原速取纸片段的进入状态",
+        "end_state": "轮侧标记转动，纸前缘未到下游",
+        "curve": "保留原有定性动作时钟",
+        "constraints": "沿同一纸路辨别轮、垫、顶纸及第二张"
+      },
+      {
+        "id": "move-load",
+        "start_frame": 1399,
+        "end_frame": 1625,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "1eddc40c97c8ff65e5c3492613e0ead55b78d7348c1b9b5d6073c03d2d9f5f49"
+        },
+        "start_state": "原速取纸片段的进入状态",
+        "end_state": "理齐纸张并将两侧导纸板调至纸宽",
+        "curve": "保留原有定性动作时钟",
+        "constraints": "沿同一纸路辨别轮、垫、顶纸及第二张"
+      },
+      {
+        "id": "move-other-tray",
+        "start_frame": 1625,
+        "end_frame": 1770,
+        "source_start_frame": 14,
+        "source": {
+          "path": "scene.py",
+          "sha256": "1eddc40c97c8ff65e5c3492613e0ead55b78d7348c1b9b5d6073c03d2d9f5f49"
+        },
+        "start_state": "原速取纸片段的进入状态",
+        "end_state": "同机一号盘的垫与二号纸盒的分离轮对照",
+        "curve": "保留原有定性动作时钟",
+        "constraints": "沿同一纸路辨别轮、垫、顶纸及第二张"
+      },
+      {
+        "id": "move-recap",
+        "start_frame": 1770,
+        "end_frame": 1880,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "1eddc40c97c8ff65e5c3492613e0ead55b78d7348c1b9b5d6073c03d2d9f5f49"
+        },
+        "start_state": "原速取纸片段的进入状态",
+        "end_state": "回到同一入口，看清从一摞变成一张",
+        "curve": "保留原有定性动作时钟",
+        "constraints": "沿同一纸路辨别轮、垫、顶纸及第二张"
+      }
+    ]
+  },
+  "pacing": {
+    "one-sheet": {
+      "watch_task": "蓝纸先通过，黄纸前缘留在入口",
+      "mechanical_event": "蓝纸先通过，黄纸前缘留在入口",
+      "camera_reason": "侧向剖视保留进纸口和纸堆",
+      "exit_condition": "当前关系已经在画面中出现",
+      "increments": [
+        {
+          "id": "one-sheet",
+          "discovery": "蓝纸先通过，黄纸前缘留在入口",
+          "evidence": "research.md",
+          "frames": [
+            15,
+            63
+          ],
+          "knowledge_id": "one-sheet"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "show-one-sheet",
+          "kind": "answer",
+          "description": "蓝纸先通过，黄纸前缘留在入口",
+          "frames": [
+            15,
+            16
+          ],
+          "opening": true
+        }
+      ]
+    },
+    "answer-first": {
+      "watch_task": "低位回看黄纸停在分离垫，蓝纸继续前进",
+      "mechanical_event": "低位回看黄纸停在分离垫，蓝纸继续前进",
+      "camera_reason": "降低观察角度，以标记辨认分离垫",
+      "exit_condition": "当前关系已经在画面中出现",
+      "increments": [
+        {
+          "id": "answer-first",
+          "discovery": "低位回看黄纸停在分离垫，蓝纸继续前进",
+          "evidence": "research.md",
+          "frames": [
+            74,
+            151
+          ],
+          "knowledge_id": "answer-first"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "show-answer-first",
+          "kind": "answer",
+          "description": "低位回看黄纸停在分离垫，蓝纸继续前进",
+          "frames": [
+            74,
+            75
+          ],
+          "opening": true
+        }
+      ]
+    },
+    "front-tray": {
+      "watch_task": "前翻纸盘与纸路入口在整机上的位置",
+      "mechanical_event": "前翻纸盘与纸路入口在整机上的位置",
+      "camera_reason": "从机器前方看到纸盘翻下",
+      "exit_condition": "当前关系已经在画面中出现",
+      "increments": [
+        {
+          "id": "front-tray",
+          "discovery": "前翻纸盘与纸路入口在整机上的位置",
+          "evidence": "research.md",
+          "frames": [
+            191,
+            286
+          ],
+          "knowledge_id": "front-tray"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "show-front-tray",
+          "kind": "answer",
+          "description": "前翻纸盘与纸路入口在整机上的位置",
+          "frames": [
+            191,
+            192
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "drive": {
+      "watch_task": "取纸电机、控制件与轮轴的作用",
+      "mechanical_event": "取纸电机、控制件与轮轴的作用",
+      "camera_reason": "轴侧看驱动方向与控制",
+      "exit_condition": "当前关系已经在画面中出现",
+      "increments": [
+        {
+          "id": "drive",
+          "discovery": "取纸电机、控制件与轮轴的作用",
+          "evidence": "research.md",
+          "frames": [
+            310,
+            503
+          ],
+          "knowledge_id": "drive"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "show-drive",
+          "kind": "answer",
+          "description": "取纸电机、控制件与轮轴的作用",
+          "frames": [
+            310,
+            311
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "pad": {
+      "watch_task": "第二张到达入口后被分离垫拖住",
+      "mechanical_event": "第二张到达入口后被分离垫拖住",
+      "camera_reason": "低视角保留垫面及两层纸前缘",
+      "exit_condition": "当前关系已经在画面中出现",
+      "increments": [
+        {
+          "id": "pad",
+          "discovery": "第二张到达入口后被分离垫拖住",
+          "evidence": "research.md",
+          "frames": [
+            550,
+            698
+          ],
+          "knowledge_id": "pad"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "show-pad",
+          "kind": "answer",
+          "description": "第二张到达入口后被分离垫拖住",
+          "frames": [
+            550,
+            551
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "why": {
+      "watch_task": "轮、纸、垫三处接触决定分离",
+      "mechanical_event": "轮、纸、垫三处接触决定分离",
+      "camera_reason": "剖面看两侧相反的作用",
+      "exit_condition": "当前关系已经在画面中出现",
+      "increments": [
+        {
+          "id": "why",
+          "discovery": "轮、纸、垫三处接触决定分离",
+          "evidence": "research.md",
+          "frames": [
+            806,
+            931
+          ],
+          "knowledge_id": "why"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "show-why",
+          "kind": "answer",
+          "description": "轮、纸、垫三处接触决定分离",
+          "frames": [
+            806,
+            807
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "handoff": {
+      "watch_task": "取纸轮起头，后面的滚轮接力",
+      "mechanical_event": "取纸轮起头，后面的滚轮接力",
+      "camera_reason": "跟随纸头进入第二个辊口",
+      "exit_condition": "当前关系已经在画面中出现",
+      "increments": [
+        {
+          "id": "handoff",
+          "discovery": "取纸轮起头，后面的滚轮接力",
+          "evidence": "research.md",
+          "frames": [
+            991,
+            1089
+          ],
+          "knowledge_id": "handoff"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "show-handoff",
+          "kind": "answer",
+          "description": "取纸轮起头，后面的滚轮接力",
+          "frames": [
+            991,
+            992
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "double": {
+      "watch_task": "两张纸的彩色前缘标记一同越过辊口",
+      "mechanical_event": "两张纸的彩色前缘标记一同越过辊口",
+      "camera_reason": "同一机位便于看第二张",
+      "exit_condition": "当前关系已经在画面中出现",
+      "increments": [
+        {
+          "id": "double",
+          "discovery": "两张纸的彩色前缘标记一同越过辊口",
+          "evidence": "research.md",
+          "frames": [
+            1169,
+            1261
+          ],
+          "knowledge_id": "double"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "show-double",
+          "kind": "answer",
+          "description": "两张纸的彩色前缘标记一同越过辊口",
+          "frames": [
+            1169,
+            1170
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "slip": {
+      "watch_task": "轮侧标记转动，纸前缘未到下游",
+      "mechanical_event": "轮侧标记转动，纸前缘未到下游",
+      "camera_reason": "同一机位便于比较轮和纸位移",
+      "exit_condition": "当前关系已经在画面中出现",
+      "increments": [
+        {
+          "id": "slip",
+          "discovery": "轮侧标记转动，纸前缘未到下游",
+          "evidence": "research.md",
+          "frames": [
+            1298,
+            1399
+          ],
+          "knowledge_id": "slip"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "show-slip",
+          "kind": "answer",
+          "description": "轮侧标记转动，纸前缘未到下游",
+          "frames": [
+            1298,
+            1299
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "load": {
+      "watch_task": "理齐纸张并将两侧导纸板调至纸宽",
+      "mechanical_event": "理齐纸张并将两侧导纸板调至纸宽",
+      "camera_reason": "俯视同时看两侧导纸板",
+      "exit_condition": "当前关系已经在画面中出现",
+      "increments": [
+        {
+          "id": "load",
+          "discovery": "理齐纸张并将两侧导纸板调至纸宽",
+          "evidence": "research.md",
+          "frames": [
+            1483,
+            1625
+          ],
+          "knowledge_id": "load"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "show-load",
+          "kind": "answer",
+          "description": "理齐纸张并将两侧导纸板调至纸宽",
+          "frames": [
+            1483,
+            1484
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "other-tray": {
+      "watch_task": "同机一号盘的垫与二号纸盒的分离轮对照",
+      "mechanical_event": "同机一号盘的垫与二号纸盒的分离轮对照",
+      "camera_reason": "低机位同时看前盘和底层抽屉",
+      "exit_condition": "当前关系已经在画面中出现",
+      "increments": [
+        {
+          "id": "other-tray",
+          "discovery": "同机一号盘的垫与二号纸盒的分离轮对照",
+          "evidence": "research.md",
+          "frames": [
+            1685,
+            1770
+          ],
+          "knowledge_id": "other-tray"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "show-other-tray",
+          "kind": "answer",
+          "description": "同机一号盘的垫与二号纸盒的分离轮对照",
+          "frames": [
+            1685,
+            1686
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "recap": {
+      "watch_task": "回到同一入口，看清从一摞变成一张",
+      "mechanical_event": "回到同一入口，看清从一摞变成一张",
+      "camera_reason": "回到开头的观察方向",
+      "exit_condition": "当前关系已经在画面中出现",
+      "increments": [
+        {
+          "id": "recap",
+          "discovery": "回到同一入口，看清从一摞变成一张",
+          "evidence": "research.md",
+          "frames": [
+            1788,
+            1880
+          ],
+          "knowledge_id": "recap"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "show-recap",
+          "kind": "answer",
+          "description": "回到同一入口，看清从一摞变成一张",
+          "frames": [
+            1788,
+            1789
+          ],
+          "opening": false
+        }
+      ]
+    }
+  },
+  "creative": {
+    "phenomenon": "蓝色顶纸越过进纸口，黄色第二张留在下方",
+    "question": "打印机为什么每次只抽走一张纸？",
+    "decision": "双色顶纸先通过，切低位在五秒内看到分离垫留下第二张。缩短纸盘定位和重复等待，故障用同方向和随动标记比较。",
+    "research": {
+      "path": "research.md",
+      "sha256": "1418a82bcef7a2cf4af4cfdff0dc686369c768a4983ecb71a0701bcc71653339"
+    },
+    "topic_selection": {
+      "decision": {
+        "mode": "open_discovery",
+        "topic": "paper-feed",
+        "primary_platform": "douyin",
+        "decided_at": "2026-11-29T09:41:45.459471+08:00",
+        "operating_goal": {
+          "stage": "流量与推荐触达恢复优先，存量匹配同步验证，关注效率和新增受众作为次级结果，小量探索。",
+          "objective": "验证回到数码精密领域后，是否能提升抖音新视频触达并得到现有粉丝响应。",
+          "core_audience_evidence": "前 3 周过线 13/23，最近一周 0/7，传动或精密控制标签由 5/8 到 1/7。CoreXY 主作 36 次归因占机械系列 132 次归因的 27.3%。历史归因与当前活跃粉丝反应分别观察。",
+          "metric": "抖音约 7 日累计播放严格超过 2,000 的比例和播放中位数。辅以同期分层观看、互动、前两秒和五秒、均播、推荐和归因关注效率。",
+          "reason": "分纸连接历史数码送料与精密控制，彩纸同框能让打印用户看到一个不同于旧线材送料的明确结果。硬盘的同代闭环证据更难，工具和家居当前更适合作相邻对照，汽车扩展更适合探索。",
+          "evidence_ids": [
+            "douyin_daily",
+            "douyin_works_export",
+            "douyin_work_history",
+            "unified_review"
+          ]
+        },
+        "supporting_observations": [
+          {
+            "platform": "xiaohongshu",
+            "finding": "3D 打印送料的观看与归因是数码主题旁证。皂液泵收藏和关注支持把进水阀纳入实用性对照。",
+            "evidence_ids": [
+              "xhs_daily",
+              "xhs_notes",
+              "unified_review"
+            ]
+          },
+          {
+            "platform": "ifixit",
+            "finding": "CP2025 原帖有取纸故障提问。同型维护线索存在，分离失效因果和整体需求量 UNKNOWN。",
+            "evidence_ids": [
+              "public_recheck"
+            ]
+          }
+        ],
+        "stock_hypothesis": "历史数码设备与可见送料相关。现有粉丝的分纸兴趣 UNKNOWN。",
+        "growth_hypothesis": "办公或家用打印的用户可能从双张进纸问题进入。市场规模与转化未知。",
+        "verification": "抖音、小红书分别在约 24、72、168 小时采样。抖音监测粉丝观看和互动、非粉丝触达和留存、2 秒跳出、5 秒留存、均播、推荐、同窗归因效率、取关和净增。小红书单独记录同龄观看、收藏、归因及可见分层。",
+        "uncertainty": "抖音当前活跃粉丝构成、分纸精确需求和分发因果 UNKNOWN。同龄历史样本少，须记录发布时间、时长、开场和后台口径。",
+        "evidence_ids": [
+          "douyin_work_history",
+          "douyin_works_export",
+          "public_recheck",
+          "unified_review"
+        ],
+        "compared": [
+          {
+            "topic": "paper-feed",
+            "content": "抖音曾过线的数码送料和定位直接关联。三色纸只过一张可让泛观众识别。iFixit 确认取纸失败原帖，同型有分离垫维修线索。同题存量兴趣和需求规模 UNKNOWN。",
+            "feasibility": "核同型号完整送纸与分离动作，和旧单条线材送料画面区分。",
+            "disposition": "唯一下一条，验证数码核心的触达与存量匹配。"
+          },
+          {
+            "topic": "hard-drive",
+            "content": "高速定位贴近历史数码系列。近期鼠标只有相邻表现，真实硬盘需求及转化待测。",
+            "feasibility": "同代闭环、尺度和运动需要进一步核实。",
+            "disposition": "统一备选。"
+          },
+          {
+            "topic": "torque",
+            "content": "棘轮有工具触达和较低归因效率。装配与维修是可能增量。活跃粉丝同题兴趣 UNKNOWN。",
+            "feasibility": "原厂证明轻微偏转及过扭边界，内部动作与低档实拍待补。与空回棘轮画面不同。",
+            "disposition": "相邻转化座位。"
+          },
+          {
+            "topic": "synchronizer",
+            "content": "有具体挂挡追问，传动原理匹配，汽车应用离历史主应用较远。",
+            "feasibility": "以同版本锥面和套筒动作核对完整同步路径。",
+            "disposition": "汽车探索座位。"
+          },
+          {
+            "topic": "fill-valve",
+            "content": "抖音皂液泵有未过线而较强转化的反例，小红书同类实用性反馈提供旁证。",
+            "feasibility": "核浮杯与先导到膜片的压力路径。和旧水龙头区别为水位反馈。",
+            "disposition": "家居相邻位。"
+          },
+          {
+            "topic": "geneva",
+            "content": "拨销分度能承接核心传动表达，工业应用需求及本账号活跃证据 UNKNOWN。",
+            "feasibility": "核槽轮和锁止弧，区分棘轮空回。",
+            "disposition": "数码近邻得到观察后再验证原理外推。"
+          }
+        ],
+        "portfolio": [
+          {
+            "topic": "paper-feed",
+            "role": "core",
+            "stock_hypothesis": "历史数码设备与可见送料相关。现有粉丝的分纸兴趣 UNKNOWN。",
+            "growth_hypothesis": "办公或家用打印的用户可能从双张进纸问题进入。市场规模与转化未知。",
+            "mechanical_discovery": "一摞彩纸受压时，只有顶张通过分离口。",
+            "verification": "抖音七日过线、七日播放、前五秒与可见的分层留存。"
+          },
+          {
+            "topic": "hard-drive",
+            "role": "core",
+            "stock_hypothesis": "高速定位和精密设备邻近，硬盘同题活跃证据 UNKNOWN。",
+            "growth_hypothesis": "电脑硬件观众可能被可见的跨道和定位吸引。",
+            "mechanical_discovery": "盘片持续旋转，磁头摇臂跨道后定位。",
+            "verification": "均播、推荐、有数据时分层留存。"
+          },
+          {
+            "topic": "fill-valve",
+            "role": "adjacent",
+            "stock_hypothesis": "皂液泵的归因提供实用流体题旁证。进水阀粉丝需求 UNKNOWN。",
+            "growth_hypothesis": "遇到持续上水的维修读者可能搜索或收藏。",
+            "mechanical_discovery": "水位推动浮杯，控制水路随后改变主阀状态。",
+            "verification": "过线、搜索、收藏与同窗归因。"
+          },
+          {
+            "topic": "multi-filament",
+            "role": "core",
+            "stock_hypothesis": "延续 3D 打印系列。对自动换料的当前兴趣 UNKNOWN。",
+            "growth_hypothesis": "多色打印用户可能关注不同入口的切换次序。",
+            "mechanical_discovery": "旧线退出、选择器移到下一路、新线送入。",
+            "verification": "七日过线、五秒留存和换料相关评论。"
+          },
+          {
+            "topic": "watch-escapement",
+            "role": "core",
+            "stock_hypothesis": "锁止与精密控制读者可能响应，当前腕表同题证据 UNKNOWN。",
+            "growth_hypothesis": "机械表使用者可能从滴答声进入。",
+            "mechanical_discovery": "每次摆动控制锁止、解锁和补冲量。",
+            "verification": "五秒及后段留存、可得的粉丝互动。"
+          },
+          {
+            "topic": "cassette-transport",
+            "role": "core",
+            "stock_hypothesis": "修正带的回卷反馈可作机构类比，磁带活跃证据 UNKNOWN。",
+            "growth_hypothesis": "老音响与维修受众可能分享。",
+            "mechanical_discovery": "卷径变化，磁头处仍等速过带。",
+            "verification": "平均观看、分享和收藏效率。"
+          },
+          {
+            "topic": "torque",
+            "role": "adjacent",
+            "stock_hypothesis": "棘轮与卷尺有已知触达，当前扭矩工具兴趣 UNKNOWN。",
+            "growth_hypothesis": "维修和骑行装配用户可能收藏过扭问题。",
+            "mechanical_discovery": "咔嗒后继续施力，读数仍能增加。",
+            "verification": "同窗归因关注与收藏效率及七日过线。"
+          },
+          {
+            "topic": "geneva",
+            "role": "core",
+            "stock_hypothesis": "可见运动转换和锁止贴近历史原理，工业同题活跃证据 UNKNOWN。",
+            "growth_hypothesis": "自动化与工业机构用户可能响应清晰的停走关系。",
+            "mechanical_discovery": "驱动连续转，从动按工位停走。",
+            "verification": "五秒留存、推荐与分享效率。"
+          },
+          {
+            "topic": "selectric",
+            "role": "core",
+            "stock_hypothesis": "CoreXY 双输入读者可能继续关注字符离散定位，同题需求 UNKNOWN。",
+            "growth_hypothesis": "复古设备读者可能因按键和落印的关系停留。",
+            "mechanical_discovery": "按键后，字球先转动并倾斜，再落印。",
+            "verification": "均播、后段留存、七日过线。"
+          },
+          {
+            "topic": "synchronizer",
+            "role": "exploration",
+            "stock_hypothesis": "传动原理相关，当前汽车应用的粉丝兴趣 UNKNOWN。",
+            "growth_hypothesis": "手动挡驾驶和维修用户已公开提问如何挂挡，可能引入相关读者。",
+            "mechanical_discovery": "摩擦先缩小转速差，套筒随后啮合。",
+            "verification": "七日过线、推荐和搜索、有效新问题。"
+          }
+        ]
+      },
+      "account_evidence": {
+        "path": "../../output/audience-selection/2026-11-29-unified/account-evidence.json",
+        "sha256": "8a8f62240ca19f13ec2a9ae8c06336e7931d0567a685fab7f1e13ab348d2d373"
+      }
+    },
+    "alternatives": [
+      {
+        "approach": "先展示整机与出纸",
+        "decision": "移至第二镜，让纸层相对位移先出现。"
+      }
+    ],
+    "selection_domain": {
+      "primary": "数码设备与精密控制",
+      "basis": "同一纸摞中两张纸在入口产生相对滑动",
+      "intended_audience": "办公打印用户及关注机械传动的观众"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "operations.md",
+            "sha256": "c14fe5655b8a6ff6e4fb1aba6c424e2843c1d714d52345636789b03e95d86d41"
+          },
+          "location": "历史 CoreXY 对照与纸路增量",
+          "finding": "同应用历史有明确归因，同时存在播放未过线的 CoreXY 对照。",
+          "implication": "验证现象提前是否能改善早段留存，并观察非粉推荐和关注。"
+        }
+      ],
+      "hypothesis": "两秒展示只过一张，五秒内用分离垫近景兑现原因。观众可在后段用前缘标记辨别双张进纸和打滑。",
+      "uncertainty": "同题当前粉丝兴趣 UNKNOWN，不同历史作品龄期与来源可比性有限。",
+      "verification": "抖音主看 24 小时、72 小时、7 天，主指标 7 日触达、5 秒留存。小红书辅助记录同龄观看、收藏和关注。",
+      "shot_ids": [
+        "one-sheet",
+        "answer-first",
+        "double",
+        "slip"
+      ]
+    }
+  }
+}
