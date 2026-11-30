@@ -1,0 +1,457 @@
+{
+  "schema_version": 1,
+  "script_feedback": [
+    "按 Neil 实测时长分开调节杆与摇臂两句，并给关闭和故障区间留出动作时间。",
+    "本版沿用 Neil 原速。情绪与重音是导演意图，实际听感待确认。"
+  ],
+  "segments": [
+    {
+      "segment_id": "hook-1",
+      "text": "浮杯只抬了一点，水就停了。",
+      "story_purpose": "用日常停水现象引出关阀力量从哪里来。",
+      "emotion": "curious",
+      "emotion_intensity": 0.35,
+      "delivery_style": "像刚注意到一个日常现象，带着自然的好奇问下去，句尾留一点疑问",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "水就停了"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 2800,
+      "scene_id": "hook",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true,
+      "action_anchors": [
+        {
+          "action_id": "hook",
+          "phrase": "水就停了",
+          "frame": 42
+        }
+      ]
+    },
+    {
+      "segment_id": "hook-2",
+      "text": "关住这股水的力，是哪儿来的？",
+      "story_purpose": "用日常停水现象引出关阀力量从哪里来。",
+      "emotion": "curious",
+      "emotion_intensity": 0.35,
+      "delivery_style": "像刚注意到一个日常现象，带着自然的好奇问下去，句尾留一点疑问",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "哪儿来的"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 2933,
+      "scene_id": "hook",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "cycle-1",
+      "text": "冲水时，水箱里的水位先降下来。",
+      "story_purpose": "沿水箱、浮杯和调节杆找到阀盖里面的膜片。",
+      "emotion": "confident",
+      "emotion_intensity": 0.26,
+      "delivery_style": "平稳交代过程，在关键动作上稍微咬清字音",
+      "speaking_rate": 1.0,
+      "emphasis_words": [],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 3333,
+      "scene_id": "cycle",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "cycle-2",
+      "text": "浮杯沿着立管往下走，进水阀重新打开。",
+      "story_purpose": "沿水箱、浮杯和调节杆找到阀盖里面的膜片。",
+      "emotion": "confident",
+      "emotion_intensity": 0.26,
+      "delivery_style": "平稳交代过程，在关键动作上稍微咬清字音",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "浮杯"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 3500,
+      "scene_id": "cycle",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "outside-1",
+      "text": "看浮杯旁边那根调节杆。",
+      "story_purpose": "沿水箱、浮杯和调节杆找到阀盖里面的膜片。",
+      "emotion": "confident",
+      "emotion_intensity": 0.26,
+      "delivery_style": "平稳交代过程，在关键动作上稍微咬清字音",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "浮杯"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 3066,
+      "scene_id": "outside",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "outside-2",
+      "text": "浮杯往上推这根杆，阀盖上的小摇臂就转动。",
+      "story_purpose": "沿水箱、浮杯和调节杆找到阀盖里面的膜片。",
+      "emotion": "confident",
+      "emotion_intensity": 0.26,
+      "delivery_style": "平稳交代过程，在关键动作上稍微咬清字音",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "浮杯",
+        "小摇臂"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 4200,
+      "scene_id": "outside",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "explode-1",
+      "text": "掀开阀盖，里面有一片圆形的橡胶膜片。",
+      "story_purpose": "沿水箱、浮杯和调节杆找到阀盖里面的膜片。",
+      "emotion": "confident",
+      "emotion_intensity": 0.26,
+      "delivery_style": "平稳交代过程，在关键动作上稍微咬清字音",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "橡胶膜片"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 3666,
+      "scene_id": "explode",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "explode-2",
+      "text": "回装以后，膜片边缘夹住，中间可以上下挠动。",
+      "story_purpose": "沿水箱、浮杯和调节杆找到阀盖里面的膜片。",
+      "emotion": "confident",
+      "emotion_intensity": 0.26,
+      "delivery_style": "平稳交代过程，在关键动作上稍微咬清字音",
+      "speaking_rate": 1.0,
+      "emphasis_words": [],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 3800,
+      "scene_id": "explode",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "open-1",
+      "text": "水从立管中央上来，顶开膜片的中间。",
+      "story_purpose": "跟着蓝色主水路和紫色控制水路交代开阀以及关闭的顺序。",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.32,
+      "delivery_style": "清楚平稳地讲因果，短语之间自然衔接",
+      "speaking_rate": 1.0,
+      "emphasis_words": [],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 3433,
+      "scene_id": "open",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "open-2",
+      "text": "越过这一圈阀座，主水流就能进入水箱。",
+      "story_purpose": "跟着蓝色主水路和紫色控制水路交代开阀以及关闭的顺序。",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.32,
+      "delivery_style": "清楚平稳地讲因果，短语之间自然衔接",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "阀座"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 3966,
+      "scene_id": "open",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "bleed-1",
+      "text": "还有一小股水，经过细通道进入膜片上方。",
+      "story_purpose": "跟着蓝色主水路和紫色控制水路交代开阀以及关闭的顺序。",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.32,
+      "delivery_style": "清楚平稳地讲因果，短语之间自然衔接",
+      "speaking_rate": 1.0,
+      "emphasis_words": [],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 3533,
+      "scene_id": "bleed",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "bleed-2",
+      "text": "泄压口开着，水从这里排走，上腔压力就低。",
+      "story_purpose": "跟着蓝色主水路和紫色控制水路交代开阀以及关闭的顺序。",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.32,
+      "delivery_style": "清楚平稳地讲因果，短语之间自然衔接",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "泄压口",
+        "上腔"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 4433,
+      "scene_id": "bleed",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "trigger-1",
+      "text": "水位够高了。浮杯抬杆，摇臂压住泄压口。",
+      "story_purpose": "跟着蓝色主水路和紫色控制水路交代开阀以及关闭的顺序。",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.32,
+      "delivery_style": "清楚平稳地讲因果，短语之间自然衔接",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "泄压口"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 3866,
+      "scene_id": "trigger",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true,
+      "action_anchors": [
+        {
+          "action_id": "trigger",
+          "phrase": "压住泄压口",
+          "frame": 1430
+        }
+      ]
+    },
+    {
+      "segment_id": "trigger-2",
+      "text": "水还能从小通道进来，上腔的压力就升起来。",
+      "story_purpose": "跟着蓝色主水路和紫色控制水路交代开阀以及关闭的顺序。",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.32,
+      "delivery_style": "清楚平稳地讲因果，短语之间自然衔接",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "上腔"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 4333,
+      "scene_id": "trigger",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "seal-1",
+      "text": "上面的水压，能作用在膜片更大的一片面积上。",
+      "story_purpose": "用面积解释关阀力量，再看到泄压与复位。",
+      "emotion": "satisfying",
+      "emotion_intensity": 0.34,
+      "delivery_style": "说到答案时语气稍舒展，像顺着动作一下子明白了",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "水压",
+        "更大的一片面积"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 4133,
+      "scene_id": "seal",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "seal-2",
+      "text": "膜片被压回阀座。真正关住进水的，是水压。",
+      "story_purpose": "用面积解释关阀力量，再看到泄压与复位。",
+      "emotion": "satisfying",
+      "emotion_intensity": 0.34,
+      "delivery_style": "说到答案时语气稍舒展，像顺着动作一下子明白了",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "水压"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 4533,
+      "scene_id": "seal",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true,
+      "action_anchors": [
+        {
+          "action_id": "seal",
+          "phrase": "膜片被压回阀座",
+          "frame": 1766
+        }
+      ]
+    },
+    {
+      "segment_id": "reset-1",
+      "text": "再冲一次，浮杯一降，泄压口又打开。",
+      "story_purpose": "用面积解释关阀力量，再看到泄压与复位。",
+      "emotion": "satisfying",
+      "emotion_intensity": 0.34,
+      "delivery_style": "说到答案时语气稍舒展，像顺着动作一下子明白了",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "又打开"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 3466,
+      "scene_id": "reset",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "reset-2",
+      "text": "上腔压力降下来，进水又能顶开膜片。",
+      "story_purpose": "用面积解释关阀力量，再看到泄压与复位。",
+      "emotion": "satisfying",
+      "emotion_intensity": 0.34,
+      "delivery_style": "说到答案时语气稍舒展，像顺着动作一下子明白了",
+      "speaking_rate": 1.0,
+      "emphasis_words": [],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 3766,
+      "scene_id": "reset",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "overflow-1",
+      "text": "水箱一直有水声，先看水面有没有越过溢流口。",
+      "story_purpose": "用水面相对溢流口的高低和变化区分两种故障。",
+      "emotion": "confident",
+      "emotion_intensity": 0.27,
+      "delivery_style": "平稳交代过程，在关键动作上稍微咬清字音",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "溢流口"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 4366,
+      "scene_id": "overflow",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "overflow-2",
+      "text": "水正流进管口，就先检查进水阀能不能关住。",
+      "story_purpose": "用水面相对溢流口的高低和变化区分两种故障。",
+      "emotion": "confident",
+      "emotion_intensity": 0.27,
+      "delivery_style": "平稳交代过程，在关键动作上稍微咬清字音",
+      "speaking_rate": 1.0,
+      "emphasis_words": [],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 4266,
+      "scene_id": "overflow",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "leak-1",
+      "text": "水面低于管口，过一会儿却自己补一次。",
+      "story_purpose": "用水面相对溢流口的高低和变化区分两种故障。",
+      "emotion": "confident",
+      "emotion_intensity": 0.27,
+      "delivery_style": "平稳交代过程，在关键动作上稍微咬清字音",
+      "speaking_rate": 1.0,
+      "emphasis_words": [],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 3566,
+      "scene_id": "leak",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "leak-2",
+      "text": "这时也要检查排水阀的密封，水可能从底下漏了。",
+      "story_purpose": "用水面相对溢流口的高低和变化区分两种故障。",
+      "emotion": "confident",
+      "emotion_intensity": 0.27,
+      "delivery_style": "平稳交代过程，在关键动作上稍微咬清字音",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "排水阀"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 4466,
+      "scene_id": "leak",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    },
+    {
+      "segment_id": "recap-1",
+      "text": "浮杯管的是泄压口，水压管的是主阀。",
+      "story_purpose": "用两件事收束浮杯与水压的分工。",
+      "emotion": "reflective",
+      "emotion_intensity": 0.23,
+      "delivery_style": "简短回扣开头，语气自然落下",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "泄压口",
+        "主阀"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 4366,
+      "scene_id": "recap",
+      "voice_id": "mechanical-documentary",
+      "selected_tts": "neil",
+      "review_required": true
+    }
+  ]
+}
