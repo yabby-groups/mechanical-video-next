@@ -37,11 +37,14 @@ class GrowthObjectivesV2Tests(unittest.TestCase):
     # Parent tests exercise the historical schema; this subclass only runs v2 tests.
     def test_v2_complete_plan_and_negative_contracts(self):
         self.assertEqual(g.validate_contract(self.data),180)
+        later = copy.deepcopy(self.data)
+        later['growth_goals']['retention']['product_opening'].update(time_range=[4, 7])
+        self.assertEqual(g.validate_contract(later), 180)
         mutations = [
             ('unmapped reference',lambda d: d['growth_goals']['like']['mechanical_answer'].update(reference_id='unobserved')),
             ('unrelated comment',lambda d: d['growth_goals']['comment']['grounded_discussion'].update(discussion_relation='unrelated')),
             ('withheld answer',lambda d: d['growth_goals']['follow']['complete_answer'].update(answer_withheld=True)),
-            ('late opening',lambda d: d['growth_goals']['retention']['product_opening'].update(time_range=[4,7])),
+            ('out of shot',lambda d: d['growth_goals']['retention']['product_opening'].update(time_range=[59,61])),
             ('wrong narration',lambda d: d['growth_goals']['save']['replay_value'].update(narration='a different action')),
             ('no new knowledge',lambda d: d['shots'][1].update(new_information='relation 0')),
         ]

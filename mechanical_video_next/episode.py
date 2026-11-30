@@ -930,6 +930,9 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
             analysis = pacing.producer_preview(preview, preview_root)
             analysis['inputs'] = identity
             writejson(receipt, analysis)
+        elif 'opening_context' not in analysis:
+            analysis.update(pacing.opening_analysis(preview))
+            writejson(receipt, analysis)
         if preview_shots is not None:
             return preview
         review_file = preview_root / 'audience-review.json'

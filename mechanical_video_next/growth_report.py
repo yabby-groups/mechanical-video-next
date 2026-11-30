@@ -21,7 +21,7 @@ PRE_PACING_GENERATOR = '349eed75643ea4fdd1ad0e2f5c6f43e7c183901ba06b833aad4bb52b
 PRE_FEEDBACK_GENERATOR = '3bc6a0378931fc53ac0c89748c5eced1cebba18dd598b36eb85c8877efee1423'
 
 DIMENSIONS = {
-    'product_opening': '首五秒产品识别与真实操作', 'counterintuitive_observation': '真实反直觉现象',
+    'product_opening': '开场产品识别与真实操作', 'counterintuitive_observation': '真实反直觉现象',
     'mechanical_answer': '动作证明答案', 'memorable_discovery': '清晰可记忆发现',
     'knowledge_summary': '可复看知识总结', 'product_mechanism_mapping': '实物与内部机构对应',
     'replay_value': '可复看价值', 'grounded_discussion': '自然且有依据的主题讨论',

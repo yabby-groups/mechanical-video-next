@@ -39,6 +39,9 @@ class PacingTests(unittest.TestCase):
         codes = {row['code'] for row in result['findings']}
         self.assertTrue({'no_directed_progress', 'camera_without_demonstration',
                          'opening_event_missing', 'early_progress_missing'} <= codes)
+        timing_only = [row for row in result['findings']
+                       if row['code'] in {'opening_event_missing', 'early_progress_missing'}]
+        self.assertTrue(all(row['status'] == 'UNKNOWN' and 'repair' not in row for row in timing_only))
         self.assertEqual(result['sensory_status'], 'UNKNOWN')
 
     def test_necessary_static_comparison_keeps_its_registered_observation_time(self):
@@ -87,7 +90,7 @@ class PacingTests(unittest.TestCase):
         samples = [0] * 30 + list(range(120)) + [119] * 30
         result = self.audit(states=[dict(shot_id='one', action_id='move', id='throw', samples=samples)])
         for row in result['findings']:
-            if row['repair'] == 'trim_wait':
+            if row.get('repair') == 'trim_wait':
                 start, stop = row['frame_range']
                 self.assertTrue(stop <= 31 or start >= 150)
 
@@ -151,6 +154,7 @@ class PacingTests(unittest.TestCase):
         self.assertEqual(checked['issues'][0]['status'], 'OPEN')
         self.assertEqual(checked['audience_acceptance'], 'UNKNOWN')
         self.assertEqual(checked['perceptual_listening'], 'UNKNOWN')
+        self.assertTrue(all(value == 'UNKNOWN' for value in checked['observations']['opening_context'].values()))
         review['issues'][0].update(status='FIXED', before_sha256=analysis['media']['sha256'],
                                    recheck='Inspected matching decoded frames')
         with self.assertRaisesRegex(ValueError, 'prior version'):
@@ -204,6 +208,37 @@ class PacingTests(unittest.TestCase):
             pacing.opening_review(review, self.media, 15)
         row['takeaways']['early_knowledge'] = 'UNKNOWN'
         self.assertEqual(pacing.opening_review(review, self.media, 15), {'knowledge_progression': row})
+
+    def test_context_uses_actual_clock_and_existing_local_repair(self):
+        analysis = {'media': self.media, 'picture_duration': 20}
+        review = {'media_sha256': self.media['sha256']}
+        for key in ('retention_2s', 'retention_5s', 'knowledge_progression'):
+            review[key] = {'coverage': 'UNKNOWN', 'conclusion': 'Other intervals unavailable'}
+        context = dict(
+            product_context=dict(status='ISSUE', coverage='sampled_picture', time_range=[0, 2],
+                                 observation='The crop omits the housing in both samples',
+                                 next_step='Restore the product outline in the opening view'),
+            causal_order=dict(status='OBSERVED', coverage='continuous_picture', time_range=[0, 12.5],
+                              observation='The use is shown before the explanation.'))
+        review['opening_context'] = context
+        result = pacing.producer_observations(review, analysis)
+        self.assertEqual(result['observations']['opening_context']['causal_order'], context['causal_order'])
+        self.assertEqual(result['observations']['opening_context']['first_narration'], 'UNKNOWN')
+        self.assertEqual(result['issues'][0]['opening_context'], 'product_context')
+        self.assertEqual(result['issues'][0]['status'], 'OPEN')
+        self.assertEqual(result['audience_acceptance'], 'UNKNOWN')
+
+        for key, coverage in (('first_narration', 'sampled_picture'), ('muted_phone', 'continuous_picture'),
+                              ('observation_time', 'sampled_picture')):
+            with self.subTest(key=key), self.assertRaisesRegex(ValueError, 'matching coverage'):
+                pacing.opening_review(review | {'opening_context': {
+                    key: dict(context['causal_order'], coverage=coverage),
+                }}, self.media, 20)
+        for change in (dict(time_range=[19, 21]), dict(status='PASS')):
+            with self.assertRaisesRegex(ValueError, 'matching coverage'):
+                pacing.opening_review(review | {'opening_context': {
+                    'causal_order': dict(context['causal_order'], **change),
+                }}, self.media, 20)
 
     def test_recomposition_or_replaced_source_cannot_reuse_current_qa(self):
         audit = self.audit()
