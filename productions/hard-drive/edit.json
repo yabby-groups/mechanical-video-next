@@ -1,0 +1,254 @@
+{
+  "title": "硬盘磁头怎么找到指定磁道",
+  "output": "硬盘磁头怎么找到指定磁道.mp4",
+  "timeline": "timeline.json",
+  "composition": "ffmpeg",
+  "preview_step": 4,
+  "bgm": "assets/audio/bgm/starter/quiet-link-technology.flac",
+  "shots": [
+    {
+      "id": "seek",
+      "frames": 90,
+      "source_frames": 90,
+      "scene_shot": 0,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          3.0,
+          "希捷 Barracuda 7200.12 · 慢动作示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "radius",
+      "frames": 141,
+      "source_frames": 141,
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          4.7,
+          "金色是磁头 · 蓝线是目标磁道"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "open",
+      "frames": 180,
+      "source_frames": 180,
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          6.0,
+          "希捷 ST31000528AS · 1 TB"
+        ]
+      ]
+    },
+    {
+      "id": "stack",
+      "frames": 201,
+      "source_frames": 201,
+      "scene_shot": 3,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          6.7,
+          "两张盘片 · 四个磁头"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "coil",
+      "frames": 192,
+      "source_frames": 192,
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          6.4,
+          "铜色线圈夹在固定磁铁之间"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "torque",
+      "frames": 222,
+      "source_frames": 222,
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          7.4,
+          "改变电流方向 · 摇臂反向摆动"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "clock",
+      "frames": 192,
+      "source_frames": 192,
+      "scene_shot": 6,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          6.4,
+          "7200 转／分钟 · 每圈约 8.33 毫秒"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "markers",
+      "frames": 226,
+      "source_frames": 226,
+      "scene_shot": 7,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          7.533333333333333,
+          "紫色是伺服区 · 数量与间距为示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "feedback",
+      "frames": 218,
+      "source_frames": 218,
+      "scene_shot": 8,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          7.266666666666667,
+          "伺服信号放大示意 · 蓝线是磁道中心"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "follow",
+      "frames": 201,
+      "source_frames": 201,
+      "scene_shot": 9,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          6.7,
+          "寻道后继续循道 · 偏移放大示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "air",
+      "frames": 206,
+      "source_frames": 206,
+      "scene_shot": 10,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          6.866666666666666,
+          "空气轴承 · 间隙放大示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "park",
+      "frames": 210,
+      "source_frames": 210,
+      "scene_shot": 11,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          7.0,
+          "这一型号停泊在靠近主轴的盘面专用区"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "recap",
+      "frames": 180,
+      "source_frames": 180,
+      "scene_shot": 12,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          6.0,
+          "盘片带过数据 · 摇臂选圈 · 伺服纠偏"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}
