@@ -1,0 +1,269 @@
+[p1 "抖音创作者中心" | space "11月30日君哥拆机器数据复盘"(1): 2 managed, 0 untracked — p1* "抖音创作者中心", p2 "小红书创作服务平台"]
+root
+  svg_root
+  container
+    container
+      container
+        button [ref=1]
+          image
+            svg_root
+          container
+            text "作品发布"
+            image
+              svg_root
+        menu
+          menuitem [ref=2]
+            image
+              svg_root
+            text "首页"
+          menuitem [ref=3]
+            image
+              svg_root
+            text "内容管理"
+          menuitem [ref=4]
+            image
+              svg_root
+            text "数据中心"
+          menuitem [ref=5]
+            image
+              svg_root
+            text "收入变现"
+          list_item [ref=6]
+            menuitem [ref=7]
+              image
+                svg_root
+              text "创作服务"
+              image "chevron_down"
+                svg_root
+      container
+        container
+          image
+          container "智能创作"
+            button [ref=8]
+              svg_root
+              text "首页"
+            button [ref=9]
+              text "AI分身"
+            button [ref=10]
+              text "随变"
+            button [ref=11]
+              text "世界书"
+            button [ref=12]
+              text "造世界"
+            button [ref=13]
+              text "AI工坊"
+          container
+            button "星光余额 0，打开星光浮层" [ref=14, loc=css:button[aria-label="星光余额 0，打开星光浮层"]]
+              image
+              text "0"
+            container [ref=15]
+        container
+          container
+            container
+              text "数据总览"
+              image "help_circle" [ref=26, loc=role:image[name="help_circle"]]
+                svg_root
+              text "统计周期：2026-11-23 至 2026-11-29（获取权限后次日起生产数据，每日12点更新）"
+            container
+              container
+                container
+                  canvas
+                  container
+                    container
+                      container
+                        text "播放量"
+                        text "1.53万"
+                      text "优秀"
+                    text "超过96%同类作者"
+                  container
+                    container
+                      text "互动率"
+                      text "1.8%"
+                    text "超过91%同类作者"
+                  container
+                    container
+                      text "完播率"
+                      text "4.2%"
+                    text "低于78%同类作者"
+                  container
+                    container
+                      text "作品数"
+                      text "9"
+                    text "超过90%同类作者"
+                  container
+                    container
+                      text "粉丝净增"
+                      text "19"
+                    text "超过85%同类作者"
+                container
+                  text "我的指标"
+                  text "同类作者"
+              container
+                container
+                  container
+                    text "播放量"
+                    text "分析"
+                  container
+                    container
+                      text "您的"
+                      text "视频播放量"
+                      text "为"
+                    text "1.53万"
+                    text "，"
+                    text "高于"
+                    text "95.66%"
+                    text "的同类创作者"
+                container
+                  container
+                    text "播放量贡献TOP3"
+                    button [ref=27]
+                      text "查看所有作品"
+                      image "chevron_right"
+                        svg_root
+                  container
+                    link [ref=28]
+                      image
+                      text "手一松，门把手怎么回正？。拆开门把手的底座，里面藏着半圈压簧。按下时，金色拨片跟着方轴转，把弹簧的一端往里推。松手后，弹簧又把拨片推�..."
+                      container
+                        text "7日新增播放量"
+                        text "2,671"
+                    link [ref=29]
+                      image
+                      text "脚踩垃圾桶，明明往下踩，盖子怎么往上抬？"
+                      container
+                        text "7日新增播放量"
+                        text "1,752"
+                    link [ref=30]
+                      image
+                      text "鼠标滚轮怎么知道你往哪边滚？"
+                      container
+                        text "7日新增播放量"
+                        text "1,923"
+          container
+            container
+              container
+                text "作品数据"
+                text "统计周期：2026-11-23 至 2026-11-29（每日10点更新前一日数据）"
+              container
+                container
+                  container
+                    radio "昨天" [ref=31]
+                    text "昨天"
+                  container
+                    container
+                      radio "近7天" [ref=32]
+                      image "radio"
+                        svg_root
+                    text "近7天"
+                  container
+                    radio "近30天" [ref=33]
+                    text "近30天"
+                comboboxgrouping "Change date" [ref=34]
+                  button [ref=35]
+                    image "calendar_stroked"
+                      svg_root
+                    text "11.23-11.29"
+                button [ref=36]
+                  image "download_stroked"
+                    svg_root
+                  text "导出数据"
+            container
+              tablist
+                tab [ref=37]
+                  text "投稿"
+                tab [ref=38]
+                  text "合集"
+                tab [ref=39]
+                  text "直播"
+              tabpanel "投稿" [ref=40, loc=role:tabpanel[name="投稿"]]
+                container
+                  container
+                    text "投稿量"
+                    text "9"
+                  container
+                    container
+                      text "总播放量"
+                      image "info_circle" [ref=41]
+                        svg_root
+                    container
+                      text "1.53"
+                      text "万"
+                  container
+                    text "总点赞量"
+                    text "162"
+                  container
+                    text "总分享量"
+                    text "12"
+                  container
+                    text "总评论量"
+                    text "5"
+                  container
+                    text "5秒完播率"
+                    container
+                      text "36.31"
+                      text "%"
+                  container
+                    text "2秒跳出率"
+                    container
+                      text "36.8"
+                      text "%"
+                  container
+                    container
+                      text "封面点击率"
+                      image "info_circle" [ref=42]
+                        svg_root
+                    container
+                      text "3.47"
+                      text "%"
+                  container
+                    text "平均播放时长"
+                    container
+                      text "10.64"
+                      text "s"
+                canvas
+          container "粉丝分析"
+            text "粉丝数据"
+            text "统计周期：2026-11-23 至 2026-11-29（每日10点更新前一日数据）"
+            container
+              radio "昨天" [ref=43]
+              text "昨天"
+            container
+              radio "近7天" [ref=44]
+              svg_root
+              text "近7天"
+            container
+              radio "近30天" [ref=45]
+              text "近30天"
+            comboboxgrouping "Change date" [ref=46]
+              button [ref=47]
+                svg_root
+                text "11.23-11.29"
+            button [ref=48]
+              svg_root
+              text "导出数据"
+            container
+              text "总粉丝量"
+              text "207"
+            container
+              text "粉丝净增"
+              text "19"
+            container
+              text "吸粉量"
+              text "22"
+            container
+              text "脱粉量"
+              text "3"
+            container
+              text "回访粉丝量"
+              text "9"
+            canvas
+            container "粉丝画像"
+              text "粉丝画像"
+              svg_root
+              text "粉丝数达到300可查看粉丝画像，积极创作吸引更多粉丝吧"
+              text "粉丝数首次达到300，数据次日计算产出"
+          container [ref=49]
+            text "数据指标说明"
+    image
+      svg_root
+
