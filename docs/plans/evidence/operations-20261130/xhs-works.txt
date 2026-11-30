@@ -1,0 +1,478 @@
+[p2 "小红书创作服务平台" | space "11月30日君哥拆机器数据复盘"(1): 2 managed, 0 untracked — p1 "抖音创作者中心", p2* "小红书创作服务平台"]
+root
+  button "打开创作助手" [ref=1, loc=css:button[aria-label="打开创作助手"]]
+    svg_root
+  container
+    container
+      container
+        svg_root
+        text "创作服务平台"
+      container
+        image
+        text "君哥拆机器"
+        image
+    container
+      container
+        container
+          svg_root
+          text "发布笔记"
+          svg_root
+        container
+          container
+            container
+              svg_root
+              text "首页"
+            container
+              svg_root
+              text "笔记管理"
+            container
+              container
+                svg_root
+                text "Builder hub"
+                svg_root
+              container
+                text "小工具"
+                text "Red Skill"
+            container
+              container
+                svg_root
+                text "数据看板"
+                svg_root
+              container
+                text "账号概览"
+                text "内容分析"
+                text "粉丝数据"
+            container
+              svg_root
+              text "活动中心"
+            container
+              svg_root
+              text "笔记灵感"
+            container
+              svg_root
+              text "创作学院"
+            container
+              svg_root
+              text "创作百科"
+          container
+            svg_root
+            text "收起侧边栏"
+      container
+        container
+          text "笔记数据"
+          text "直播数据"
+        container
+          paragraph
+            text "仅支持查看近半年发布的笔记数据 (不含未发布的定时笔记)"
+          container
+            container
+              container [ref=15]
+                text "笔记类型"
+                text "全部"
+                svg_root
+              container
+                text "笔记首发时间"
+                container
+                  textbox [ref=16]
+                    text "2026-10-30"
+                  text "至"
+                  textbox [ref=17]
+                    text "2026-11-30"
+                svg_root
+            button [ref=18]
+              svg_root
+              text "导出数据"
+          container [ref=19]
+            table
+              table_row
+                table_cell
+                  text "笔记基础信息"
+                table_cell
+                  text "曝光"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "观看"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "封面点击率"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "点赞"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "评论"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "收藏"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "涨粉"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "分享"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "人均观看时长"
+                  svg_root
+                table_cell
+                  text "弹幕"
+                  svg_root
+                table_cell
+                  text "操作"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  container
+                    text "打印机为什么每次只抽一张纸？"
+                    text "发布于2026-11-29 21:32"
+                table_cell
+                  text "243"
+                table_cell
+                  text "94"
+                table_cell
+                  text "9.80%"
+                table_cell
+                  text "3"
+                table_cell
+                  text "0"
+                table_cell
+                  text "2"
+                table_cell
+                  text "1"
+                table_cell
+                  text "0"
+                table_cell
+                  text "20s"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=20]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  container
+                    text "同一瓶胡椒，怎么磨出两种粗细？"
+                    text "发布于2026-11-28 20:36"
+                table_cell
+                  text "382"
+                table_cell
+                  text "112"
+                table_cell
+                  text "3.90%"
+                table_cell
+                  text "2"
+                table_cell
+                  text "0"
+                table_cell
+                  text "3"
+                table_cell
+                  text "0"
+                table_cell
+                  text "0"
+                table_cell
+                  text "21s"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=21]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  container
+                    text "抽屉拉到柜口外，为什么还托得住？"
+                    text "发布于2026-11-27 19:30"
+                table_cell
+                  text "617"
+                table_cell
+                  text "201"
+                table_cell
+                  text "10.20%"
+                table_cell
+                  text "8"
+                table_cell
+                  text "1"
+                table_cell
+                  text "8"
+                table_cell
+                  text "4"
+                table_cell
+                  text "0"
+                table_cell
+                  text "23s"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=22]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  container
+                    text "鼠标滚轮怎么知道你往哪边滚？"
+                    text "发布于2026-11-26 19:20"
+                table_cell
+                  text "457"
+                table_cell
+                  text "119"
+                table_cell
+                  text "4.30%"
+                table_cell
+                  text "5"
+                table_cell
+                  text "0"
+                table_cell
+                  text "1"
+                table_cell
+                  text "1"
+                table_cell
+                  text "0"
+                table_cell
+                  text "9s"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=23]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  container
+                    text "水龙头拆解｜轻轻一拧，为什么就停水了？"
+                    text "发布于2026-11-25 15:59"
+                table_cell
+                  text "401"
+                table_cell
+                  text "105"
+                table_cell
+                  text "3.20%"
+                table_cell
+                  text "5"
+                table_cell
+                  text "0"
+                table_cell
+                  text "4"
+                table_cell
+                  text "1"
+                table_cell
+                  text "0"
+                table_cell
+                  text "43s"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=24]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  container
+                    text "圆珠笔拆解｜笔尖怎么锁住的？"
+                    text "发布于2026-11-24 16:14"
+                table_cell
+                  text "577"
+                table_cell
+                  text "112"
+                table_cell
+                  text "4.30%"
+                table_cell
+                  text "4"
+                table_cell
+                  text "0"
+                table_cell
+                  text "3"
+                table_cell
+                  text "1"
+                table_cell
+                  text "0"
+                table_cell
+                  text "12s"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=25]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  text "脚往下踩，垃圾桶盖怎么往上抬？"
+                  text "发布于2026-11-23 21:08"
+                table_cell
+                  text "1296"
+                table_cell
+                  text "730"
+                table_cell
+                  text "6.60%"
+                table_cell
+                  text "17"
+                table_cell
+                  text "1"
+                table_cell
+                  text "19"
+                table_cell
+                  text "12"
+                table_cell
+                  text "0"
+                table_cell
+                  text "25s"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=26]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  text "门把手拆解｜松手后谁把它推回水平？"
+                  text "发布于2026-11-22 19:07"
+                table_cell
+                  text "972"
+                table_cell
+                  text "180"
+                table_cell
+                  text "5.20%"
+                table_cell
+                  text "4"
+                table_cell
+                  text "4"
+                table_cell
+                  text "4"
+                table_cell
+                  text "2"
+                table_cell
+                  text "0"
+                table_cell
+                  text "41s"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=27]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  text "皂液泵拆解｜松手时怎么补液？"
+                  text "发布于2026-11-21 20:58"
+                table_cell
+                  text "887"
+                table_cell
+                  text "513"
+                table_cell
+                  text "3.00%"
+                table_cell
+                  text "19"
+                table_cell
+                  text "0"
+                table_cell
+                  text "33"
+                table_cell
+                  text "19"
+                table_cell
+                  text "0"
+                table_cell
+                  text "14s"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=28]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  text "手动雨伞拆解｜伞撑开后怎么锁住？"
+                  text "发布于2026-11-20 19:20"
+                table_cell
+                  text "1032"
+                table_cell
+                  text "200"
+                table_cell
+                  text "2.60%"
+                table_cell
+                  text "11"
+                table_cell
+                  text "0"
+                table_cell
+                  text "9"
+                table_cell
+                  text "8"
+                table_cell
+                  text "0"
+                table_cell
+                  text "9s"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=29]
+                    text "分析详情"
+          container
+            container
+              container [ref=30]
+                text "10 条/页"
+                svg_root
+              text "共 33 条，4 页"
+            container
+              container
+                svg_root
+                container
+                  text "1"
+                  text "1"
+                container
+                  text "2"
+                  text "2"
+                container
+                  text "3"
+                  text "3"
+                container
+                  text "4"
+                  text "4"
+                svg_root
+              container
+                text "跳至"
+                textbox [ref=31]
+                text "页"
+

@@ -1,0 +1,197 @@
+[p3 "小红书创作服务平台" | space "11月30日君哥拆机器数据复盘"(1): 3 managed, 0 untracked — p1 "抖音创作者中心", p2 "小红书创作服务平台", p3* "小红书创作服务平台"]
+root
+  button "打开创作助手" [ref=1, loc=css:button[aria-label="打开创作助手"]]
+    svg_root
+  container
+    container
+      container
+        svg_root
+        text "创作服务平台"
+      container
+        image
+        text "君哥拆机器"
+        image
+    container
+      container
+        container
+          svg_root
+          text "发布笔记"
+          svg_root
+        container
+          container
+            container
+              svg_root
+              text "首页"
+            container
+              svg_root
+              text "笔记管理"
+            container
+              container
+                svg_root
+                text "Builder hub"
+                svg_root
+              container
+                text "小工具"
+                text "Red Skill"
+            container
+              svg_root
+              text "数据看板"
+              svg_root
+            container
+              svg_root
+              text "活动中心"
+            container
+              svg_root
+              text "笔记灵感"
+            container
+              svg_root
+              text "创作学院"
+            container
+              svg_root
+              text "创作百科"
+          container
+            svg_root
+            text "收起侧边栏"
+      container
+        container
+          svg_root
+          text "笔记数据详情"
+        container [ref=2]
+          container
+            button [ref=3]
+              text "笔记诊断"
+            button [ref=4]
+              text "核心数据"
+            button [ref=5]
+              text "观看趋势"
+            button [ref=6]
+              text "观看来源"
+            button [ref=7]
+              text "观众画像"
+          container
+            container
+              container
+                image
+                image
+              container
+                container
+                  text "打印机为什么每次只抽一张纸？"
+                  text "2026-11-29 21:32"
+                  container
+                    image
+                    text "笔记状态正常"
+                  container
+                    container
+                      image
+                      text "95"
+                    container
+                      image
+                      text "0"
+                    container
+                      image
+                      text "3"
+                    container
+                      image
+                      text "2"
+                    container
+                      image
+                      text "0"
+                button [ref=8]
+                  image
+                  text "切换笔记"
+            container
+              button [ref=9]
+                text "笔记诊断"
+              button [ref=10]
+                text "核心数据"
+              button [ref=11]
+                text "观看趋势"
+              button [ref=12]
+                text "观看来源"
+              button [ref=13]
+                text "观众画像"
+          container
+            container
+              container
+                text "笔记诊断"
+                image
+              text "数据更新至11-30 00:00"
+            container
+              image
+              text "观看数不足100，暂时无法分析"
+          container
+            text "核心数据"
+            text "基础数据"
+            image
+            text "部分数据统计中，次日可查看"
+            button [ref=14]
+              svg_root
+              text "导出数据"
+            container
+              text "曝光数"
+              text "243"
+              text "粉丝占比 3.7%"
+            container
+              text "实时"
+              text "观看数"
+              text "95"
+              text "粉丝占比 15.4%"
+            container
+              text "封面点击率"
+              text "9.8%"
+              text "粉丝 0%"
+            container
+              text "平均观看时长"
+              text "20.6秒"
+              text "粉丝 13.3秒"
+            container
+              text "完播率"
+              text "4.7%"
+              text "粉丝 0%"
+            container
+              text "2秒退出率"
+              text "18.6%"
+              text "粉丝 16.7%"
+            container
+              text "涨粉数"
+              text "1"
+            text "按小时"
+            text "按天"
+            canvas
+            text "互动数据"
+            image
+            text "数据实时更新"
+            button [ref=15]
+              svg_root
+              text "导出数据"
+            container
+              text "点赞数"
+              text "3"
+              text "粉丝占比 100%"
+            container
+              text "评论数"
+              text "0"
+              text "粉丝占比 0%"
+            container
+              text "收藏数"
+              text "2"
+              text "粉丝占比 100%"
+            container
+              text "分享数"
+              text "0"
+              text "粉丝占比 0%"
+            text "按小时"
+            text "按天"
+            canvas
+          text "观看趋势"
+          image
+          image
+          text "观看数不足100，暂时无法分析"
+          text "观看来源"
+          image
+          text "观看数不足100，暂时无法分析"
+          text "观众画像"
+          image
+          image
+          text "观看数不足100，暂时无法分析"
+
