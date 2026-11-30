@@ -1,0 +1,15 @@
+{
+  "topic": "bike-freewheel",
+  "mode": "exploration",
+  "decided_at": "2026-11-30T15:14:00+08:00",
+  "stock_hypothesis": "过往棘轮、传动题已见播放和收藏。自行车受众的现有兴趣 UNKNOWN。",
+  "growth_hypothesis": "能从骑行使用进入，借后轮超越和端面齿的轴向退让获得继续观看及分享。",
+  "verification": "按 24、72、168 小时同龄样本看播放、后段留存、收藏、分享和千播归因关注。",
+  "uncertainty": "题材需求与分发、观看时长影响仍需发布后验证。",
+  "compared": [
+    {"topic": "bike-freewheel", "content": "后轮和飞轮的速度反差让人先察觉，再看两圈齿怎样越齿", "feasibility": "原厂 350 型号与 Ratchet 技术片覆盖结构关系，便于同轴建模和验证", "disposition": "选择做完整流程试片"},
+    {"topic": "open-differential", "content": "先看两轮不同路程，再揭示壳内一组齿如何同时公转和自转", "feasibility": "同款桥壳、齿轮和实拍动作待核", "disposition": "作为精妙机械对照"},
+    {"topic": "printer-bed-contact", "content": "喷嘴碰床之后由哪处受力变化确认触点", "feasibility": "待核具体 Nextruder 的模型和同代探测过程", "disposition": "作为现代设备对照"},
+    {"topic": "lockstitch", "content": "针回升时线竟被旋梭从下方接走，可继续看收环和送布", "feasibility": "同机型柔性线运动和遮挡要求更高", "disposition": "作为反直觉日常机构对照"}
+  ]
+}
