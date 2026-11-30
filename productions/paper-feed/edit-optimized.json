@@ -1,0 +1,243 @@
+{
+  "title": "",
+  "output": "打印机为什么每次只抽走一张纸-优化版.mp4",
+  "timeline": "timeline-optimized.json",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/starter/quiet-link-technology.flac",
+  "preview_step": 3,
+  "shots": [
+    {
+      "id": "one-sheet",
+      "frames": 63,
+      "scene_shot": 0,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          2.1,
+          "HP CP2025 · 1 号纸盘"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 144
+    },
+    {
+      "id": "answer-first",
+      "frames": 88,
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          2.933333333333333,
+          "分离垫留住黄纸"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 231,
+      "scene": "scene_focus.py"
+    },
+    {
+      "id": "front-tray",
+      "frames": 135,
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          4.5,
+          "前翻式 1 号纸盘"
+        ]
+      ],
+      "scene": "scene_exterior.py",
+      "source_frames": 186
+    },
+    {
+      "id": "drive",
+      "frames": 217,
+      "scene_shot": 3,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          7.233333333333333,
+          "取纸电机 · 电磁铁"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 243
+    },
+    {
+      "id": "pad",
+      "frames": 195,
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          6.5,
+          "第二张碰到分离垫"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 231
+    },
+    {
+      "id": "why",
+      "frames": 233,
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          7.766666666666667,
+          "轮往前拉 · 垫向后拖"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 280
+    },
+    {
+      "id": "handoff",
+      "frames": 158,
+      "scene_shot": 6,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          5.266666666666667,
+          "下游滚轮接力"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 222
+    },
+    {
+      "id": "double",
+      "frames": 172,
+      "scene_shot": 7,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          5.733333333333333,
+          "双张进纸 · 定性示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 246,
+      "scene": "scene_focus.py"
+    },
+    {
+      "id": "slip",
+      "frames": 138,
+      "scene_shot": 8,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          4.6,
+          "取纸打滑 · 定性示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 186,
+      "scene": "scene_focus.py"
+    },
+    {
+      "id": "load",
+      "frames": 226,
+      "scene_shot": 9,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          7.533333333333333,
+          "纸叠放平 · 导纸板贴边"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 301
+    },
+    {
+      "id": "other-tray",
+      "frames": 145,
+      "scene_shot": 10,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          4.833333333333333,
+          "1 号盘用垫 · 2 号盒用轮"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 274
+    },
+    {
+      "id": "recap",
+      "frames": 110,
+      "scene_shot": 11,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          3.6666666666666665,
+          "取纸轮拉 · 分离垫留"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 150
+    }
+  ]
+}

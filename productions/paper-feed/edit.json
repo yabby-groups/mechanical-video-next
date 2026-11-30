@@ -1,0 +1,225 @@
+{
+  "title": "",
+  "output": "打印机为什么每次只抽走一张纸.mp4",
+  "timeline": "timeline.json",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/starter/quiet-link-technology.flac",
+  "preview_step": 3,
+  "shots": [
+    {
+      "id": "one-sheet",
+      "frames": 144,
+      "scene_shot": 0,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          4,
+          "HP CP2025 · 1 号纸盘"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "front-tray",
+      "frames": 186,
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          4,
+          "前翻式 1 号纸盘"
+        ]
+      ],
+      "scene": "scene_exterior.py"
+    },
+    {
+      "id": "stack-contact",
+      "frames": 198,
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          4,
+          "取纸轮"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "drive",
+      "frames": 243,
+      "scene_shot": 3,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          4,
+          "传动关系示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "pad",
+      "frames": 231,
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          4,
+          "分离垫"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "why",
+      "frames": 280,
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          4,
+          "摩擦关系示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "handoff",
+      "frames": 222,
+      "scene_shot": 6,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          4,
+          "下游滚轮接力"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "double",
+      "frames": 246,
+      "scene_shot": 7,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          4,
+          "双张进纸 · 定性示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "slip",
+      "frames": 186,
+      "scene_shot": 8,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          4,
+          "取纸打滑 · 定性示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "load",
+      "frames": 301,
+      "scene_shot": 9,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          4,
+          "纸叠放平 · 导纸板贴边"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "other-tray",
+      "frames": 274,
+      "scene_shot": 10,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          4,
+          "2 号纸盒 · 分离轮"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "recap",
+      "frames": 150,
+      "scene_shot": 11,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0,
+          4,
+          "取纸轮拉 · 分离垫留"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}
