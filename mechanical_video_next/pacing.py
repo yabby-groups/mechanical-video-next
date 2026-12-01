@@ -126,12 +126,24 @@ def extract_phone_preview(analysis, directory):
     }
 
 
-def producer_preview(path, directory):
+def producer_preview(path, directory, *, cut_points=None):
     """Prepare full moving review material with the exported dialogue and sound."""
     analysis = opening_analysis(path)
     if analysis['audio_stream'] is None:
         raise ValueError('Episode preview needs its exported audio track')
     extract_phone_preview(analysis, directory)
+    if cut_points is not None:
+        sha = analysis['media']['sha256']
+        frame_count = round(analysis['picture_duration'] * joint.FPS)
+        windows = []
+        for cut in cut_points:
+            _, frame = cut['frames']
+            start, end = max(0, frame - 30), min(frame_count, frame + 30)
+            target = directory / f'cut-{frame:06d}-{sha[:16]}.mp4'
+            playback = _encode_playback(
+                analysis, target, ['-ss', str(start / joint.FPS), '-t', str((end - start) / joint.FPS)])
+            windows.append(dict(cut, source_sha256=sha, frame_range=[start, end], playback=playback))
+        analysis['cut_windows'] = windows
     return analysis
 
 
