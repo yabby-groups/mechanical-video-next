@@ -159,3 +159,96 @@ def apply_shot_lighting(scene, objects, frames, options):
                                     bump=spec.get('bump', 0), anisotropy=spec.get('anisotropy', 0)))
     return {'profile': 'cinematic-native-v1', 'engine': engine, 'render_samples': samples,
             'assembly_scale': scale, 'lights': lights, 'lighting_options': options}
+
+
+# Principled defaults for known or explicitly illustrative material families.
+# Values are (linear RGB, metallic, roughness, IOR, transmission, coat).
+FINISHES = {
+    'steel': ((.45, .48, .51), 1, .31, 1.5, 0, 0),
+    'polished_steel': ((.60, .64, .67), 1, .15, 1.5, 0, 0),
+    'brushed_stainless': ((.50, .54, .58), 1, .29, 1.5, 0, 0),
+    'chrome': ((.55, .57, .60), 1, .11, 1.5, 0, 0),
+    'cast_iron': ((.14, .15, .16), 1, .53, 1.5, 0, 0),
+    'aluminium': ((.61, .65, .69), 1, .32, 1.5, 0, 0),
+    'anodized_aluminium': ((.19, .21, .23), 1, .37, 1.5, 0, .18),
+    'brass': ((.65, .41, .16), 1, .30, 1.5, 0, 0),
+    'copper': ((.76, .30, .16), 1, .28, 1.5, 0, 0),
+    'zinc': ((.44, .48, .52), 1, .42, 1.5, 0, 0),
+    'coated_metal': ((.19, .21, .23), 0, .36, 1.5, 0, .26),
+    'abs': ((.08, .09, .10), 0, .36, 1.54, 0, 0),
+    'pp': ((.32, .35, .37), 0, .43, 1.49, 0, 0),
+    'pom': ((.11, .12, .13), 0, .32, 1.48, 0, 0),
+    'nylon': ((.57, .53, .43), 0, .45, 1.53, 0, 0),
+    'clear_plastic': ((.97, .98, 1), 0, .14, 1.49, 1, 0),
+    'hard_rubber': ((.047, .045, .042), 0, .48, 1.52, 0, 0),
+    'flexible_rubber': ((.028, .026, .024), 0, .61, 1.47, 0, 0),
+    'silicone': ((.53, .53, .51), 0, .51, 1.41, 0, 0),
+    'ceramic': ((.78, .76, .70), 0, .28, 1.50, 0, .36),
+    'glass': ((.98, .99, 1), 0, .06, 1.52, 1, 0),
+    'wood': ((.46, .27, .13), 0, .46, 1.47, 0, 0),
+    'paper': ((.77, .75, .67), 0, .77, 1.46, 0, 0),
+    'lacquer': ((.30, .048, .037), 0, .25, 1.50, 0, .40),
+}
+
+QUALITY_SAMPLES = {'draft': 6, 'standard': 32, 'premium': 64, 'hero': 128}
+
+
+def episode_quality(scene, quality):
+    """Apply a native EEVEE tier after the episode sets its dimensions."""
+    if quality not in QUALITY_SAMPLES:
+        raise ValueError(f'Unknown episode render quality: {quality}')
+    if scene.render.engine != 'BLENDER_EEVEE' or not hasattr(scene.eevee, 'taa_render_samples'):
+        raise ValueError('Episode quality tiers require Blender EEVEE render sampling')
+    scene.eevee.taa_render_samples = QUALITY_SAMPLES[quality]
+    scene.view_settings.view_transform = 'AgX'
+    scene.render.image_settings.quality = 97 if quality != 'draft' else 91
+    return {'engine': scene.render.engine, 'quality': quality,
+            'samples': scene.eevee.taa_render_samples,
+            'image_quality': scene.render.image_settings.quality,
+            'view_transform': scene.view_settings.view_transform}
+
+
+def finish(name, family, *, color=None, roughness=None, grain_mm=None,
+           bump_mm=0, mm_per_unit=1000, anisotropy=0, illustrative=False):
+    """Create an explicitly chosen finish. Grain spacing is along local X/Y/Z."""
+    base, metallic, default_roughness, ior, transmission, coat = FINISHES[family]
+    if mm_per_unit <= 0 or bump_mm < 0 or (grain_mm is not None and (
+            len(grain_mm) != 3 or any(value <= 0 for value in grain_mm))):
+        raise ValueError('Material grain and bump must use valid physical dimensions')
+    mat = surface(name, base if color is None else color, metallic,
+                  default_roughness if roughness is None else roughness,
+                  grain=None if grain_mm is None else tuple(mm_per_unit / value for value in grain_mm),
+                  bump=bump_mm / mm_per_unit, anisotropy=anisotropy)
+    shader = mat.node_tree.nodes['Principled BSDF']
+    for name, value in {'IOR': ior, 'Transmission Weight': transmission, 'Coat Weight': coat}.items():
+        shader.inputs[name].default_value = value
+    if transmission:
+        mat.use_raytrace_refraction = True
+    mat['material_family'] = family
+    mat['illustrative'] = illustrative
+    return mat
+
+
+def presentation_surface(obj, material, *, slot=0):
+    """Override a local slot and return a function that restores its original binding."""
+    binding = obj.material_slots[slot]
+    original_link, original_material = binding.link, binding.material
+    binding.link = 'OBJECT'
+    binding.material = material
+
+    def restore():
+        binding.material = original_material
+        binding.link = original_link
+
+    return restore
+
+
+def render_bevel(obj, width, *, segments=3):
+    """Catch light on a visible edge while leaving evaluated mechanical geometry alone."""
+    if obj.type != 'MESH' or width <= 0 or segments < 1:
+        raise ValueError('Render bevel needs a mesh, positive width and segments')
+    modifier = obj.modifiers.new('Presentation edge radius', 'BEVEL')
+    modifier.show_viewport = False
+    modifier.width, modifier.segments = width, segments
+    modifier.limit_method = 'ANGLE'
+    return modifier

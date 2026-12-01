@@ -629,6 +629,27 @@ def constraint_samples(rendered, index):
     return native['checks']['numerical_constraints']['samples'][index]['review_samples']
 
 
+def episode_cut_points(intervals, timeline_shots, picture_findings):
+    """Locate the adjacent decoded frames already checked against their sources."""
+    slots = {slot['id']: slot for slot in timeline_shots}
+    cuts = []
+    for outgoing, incoming in zip(intervals, intervals[1:]):
+        frame = incoming['start_frame']
+        frames = [frame - 1, frame]
+        left = slots.get(outgoing['logical_id'], {})
+        right = slots.get(incoming['logical_id'], {})
+        shared = sorted(left.get('action_views', {}).keys() & right.get('action_views', {}).keys())
+        implicated = [row['code'] for row in picture_findings
+                      if any(row['frame_range'][0] <= index < row['frame_range'][1] for index in frames)]
+        cuts.append({
+            'frames': frames, 'time_seconds': frame / joint.FPS,
+            'shots': [outgoing['logical_id'], incoming['logical_id']],
+            'shared_actions': shared, 'decoded_source_status': 'FAIL' if implicated else 'PASS',
+            'decoded_findings': sorted(set(implicated)), 'visual_continuity': 'UNKNOWN',
+        })
+    return cuts
+
+
 def ordered_picture_evidence(media, frame_indices, *, cache_dir=CACHE):
     """Make a timecoded sheet from exact decoded indices on a verified 30 fps edit."""
     source = joint.bound(media)

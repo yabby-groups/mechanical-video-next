@@ -25,6 +25,9 @@ from scripts.narration import effective_profile, load_env, sentence, srt_time, s
 
 FPS = 30
 MECHANICS_SCRIPT = ROOT / 'blender/episode_mechanics.py'
+QUALITY_SCRIPT = ROOT / 'blender/episode_quality.py'
+CINEMATIC_SCRIPT = ROOT / 'blender/cinematic.py'
+FORMAL_QUALITY = {'standard', 'premium', 'hero'}
 FOLEY = {
     'press': (680, 72, .086),
     'mesh': (1850, 115, .066),
@@ -187,7 +190,7 @@ def measure_joint_narration(episode, edit, plan, output):
 
 
 def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_step=None,
-                    coverage=None, document=None):
+                    coverage=None, document=None, visual_quality=None):
     if counts is None:
         counts = [frames for _, _, frames in speech]
     shots = [{} for _ in counts] if shots is None else shots
@@ -222,6 +225,9 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
                 'inputs': {str(path.resolve()): filehash(path) for path in inputs},
                 'blender': [str(executable), executable.stat().st_mtime_ns],
             }
+        quality = cut.get('render_quality', 'standard') if visual_quality else None
+        if quality:
+            key['quality'] = {'tier': quality, 'scripts': visual_quality, 'source_crf': 14}
         filename = f'shot-{shot}.mp4'
         path = work / digest(key) / filename
         draft_step = None
@@ -229,7 +235,10 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
             draft_step = cut.get('preview_step', preview_step)
             if type(draft_step) is not int or draft_step < 1:
                 raise ValueError('preview_step must be a positive integer')
-            path = work / digest(dict(key, preview_step=draft_step)) / filename
+            draft_key = dict(key, preview_step=draft_step)
+            if quality:
+                draft_key['quality'] = dict(key['quality'], tier='draft')
+            path = work / digest(draft_key) / filename
         paths.append(path)
         if path.is_file() and mechanics is None:
             continue
@@ -318,16 +327,26 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
             if draft_step is not None:
                 args = [*args, '--preview']
             step = draft_step or 1
+            quality = key.get('quality', {}).get('tier')
+            tier = 'draft' if draft_step is not None and quality else quality
+            prefix, operands = quality_command(tier, args)
+            quality_receipt = picture / 'render-quality.json'
+            if tier and frames.exists() and not quality_receipt.is_file():
+                frames.rename(picture / f'pending-render-{uuid4().hex}')
             if not all((frames / f'{frame:05}.jpg').is_file() for frame in range(0, count, step)):
                 writejson(timing, scene_counts)
                 if motion:
-                    run_checked_scene(scene, 'render', verification / 'evaluation.json',
-                                      args, picture, timeout=1800, reviewer=reviewer)
+                    observed = run_checked_scene(scene, 'render', verification / 'evaluation.json',
+                                                 args, picture, timeout=1800, reviewer=reviewer, tier=tier)
                 else:
-                    run_blender(['--python-exit-code', '7', '--python', scene, '--', *args],
-                                name=f'episode-{shot}',
-                                directory=picture / f'blender-{shot}-{uuid4().hex}', timeout=1800)
-            encode_shot(frames, count, path, preview_step=draft_step)
+                    result = run_blender(['--python-exit-code', '7', *prefix, '--python', scene, '--', *operands],
+                                         name=f'episode-{shot}',
+                                         directory=picture / f'blender-{shot}-{uuid4().hex}', timeout=1800)
+                    observed = verify_render_tier(result, tier)
+                if observed:
+                    writejson(quality_receipt, observed)
+            encode_shot(frames, count, path, preview_step=draft_step,
+                        crf=14 if quality and draft_step is None else 16)
             if motion and draft_step is None:
                 first, last = motion['preview_range']
                 findings = video_review.pixel_findings(
@@ -372,15 +391,31 @@ def picture_motion(path, *, current=False, draft=False, include_record=False):
         return None
 
 
-def run_checked_scene(scene, phase, receipt, args, picture, *, timeout, reviewer=None):
+def quality_command(tier, args):
+    if tier is None:
+        return [], args
+    return ['--python', QUALITY_SCRIPT], [tier, *args]
+
+
+def verify_render_tier(result, tier):
+    if tier is None:
+        return
+    matches = [row for row in result['events'] if row.get('phase') == 'episode_quality']
+    if len(matches) != 1 or matches[0].get('quality') != tier:
+        raise ValueError(f'Blender scene did not apply the requested {tier} quality tier')
+    return matches[0]
+
+
+def run_checked_scene(scene, phase, receipt, args, picture, *, timeout, reviewer=None, tier=None):
     failure = receipt.with_suffix(f'.{phase}.failure.json')
     if failure.is_file():
         failure.rename(picture / f'{phase}-failure-{uuid4().hex}.json')
     script = episode_evidence.RELATIONS_RUNNER if reviewer else MECHANICS_SCRIPT
     try:
-        run_blender(['--python-exit-code', '7', '--python', script, '--',
-                     *(reviewer or ()), scene, phase, receipt, *args],
-                    directory=picture / f'blender-{phase}-{uuid4().hex}', timeout=timeout)
+        prefix, operands = quality_command(tier, [*(reviewer or ()), scene, phase, receipt, *args])
+        result = run_blender(['--python-exit-code', '7', *prefix, '--python', script, '--', *operands],
+                             directory=picture / f'blender-{phase}-{uuid4().hex}', timeout=timeout)
+        return verify_render_tier(result, tier)
     except BlenderFailure as error:
         if failure.is_file():
             raise ValueError(json.loads(failure.read_text())['error'] + f' [{scene}]') from error
@@ -478,7 +513,7 @@ def recut_picture(episode, reference, count, work):
     return target
 
 
-def encode_shot(frames, count, output, *, preview_step=None):
+def encode_shot(frames, count, output, *, preview_step=None, crf=16):
     candidate = output.with_suffix('.tmp.mp4')
     source = ['-framerate', FPS, '-i', frames / '%05d.jpg']
     if preview_step is not None:
@@ -489,7 +524,7 @@ def encode_shot(frames, count, output, *, preview_step=None):
                   frames / '*.jpg', '-vf',
                   f'scale=trunc(iw/2)*2:trunc(ih/2)*2,fps={FPS},tpad=stop_mode=clone:stop={count}']
     run(['ffmpeg', '-v', 'error', '-xerror', '-y', *source,
-         '-frames:v', count, '-c:v', 'libx264', '-preset', 'fast', '-crf', 16,
+         '-frames:v', count, '-c:v', 'libx264', '-preset', 'fast', '-crf', crf,
          '-pix_fmt', 'yuv420p', '-movflags', '+faststart', candidate])
     picture = probe(candidate)['streams'][0]
     if ((picture['r_frame_rate'], int(picture['nb_frames'])) != ('30/1', count)
@@ -559,7 +594,7 @@ def edit_props(edit, pictures, speech, public, asset_prefix, *, measured=None, c
     return props, clicks
 
 
-def compose_ffmpeg(props, output, log, *, preview):
+def compose_ffmpeg(props, output, log, *, preview, formal_crf=17):
     """Compose authored picture, speech and timed text without browser capture."""
     from PIL import Image, ImageDraw
 
@@ -622,7 +657,7 @@ def compose_ffmpeg(props, output, log, *, preview):
                            f"enable='between(n,{start},{end - 1})'[v{index + 1}o]")
         run([*command, '-filter_complex_threads', '2', '-filter_complex', ';'.join(filters),
              '-map', f'[v{len(items)}o]', '-map', '[voice]', '-c:v', 'libx264', '-preset', 'fast',
-             '-crf', '23' if preview else '17', '-threads', '4', '-pix_fmt', 'yuv420p',
+             '-crf', '23' if preview else str(formal_crf), '-threads', '4', '-pix_fmt', 'yuv420p',
              '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', output], log)
 
 
@@ -720,7 +755,7 @@ def review_export(candidate, episode, edit, pictures, speech, props, public, *, 
             raise ValueError(f"Shot {index}: mechanical scene inputs changed during final review")
         intervals.append(dict(cut, picture_sha256=sha, evaluated_motion=motion,
                               compared_regions=regions, **diagnostics[index]))
-    return {
+    report = {
         'media': {'filename': candidate.name, 'sha256': filehash(candidate)},
         'edit_sha256': digest(edit), 'composition_props_sha256': digest(props),
         'narration_sha256': filehash(episode / edit.get('timeline', edit.get('narration', 'narration.txt'))),
@@ -732,6 +767,10 @@ def review_export(candidate, episode, edit, pictures, speech, props, public, *, 
         'independent_acceptance': 'UNKNOWN',
         'findings': findings + picture_findings,
     }
+    if edit.get('visual_pipeline') == 2:
+        slots = document['plan']['shots'] if document else []
+        report['cut_points'] = video_review.episode_cut_points(intervals, slots, picture_findings)
+    return report
 
 
 def assemble(episode, edit, pictures, speech, work, *, preview_shots=None, duration_policy=None,
@@ -749,7 +788,8 @@ def assemble(episode, edit, pictures, speech, work, *, preview_shots=None, durat
             raise ValueError(f'Unknown episode composition: {composition}')
         intermediate = work / f'{composition}.mp4'
         if composition == 'ffmpeg':
-            compose_ffmpeg(props, intermediate, work / 'ffmpeg.log', preview=preview_shots is not None)
+            compose_ffmpeg(props, intermediate, work / 'ffmpeg.log', preview=preview_shots is not None,
+                           formal_crf=15 if edit.get('visual_pipeline') == 2 else 17)
             video = next(stream for stream in probe(intermediate)['streams'] if stream['codec_type'] == 'video')
             if int(video['nb_frames']) != props['frameCount']:
                 raise ValueError('FFmpeg picture frames differ from the authored timeline')
@@ -838,7 +878,16 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
         raise ValueError('Episode output must be an MP4 filename')
     document, cuts = load_joint_edit(episode, edit) if 'timeline' in edit else (None, edit['shots'])
     modern = document is not None and 'creative' in document
+    visual_pipeline = edit.get('visual_pipeline')
+    if visual_pipeline is not None and (type(visual_pipeline) is not int or visual_pipeline != 2):
+        raise ValueError('Unsupported episode visual_pipeline')
+    visual_quality = ({p.name: filehash(p) for p in (QUALITY_SCRIPT, CINEMATIC_SCRIPT,
+                                                     ROOT / 'blender/render_preflight.py')}
+                      if visual_pipeline == 2 else None)
     for cut in cuts:
+        if 'render_quality' in cut and (not visual_quality or not isinstance(cut['render_quality'], str)
+                                        or cut['render_quality'] not in FORMAL_QUALITY):
+            raise ValueError('A formal tier must be standard, premium or hero on visual_pipeline 2')
         if 'mechanics' in cut:
             mechanical = cut['mechanics']
             if not isinstance(mechanical, dict) or not isinstance(mechanical.get('evidence'), str):
@@ -898,6 +947,8 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
         step = edit.get('preview_step', 5) if preview_shots is not None else None
         writejson(assembly / 'timing.json', counts)
         joint_args = {} if document is None else {'counts': counts, 'document': document}
+        if visual_quality:
+            joint_args['visual_quality'] = visual_quality
         pictures = picture_sources(episode, speech, work, shots=selected['shots'],
                                    preview_step=step, coverage=coverage, **joint_args)
         return assemble(episode, selected, pictures, speech, assembly, preview_shots=preview_shots,
@@ -918,6 +969,7 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
             if 'mechanics' in shot:
                 paths.add(episode / shot['mechanics']['evidence'])
         identity = digest({
+            **({'visual_quality': visual_quality} if visual_quality else {}),
             'edit': edit, 'timeline': {key: value for key, value in document.items()
                                       if key not in ('creative', 'pacing')},
             'mechanics': plan.get('shots'),
