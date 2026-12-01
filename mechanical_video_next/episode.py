@@ -26,6 +26,15 @@ from scripts.narration import effective_profile, load_env, sentence, srt_time, s
 FPS = 30
 MECHANICS_SCRIPT = ROOT / 'blender/episode_mechanics.py'
 QUALITY_SCRIPT = ROOT / 'blender/episode_quality.py'
+VISUAL_DEFAULTS_SCRIPT = ROOT / 'blender/episode_visual_defaults.py'
+
+# Preserve historical authored scenes and cache identities for additional edits.
+HISTORICAL_JOINT_EPISODES = frozenset({
+    'adjustable-wrench', 'crane-riten', 'drawer-slide', 'dt350-freehub', 'fill-valve',
+    'hard-drive', 'jotter', 'locknlock-hpl816', 'm185-wheel', 'multi-filament',
+    'mx-blue-switch', 'ntx-blind-rivet', 'oxo-swivel-peeler', 'paper-feed',
+    'paris-pepper', 'pop-up-toaster', 'quarter-turn-faucet',
+})
 CINEMATIC_SCRIPT = ROOT / 'blender/cinematic.py'
 FORMAL_QUALITY = {'standard', 'premium', 'hero'}
 FOLEY = {
@@ -228,6 +237,8 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
         quality = cut.get('render_quality', 'standard') if visual_quality else None
         if quality:
             key['quality'] = {'tier': quality, 'scripts': visual_quality, 'source_crf': 14}
+            if VISUAL_DEFAULTS_SCRIPT.name in visual_quality:
+                key['quality']['automatic'] = True
         filename = f'shot-{shot}.mp4'
         path = work / digest(key) / filename
         draft_step = None
@@ -329,7 +340,8 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
             step = draft_step or 1
             quality = key.get('quality', {}).get('tier')
             tier = 'draft' if draft_step is not None and quality else quality
-            prefix, operands = quality_command(tier, args)
+            launcher = VISUAL_DEFAULTS_SCRIPT if key.get('quality', {}).get('automatic') else QUALITY_SCRIPT
+            prefix, operands = quality_command(tier, args, launcher=launcher)
             quality_receipt = picture / 'render-quality.json'
             if tier and frames.exists() and not quality_receipt.is_file():
                 frames.rename(picture / f'pending-render-{uuid4().hex}')
@@ -337,7 +349,8 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
                 writejson(timing, scene_counts)
                 if motion:
                     observed = run_checked_scene(scene, 'render', verification / 'evaluation.json',
-                                                 args, picture, timeout=1800, reviewer=reviewer, tier=tier)
+                                                 args, picture, timeout=1800, reviewer=reviewer, tier=tier,
+                                                 launcher=launcher)
                 else:
                     result = run_blender(['--python-exit-code', '7', *prefix, '--python', scene, '--', *operands],
                                          name=f'episode-{shot}',
@@ -391,10 +404,10 @@ def picture_motion(path, *, current=False, draft=False, include_record=False):
         return None
 
 
-def quality_command(tier, args):
+def quality_command(tier, args, *, launcher=QUALITY_SCRIPT):
     if tier is None:
         return [], args
-    return ['--python', QUALITY_SCRIPT], [tier, *args]
+    return ['--python', launcher], [tier, *args]
 
 
 def verify_render_tier(result, tier):
@@ -406,13 +419,15 @@ def verify_render_tier(result, tier):
     return matches[0]
 
 
-def run_checked_scene(scene, phase, receipt, args, picture, *, timeout, reviewer=None, tier=None):
+def run_checked_scene(scene, phase, receipt, args, picture, *, timeout, reviewer=None, tier=None,
+                      launcher=QUALITY_SCRIPT):
     failure = receipt.with_suffix(f'.{phase}.failure.json')
     if failure.is_file():
         failure.rename(picture / f'{phase}-failure-{uuid4().hex}.json')
     script = episode_evidence.RELATIONS_RUNNER if reviewer else MECHANICS_SCRIPT
     try:
-        prefix, operands = quality_command(tier, [*(reviewer or ()), scene, phase, receipt, *args])
+        prefix, operands = quality_command(tier, [*(reviewer or ()), scene, phase, receipt, *args],
+                                           launcher=launcher)
         result = run_blender(['--python-exit-code', '7', *prefix, '--python', script, '--', *operands],
                              directory=picture / f'blender-{phase}-{uuid4().hex}', timeout=timeout)
         return verify_render_tier(result, tier)
@@ -767,7 +782,7 @@ def review_export(candidate, episode, edit, pictures, speech, props, public, *, 
         'independent_acceptance': 'UNKNOWN',
         'findings': findings + picture_findings,
     }
-    if edit.get('visual_pipeline') == 2:
+    if edit.get('visual_pipeline') in (2, 3):
         slots = document['plan']['shots'] if document else []
         report['cut_points'] = video_review.episode_cut_points(intervals, slots, picture_findings)
     return report
@@ -789,7 +804,7 @@ def assemble(episode, edit, pictures, speech, work, *, preview_shots=None, durat
         intermediate = work / f'{composition}.mp4'
         if composition == 'ffmpeg':
             compose_ffmpeg(props, intermediate, work / 'ffmpeg.log', preview=preview_shots is not None,
-                           formal_crf=15 if edit.get('visual_pipeline') == 2 else 17)
+                           formal_crf=15 if edit.get('visual_pipeline') in (2, 3) else 17)
             video = next(stream for stream in probe(intermediate)['streams'] if stream['codec_type'] == 'video')
             if int(video['nb_frames']) != props['frameCount']:
                 raise ValueError('FFmpeg picture frames differ from the authored timeline')
@@ -870,6 +885,17 @@ def assemble(episode, edit, pictures, speech, work, *, preview_shots=None, durat
     return output
 
 
+def select_visual_pipeline(episode, edit, *, joint_edit):
+    if 'visual_pipeline' in edit:
+        version = edit['visual_pipeline']
+        if type(version) is not int or version not in (1, 2, 3):
+            raise ValueError('Unsupported episode visual_pipeline')
+        return version
+    if joint_edit and episode.name not in HISTORICAL_JOINT_EPISODES:
+        return 3
+    return 1
+
+
 def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_shots=None,
             allow_short=False):
     episode = Path(episode).resolve()
@@ -878,16 +904,16 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
         raise ValueError('Episode output must be an MP4 filename')
     document, cuts = load_joint_edit(episode, edit) if 'timeline' in edit else (None, edit['shots'])
     modern = document is not None and 'creative' in document
-    visual_pipeline = edit.get('visual_pipeline')
-    if visual_pipeline is not None and (type(visual_pipeline) is not int or visual_pipeline != 2):
-        raise ValueError('Unsupported episode visual_pipeline')
-    visual_quality = ({p.name: filehash(p) for p in (QUALITY_SCRIPT, CINEMATIC_SCRIPT,
-                                                     ROOT / 'blender/render_preflight.py')}
-                      if visual_pipeline == 2 else None)
+    visual_pipeline = select_visual_pipeline(episode, edit, joint_edit=document is not None)
+    visual_quality = None
+    if visual_pipeline in (2, 3):
+        launcher = VISUAL_DEFAULTS_SCRIPT if visual_pipeline == 3 else QUALITY_SCRIPT
+        visual_quality = {p.name: filehash(p) for p in (launcher, CINEMATIC_SCRIPT,
+                                                       ROOT / 'blender/render_preflight.py')}
     for cut in cuts:
         if 'render_quality' in cut and (not visual_quality or not isinstance(cut['render_quality'], str)
                                         or cut['render_quality'] not in FORMAL_QUALITY):
-            raise ValueError('A formal tier must be standard, premium or hero on visual_pipeline 2')
+            raise ValueError('A formal tier must be standard, premium or hero on a shared visual pipeline')
         if 'mechanics' in cut:
             mechanical = cut['mechanics']
             if not isinstance(mechanical, dict) or not isinstance(mechanical.get('evidence'), str):
@@ -930,6 +956,8 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
         if preview_shots is None:
             validate_formal_duration(duration_policy, sum(counts) / FPS)
         selected = dict(edit, shots=cuts[:preview_shots])
+        if visual_pipeline == 3:
+            selected['visual_pipeline'] = visual_pipeline
         plan = episode_evidence.load(episode)
         coverage = []
         missing = []
@@ -989,7 +1017,12 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
             preview = None
         if preview is None:
             preview = render_into(work, len(cuts))
-            analysis = pacing.producer_preview(preview, preview_root)
+            if visual_pipeline == 3:
+                cuts_review = json.loads(preview.with_suffix('.mechanics.json').read_text())
+                analysis = pacing.producer_preview(preview, preview_root,
+                                                   cut_points=cuts_review['cut_points'])
+            else:
+                analysis = pacing.producer_preview(preview, preview_root)
             analysis['inputs'] = identity
             writejson(receipt, analysis)
         elif 'opening_context' not in analysis:

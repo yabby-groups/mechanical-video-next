@@ -108,6 +108,8 @@ class FormalDurationTests(unittest.TestCase):
     def test_default_episode_short_runtime_follows_authored_timeline(self):
         clip = self.root / 'film.mp4'
         clip.write_bytes(b'fixture')
+        # This mock assembly represents a single-shot shared visual episode.
+        clip.with_suffix('.mechanics.json').write_text(json.dumps({'cut_points': []}))
         source = joint_timeline.binding(clip)
         (self.root / 'edit.json').write_text(json.dumps(
             {'output': clip.name, 'bgm': 'missing-in-fixture.flac', 'timeline': 'edit-timeline.json', 'shots': [{}]}))
