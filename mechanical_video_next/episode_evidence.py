@@ -21,7 +21,7 @@ def shot_signature(episode, cut, index, narration):
     else:
         inputs = [scene, *cut.get('scene_inputs', ())]
     return digest({
-        'cut': {k: v for k, v in cut.items() if k != 'mechanics'},
+        'cut': {k: v for k, v in cut.items() if k not in {'mechanics', 'render_quality'}},
         'scene_shot': cut.get('scene_shot', index) if inputs else None,
         'inputs': {name: filehash(episode / name) if (episode / name).is_file() else None
                    for name in inputs},
