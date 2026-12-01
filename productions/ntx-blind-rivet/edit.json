@@ -1,0 +1,107 @@
+{
+  "title": "只能摸到一面，铆钉怎么在背后锁住？",
+  "output": "只能摸到一面，铆钉怎么在背后锁住.mp4",
+  "visual_pipeline": 2,
+  "timeline": "timeline.json",
+  "composition": "ffmpeg",
+  "preview_step": 5,
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "shots": [
+    {
+      "id": "one-side",
+      "frames": 390,
+      "scene_shot": 0,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "under-the-shell",
+      "frames": 360,
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.3,
+          8.8,
+          "拆解示意 · 夹爪与套筒"
+        ]
+      ]
+    },
+    {
+      "id": "grip-and-pull",
+      "frames": 330,
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 750,
+      "labels": [
+        [
+          0.2,
+          4,
+          "剖视示意 · 手柄与中间杠杆"
+        ]
+      ]
+    },
+    {
+      "id": "upset-and-break",
+      "frames": 420,
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 750,
+      "labels": [
+        [
+          0.2,
+          5.4,
+          "同一次拉动 · 盲侧鼓包"
+        ]
+      ]
+    },
+    {
+      "id": "two-heads",
+      "frames": 360,
+      "scene_shot": 3,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "grip-range",
+      "frames": 420,
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.4,
+          6.7,
+          "夹持厚度示意"
+        ]
+      ]
+    }
+  ]
+}
