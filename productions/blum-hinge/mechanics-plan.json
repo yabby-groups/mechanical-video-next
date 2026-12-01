@@ -1,0 +1,88 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "6fa6e53b8fa02d27261e79d198dbeb9caa664e3018c087ec6110baa50a84a6ab"
+  },
+  "verifier_sha256": "e6a68b40d9c5cec63b6bba5a88217d0690f3bdf30e27bfddad8f75faf8ccb936",
+  "claims": {
+    "linkage": {
+      "source": "https://www.blum.com/xk/en/products/hingesystems/clip-top-blumotion/overview/",
+      "quote": "新转点使门在打开时避开柜体前缘",
+      "expectation": "允许门板平移和转动。教学机构的铰点共轴，门边避开柜体。"
+    }
+  },
+  "shots": {
+    "10246733b57df29f5d3fe70b148b3922fc922eb0f0429c2cd6a5d2601af5efcc": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "pin_error",
+            "clearance"
+          ]
+        }
+      }
+    },
+    "27c36f84b1a35bf7ff4f47b67b1cae2c303e085d06e4ffac70394586878ea7d4": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "pin_error",
+            "clearance"
+          ]
+        }
+      }
+    },
+    "e3a8b1508ce1f5f0a3e2fc95bf12c3866ea5d8f63669aa72bdb42e1d3445e983": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "pin_error",
+            "clearance"
+          ]
+        }
+      }
+    },
+    "d36d9d26bf2401c3dbe2e8cdf305b14ec7e66459a8fce64b15ccd3ca3a3dba9f": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "pin_error",
+            "clearance",
+            "fixed_edge_x",
+            "fixed_edge_y"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "fixed_edge_x": [
+                  -0.4,
+                  -0.05
+                ],
+                "fixed_edge_y": [
+                  0.035,
+                  0.24
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "10320a5b4af1ae4d914770acbe06e4a3f9ca1f162a6e37fb7dfdc25df27dd0dc": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "pin_error",
+            "clearance"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "cabinet",
+        "start_frame": 0,
+        "end_frame": 186,
+        "source_start_frame": 0,
+        "action_views": {
+          "cabinet": 0
+        }
+      },
+      {
+        "id": "cup",
+        "start_frame": 186,
+        "end_frame": 414,
+        "source_start_frame": 0,
+        "action_views": {
+          "cup": 0
+        }
+      },
+      {
+        "id": "links",
+        "start_frame": 414,
+        "end_frame": 672,
+        "source_start_frame": 0,
+        "action_views": {
+          "links": 0
+        }
+      },
+      {
+        "id": "compare",
+        "start_frame": 672,
+        "end_frame": 966,
+        "source_start_frame": 0,
+        "action_views": {
+          "compare": 0
+        }
+      },
+      {
+        "id": "fit",
+        "start_frame": 966,
+        "end_frame": 1170,
+        "source_start_frame": 0,
+        "action_views": {
+          "fit": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "cabinet",
+        "start_frame": 0,
+        "end_frame": 186,
+        "source_start_frame": 0,
+        "source": {
+          "path": "kinematics.py",
+          "sha256": "1c96a911ff4ef9ea68f0f7d5688ca813e1a3ea77e711f61dfa84dbe0b8a45691"
+        },
+        "start_state": "当前安装状态",
+        "end_state": "柜门打开后，门边绕开柜体的前角",
+        "curve": "连续四杆闭合解",
+        "constraints": "铰点共轴，门边避开柜角。"
+      },
+      {
+        "id": "cup",
+        "start_frame": 186,
+        "end_frame": 414,
+        "source_start_frame": 0,
+        "source": {
+          "path": "kinematics.py",
+          "sha256": "1c96a911ff4ef9ea68f0f7d5688ca813e1a3ea77e711f61dfa84dbe0b8a45691"
+        },
+        "start_state": "当前安装状态",
+        "end_state": "柜侧的底座和门里的铰杯被两条支链连在一起",
+        "curve": "连续四杆闭合解",
+        "constraints": "铰点共轴，门边避开柜角。"
+      },
+      {
+        "id": "links",
+        "start_frame": 414,
+        "end_frame": 672,
+        "source_start_frame": 0,
+        "source": {
+          "path": "kinematics.py",
+          "sha256": "1c96a911ff4ef9ea68f0f7d5688ca813e1a3ea77e711f61dfa84dbe0b8a45691"
+        },
+        "start_state": "当前安装状态",
+        "end_state": "两个装在不同位置的支点一起改变门板的方向和位置",
+        "curve": "连续四杆闭合解",
+        "constraints": "铰点共轴，门边避开柜角。"
+      },
+      {
+        "id": "compare",
+        "start_frame": 672,
+        "end_frame": 966,
+        "source_start_frame": 0,
+        "source": {
+          "path": "kinematics.py",
+          "sha256": "1c96a911ff4ef9ea68f0f7d5688ca813e1a3ea77e711f61dfa84dbe0b8a45691"
+        },
+        "start_state": "当前安装状态",
+        "end_state": "同一门边在两种机构下走不同的扫掠路径",
+        "curve": "连续四杆闭合解",
+        "constraints": "铰点共轴，门边避开柜角。"
+      },
+      {
+        "id": "fit",
+        "start_frame": 966,
+        "end_frame": 1170,
+        "source_start_frame": 0,
+        "source": {
+          "path": "kinematics.py",
+          "sha256": "1c96a911ff4ef9ea68f0f7d5688ca813e1a3ea77e711f61dfa84dbe0b8a45691"
+        },
+        "start_state": "当前安装状态",
+        "end_state": "回到真实安装语境，避让受安装尺寸影响",
+        "curve": "连续四杆闭合解",
+        "constraints": "铰点共轴，门边避开柜角。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "cabinet-0",
+        "text": "柜门明明贴着柜体，打开的时候，门边怎么绕过这个角？",
+        "start_frame": 4,
+        "deadline_frame": 174,
+        "knowledge_ids": [
+          "cabinet"
+        ]
+      },
+      {
+        "id": "cup-0",
+        "text": "看这个藏在门后的铰链。",
+        "start_frame": 189,
+        "deadline_frame": 296,
+        "knowledge_ids": [
+          "cup"
+        ]
+      },
+      {
+        "id": "cup-1",
+        "text": "一边固定在柜体上，另一边嵌在门板里。",
+        "start_frame": 300,
+        "deadline_frame": 412,
+        "knowledge_ids": [
+          "cup"
+        ]
+      },
+      {
+        "id": "links-0",
+        "text": "放慢看，柜体这一侧有两个支点。",
+        "start_frame": 418,
+        "deadline_frame": 531,
+        "knowledge_ids": [
+          "links"
+        ]
+      },
+      {
+        "id": "links-1",
+        "text": "两片连杆一起摆，门边转动的时候，也会跟着挪动。",
+        "start_frame": 536,
+        "deadline_frame": 672,
+        "knowledge_ids": [
+          "links"
+        ]
+      },
+      {
+        "id": "compare-0",
+        "text": "左边用图里这个固定轴，门边会扫进柜角。",
+        "start_frame": 675,
+        "deadline_frame": 806,
+        "knowledge_ids": [
+          "compare"
+        ]
+      },
+      {
+        "id": "compare-1",
+        "text": "右边的连杆让门边换了一条路，从柜角旁边绕过去。",
+        "start_frame": 812,
+        "deadline_frame": 960,
+        "knowledge_ids": [
+          "compare"
+        ]
+      },
+      {
+        "id": "fit-0",
+        "text": "所以换厚门时，要一起核对铰链的安装位置和厂家的净空表。",
+        "start_frame": 970,
+        "deadline_frame": 1166,
+        "knowledge_ids": [
+          "fit"
+        ]
+      }
+    ],
+    "frame_count": 1170
+  },
+  "pacing": {
+    "cabinet": {
+      "watch_task": "柜门打开后，门边绕开柜体的前角",
+      "mechanical_event": "柜门打开后，门边绕开柜体的前角",
+      "camera_reason": "留出柜角、门边和当前动作所需的空间。",
+      "exit_condition": "解释所需的安装参照或轨迹已经出现。",
+      "increments": [
+        {
+          "id": "cabinet",
+          "discovery": "柜门打开后，门边绕开柜体的前角",
+          "evidence": "research.md",
+          "frames": [
+            22,
+            186
+          ],
+          "knowledge_id": "cabinet"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "cabinet-answer",
+          "kind": "answer",
+          "description": "柜门打开后，门边绕开柜体的前角",
+          "frames": [
+            22,
+            23
+          ],
+          "opening": true
+        }
+      ]
+    },
+    "cup": {
+      "watch_task": "柜侧的底座和门里的铰杯被两条支链连在一起",
+      "mechanical_event": "柜侧的底座和门里的铰杯被两条支链连在一起",
+      "camera_reason": "留出柜角、门边和当前动作所需的空间。",
+      "exit_condition": "解释所需的安装参照或轨迹已经出现。",
+      "increments": [
+        {
+          "id": "cup",
+          "discovery": "柜侧的底座和门里的铰杯被两条支链连在一起",
+          "evidence": "research.md",
+          "frames": [
+            208,
+            414
+          ],
+          "knowledge_id": "cup"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "cup-answer",
+          "kind": "answer",
+          "description": "柜侧的底座和门里的铰杯被两条支链连在一起",
+          "frames": [
+            208,
+            209
+          ],
+          "opening": true
+        }
+      ]
+    },
+    "links": {
+      "watch_task": "两个装在不同位置的支点一起改变门板的方向和位置",
+      "mechanical_event": "两个装在不同位置的支点一起改变门板的方向和位置",
+      "camera_reason": "留出柜角、门边和当前动作所需的空间。",
+      "exit_condition": "解释所需的安装参照或轨迹已经出现。",
+      "increments": [
+        {
+          "id": "links",
+          "discovery": "两个装在不同位置的支点一起改变门板的方向和位置",
+          "evidence": "research.md",
+          "frames": [
+            436,
+            672
+          ],
+          "knowledge_id": "links"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "links-answer",
+          "kind": "answer",
+          "description": "两个装在不同位置的支点一起改变门板的方向和位置",
+          "frames": [
+            436,
+            437
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "compare": {
+      "watch_task": "同一门边在两种机构下走不同的扫掠路径",
+      "mechanical_event": "同一门边在两种机构下走不同的扫掠路径",
+      "camera_reason": "留出柜角、门边和当前动作所需的空间。",
+      "exit_condition": "解释所需的安装参照或轨迹已经出现。",
+      "increments": [
+        {
+          "id": "compare",
+          "discovery": "同一门边在两种机构下走不同的扫掠路径",
+          "evidence": "research.md",
+          "frames": [
+            694,
+            966
+          ],
+          "knowledge_id": "compare"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "compare-answer",
+          "kind": "answer",
+          "description": "同一门边在两种机构下走不同的扫掠路径",
+          "frames": [
+            694,
+            695
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "fit": {
+      "watch_task": "回到真实安装语境，避让受安装尺寸影响",
+      "mechanical_event": "回到真实安装语境，避让受安装尺寸影响",
+      "camera_reason": "留出柜角、门边和当前动作所需的空间。",
+      "exit_condition": "解释所需的安装参照或轨迹已经出现。",
+      "increments": [
+        {
+          "id": "fit",
+          "discovery": "回到真实安装语境，避让受安装尺寸影响",
+          "evidence": "research.md",
+          "frames": [
+            988,
+            1170
+          ],
+          "knowledge_id": "fit"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "fit-answer",
+          "kind": "answer",
+          "description": "回到真实安装语境，避让受安装尺寸影响",
+          "frames": [
+            988,
+            989
+          ],
+          "opening": false
+        }
+      ]
+    }
+  },
+  "creative": {
+    "phenomenon": "柜门打开后，门边绕开柜体的前角",
+    "question": "柜门明明贴着柜体，打开的时候，门边怎么绕过这个角？",
+    "decision": "用真实安装照确定材质和柜口参照。从整机进入铰杯，再用可跟踪的门边轨迹对照。",
+    "research": {
+      "path": "research.md",
+      "sha256": "6fa6e53b8fa02d27261e79d198dbeb9caa664e3018c087ec6110baa50a84a6ab"
+    },
+    "selection_domain": {
+      "primary": "家具五金和运动转换",
+      "basis": "门边位置随四杆机构转动而变化",
+      "intended_audience": "遇到柜门擦边或对隐藏铰链好奇的观众"
+    },
+    "operations": {
+      "observations": [],
+      "uncertainty": "柜门避让的直接受众需求 UNKNOWN。",
+      "hypothesis": "先让观众看到实际柜角，随后从局部轨迹得到第二个答案。",
+      "verification": "观察抖音同龄播放、五秒留存、后段留存及收藏。"
+    }
+  }
+}

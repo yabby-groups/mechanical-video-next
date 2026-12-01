@@ -40,10 +40,14 @@ PYTHONPATH=. uv run python examples/door-handle-return/cinematic_edit.py \
 
 ## 单集制作
 
-新建的场景使用 `produce --episode`。在 edit 中用 `"visual_pipeline": 2` 固定本集采用的视觉版本。历史 edit 省略该字段时沿用原脚本和编码设置。场景在设定尺寸、完成机械求值并准备输出后调用 `blender/episode_quality.py` 的 `configure(scene)`。共享入口记录实际 Blender 引擎、采样值、色彩管理和 JPEG 设置。预演用 Draft 6，常规正式镜头用 Standard 32。只有真实样片显示收益时，通过镜头的 `render_quality` 选择 Premium 64 或 Hero 128。单集正式 FFmpeg 源片用 CRF 14，合成用 CRF 15。Remotion 图解继续用现有渲染器。
+新建联合时间轴单集直接使用 `produce --episode`。正式入口在 Blender 开始出图时应用场景画质，默认 Draft 6 预演及 Standard 32 正式渲染。真实片段显示收益时，可选 Premium 64 或 Hero 128。正式 FFmpeg 源片用 CRF 14，合成用 CRF 15。历史单集保留旧默认值和逐镜缓存。已有的 `visual_pipeline: 2` 仍使用原 `configure(scene)`。有特殊复现需要时，可显式固定 1、2 或 3。Remotion 图解继续用既有渲染器。
 
 `blender/cinematic.py` 提供按材料族选择的 PBR 表面、可复位的对象级材质槽替换、仅参与渲染的倒角、矩形面积灯和跟踪目标相机。材质族由型号证据和镜头用途决定。表面尺度用 `mm_per_unit` 与局部毫米方向传入。未知材质用 `illustrative=True`，技术高亮留给材质槽或已有图解。关键接触、孔轴配合和装配缝的真实尺度保留在受证据约束的模型中。
 
-在同一动作中更换机位时，两段可以取同一 Blender 源片的不同帧区间，或取共享动作绑定的各机位源片。沿联合时间轴填写 `actions`、`action_views` 和 `source_start_frame`。保持实际播放速度，按真实动作时点安排画面和拟音。成片的机械报告提供切点前一帧与后一帧的零基索引和共用动作 ID。用解码画面检查构图和辨认线索，用已有机械报告检查动作状态。独立声音和视觉审查记录实际覆盖。
+用 `blender/product_visuals.py` 将实物照片可辨的轮廓和横截面写成放样站点。确认模型焦距及手机上的辨识度后再细化近处的轮廓、翻边、销端与接缝。表面替换件保留父级和机械来源，对接触有影响的几何依实际模型核验。按产品选择布景和材料，握套、暖色木柜、装配金属分别在实际片里判断。将用到的共享几何脚本登记在 `scene_inputs`。
+
+让切点或连续运镜共享一个可定位的观察对象，例如铰杯、钉芯轴线或阀帽密封缘。透视相机可用 `observe` 指定该点在手机画幅上的位置。机位随接触关系移动或换到能看到新关系的方向。分离件应沿资料支持的路径移动。对交叠遮挡较多的外壳可以使用已有 `science_scene.opacity_tracks` 逐步打开观察面，沿用其材质副本和透明度动画。
+
+在同一动作中更换机位时，两段可以取同一 Blender 源片的不同帧区间，或取共享动作绑定的各机位源片。沿联合时间轴填写 `actions`、`action_views` 和 `source_start_frame`。保持实际播放速度，按真实动作时点安排画面和拟音。成片的机械报告提供切点前一帧与后一帧的零基索引和共用动作 ID。正常动稿同时生成切点前后原速 MP4，窗口及输出帧范围绑定预演的 SHA-256。用解码画面核对共同部件、遮挡、前后关系和方向。确认有问题时修复源场景并复查相邻切点。独立声音和视觉审查记录实际覆盖。
 
 GESIPA NTX 单集在 36 秒用同源时钟从握柄全景直接切到盲侧微距。在相同机位范围拨近鼻嘴和钉芯，增大盲侧鼓包的画面占比。片尾同一构图容纳两种板厚。三组历史题材 A/B 和制作成本见实证报告。 [实证报告](productions/visual-quality-upgrade-20261201.md)
