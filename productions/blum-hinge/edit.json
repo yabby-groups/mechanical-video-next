@@ -1,0 +1,89 @@
+{
+  "title": "柜门明明贴着柜体，打开的时候，门边怎么绕过这个角？",
+  "output": "柜门怎么绕开柜角.mp4",
+  "composition": "ffmpeg",
+  "timeline": "timeline.json",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "cabinet",
+      "frames": 186,
+      "scene_shot": 0,
+      "scene_inputs": [
+        "kinematics.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "cup",
+      "frames": 228,
+      "scene_shot": 1,
+      "scene_inputs": [
+        "kinematics.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "links",
+      "frames": 258,
+      "scene_shot": 2,
+      "scene_inputs": [
+        "kinematics.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.5,
+          3.7,
+          "四杆机构 · 定性示意"
+        ]
+      ]
+    },
+    {
+      "id": "compare",
+      "frames": 294,
+      "scene_shot": 3,
+      "scene_inputs": [
+        "kinematics.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.15,
+          9.75,
+          "设定单轴位置                 四杆避让（定性示意）"
+        ]
+      ]
+    },
+    {
+      "id": "fit",
+      "frames": 204,
+      "scene_shot": 4,
+      "scene_inputs": [
+        "kinematics.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}
