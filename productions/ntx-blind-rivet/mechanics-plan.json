@@ -1,0 +1,82 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "9fcd505527777aedf6fa8026304e22ddf657715a64ad4eb1f0dd3d2bcdc00943"
+  },
+  "verifier_sha256": "3ec0af1c1adcb5c4fadc50cbee045905c4e6a84b740e37ba30d47886aee9bd93",
+  "claims": {
+    "setting": {
+      "quote": "两片夹爪拉动钉芯。钉芯头推动盲侧铆体变形",
+      "source": "GESIPA Structure of a blind rivet",
+      "expectation": "Blind sleeve changes shape with axial mandrel travel."
+    }
+  },
+  "shots": {
+    "85e83fb6bc6091e624773fbcdf565317827280e972633fcc3f63d1ca5fc605e5": {
+      "kind": "core",
+      "relations": {
+        "setting": {
+          "channels": [
+            "flange_tip",
+            "sleeve_upset"
+          ]
+        }
+      }
+    },
+    "20f00e77ed0794c2392522f50e1e5fac524075594fbe62ef3e6dcc18533ac111": {
+      "kind": "core",
+      "relations": {
+        "setting": {
+          "channels": [
+            "flange_tip",
+            "sleeve_upset"
+          ]
+        }
+      }
+    },
+    "fd0510ff93943aeaeb493198c79b7aae87abaee01add5bd13f760475368f86e8": {
+      "kind": "core",
+      "relations": {
+        "setting": {
+          "channels": [
+            "flange_tip",
+            "sleeve_upset"
+          ]
+        }
+      }
+    },
+    "3195822e353baba8bc65a9d7f8eafd0003a282e281eabeb16e7a119808ad0bac": {
+      "kind": "core",
+      "relations": {
+        "setting": {
+          "channels": [
+            "flange_tip",
+            "sleeve_upset"
+          ]
+        }
+      }
+    },
+    "0e79bf1d78a53210c94bd9a621d0b38ec999684b9d5d94332555062a958f90f3": {
+      "kind": "core",
+      "relations": {
+        "setting": {
+          "channels": [
+            "flange_tip",
+            "sleeve_upset"
+          ]
+        }
+      }
+    },
+    "990d166da63a1628723fbd36595a8969fa347b4098af0acb55dbd9c208601b8c": {
+      "kind": "core",
+      "relations": {
+        "setting": {
+          "channels": [
+            "flange_tip",
+            "sleeve_upset"
+          ]
+        }
+      }
+    }
+  }
+}
