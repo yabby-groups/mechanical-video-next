@@ -1,0 +1,367 @@
+{
+  "plan": {
+    "frame_count": 2280,
+    "shots": [
+      {
+        "id": "one-side",
+        "start_frame": 0,
+        "end_frame": 390
+      },
+      {
+        "id": "under-the-shell",
+        "start_frame": 390,
+        "end_frame": 750
+      },
+      {
+        "id": "grip-and-pull",
+        "start_frame": 750,
+        "end_frame": 1080,
+        "source_start_frame": 0,
+        "action_views": {
+          "setting": 0
+        }
+      },
+      {
+        "id": "upset-and-break",
+        "start_frame": 1080,
+        "end_frame": 1500,
+        "source_start_frame": 330,
+        "action_views": {
+          "setting": 330
+        }
+      },
+      {
+        "id": "two-heads",
+        "start_frame": 1500,
+        "end_frame": 1860
+      },
+      {
+        "id": "grip-range",
+        "start_frame": 1860,
+        "end_frame": 2280
+      }
+    ],
+    "narration": [
+      {
+        "id": "one-side-1",
+        "start_frame": 5,
+        "deadline_frame": 124,
+        "text": "只摸得到一面，怎么把两片金属铆在一起？",
+        "knowledge_ids": [
+          "one-side"
+        ]
+      },
+      {
+        "id": "one-side-2",
+        "start_frame": 128,
+        "deadline_frame": 230,
+        "text": "这把拉铆钳从正面套住细长的钉芯。",
+        "knowledge_ids": [
+          "one-side"
+        ]
+      },
+      {
+        "id": "one-side-3",
+        "start_frame": 234,
+        "deadline_frame": 358,
+        "text": "真正锁住两块板的，却是背后鼓起的一圈铝。",
+        "knowledge_ids": [
+          "one-side"
+        ]
+      },
+      {
+        "id": "under-the-shell-1",
+        "start_frame": 395,
+        "deadline_frame": 519,
+        "text": "先拆开钳头。最下面这个六角件是鼻嘴。",
+        "knowledge_ids": [
+          "under-the-shell"
+        ]
+      },
+      {
+        "id": "under-the-shell-2",
+        "start_frame": 523,
+        "deadline_frame": 722,
+        "text": "套筒里有两片带齿的夹爪。它们咬住钉芯，鼻嘴顶住铆钉的凸缘。",
+        "knowledge_ids": [
+          "under-the-shell"
+        ],
+        "subtitles": [
+          {
+            "text": "套筒里有两片带齿的夹爪。",
+            "offset_samples": 0
+          },
+          {
+            "text": "它们咬住钉芯，鼻嘴顶住铆钉的凸缘。",
+            "offset_samples": 115968
+          }
+        ]
+      },
+      {
+        "id": "grip-and-pull-1",
+        "start_frame": 755,
+        "deadline_frame": 865,
+        "text": "合拢手柄，中间的杠杆带动夹爪套筒。",
+        "knowledge_ids": [
+          "grip-and-pull"
+        ]
+      },
+      {
+        "id": "grip-and-pull-2",
+        "start_frame": 869,
+        "deadline_frame": 1051,
+        "text": "鼻嘴位置不动，夹爪拉着钉芯往上走。两边的力都来自这次握紧。",
+        "knowledge_ids": [
+          "grip-and-pull"
+        ],
+        "subtitles": [
+          {
+            "text": "鼻嘴位置不动，夹爪拉着钉芯往上走。",
+            "offset_samples": 0
+          },
+          {
+            "text": "两边的力都来自这次握紧。",
+            "offset_samples": 167904
+          }
+        ]
+      },
+      {
+        "id": "upset-and-break-1",
+        "start_frame": 1085,
+        "deadline_frame": 1225,
+        "text": "看板后面。钉芯头顶住铆体，把空心铝管撑鼓。",
+        "knowledge_ids": [
+          "upset-and-break"
+        ]
+      },
+      {
+        "id": "upset-and-break-2",
+        "start_frame": 1229,
+        "deadline_frame": 1379,
+        "text": "两片板被夹紧后，继续拉，钉芯从预先做细的地方断开。",
+        "knowledge_ids": [
+          "upset-and-break"
+        ]
+      },
+      {
+        "id": "upset-and-break-3",
+        "start_frame": 1383,
+        "deadline_frame": 1478,
+        "text": "钳子带走长的那段，钉头留在铆体里。",
+        "knowledge_ids": [
+          "upset-and-break"
+        ]
+      },
+      {
+        "id": "two-heads-1",
+        "start_frame": 1505,
+        "deadline_frame": 1684,
+        "text": "现在从底下看。这个鼓包，是安装时在看不见的一侧形成的第二个头。",
+        "knowledge_ids": [
+          "two-heads"
+        ],
+        "subtitles": [
+          {
+            "text": "现在从底下看。这个鼓包，",
+            "offset_samples": 0
+          },
+          {
+            "text": "是安装时在看不见的一侧形成的第二个头。",
+            "offset_samples": 110688
+          }
+        ]
+      },
+      {
+        "id": "two-heads-2",
+        "start_frame": 1688,
+        "deadline_frame": 1829,
+        "text": "上面的凸缘和下面的鼓包，合起来夹住这两片金属。",
+        "knowledge_ids": [
+          "two-heads"
+        ]
+      },
+      {
+        "id": "grip-range-1",
+        "start_frame": 1865,
+        "deadline_frame": 1963,
+        "text": "所以选铆钉，要看两片板加起来有多厚。",
+        "knowledge_ids": [
+          "grip-range"
+        ]
+      },
+      {
+        "id": "grip-range-2",
+        "start_frame": 1967,
+        "deadline_frame": 2115,
+        "text": "铆体得露出足够一截，才有材料在另一侧变成鼓包。",
+        "knowledge_ids": [
+          "grip-range"
+        ]
+      },
+      {
+        "id": "grip-range-3",
+        "start_frame": 2119,
+        "deadline_frame": 2250,
+        "text": "一个孔，一次握紧，就能在够不到的背面做出第二个头。",
+        "knowledge_ids": [
+          "grip-range"
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "setting",
+        "start_frame": 750,
+        "end_frame": 1500,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "b6e3094772b599998e529febcd21769f0018efb13da8a844c7f0af38ce39b2de"
+        },
+        "start_state": "夹爪待握紧，钉芯完整",
+        "end_state": "盲侧鼓包完成，残芯抽出",
+        "curve": "同一场景连续时间驱动，第二机位在输入之后进入",
+        "constraints": [
+          "鼻嘴支承凸缘",
+          "夹爪与芯轴沿同一方向",
+          "断芯前形成鼓包"
+        ]
+      }
+    ]
+  },
+  "pacing": {
+    "one-side": {
+      "watch_task": "定位钳口与两块薄板",
+      "mechanical_event": "鼻嘴贴到铆钉凸缘",
+      "camera_reason": "整钳和工件同框",
+      "exit_condition": "切向鼻头",
+      "increments": [
+        {
+          "id": "one-side",
+          "frames": [
+            0,
+            390
+          ],
+          "discovery": "鼻嘴贴到铆钉凸缘",
+          "evidence": "定位钳口与两块薄板"
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "under-the-shell": {
+      "watch_task": "看鼻嘴和两爪关系",
+      "mechanical_event": "夹爪套可沿轴取出",
+      "camera_reason": "保留钳头轮廓",
+      "exit_condition": "回到握紧",
+      "increments": [
+        {
+          "id": "under-the-shell",
+          "frames": [
+            390,
+            750
+          ],
+          "discovery": "夹爪套可沿轴取出",
+          "evidence": "看鼻嘴和两爪关系"
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "grip-and-pull": {
+      "watch_task": "追踪手柄到夹爪",
+      "mechanical_event": "夹爪套上移",
+      "camera_reason": "同时看到手柄和工件",
+      "exit_condition": "拉动中进入微距",
+      "increments": [
+        {
+          "id": "grip-and-pull",
+          "frames": [
+            750,
+            1080
+          ],
+          "discovery": "夹爪套上移",
+          "evidence": "追踪手柄到夹爪"
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "upset-and-break": {
+      "watch_task": "观察盲侧",
+      "mechanical_event": "鼓包完成后断芯",
+      "camera_reason": "同一时间轴切到盲侧",
+      "exit_condition": "移开工具",
+      "increments": [
+        {
+          "id": "upset-and-break",
+          "frames": [
+            1080,
+            1500
+          ],
+          "discovery": "鼓包完成后断芯",
+          "evidence": "观察盲侧"
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "two-heads": {
+      "watch_task": "从底侧找第二个头",
+      "mechanical_event": "盲侧鼓包与近侧凸缘留在原位",
+      "camera_reason": "低视角定位接触",
+      "exit_condition": "进入长度示意",
+      "increments": [
+        {
+          "id": "two-heads",
+          "frames": [
+            1500,
+            1860
+          ],
+          "discovery": "盲侧鼓包与近侧凸缘留在原位",
+          "evidence": "从底侧找第二个头"
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "grip-range": {
+      "watch_task": "对照铆体露出长度",
+      "mechanical_event": "厚度改变突出长度",
+      "camera_reason": "保持孔和板面同框",
+      "exit_condition": "退出到应用结论",
+      "increments": [
+        {
+          "id": "grip-range",
+          "frames": [
+            1860,
+            2280
+          ],
+          "discovery": "厚度改变突出长度",
+          "evidence": "对照铆体露出长度"
+        }
+      ],
+      "observation": [],
+      "events": []
+    }
+  },
+  "creative": {
+    "phenomenon": "只能从一边操作却能夹住两面",
+    "question": "盲侧的第二个铆头怎么出现？",
+    "decision": "保留工件与鼻嘴位置。先看机构取出，再看同一次拉动的两种景别。",
+    "research": {
+      "path": "research.md",
+      "sha256": "9fcd505527777aedf6fa8026304e22ddf657715a64ad4eb1f0dd3d2bcdc00943"
+    },
+    "operations": {
+      "observations": [],
+      "uncertainty": "没有本选题的实时同龄数据",
+      "hypothesis": "看清背面鼓包时能解释只用一边的原因",
+      "verification": "对照抖音同年龄期留存与用户关于第二个铆头的反馈",
+      "shot_ids": [
+        "one-side",
+        "upset-and-break"
+      ]
+    }
+  }
+}
