@@ -1,0 +1,181 @@
+{
+  "title": "同一根车轴，车轮为什么可以转得不一样快？",
+  "output": "两只车轮为什么不用一样快.mp4",
+  "composition": "ffmpeg",
+  "timeline": "timeline.json",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "axle",
+      "frames": 360,
+      "scene_shot": 0,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "scene.py"
+      ],
+      "scene": "scene_reveal.py",
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "layout",
+      "frames": 390,
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "steering",
+      "frames": 300,
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "../../blender/production_asset.py",
+        "../../mechanical_video_next/asset_import.py"
+      ],
+      "asset_records": [
+        "steering.asset.json"
+      ],
+      "labels": [
+        [
+          0.35,
+          5.0,
+          "TT-02R A3 替代件 · anjrew / Apache-2.0"
+        ]
+      ]
+    },
+    {
+      "id": "assembly",
+      "frames": 420,
+      "scene_shot": 3,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.35,
+          5.0,
+          "同型四锥齿轮 · 教学剖视"
+        ]
+      ]
+    },
+    {
+      "id": "straight",
+      "frames": 390,
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "scene.py"
+      ],
+      "scene": "scene_reveal.py",
+      "labels": [
+        [
+          0.35,
+          5.0,
+          "直行 · 两侧同速"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "turn",
+      "frames": 450,
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "scene.py"
+      ],
+      "scene": "scene_reveal.py",
+      "labels": [
+        [
+          0.35,
+          5.0,
+          "转弯 · 内侧慢，外侧快"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "held",
+      "frames": 480,
+      "scene_shot": 6,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "scene.py",
+        "scene_reveal.py"
+      ],
+      "scene": "scene_experiment.py",
+      "labels": [
+        [
+          0.35,
+          5.0,
+          "固定左侧 · 同一载架输入"
+        ],
+        [
+          9.28,
+          15.7,
+          "左轮 0 圈                  壳 1 圈                  右轮 2 圈"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "grip",
+      "frames": 450,
+      "scene_shot": 7,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "scene.py",
+        "scene_reveal.py"
+      ],
+      "scene": "scene_experiment.py",
+      "labels": [
+        [
+          0.35,
+          5.0,
+          "单个差速器 · 附着比较示意"
+        ],
+        [
+          6.0,
+          14.7,
+          "两侧扭矩上限同时降低 · 定性示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "return",
+      "frames": 390,
+      "scene_shot": 8,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "topic_id": "open-differential",
+  "product": "Steering bellcrank replacement model for the Tamiya TT-02R chassis",
+  "manufacturer": "Tamiya (host chassis), anjrew (replacement CAD)",
+  "model": "TT-02R A3 steering linkage",
+  "author": "anjrew",
+  "origin": "https://github.com/anjrew/tamiya-tt-02r-cad/tree/c128bb66f95ca55990286d5b2da0a13081ac0deb/A3_steering_linkage",
+  "scope": "Aftermarket geometry for the named steering component. Show independently on a setup bench. Outside the drive train and outside stock-specification claims.",
+  "rights": {
+    "license": "Apache-2.0",
+    "evidence": "https://github.com/anjrew/tamiya-tt-02r-cad/blob/c128bb66f95ca55990286d5b2da0a13081ac0deb/LICENSE",
+    "commercial_render": true,
+    "modify": true,
+    "redistribute_source": true,
+    "attribution": "anjrew, Tamiya TT-02R A3 steering linkage, Apache-2.0. Scene changes include orientation, display scale and material. Retain the license and required notices if redistributing the model."
+  },
+  "source": {
+    "url": "https://raw.githubusercontent.com/anjrew/tamiya-tt-02r-cad/c128bb66f95ca55990286d5b2da0a13081ac0deb/A3_steering_linkage/A3_steering_linkage.stl",
+    "format": ".stl",
+    "unit": "mm",
+    "sha256": "e63756c6fca9da1afc49b90c9c1ab775b41c370125f1ee22b4ddd04b46d8e770"
+  },
+  "assembly": false,
+  "parts": {"steering_bellcrank": "source"},
+  "max_dimension_m": [0.034, 0.042]
+}

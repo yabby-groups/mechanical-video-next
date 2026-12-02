@@ -1,0 +1,809 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "axle",
+        "start_frame": 0,
+        "end_frame": 360,
+        "source_start_frame": 0,
+        "action_views": {
+          "axle": 0
+        }
+      },
+      {
+        "id": "layout",
+        "start_frame": 360,
+        "end_frame": 750,
+        "source_start_frame": 0,
+        "action_views": {
+          "layout": 0
+        }
+      },
+      {
+        "id": "steering",
+        "start_frame": 750,
+        "end_frame": 1050,
+        "source_start_frame": 0
+      },
+      {
+        "id": "assembly",
+        "start_frame": 1050,
+        "end_frame": 1470,
+        "source_start_frame": 0
+      },
+      {
+        "id": "straight",
+        "start_frame": 1470,
+        "end_frame": 1860,
+        "source_start_frame": 0,
+        "action_views": {
+          "straight": 0
+        }
+      },
+      {
+        "id": "turn",
+        "start_frame": 1860,
+        "end_frame": 2310,
+        "source_start_frame": 0,
+        "action_views": {
+          "turn": 0
+        }
+      },
+      {
+        "id": "held",
+        "start_frame": 2310,
+        "end_frame": 2790,
+        "source_start_frame": 0,
+        "action_views": {
+          "held": 0
+        }
+      },
+      {
+        "id": "grip",
+        "start_frame": 2790,
+        "end_frame": 3240,
+        "source_start_frame": 0,
+        "action_views": {
+          "grip": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 3240,
+        "end_frame": 3630,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "axle",
+        "start_frame": 0,
+        "end_frame": 360,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "cfaa2c213baf630995fb238f1dde47b7d8816dfada2e265a0be0ed651ba0a180"
+        },
+        "start_state": "同一车轴装配",
+        "end_state": "同一车轴两端的胎标在弯道中错开",
+        "curve": "等输入与差速的演示约束",
+        "constraints": "左右轮角平均为载架角。"
+      },
+      {
+        "id": "layout",
+        "start_frame": 360,
+        "end_frame": 750,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "cfaa2c213baf630995fb238f1dde47b7d8816dfada2e265a0be0ed651ba0a180"
+        },
+        "start_state": "同一车轴装配",
+        "end_state": "纵轴带到前后差速器，转向另有自己的连杆",
+        "curve": "等输入与差速的演示约束",
+        "constraints": "左右轮角平均为载架角。"
+      },
+      {
+        "id": "straight",
+        "start_frame": 1470,
+        "end_frame": 1860,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "cfaa2c213baf630995fb238f1dde47b7d8816dfada2e265a0be0ed651ba0a180"
+        },
+        "start_state": "同一车轴装配",
+        "end_state": "直行时小锥轮跟随壳体，在横轴上保持同一相位",
+        "curve": "等输入与差速的演示约束",
+        "constraints": "左右轮角平均为载架角。"
+      },
+      {
+        "id": "turn",
+        "start_frame": 1860,
+        "end_frame": 2310,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "cfaa2c213baf630995fb238f1dde47b7d8816dfada2e265a0be0ed651ba0a180"
+        },
+        "start_state": "同一车轴装配",
+        "end_state": "载架公转时小锥轮再沿横轴自转，左右输出逐渐错开",
+        "curve": "等输入与差速的演示约束",
+        "constraints": "左右轮角平均为载架角。"
+      },
+      {
+        "id": "held",
+        "start_frame": 2310,
+        "end_frame": 2790,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "cfaa2c213baf630995fb238f1dde47b7d8816dfada2e265a0be0ed651ba0a180"
+        },
+        "start_state": "同一车轴装配",
+        "end_state": "左侧固定，壳一圈与右侧两圈可同时数",
+        "curve": "等输入与差速的演示约束",
+        "constraints": "左右轮角平均为载架角。"
+      },
+      {
+        "id": "grip",
+        "start_frame": 2790,
+        "end_frame": 3240,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "cfaa2c213baf630995fb238f1dde47b7d8816dfada2e265a0be0ed651ba0a180"
+        },
+        "start_state": "同一车轴装配",
+        "end_state": "速度差和附着受限由两个状态分别演示",
+        "curve": "等输入与差速的演示约束",
+        "constraints": "左右轮角平均为载架角。"
+      },
+      {
+        "id": "return",
+        "start_frame": 3240,
+        "end_frame": 3630,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "cfaa2c213baf630995fb238f1dde47b7d8816dfada2e265a0be0ed651ba0a180"
+        },
+        "start_state": "同一车轴装配",
+        "end_state": "回到底盘同时定位两根输出轴和中间壳体",
+        "curve": "等输入与差速的演示约束",
+        "constraints": "左右轮角平均为载架角。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "axle-0",
+        "text": "同一根车轴，两只轮子怎么会一个快、一个慢？",
+        "start_frame": 5,
+        "deadline_frame": 174,
+        "knowledge_ids": [
+          "axle"
+        ]
+      },
+      {
+        "id": "axle-1",
+        "text": "看胎边这两条白线，外侧这一圈已经先转过去了。",
+        "start_frame": 180,
+        "deadline_frame": 354,
+        "knowledge_ids": [
+          "axle"
+        ]
+      },
+      {
+        "id": "layout-0",
+        "text": "这是一台田宫四驱遥控车。中间的长轴把动力送向车头和车尾。",
+        "start_frame": 363,
+        "deadline_frame": 550,
+        "knowledge_ids": [
+          "layout"
+        ],
+        "subtitles": [
+          {
+            "text": "这是一台田宫四驱遥控车。",
+            "offset_samples": 0
+          },
+          {
+            "text": "中间的长轴把动力送向车头和车尾。",
+            "offset_samples": 124800
+          }
+        ]
+      },
+      {
+        "id": "layout-1",
+        "text": "转向机构负责让前轮指向弯里，左右轮速的差别要到齿轮箱里看。",
+        "start_frame": 555,
+        "deadline_frame": 744,
+        "knowledge_ids": [
+          "layout"
+        ],
+        "subtitles": [
+          {
+            "text": "转向机构负责让前轮指向弯里，",
+            "offset_samples": 0
+          },
+          {
+            "text": "左右轮速的差别要到齿轮箱里看。",
+            "offset_samples": 144000
+          }
+        ]
+      },
+      {
+        "id": "steering-0",
+        "text": "这一件是适配这系列底盘的转向摆臂替代件。绕这个孔来回摆的是转向。接下来，回到传动。",
+        "start_frame": 758,
+        "deadline_frame": 1038,
+        "knowledge_ids": [
+          "steering"
+        ],
+        "subtitles": [
+          {
+            "text": "这一件是适配这系列底盘的转向摆臂替代件。",
+            "offset_samples": 0
+          },
+          {
+            "text": "绕这个孔来回摆的是转向。",
+            "offset_samples": 192000
+          },
+          {
+            "text": "接下来，回到传动。",
+            "offset_samples": 316800
+          }
+        ]
+      },
+      {
+        "id": "assembly-0",
+        "text": "外面一圈大齿连着壳。左右这两颗锥齿轮，各带一根半轴。",
+        "start_frame": 1059,
+        "deadline_frame": 1257,
+        "knowledge_ids": [
+          "assembly"
+        ],
+        "subtitles": [
+          {
+            "text": "外面一圈大齿连着壳。",
+            "offset_samples": 0
+          },
+          {
+            "text": "左右这两颗锥齿轮，各带一根半轴。",
+            "offset_samples": 105600
+          }
+        ]
+      },
+      {
+        "id": "assembly-1",
+        "text": "剩下两颗小锥轮，共用装在壳里的横轴。壳一转，它们就跟着绕。",
+        "start_frame": 1264,
+        "deadline_frame": 1461,
+        "knowledge_ids": [
+          "assembly"
+        ],
+        "subtitles": [
+          {
+            "text": "剩下两颗小锥轮，",
+            "offset_samples": 0
+          },
+          {
+            "text": "共用装在壳里的横轴。壳一转，它们就跟着绕。",
+            "offset_samples": 177600
+          }
+        ]
+      },
+      {
+        "id": "straight-0",
+        "text": "先看直行。左右的标记同步转，跟壳上的标记同速。",
+        "start_frame": 1480,
+        "deadline_frame": 1658,
+        "knowledge_ids": [
+          "straight"
+        ]
+      },
+      {
+        "id": "straight-1",
+        "text": "小锥轮跟着壳绕了一圈，但在自己的横轴上，没有多转一圈。",
+        "start_frame": 1664,
+        "deadline_frame": 1854,
+        "knowledge_ids": [
+          "straight"
+        ],
+        "subtitles": [
+          {
+            "text": "小锥轮跟着壳绕了一圈，",
+            "offset_samples": 0
+          },
+          {
+            "text": "但在自己的横轴上，没有多转一圈。",
+            "offset_samples": 110400
+          }
+        ]
+      },
+      {
+        "id": "turn-0",
+        "text": "进入弯道，内轮走的路短，它转慢一点。接着盯住小锥轮。",
+        "start_frame": 1868,
+        "deadline_frame": 2064,
+        "knowledge_ids": [
+          "turn"
+        ],
+        "subtitles": [
+          {
+            "text": "进入弯道，内轮走的路短，它转慢一点。",
+            "offset_samples": 0
+          },
+          {
+            "text": "接着盯住小锥轮。",
+            "offset_samples": 139200
+          }
+        ]
+      },
+      {
+        "id": "turn-1",
+        "text": "它一边跟壳绕，一边又在横轴上转。于是内轮少掉的转角，就加到了外轮。",
+        "start_frame": 2070,
+        "deadline_frame": 2304,
+        "knowledge_ids": [
+          "turn"
+        ],
+        "subtitles": [
+          {
+            "text": "它一边跟壳绕，一边又在横轴上转。",
+            "offset_samples": 0
+          },
+          {
+            "text": "于是内轮少掉的转角，就加到了外轮。",
+            "offset_samples": 148800
+          }
+        ]
+      },
+      {
+        "id": "held-0",
+        "text": "把左边固定，再让壳转一整圈。留意右边的白点会回来几次。",
+        "start_frame": 2317,
+        "deadline_frame": 2530,
+        "knowledge_ids": [
+          "held"
+        ]
+      },
+      {
+        "id": "held-1",
+        "text": "两次。左边零圈，右边两圈。两边的平均值正好是壳的一圈。",
+        "start_frame": 2590,
+        "deadline_frame": 2784,
+        "knowledge_ids": [
+          "held"
+        ],
+        "subtitles": [
+          {
+            "text": "两次。",
+            "offset_samples": 0
+          },
+          {
+            "text": "左边零圈，右边两圈。",
+            "offset_samples": 33600
+          },
+          {
+            "text": "两边的平均值正好是壳的一圈。",
+            "offset_samples": 144000
+          }
+        ]
+      },
+      {
+        "id": "grip-0",
+        "text": "也有取舍。轮子空转得快，并不代表它得到的扭矩更大。",
+        "start_frame": 2797,
+        "deadline_frame": 2961,
+        "knowledge_ids": [
+          "grip"
+        ]
+      },
+      {
+        "id": "grip-1",
+        "text": "开放式差速器的两边，扭矩大致相等。打滑那边抓不住，另一边能拿到的驱动力也受限制。",
+        "start_frame": 2974,
+        "deadline_frame": 3231,
+        "knowledge_ids": [
+          "grip"
+        ],
+        "subtitles": [
+          {
+            "text": "开放式差速器的两边，扭矩大致相等。",
+            "offset_samples": 0
+          },
+          {
+            "text": "打滑那边抓不住，",
+            "offset_samples": 153600
+          },
+          {
+            "text": "另一边能拿到的驱动力也受限制。",
+            "offset_samples": 264000
+          }
+        ]
+      },
+      {
+        "id": "return-0",
+        "text": "回到底盘，一根轴给壳输入，两根半轴各带一只轮。",
+        "start_frame": 3248,
+        "deadline_frame": 3429,
+        "knowledge_ids": [
+          "return"
+        ]
+      },
+      {
+        "id": "return-1",
+        "text": "下次看见车子转弯，想象这两只小齿轮。它们既跟着壳绕，也能沿自己的轴转。",
+        "start_frame": 3433,
+        "deadline_frame": 3626,
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "下次看见车子转弯，想象这两只小齿轮。",
+            "offset_samples": 0
+          },
+          {
+            "text": "它们既跟着壳绕，也能沿自己的轴转。",
+            "offset_samples": 168000
+          }
+        ]
+      }
+    ],
+    "frame_count": 3630
+  },
+  "pacing": {
+    "axle": {
+      "watch_task": "同一车轴两端的胎标在弯道中错开",
+      "mechanical_event": "同一车轴两端的胎标在弯道中错开",
+      "camera_reason": "保留当前两件运动参照及其相对方向。",
+      "exit_condition": "当前运动差别出现。",
+      "increments": [
+        {
+          "id": "axle",
+          "discovery": "同一车轴两端的胎标在弯道中错开",
+          "evidence": "research.md",
+          "frames": [
+            45,
+            360
+          ],
+          "knowledge_id": "axle"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "axle-answer",
+          "kind": "answer",
+          "description": "同一车轴两端的胎标在弯道中错开",
+          "frames": [
+            45,
+            46
+          ],
+          "opening": true
+        }
+      ]
+    },
+    "layout": {
+      "watch_task": "纵轴带到前后差速器，转向另有自己的连杆",
+      "mechanical_event": "纵轴带到前后差速器，转向另有自己的连杆",
+      "camera_reason": "保留当前两件运动参照及其相对方向。",
+      "exit_condition": "当前运动差别出现。",
+      "increments": [
+        {
+          "id": "layout",
+          "discovery": "纵轴带到前后差速器，转向另有自己的连杆",
+          "evidence": "research.md",
+          "frames": [
+            384,
+            750
+          ],
+          "knowledge_id": "layout"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "layout-answer",
+          "kind": "answer",
+          "description": "纵轴带到前后差速器，转向另有自己的连杆",
+          "frames": [
+            384,
+            385
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "steering": {
+      "watch_task": "实际导入的替代件围绕主孔转动",
+      "mechanical_event": "实际导入的替代件围绕主孔转动",
+      "camera_reason": "保留当前两件运动参照及其相对方向。",
+      "exit_condition": "当前运动差别出现。",
+      "increments": [
+        {
+          "id": "steering",
+          "discovery": "实际导入的替代件围绕主孔转动",
+          "evidence": "research.md",
+          "frames": [
+            774,
+            1050
+          ],
+          "knowledge_id": "steering"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "steering-answer",
+          "kind": "answer",
+          "description": "实际导入的替代件围绕主孔转动",
+          "frames": [
+            774,
+            775
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "assembly": {
+      "watch_task": "看见一对输出锥轮和载架内另一对小锥轮",
+      "mechanical_event": "看见一对输出锥轮和载架内另一对小锥轮",
+      "camera_reason": "保留当前两件运动参照及其相对方向。",
+      "exit_condition": "当前运动差别出现。",
+      "increments": [
+        {
+          "id": "assembly",
+          "discovery": "看见一对输出锥轮和载架内另一对小锥轮",
+          "evidence": "research.md",
+          "frames": [
+            1074,
+            1470
+          ],
+          "knowledge_id": "assembly"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "assembly-answer",
+          "kind": "answer",
+          "description": "看见一对输出锥轮和载架内另一对小锥轮",
+          "frames": [
+            1074,
+            1075
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "straight": {
+      "watch_task": "直行时小锥轮跟随壳体，在横轴上保持同一相位",
+      "mechanical_event": "直行时小锥轮跟随壳体，在横轴上保持同一相位",
+      "camera_reason": "保留当前两件运动参照及其相对方向。",
+      "exit_condition": "当前运动差别出现。",
+      "increments": [
+        {
+          "id": "straight",
+          "discovery": "直行时小锥轮跟随壳体，在横轴上保持同一相位",
+          "evidence": "research.md",
+          "frames": [
+            1494,
+            1860
+          ],
+          "knowledge_id": "straight"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "straight-answer",
+          "kind": "answer",
+          "description": "直行时小锥轮跟随壳体，在横轴上保持同一相位",
+          "frames": [
+            1494,
+            1495
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "turn": {
+      "watch_task": "载架公转时小锥轮再沿横轴自转，左右输出逐渐错开",
+      "mechanical_event": "载架公转时小锥轮再沿横轴自转，左右输出逐渐错开",
+      "camera_reason": "保留当前两件运动参照及其相对方向。",
+      "exit_condition": "当前运动差别出现。",
+      "increments": [
+        {
+          "id": "turn",
+          "discovery": "载架公转时小锥轮再沿横轴自转，左右输出逐渐错开",
+          "evidence": "research.md",
+          "frames": [
+            1884,
+            2310
+          ],
+          "knowledge_id": "turn"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "turn-answer",
+          "kind": "answer",
+          "description": "载架公转时小锥轮再沿横轴自转，左右输出逐渐错开",
+          "frames": [
+            1884,
+            1885
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "held": {
+      "watch_task": "左侧固定，壳一圈与右侧两圈可同时数",
+      "mechanical_event": "左侧固定，壳一圈与右侧两圈可同时数",
+      "camera_reason": "保留当前两件运动参照及其相对方向。",
+      "exit_condition": "当前运动差别出现。",
+      "increments": [
+        {
+          "id": "held",
+          "discovery": "左侧固定，壳一圈与右侧两圈可同时数",
+          "evidence": "research.md",
+          "frames": [
+            2334,
+            2790
+          ],
+          "knowledge_id": "held"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "held-answer",
+          "kind": "answer",
+          "description": "左侧固定，壳一圈与右侧两圈可同时数",
+          "frames": [
+            2334,
+            2335
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "grip": {
+      "watch_task": "速度差和附着受限由两个状态分别演示",
+      "mechanical_event": "速度差和附着受限由两个状态分别演示",
+      "camera_reason": "保留当前两件运动参照及其相对方向。",
+      "exit_condition": "当前运动差别出现。",
+      "increments": [
+        {
+          "id": "grip",
+          "discovery": "速度差和附着受限由两个状态分别演示",
+          "evidence": "research.md",
+          "frames": [
+            2814,
+            3240
+          ],
+          "knowledge_id": "grip"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "grip-answer",
+          "kind": "answer",
+          "description": "速度差和附着受限由两个状态分别演示",
+          "frames": [
+            2814,
+            2815
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "return": {
+      "watch_task": "回到底盘同时定位两根输出轴和中间壳体",
+      "mechanical_event": "回到底盘同时定位两根输出轴和中间壳体",
+      "camera_reason": "保留当前两件运动参照及其相对方向。",
+      "exit_condition": "当前运动差别出现。",
+      "increments": [
+        {
+          "id": "return",
+          "discovery": "回到底盘同时定位两根输出轴和中间壳体",
+          "evidence": "research.md",
+          "frames": [
+            3264,
+            3630
+          ],
+          "knowledge_id": "return"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "return-answer",
+          "kind": "answer",
+          "description": "回到底盘同时定位两根输出轴和中间壳体",
+          "frames": [
+            3264,
+            3265
+          ],
+          "opening": false
+        }
+      ]
+    }
+  },
+  "creative": {
+    "phenomenon": "同一车轴两端的胎标在弯道中错开",
+    "question": "同一根车轴，车轮为什么可以转得不一样快？",
+    "decision": "从轮标错开进入齿轮箱，同角度比较同速与差速，再数停止一侧时的圈数。",
+    "research": {
+      "path": "research.md",
+      "sha256": "7bd18d7e689ab27f833e1d2c181b0074bc44d66dc0b4449aa80eb6f9df85c163"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "921a83b8d52f376ad6907fcff339f5d1d52f3f40da9d97706c1e9d8ce79bccb1"
+    },
+    "selection_domain": {
+      "primary": "车辆传动",
+      "basis": "载架与两路输出轮速",
+      "intended_audience": "开车、玩遥控车或对传动有兴趣的人"
+    },
+    "topic_selection": {
+      "decision": {
+        "topic": "open-differential",
+        "mode": "exploration",
+        "decided_at": "2026-12-02T10:05:00+08:00",
+        "stock_hypothesis": "频道历史有精密传动兴趣，差速器分层需求待测。",
+        "growth_hypothesis": "轮胎标记让非粉丝看到一根车轴两边的速度差。",
+        "verification": "抖音 24、72、168 小时留存、收藏、归因关注与播放。",
+        "uncertainty": "近期题材分层需求缺测。",
+        "compared": [
+          {
+            "topic": "open-differential",
+            "content": "从轮速到锥齿，再到附着边界。",
+            "feasibility": "原厂确认底盘和齿轮组，运动约束可核。",
+            "disposition": "本轮制作。"
+          },
+          {
+            "topic": "manual-transmission-synchronizer",
+            "content": "滑套先被挡住。",
+            "feasibility": "接触在实物中的连续状态需补。",
+            "disposition": "后移。"
+          },
+          {
+            "topic": "click-torque-wrench",
+            "content": "咔嗒后继续加力仍能过扭。",
+            "feasibility": "同件触发内部需补。",
+            "disposition": "后移。"
+          }
+        ]
+      }
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "../../docs/plans/operations-growth-review-20261201.md",
+            "sha256": "467f80e4d17a783fd35983fccf63a34ec33be8d7a04e0c9cc61eb3c34c107d9c"
+          },
+          "location": "11 月 21–30 日抖音窗口",
+          "finding": "前五秒较好的打印机与胡椒仍在六百播放以内，皂液泵八个归因关注。",
+          "implication": "早段轮速反差之后留固定单侧实验和附着取舍。"
+        }
+      ],
+      "hypothesis": "从可计数的差异进入结构，再给一个能复述的停轮实验。",
+      "verification": "比较抖音 24、72、168 小时五秒和后段留存、收藏、播放和关注。",
+      "shot_ids": [
+        "axle",
+        "held",
+        "grip"
+      ]
+    }
+  }
+}
