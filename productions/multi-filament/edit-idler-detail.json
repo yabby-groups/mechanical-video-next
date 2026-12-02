@@ -1,0 +1,147 @@
+{
+  "title": "3D打印机只有一个喷嘴，怎么自动换色？",
+  "output": "3D打印机只有一个喷嘴，怎么自动换色-送料微距版.mp4",
+  "timeline": "timeline.json",
+  "composition": "ffmpeg",
+  "preview_step": 5,
+  "bgm": "assets/audio/bgm/starter/quiet-link-technology.flac",
+  "shots": [
+    {
+      "id": "one-nozzle",
+      "frames": 330,
+      "source_frames": 330,
+      "scene_shot": 0,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": []
+    },
+    {
+      "id": "selector",
+      "frames": 405,
+      "source_frames": 405,
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          5.3,
+          "剖视回看 · 五路入口"
+        ],
+        [
+          6.2,
+          9.5,
+          "横移选择器"
+        ]
+      ]
+    },
+    {
+      "id": "idler",
+      "frames": 507,
+      "source_frames": 507,
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          2.6,
+          7.9,
+          "共轴送料轮"
+        ],
+        [
+          9.0,
+          13.1,
+          "压紧第三路"
+        ]
+      ],
+      "scene": "scene_idler_detail.py"
+    },
+    {
+      "id": "clearance",
+      "frames": 467,
+      "source_frames": 467,
+      "scene_shot": 3,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          2.25,
+          "换色回看 · 退旧线"
+        ],
+        [
+          2.3,
+          6.0,
+          "检测点"
+        ],
+        [
+          6.05,
+          9.8,
+          "让出横移空间"
+        ]
+      ]
+    },
+    {
+      "id": "handoff",
+      "frames": 392,
+      "source_frames": 392,
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.5,
+          5.0,
+          "SuperFINDA"
+        ],
+        [
+          7.0,
+          11.8,
+          "打印头送料轮"
+        ]
+      ],
+      "scene": "scene_handoff.py"
+    },
+    {
+      "id": "purge",
+      "frames": 458,
+      "source_frames": 458,
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          8.5,
+          12.1,
+          "清料塔"
+        ]
+      ]
+    }
+  ]
+}
