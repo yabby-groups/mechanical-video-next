@@ -1,0 +1,78 @@
+{
+  "fps": 30,
+  "frames": 1849,
+  "fade_out": 0.18,
+  "source_grid": {
+    "bpm": 125,
+    "anchor": 0.34,
+    "meter": 4,
+    "downbeat_offset": 0
+  },
+  "phrase_evidence": {
+    "grid": "125 BPM and 62.5 half-time candidates from autocorrelation. The strongest recurring bass peaks around 2.26, 4.17, 6.09, 8.025 and 9.94 support the inferred four-beat grouping. Chosen phase is editorial, with meter unverified by human listening.",
+    "buildup": [
+      0.34,
+      17.62
+    ],
+    "brief_energy_dip": [
+      16.5,
+      17.5
+    ],
+    "climax": [
+      19.54,
+      32.94
+    ],
+    "tail": [
+      32.94,
+      34.76
+    ],
+    "loop_candidates": [
+      [
+        2.26,
+        17.62
+      ],
+      [
+        19.54,
+        31.06
+      ]
+    ],
+    "ending": "Keep the original decaying tail through 34.76 s and attenuate only its final 180 ms."
+  },
+  "parts": [
+    {
+      "name": "Opening and first buildup",
+      "start": 0,
+      "end": 17.602
+    },
+    {
+      "name": "Repeat 8 bars and continue through first chorus",
+      "start": 2.242,
+      "end": 31.042,
+      "crossfade": 0.028
+    },
+    {
+      "name": "Repeat 6 chorus bars and continue through original ending",
+      "start": 19.522,
+      "end": 34.76,
+      "crossfade": 0.028
+    }
+  ],
+  "expansion": {
+    "start": 0,
+    "end": 34.76,
+    "loops": [
+      {
+        "name": "Loop buildup",
+        "start": 2.242,
+        "end": 17.602,
+        "crossfade": 0.028
+      },
+      {
+        "name": "Loop chorus",
+        "start": 19.522,
+        "end": 31.042,
+        "crossfade": 0.028
+      }
+    ]
+  }
+}
