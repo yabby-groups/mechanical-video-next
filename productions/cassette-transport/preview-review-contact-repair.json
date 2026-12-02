@@ -1,0 +1,199 @@
+{
+  "media_sha256": "6813e2bfb775a1f5e5dd76111b1ff3212d06313721eeff50c31e51eca9f18181",
+  "retention_2s": {
+    "coverage": "sampled_picture",
+    "conclusion": "双仓面板和右仓的两卷磁带同框。",
+    "evidence": [
+      {
+        "time_range": [
+          0.9,
+          1.02
+        ],
+        "observation": "右仓露出两卷，左仓保持产品参照。"
+      }
+    ]
+  },
+  "retention_5s": {
+    "coverage": "sampled_picture",
+    "conclusion": "右仓被取为观察主体，旁白字幕给出速度问题。",
+    "evidence": [
+      {
+        "time_range": [
+          2.7,
+          5
+        ],
+        "observation": "字幕提出为什么声音不随着收带变快。"
+      }
+    ]
+  },
+  "opening_context": {
+    "product_context": {
+      "time_range": [
+        0.9,
+        1.02
+      ],
+      "status": "OBSERVED",
+      "observation": "双仓轮廓、按键和右仓磁带同框。",
+      "coverage": "sampled_picture"
+    },
+    "mechanism_location": {
+      "time_range": [
+        7,
+        18
+      ],
+      "status": "OBSERVED",
+      "observation": "从右仓进到盒内，卷盘和中间磁头方向一致。",
+      "coverage": "sampled_picture"
+    },
+    "phenomenon": {
+      "time_range": [
+        0.9,
+        8.6
+      ],
+      "status": "OBSERVED",
+      "observation": "收带半径从小变大，随后沿相同带路解释。",
+      "coverage": "sampled_picture"
+    },
+    "muted_phone": {
+      "time_range": [
+        1,
+        7
+      ],
+      "status": "OBSERVED",
+      "observation": "384像素上能分辨左右卷以及卡座边框。",
+      "coverage": "phone_sampled_picture"
+    },
+    "first_narration": "UNKNOWN",
+    "terminology": "UNKNOWN"
+  },
+  "knowledge_progression": {
+    "coverage": "sampled_picture",
+    "conclusion": "带路、卷径对照、夹点、飞轮、收带分工及快进依次有各自画面。",
+    "evidence": [
+      {
+        "time_range": [
+          15.5,
+          18
+        ],
+        "observation": "左盘、磁头、右侧夹点和收带盘可定位。"
+      },
+      {
+        "time_range": [
+          26.5,
+          30
+        ],
+        "observation": "相同卷角下两个长度条差异明显。"
+      },
+      {
+        "time_range": [
+          36.5,
+          46.5
+        ],
+        "observation": "轴与轮夹住同一条带，镜头推进到夹点。"
+      },
+      {
+        "time_range": [
+          54,
+          61
+        ],
+        "observation": "从夹点改换为飞轮与皮带观察尺度。"
+      },
+      {
+        "time_range": [
+          78,
+          88
+        ],
+        "observation": "快进松开后回到播放夹紧。"
+      }
+    ]
+  },
+  "issues": [
+    {
+      "status": "FIXED",
+      "before_sha256": "918062338740528cf8cf7b003a1621bf79b8fa42ebe255ab7dd36448e2ff3220",
+      "time_range": [
+        0.9,
+        88
+      ],
+      "finding": "首轮将面板和前视带路倒置，和旁白左右方向相反。",
+      "next_step": "按面板的竖直方向锁定相机上方，重看前视和背部切换。",
+      "recheck": "新版0.9、18、44和81秒前视正向，59秒独立展示飞轮与马达。"
+    },
+    {
+      "status": "FIXED",
+      "before_sha256": "990b249491e232a835a2f0471e0130cc4911d040f3e664063bba46d128f4a662",
+      "time_range": [
+        10.33,
+        84
+      ],
+      "finding": "线路边缘在正视时细到难辨，飞轮轮廓干扰正面夹点。",
+      "next_step": "补足带路边缘可见宽度，飞轮只在驱动观察镜头显示。",
+      "recheck": "18秒见盘边与导带线路，44秒夹点突出，59秒独立显示皮带和飞轮，81秒压带轮退出。"
+    },
+    {
+      "status": "FIXED",
+      "before_sha256": "63781d442ac9aea59e5d5c3b7a09b520222f7f49c1042ec9ab358ba1d8ef452f",
+      "time_range": [
+        10.33,
+        84
+      ],
+      "finding": "高清候选的三个近正视镜头把磁带窄边投影成线，转弯处视觉上像断开。",
+      "next_step": "仅在三镜中让示意带边沿路径法线保持可辨厚度。",
+      "recheck": "新旧预演对照18、68、80.7秒，带盘、导轮和夹口间的走带线已连通。"
+    },
+    {
+      "status": "FIXED",
+      "before_sha256": "d6726cc31220cf177c86cce99e32b2ba7d886e73701ef95bbe2da66aca00ba2b",
+      "time_range": [
+        7.5,
+        22.67
+      ],
+      "finding": "左右两侧的悬空折点被误读为真实导向。",
+      "next_step": "按卷面与导向柱共切线布置带面，沿柱面连续包绕。",
+      "recheck": "18 秒可见卷面到两侧导向柱的斜边与下方直线连续相接。"
+    },
+    {
+      "status": "FIXED",
+      "before_sha256": "d6726cc31220cf177c86cce99e32b2ba7d886e73701ef95bbe2da66aca00ba2b",
+      "time_range": [
+        50.16,
+        64.16
+      ],
+      "finding": "主导轴的工作段与飞轮缺少可见连接，磁头失去带路参照。",
+      "next_step": "补主导轴和马达轴的实体轴段。用局部剖视露出同轴件，保留磁头旁的磁带。",
+      "recheck": "54、59 秒核对同轴连接与皮带路径。"
+    },
+    {
+      "status": "FIXED",
+      "before_sha256": "d6726cc31220cf177c86cce99e32b2ba7d886e73701ef95bbe2da66aca00ba2b",
+      "time_range": [
+        69.5,
+        83.5
+      ],
+      "finding": "收卷比较末尾裁掉了供带盘，快进降速与重新夹紧重叠。",
+      "next_step": "拉回同框比较两个卷径，调整快进速度与夹点时序。",
+      "recheck": "约 79.8 秒核快进松开和持续走带，83 秒核闭合。独立半帧测量检查闭合后带面位移。"
+    }
+  ],
+  "coverage_gaps": {
+    "perceptual_listening": "现有执行器不接收音频。",
+    "continuous_viewing": "复核两版实际编码抽帧、手机版抽帧及连续机械求值。",
+    "observation_time": "没有真实连续视听输入。",
+    "causal_order": "按多个抽帧和半帧运动检查复核。",
+    "interaction": "留待正常速度感知与发布实测。"
+  },
+  "user_participation": {
+    "self_found_preview_issues": 3,
+    "self_repaired_preview_issues": 3,
+    "final_user_acceptance": "PENDING",
+    "after_user_review": {
+      "episode_feedback": 1,
+      "error_prompts": 1,
+      "screenshots": 0,
+      "detailed_repair_guidance": 0,
+      "participation_level": "L1"
+    },
+    "self_found_after_user_prompt": 3,
+    "self_repaired_after_user_prompt": 3
+  }
+}
