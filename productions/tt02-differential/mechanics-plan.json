@@ -1,0 +1,175 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "7bd18d7e689ab27f833e1d2c181b0074bc44d66dc0b4449aa80eb6f9df85c163"
+  },
+  "verifier_sha256": "af7dffb6b78b082add4cbcb26d1be518b988c57ba54fd592b7cea567f5d6ea2e",
+  "claims": {
+    "transmission": {
+      "quote": "开放式差速器允许两边输出轴以不同速度转动。",
+      "source": "https://www.eaton.com/us/en-us/products/differentials-traction-control/open-differential.html",
+      "expectation": "两侧转角平均值为载架转角。"
+    }
+  },
+  "shots": {
+    "4a22e34e1e9d7dc50eeb902b6f45f065128e74ae3649571657a1e06b8e467eae": {
+      "kind": "core",
+      "relations": {
+        "transmission": {
+          "channels": [
+            "carrier",
+            "left",
+            "right",
+            "spider"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "left": [
+                  0.3,
+                  1.5
+                ],
+                "right": [
+                  1.6,
+                  3.8
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "a5638153267a5aa256d82edcc7ea960f93616249b9972d5f1b4b631729a0682b": {
+      "kind": "core",
+      "relations": {
+        "transmission": {
+          "channels": [
+            "carrier",
+            "left",
+            "right",
+            "spider"
+          ]
+        }
+      }
+    },
+    "2d025b39940ca48c3cc35633adbec9a45eb855dc9d331d8a05c7e75cff6f84e7": {
+      "kind": "auxiliary",
+      "basis": "用分离装配或独立零件定位，推断范围见研究。"
+    },
+    "b177a8691af71c7fedb9338aa6ce26ac5cb0f099d65b47342a8ce1dca6bebe48": {
+      "kind": "auxiliary",
+      "basis": "用分离装配或独立零件定位，推断范围见研究。"
+    },
+    "008cebda410d34ff341ddaadee9380fa5f87b2b0e699628bcd6ac8219e607805": {
+      "kind": "core",
+      "relations": {
+        "transmission": {
+          "channels": [
+            "carrier",
+            "left",
+            "right",
+            "spider"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "spider": [
+                  -0.0001,
+                  0.0001
+                ],
+                "carrier": [
+                  2.0,
+                  4.0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "96985944b066be1bdc55a06f75e02df9dc0a5a3f97042dcc3f1f92840b415826": {
+      "kind": "core",
+      "relations": {
+        "transmission": {
+          "channels": [
+            "carrier",
+            "left",
+            "right",
+            "spider"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "spider": [
+                  1.0,
+                  4.0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "6ed1e363eefe89af218793c04c816b3c71812fbcde522a9f0417ac8236b46640": {
+      "kind": "core",
+      "relations": {
+        "transmission": {
+          "channels": [
+            "carrier",
+            "left",
+            "right",
+            "spider"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "left": [
+                  -0.0001,
+                  0.0001
+                ],
+                "carrier": [
+                  6.28,
+                  6.29
+                ],
+                "right": [
+                  12.56,
+                  12.58
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "6e0c95f122fe2bbb9aada7d02e7ba79f74075d459a986bd13119eb81fdb28279": {
+      "kind": "core",
+      "relations": {
+        "transmission": {
+          "channels": [
+            "carrier",
+            "left",
+            "right",
+            "spider"
+          ]
+        }
+      }
+    },
+    "76a02a35589e9267dffafa826484f75cd33d0d28bc5b0ca422f97f6f42eb6bae": {
+      "kind": "core",
+      "relations": {
+        "transmission": {
+          "channels": [
+            "carrier",
+            "left",
+            "right",
+            "spider"
+          ]
+        }
+      }
+    }
+  }
+}
