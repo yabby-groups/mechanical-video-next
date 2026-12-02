@@ -20,6 +20,7 @@ from mechanical_video_next.production_contract import (
 from mechanical_video_next.remotion_build import VISUAL_SOURCES, render
 from mechanical_video_next.visual_narrative import validate_graphic
 from mechanical_video_next.workflow import lock
+from .asset_import import asset_dependencies, prepare as prepare_asset, shot_records
 from scripts.common import ROOT, digest, filehash, probe, run, writejson
 from scripts.narration import effective_profile, load_env, sentence, srt_time, synthesize_shot
 
@@ -223,13 +224,14 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
             raise ValueError('scene_shot must be a nonnegative integer')
         source_count = cut.get('source_frames', count)
         key = {'scene': filehash(scene), 'shot': shot, 'frames': source_count, 'fps': FPS}
-        if cut.get('scene_inputs'):
-            key['scene_inputs'] = {name: filehash(episode / name) for name in cut['scene_inputs']}
+        dependencies = asset_dependencies(episode, cut)
+        if dependencies:
+            key['scene_inputs'] = {name: filehash(episode / name) for name in dependencies}
         mechanics = cut.get('mechanics')
         if mechanics is not None:
             executable = blender_executable()
             inputs = [scene, MECHANICS_SCRIPT, episode / mechanics['evidence']]
-            inputs.extend(episode / name for name in cut.get('scene_inputs', ()))
+            inputs.extend(episode / name for name in dependencies)
             key['mechanics'] = {
                 'inputs': {str(path.resolve()): filehash(path) for path in inputs},
                 'blender': [str(executable), executable.stat().st_mtime_ns],
@@ -911,6 +913,8 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
         visual_quality = {p.name: filehash(p) for p in (launcher, CINEMATIC_SCRIPT,
                                                        ROOT / 'blender/render_preflight.py')}
     for cut in cuts:
+        if shot_records(cut) and ('graphic' in cut or 'picture' in cut):
+            raise ValueError('Asset records apply to Blender scene shots')
         if 'render_quality' in cut and (not visual_quality or not isinstance(cut['render_quality'], str)
                                         or cut['render_quality'] not in FORMAL_QUALITY):
             raise ValueError('A formal tier must be standard, premium or hero on a shared visual pipeline')
@@ -984,6 +988,10 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
                         document=document, measured=measured, counts=counts)
 
     def produce_into(work):
+        asset_records = dict.fromkeys(name for shot in cuts[:preview_shots] for name in shot_records(shot))
+        asset_results = {name: prepare_asset(episode / name) for name in asset_records}
+        if asset_records:
+            writejson(work / 'visual-assets.json', asset_results)
         if not modern or (preview_shots is not None and preview_shots < len(cuts)):
             return render_into(work, preview_shots)
 
@@ -998,6 +1006,8 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
                 paths.add(episode / shot['mechanics']['evidence'])
         identity = digest({
             **({'visual_quality': visual_quality} if visual_quality else {}),
+            **({'visual_assets': {name: filehash(Path(result['path']) / 'complete.json')
+                                  for name, result in asset_results.items()}} if asset_results else {}),
             'edit': edit, 'timeline': {key: value for key, value in document.items()
                                       if key not in ('creative', 'pacing')},
             'mechanics': plan.get('shots'),

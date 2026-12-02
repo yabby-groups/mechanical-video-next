@@ -11,7 +11,7 @@ from xml.etree import ElementTree
 
 from .reference_library import canonical_video_id, product_implementations
 from .source_policy import check_identity
-from scripts.common import digest
+from scripts.common import ROOT, digest
 
 VERSION = 1
 MAX_RESPONSE = 1024 * 1024
@@ -28,7 +28,30 @@ def topic_handoff(topic, sources):
         leads.append(dict(url=url, title=source['title'], status='UNKNOWN',
                           license='REFERENCE_ONLY'))
     return dict(topic_id=topic['id'], product=topic['name'], question=topic['question'],
-                evidence_to_check=topic.get('technical_evidence', 'UNKNOWN'), leads=leads)
+                evidence_to_check=topic.get('technical_evidence', 'UNKNOWN'), leads=leads,
+                production_basis=production_basis(topic))
+
+
+def production_basis(topic):
+    """Surface reusable records and the creative evidence needed before committing to a model."""
+    asset_paths = sorted((ROOT / 'productions').glob('*/*.asset.json'))
+    records = []
+    for path in asset_paths:
+        record = json.loads(path.read_text())
+        if record.get('topic_id') == topic['id']:
+            records.append({key: record[key] for key in ('model', 'scope')} |
+                           {'record': str(path.relative_to(ROOT))})
+    return {
+        'registered_assets': records,
+        'asset_search_order': ['project assets', 'manufacturer', 'licensed third party',
+                               'hybrid reconstruction', 'reference-driven reconstruction'],
+        'visual_discoveries': topic.get('depth', []),
+        'develop': ['locate visible mechanical findings and a following design tradeoff',
+                    'check exact model, source rights and use in each planned shot',
+                    'compare representative render angles with actual product references'],
+        'duration_guidance_seconds': {'regular': [60, 180], 'deep': [120, 300]},
+        'short_format': 'Single visible finding, explicit short request or supported experiment',
+    }
 
 
 def search(query):
