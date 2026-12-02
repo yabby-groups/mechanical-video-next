@@ -1,0 +1,830 @@
+[p1 "抖音创作者中心" | space "12月1日君哥拆机器数据复盘"(7): 4 managed, 0 untracked — p1* "抖音创作者中心", p2 "小红书创作服务平台", p3 "小红书创作服务平台", p4 "小红书创作服务平台"]
+root
+  svg_root
+  container
+    container
+      container
+        button [ref=1]
+          image
+            svg_root
+          container
+            text "作品发布"
+            image
+              svg_root
+        menu
+          menuitem [ref=2]
+            image
+              svg_root
+            text "首页"
+          menuitem [ref=3]
+            image
+              svg_root
+            text "内容管理"
+          menuitem [ref=4]
+            image
+              svg_root
+            text "数据中心"
+          menuitem [ref=5]
+            image
+              svg_root
+            text "收入变现"
+          list_item [ref=6]
+            menuitem [ref=7]
+              image
+                svg_root
+              text "创作服务"
+              image "chevron_down"
+                svg_root
+      container
+        container
+          image
+          container "智能创作"
+            button [ref=8]
+              svg_root
+              text "首页"
+            button [ref=9]
+              text "AI分身"
+            button [ref=10]
+              text "随变"
+            button [ref=11]
+              text "世界书"
+            button [ref=12]
+              text "造世界"
+            button [ref=13]
+              text "AI工坊"
+          container
+            button "星光余额 0，打开星光浮层" [ref=14, loc=css:button[aria-label="星光余额 0，打开星光浮层"]]
+              image
+              text "0"
+            container [ref=15]
+        container
+          container
+            container
+              text "内容管理"
+              container
+                button [ref=40]
+                  text "作品 (183)"
+                container [ref=41]
+                  button [ref=42]
+                    text "作品合集 (4)"
+            container
+              comboboxgrouping [ref=43]
+                text "审核状态"
+                image
+                  svg_root
+              comboboxgrouping [ref=44]
+                text "体裁"
+                image
+                  svg_root
+              comboboxgrouping "Choose date" [ref=45]
+                button "发布日期" [ref=46, loc=css:button[aria-label="发布日期"]]
+                  text "发布日期"
+                  image "chevron_down"
+                    svg_root
+              comboboxgrouping "selected" [ref=47]
+                image
+                  image
+                    svg_root
+                text "最新发布"
+                image
+                  svg_root
+              container
+                image
+                  image
+                    svg_root
+                textbox [ref=48, loc=css:input[placeholder="搜索作品标题、正文"]]
+                  text "搜索作品标题、正文"
+              button [ref=49]
+                image
+                text "导出数据"
+          container [ref=50]
+            container
+              container
+                container
+                  text "02:06"
+                  text "置顶"
+                container
+                  container
+                    text "修正带没有电机，谁在收底膜？ 白色留在纸上，透明底膜却被卷回壳里。两卷一边变细、一边变粗，所需的转速比一直在变。看接触处的蓝橙标记怎么�..."
+                    container
+                      container
+                        svg_root
+                        text "编辑作品"
+                        svg_root
+                      container
+                        svg_root
+                        text "设置权限"
+                      container
+                        svg_root
+                        text "取消置顶"
+                      button [ref=51]
+                        svg_root
+                        text "分享"
+                      container
+                        svg_root
+                        text "删除作品"
+                  container
+                    text "2026年11月19日 21:37"
+                    container
+                      image
+                      image
+                      text "已发布"
+                  container
+                    container
+                      text "播放"
+                      text "4321"
+                      svg_root
+                    container
+                      text "点赞"
+                      text "44"
+                      svg_root
+                    container
+                      text "评论"
+                      text "3"
+                      svg_root
+                    container
+                      text "分享"
+                      text "0"
+                      svg_root
+                    container
+                      text "收藏"
+                      text "7"
+                      svg_root
+                    container
+                      text "完播率"
+                      text "2.36%"
+                      svg_root
+                    container
+                      text "2秒跳出率"
+                      text "26.5%"
+                      svg_root
+                    container
+                      text "吸粉量"
+                      text "7"
+                      svg_root
+              container
+                container
+                  text "00:37"
+                  text "置顶"
+                container
+                  container
+                    text "棘轮扳手怎么做到一程传力、一程空回？ 咬住时传力，回扳时越齿，再重新咬合。 看懂棘爪，才明白棘轮扳手为什么能来回拧。 日常机械01｜原理教学..."
+                    container
+                      container
+                        svg_root
+                        text "编辑作品"
+                        svg_root
+                      container
+                        svg_root
+                        text "设置权限"
+                      container
+                        svg_root
+                        text "取消置顶"
+                      button [ref=52]
+                        svg_root
+                        text "分享"
+                      container
+                        svg_root
+                        text "删除作品"
+                  container
+                    text "2026年11月07日 20:24"
+                    container
+                      image
+                      image
+                      text "已发布"
+                  container
+                    container
+                      text "播放"
+                      text "8696"
+                      svg_root
+                    container
+                      text "点赞"
+                      text "52"
+                      svg_root
+                    container
+                      text "评论"
+                      text "4"
+                      svg_root
+                    container
+                      text "分享"
+                      text "4"
+                      svg_root
+                    container
+                      text "收藏"
+                      text "30"
+                      svg_root
+                    container
+                      text "完播率"
+                      text "17.14%"
+                      svg_root
+                    container
+                      text "2秒跳出率"
+                      text "22.89%"
+                      svg_root
+                    container
+                      text "吸粉量"
+                      text "7"
+                      svg_root
+              container
+                container
+                  text "01:47"
+                  text "置顶"
+                container
+                  container
+                    text "只转一台电机，喷头竟然斜着走？ 一台管左右，一台管前后？CoreXY 的两台电机可不是这样分工的。沿着皮带，看两路输入怎样配合，让喷头从斜线走成..."
+                    container
+                      container
+                        svg_root
+                        text "编辑作品"
+                        svg_root
+                      container
+                        svg_root
+                        text "设置权限"
+                      container
+                        svg_root
+                        text "取消置顶"
+                      button [ref=53]
+                        svg_root
+                        text "分享"
+                      container
+                        svg_root
+                        text "删除作品"
+                  container
+                    text "2026年10月31日 20:29"
+                    container
+                      image
+                      image
+                      text "已发布"
+                  container
+                    container
+                      text "播放"
+                      text "2.3万"
+                      svg_root
+                    container
+                      text "点赞"
+                      text "344"
+                      svg_root
+                    container
+                      text "评论"
+                      text "25"
+                      svg_root
+                    container
+                      text "分享"
+                      text "54"
+                      svg_root
+                    container
+                      text "收藏"
+                      text "223"
+                      svg_root
+                    container
+                      text "完播率"
+                      text "2.81%"
+                      svg_root
+                    container
+                      text "2秒跳出率"
+                      text "29.78%"
+                      svg_root
+                    container
+                      text "吸粉量"
+                      text "37"
+                      svg_root
+              container
+                text "01:32"
+                container
+                  container
+                    text "马桶水箱怎么知道该停水了？ 水位一到，浮杯只抬了一点，自来水就停了。那点浮力，怎么关得住进水？ 把阀盖剖开看。浮杯带动摇臂关掉小小的泄压..."
+                    container
+                      container
+                        svg_root
+                        text "编辑作品"
+                        svg_root
+                      container
+                        svg_root
+                        text "设置权限"
+                      container
+                        svg_root
+                        text "作品置顶"
+                      button [ref=54]
+                        svg_root
+                        text "分享"
+                      container
+                        svg_root
+                        text "删除作品"
+                  container
+                    text "2026年12月01日 09:47"
+                    container
+                      image
+                      image
+                      text "已发布"
+                  container
+                    text "播放"
+                    text "83"
+                    svg_root
+                  container
+                    text "点赞"
+                    text "1"
+                    svg_root
+                  container
+                    text "评论"
+                    text "1"
+                    svg_root
+                  container
+                    text "分享"
+                    text "1"
+                    svg_root
+                  container
+                    text "收藏"
+                    text "2"
+                    svg_root
+                  container
+                    text "完播率"
+                    text "1.72%"
+                    svg_root
+                  container
+                    text "2秒跳出率"
+                    text "30%"
+                    svg_root
+                  container
+                    text "吸粉量"
+                    text "0"
+                    svg_root
+              container
+                text "01:16"
+                text "盘片每分钟转 7200 圈，磁头怎么知道自己对准了？ 盯住金色磁头旁边的紫色标记。磁头每扫过一组定位标记，就能判断自己在哪条磁道、离中心线偏了�..."
+                container
+                  svg_root
+                  text "编辑作品"
+                  svg_root
+                container
+                  svg_root
+                  text "设置权限"
+                container
+                  svg_root
+                  text "作品置顶"
+                button [ref=55]
+                  svg_root
+                  text "分享"
+                container
+                  svg_root
+                  text "删除作品"
+                container
+                  text "2026年11月30日 19:38"
+                  container
+                    image
+                    image
+                    text "已发布"
+                container
+                  text "播放"
+                  text "610"
+                  svg_root
+                container
+                  text "点赞"
+                  text "4"
+                  svg_root
+                container
+                  text "评论"
+                  text "1"
+                  svg_root
+                container
+                  text "分享"
+                  text "0"
+                  svg_root
+                container
+                  text "收藏"
+                  text "3"
+                  svg_root
+                container
+                  text "完播率"
+                  text "3.27%"
+                  svg_root
+                container
+                  text "2秒跳出率"
+                  text "34.37%"
+                  svg_root
+                container
+                  text "吸粉量"
+                  text "0"
+                  svg_root
+              container
+                text "01:03"
+                text "一摞纸放进去，打印机为什么只抽走一张？ 盯住黄纸。蓝纸被卷进去时，黄纸就在滚轮底下，却没有跟着走。 拆开 HP CP2025 的前翻纸盘看看。上面的取�..."
+                container
+                  svg_root
+                  text "编辑作品"
+                  svg_root
+                container
+                  svg_root
+                  text "设置权限"
+                container
+                  svg_root
+                  text "作品置顶"
+                button [ref=56]
+                  svg_root
+                  text "分享"
+                container
+                  svg_root
+                  text "删除作品"
+                container
+                  text "2026年11月29日 21:31"
+                  container
+                    image
+                    image
+                    text "已发布"
+                container
+                  text "播放"
+                  text "508"
+                  svg_root
+                container
+                  text "点赞"
+                  text "8"
+                  svg_root
+                container
+                  text "评论"
+                  text "0"
+                  svg_root
+                container
+                  text "分享"
+                  text "0"
+                  svg_root
+                container
+                  text "收藏"
+                  text "2"
+                  svg_root
+                container
+                  text "完播率"
+                  text "4.14%"
+                  svg_root
+                container
+                  text "2秒跳出率"
+                  text "29.25%"
+                  svg_root
+                container
+                  text "吸粉量"
+                  text "1"
+                  svg_root
+              container
+                text "02:26"
+                text "拧一下瓶底，胡椒为什么就磨粗了？ 同一瓶胡椒，一档像细砂，六档却能磨出碎块。把瓶底切开，看看同样大的碎粒，为什么能从一边掉下去，在另一�..."
+                container
+                  svg_root
+                  text "编辑作品"
+                  svg_root
+                container
+                  svg_root
+                  text "设置权限"
+                container
+                  svg_root
+                  text "作品置顶"
+                button [ref=57]
+                  svg_root
+                  text "分享"
+                container
+                  svg_root
+                  text "删除作品"
+                container
+                  text "2026年11月28日 20:35"
+                  container
+                    image
+                    image
+                    text "已发布"
+                container
+                  text "播放"
+                  text "592"
+                  svg_root
+                container
+                  text "点赞"
+                  text "9"
+                  svg_root
+                container
+                  text "评论"
+                  text "0"
+                  svg_root
+                container
+                  text "分享"
+                  text "1"
+                  svg_root
+                container
+                  text "收藏"
+                  text "3"
+                  svg_root
+                container
+                  text "完播率"
+                  text "2.07%"
+                  svg_root
+                container
+                  text "2秒跳出率"
+                  text "25.48%"
+                  svg_root
+                container
+                  text "吸粉量"
+                  text "1"
+                  svg_root
+              container
+                text "01:35"
+                text "抽屉拉到底，三节滑轨怎么托住它？ 把滑轨剖开看，拉到头时，相邻两节还有一段叠在一起。重量就沿着这几段接触一路传回柜体。 #君哥拆机器 #机械..."
+                container
+                  svg_root
+                  text "编辑作品"
+                  svg_root
+                container
+                  svg_root
+                  text "设置权限"
+                container
+                  svg_root
+                  text "作品置顶"
+                button [ref=58]
+                  svg_root
+                  text "分享"
+                container
+                  svg_root
+                  text "删除作品"
+                container
+                  text "2026年11月27日 19:26"
+                  container
+                    image
+                    image
+                    text "已发布"
+                container
+                  text "播放"
+                  text "675"
+                  svg_root
+                container
+                  text "点赞"
+                  text "15"
+                  svg_root
+                container
+                  text "评论"
+                  text "0"
+                  svg_root
+                container
+                  text "分享"
+                  text "0"
+                  svg_root
+                container
+                  text "收藏"
+                  text "6"
+                  svg_root
+                container
+                  text "完播率"
+                  text "2.61%"
+                  svg_root
+                container
+                  text "2秒跳出率"
+                  text "30.92%"
+                  svg_root
+                container
+                  text "吸粉量"
+                  text "1"
+                  svg_root
+              container
+                text "01:08"
+                text "鼠标滚轮怎么知道你往哪边滚？ 反手拨一下滚轮，鼠标怎么知道你要往回滚？拆开 M185，放大看滚轮轴端的编码器。两路信号谁先接通，方向就能分出�..."
+                container
+                  svg_root
+                  text "编辑作品"
+                  svg_root
+                container
+                  svg_root
+                  text "设置权限"
+                container
+                  svg_root
+                  text "作品置顶"
+                button [ref=59]
+                  svg_root
+                  text "分享"
+                container
+                  svg_root
+                  text "删除作品"
+                container
+                  text "2026年11月26日 19:19"
+                  container
+                    image
+                    image
+                    text "已发布"
+                container
+                  text "播放"
+                  text "1936"
+                  svg_root
+                container
+                  text "点赞"
+                  text "25"
+                  svg_root
+                container
+                  text "评论"
+                  text "0"
+                  svg_root
+                container
+                  text "分享"
+                  text "1"
+                  svg_root
+                container
+                  text "收藏"
+                  text "10"
+                  svg_root
+                container
+                  text "完播率"
+                  text "2.76%"
+                  svg_root
+                container
+                  text "2秒跳出率"
+                  text "32.18%"
+                  svg_root
+                container
+                  text "吸粉量"
+                  text "2"
+                  svg_root
+              container
+                text "01:02"
+                text "水龙头一拧，水怎么就停了？ 把手转一点，里面只有上面那片陶瓷跟着转。看孔口怎么一点点错开，最后被陶瓷盖严。平时拧大一点、拧小一点，调的�..."
+                container
+                  svg_root
+                  text "编辑作品"
+                  svg_root
+                container
+                  svg_root
+                  text "设置权限"
+                container
+                  svg_root
+                  text "作品置顶"
+                button [ref=60]
+                  svg_root
+                  text "分享"
+                container
+                  svg_root
+                  text "删除作品"
+                container
+                  text "2026年11月25日 15:57"
+                  container
+                    image
+                    image
+                    text "已发布"
+                container
+                  text "播放"
+                  text "683"
+                  svg_root
+                container
+                  text "点赞"
+                  text "9"
+                  svg_root
+                container
+                  text "评论"
+                  text "0"
+                  svg_root
+                container
+                  text "分享"
+                  text "1"
+                  svg_root
+                container
+                  text "收藏"
+                  text "3"
+                  svg_root
+                container
+                  text "完播率"
+                  text "6.39%"
+                  svg_root
+                container
+                  text "2秒跳出率"
+                  text "30.18%"
+                  svg_root
+                container
+                  text "吸粉量"
+                  text "0"
+                  svg_root
+              container
+                text "01:04"
+                text "圆珠笔按一下，笔尖为什么能锁住？ 同一个按钮，按一次出尖，再按一次收尖。拆开一支派克乔特，看看里面那块小凸轮怎么换位置，让笔尖一会儿留�..."
+                container
+                  svg_root
+                  text "编辑作品"
+                  svg_root
+                container
+                  svg_root
+                  text "设置权限"
+                container
+                  svg_root
+                  text "作品置顶"
+                button [ref=61]
+                  svg_root
+                  text "分享"
+                container
+                  svg_root
+                  text "删除作品"
+                container
+                  text "2026年11月24日 16:13"
+                  container
+                    image
+                    image
+                    text "已发布"
+                container
+                  text "播放"
+                  text "1620"
+                  svg_root
+                container
+                  text "点赞"
+                  text "27"
+                  svg_root
+                container
+                  text "评论"
+                  text "2"
+                  svg_root
+                container
+                  text "分享"
+                  text "0"
+                  svg_root
+                container
+                  text "收藏"
+                  text "10"
+                  svg_root
+                container
+                  text "完播率"
+                  text "2.68%"
+                  svg_root
+                container
+                  text "2秒跳出率"
+                  text "34.33%"
+                  svg_root
+                container
+                  text "吸粉量"
+                  text "1"
+                  svg_root
+              container
+                text "00:53"
+                text "脚踩垃圾桶，明明往下踩，盖子怎么往上抬？ 脚往下踩，桶盖却往上抬。拆开这款脚踏垃圾桶，看看脚底的动作怎么传到桶盖。松脚后，再看铰链上的�..."
+                container
+                  svg_root
+                  text "编辑作品"
+                  svg_root
+                container
+                  svg_root
+                  text "设置权限"
+                container
+                  svg_root
+                  text "作品置顶"
+                button [ref=62]
+                  svg_root
+                  text "分享"
+                container
+                  svg_root
+                  text "删除作品"
+                container
+                  text "2026年11月23日 21:06"
+                  container
+                    image
+                    image
+                    text "已发布"
+                container
+                  text "播放"
+                  text "1825"
+                  svg_root
+                container
+                  text "点赞"
+                  text "36"
+                  svg_root
+                container
+                  text "评论"
+                  text "1"
+                  svg_root
+                container
+                  text "分享"
+                  text "5"
+                  svg_root
+                container
+                  text "收藏"
+                  text "18"
+                  svg_root
+                container
+                  text "完播率"
+                  text "4.15%"
+                  svg_root
+                container
+                  text "2秒跳出率"
+                  text "32.77%"
+                  svg_root
+                container
+                  text "吸粉量"
+                  text "2"
+                  svg_root
+            svg_root
+            text "加载中…"
+    image
+      svg_root
+  iframe [ref=63]
+    root
+      container [ref=64]
+        dialog "审核通知"
+          heading
+            text "审核通知"
+          button "关闭" [ref=65]
+            svg_root
+          svg_root
+          text "加载中，请稍后^_^"
+  iframe [ref=66]
+    root
+      container [ref=67]
+        dialog "审核通知"
+          heading
+            text "审核通知"
+          button "关闭" [ref=68]
+            svg_root
+          svg_root
+          text "加载中，请稍后^_^"

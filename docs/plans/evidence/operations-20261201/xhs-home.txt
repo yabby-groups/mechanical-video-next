@@ -1,0 +1,441 @@
+[p2 "小红书创作服务平台" | space "12月1日君哥拆机器数据复盘"(7): 2 managed, 0 untracked — p1 "抖音创作者中心", p2* "小红书创作服务平台"]
+root
+  button "打开创作助手" [ref=1, loc=css:button[aria-label="打开创作助手"]]
+    svg_root
+  container
+    container
+      container
+        svg_root
+        text "创作服务平台"
+      container
+        image
+        text "君哥拆机器"
+        image
+    container
+      container
+        container
+          svg_root
+          text "发布笔记"
+          svg_root
+        container
+          container
+            container
+              svg_root
+              text "首页"
+            container
+              svg_root
+              text "笔记管理"
+            container
+              container
+                svg_root
+                text "Builder hub"
+                svg_root
+              container
+                text "小工具"
+                text "Red Skill"
+            container
+              svg_root
+              text "数据看板"
+              svg_root
+            container
+              svg_root
+              text "活动中心"
+            container
+              svg_root
+              text "笔记灵感"
+            container
+              svg_root
+              text "创作学院"
+            container
+              svg_root
+              text "创作百科"
+          container
+            svg_root
+            text "收起侧边栏"
+      container [ref=2]
+        container
+          container
+            container
+              image
+              container
+                container
+                  text "君哥拆机器"
+                  image
+                container
+                  container
+                    text "11"
+                    text "关注数"
+                  container
+                    text "167"
+                    text "粉丝数"
+                  container
+                    text "773"
+                    text "获赞与收藏"
+                container
+                  text "小红书账号: 95034982637"
+                  text "拆开机器，看懂它怎样工作。 用三维动画讲清身边的机械原理。"
+            container
+              container
+                text "成长旅程起点，带着以下权益出发吧"
+                container
+                  container
+                    image
+                    text "买手合作"
+                  container
+                    image
+                    text "作者任务"
+                  image
+                container
+                  text "粉丝"
+                  text "164"
+                  image
+                  text "/500"
+              image
+          container
+            text "新的创作"
+            container
+              container
+                image
+                container
+                  text "发布图文笔记"
+                  text "支持图片格式 png、jpg、jpeg"
+              container
+                image
+                container
+                  text "发布视频笔记"
+                  text "支持视频格式 mp4、mov"
+              container
+                image
+                container
+                  text "去开播"
+                  text "使用直播助手开播"
+          container
+            container
+              container
+                text "查看详情"
+                image
+              container
+                container
+                  container
+                    heading
+                      text "笔记数据总览"
+                    svg_root
+                  container
+                    heading
+                      text "直播数据总览"
+                    svg_root
+                container
+                  container
+                    text "统计周期 11-24 至 11-30"
+                    container
+                      text "近7日"
+                      text "近30日"
+                  container
+                    container
+                      container
+                        text "曝光数"
+                        container
+                          text "1"
+                          text "万"
+                        container
+                          text "环比"
+                          text "-3%"
+                      container
+                        text "观看数"
+                        text "2,439"
+                        container
+                          text "环比"
+                          text "+10%"
+                      container
+                        text "封面点击率"
+                        container
+                          text "9.7"
+                          text "%"
+                        container
+                          text "环比"
+                          text "+7%"
+                      container
+                        text "视频完播率"
+                        container
+                          text "8.4"
+                          text "%"
+                        container
+                          text "环比"
+                          text "-12%"
+                    container
+                      container
+                        text "点赞数"
+                        text "63"
+                        container
+                          text "环比"
+                          text "-4%"
+                      container
+                        text "评论数"
+                        text "2"
+                        container
+                          text "环比"
+                          text "-71%"
+                      container
+                        text "收藏数"
+                        text "59"
+                        container
+                          text "环比"
+                          text "-22%"
+                      container
+                        text "分享数"
+                        text "5"
+                        container
+                          text "环比"
+                          text "-37%"
+                    container
+                      container
+                        text "净涨粉"
+                        text "35"
+                        container
+                          text "环比"
+                          text "-7%"
+                      container
+                        text "新增关注"
+                        text "35"
+                        container
+                          text "环比"
+                          text "-10%"
+                      container
+                        text "取消关注"
+                        text "0"
+                        container
+                          text "环比"
+                          text "-100%"
+                      container
+                        text "主页访客"
+                        text "28"
+                        container
+                          text "环比"
+                          text "-6%"
+            container
+              container
+                text "最新笔记"
+                container
+                  text "查看详情"
+                  image
+              container
+                container
+                  image
+                  text "马桶水箱一直补水，先看哪里？"
+                container
+                  image
+                  text "数据小时更新，暂未生成分析"
+          container
+            text "创作话题"
+            text "跟着写，流量自然来！"
+            tablist
+              tab [ref=3]
+                text "美食"
+              tab [ref=4]
+                text "美妆"
+              tab [ref=5]
+                text "时尚"
+              tab [ref=6]
+                text "出行"
+              tab [ref=7]
+                text "知识"
+              tab [ref=8]
+                text "兴趣爱好"
+            container
+              container
+                text "#高颜值巧克力"
+                text "37.3万人参与，16.9亿次浏览"
+              image
+              image
+              image
+              image
+              image
+              image
+              image
+              image
+              image
+              container
+                text "#早餐吃什么"
+                text "315.4万人参与，114.7亿次浏览"
+              image
+              image
+              image
+              image
+              image
+              image
+              image
+              image
+              image
+              container
+                text "#面条的花式做法"
+                text "34万人参与，33.9亿次浏览"
+              image
+              image
+              image
+              image
+              image
+              image
+              image
+            container
+              text "查看更多"
+              image
+          container
+            text "创作学院"
+            text "定期分享创作技巧和攻略"
+            tablist
+              tab [ref=9]
+                text "官方推荐"
+              tab [ref=10]
+                text "新手入门"
+              tab [ref=11]
+                text "账号运营"
+              tab [ref=12]
+                text "内容创作"
+              tab [ref=13]
+                text "变现指南"
+            container
+              image
+              image
+              text "内容进阶指南🚀：你的作品够“优质”吗？"
+              text "43.0万人在学习"
+              image
+              text "小红书创作学院 creator academy"
+            container
+              image
+              image
+              text "揭秘时尚那点事儿！优质内容超强指南📖"
+              text "18.3万人在学习"
+              image
+              text "小红书创作学院 creator academy"
+            container
+              image
+              image
+              text "美妆优质内容解析，超全攻略来袭！🥳"
+              text "13.7万人在学习"
+              image
+              text "小红书创作学院 creator academy"
+            container
+              image
+              image
+              text "通用标准排排坐，优质内容有秘诀👀"
+              text "17.7万人在学习"
+              image
+              text "小红书创作学院 creator academy"
+            container
+              text "查看更多"
+              image
+        container
+          container
+            text "平台公告"
+            image
+          container
+            container
+              text "热门活动"
+              text "官方活动, 奖励多多"
+            container
+              container
+                image
+                container
+                  text "精选作者月度评选活动"
+                  text "12-01 至 12-25"
+              container
+                image
+                container
+                  text "Pick你的每周时刻"
+                  text "08-04 至 12-31"
+              container
+                image
+                container
+                  text "三角洲行动暖冬派对"
+                  text "12-01 至 12-31"
+              container
+                image
+                container
+                  text "PUBG年末狂欢"
+                  text "12-01 至 01-03"
+              container
+                image
+                container
+                  text "同人学术论坛"
+                  text "12-01 至 12-25"
+              container
+                image
+                container
+                  text "这个冬天蛋仔里见现金激励"
+                  text "12-01 至 12-31"
+              container
+                text "查看更多"
+                image
+          container
+            text "成长榜样"
+            text "学习让人进步！"
+            container [ref=14]
+              container
+                image
+                text "忧郁的绿毛虫"
+                text "近期涨粉迅速"
+                text "粉丝数：4.9万"
+                text "创作方向：二次元"
+              container
+                image
+                text "药渍Yocey"
+                text "辛勤创作"
+                text "粉丝数：4.8万"
+                text "创作方向：二次元"
+              container
+                image
+                text "咖喱饭好吃"
+                text "近期有爆款笔记"
+                text "粉丝数：4.8万"
+                text "创作方向：二次元"
+              container
+                image
+                text "嘎达里"
+                text "近期涨粉迅速"
+                text "粉丝数：4.8万"
+                text "创作方向：二次元"
+              container
+                image
+                text "-季鼬金-"
+                text "近期涨粉迅速"
+                text "粉丝数：4.8万"
+                text "创作方向：二次元"
+              container
+                image
+                text "筋肉玉桂狗"
+                text "粉丝数：4.7万"
+                text "创作方向：二次元"
+              container
+                image
+                text "猫菇椰汁"
+                text "近期涨粉迅速"
+                text "粉丝数：4.6万"
+                text "创作方向：二次元"
+              container
+                image
+                text "WLOP"
+                text "近期涨粉迅速"
+                text "粉丝数：4.5万"
+                text "创作方向：二次元"
+              container
+                image
+                text "护森堡"
+                text "粉丝数：4.5万"
+                text "创作方向：二次元"
+              container
+                image
+                text "慕白在画画"
+                text "粉丝数：4.3万"
+                text "创作方向：二次元"
+              container
+                image
+                text "恶の比"
+                text "近期涨粉迅速"
+                text "粉丝数：4.3万"
+                text "创作方向：二次元"
+              container
+                image
+                text "音乐人-威猛先生"
+                text "近期涨粉迅速"
+                text "粉丝数：4.3万"
+                text "创作方向：二次元"

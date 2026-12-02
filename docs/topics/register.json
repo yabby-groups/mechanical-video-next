@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29",
-  "operations_as_of": "2026-11-28",
+  "updated_at": "2026-12-01",
+  "operations_as_of": "2026-11-30",
   "applications": [
     "工业制造",
     "工程建筑",
@@ -1941,7 +1941,7 @@
         "马桶水箱浮阀",
         "Fluidmaster 400A 浮杯阀"
       ],
-      "status": "researching",
+      "status": "published",
       "applications": [
         "家居生活"
       ],
@@ -1981,7 +1981,14 @@
           "new_value": "水位反馈和压差闭阀"
         }
       ],
-      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。",
+      "local_film": "output/fill-valve/马桶水箱水满了，谁把进水关掉-开场修订版.mp4",
+      "local_film_on": "2026-11-30",
+      "status_evidence": "2026-12-01 抖音与小红书创作者后台均核实已发布。详见 output/fill-valve/封面与文案/发布回执.md。",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "paper-feed",
@@ -1991,7 +1998,7 @@
         "分离垫",
         "单页送纸"
       ],
-      "status": "candidate",
+      "status": "published",
       "applications": [
         "数码设备",
         "办公文教"
@@ -2026,7 +2033,14 @@
           "new_value": "区分接触层并分离多张薄纸"
         }
       ],
-      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。",
+      "local_film": "output/paper-feed/打印机为什么每次只抽走一张纸-优化版.mp4",
+      "local_film_on": "2026-11-29",
+      "status_evidence": "抖音与小红书后台及发布回执。",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "hard-drive",
@@ -2035,7 +2049,7 @@
         "HDD 摇臂",
         "硬盘磁头寻道"
       ],
-      "status": "candidate",
+      "status": "completed",
       "applications": [
         "数码设备"
       ],
@@ -2073,7 +2087,10 @@
           "new_value": "改用旋转记录面和音圈伺服"
         }
       ],
-      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。",
+      "local_film": "output/hard-drive/硬盘磁头怎么找到指定磁道-Neil优化版.mp4",
+      "local_film_on": "2026-11-29",
+      "status_evidence": "本地核验实际 MP4。"
     },
     {
       "id": "blum-hinge",
@@ -2653,7 +2670,7 @@
         "Prusa MMU3 自动换料",
         "多材料送料选择器"
       ],
-      "status": "candidate",
+      "status": "completed",
       "applications": [
         "数码设备"
       ],
@@ -2676,7 +2693,10 @@
           "overlap": "都讲线材送料",
           "new_value": "不同入口之间的机械选线与换线"
         }
-      ]
+      ],
+      "local_film": "output/multi-filament/3D打印机只有一个喷嘴，怎么自动换色-送料微距版.mp4",
+      "local_film_on": "2026-11-30",
+      "status_evidence": "已有通过机械技术检查的本地成片，用户审片待确认。"
     },
     {
       "id": "cassette-transport",
@@ -2685,7 +2705,7 @@
         "卡座主导轴",
         "盒式录音带输带"
       ],
-      "status": "candidate",
+      "status": "completed",
       "applications": [
         "数码设备",
         "精密仪器"
@@ -2709,7 +2729,10 @@
           "overlap": "卷径变化与收卷",
           "new_value": "主导轴定线速度，收卷机构承担张力"
         }
-      ]
+      ],
+      "status_evidence": "已有通过机械技术检查的本地成片，用户审片待确认。",
+      "local_film": "output/cassette-transport/磁带卷越收越粗，声音怎么没变快-转场修复版.mp4",
+      "local_film_on": "2026-12-01"
     }
   ]
 }
