@@ -19,7 +19,7 @@ def shot_signature(episode, cut, index, narration):
     elif picture and (not picture.get('fallback_to_scene') or (episode / picture['path']).is_file()):
         inputs = []  # The picture reference itself contains its SHA-256.
     else:
-        inputs = [scene, *cut.get('scene_inputs', ())]
+        inputs = [scene, *cut.get('scene_inputs', ()), *cut.get('asset_records', ())]
     return digest({
         'cut': {k: v for k, v in cut.items() if k not in {'mechanics', 'render_quality'}},
         'scene_shot': cut.get('scene_shot', index) if inputs else None,

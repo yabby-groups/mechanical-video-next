@@ -1,5 +1,5 @@
 #!/usr/bin/env -S uv run python
-"""Register a local GLB/glTF/Blend with provenance; no unlicensed network scraping."""
+"""Register an evidenced visual asset or replay the legacy GLB/Blend import."""
 import argparse
 import json
 from pathlib import Path
@@ -12,11 +12,22 @@ from mechanical_video_next.blender_runtime import run_blender
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('source',type=Path)
-    ap.add_argument('--origin',required=True,help='Authoritative model URL or owned asset provenance')
-    ap.add_argument('--license',required=True,help='Declared SPDX identifier; verify the actual grant yourself')
-    ap.add_argument('--version',required=True)
+    ap.add_argument('source',type=Path,nargs='?')
+    ap.add_argument('--record',type=Path,help='Hash-bound source, rights, scale and object mapping')
+    ap.add_argument('--origin',help='Authoritative model URL or owned asset provenance')
+    ap.add_argument('--license',help='Declared SPDX identifier for legacy import')
+    ap.add_argument('--version')
     args=ap.parse_args()
+    legacy = (args.source, args.origin, args.license, args.version)
+    if args.record:
+        if any(legacy):
+            ap.error('--record replaces the legacy source, origin, license and version arguments')
+        from mechanical_video_next.asset_import import prepare
+
+        print(json.dumps(prepare(args.record.resolve(strict=True)), ensure_ascii=False))
+        return
+    if not all(legacy):
+        ap.error('Supply --record or the legacy source, --origin, --license and --version')
     source=args.source.resolve(strict=True)
     if args.license.lower() in ['unknown','none','unlicensed','noassertion']:
         ap.error('Unknown license: do not import into production assets')
@@ -33,7 +44,7 @@ def main():
     # Validation happens in work first. Failed imports never become approved assets.
     folder=ROOT/'work/imports'/key
     folder.mkdir(parents=True,exist_ok=True)
-    run_blender(['--factory-startup','--python-exit-code','1','--python',ROOT/'blender/import_asset.py','--',source,folder/'assembly.blend'],
+    run_blender(['--factory-startup','--disable-autoexec','--python-exit-code','1','--python',ROOT/'blender/import_asset.py','--',source,folder/'assembly.blend'],
                 log=folder/'import.log', name='import')
     target.mkdir(parents=True,exist_ok=False)
     shutil.copy2(source,target/('source'+source.suffix.lower()))

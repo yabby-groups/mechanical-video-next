@@ -391,7 +391,8 @@ def review(args):
         result['audience_strategy'] = 'UNKNOWN'
     result.update(mode='open_discovery', last_decision=decision or 'UNKNOWN',
                   decision_needs_review=not current,
-                  candidates=proposed,
+                  candidates=[dict(row, production_basis=product_research.production_basis(row))
+                              for row in proposed],
                   candidate_mix=label_counts(proposed),
                   existing_research=[row for row in history if row['status'] in ACTIVE],
                   historical_comparisons={row['id']: compare_history(row, history) for row in proposed})
