@@ -46,7 +46,11 @@ def ratchet(scene, graph):
         shell_angle = atan2(shell_matrix[2][1], shell_matrix[1][1])
         free_angle = atan2(free_matrix[2][1], free_matrix[1][1])
         phase = ((free_angle - shell_angle) / pitch) % 1
-        if phase > 1 - 1e-7:
+        axial_travel = right_relative.translation.x
+        # Blender's single-precision matrices can wrap exact mesh alignment
+        # to nearly one tooth. Preserve real near-crest samples by checking
+        # the independently evaluated axial pose before resolving the wrap.
+        if min(phase, 1-phase) < .0001 and abs(axial_travel) < .001:
             phase = 0.0
 
         # Rays intersect the actual evaluated surfaces at both radii. Sampling
@@ -63,9 +67,8 @@ def ratchet(scene, graph):
                 gaps.append(right_hit.x - left_hit.x)
         # Polygonal ramps approximate curved angular surfaces. The permitted
         # residual is under 1% of the model's .115-unit tooth height.
-        require_range('Ratchet face contact within mesh tolerance', min(gaps), -.001, .001)
+        require_range(f'Ratchet face contact within mesh tolerance ({phase=}, {axial_travel=}, {gaps=})', min(gaps), -.001, .001)
         require_range('Maximum face clearance', max(gaps), -.001, .116)
-        axial_travel = right_relative.translation.x
         require_range('Freehub ratchet axial travel', axial_travel, -.0001, .1151)
         return {'gap': axial_travel, 'phase': phase}
 
