@@ -29,6 +29,8 @@ uv run python -m mechanical_video_next produce --next-topic --account-evidence p
 
 调用从 `workflow.main` 到 `topic_selection.review`，由 `feedback` 读取并汇总完整历史、两周组合及 24/72/168 小时实测窗口。选中后 `product_research.topic_handoff` 保留可用公开资料线索，具体型号及动作仍需按实际来源核实。将入口返回的 `episode_topic_selection` 放入新片联合时间轴的 `creative.topic_selection`。正式入口在 `load_joint_edit` 校验决定、证据内容和哈希。历史时间轴仍按原契约运行。
 
+候选的 `production_basis` 列出同题已登记资产、资产查找顺序及可继续展开的视觉发现。对照资料、使用范围和镜头需求核实资产后，用选定产品的观察、设计取舍和视觉证据安排片长。 [视觉资产注册](../visual-assets.md)
+
 发布后以同一正式 MP4 关联两平台作品，分别追加约 24、72 小时、7 天快照。抖音优先采粉丝观看和互动、非粉丝触达和留存、两秒跳出、五秒留存、均播、推荐、归因关注效率、取关和净增。用抖音同龄结果推进统一选题，小红书结果单独作参考。保留原发布时刻、平台 ID、来源时间和各字段自己的统计窗口。指标缺失用 `null` 或 `UNKNOWN`。总量和分层数据时点与分母一致时再计算关注效率。每轮复查核心与相邻组，保留历史证据版本。本地原档、后台数值、粉丝信息和当前决策版本放在 Git 忽略的运营目录。
 
 ## 后续候选
