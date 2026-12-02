@@ -1,0 +1,1884 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "b88a7c9846f69dc447a724d8a686414dfbdcf359799267a079d4c948af0851ad"
+  },
+  "verifier_sha256": "dbc942653c517061e742d35be5e9d52d97a44ddea7343a905e02dacd0240d2eb",
+  "claims": {
+    "transport": {
+      "quote": "正向和反向压带杠杆、B 仓磁头组件、正反向飞轮",
+      "source": "索尼服务手册第31页",
+      "expectation": "夹点闭合时轴表面与压带轮同速，快进时夹点开放。"
+    },
+    "comparison": {
+      "quote": "长度条随卷角和卷径计算",
+      "source": "研究记录的示意比较",
+      "expectation": "同一角位移，大卷的带长更大。"
+    },
+    "repaired_transport": {
+      "quote": "正向和反向压带杠杆、B 仓磁头组件、正反向飞轮",
+      "source": "索尼服务手册第 31 页；同机型维修实拍",
+      "expectation": "走带沿卷面和两侧导向件持续相切。飞轮与主导轴同轴相接。压带轮闭合后，轴表面速度与走带一致。"
+    }
+  },
+  "shots": {
+    "b4685e2e1e873cbe21bc8e6edbcc4d416373c3284d47075f1e4b4b831f63860b": {
+      "kind": "core",
+      "relations": {
+        "transport": {
+          "channels": [
+            "roller_gap",
+            "capstan_angle",
+            "right_radius",
+            "takeup_angle",
+            "supply_angle"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "a82990286688e40da877dfde4ef3cd5ef903cf5f35709d0491d3f666e6a6ecf0": {
+      "kind": "core",
+      "relations": {
+        "transport": {
+          "channels": [
+            "roller_gap",
+            "capstan_angle",
+            "right_radius",
+            "takeup_angle",
+            "supply_angle"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "784e9a177719bb6b01503ca97c94d73ebef935d08cca68ce704edc6d59c7bef5": {
+      "kind": "core",
+      "relations": {
+        "comparison": {
+          "channels": [
+            "angle",
+            "small_length",
+            "large_length"
+          ],
+          "events": [
+            {
+              "window": [
+                263,
+                327
+              ],
+              "ranges": {
+                "angle": [
+                  3.2,
+                  3.21
+                ],
+                "small_length": [
+                  1.76,
+                  1.77
+                ],
+                "large_length": [
+                  3.26,
+                  3.28
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "4910e1fd0cb75521298bd186f63b994be743d8baff6d39691d70ab66467faafa": {
+      "kind": "core",
+      "relations": {
+        "transport": {
+          "channels": [
+            "roller_gap",
+            "capstan_angle",
+            "right_radius",
+            "takeup_angle",
+            "supply_angle"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "9c1df4604cfeb1ba2afa952f695aabe8d2e4a56cbb4fbd9910089646e4d9a9b3": {
+      "kind": "core",
+      "relations": {
+        "transport": {
+          "channels": [
+            "roller_gap",
+            "capstan_angle",
+            "right_radius",
+            "takeup_angle",
+            "supply_angle"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "c4da65bb5b6cb15df312b54a698064611ee4d1c77d3df467ed8006d14e10f47f": {
+      "kind": "core",
+      "relations": {
+        "transport": {
+          "channels": [
+            "roller_gap",
+            "capstan_angle",
+            "right_radius",
+            "takeup_angle",
+            "supply_angle"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "6b68fad1af8630e9513da7b9c95e5532b072c01c056cc39eb048ae96d0da4790": {
+      "kind": "core",
+      "relations": {
+        "transport": {
+          "channels": [
+            "roller_gap",
+            "capstan_angle",
+            "right_radius",
+            "takeup_angle",
+            "supply_angle"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                46,
+                151
+              ],
+              "ranges": {
+                "roller_gap": [
+                  0.479,
+                  0.481
+                ]
+              }
+            },
+            {
+              "window": [
+                180,
+                400
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "2111a418692e8a904fc580878055a814ddf9f13c35bba10c1a42659c008b1bcd": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "809541d9a693cdbc47e3a58af58eafffba25b563847bfd2c050ba0ee6b85d1a7": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "a1ab305fe2127418a239e04f254e06beff1863faba95a2544b590bea42b78776": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "df8f64c4e3b5910f769b4cf005c368075ed1235c2b2e8cef7ebc04f2c2ed46aa": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "a0281cd395e1aef7daf063d15c164a6109f79d96d779a04c3c2def87b5cfdb8c": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "951c1d05cbd6e39d556620d09683570d86b870a3364b71b2ebf6288d5a5af29e": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                66,
+                128
+              ],
+              "hold_frames": 30,
+              "ranges": {
+                "roller_gap": [
+                  0.479,
+                  0.481
+                ],
+                "travel_per_sample": [
+                  0.053,
+                  0.055
+                ]
+              }
+            },
+            {
+              "window": [
+                185,
+                230
+              ],
+              "hold_frames": 20,
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ],
+                "travel_per_sample": [
+                  0.014,
+                  0.0144
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "e0cc63d273d098e28318a242cd30bb2cfc1f6b4062281c8dba0d5851b09c438c": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b9f0f44c740515e0632abd84783b5858f378cbc6b9d0e51795f908fdbe5572f1": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "86a30edad9942435fa603858c2f3e2039253fc5dd0c9386799e86518b7d846ca": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "37e95573f7cbc8d2b424ed96cf7490ddd841cbadf9fabdb7027b690ebc1148e0": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "5dd0e1fde5d3cfc1516b44273fab31c44cf8e61500a522ba87e387cfd5fd535b": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "3952ea1249180ef1ea3d2433a561e2d347e59a5dfc9d40a18edc82b2e43c0b55": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                66,
+                128
+              ],
+              "hold_frames": 30,
+              "ranges": {
+                "roller_gap": [
+                  0.479,
+                  0.481
+                ],
+                "travel_per_sample": [
+                  0.053,
+                  0.055
+                ]
+              }
+            },
+            {
+              "window": [
+                185,
+                230
+              ],
+              "hold_frames": 20,
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ],
+                "travel_per_sample": [
+                  0.014,
+                  0.0144
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "3566c122ddcee13bdc2bea3aec526e7440f4c62dce7a9c9fb2194655e1fe686a": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "d378b5d4e64641b52f2f95e45985acd2c589e60d7c6c642944d596d727752dcd": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "708bbca891fa6a0d5eaeb37e141e546c363f35ad53bbca17526c5c096d2f308a": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "d7a619dfe9a5bc70e31dfb2cedfbc3cdeb006fa04e218bafb83b773bef381ac5": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "618aca05b81bafa3b01b250ad3d8ef114fae6e7cbcd1b7c778c1e2959a9f920b": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "d3b50e5cc6b5b203d0671e33c39ad0681293703adf34730596e153bd47218f92": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                66,
+                128
+              ],
+              "hold_frames": 30,
+              "ranges": {
+                "roller_gap": [
+                  0.479,
+                  0.481
+                ],
+                "travel_per_sample": [
+                  0.053,
+                  0.055
+                ]
+              }
+            },
+            {
+              "window": [
+                185,
+                230
+              ],
+              "hold_frames": 20,
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ],
+                "travel_per_sample": [
+                  0.014,
+                  0.0144
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "4ba395b9dbca463bf6231ad6076c2b7bc225af88140f61cff24f81902b688a24": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "7058f2f1f266fb28a364149eb4d60ac5cb7ddbacc4b9b3ba9d14f6865e23b5d4": {
+      "kind": "core",
+      "relations": {
+        "comparison": {
+          "channels": [
+            "angle",
+            "small_length",
+            "large_length"
+          ],
+          "events": [
+            {
+              "window": [
+                263,
+                327
+              ],
+              "ranges": {
+                "angle": [
+                  3.2,
+                  3.21
+                ],
+                "small_length": [
+                  1.76,
+                  1.77
+                ],
+                "large_length": [
+                  3.26,
+                  3.28
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b77186c2175037e8a21e44d4ad12854c529db5b66b6579106e7ee216d395b1da": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "f9745220b6a74032f4bc490b117cfbcd0ac55e7a31711a72b365dff012b8c8c6": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "f4d9f2782d538b7781b6da47136854a9819acfc6984819bc939298a88aa73d96": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "be30f22d95959f61c7d9f03df72a92827f79996df7364c1bb00db6572f60384a": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                66,
+                128
+              ],
+              "hold_frames": 30,
+              "ranges": {
+                "roller_gap": [
+                  0.479,
+                  0.481
+                ],
+                "travel_per_sample": [
+                  0.053,
+                  0.055
+                ]
+              }
+            },
+            {
+              "window": [
+                185,
+                230
+              ],
+              "hold_frames": 20,
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ],
+                "travel_per_sample": [
+                  0.014,
+                  0.0144
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "8f91c0af850b535065e09424c7828a8c4de701fae21e5ebf1a3958892573de43": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "410b64a768f8bdd5d70d4a78cef65c36d0073e14c0b72fa89d7f79bae416f601": {
+      "kind": "core",
+      "relations": {
+        "comparison": {
+          "channels": [
+            "angle",
+            "small_length",
+            "large_length"
+          ],
+          "events": [
+            {
+              "window": [
+                263,
+                327
+              ],
+              "ranges": {
+                "angle": [
+                  3.2,
+                  3.21
+                ],
+                "small_length": [
+                  1.76,
+                  1.77
+                ],
+                "large_length": [
+                  3.26,
+                  3.28
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "d3335b05cb16ae9297668a671175e1c2f3dbe3d83b3ffbfa2bfc857825ead4ca": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "95b41b9b102c7037944ff0d264dcaebe8b6ede186473bb6f854a3f6e254d6d35": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "ff4d50da7e50f52af1778dcae9d9845bf877f2da1875150957f900b47c887612": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "3895dd8cb7a95bddffbbf59818080bfa949a20812f68c6418d53f7cbc9b3e885": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                66,
+                128
+              ],
+              "hold_frames": 30,
+              "ranges": {
+                "roller_gap": [
+                  0.479,
+                  0.481
+                ],
+                "travel_per_sample": [
+                  0.053,
+                  0.055
+                ]
+              }
+            },
+            {
+              "window": [
+                185,
+                230
+              ],
+              "hold_frames": 20,
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ],
+                "travel_per_sample": [
+                  0.014,
+                  0.0144
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "4b87228059dfdcb5d4bbe875f6fb252c7250be0d2077b60a6e212c3c65fca43c": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "a23a2768cd32cbd1ce93703d4385cc7d21f02b2481bf40d99e74f7cc9936f02b": {
+      "kind": "core",
+      "relations": {
+        "comparison": {
+          "channels": [
+            "angle",
+            "small_length",
+            "large_length"
+          ],
+          "events": [
+            {
+              "window": [
+                263,
+                327
+              ],
+              "ranges": {
+                "angle": [
+                  3.2,
+                  3.21
+                ],
+                "small_length": [
+                  1.76,
+                  1.77
+                ],
+                "large_length": [
+                  3.26,
+                  3.28
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "fb8fb41928c1cf40fefbf2e7c18654b8f340b2240d5b10138b6184e8b8da3588": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b404fc6d0034e8d4a1c7262427d08b02f351813fdee219f511b4b4f9d35f795a": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "c8c3d2063f778e51b9ddcfed84177d2f7009e12a99147a70a1db9bcbe51b7c0c": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "046fe24841c4eb672116bef05b617df4530a373c6d18156b2985907135c67864": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                66,
+                128
+              ],
+              "hold_frames": 30,
+              "ranges": {
+                "roller_gap": [
+                  0.479,
+                  0.481
+                ],
+                "travel_per_sample": [
+                  0.053,
+                  0.055
+                ]
+              }
+            },
+            {
+              "window": [
+                185,
+                230
+              ],
+              "hold_frames": 20,
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ],
+                "travel_per_sample": [
+                  0.014,
+                  0.0144
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b58a37b0c68f1792c3753b7791ed41dd1dce21baca340d8b724d4d975941ed40": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "2bc7044231a1d36f3c6e43b27e602ef315bff06bf793bd5f5c7d6b16508b16ce": {
+      "kind": "core",
+      "relations": {
+        "comparison": {
+          "channels": [
+            "angle",
+            "small_length",
+            "large_length"
+          ],
+          "events": [
+            {
+              "window": [
+                263,
+                327
+              ],
+              "ranges": {
+                "angle": [
+                  3.2,
+                  3.21
+                ],
+                "small_length": [
+                  1.76,
+                  1.77
+                ],
+                "large_length": [
+                  3.26,
+                  3.28
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "77aabb6f257932d79c52ad5baa3800d46d57740ac1b0832260be717e619bc6e3": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "2a8d2ad8df89140a6f0c8c38099a5daaaa24c82c5a7d066f724a0e0fc9201247": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "50950da80095c925289cd587e688c3925779e2f9a62aa46c8abf5bc22da0ec8d": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "404df4b8d6218e5c6f96d293c062fb892dc3bce5c9eb37c3bdd679a180dc32c3": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                66,
+                128
+              ],
+              "hold_frames": 30,
+              "ranges": {
+                "roller_gap": [
+                  0.479,
+                  0.481
+                ],
+                "travel_per_sample": [
+                  0.053,
+                  0.055
+                ]
+              }
+            },
+            {
+              "window": [
+                185,
+                230
+              ],
+              "hold_frames": 20,
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ],
+                "travel_per_sample": [
+                  0.014,
+                  0.0144
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "8b629c902ce3ee235aede46a15cbc35122479652b57bf34357c81492c3032562": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "71e0fc24e7ade9df712cf19672715d1307b7c74697f8b490b9e8d273c8b120ad": {
+      "kind": "core",
+      "relations": {
+        "comparison": {
+          "channels": [
+            "angle",
+            "small_length",
+            "large_length"
+          ],
+          "events": [
+            {
+              "window": [
+                263,
+                327
+              ],
+              "ranges": {
+                "angle": [
+                  3.2,
+                  3.21
+                ],
+                "small_length": [
+                  1.76,
+                  1.77
+                ],
+                "large_length": [
+                  3.26,
+                  3.28
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "bb9d77e3cd3c4ac80c95ea1c134d8f25db4c14a39e4e8ef9c432afec4c18a372": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "f5be6df0944a24a240e22ba4689267dfe52941aa5c0395cb383d5092ebb2e546": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "3c2fecc82baa1d2bea0c86368254019569dbc6a79e0db6d44d78a8b2243873dd": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "bee9c4839c67bbd7c6087d1fc575f5cd320b11eb3922301dbcdcd9a7a36e2546": {
+      "kind": "core",
+      "relations": {
+        "repaired_transport": {
+          "channels": [
+            "roller_gap",
+            "tape_travel",
+            "travel_per_sample",
+            "right_radius"
+          ],
+          "events": [
+            {
+              "window": [
+                5,
+                10
+              ],
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                66,
+                128
+              ],
+              "hold_frames": 30,
+              "ranges": {
+                "roller_gap": [
+                  0.479,
+                  0.481
+                ],
+                "travel_per_sample": [
+                  0.053,
+                  0.055
+                ]
+              }
+            },
+            {
+              "window": [
+                185,
+                230
+              ],
+              "hold_frames": 20,
+              "ranges": {
+                "roller_gap": [
+                  -0.001,
+                  0.001
+                ],
+                "travel_per_sample": [
+                  0.014,
+                  0.0144
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "presentation": {
+    "d6726cc31220cf177c86cce99e32b2ba7d886e73701ef95bbe2da66aca00ba2b": {
+      "0": "0.90 与 8.60 秒真实编码画面中，同一右仓由小收带卷变为大卷。",
+      "1": "18.00 秒前视复查磁带从左卷出发，转过导轮和磁头，穿过银轴与橡胶轮夹点，连接右卷。",
+      "2": "30.00 秒两根转角标记平行，宽卷的长度条明显更长；半帧检查验证半径乘转角。",
+      "3": "40.20 和 46.50 秒可顺带路定位固定的轴与轮接触点，两轮识别标记给出不同转角。",
+      "4": "54.00 和 61.00 秒从背部角度可沿皮带定位马达和同轴飞轮，并对照实物维修画面。",
+      "5": "68.00 和 74.00 秒检查右盘、带边与导轮连通，沿夹点后端进入收带卷。",
+      "6": "80.70 秒压带轮退出，86.50 秒重新贴到带面，走带线路维持连贯。"
+    },
+    "3ec64e7ea36b7bda2c3a9251b04fb68b108c7ce1ca3eb7c1e5a502f5347644f1": {
+      "0": "2.70、8.60 秒核对双仓整机、右仓卷径变化和两侧导轮走带连续。",
+      "1": "12.00、18.00 与 22.60 秒核对卷面、导向柱、磁头和主导轴夹点，同一条带沿导向件转弯。",
+      "2": "23.00 秒核对等角位移对照照常接入，画面源哈希与原版一致。",
+      "3": "43.80、50.10 秒核对夹点、带上标记和右侧导向柱的包绕。",
+      "4": "50.30、54.00 与 59.00 秒见贯通的主导轴、飞轮与两端带轮，橙色磁带穿过磁头位置。",
+      "5": "64.20 与 71.50 秒核对拉远后两个卷盘同框，卷径及带路可比较。",
+      "6": "79.25 秒松开快进，81.90 秒已经减速，83.00 秒重新夹住；半帧轨迹验证闭合后轴面与磁带同速。"
+    },
+    "b950d3e4bf91ea61c151efa821c0709d9466524b77dd8a4c58ace18800544406": {
+      "0": "10.18 和 10.30 秒仍是卡座内的小供带卷与大收带卷，切点前水平带路、导向柱和夹持点可定位。",
+      "1": "10.34 至 10.72 秒沿用同位置的大小卷盘、导向柱与磁头，22.17 秒仍能从全景辨认将要对照的两卷。",
+      "2": "22.68 秒两卷按卡带原位置进入示意，23.55 秒展开到两排，33.77 秒回到原来的两卷位置。",
+      "3": "33.85 至 34.90 秒保留完整带路并向右侧夹点推近。49.70、50.12 秒可辨认主导轴和压带轮的夹持。",
+      "4": "50.18 秒接住同一夹点。实际高清剖视保留橙色带面、主导轴与飞轮连接。63.97 秒回到双卷全景。",
+      "5": "64.18 秒回到相同双卷方位，76.60 秒结束在与快进开头相同的正视构图。",
+      "6": "76.65 秒沿用同一机位、卷径和夹持状态，78.25 秒压带轮已松开。闭合后独立求值核过带面速度。"
+    }
+  }
+}

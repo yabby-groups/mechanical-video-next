@@ -1,0 +1,183 @@
+{
+  "title": "磁带卷越收越粗，声音怎么没变快？",
+  "output": "磁带卷越收越粗，声音怎么没变快-转场修复版.mp4",
+  "timeline": "timeline.json",
+  "composition": "ffmpeg",
+  "preview_step": 5,
+  "bgm": "assets/audio/bgm/starter/quiet-link-technology.flac",
+  "shots": [
+    {
+      "id": "deck",
+      "frames": 310,
+      "source_frames": 310,
+      "scene_shot": 0,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          5.3,
+          9.8,
+          "卷径变化加速示意"
+        ]
+      ],
+      "scene": "scene_contact_repair.py"
+    },
+    {
+      "id": "path",
+      "frames": 370,
+      "source_frames": 370,
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "scene.py",
+        "scene_contact_repair.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          2.8,
+          7.6,
+          "带路 · 磁头在中间"
+        ]
+      ],
+      "scene": "scene_transitions.py"
+    },
+    {
+      "id": "angle",
+      "frames": 335,
+      "source_frames": 335,
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "scene.py",
+        "scene_contact_repair.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.04,
+          4.95,
+          "卷径对照 · 同样转角"
+        ],
+        [
+          5.3,
+          9.65,
+          "外圈越大 · 带长越长"
+        ]
+      ],
+      "scene": "scene_transitions.py"
+    },
+    {
+      "id": "nip",
+      "frames": 490,
+      "source_frames": 490,
+      "scene_shot": 3,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "scene.py",
+        "scene_contact_repair.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          2.2,
+          10.2,
+          "主导轴与压带轮"
+        ],
+        [
+          11.2,
+          15.95,
+          "轴的表面速度决定带速"
+        ]
+      ],
+      "scene": "scene_transitions.py"
+    },
+    {
+      "id": "drive",
+      "frames": 420,
+      "source_frames": 420,
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "scene.py",
+        "scene_contact_repair.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          1.5,
+          7.0,
+          "同轴飞轮"
+        ],
+        [
+          7.2,
+          12.4,
+          "马达 · 皮带 · 主导轴"
+        ]
+      ],
+      "scene": "scene_transitions.py"
+    },
+    {
+      "id": "reel",
+      "frames": 374,
+      "source_frames": 374,
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "scene.py",
+        "scene_contact_repair.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          3.0,
+          8.3,
+          "收带盘 · 回收磁带"
+        ]
+      ],
+      "scene": "scene_transitions.py"
+    },
+    {
+      "id": "fast",
+      "frames": 414,
+      "source_frames": 414,
+      "scene_shot": 6,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "scene.py",
+        "scene_contact_repair.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          1.5,
+          5.0,
+          "快进 · 夹点释放"
+        ],
+        [
+          6.15,
+          9.3,
+          "播放 · 重新夹住"
+        ]
+      ],
+      "scene": "scene_transitions.py"
+    }
+  ]
+}

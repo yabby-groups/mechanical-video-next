@@ -1,0 +1,690 @@
+{
+  "plan": {
+    "frame_count": 2713,
+    "shots": [
+      {
+        "id": "deck",
+        "start_frame": 0,
+        "end_frame": 310
+      },
+      {
+        "id": "path",
+        "start_frame": 310,
+        "end_frame": 680
+      },
+      {
+        "id": "angle",
+        "start_frame": 680,
+        "end_frame": 1015
+      },
+      {
+        "id": "nip",
+        "start_frame": 1015,
+        "end_frame": 1505
+      },
+      {
+        "id": "drive",
+        "start_frame": 1505,
+        "end_frame": 1925
+      },
+      {
+        "id": "reel",
+        "start_frame": 1925,
+        "end_frame": 2299
+      },
+      {
+        "id": "fast",
+        "start_frame": 2299,
+        "end_frame": 2713
+      }
+    ],
+    "narration": [
+      {
+        "id": "deck-1",
+        "start_frame": 6,
+        "deadline_frame": 67,
+        "text": "这盘磁带越收越粗。",
+        "knowledge_ids": [
+          "deck"
+        ]
+      },
+      {
+        "id": "deck-2",
+        "start_frame": 81,
+        "deadline_frame": 191,
+        "text": "可同一段音乐从头放到尾，怎么没有越唱越快？",
+        "knowledge_ids": [
+          "deck"
+        ],
+        "subtitles": [
+          {
+            "text": "可同一段音乐从头放到尾，",
+            "offset_samples": 0
+          },
+          {
+            "text": "怎么没有越唱越快？",
+            "offset_samples": 98008
+          }
+        ]
+      },
+      {
+        "id": "path-1",
+        "start_frame": 317,
+        "deadline_frame": 352,
+        "text": "把盒子打开看。",
+        "knowledge_ids": [
+          "path"
+        ]
+      },
+      {
+        "id": "path-2",
+        "start_frame": 360,
+        "deadline_frame": 494,
+        "text": "磁带从左边放出来，贴着中间的磁头，再绕到右边。",
+        "knowledge_ids": [
+          "path"
+        ],
+        "subtitles": [
+          {
+            "text": "磁带从左边放出来，",
+            "offset_samples": 0
+          },
+          {
+            "text": "贴着中间的磁头，",
+            "offset_samples": 82197
+          },
+          {
+            "text": "再绕到右边。",
+            "offset_samples": 155262
+          }
+        ]
+      },
+      {
+        "id": "path-3",
+        "start_frame": 502,
+        "deadline_frame": 655,
+        "text": "右边的卷子越大，收进同样一截磁带，转过的角度就越小。",
+        "knowledge_ids": [
+          "path"
+        ],
+        "subtitles": [
+          {
+            "text": "右边的卷子越大，",
+            "offset_samples": 0
+          },
+          {
+            "text": "收进同样一截磁带，",
+            "offset_samples": 74024
+          },
+          {
+            "text": "转过的角度就越小。",
+            "offset_samples": 157301
+          }
+        ]
+      },
+      {
+        "id": "angle-1",
+        "start_frame": 686,
+        "deadline_frame": 733,
+        "text": "我们把这段动作放大。",
+        "knowledge_ids": [
+          "angle"
+        ]
+      },
+      {
+        "id": "angle-2",
+        "start_frame": 740,
+        "deadline_frame": 821,
+        "text": "如果让收带盘每秒都转同样的角度，",
+        "knowledge_ids": [
+          "angle"
+        ]
+      },
+      {
+        "id": "angle-3",
+        "start_frame": 828,
+        "deadline_frame": 928,
+        "text": "外圈越大，每秒拉走的磁带就越长。",
+        "knowledge_ids": [
+          "angle"
+        ]
+      },
+      {
+        "id": "angle-4",
+        "start_frame": 934,
+        "deadline_frame": 976,
+        "text": "音高也会跟着变。",
+        "knowledge_ids": [
+          "angle"
+        ]
+      },
+      {
+        "id": "nip-1",
+        "start_frame": 1019,
+        "deadline_frame": 1112,
+        "text": "真正定速度的是出口旁边这对轮。",
+        "knowledge_ids": [
+          "nip"
+        ]
+      },
+      {
+        "id": "nip-2",
+        "start_frame": 1117,
+        "deadline_frame": 1241,
+        "text": "银色的是主导轴，深色的是橡胶压带轮。",
+        "knowledge_ids": [
+          "nip"
+        ]
+      },
+      {
+        "id": "nip-3",
+        "start_frame": 1247,
+        "deadline_frame": 1332,
+        "text": "一个转，一个压，夹着磁带通过。",
+        "knowledge_ids": [
+          "nip"
+        ]
+      },
+      {
+        "id": "nip-4",
+        "start_frame": 1335,
+        "deadline_frame": 1490,
+        "text": "轴的直径不变，转速稳定，磁带每秒走过的长度就稳定。",
+        "knowledge_ids": [
+          "nip"
+        ],
+        "subtitles": [
+          {
+            "text": "轴的直径不变，",
+            "offset_samples": 0
+          },
+          {
+            "text": "转速稳定，",
+            "offset_samples": 68421
+          },
+          {
+            "text": "磁带每秒走过的长度就稳定。",
+            "offset_samples": 117294
+          }
+        ]
+      },
+      {
+        "id": "drive-1",
+        "start_frame": 1510,
+        "deadline_frame": 1617,
+        "text": "沿主导轴往后看，轴和飞轮连在一起。",
+        "knowledge_ids": [
+          "drive"
+        ]
+      },
+      {
+        "id": "drive-2",
+        "start_frame": 1625,
+        "deadline_frame": 1763,
+        "text": "马达通过皮带带动飞轮，飞轮能缓和短时转速波动。",
+        "knowledge_ids": [
+          "drive"
+        ],
+        "subtitles": [
+          {
+            "text": "马达通过皮带带动飞轮，",
+            "offset_samples": 0
+          },
+          {
+            "text": "飞轮能缓和短时转速波动。",
+            "offset_samples": 103963
+          }
+        ]
+      },
+      {
+        "id": "drive-3",
+        "start_frame": 1771,
+        "deadline_frame": 1893,
+        "text": "磁头在这对轮的上游，读到的是匀速经过的磁带。",
+        "knowledge_ids": [
+          "drive"
+        ],
+        "subtitles": [
+          {
+            "text": "磁头在这对轮的上游，",
+            "offset_samples": 0
+          },
+          {
+            "text": "读到的是匀速经过的磁带。",
+            "offset_samples": 86804
+          }
+        ]
+      },
+      {
+        "id": "reel-1",
+        "start_frame": 1930,
+        "deadline_frame": 1999,
+        "text": "那右边的卷盘在忙什么？",
+        "knowledge_ids": [
+          "reel"
+        ]
+      },
+      {
+        "id": "reel-2",
+        "start_frame": 2009,
+        "deadline_frame": 2114,
+        "text": "它把走出来的磁带收好，免得松成一圈。",
+        "knowledge_ids": [
+          "reel"
+        ]
+      },
+      {
+        "id": "reel-3",
+        "start_frame": 2121,
+        "deadline_frame": 2276,
+        "text": "同样长的一截，空芯要多转一些，满盘转一点就够了。",
+        "knowledge_ids": [
+          "reel"
+        ],
+        "subtitles": [
+          {
+            "text": "同样长的一截，",
+            "offset_samples": 0
+          },
+          {
+            "text": "空芯要多转一些，",
+            "offset_samples": 71126
+          },
+          {
+            "text": "满盘转一点就够了。",
+            "offset_samples": 152413
+          }
+        ]
+      },
+      {
+        "id": "fast-1",
+        "start_frame": 2303,
+        "deadline_frame": 2429,
+        "text": "快进时，压带轮离开，卷盘直接把磁带收过去。",
+        "knowledge_ids": [
+          "fast"
+        ],
+        "subtitles": [
+          {
+            "text": "快进时，",
+            "offset_samples": 0
+          },
+          {
+            "text": "压带轮离开，",
+            "offset_samples": 37686
+          },
+          {
+            "text": "卷盘直接把磁带收过去。",
+            "offset_samples": 94215
+          }
+        ]
+      },
+      {
+        "id": "fast-2",
+        "start_frame": 2440,
+        "deadline_frame": 2523,
+        "text": "回到播放，磁带重新被夹住。",
+        "knowledge_ids": [
+          "fast"
+        ]
+      },
+      {
+        "id": "fast-3",
+        "start_frame": 2531,
+        "deadline_frame": 2681,
+        "text": "能把带子绕走，和能把声音按原来的速度放出来，是两件事。",
+        "knowledge_ids": [
+          "fast"
+        ],
+        "subtitles": [
+          {
+            "text": "能把带子绕走，",
+            "offset_samples": 0
+          },
+          {
+            "text": "和能把声音按原来的速度放出来，",
+            "offset_samples": 61276
+          },
+          {
+            "text": "是两件事。",
+            "offset_samples": 192581
+          }
+        ]
+      }
+    ],
+    "actions": []
+  },
+  "pacing": {
+    "deck": {
+      "watch_task": "双卡座的右仓播放，开盖示意中收带卷径变大。",
+      "mechanical_event": "双卡座的右仓播放，开盖示意中收带卷径变大。",
+      "camera_reason": "双卡座的右仓播放，开盖示意中收带卷径变大。",
+      "exit_condition": "双卡座的右仓播放，开盖示意中收带卷径变大。",
+      "increments": [
+        {
+          "id": "deck",
+          "discovery": "双卡座的右仓播放，开盖示意中收带卷径变大。",
+          "evidence": "双卡座的右仓播放，开盖示意中收带卷径变大。",
+          "frames": [
+            0,
+            310
+          ]
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "path": {
+      "watch_task": "带子从左盘经过磁头与右侧夹点，到右盘收卷。",
+      "mechanical_event": "带子从左盘经过磁头与右侧夹点，到右盘收卷。",
+      "camera_reason": "带子从左盘经过磁头与右侧夹点，到右盘收卷。",
+      "exit_condition": "带子从左盘经过磁头与右侧夹点，到右盘收卷。",
+      "increments": [
+        {
+          "id": "path",
+          "discovery": "带子从左盘经过磁头与右侧夹点，到右盘收卷。",
+          "evidence": "带子从左盘经过磁头与右侧夹点，到右盘收卷。",
+          "frames": [
+            310,
+            680
+          ]
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "angle": {
+      "watch_task": "两卷转角相同，虚拟外圈放出的示意长度不同。",
+      "mechanical_event": "两卷转角相同，虚拟外圈放出的示意长度不同。",
+      "camera_reason": "两卷转角相同，虚拟外圈放出的示意长度不同。",
+      "exit_condition": "两卷转角相同，虚拟外圈放出的示意长度不同。",
+      "increments": [
+        {
+          "id": "angle",
+          "discovery": "两卷转角相同，虚拟外圈放出的示意长度不同。",
+          "evidence": "两卷转角相同，虚拟外圈放出的示意长度不同。",
+          "frames": [
+            680,
+            1015
+          ]
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "nip": {
+      "watch_task": "先见磁头和夹点位置，随后靠近银轴与橡胶轮。",
+      "mechanical_event": "先见磁头和夹点位置，随后靠近银轴与橡胶轮。",
+      "camera_reason": "先见磁头和夹点位置，随后靠近银轴与橡胶轮。",
+      "exit_condition": "先见磁头和夹点位置，随后靠近银轴与橡胶轮。",
+      "increments": [
+        {
+          "id": "nip",
+          "discovery": "先见磁头和夹点位置，随后靠近银轴与橡胶轮。",
+          "evidence": "先见磁头和夹点位置，随后靠近银轴与橡胶轮。",
+          "frames": [
+            1015,
+            1505
+          ]
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "drive": {
+      "watch_task": "转到机构背面，沿同轴连接找到飞轮和皮带。",
+      "mechanical_event": "转到机构背面，沿同轴连接找到飞轮和皮带。",
+      "camera_reason": "转到机构背面，沿同轴连接找到飞轮和皮带。",
+      "exit_condition": "转到机构背面，沿同轴连接找到飞轮和皮带。",
+      "increments": [
+        {
+          "id": "drive",
+          "discovery": "转到机构背面，沿同轴连接找到飞轮和皮带。",
+          "evidence": "转到机构背面，沿同轴连接找到飞轮和皮带。",
+          "frames": [
+            1505,
+            1925
+          ]
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "reel": {
+      "watch_task": "右卷盘收好已走过夹点的磁带。",
+      "mechanical_event": "右卷盘收好已走过夹点的磁带。",
+      "camera_reason": "右卷盘收好已走过夹点的磁带。",
+      "exit_condition": "右卷盘收好已走过夹点的磁带。",
+      "increments": [
+        {
+          "id": "reel",
+          "discovery": "右卷盘收好已走过夹点的磁带。",
+          "evidence": "右卷盘收好已走过夹点的磁带。",
+          "frames": [
+            1925,
+            2299
+          ]
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "fast": {
+      "watch_task": "快进时压带轮退出，回到播放时重新夹住。",
+      "mechanical_event": "快进时压带轮退出，回到播放时重新夹住。",
+      "camera_reason": "快进时压带轮退出，回到播放时重新夹住。",
+      "exit_condition": "快进时压带轮退出，回到播放时重新夹住。",
+      "increments": [
+        {
+          "id": "fast",
+          "discovery": "快进时压带轮退出，回到播放时重新夹住。",
+          "evidence": "快进时压带轮退出，回到播放时重新夹住。",
+          "frames": [
+            2299,
+            2713
+          ]
+        }
+      ],
+      "observation": [],
+      "events": []
+    }
+  },
+  "creative": {
+    "phenomenon": "磁带卷径改变时能稳定播放。",
+    "question": "磁带过磁头的速度由谁决定？",
+    "decision": "从右仓播放追到磁带路线和夹点。用等角示意、背部飞轮及播放和快进的对比展开。",
+    "research": {
+      "path": "research.md",
+      "sha256": "b88a7c9846f69dc447a724d8a686414dfbdcf359799267a079d4c948af0851ad"
+    },
+    "alternatives": [
+      {
+        "approach": "只拆两只盘",
+        "decision": "保留双卡座和实际带路作为空间参照，再追踪夹点与背后驱动。"
+      }
+    ],
+    "selection_domain": {
+      "primary": "数码设备与精密仪器",
+      "basis": "摩擦耦合与线速度控制",
+      "intended_audience": "从磁带体验、数码硬件或机械传动进入的观众"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "operations.md",
+            "sha256": "1704f1306fae931b8710dfe460e1f8d0989f42850032fb5dab981182db59de89"
+          },
+          "location": "11月30日复核",
+          "finding": "三条近作五秒相近而播放偏低，分发和后段仍需分解。",
+          "implication": "用夹点、飞轮与快进段检查后续内容是否被看见。"
+        }
+      ],
+      "hypothesis": "卷径反差能承接历史卷绕兴趣并带动精密控制题的观看。",
+      "verification": "抖音约24、72小时和7天查询推荐曝光、分层、5秒后留存和同期每千播放归因关注。抖音七日播放严格超过2,000。小红书单独查曝光、收藏和归因关注。",
+      "shot_ids": [
+        "angle",
+        "nip",
+        "drive",
+        "fast"
+      ]
+    },
+    "topic_selection": {
+      "decision": {
+        "mode": "exploration",
+        "topic": "cassette-transport",
+        "primary_platform": "douyin",
+        "decided_at": "2026-11-30T14:39:02.801367+08:00",
+        "operating_goal": {
+          "stage": "流量恢复与真实分发验证",
+          "objective": "维持数码与精密传动方向，验证中后段主题兑现及同龄分发。",
+          "core_audience_evidence": "修正带的历史播放和 CoreXY 的历史归因属于存量匹配旁证。分纸、胡椒和滑轨的前五秒相近且播放仍偏低，当前细分题材的粉丝活跃 UNKNOWN。",
+          "metric": "抖音同龄推荐曝光、15/30/后段留存、每千播放归因关注与七天严格超过2,000。",
+          "reason": "磁带可以用实体夹点和卷径变化明确解释恒速及快进，和近几条数码生产题的因果不同。",
+          "evidence_ids": [
+            "current_douyin",
+            "operations_nov30",
+            "douyin_work_history"
+          ]
+        },
+        "supporting_observations": [
+          {
+            "platform": "xiaohongshu",
+            "finding": "11月30日复盘显示实用流体题有收藏及关注。对磁带的同题活跃仍 UNKNOWN。",
+            "evidence_ids": [
+              "operations_nov30"
+            ]
+          },
+          {
+            "platform": "youtube",
+            "finding": "可核同型号有快绕故障维修公开作品。同题需求规模 UNKNOWN。",
+            "evidence_ids": [
+              "sony_service"
+            ]
+          }
+        ],
+        "stock_hypothesis": "修正带的历史触达与变化卷径有关联，当前活跃粉丝对磁带同题的兴趣 UNKNOWN。",
+        "growth_hypothesis": "从认得的磁带和可直接比较的卷径进入，验证老音响、硬件和维修受众是否持续看飞轮与快进。",
+        "verification": "抖音约24、72小时和7天查询推荐曝光、分层、5秒后留存和同期每千播放归因关注。抖音七日播放严格超过2,000。小红书单独查曝光、收藏和归因关注。",
+        "uncertainty": "当前磁带题材的受众规模、播放与关注预测及同龄推荐曝光 UNKNOWN。",
+        "evidence_ids": [
+          "current_douyin",
+          "operations_nov30",
+          "sony_service"
+        ],
+        "compared": [
+          {
+            "topic": "cassette-transport",
+            "content": "复用观众熟悉的卷绕现象，证明主导轴定线速并对照快进。",
+            "feasibility": "索尼服务资料覆盖机芯、飞轮、主导轴马达及带轮。",
+            "disposition": "下一集。"
+          },
+          {
+            "topic": "watch-escapement",
+            "content": "保留精密锁止方向，有滴答与逐齿知识。",
+            "feasibility": "同一机芯的锁止、解锁和冲量接触还需补证。",
+            "disposition": "后续核心。"
+          },
+          {
+            "topic": "torque",
+            "content": "扳手咔嗒后继续加力是有可见参照的维修问题。",
+            "feasibility": "还需同一支工具的低档测试和内部触发。",
+            "disposition": "相邻。"
+          },
+          {
+            "topic": "synchronizer",
+            "content": "转速差如何消失是具体的驾驶和维修问题。",
+            "feasibility": "同代齿套阻挡与啮合需补证。",
+            "disposition": "汽车探索。"
+          }
+        ],
+        "portfolio": [
+          {
+            "topic": "cassette-transport",
+            "role": "core",
+            "stock_hypothesis": "修正带的历史触达与变化卷径有关联，当前活跃粉丝对磁带同题的兴趣 UNKNOWN。",
+            "growth_hypothesis": "从认得的磁带和可直接比较的卷径进入，验证老音响、硬件和维修受众是否持续看飞轮与快进。",
+            "mechanical_discovery": "卷径变化，磁头处仍等速过带。",
+            "verification": "抖音约24、72小时和7天查询推荐曝光、分层、5秒后留存和同期每千播放归因关注。抖音七日播放严格超过2,000。小红书单独查曝光、收藏和归因关注。"
+          },
+          {
+            "topic": "watch-escapement",
+            "role": "core",
+            "stock_hypothesis": "锁止与精密控制读者可能响应，当前腕表同题证据 UNKNOWN。",
+            "growth_hypothesis": "机械表使用者可能从滴答声进入。",
+            "mechanical_discovery": "每次摆动控制锁止、解锁和补冲量。",
+            "verification": "五秒及后段留存、可得的粉丝互动。"
+          },
+          {
+            "topic": "geneva",
+            "role": "core",
+            "stock_hypothesis": "可见运动转换和锁止贴近历史原理，工业同题活跃证据 UNKNOWN。",
+            "growth_hypothesis": "自动化与工业机构用户可能响应清晰的停走关系。",
+            "mechanical_discovery": "驱动连续转，从动按工位停走。",
+            "verification": "五秒留存、推荐与分享效率。"
+          },
+          {
+            "topic": "selectric",
+            "role": "core",
+            "stock_hypothesis": "CoreXY 双输入读者可能继续关注字符离散定位，同题需求 UNKNOWN。",
+            "growth_hypothesis": "复古设备读者可能因按键和落印的关系停留。",
+            "mechanical_discovery": "按键后，字球先转动并倾斜，再落印。",
+            "verification": "均播、后段留存、七日过线。"
+          },
+          {
+            "topic": "lockstitch",
+            "stock_hypothesis": "相近机械原理可承接历史兴趣，当前同题活跃 UNKNOWN。",
+            "growth_hypothesis": "缝补、手工、对两根线如何互锁好奇的观众",
+            "mechanical_discovery": "布两边同时可见，机针刚离开下止点，旋梭尖抓起一只线环。",
+            "verification": "抖音同龄推荐、后段留存、归因关注及七天播放。",
+            "role": "core"
+          },
+          {
+            "topic": "rear-derailleur",
+            "stock_hypothesis": "相近机械原理可承接历史兴趣，当前同题活跃 UNKNOWN。",
+            "growth_hypothesis": "常骑变速自行车、会遇到跳链和链垂的观众",
+            "mechanical_discovery": "固定脚踏和后轮的位置，切两个飞轮片，导轮臂明显转动并给出链段长短差。",
+            "verification": "抖音同龄推荐、后段留存、归因关注及七天播放。",
+            "role": "core"
+          },
+          {
+            "topic": "scroll-compressor",
+            "stock_hypothesis": "相近机械原理可承接历史兴趣，当前同题活跃 UNKNOWN。",
+            "growth_hypothesis": "空调使用者与想看到看不见的气体体积变化的观众",
+            "mechanical_discovery": "同一剖面把一袋气室染色，转一周时可见封闭气室朝中央变小。",
+            "verification": "抖音同龄推荐、后段留存、归因关注及七天播放。",
+            "role": "core"
+          },
+          {
+            "topic": "torque",
+            "role": "adjacent",
+            "stock_hypothesis": "棘轮与卷尺有已知触达，当前扭矩工具兴趣 UNKNOWN。",
+            "growth_hypothesis": "维修和骑行装配用户可能收藏过扭问题。",
+            "mechanical_discovery": "咔嗒后继续施力，读数仍能增加。",
+            "verification": "同窗归因关注与收藏效率及七日过线。"
+          },
+          {
+            "topic": "open-differential",
+            "stock_hypothesis": "相近机械原理可承接历史兴趣，当前同题活跃 UNKNOWN。",
+            "growth_hypothesis": "开车、骑车和对传动好奇的观众",
+            "mechanical_discovery": "原位标记两个轮胎，弯道内外轮同步走过但转数不同，再切虚拟桥壳。",
+            "verification": "抖音同龄推荐、后段留存、归因关注及七天播放。",
+            "role": "adjacent"
+          },
+          {
+            "topic": "synchronizer",
+            "role": "exploration",
+            "stock_hypothesis": "传动原理相关，当前汽车应用的粉丝兴趣 UNKNOWN。",
+            "growth_hypothesis": "手动挡驾驶和维修用户已公开提问如何挂挡，可能引入相关读者。",
+            "mechanical_discovery": "摩擦先缩小转速差，套筒随后啮合。",
+            "verification": "七日过线、推荐和搜索、有效新问题。"
+          }
+        ]
+      },
+      "account_evidence": {
+        "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/audience-selection/2026-11-30-stable/account-evidence.json",
+        "sha256": "906690eb0eb81243b5f8fdfd8bbdf5c8b33d7ccd182b02a4a904a18daddb5281"
+      }
+    }
+  }
+}
