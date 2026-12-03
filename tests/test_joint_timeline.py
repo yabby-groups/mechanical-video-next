@@ -95,8 +95,8 @@ class JointTimelineTests(unittest.TestCase):
                 for index, name in enumerate(('wide', 'close', 'quiet'))]
         edit = {'output': 'film.mp4', 'timeline': 'timeline.json', 'shots': cuts}
         (self.root / 'edit.json').write_text(json.dumps(edit))
-        with patch.object(episode, 'sentence', side_effect=lambda text, profile: self.synthesize(text)), \
-                patch.object(episode, 'load_env'), patch.object(episode, 'effective_profile'), \
+        with patch.object(voice_engines.Synthesizer, 'synthesize',
+                          side_effect=lambda row, profile, engine: self.synthesize(row['text'])), \
                 patch.object(episode, 'picture_sources') as pictures, patch.object(episode, 'assemble') as assembly:
             episode.produce(self.root, work_dir=self.root, preview_shots=3)
         self.assertEqual(pictures.call_args.kwargs['counts'], [6, 17, 7])
@@ -138,12 +138,12 @@ class JointTimelineTests(unittest.TestCase):
         ]}]
         authored = copy.deepcopy(self.plan)
         authored['actions'][0]['source'] = joint.binding(source)
-        direction = voice_direction.plan_direction(authored, beats, profile, 'neil')
+        direction = voice_direction.plan_direction(authored, beats, profile, 'cosyvoice3')
         self.assertEqual(direction['segments'][1]['scene_id'], 'close')
         (self.root / edit['voice_direction']).write_text(json.dumps(direction))
 
         def synthesize(row, voice_profile, engine):
-            self.assertEqual(engine, 'neil')
+            self.assertEqual(engine, 'cosyvoice3')
             return self.synthesize(row['text'])
 
         with patch.object(voice_engines.Synthesizer, 'synthesize', side_effect=synthesize):

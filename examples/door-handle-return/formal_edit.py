@@ -2,7 +2,6 @@
 import argparse
 from array import array
 import json
-import os
 from pathlib import Path
 import wave
 
@@ -36,63 +35,12 @@ def read(path):
 
 
 def measure(folder, story):
-    os.environ.setdefault('OPENAI_BASE_URL', 'https://api.huabot.com/v1')
-    os.environ.setdefault('OPENAI_API_KEY', os.environ.get('HUABOT_OPENAI_API_KEY', ''))
-    profile = compose.narration.load_profile(PROFILE)
-    if profile['voice'] != 'Neil' or profile['target_speed'] != 1.0:
-        raise ValueError('Use the original-speed Neil profile')
-    recorded = {line: compose.narration.sentence(line, profile)
-                for shot in story['shots'] for line in shot['lines']}
-    action_source = joint.binding(SOURCE / 'scene.blend')
-    source_evidence = joint.binding(SOURCE / 'mechanical-verification.json')
-    events = {
-        'hook': (22, 97, 0, '手柄下压', '安装状态下复位', '把手受压后抬回'),
-        'lost': (475, 529, 52, '按下把手', '方轴带动金色拨片', '蓝色拨片保持原位'),
-        'mid': (540, 652, 51, '继续按下', '弹簧缩短', '下端压入，上端由壳体挡住'),
-        'lower': (652, 711, 0, '维持按压', '保持压缩状态', '两端保持与端座相邻'),
-        'release': (711, 886, 8, '撤去手力', '把手回正', '弹簧推下端座，拨片反向带轴回转'),
-    }
-    shots, narration, actions = [], [], []
-    cursor = 0
-    for shot in story['shots']:
-        name = shot['id']
-        start = cursor
-        for index, line in enumerate(shot['lines'], 1):
-            cursor += 8 if index == 1 else 10
-            length = joint.pcm_frames(recorded[line][0])
-            end = cursor + (length + joint.SAMPLES_PER_FRAME - 1) // joint.SAMPLES_PER_FRAME
-            narration.append(dict(id=f'{name}-{index}', start_frame=cursor, deadline_frame=end,
-                                  text=line, knowledge_ids=[name]))
-            cursor = end
-        cursor = max(cursor + 14, start + round(shot['seconds'] * joint.FPS))
-        if name == 'answer':
-            cursor = max(cursor, start + 154)
-        cut = dict(id=name, start_frame=start, end_frame=cursor)
-        if name in events:
-            first, stop, offset, initial, outcome, contact = events[name]
-            cut.update(source_start_frame=0, source_clock_origin=first-offset,
-                       action_views={name: first})
-            actions.append(dict(id=name, start_frame=start+offset, end_frame=start+offset+stop-first,
-                                source_start_frame=first, source_end_frame=stop,
-                                source=action_source, evidence={**source_evidence, 'position': 'results[0]'},
-                                start_state=initial, end_state=outcome,
-                                curve='Native 30 fps, one source pose per output frame',
-                                constraints=['lever and square spindle rotate together',
-                                             'opposite driver held at its stop'],
-                                input=initial, direction='回程' if name == 'release' else '工作行程',
-                                transmission=outcome, intermediate_state=contact,
-                                contact=contact, knowledge_id=name))
-        shots.append(cut)
-    plan = joint.validate(dict(film_integrity_version=1, frame_count=cursor, shots=shots,
-                               narration=narration, actions=actions))
-    validate_formal_duration(read(folder / 'task.json'), cursor / joint.FPS)
-    joint_file = folder / 'joint-timeline.json'
-    writejson(joint_file, plan)
-    voice = folder / 'neil.wav'
-    measured = joint.measure(plan, recorded.__getitem__, voice)
-    writejson(folder / 'measured-neil.json', measured)
-    joint.receipt(plan, joint.binding(folder / 'measured-neil.json'))
-    print(f'{cursor / joint.FPS:.3f}s, {cursor} frames, {len(narration)} measured Neil clips')
+    measured = joint.archived_narration(folder / 'measured-neil.json')
+    if [row['text'] for row in measured['speech']] != [line for shot in story['shots'] for line in shot['lines']]:
+        raise ValueError('The script changed. Re-measure it with the production CosyVoice profile.')
+    plan = measured['plan']
+    validate_formal_duration(read(folder / 'task.json'), plan['frame_count'] / joint.FPS)
+    writejson(folder / 'joint-timeline.json', plan)
 
 
 def audio_mix(folder, plan):

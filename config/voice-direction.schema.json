@@ -112,7 +112,6 @@
           },
           "selected_tts": {
             "enum": [
-              "neil",
               "cosyvoice3"
             ]
           },

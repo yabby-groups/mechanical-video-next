@@ -338,6 +338,11 @@ def music_envelope(left, right, fade_in, fade_out, holds):
     return envelope
 
 
+def voice_processing():
+    from .voice_engines import load_profile
+    return load_profile()['processing']
+
+
 def measured_lufs(source, profile):
     levels = narration_module().measure_loudness(source, profile)
     lufs = float(levels['input_i'])
@@ -652,7 +657,7 @@ def render_with_headroom(stems, narration, expected, output, *, check_masking, p
                          speech_context=None):
     """Measure the actual codec overshoot and record modest uniform bus attenuation."""
     module = narration_module()
-    profile = module.effective_profile({'narration_profile': 'config/narration-neil.json'})
+    profile = voice_processing()
     peak_limit = profile['loudness']['true_peak_dbtp']
     gain = 0.
     encoded = output.with_suffix('.m4a')
@@ -711,7 +716,7 @@ def arrange(document, measured, *, directory, catalog=audio_library.LIBRARY, cac
             ducking_version=ducking.VERSION):
     direction = plan_direction(document, ducking_version=ducking_version)
     effects = sound_stems(document['timeline'], document.get('sound_events', []), mechanical=True)
-    profile = narration_module().effective_profile({'narration_profile': 'config/narration-neil.json'})
+    profile = voice_processing()
     music, selections, missing, rejected = resolve_music(direction, measured, effects, profile, directory, catalog)
     narration = joint.bound(measured['narration_audio'])
     samples = direction['frame_count'] * joint.SAMPLES_PER_FRAME
@@ -900,7 +905,7 @@ def validate_arrangement(config, *, blueprint=None, measured=None, require_ready
             samples = direction['frame_count'] * joint.SAMPLES_PER_FRAME
             dry_stems = expected_stems
             if constant:
-                profile = narration_module().effective_profile({'narration_profile': 'config/narration-neil.json'})
+                profile = voice_processing()
                 for decision in selections.values():
                     with audio_library.pcm_path(bound(decision['source']), downmix=decision.get('pcm_downmix')) as pcm:
                         if measured_lufs(pcm, profile) != decision['measured_lufs']:
@@ -964,15 +969,17 @@ def fixed_delivery(media, plan, measured, mixture, *, require_ready=False):
     verdict = joint.validate_rendered_audio(media, plan, measured, playback, mix=bool(mixture['stems']))
     samples = plan['frame_count'] * joint.SAMPLES_PER_FRAME
     packet_hash = verify_aac_identity(media, encoded, samples, verdict['pcm'])
-    profile = narration_module().effective_profile({'narration_profile': 'config/narration-neil.json'})
+    profile = voice_processing()
     findings, levels = fixed_findings(mixture, joint.bound(measured['narration_audio']), samples, profile)
     if require_ready and findings:
         raise ValueError('BGM BLOCKED: ' + ' / '.join(findings.values()))
     stems = mixture['stems']
     music = [{key: row[key] for key in ('id', 'source', 'gain_db', 'start_sample', 'end_sample',
                                        'source_start_sample')} for row in stems if row['kind'] == 'bgm']
+    source_field = 'narration' if measured.get('actual_engine') == 'cosyvoice3' else 'neil'
     return dict(media=joint.binding(media), mix_wav=mixture['master'], final_aac=mixture['aac'],
-                aac_packets_sha256=packet_hash, neil=measured['narration_audio'], bgm=music,
+                aac_packets_sha256=packet_hash, bgm=music,
+                **{source_field: measured['narration_audio']},
                 sfx=[row for row in stems if row['kind'] == 'sfx'], audio=verdict, measurements=levels,
                 technical_findings=findings, audio_technical_status='FAIL' if findings else 'PASS',
                 audio_perceptual_review='UNKNOWN', formal_acceptance=False)
@@ -1023,7 +1030,7 @@ def postprocess(source, blueprint, output, *, catalog=audio_library.LIBRARY, cac
             joint.validate_rendered_film(candidate, plan)
             verdict = joint.validate_rendered_audio(candidate, plan, measured, track, mix=bool(mixture))
             narration = narration_module()
-            profile = narration.effective_profile({'narration_profile': 'config/narration-neil.json'})
+            profile = voice_processing()
             levels = narration.measure_loudness(candidate, profile)
             reference = float(narration.measure_loudness(track, profile)['input_i'])
             check_levels(levels, profile, 'Postproduction AAC', reference_lufs=reference)

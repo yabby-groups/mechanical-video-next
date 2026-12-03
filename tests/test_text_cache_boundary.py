@@ -11,18 +11,16 @@ import produce
 
 
 class TextCacheBoundary(unittest.TestCase):
-    def test_legacy_audio_cache_identity_is_preserved(self):
+    def test_blueprint_shot_passes_local_production_service(self):
         shot = dict(id='cached', narration=['原理示意'], seconds=4)
-        voice = 'legacy'
-        expected = produce.digest(dict(cues=shot['narration'], voice=voice,
-            seconds=4, rate=235, audio_pipeline=1,
-            processing='499692624f28ded76480fdd5a7519bfd2d2095d73d9fccd50fae3ec1295fbade'))
-        with patch.object(produce, 'cached', return_value=True), \
-             patch.object(produce, 'run', side_effect=AssertionError('No TTS/FFmpeg allowed')), \
-             patch.object(Path, 'read_text', return_value='[]'):
+        voice = {'id': 'fixed-channel'}
+        service = object()
+        with patch('scripts.narration.synthesize_shot', return_value=('audio', [], 'cosy-key', True)) as generate:
             class Metrics:
-                def record(self, *args, **kwargs): pass
-            self.assertEqual(produce.tts(shot, voice, Metrics())[2], expected)
+                def record(self, *args, **kwargs):
+                    pass
+            self.assertEqual(produce.tts(shot, voice, Metrics(), service=service)[2], 'cosy-key')
+        generate.assert_called_once_with(shot, voice, service=service)
 
     def test_shot_and_asset_keys_ignore_text_profile(self):
         # Real local assembly; text profile isn't a geometry dependency.

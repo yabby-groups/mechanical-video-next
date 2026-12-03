@@ -60,10 +60,10 @@ class EpisodeGraphicsTests(unittest.TestCase):
                 'output': 'episode.mp4',
                 'shots': [{}, {'graphic': {'type': 'unknown'}}],
             }))
-            with patch.object(episode, 'load_env') as load_env:
+            with patch.object(episode, 'measure_narration') as measure:
                 with self.assertRaisesRegex(ValueError, 'Unknown information graphic'):
                     episode.produce(root)
-                load_env.assert_not_called()
+                measure.assert_not_called()
 
 
 if __name__ == '__main__':

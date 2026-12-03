@@ -163,7 +163,7 @@ class TechnicalAudioTests(unittest.TestCase):
         self.narration = audio.narration_module()
         store = self.root / 'tts'
         self.enterContext(patch.object(self.narration, 'STORE', store))
-        profile = self.narration.effective_profile({'narration_profile': 'config/narration-neil.json'})
+        profile = self.narration.archived_profile()
         line = 'Synthetic fixture'
         request = {'endpoint': profile['base_url'] + '/audio/speech',
                    'payload': self.narration.request_payload(line, profile)}

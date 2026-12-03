@@ -538,8 +538,7 @@ class MusicDirectionTests(unittest.TestCase):
         self.assertEqual(evidence['picture_stream'], off['picture_stream'])
         self.assertNotEqual(evidence['audio']['pcm']['audio_pcm_sha256'], off['audio']['pcm']['audio_pcm_sha256'])
         self.assertEqual(evidence['audio_perceptual_review'], 'UNKNOWN')
-        decoded = audio_acceptance.narration_module().measure_loudness(film, audio_acceptance.narration_module().effective_profile(
-            {'narration_profile': 'config/narration-neil.json'}))
+        decoded = audio_acceptance.narration_module().measure_loudness(film, music.voice_processing())
         self.assertLessEqual(float(decoded['input_tp']), -1.5)
         self.assertGreater(evidence['audio']['waveform']['minimum_reference_snr_db'], 12)
         delayed = self.root / 'delayed.mp4'
@@ -599,7 +598,9 @@ class MusicDirectionTests(unittest.TestCase):
         with (patch.object(produce, 'ROOT', self.root), patch.object(produce, 'CACHE', self.root / 'composition'),
               patch.object(produce, 'PUBLIC', pub), patch('mechanical_video_next.style_lock.verify_lock',
                                                        return_value={'status': 'PASS'}),
-              patch('mechanical_video_next.remotion_build.render', side_effect=render_picture) as render):
+              patch('mechanical_video_next.remotion_build.render', side_effect=render_picture) as render,
+              patch.object(joint, 'receipt', side_effect=lambda plan, ref: dict(
+                  json.loads(joint.bound(ref).read_text()), actual_engine='cosyvoice3'))):
             for variant in ('off', 'on'):
                 if variant == 'off':
                     self.blueprint['music_direction'] = {'mode': 'silence', 'reason': 'Audio-only reuse fixture'}

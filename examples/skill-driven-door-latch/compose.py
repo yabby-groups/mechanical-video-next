@@ -76,12 +76,9 @@ def main():
     (args.output / 'edit-clock.json').write_text(json.dumps(plan, ensure_ascii=False, indent=2) + '\n')
     if len(list(args.frames.glob('frame-*.jpg'))) != plan['frame_count']:
         raise ValueError('Blender frames differ from the picture clock')
-    profile = narration.load_profile(ROOT / 'config/narration-neil.json')
-    audio_path = args.output / 'neil.wav'
-    measured = joint.measure(plan, lambda line: narration.sentence(line, profile), audio_path)
     measured_path = args.output / 'measured-neil.json'
-    writejson(measured_path, measured)
-    joint.receipt(plan, joint.binding(measured_path))
+    measured = joint.archived_narration(measured_path, plan)
+    audio_path = joint.bound(measured['narration_audio'])
     motion_path = args.output / 'kinematics.json'
     shutil.copy2(args.frames / 'kinematics.json', motion_path)
     writejson(args.output / 'preview-blueprint.json', dict(

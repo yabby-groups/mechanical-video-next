@@ -8,7 +8,7 @@ EMOTIONS = (
     'neutral', 'curious', 'suspense', 'excited', 'surprised',
     'confident', 'explanatory', 'satisfying', 'reflective',
 )
-ENGINES = ('neil', 'cosyvoice3')
+ENGINES = ('cosyvoice3',)
 DELIVERY = {
     'neutral': '像面对面讲解一样自然陈述',
     'curious': '像刚注意到一个日常现象，带着自然的好奇问下去，句尾留一点疑问',
@@ -25,9 +25,11 @@ DELIVERY = {
 def require_engine(engine):
     if engine in ENGINES:
         return engine
+    if engine == 'neil':
+        raise ValueError('Neil is archived. Migrate narration and measure new CosyVoice PCM.')
     if isinstance(engine, str) and re.fullmatch(r'index[-_ ]?tts(?:[-_ ]?2\.?5)?', engine, re.I):
-        raise ValueError('IndexTTS 2.5 is no longer supported. Select cosyvoice3 or neil.')
-    raise ValueError(f'Unsupported voice engine: {engine}. Select cosyvoice3 or neil.')
+        raise ValueError('IndexTTS 2.5 is no longer supported. Select cosyvoice3.')
+    raise ValueError(f'Unsupported voice engine: {engine}. Select cosyvoice3.')
 
 
 def finite(value, low, high):
@@ -38,10 +40,10 @@ def milliseconds(frames):
     return frames * 1000 // joint.FPS
 
 
-def plan_direction(plan, beats, profile, engine, *, script_feedback=()):
+def plan_direction(plan, beats, profile, engine, *, script_feedback=(), source_root=joint.ROOT):
     """Use authored story beats and knowledge terms. Constrain them to approved slots."""
     require_engine(engine)
-    joint.validate(plan)
+    joint.validate(plan, source_root=source_root)
     speech = {row['id']: row for row in plan['narration']}
     order = []
     segments = []
@@ -71,7 +73,7 @@ def plan_direction(plan, beats, profile, engine, *, script_feedback=()):
                 emphasis_words=emphasis, pause_before_ms=before, pause_after_ms=after,
                 target_duration_ms=entry.get('target_duration_ms', milliseconds(deadline - start) - before - after),
                 scene_id=scene, voice_id=profile['id'], selected_tts=engine,
-                review_required=entry.get('review_required', engine != 'neil'),
+                review_required=entry.get('review_required', True),
             )
             for field in ('action_anchors', 'pronunciations', 'take'):
                 if field in entry:
@@ -80,7 +82,7 @@ def plan_direction(plan, beats, profile, engine, *, script_feedback=()):
     if order != list(speech):
         raise ValueError('Story beats must cover every narration slot exactly once and in order')
     direction = dict(schema_version=1, script_feedback=list(script_feedback), segments=segments)
-    validate(direction, plan, profile)
+    validate(direction, plan, profile, source_root=source_root)
     return direction
 
 

@@ -11,7 +11,7 @@ from scripts import narration
 from scripts.common import ROOT, check_output, digest, read_input_json, writejson
 from . import joint_timeline as joint
 from .voice_direction import ENGINES, plan_direction, require_engine, validate
-from .voice_engines import EngineError, Synthesizer, load_profile
+from .voice_engines import ENGINE, EngineError, Synthesizer, load_profile
 from .voice_quality import measure_quality, sensevoice
 from .workflow import lock
 
@@ -29,7 +29,7 @@ def same_voice_runtime(current, previous):
             == {k: v for k, v in previous.items() if k not in code})
 
 
-def measure(plan, direction, profile, service, output, *, fallback=False, prior=None, segment_id=None,
+def measure(plan, direction, profile, service, output, *, prior=None, segment_id=None,
             source_root=ROOT):
     validate(direction, plan, profile, source_root=source_root)
     rows = {row['segment_id']: row for row in direction['segments']}
@@ -49,46 +49,48 @@ def measure(plan, direction, profile, service, output, *, fallback=False, prior=
                 synthesis_fields(row) != synthesis_fields(previous[key])
                 for key, row in rows.items() if key != segment_id)):
             raise ValueError('Only timing or the selected segment can change when reusing prior takes')
-        if selected == 'neil' and segment_id and prior.get('voice_profile_sha256') != profile_hash:
-            raise ValueError('A Neil replacement requires the prior voice profile')
+        if prior.get('voice_profile_sha256') != profile_hash:
+            raise ValueError('Prior takes require the same production voice profile')
+        runtime = service.engine_identity(selected, profile['engines'][selected], profile['processing'])[2]
+        if any(not same_voice_runtime(runtime, row['cache'].get('runtime', {})) for row in prior['speech']):
+            raise ValueError('Prior takes require the same model, reference and processing')
         recordings = {row['id']: row for row in prior['speech']}
 
-    def measure_engine(engine):
-        def sentence(spec):
-            row = rows[spec['id']]
-            if prior is not None and spec['id'] != segment_id:
-                previous = recordings[spec['id']]
-                wav, cache = joint.bound(previous['audio']), dict(previous['cache'], reused_from_prior=True)
-            else:
-                wav, cache = service.synthesize(row, profile, engine)
-                if segment_id and not same_voice_runtime(cache.get('runtime', {}),
-                                                          recordings[spec['id']]['cache'].get('runtime', {})):
-                    raise ValueError('Single replacement requires the prior model, reference, runtime and processing')
-            return wav, cache, row['pause_before_ms'] * 48, row['pause_after_ms'] * 48
-
-        voice = 'Neil' if engine == 'neil' else profile['id']
-        return joint.measure(plan, None, output, directed_sentence=sentence, voice=voice,
-                             source_root=source_root)
+    def sentence(spec):
+        row = rows[spec['id']]
+        if prior is not None and spec['id'] != segment_id:
+            previous = recordings[spec['id']]
+            wav, cache = joint.bound(previous['audio']), dict(previous['cache'], reused_from_prior=True)
+        else:
+            text = spec.get('spoken_text', spec['text'])
+            if not isinstance(text, str) or not text.strip():
+                raise ValueError('Invalid spoken text: ' + spec['id'])
+            wav, cache = service.synthesize(dict(row, text=text), profile, selected)
+        return wav, cache, row['pause_before_ms'] * 48, row['pause_after_ms'] * 48
 
     started = monotonic()
-    failure = None
-    actual = selected
-    try:
-        measured = measure_engine(selected)
-    except EngineError as error:
-        if not fallback or selected == 'neil' or prior is not None:
-            raise
-        failure = str(error)
-        actual = 'neil'
-        service.close()
-        try:
-            measured = measure_engine(actual)
-        except EngineError as neil_error:
-            raise EngineError(f'CosyVoice 3 failed: {failure}. Neil fallback failed: {neil_error}') from neil_error
-    return dict(measured, voice_direction=direction, actual_engine=actual,
-                selected_engine=selected, fallback_reason=failure,
-                voice_profile_sha256=profile_hash,
-                placement_wall_seconds=monotonic() - started)
+    measured = joint.measure(plan, None, output, directed_sentence=sentence, voice=profile['id'],
+                             source_root=source_root)
+    return dict(measured, voice_direction=direction, actual_engine=selected, selected_engine=selected,
+                voice_profile_sha256=profile_hash, placement_wall_seconds=monotonic() - started)
+
+
+def measure_production(plan, output, *, direction=None, beats=None, source_root=ROOT):
+    """Episode and Blueprint share one channel voice, direction and measured PCM clock."""
+    profile = load_profile()
+    if not plan['narration']:
+        return dict(joint.measure(plan, None, output, voice=profile['id'], source_root=source_root),
+                    actual_engine=ENGINE, voice_profile_sha256=digest(profile))
+    if direction is None:
+        if beats is None:
+            beats = [{'story_purpose': '讲解画面中的机械关系',
+                      'segments': [
+                          {'segment_id': row['id'], 'emotion': 'curious'}
+                          if index == 0 and row['text'].endswith(('？', '?')) else {'segment_id': row['id']}
+                          for index, row in enumerate(plan['narration'])]}]
+        direction = plan_direction(plan, beats, profile, ENGINE, source_root=source_root)
+    with Synthesizer(diagnostics=output.parent / 'voice-diagnostics') as service:
+        return measure(plan, direction, profile, service, output, source_root=source_root)
 
 
 def excerpt(source, first, last):
@@ -169,7 +171,8 @@ def subtitles(timeline, path):
 
 def comparison(spec, profile, output, *, engines, models=None, cache=None, repeat_segment=None):
     for engine in engines:
-        require_engine(engine)
+        if engine != 'neil':
+            require_engine(engine)
     source_manifest = read_input_json(ROOT / spec['original_timeline'])
     first, last = spec['source_frames']
     source_picture = ROOT / spec['picture']
@@ -192,9 +195,9 @@ def comparison(spec, profile, output, *, engines, models=None, cache=None, repea
         picture_hash = decoded_video_hash(picture)
         for engine in engines:
             plan = original_plan if engine == 'neil' else revised_plan
-            direction = plan_direction(plan, spec['beats'], profile, engine,
+            direction = plan_direction(plan, spec['beats'], profile, ENGINE,
                                        script_feedback=spec.get('script_feedback', []))
-            label = dict(zip(ENGINES, 'AB', strict=True))[engine] + '-' + engine
+            label = 'A-neil' if engine == 'neil' else 'B-cosyvoice3'
             staged = scratch / label
             staged.mkdir()
             wav, mp4 = staged / 'narration.wav', staged / 'audition.mp4'
@@ -268,13 +271,13 @@ def collect_stats(timeline):
     )
 
 
-def write_audition(plan, direction, profile, service, output, *, fallback=False, prior=None, segment_id=None,
+def write_audition(plan, direction, profile, service, output, *, prior=None, segment_id=None,
                    picture=None):
     output.mkdir(parents=True, exist_ok=True)
     with lock(output / 'narration.lock', wait=True), TemporaryDirectory(prefix='render-', dir=output) as temporary:
         temporary = Path(temporary)
         wav = temporary / 'narration.wav'
-        timeline = measure(plan, direction, profile, service, wav, fallback=fallback,
+        timeline = measure(plan, direction, profile, service, wav,
                            prior=prior, segment_id=segment_id)
         movie = None
         if picture is not None:
@@ -308,20 +311,18 @@ def main():
     plan.add_argument('timeline', type=Path)
     plan.add_argument('beats', type=Path)
     plan.add_argument('output', type=Path)
-    plan.add_argument('--engine', type=engine_argument, choices=ENGINES, default='neil')
+    plan.add_argument('--engine', type=engine_argument, choices=ENGINES, default=ENGINE)
     render = commands.add_parser('render')
     render.add_argument('timeline', type=Path)
     render.add_argument('direction', type=Path)
     render.add_argument('output', type=Path)
     render.add_argument('--segment')
     render.add_argument('--prior', type=Path)
-    render.add_argument('--fallback-neil', action='store_true')
-    render.add_argument('--env-file', type=Path)
     render.add_argument('--picture', type=Path)
     bench = commands.add_parser('compare')
     bench.add_argument('spec', type=Path)
     bench.add_argument('output', type=Path)
-    bench.add_argument('--engine', type=engine_argument, choices=ENGINES, action='append', required=True)
+    bench.add_argument('--engine', choices=('neil', ENGINE), action='append', required=True)
     bench.add_argument('--repeat-segment')
     qa = commands.add_parser('qa')
     qa.add_argument('timeline', type=Path)
@@ -359,23 +360,17 @@ def main():
         writejson(args.output, direction)
         return 0
     direction = read_input_json(args.direction)
-    narration.load_env(args.env_file)
     try:
         prior = None
         if args.prior:
             reference = joint.binding(args.prior)
             prior_plan = read_input_json(joint.bound(reference))['plan']
             prior = joint.receipt(prior_plan, reference, directed=True)
-        fallback = args.fallback_neil or profile.get('fallback_engine') == 'neil'
-        if fallback and 'neil' not in profile['engines']:
-            raise ValueError('Neil fallback needs a Neil route in the voice profile')
         with Synthesizer(cache=args.cache, models=args.models, diagnostics=args.output / 'diagnostics') as service:
-            result = write_audition(plan, direction, profile, service, args.output, fallback=fallback, prior=prior,
-                                    segment_id=args.segment, picture=args.picture)
+            write_audition(plan, direction, profile, service, args.output, prior=prior,
+                           segment_id=args.segment, picture=args.picture)
     except (ValueError, EngineError) as error:
         parser.error(str(error))
-    if result['fallback_reason']:
-        print(f'Using Neil for the entire track: {result["fallback_reason"]}')
     return 0
 
 

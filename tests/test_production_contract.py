@@ -444,7 +444,6 @@ class ProductionContractTests(unittest.TestCase):
             if style:
                 cfg['presentation_style'] = style
             with self.subTest(style=style, caption=caption), \
-                    patch('narration.effective_profile', return_value=None), \
                     patch('mechanical_video_next.style_lock.verify_lock', return_value={'status': 'PASS'}), \
                     patch('mechanical_video_next.text_layout.prepare_text_props', side_effect=PropsReady) as prepare:
                 with self.assertRaises(PropsReady):

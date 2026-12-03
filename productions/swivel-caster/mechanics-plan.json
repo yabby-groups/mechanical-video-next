@@ -1,0 +1,238 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "0e3f5e1c13943e4677a48960ac02da09ce7860a32af5cf0806276d08435bc1b2"
+  },
+  "verifier_sha256": "c1b26f59c4ce5cf2ece825167fb11c49ac346e842b335b8677959dd534b24b81",
+  "claims": {
+    "caster": {
+      "source": "https://www.blickle.com/guide/basic-information-definitions",
+      "quote": "轮轴随叉架绕竖直轴旋转，轮子另绕水平轮轴滚动",
+      "expectation": "固连的轮叉支点和偏心保持，轮子接地点高度保持。"
+    }
+  },
+  "shots": {
+    "d8db78fa1114f88f3f3ef9340d56f50013490118d1bb96e3b302ae7ccc7c0084": {
+      "kind": "core",
+      "relations": {
+        "caster": {
+          "channels": [
+            "yaw",
+            "height",
+            "roll",
+            "distance"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "yaw": [
+                  1.42,
+                  1.45
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "yaw": [
+                  0,
+                  0.045
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "5549d03161ab8990bc41dcfdd3b9e82c1954ec3bad068af96ee0c76729016e46": {
+      "kind": "core",
+      "relations": {
+        "caster": {
+          "channels": [
+            "yaw",
+            "height",
+            "roll",
+            "distance"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "f9a0e9d0b3cf515833517611e74eebc4a3aeeff65ecdd1087678eb01aba179dc": {
+      "kind": "core",
+      "relations": {
+        "caster": {
+          "channels": [
+            "yaw",
+            "height",
+            "roll",
+            "distance"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "24d5cac691b7d20689a9e8d7ccf4ee9019756904174351b4e8f8e48110d988cb": {
+      "kind": "core",
+      "relations": {
+        "caster": {
+          "channels": [
+            "yaw",
+            "height",
+            "roll",
+            "distance"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "523461289adfa8a3c5113622488b2f8f3483fd5e179fc33368967467d23422f8": {
+      "kind": "core",
+      "relations": {
+        "caster": {
+          "channels": [
+            "yaw",
+            "height",
+            "roll",
+            "distance"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "yaw": [
+                  5.9,
+                  6.0
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "yaw": [
+                  3.28,
+                  3.35
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "59df2986e410f9f066fbab9e89f260d1392cef1ac9b5d0d4a9d68a1c5e6d4a8c": {
+      "kind": "core",
+      "relations": {
+        "caster": {
+          "channels": [
+            "yaw",
+            "height",
+            "roll",
+            "distance"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "69914ec9f71067bdc1412622c60fe793e7bd3aaaee4549faf4727d0199a14ca0": {
+      "kind": "core",
+      "relations": {
+        "caster": {
+          "channels": [
+            "yaw",
+            "height",
+            "roll",
+            "distance"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "10b811d9b4dce817984aa883ac8cd7f6d91b5a4c04a5cebf990f6960774527e6": {
+      "kind": "core",
+      "relations": {
+        "caster": {
+          "channels": [
+            "yaw",
+            "height",
+            "roll",
+            "distance"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "yaw": [
+                  1.42,
+                  1.45
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "yaw": [
+                  0,
+                  0.045
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "db0b7e7ad37e4493caf9712ca1855c850fc4ac462e9a56d79aca92aa15f5bb7c": {
+      "kind": "core",
+      "relations": {
+        "caster": {
+          "channels": [
+            "yaw",
+            "height",
+            "roll",
+            "distance"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "39b7d2dbcf60efe8ca6dd9220e476170fd8b657efe90a24b7b62b57ed9e8e797": {
+      "kind": "core",
+      "relations": {
+        "caster": {
+          "channels": [
+            "yaw",
+            "height",
+            "roll",
+            "distance"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "yaw": [
+                  5.9,
+                  6.0
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "yaw": [
+                  3.28,
+                  3.35
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "4df1e4a261912bd2a0d6acfdfd7dd42e681715f4b8c977d5941bfcadd18f2e44": {
+      "kind": "core",
+      "relations": {
+        "caster": {
+          "channels": [
+            "yaw",
+            "height",
+            "roll",
+            "distance"
+          ],
+          "source_events": []
+        }
+      }
+    }
+  }
+}

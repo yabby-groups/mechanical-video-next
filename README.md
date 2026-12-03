@@ -68,7 +68,7 @@ uv run python -m mechanical_video_next opening-analysis "开场动稿.mp4" --cli
 
 ## 导演式配音
 
-按剧情段落编排情绪、重音和留白，用联合时间轴放置逐句实测音频。CosyVoice 3.0 是显式启用的导演式引擎。Audiogen Neil 继续作为正式制作默认和整轨回退引擎。支持复用原句调整时间轴、重配单句及使用 SenseVoiceSmall 定位发音复核点。 [导演式配音](docs/voice-direction.md)
+按剧情段落编排情绪、重音和留白，用联合时间轴放置逐句实测音频。Episode 和 Blueprint 默认通过同一 CosyVoice 3.0 频道配置生成正式旁白。历史 Neil 音轨可用于核证和试听对照。支持复用原句调整时间轴、重配单句及使用 SenseVoiceSmall 定位发音复核点。 [导演式配音](docs/voice-direction.md)
 
 在使用 `timeline` 的剪辑中，可用 `voice_direction` 引用本集的逐句导演方案。镜头改切后按句子起点更新所属画面，配音缓存继续按语音内容和合成参数复用。
 

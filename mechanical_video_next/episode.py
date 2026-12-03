@@ -10,7 +10,7 @@ import wave
 
 from mechanical_video_next import joint_timeline as joint
 from mechanical_video_next import creative_selection, episode_evidence, pacing, video_review, visual_diagnosis
-from mechanical_video_next.audio_acceptance import decode_aac
+from mechanical_video_next.audio_acceptance import decode_aac, verified_cosyvoice_sentence
 from mechanical_video_next.blender_runtime import BlenderFailure, blender_executable, run_blender
 from mechanical_video_next.director_audio import aac_hash, mux_picture
 from mechanical_video_next.production_contract import (
@@ -22,12 +22,15 @@ from mechanical_video_next.visual_narrative import validate_graphic
 from mechanical_video_next.workflow import lock
 from .asset_import import asset_dependencies, prepare as prepare_asset, shot_records
 from scripts.common import ROOT, digest, filehash, probe, run, writejson
-from scripts.narration import effective_profile, load_env, sentence, srt_time, synthesize_shot
+from scripts import narration as speech_audio
+from scripts.narration import srt_time
+from .voice_engines import ENGINE, PROFILE, Synthesizer, load_profile
 
 FPS = 30
 MECHANICS_SCRIPT = ROOT / 'blender/episode_mechanics.py'
 QUALITY_SCRIPT = ROOT / 'blender/episode_quality.py'
 VISUAL_DEFAULTS_SCRIPT = ROOT / 'blender/episode_visual_defaults.py'
+V7_CATALOG = ROOT / 'assets/audio/metadata/junge-theme-v7.json'
 
 # Preserve historical authored scenes and cache identities for additional edits.
 HISTORICAL_JOINT_EPISODES = frozenset({
@@ -58,20 +61,22 @@ def narration_blocks(episode, edit):
 
 def measure_narration(episode, edit, *, limit=None):
     blocks = narration_blocks(episode, edit)
-    profile = effective_profile({'narration_profile': 'config/narration-neil.json'})
+    from scripts.narration import synthesize_shot
     speech = []
-    for block, shot in list(zip(blocks, edit['shots'], strict=True))[:limit]:
-        lines = block.splitlines()
-        if not lines or any(not line.strip() for line in lines):
-            raise ValueError('Each shot needs narration with one subtitle per line')
-        audio, cues, _, _ = synthesize_shot({'narration': lines}, profile)
-        if not cues or not math.isfinite(shot['tail']) or shot['tail'] < 0:
-            raise ValueError('Each narrated shot needs a nonnegative tail')
-        needed = math.ceil((cues[-1]['end'] + shot['tail']) * FPS)
-        frames = shot.get('frames', needed)
-        if type(frames) is not int or frames < needed:
-            raise ValueError('Narration and its tail extend beyond the shot')
-        speech.append((audio, cues, frames))
+    with Synthesizer() as service:
+        profile = load_profile()
+        for block, shot in list(zip(blocks, edit['shots'], strict=True))[:limit]:
+            lines = block.splitlines()
+            if not lines or any(not line.strip() for line in lines):
+                raise ValueError('Each shot needs narration with one subtitle per line')
+            audio, cues, _, _ = synthesize_shot({'narration': lines}, profile, service=service)
+            if not cues or not math.isfinite(shot['tail']) or shot['tail'] < 0:
+                raise ValueError('Each narrated shot needs a nonnegative tail')
+            needed = math.ceil((cues[-1]['end'] + shot['tail']) * FPS)
+            frames = shot.get('frames', needed)
+            if type(frames) is not int or frames < needed:
+                raise ValueError('Narration and its tail extend beyond the shot')
+            speech.append((audio, cues, frames))
     return speech
 
 
@@ -79,6 +84,8 @@ def load_directed_narration(episode, edit, work):
     reference = joint.binding(episode / edit['directed_timeline'])
     plan = joint.validate(json.loads(joint.bound(reference).read_text())['plan'])
     timeline = joint.receipt(plan, reference, directed=True)
+    if timeline.get('actual_engine') != ENGINE:
+        raise ValueError('Re-measure the archived narration with the production CosyVoice profile')
     narration = narration_blocks(episode, edit)
     if len(narration) != len(edit['shots']) or len(narration) != len(plan['shots']):
         raise ValueError('Directed timeline must have one picture interval per episode shot')
@@ -171,32 +178,16 @@ def load_joint_edit(episode, edit):
 
 
 def measure_joint_narration(episode, edit, plan, output):
-    if 'voice_direction' not in edit:
-        profile = effective_profile({'narration_profile': 'config/narration-neil.json'})
+    from .directed_narration import measure_production
 
-        def speak(row):
-            text = row.get('spoken_text', row['text'])
-            if not isinstance(text, str) or not text.strip():
-                raise ValueError(f"Invalid Neil synthesis text for {row['id']}")
-            audio, cache = sentence(text, profile)
-            if text != row['text']:
-                cache = dict(cache, spoken_text=text)
-            return audio, cache, 0, 0
-
-        return joint.measure(plan, None, output, directed_sentence=speak, source_root=episode)
-
-    from .directed_narration import measure
-    from .voice_engines import Synthesizer, load_profile
-
-    direction = json.loads((episode / edit['voice_direction']).read_text(encoding='utf-8'))
-    profile = load_profile(ROOT / 'config/voice-profile.json')
-    # The shot containing a speech entry can change during a picture-only recut.
-    for spec, row in zip(plan['narration'], direction['segments'], strict=True):
-        row['scene_id'] = next(shot['id'] for shot in plan['shots']
-                               if shot['start_frame'] <= spec['start_frame'] < shot['end_frame'])
-    with Synthesizer(diagnostics=output.parent / 'voice-diagnostics') as service:
-        return measure(plan, direction, profile, service, output, source_root=episode,
-                       fallback=profile.get('fallback_engine') == 'neil')
+    direction = None
+    if 'voice_direction' in edit:
+        direction = json.loads((episode / edit['voice_direction']).read_text(encoding='utf-8'))
+        # A picture-only recut can move the entry to a different shot.
+        for spec, row in zip(plan['narration'], direction['segments'], strict=True):
+            row['scene_id'] = next(shot['id'] for shot in plan['shots']
+                                   if shot['start_frame'] <= spec['start_frame'] < shot['end_frame'])
+    return measure_production(plan, output, direction=direction, source_root=episode)
 
 
 def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_step=None,
@@ -678,17 +669,61 @@ def compose_ffmpeg(props, output, log, *, preview, formal_crf=17):
              '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', output], log)
 
 
+def v7_loop(bgm, duration):
+    """Use the published V7 loop interval and crossfade if the film exceeds the source."""
+    catalog = json.loads(V7_CATALOG.read_text())
+    if bgm.resolve() != (ROOT / catalog['source']['path']).resolve():
+        return None
+    joint.bound(catalog['source'])
+    with wave.open(str(bgm), 'rb') as music:
+        source_samples = music.getnframes()
+        if music.getframerate() != joint.SAMPLE_RATE:
+            raise ValueError('V7 loop sample positions require 48 kHz PCM')
+    samples = round(duration * joint.SAMPLE_RATE)
+    if samples <= source_samples:
+        return None
+    start, stop = catalog['loop_samples']
+    overlap = catalog['loop_crossfade_samples']
+    if not 0 <= start < stop <= source_samples or not 0 < overlap < stop - start:
+        raise ValueError('V7 catalog has an invalid crossfade or loop interval')
+    repeats = math.ceil((samples - stop) / (stop - start - overlap))
+    return start, stop, overlap, repeats
+
+
 def mix(picture, bgm, duration, clicks, destination, *, sounds=()):
+    # A single measured gain keeps the V7 bed at a consistent level across speech and gaps.
+    if duration <= 0:
+        raise ValueError('Audio mix needs a positive duration')
+    processing = load_profile()['processing']
+    source_lufs = float(speech_audio.measure_loudness(bgm, processing)['input_i'])
+    if not math.isfinite(source_lufs):
+        raise ValueError('Background music is silent')
+    gain = -28 - source_lufs
+    fade_out = min(.8, duration / 2)
     # Quiet mechanical transients are synthesized for the authored contact frames.
     transient = 'aevalsrc=0.14*sin(2*PI*1530*t)*exp(-85*t):s=48000:d=0.075'
-    args = ['ffmpeg', '-v', 'error', '-xerror', '-y', '-i', picture,
-            '-stream_loop', '-1', '-i', bgm]
-    filters = [
-        '[0:a]aformat=sample_rates=48000:channel_layouts=stereo[voice]',
-        f'[1:a]atrim=duration={duration},aformat=sample_rates=48000:channel_layouts=stereo,'
-        f'loudnorm=I=-28:TP=-4:LRA=8,aresample=48000,afade=d=0.45,'
-        f'afade=t=out:st={duration - 0.8}:d=0.8[music]',
-    ]
+    loop = v7_loop(Path(bgm), duration)
+    args = ['ffmpeg', '-v', 'error', '-xerror', '-y', '-i', picture]
+    filters = ['[0:a]aformat=sample_rates=48000:channel_layouts=stereo[voice]']
+    music_source = '[1:a]'
+    if loop:
+        start, stop, overlap, repeats = loop
+        labels = ''.join(f'[part{index}]' for index in range(repeats + 1))
+        filters.append(f'{music_source}asplit={repeats + 1}{labels}')
+        filters.append(f'[part0]atrim=end_sample={stop},asetpts=PTS-STARTPTS[bed0]')
+        for index in range(1, repeats + 1):
+            filters.extend([
+                f'[part{index}]atrim=start_sample={start}:end_sample={stop},asetpts=PTS-STARTPTS[tail{index}]',
+                f'[bed{index - 1}][tail{index}]acrossfade=ns={overlap}:c1=tri:c2=tri[bed{index}]',
+            ])
+        music_source = f'[bed{repeats}]'
+    else:
+        args.extend(['-stream_loop', '-1'])
+    args.extend(['-i', bgm])
+    filters.append(f'{music_source}atrim=duration={duration},'
+                   'aformat=sample_rates=48000:channel_layouts=stereo,'
+                   f'volume={gain:.6f}dB,afade=d={min(.45, duration / 2):.6f},'
+                   f'afade=t=out:st={duration - fade_out:.6f}:d={fade_out:.6f}[music]')
     buses = ['[voice]', '[music]']
     effects = [(str(round(time * 1000)), transient) for time in clicks]
     for cue in sounds:
@@ -705,6 +740,8 @@ def mix(picture, bgm, duration, clicks, destination, *, sounds=()):
                    'alimiter=limit=0.85:level=false:latency=true[out]')
     run([*args, '-filter_complex', ';'.join(filters), '-map', '[out]', '-t', duration,
          '-ar', 48000, '-c:a', 'aac', '-b:a', '192k', destination])
+    return dict(policy='constant_gain', source_lufs=source_lufs, gain_db=gain, target_lufs=-28,
+                loop=loop)
 
 
 def review_export(candidate, episode, edit, pictures, speech, props, public, *, preview, coverage=None,
@@ -819,7 +856,7 @@ def assemble(episode, edit, pictures, speech, work, *, preview_shots=None, durat
         sounds = [dict(cue, end_frame=min(cue['end_frame'], props['frameCount']))
                   for cue in (document or {}).get('sounds', ()) if cue['start_frame'] < props['frameCount']]
         voice = directory / 'narration.wav' if measured is not None else intermediate
-        mix(voice, bgm, props['duration'], clicks, track, sounds=sounds)
+        bed = mix(voice, bgm, props['duration'], clicks, track, sounds=sounds)
         if filehash(bgm) != bgm_sha256:
             raise ValueError(f'BGM changed during composition: {bgm}')
         output = ROOT / 'output' / episode.name / edit['output']
@@ -850,7 +887,23 @@ def assemble(episode, edit, pictures, speech, work, *, preview_shots=None, durat
                 playback = [dict(row, end_sample=min(row['end_sample'], sample_count))
                             for row in measured['speech'] if row['start_sample'] < sample_count]
                 review['audio_playback'] = dict(audio, sample_peak=max(map(abs, samples)),
-                                                narration=playback)
+                                                narration=playback, bed=bed,
+                                                engine=measured.get('actual_engine'),
+                                                voice_profile_sha256=measured.get('voice_profile_sha256'))
+                if measured.get('actual_engine') == ENGINE:
+                    voice_profile = load_profile()
+                    processing = voice_profile['processing']
+                    utterances = {spec['id']: spec for spec in measured['plan']['narration']}
+                    review['audio_playback']['verified_utterances'] = [
+                        verified_cosyvoice_sentence(row, speech_audio, processing,
+                                                    utterances[row['id']].get('spoken_text', row['text']),
+                                                    voice=voice_profile)
+                        for row in measured['speech'] if row['start_sample'] < sample_count
+                    ]
+                    levels = speech_audio.measure_loudness(candidate, processing)
+                    review['audio_playback']['encoded_levels'] = levels
+                    if float(levels['input_tp']) > processing['loudness']['true_peak_dbtp']:
+                        raise ValueError('Episode AAC exceeds the production narration true-peak ceiling')
             review['bgm_sha256'] = bgm_sha256
             review['aac_packets_sha256'] = audio_sha256
             review['decoded_frame_count'] = int(video['nb_frames'])
@@ -932,7 +985,6 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
         validate_graphic(cut['graphic'])
     if preview_shots is None and edit['shots'] and all('graphic' in cut for cut in edit['shots']):
         raise ValueError('An episode needs original 3D shots for its mechanical content')
-    load_env(env_file)
     if preview_shots is not None and not 1 <= preview_shots <= len(edit['shots']):
         raise ValueError('preview_shots must select a nonempty prefix of the episode')
     duration_policy = {} if allow_short or modern else {FORMAL_DURATION_FIELD: FORMAL_DURATION_VERSION}
@@ -997,14 +1049,18 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
 
         # Source edits invalidate the whole-preview receipt while unchanged shot and voice caches survive.
         plan = episode_evidence.load(episode)
-        paths = {episode / 'mechanics_review.py', ROOT / edit['bgm'],
-                 ROOT / 'config/narration-neil.json'}
+        paths = {episode / 'mechanics_review.py', ROOT / edit['bgm'], PROFILE, V7_CATALOG}
         if 'voice_direction' in edit:
-            paths.update((episode / edit['voice_direction'], ROOT / 'config/voice-profile.json'))
+            paths.add(episode / edit['voice_direction'])
         for shot in cuts:
             if 'mechanics' in shot:
                 paths.add(episode / shot['mechanics']['evidence'])
+        profile = load_profile()
+        with Synthesizer() as service:
+            _, _, voice_identity = service.engine_identity(ENGINE, profile['engines'][ENGINE], profile['processing'])
         identity = digest({
+            'voice': voice_identity,
+            'episode_composition': filehash(__file__),
             **({'visual_quality': visual_quality} if visual_quality else {}),
             **({'visual_assets': {name: filehash(Path(result['path']) / 'complete.json')
                                   for name, result in asset_results.items()}} if asset_results else {}),

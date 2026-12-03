@@ -265,21 +265,24 @@ def measure(plan, sentence, output, *, directed_sentence=None, voice='Neil', sou
 def receipt(plan, ref, *, directed=False):
     data = read_input_json(bound(ref))
     pauses = [(0, 0)] * len(plan['narration'])
-    if directed:
+    if directed or (data.get('actual_engine') == 'cosyvoice3' and plan['narration']):
         from .voice_direction import require_engine
         requests = data['voice_direction']['segments']
-        require_engine(data['actual_engine'])
-        if 'selected_engine' in data:
-            require_engine(data['selected_engine'])
-        for row in requests:
-            require_engine(row['selected_tts'])
+        if data['actual_engine'] == 'cosyvoice3':
+            require_engine(data.get('selected_engine'))
+            for request in requests:
+                require_engine(request['selected_tts'])
+            if any(row.get('cache', {}).get('engine') != 'cosyvoice3' for row in data['speech']):
+                raise ValueError('Measured speech must come from CosyVoice throughout the track')
+        elif data['actual_engine'] != 'neil':
+            require_engine(data['actual_engine'])
         if [row['segment_id'] for row in requests] != [
                 row['id'] for row in plan['narration']]:
             raise ValueError('Directed receipt differs from the approved narration')
         if data.get('synthesis_basis') != 'archived original Neil PCM':
             pauses = [(row['pause_before_ms'] * 48, row['pause_after_ms'] * 48) for row in requests]
     source = bound(data['narration_audio'])
-    if (data.get('plan') != plan or (not directed and data.get('voice') != 'Neil')
+    if (data.get('plan') != plan or (data.get('actual_engine') != 'cosyvoice3' and data.get('voice') != 'Neil' and not directed)
             or len(data['speech']) != len(plan['narration'])
             or pcm_frames(source) != plan['frame_count'] * SAMPLES_PER_FRAME):
         raise ValueError('Measured speech timeline differs from the approved joint plan')
@@ -305,6 +308,15 @@ def receipt(plan, ref, *, directed=False):
         if any(master.readframes(master.getnframes() - cursor)):
             raise ValueError('Unexpected samples after the last utterance')
     return data
+
+
+def archived_narration(path, plan=None):
+    """Open a sealed legacy master for archive replay, with a migration message if absent."""
+    path = Path(path)
+    if not path.is_file():
+        raise ValueError('Archived Neil PCM is missing. Re-measure the script with the production CosyVoice profile.')
+    document = read_input_json(path)
+    return receipt(document['plan'] if plan is None else plan, binding(path))
 
 
 def cues(data):

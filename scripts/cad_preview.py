@@ -98,7 +98,6 @@ def main():
         cfg = {'id': path.stem, 'asset': assembly.get('id', 'zipper-parametric-v1'),
                'assembly_config': str(args.assembly), 'title': '自主CAD拉链诊断',
                'subtitle': '原理示意 · 规定路径 · 非接触仿真 · 简化布带支撑', 'voice': 'Neil', 'channel': '视频号',
-               'narration_profile': 'config/narration-neil.json',
                'render': {'width': 1920, 'height': 1080, 'fps': 30, 'video': 'h264',
                           'audio': 'aac', 'framing': 'fullframe', 'preview_native': False},
                'components': parts, 'motion_template': 'data-keyframes-v1',

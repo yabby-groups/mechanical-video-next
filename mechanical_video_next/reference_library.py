@@ -325,6 +325,14 @@ def product_search_plan(product, question, *, model=None, model_locked=False, lo
             query = ' '.join(dict.fromkeys(filter(None, (model, phrase, context, terms))))
             queries.append(dict(language=lang, category=kind, query=query,
                                 url='https://www.google.com/search?' + urlencode({'q': query})))
+    if model:
+        # Model-specific alternate views make an exterior reconstruction possible
+        # when a licensed assembly is unavailable.
+        queries.extend([
+            dict(language='en', category='product_views', query=f'"{model}" official photos side rear dimensions'),
+            dict(language='en', category='spare_parts', query=f'"{model}" manufacturer parts diagram replacement'),
+            dict(language='en', category='manufacturer_cad', query=f'"{model}" manufacturer CAD STEP download'),
+        ])
     if model and not model_locked:
         queries.extend(dict(language=lang, category='repair', query=phrase + ' ' + PRODUCT_QUERIES[lang][1])
                        for lang, phrase in variants.items())

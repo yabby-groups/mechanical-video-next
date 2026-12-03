@@ -41,6 +41,19 @@ class VoiceDirectorTests(unittest.TestCase):
         self.assertEqual(hashes[0], hashes[-1])
         self.assertNotEqual(hashes[4], hashes[0])
 
+    def test_episode_v7_uses_the_registered_loop_only_when_needed(self):
+        song = self.root / 'v7.wav'
+        with wave.open(str(song), 'wb') as wav:
+            wav.setparams((2, 2, 48000, 0, 'NONE', 'not compressed'))
+            wav.writeframes(bytes(4 * 48000))
+        catalog = self.root / 'v7.json'
+        writejson(catalog, {'source': joint.binding(song), 'loop_samples': [6000, 42000],
+                            'loop_crossfade_samples': 2000})
+        with patch.object(episode, 'V7_CATALOG', catalog):
+            self.assertIsNone(episode.v7_loop(song, .75))
+            self.assertEqual(episode.v7_loop(song, 1.2), (6000, 42000, 2000, 1))
+            self.assertEqual(episode.v7_loop(song, 2.0), (6000, 42000, 2000, 2))
+
     def test_recut_reuses_at_speed_interval_of_verified_render(self):
         source = self.root / 'source.mp4'
         subprocess.run([
@@ -67,6 +80,7 @@ class VoiceDirectorTests(unittest.TestCase):
         self.addCleanup(directory.cleanup)
         self.root = Path(directory.name)
         self.profile = voice_engines.load_profile(ROOT / 'config/voice-profile.json')
+        self.profile['knowledge_terms'] = {'hook': ['门把手'], 'reveal': ['压簧']}
         motion = self.root / 'motion.json'
         motion.write_text('{}')
         self.plan = {
@@ -121,7 +135,8 @@ class VoiceDirectorTests(unittest.TestCase):
         self.assertEqual(cosy['text'], row['text'])
         self.assertEqual(cosy['speed'], 1.05)
         self.assertIn('pronunciation_override_not_mapped_for_cosyvoice3', unsupported)
-        self.assertEqual(voice_engines.controls(row, 'neil')[0], {'text': row['text']})
+        with self.assertRaisesRegex(ValueError, 'Neil is archived'):
+            voice_engines.controls(row, 'neil')
 
     def test_legacy_engine_rejected_before_loading_a_model(self):
         obsolete = 'indextts25'
@@ -135,31 +150,27 @@ class VoiceDirectorTests(unittest.TestCase):
             voice_direction.validate(direction, self.plan, self.profile)
 
     @unittest.skipUnless(shutil.which('ffmpeg') and shutil.which('ffprobe'), 'requires FFmpeg')
-    def test_render_fallback_pcm_subtitles_timing_and_single_replacement(self):
+    def test_render_failure_pcm_subtitles_timing_and_single_replacement(self):
         sentence = self.root / 'clip.wav'
         directed.ffmpeg('-f', 'lavfi', '-i', 'sine=frequency=431:sample_rate=48000:duration=1.2', sentence)
         picture = self.root / 'picture.mp4'
         directed.ffmpeg('-f', 'lavfi', '-i', 'color=black:size=160x90:rate=30:duration=4',
                         '-c:v', 'libx264', picture)
         direction = self.direction()
-        cache = {'inference': {'speaker_reference_cosine': .7}, 'runtime': {'reference_sha256': 'fixture'}}
+        cache = {'engine': 'cosyvoice3', 'inference': {'speaker_reference_cosine': .7},
+                 'runtime': {'reference_sha256': 'fixture'}}
         with voice_engines.Synthesizer(models=self.root / 'missing', cache=self.root / 'cache') as service:
-            with patch.object(voice_engines.narration, 'sentence',
-                              return_value=(sentence, {'processed_cache_hit': True})):
-                fallback = directed.measure(self.plan, direction, self.profile, service,
-                                            self.root / 'fallback.wav', fallback=True)
-            self.assertEqual(fallback['actual_engine'], 'neil')
-            self.assertIn('Model unavailable', fallback['fallback_reason'])
+            with self.assertRaisesRegex(voice_engines.EngineError, 'Model unavailable'):
+                directed.measure(self.plan, direction, self.profile, service, self.root / 'missing.wav')
             with patch.object(service, 'synthesize', side_effect=[
                 (sentence, cache), voice_engines.EngineError('worker inference failed'),
-                (sentence, {'engine': 'neil'}), (sentence, {'engine': 'neil'}),
             ]) as adapter:
-                fallback = directed.measure(self.plan, direction, self.profile, service,
-                                            self.root / 'inference-fallback.wav', fallback=True)
-                self.assertEqual([call.args[2] for call in adapter.call_args_list],
-                                 ['cosyvoice3', 'cosyvoice3', 'neil', 'neil'])
-                self.assertEqual(fallback['fallback_reason'], 'worker inference failed')
-                self.assertTrue(all(row['cache']['engine'] == 'neil' for row in fallback['speech']))
+                with self.assertRaisesRegex(voice_engines.EngineError, 'worker inference failed'):
+                    directed.measure(self.plan, direction, self.profile, service, self.root / 'failed.wav')
+                self.assertEqual([call.args[2] for call in adapter.call_args_list], ['cosyvoice3', 'cosyvoice3'])
+                self.assertFalse((self.root / 'failed.wav').exists())
+            self.enterContext(patch.object(service, 'engine_identity',
+                                          return_value=(None, None, cache['runtime'])))
             with patch.object(service, 'synthesize', return_value=(sentence, cache)) as adapter:
                 first = directed.write_audition(self.plan, direction, self.profile, service,
                                                 self.root / 'first', picture=picture)
@@ -206,9 +217,9 @@ class VoiceDirectorTests(unittest.TestCase):
         ref = self.root / 'reference.wav'
         identity = model, ref, {'reference_sha256': 'ref', 'weights_bytes': 1}
 
-        def generate(engine, config, model, reference, args, scratch, wav, key, runtime):
+        def generate(engine, config, model, reference, args, scratch, wav, key, runtime, processing):
             wav.write_bytes(b'fixture PCM')
-            return {'key': key, 'samples': 310, 'inference': {}, 'runtime': runtime}
+            return {'engine': engine, 'key': key, 'samples': 310, 'inference': {}, 'runtime': runtime}
 
         with voice_engines.Synthesizer(cache=self.root / 'cache') as service:
             with patch.object(service, 'engine_identity', return_value=identity):
@@ -224,7 +235,28 @@ class VoiceDirectorTests(unittest.TestCase):
                     self.assertEqual(engine.call_count, 2)
                     self.assertEqual(list(wav.parent.glob('tmp-*')), [])
 
-    def test_episode_entry_reads_measured_pcm_and_keeps_legacy_default(self):
+    def test_text_direction_reference_and_model_are_sentence_dependencies(self):
+        row = self.direction()['segments'][0]
+        original = {'reference_sha256': 'reference-a', 'model_files': {'llm.pt': 'weights-v1'}}
+
+        def generate(engine, config, model, reference, args, scratch, wav, key, runtime, processing):
+            wav.write_bytes(b'fixture PCM')
+            return dict(engine=engine, key=key, runtime=runtime)
+
+        with voice_engines.Synthesizer(cache=self.root / 'identity') as service:
+            with patch.object(service, '_generate', side_effect=generate):
+                with patch.object(service, 'engine_identity', side_effect=[
+                    (None, None, original), (None, None, original), (None, None, original),
+                    (None, None, dict(original, reference_sha256='reference-b')),
+                    (None, None, dict(original, model_files={'llm.pt': 'weights-v2'})),
+                ]):
+                    changed_text = dict(row, text='换一条旁白。')
+                    changed_delivery = dict(row, speaking_rate=1.02)
+                    keys = [service.synthesize(entry, self.profile, 'cosyvoice3')[1]['key']
+                            for entry in (row, changed_text, changed_delivery, row, row)]
+        self.assertEqual(len(set(keys)), 5)
+
+    def test_episode_entry_reads_measured_cosyvoice_pcm(self):
         self.plan['shots'][0]['end_frame'] = 60
         self.plan['shots'].append({'id': 'detail', 'start_frame': 60, 'end_frame': 120})
         clip = self.root / 'sentence.wav'
@@ -233,8 +265,8 @@ class VoiceDirectorTests(unittest.TestCase):
             audio.writeframes(b'\x40\x00' * 48000)
         direction = self.direction()
         timeline = joint.measure(self.plan, None, self.root / 'master.wav', voice=self.profile['id'],
-                                 directed_sentence=lambda row: (clip, {}, 4800 if row['id'] == 'hook' else 0, 0))
-        timeline.update(voice_direction=direction, actual_engine='cosyvoice3')
+                                 directed_sentence=lambda row: (clip, {'engine': 'cosyvoice3'}, 4800 if row['id'] == 'hook' else 0, 0))
+        timeline.update(voice_direction=direction, actual_engine='cosyvoice3', selected_engine='cosyvoice3')
         writejson(self.root / 'timeline.json', timeline)
         (self.root / 'narration.txt').write_text('门把手怎么回正？\n\n看看压簧。\n', encoding='utf-8')
         edit_path = self.root / 'edit.json'
@@ -256,7 +288,7 @@ class VoiceDirectorTests(unittest.TestCase):
                         self.assertEqual(shot.readframes(96000), master.readframes(96000))
             return ['picture-1', 'picture-2']
 
-        with patch.object(episode, 'load_env'), patch.object(episode, 'measure_narration') as legacy, \
+        with patch.object(episode, 'measure_narration') as legacy, \
                 patch.object(episode.episode_evidence, 'coverage', return_value=({'kind': 'core'}, None)), \
                 patch.object(episode, 'picture_sources', side_effect=inspect_picture), \
                 patch.object(episode, 'assemble', return_value='video') as assemble:
@@ -266,7 +298,7 @@ class VoiceDirectorTests(unittest.TestCase):
             legacy.assert_not_called()
             self.assertEqual(assemble.call_args.args[2], ['picture-1', 'picture-2'])
         writejson(edit_path, edit)
-        with patch.object(episode, 'load_env'), patch.object(episode, 'load_directed_narration') as directed_load, \
+        with patch.object(episode, 'load_directed_narration') as directed_load, \
                 patch.object(episode, 'measure_narration', return_value=[(clip, [], 60)] * 2) as legacy, \
                 patch.object(episode.episode_evidence, 'coverage', return_value=({'kind': 'core'}, None)), \
                 patch.object(episode, 'picture_sources'), patch.object(episode, 'assemble', return_value='video'):

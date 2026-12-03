@@ -13,7 +13,7 @@ from PIL import Image, ImageDraw
 from mechanical_video_next import joint_timeline as joint, pacing, text_layout
 from mechanical_video_next.episode import FPS, compose_ffmpeg, mix
 from scripts.common import ROOT, filehash, probe, run, writejson
-from scripts.narration import effective_profile, srt_time, synthesize_shot
+from scripts.narration import srt_time
 
 
 SAMPLES = joint.SAMPLES_PER_FRAME
@@ -105,7 +105,10 @@ def recut(name, config, folder, *, variant="B"):
         sha256 = filehash(path)
         if sha256 in hashes:
             sources[sha256] = path
-    profile = effective_profile({'narration_profile': 'config/narration-neil.json'})
+    archive = OUTPUT / (f'{name}-evidence.json' if variant == 'B' else f'{name}-{variant}-evidence.json')
+    if not archive.is_file():
+        raise ValueError('Archived Neil source is missing. Re-measure the chosen script with CosyVoice.')
+    archived = {entry['shot']:entry for entry in read_json(archive)['sources']}
     shots, cues, annotations, evidence = [], [], [], []
     cursor = 0
     master = OUTPUT / f'{name}-{variant}-voice.wav'
@@ -117,8 +120,11 @@ def recut(name, config, folder, *, variant="B"):
             picture = toilet_reference(source, folder) if name == 'fill-valve' and shot == 'cycle' else source
             if isinstance(line, str) or isinstance(line, tuple) and isinstance(line[0], str):
                 script = [line] if isinstance(line, str) else list(line)
-                audio, lines, _, _ = synthesize_shot({'narration': script}, profile)
-                voice = audio.with_name('narration.wav')
+                prior = archived[shot]
+                lines = prior['narration']
+                if [cue['text'] for cue in lines] != script:
+                    raise ValueError('The opening text changed. Re-measure it with CosyVoice.')
+                voice = joint.bound(prior['audio'])
                 voice_start = 0
             else:
                 voice = original_voice

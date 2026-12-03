@@ -6,7 +6,6 @@ from pathlib import Path
 
 from mechanical_video_next.episode import assemble, measure_narration, recut_picture
 from scripts.common import ROOT, filehash, probe
-from scripts.narration import load_env
 
 from recut import encode
 
@@ -20,7 +19,6 @@ def main():
     episode = Path(__file__).resolve().parent
     work = args.work_dir.resolve()
     work.mkdir(parents=True, exist_ok=True)
-    load_env(args.env_file)
     edit = json.loads((episode / "value-edit.json").read_text())
     edit["output"] = "鼠标滚轮｜四步顺序怎样辨方向.mp4"
     forward, reverse = sorted(

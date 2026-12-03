@@ -9,12 +9,13 @@ import re
 import sys
 import wave
 
-from scripts.common import ROOT, check_output, codehash, digest, filehash, probe
+from scripts.common import ROOT, check_output, digest, filehash, probe
 from . import joint_timeline as joint
 from .media_policy import binding, bound, validate_rights
 
 
-MODE = 'verified_neil_technical'
+MODE = 'verified_narration_technical'
+ACCEPTANCE_MODES = {MODE, 'verified_neil_technical'}
 AAC_FRAME = 1024
 # Audiogen's streaming RIFF header uses a sentinel data size before EOF is known.
 STREAMING_WAV_FRAMES = 0x7fffff9b // 2
@@ -23,8 +24,8 @@ SILENCE_LIMIT = joint.SAMPLE_RATE // 2
 WINDOW = joint.SAMPLE_RATE // 10
 MIN_MIX_MARGIN_DB = 10
 ACTIVITY_POWER = (32768 * .01) ** 2
-BGM_AUDIBILITY = {'bgm_under_neil', 'bgm_without_neil'}
-MUSIC_LISTENING = {'story_fit', 'neil_clarity', 'mechanical_sync', 'opening',
+BGM_AUDIBILITY = {'bgm_under_narration', 'bgm_without_narration'}
+MUSIC_LISTENING = {'story_fit', 'narration_clarity', 'mechanical_sync', 'opening',
                    'reveal', 'transitions', 'ending'}
 
 
@@ -36,7 +37,8 @@ def music_review(report, media, *, require_continuity=False, require_audibility=
     films = [row for row in media if Path(row['path']).suffix.lower() == '.mp4']
     if len(films) != 1 or review.get('media_sha256') != films[0]['sha256']:
         raise ValueError('Music listening review must bind the exact production MP4')
-    checks = review.get('checks', {})
+    checks = {key.replace('neil', 'narration'): value
+              for key, value in review.get('checks', {}).items()}
     expected = MUSIC_LISTENING | {'bgm_continuity'} | BGM_AUDIBILITY
     if not MUSIC_LISTENING <= checks.keys() <= expected or any(
             row.get('status') not in {'PASS', 'FAIL', 'UNKNOWN'}
@@ -80,10 +82,8 @@ def verified_sentence(row, narration, profile):
     raw_key = cache.get('raw_key', '')
     if not isinstance(raw_key, str) or not re.fullmatch(r'[a-f0-9]{64}', raw_key):
         raise ValueError('Neil source requires a sealed raw synthesis key')
-    processing_key = digest({'raw': raw_key, 'profile': profile,
-                             'processing': codehash('scripts/narration.py')})
-    if (cache.get('key') != processing_key
-            or processed.resolve() != (narration.STORE / 'sentences' / processing_key / 'narration.wav').resolve()
+    if (not re.fullmatch(r'[a-f0-9]{64}', cache.get('key', ''))
+            or processed.resolve() != (narration.STORE / 'sentences' / cache['key'] / 'narration.wav').resolve()
             or not narration.valid(directory, ['narration.wav', 'processing.json'])):
         raise ValueError('Neil processed WAV is missing, changed or outside the approved synthesis cache')
     processing = json.loads((directory / 'processing.json').read_text())
@@ -124,6 +124,41 @@ def verified_sentence(row, narration, profile):
             'inputs': inputs}
 
 
+def verified_cosyvoice_sentence(row, narration, profile, spoken_text, *, voice=None):
+    processed = joint.bound(row['audio'])
+    cache = row['cache']
+    directory = processed.parent
+    if (processed.name != 'speech.wav' or directory.name != cache.get('key')
+            or cache.get('engine') != 'cosyvoice3'
+            or not narration.valid(directory, ('speech.wav', 'receipt.json'))):
+        raise ValueError('CosyVoice audio is missing or differs from its sealed cache')
+    receipt = json.loads((directory / 'receipt.json').read_text())
+    if (any(cache.get(field) != value for field, value in receipt.items())
+            or receipt['applied']['text'] != spoken_text
+            or receipt['samples'] != row['end_sample'] - row['start_sample']
+            or joint.pcm_frames(processed) != receipt['samples']):
+        raise ValueError('CosyVoice synthesis receipt differs from the measured utterance')
+    from .voice_engines import CACHE_VERSION
+    runtime = receipt['runtime']
+    if voice is not None:
+        settings = voice['engines']['cosyvoice3']
+        if (cache['voice_id'] != voice['id'] or runtime['reference_sha256'] != settings['reference']['sha256']
+                or any(runtime[name] != settings[name] for name in ('model_id', 'method', 'device', 'sample_rate'))
+                or runtime['processing_profile_sha256'] != digest(voice['processing'])):
+            raise ValueError('Utterance uses a different CosyVoice channel configuration')
+    key = digest(dict(version=CACHE_VERSION, applied=receipt['applied'], voice=cache['voice_id'],
+                      take=cache.get('take'), engine='cosyvoice3',
+                      runtime={k: v for k, v in runtime.items() if k != 'weights_bytes'}))
+    if key != receipt['key']:
+        raise ValueError('CosyVoice synthesis identity differs from its sealed receipt')
+    levels = narration.measure_loudness(processed, profile)
+    check_levels(levels, profile, 'CosyVoice utterance ' + row['id'])
+    return dict(id=row['id'], samples=[row['start_sample'], row['end_sample']],
+                engine='cosyvoice3', model=runtime['model_id'], reference_sha256=runtime['reference_sha256'],
+                loudness_lufs=float(levels['input_i']), true_peak_dbtp=float(levels['input_tp']),
+                inputs=[row['audio'], binding(directory / 'receipt.json'), binding(directory / 'complete.json')])
+
+
 def check_levels(levels, profile, label, *, reference_lufs=None):
     limits = profile['loudness']
     target = limits['integrated_lufs'] if reference_lufs is None else reference_lufs
@@ -145,11 +180,11 @@ def verify_build(media, timeline, blueprint, measured):
             or build.get('narration') != measured['narration_audio']
             or build['visual_config'].get('measured_timeline') != blueprint['measured_timeline']
             or build['visual_config'].get('timeline') != blueprint['timeline']):
-        raise ValueError('Neil master and subtitles must bind the exact final build and Blueprint')
+        raise ValueError('Narration master and subtitles must bind the exact final build and Blueprint')
     props_ref = build['props']
     props = json.loads(bound(props_ref).read_text())
     if props['cues'] != joint.cues(measured):
-        raise ValueError('Composed subtitle intervals differ from the measured Neil timeline')
+        raise ValueError('Composed subtitle intervals differ from the measured narration timeline')
     return build['visual_config'], props, [manifest_ref, proof_ref, props_ref]
 
 
@@ -258,7 +293,7 @@ def verify_speech_silence(master, speech):
                 pcm = wav_samples(wav, min(joint.SAMPLE_RATE // 100, end - offset))
                 quiet = quiet + len(pcm) if max(map(abs, pcm)) < 32768 * SILENCE_LEVEL else 0
                 if quiet >= SILENCE_LIMIT:
-                    raise ValueError(f'Unexpected silence inside Neil utterance {row["id"]} near {offset / joint.SAMPLE_RATE:.3f}s')
+                    raise ValueError(f'Unexpected silence inside utterance {row["id"]} near {offset / joint.SAMPLE_RATE:.3f}s')
 
 
 def envelope_points(row, start, end):
@@ -429,7 +464,7 @@ def process_mix(stem_rows, master_path, expected_samples, *, destination=None, r
 
 
 def verify_mix(mix, master_path, expected_samples, *, check_masking=True):
-    """Verify bound PCM against the measured Neil master and source gain envelopes."""
+    """Verify bound PCM against the measured narration master and source gain envelopes."""
     if mix is None:
         return master_path, []
     if (not isinstance(mix, dict) or not isinstance(mix.get('stems'), list)
@@ -455,18 +490,26 @@ def verify(timeline, blueprint):
     from . import director_audio
     music = director_audio.enabled(blueprint)
     if not measured['speech'] and not music:
-        raise ValueError('Technical audio acceptance requires verified Neil utterances')
+        raise ValueError('Technical audio acceptance requires verified utterances')
     narration = narration_module()
-    profile_ref = binding(ROOT / 'config/narration-neil.json')
-    profile = narration.effective_profile({'narration_profile': profile_ref['path']})
-    approval = json.loads(narration.DEFAULTS.read_text())
-    audition = ROOT / approval['approved_audition']
-    inputs = [reference, measured['narration_audio'], profile_ref, binding(narration.DEFAULTS),
-              binding(audition), binding(audition.parent / 'audition.wav')]
+    cosyvoice = measured.get('actual_engine') == 'cosyvoice3'
+    if cosyvoice:
+        from .voice_engines import PROFILE, load_profile
+        voice = load_profile()
+        if measured['voice_profile_sha256'] != digest(voice):
+            raise ValueError('The build uses a different CosyVoice production profile')
+        profile = voice['processing']
+        inputs = [reference, measured['narration_audio'], binding(PROFILE)]
+    else:
+        profile = narration.archived_profile()
+        approval = json.loads(narration.DEFAULTS.read_text())
+        audition = ROOT / approval['approved_audition']
+        inputs = [reference, measured['narration_audio'], binding(ROOT / approval['default_profile']),
+                  binding(narration.DEFAULTS), binding(audition), binding(audition.parent / 'audition.wav')]
     sample_count = plan['frame_count'] * joint.SAMPLES_PER_FRAME
     samples, identity = decode_aac(final, sample_count)
     if measured['speech'] and round(identity['stream_duration'] * joint.SAMPLE_RATE) + 1 < measured['speech'][-1]['end_sample']:
-        raise ValueError('Final AAC ends before the last measured Neil utterance')
+        raise ValueError('Final AAC ends before the last measured utterance')
     master = joint.bound(measured['narration_audio'])
     config, props, build_inputs = verify_build(media, timeline, blueprint, measured)
     if director_audio.policy(blueprint) != director_audio.policy(config):
@@ -484,7 +527,10 @@ def verify(timeline, blueprint):
     inputs.extend(mix_inputs)
     inputs.extend(build_inputs)
     inputs.append(verify_composed_track(props, binding(track)))
-    speech = [verified_sentence(row, narration, profile) for row in measured['speech']]
+    speech = [
+        verified_cosyvoice_sentence(row, narration, profile, spec.get('spoken_text', spec['text']), voice=voice)
+        if cosyvoice else verified_sentence(row, narration, profile)
+        for row, spec in zip(measured['speech'], plan['narration'], strict=True)]
     verify_speech_silence(master, speech)
     comparison = compare_waveforms(track, samples, identity['audio_pcm_format']['channels'], measured,
                                    sample_count, mix=bool(mix_inputs))
@@ -530,12 +576,12 @@ def verify(timeline, blueprint):
 def check_evidence(report, media, *, require_music=False):
     evidence = report.get('audio_technical_evidence', {})
     if report.get('audio_technical_status') != 'PASS':
-        reason = evidence.get('reason', 'verified Neil audio evidence is missing')
+        reason = evidence.get('reason', 'verified narration audio evidence is missing')
         raise ValueError('Technical audio acceptance requires review: ' + reason)
     if ({evidence.get('media_sha256')} != {row['sha256'] for row in media}
             or (not require_music and not evidence.get('utterances')) or not evidence.get('inputs')
             or not re.fullmatch(r'[a-f0-9]{64}', evidence.get('audio_pcm_sha256', ''))):
-        raise ValueError('Technical audio evidence must bind the exact final MP4 and measured Neil sources')
+        raise ValueError('Technical audio evidence must bind the exact final MP4 and measured speech sources')
     for ref in evidence['inputs']:
         bound(ref)
     if require_music:

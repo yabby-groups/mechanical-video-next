@@ -51,7 +51,9 @@ def production_basis(topic):
                            {'record': str(path.relative_to(ROOT))})
     return {
         'registered_assets': records,
-        'asset_search_order': ['project assets', 'manufacturer', 'licensed third party',
+        'asset_search_order': ['project assets', 'manufacturer CAD and spare parts',
+                               'manufacturer photos, video and service manuals', 'observed teardown',
+                               'licensed third-party models', 'standard components',
                                'hybrid reconstruction', 'reference-driven reconstruction'],
         'visual_discoveries': topic.get('depth', []),
         'research_questions': RESEARCH_QUESTIONS,

@@ -1,0 +1,849 @@
+{
+  "plan": {
+    "frame_count": 2109,
+    "shots": [
+      {
+        "id": "cart",
+        "start_frame": 0,
+        "end_frame": 300,
+        "source_start_frame": 0,
+        "action_views": {
+          "cart": 0
+        }
+      },
+      {
+        "id": "axes",
+        "start_frame": 300,
+        "end_frame": 576,
+        "source_start_frame": 0,
+        "action_views": {
+          "axes": 0
+        }
+      },
+      {
+        "id": "bearing",
+        "start_frame": 576,
+        "end_frame": 891,
+        "source_start_frame": 0,
+        "action_views": {
+          "bearing": 0
+        }
+      },
+      {
+        "id": "contact",
+        "start_frame": 891,
+        "end_frame": 1173,
+        "source_start_frame": 0,
+        "action_views": {
+          "contact": 0
+        }
+      },
+      {
+        "id": "reverse",
+        "start_frame": 1173,
+        "end_frame": 1485,
+        "source_start_frame": 0,
+        "action_views": {
+          "reverse": 0
+        }
+      },
+      {
+        "id": "compare",
+        "start_frame": 1485,
+        "end_frame": 1821,
+        "source_start_frame": 0,
+        "action_views": {
+          "compare": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 1821,
+        "end_frame": 2109,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "cart",
+        "start_frame": 0,
+        "end_frame": 300,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e0b575fa8cf1fad6050f638ebf158e5fa977798826b488e6eb265c17e363ab33"
+        },
+        "start_state": "镜头内的起始结构与方向",
+        "end_state": "转向、工作关系或拆解位置可见",
+        "curve": "独立原生三维轨迹",
+        "constraints": "平地理想滚动或明确标识的装配和试验示意"
+      },
+      {
+        "id": "axes",
+        "start_frame": 300,
+        "end_frame": 576,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e0b575fa8cf1fad6050f638ebf158e5fa977798826b488e6eb265c17e363ab33"
+        },
+        "start_state": "镜头内的起始结构与方向",
+        "end_state": "转向、工作关系或拆解位置可见",
+        "curve": "独立原生三维轨迹",
+        "constraints": "平地理想滚动或明确标识的装配和试验示意"
+      },
+      {
+        "id": "bearing",
+        "start_frame": 576,
+        "end_frame": 891,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e0b575fa8cf1fad6050f638ebf158e5fa977798826b488e6eb265c17e363ab33"
+        },
+        "start_state": "镜头内的起始结构与方向",
+        "end_state": "转向、工作关系或拆解位置可见",
+        "curve": "独立原生三维轨迹",
+        "constraints": "平地理想滚动或明确标识的装配和试验示意"
+      },
+      {
+        "id": "contact",
+        "start_frame": 891,
+        "end_frame": 1173,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e0b575fa8cf1fad6050f638ebf158e5fa977798826b488e6eb265c17e363ab33"
+        },
+        "start_state": "镜头内的起始结构与方向",
+        "end_state": "转向、工作关系或拆解位置可见",
+        "curve": "独立原生三维轨迹",
+        "constraints": "平地理想滚动或明确标识的装配和试验示意"
+      },
+      {
+        "id": "reverse",
+        "start_frame": 1173,
+        "end_frame": 1485,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e0b575fa8cf1fad6050f638ebf158e5fa977798826b488e6eb265c17e363ab33"
+        },
+        "start_state": "镜头内的起始结构与方向",
+        "end_state": "转向、工作关系或拆解位置可见",
+        "curve": "独立原生三维轨迹",
+        "constraints": "平地理想滚动或明确标识的装配和试验示意"
+      },
+      {
+        "id": "compare",
+        "start_frame": 1485,
+        "end_frame": 1821,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e0b575fa8cf1fad6050f638ebf158e5fa977798826b488e6eb265c17e363ab33"
+        },
+        "start_state": "镜头内的起始结构与方向",
+        "end_state": "转向、工作关系或拆解位置可见",
+        "curve": "独立原生三维轨迹",
+        "constraints": "平地理想滚动或明确标识的装配和试验示意"
+      },
+      {
+        "id": "return",
+        "start_frame": 1821,
+        "end_frame": 2109,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e0b575fa8cf1fad6050f638ebf158e5fa977798826b488e6eb265c17e363ab33"
+        },
+        "start_state": "镜头内的起始结构与方向",
+        "end_state": "转向、工作关系或拆解位置可见",
+        "curve": "独立原生三维轨迹",
+        "constraints": "平地理想滚动或明确标识的装配和试验示意"
+      }
+    ],
+    "narration": [
+      {
+        "id": "cart-1",
+        "start_frame": 5,
+        "deadline_frame": 145,
+        "text": "推车一走，底下的脚轮为什么先拐一下？",
+        "knowledge_ids": [
+          "cart-1"
+        ]
+      },
+      {
+        "id": "cart-2",
+        "start_frame": 150,
+        "deadline_frame": 292,
+        "text": "仔细看，车还在直走，轮叉已经自己摆正。",
+        "knowledge_ids": [
+          "cart-2"
+        ]
+      },
+      {
+        "id": "axes-1",
+        "start_frame": 305,
+        "deadline_frame": 433,
+        "text": "轮子绕横轴滚，整个叉架还能绕竖轴转。",
+        "knowledge_ids": [
+          "axes-1"
+        ]
+      },
+      {
+        "id": "axes-2",
+        "start_frame": 438,
+        "deadline_frame": 568,
+        "text": "从上面看，两根轴隔着一小段距离。",
+        "knowledge_ids": [
+          "axes-2"
+        ]
+      },
+      {
+        "id": "bearing-1",
+        "start_frame": 581,
+        "deadline_frame": 728,
+        "text": "沿着竖轴拆开，上面这块板固定在车底。",
+        "knowledge_ids": [
+          "bearing-1"
+        ]
+      },
+      {
+        "id": "bearing-2",
+        "start_frame": 733,
+        "deadline_frame": 883,
+        "text": "两道滚珠支住转盘，下面的叉架就能转。",
+        "knowledge_ids": [
+          "bearing-2"
+        ]
+      },
+      {
+        "id": "contact-1",
+        "start_frame": 896,
+        "deadline_frame": 1027,
+        "text": "轮子容易向前滚，侧着走却得蹭过地面。",
+        "knowledge_ids": [
+          "contact-1"
+        ]
+      },
+      {
+        "id": "contact-2",
+        "start_frame": 1032,
+        "deadline_frame": 1165,
+        "text": "车底一拉，错开的轮子就被带着转过去。",
+        "knowledge_ids": [
+          "contact-2"
+        ]
+      },
+      {
+        "id": "reverse-1",
+        "start_frame": 1178,
+        "deadline_frame": 1324,
+        "text": "反过来推，轮子会绕到转轴的另一边。",
+        "knowledge_ids": [
+          "reverse-1"
+        ]
+      },
+      {
+        "id": "reverse-2",
+        "start_frame": 1329,
+        "deadline_frame": 1477,
+        "text": "车子还在一条直线上，轮轴却画出一个弯。",
+        "knowledge_ids": [
+          "reverse-2"
+        ]
+      },
+      {
+        "id": "compare-1",
+        "start_frame": 1490,
+        "deadline_frame": 1648,
+        "text": "两只一样大的轮子，只改两根轴的间距。",
+        "knowledge_ids": [
+          "compare-1"
+        ]
+      },
+      {
+        "id": "compare-2",
+        "start_frame": 1653,
+        "deadline_frame": 1813,
+        "text": "走过同一段路，下方短偏心的先摆正。",
+        "knowledge_ids": [
+          "compare-2"
+        ]
+      },
+      {
+        "id": "return-1",
+        "start_frame": 1826,
+        "deadline_frame": 1960,
+        "text": "这边能转向，另一头用的是定向轮。",
+        "knowledge_ids": [
+          "return-1"
+        ]
+      },
+      {
+        "id": "return-2",
+        "start_frame": 1965,
+        "deadline_frame": 2101,
+        "text": "转向的轮子跟着走，定向的轮子稳住方向。",
+        "knowledge_ids": [
+          "return-2"
+        ]
+      }
+    ]
+  },
+  "creative": {
+    "phenomenon": "推车直走时脚轮会摆正",
+    "question": "推车掉头，为什么轮子会先拐一下？",
+    "decision": "从使用进入拆解、接触、回转和对照，回到推车上的选择。",
+    "research": {
+      "path": "research.md",
+      "sha256": "0e3f5e1c13943e4677a48960ac02da09ce7860a32af5cf0806276d08435bc1b2"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "994699e82aaee191952266ba5265145cc2be6d160048ab0f35a9db132e6939d0"
+    },
+    "operations": {
+      "observations": [],
+      "uncertainty": "未取得同题作品和本集粉丝分层数据。",
+      "hypothesis": "会转的轮轴能让观众从可见异常理解脚轮偏心。",
+      "verification": "记录前两秒和五秒留存及转向段落反馈。",
+      "shot_ids": [
+        "cart",
+        "reverse"
+      ]
+    },
+    "discoveries": [
+      {
+        "id": "cart-1",
+        "discovery": "推车一走，底下的脚轮为什么先拐一下？",
+        "relevance": "胎面和车底同时入画，先看轮叉自己转向",
+        "limitations": "参考 LE 系列的定性重建，不提供实测性能。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0e3f5e1c13943e4677a48960ac02da09ce7860a32af5cf0806276d08435bc1b2",
+            "source": "https://www.blickle.com/guide/basic-information-definitions",
+            "position": "转向轴、轮轴和 F 偏心距离"
+          }
+        ]
+      },
+      {
+        "id": "cart-2",
+        "discovery": "仔细看，车还在直走，轮叉已经自己摆正。",
+        "relevance": "胎面和车底同时入画，先看轮叉自己转向",
+        "limitations": "参考 LE 系列的定性重建，不提供实测性能。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0e3f5e1c13943e4677a48960ac02da09ce7860a32af5cf0806276d08435bc1b2",
+            "source": "https://www.blickle.com/guide/basic-information-definitions",
+            "position": "转向轴、轮轴和 F 偏心距离"
+          }
+        ]
+      },
+      {
+        "id": "axes-1",
+        "discovery": "轮子绕横轴滚，整个叉架还能绕竖轴转。",
+        "relevance": "看清两个互相垂直的转轴",
+        "limitations": "参考 LE 系列的定性重建，不提供实测性能。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0e3f5e1c13943e4677a48960ac02da09ce7860a32af5cf0806276d08435bc1b2",
+            "source": "https://www.blickle.com/guide/basic-information-definitions",
+            "position": "转向轴、轮轴和 F 偏心距离"
+          }
+        ]
+      },
+      {
+        "id": "axes-2",
+        "discovery": "从上面看，两根轴隔着一小段距离。",
+        "relevance": "看清两个互相垂直的转轴",
+        "limitations": "参考 LE 系列的定性重建，不提供实测性能。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0e3f5e1c13943e4677a48960ac02da09ce7860a32af5cf0806276d08435bc1b2",
+            "source": "https://www.blickle.com/guide/basic-information-definitions",
+            "position": "转向轴、轮轴和 F 偏心距离"
+          }
+        ]
+      },
+      {
+        "id": "bearing-1",
+        "discovery": "沿着竖轴拆开，上面这块板固定在车底。",
+        "relevance": "沿安装轴拉开可见的滚动支撑",
+        "limitations": "参考 LE 系列的定性重建，不提供实测性能。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0e3f5e1c13943e4677a48960ac02da09ce7860a32af5cf0806276d08435bc1b2",
+            "source": "https://www.blickle.com/guide/bracket-types",
+            "position": "LE 叉架与双滚道"
+          }
+        ]
+      },
+      {
+        "id": "bearing-2",
+        "discovery": "两道滚珠支住转盘，下面的叉架就能转。",
+        "relevance": "沿安装轴拉开可见的滚动支撑",
+        "limitations": "参考 LE 系列的定性重建，不提供实测性能。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0e3f5e1c13943e4677a48960ac02da09ce7860a32af5cf0806276d08435bc1b2",
+            "source": "https://www.blickle.com/guide/bracket-types",
+            "position": "LE 叉架与双滚道"
+          }
+        ]
+      },
+      {
+        "id": "contact-1",
+        "discovery": "轮子容易向前滚，侧着走却得蹭过地面。",
+        "relevance": "从胎面接地点看横向约束",
+        "limitations": "参考 LE 系列的定性重建，不提供实测性能。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0e3f5e1c13943e4677a48960ac02da09ce7860a32af5cf0806276d08435bc1b2",
+            "source": "https://www.blickle.com/guide/basic-information-definitions",
+            "position": "转向轴、轮轴和 F 偏心距离"
+          }
+        ]
+      },
+      {
+        "id": "contact-2",
+        "discovery": "车底一拉，错开的轮子就被带着转过去。",
+        "relevance": "从胎面接地点看横向约束",
+        "limitations": "参考 LE 系列的定性重建，不提供实测性能。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0e3f5e1c13943e4677a48960ac02da09ce7860a32af5cf0806276d08435bc1b2",
+            "source": "https://www.blickle.com/guide/basic-information-definitions",
+            "position": "转向轴、轮轴和 F 偏心距离"
+          }
+        ]
+      },
+      {
+        "id": "reverse-1",
+        "discovery": "反过来推，轮子会绕到转轴的另一边。",
+        "relevance": "看轮轴绕过支点并重新跟随",
+        "limitations": "参考 LE 系列的定性重建，不提供实测性能。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0e3f5e1c13943e4677a48960ac02da09ce7860a32af5cf0806276d08435bc1b2",
+            "source": "https://www.blickle.com/guide/basic-information-definitions",
+            "position": "转向轴、轮轴和 F 偏心距离"
+          }
+        ]
+      },
+      {
+        "id": "reverse-2",
+        "discovery": "车子还在一条直线上，轮轴却画出一个弯。",
+        "relevance": "看轮轴绕过支点并重新跟随",
+        "limitations": "参考 LE 系列的定性重建，不提供实测性能。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0e3f5e1c13943e4677a48960ac02da09ce7860a32af5cf0806276d08435bc1b2",
+            "source": "https://www.blickle.com/guide/basic-information-definitions",
+            "position": "转向轴、轮轴和 F 偏心距离"
+          }
+        ]
+      },
+      {
+        "id": "compare-1",
+        "discovery": "两只一样大的轮子，只改两根轴的间距。",
+        "relevance": "同轮径和直线行程下比较两种偏心",
+        "limitations": "参考 LE 系列的定性重建，不提供实测性能。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0e3f5e1c13943e4677a48960ac02da09ce7860a32af5cf0806276d08435bc1b2",
+            "source": "https://www.blickle.com/guide/basic-information-definitions",
+            "position": "转向轴、轮轴和 F 偏心距离"
+          }
+        ]
+      },
+      {
+        "id": "compare-2",
+        "discovery": "走过同一段路，下方短偏心的先摆正。",
+        "relevance": "同轮径和直线行程下比较两种偏心",
+        "limitations": "参考 LE 系列的定性重建，不提供实测性能。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0e3f5e1c13943e4677a48960ac02da09ce7860a32af5cf0806276d08435bc1b2",
+            "source": "https://www.blickle.com/guide/basic-information-definitions",
+            "position": "转向轴、轮轴和 F 偏心距离"
+          }
+        ]
+      },
+      {
+        "id": "return-1",
+        "discovery": "这边能转向，另一头用的是定向轮。",
+        "relevance": "区分前侧可转轮与后侧定向轮",
+        "limitations": "参考 LE 系列的定性重建，不提供实测性能。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0e3f5e1c13943e4677a48960ac02da09ce7860a32af5cf0806276d08435bc1b2",
+            "source": "https://www.blickle.com/guide/basic-information-definitions",
+            "position": "转向轴、轮轴和 F 偏心距离"
+          }
+        ]
+      },
+      {
+        "id": "return-2",
+        "discovery": "转向的轮子跟着走，定向的轮子稳住方向。",
+        "relevance": "区分前侧可转轮与后侧定向轮",
+        "limitations": "参考 LE 系列的定性重建，不提供实测性能。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0e3f5e1c13943e4677a48960ac02da09ce7860a32af5cf0806276d08435bc1b2",
+            "source": "https://www.blickle.com/guide/basic-information-definitions",
+            "position": "转向轴、轮轴和 F 偏心距离"
+          }
+        ]
+      }
+    ]
+  },
+  "pacing": {
+    "cart": {
+      "watch_task": "胎面和车底同时入画，先看轮叉自己转向",
+      "camera_reason": "使用",
+      "exit_condition": "目标关系进入可读位置",
+      "mechanical_event": "胎面和车底同时入画，先看轮叉自己转向",
+      "increments": [
+        {
+          "id": "cart-1",
+          "discovery": "推车一走，底下的脚轮为什么先拐一下？",
+          "evidence": "research.md",
+          "knowledge_id": "cart-1",
+          "frames": [
+            5,
+            145
+          ],
+          "speech_id": "cart-1",
+          "visual": {
+            "target": "胎面和车底同时入画，先看轮叉自己转向",
+            "action": "使用",
+            "payoff": "推车一走，底下的脚轮为什么先拐一下？",
+            "action_id": "cart"
+          }
+        },
+        {
+          "id": "cart-2",
+          "discovery": "仔细看，车还在直走，轮叉已经自己摆正。",
+          "evidence": "research.md",
+          "knowledge_id": "cart-2",
+          "frames": [
+            150,
+            292
+          ],
+          "speech_id": "cart-2",
+          "visual": {
+            "target": "胎面和车底同时入画，先看轮叉自己转向",
+            "action": "使用",
+            "payoff": "仔细看，车还在直走，轮叉已经自己摆正。",
+            "action_id": "cart"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "axes": {
+      "watch_task": "看清两个互相垂直的转轴",
+      "camera_reason": "整机细节",
+      "exit_condition": "目标关系进入可读位置",
+      "mechanical_event": "看清两个互相垂直的转轴",
+      "increments": [
+        {
+          "id": "axes-1",
+          "discovery": "轮子绕横轴滚，整个叉架还能绕竖轴转。",
+          "evidence": "research.md",
+          "knowledge_id": "axes-1",
+          "frames": [
+            305,
+            433
+          ],
+          "speech_id": "axes-1",
+          "visual": {
+            "target": "看清两个互相垂直的转轴",
+            "action": "整机细节",
+            "payoff": "轮子绕横轴滚，整个叉架还能绕竖轴转。",
+            "action_id": "axes"
+          }
+        },
+        {
+          "id": "axes-2",
+          "discovery": "从上面看，两根轴隔着一小段距离。",
+          "evidence": "research.md",
+          "knowledge_id": "axes-2",
+          "frames": [
+            438,
+            568
+          ],
+          "speech_id": "axes-2",
+          "visual": {
+            "target": "看清两个互相垂直的转轴",
+            "action": "整机细节",
+            "payoff": "从上面看，两根轴隔着一小段距离。",
+            "action_id": "axes"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "bearing": {
+      "watch_task": "沿安装轴拉开可见的滚动支撑",
+      "camera_reason": "轴向拆解",
+      "exit_condition": "目标关系进入可读位置",
+      "mechanical_event": "沿安装轴拉开可见的滚动支撑",
+      "increments": [
+        {
+          "id": "bearing-1",
+          "discovery": "沿着竖轴拆开，上面这块板固定在车底。",
+          "evidence": "research.md",
+          "knowledge_id": "bearing-1",
+          "frames": [
+            581,
+            728
+          ],
+          "speech_id": "bearing-1",
+          "visual": {
+            "target": "沿安装轴拉开可见的滚动支撑",
+            "action": "轴向拆解",
+            "payoff": "沿着竖轴拆开，上面这块板固定在车底。",
+            "action_id": "bearing"
+          }
+        },
+        {
+          "id": "bearing-2",
+          "discovery": "两道滚珠支住转盘，下面的叉架就能转。",
+          "evidence": "research.md",
+          "knowledge_id": "bearing-2",
+          "frames": [
+            733,
+            883
+          ],
+          "speech_id": "bearing-2",
+          "visual": {
+            "target": "沿安装轴拉开可见的滚动支撑",
+            "action": "轴向拆解",
+            "payoff": "两道滚珠支住转盘，下面的叉架就能转。",
+            "action_id": "bearing"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "contact": {
+      "watch_task": "从胎面接地点看横向约束",
+      "camera_reason": "接触近景",
+      "exit_condition": "目标关系进入可读位置",
+      "mechanical_event": "从胎面接地点看横向约束",
+      "increments": [
+        {
+          "id": "contact-1",
+          "discovery": "轮子容易向前滚，侧着走却得蹭过地面。",
+          "evidence": "research.md",
+          "knowledge_id": "contact-1",
+          "frames": [
+            896,
+            1027
+          ],
+          "speech_id": "contact-1",
+          "visual": {
+            "target": "从胎面接地点看横向约束",
+            "action": "接触近景",
+            "payoff": "轮子容易向前滚，侧着走却得蹭过地面。",
+            "action_id": "contact"
+          }
+        },
+        {
+          "id": "contact-2",
+          "discovery": "车底一拉，错开的轮子就被带着转过去。",
+          "evidence": "research.md",
+          "knowledge_id": "contact-2",
+          "frames": [
+            1032,
+            1165
+          ],
+          "speech_id": "contact-2",
+          "visual": {
+            "target": "从胎面接地点看横向约束",
+            "action": "接触近景",
+            "payoff": "车底一拉，错开的轮子就被带着转过去。",
+            "action_id": "contact"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "reverse": {
+      "watch_task": "看轮轴绕过支点并重新跟随",
+      "camera_reason": "俯视回转",
+      "exit_condition": "目标关系进入可读位置",
+      "mechanical_event": "看轮轴绕过支点并重新跟随",
+      "increments": [
+        {
+          "id": "reverse-1",
+          "discovery": "反过来推，轮子会绕到转轴的另一边。",
+          "evidence": "research.md",
+          "knowledge_id": "reverse-1",
+          "frames": [
+            1178,
+            1324
+          ],
+          "speech_id": "reverse-1",
+          "visual": {
+            "target": "看轮轴绕过支点并重新跟随",
+            "action": "俯视回转",
+            "payoff": "反过来推，轮子会绕到转轴的另一边。",
+            "action_id": "reverse"
+          }
+        },
+        {
+          "id": "reverse-2",
+          "discovery": "车子还在一条直线上，轮轴却画出一个弯。",
+          "evidence": "research.md",
+          "knowledge_id": "reverse-2",
+          "frames": [
+            1329,
+            1477
+          ],
+          "speech_id": "reverse-2",
+          "visual": {
+            "target": "看轮轴绕过支点并重新跟随",
+            "action": "俯视回转",
+            "payoff": "车子还在一条直线上，轮轴却画出一个弯。",
+            "action_id": "reverse"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "compare": {
+      "watch_task": "同轮径和直线行程下比较两种偏心",
+      "camera_reason": "同条件实验",
+      "exit_condition": "目标关系进入可读位置",
+      "mechanical_event": "同轮径和直线行程下比较两种偏心",
+      "increments": [
+        {
+          "id": "compare-1",
+          "discovery": "两只一样大的轮子，只改两根轴的间距。",
+          "evidence": "research.md",
+          "knowledge_id": "compare-1",
+          "frames": [
+            1490,
+            1648
+          ],
+          "speech_id": "compare-1",
+          "visual": {
+            "target": "同轮径和直线行程下比较两种偏心",
+            "action": "同条件实验",
+            "payoff": "两只一样大的轮子，只改两根轴的间距。",
+            "action_id": "compare"
+          }
+        },
+        {
+          "id": "compare-2",
+          "discovery": "走过同一段路，下方短偏心的先摆正。",
+          "evidence": "research.md",
+          "knowledge_id": "compare-2",
+          "frames": [
+            1653,
+            1813
+          ],
+          "speech_id": "compare-2",
+          "visual": {
+            "target": "同轮径和直线行程下比较两种偏心",
+            "action": "同条件实验",
+            "payoff": "走过同一段路，下方短偏心的先摆正。",
+            "action_id": "compare"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "return": {
+      "watch_task": "区分前侧可转轮与后侧定向轮",
+      "camera_reason": "回到用途",
+      "exit_condition": "目标关系进入可读位置",
+      "mechanical_event": "区分前侧可转轮与后侧定向轮",
+      "increments": [
+        {
+          "id": "return-1",
+          "discovery": "这边能转向，另一头用的是定向轮。",
+          "evidence": "research.md",
+          "knowledge_id": "return-1",
+          "frames": [
+            1826,
+            1960
+          ],
+          "speech_id": "return-1",
+          "visual": {
+            "target": "区分前侧可转轮与后侧定向轮",
+            "action": "回到用途",
+            "payoff": "这边能转向，另一头用的是定向轮。",
+            "action_id": "return"
+          }
+        },
+        {
+          "id": "return-2",
+          "discovery": "转向的轮子跟着走，定向的轮子稳住方向。",
+          "evidence": "research.md",
+          "knowledge_id": "return-2",
+          "frames": [
+            1965,
+            2101
+          ],
+          "speech_id": "return-2",
+          "visual": {
+            "target": "区分前侧可转轮与后侧定向轮",
+            "action": "回到用途",
+            "payoff": "转向的轮子跟着走，定向的轮子稳住方向。",
+            "action_id": "return"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    }
+  },
+  "sounds": [
+    {
+      "action_id": "reverse",
+      "kind": "slide",
+      "start_frame": 1279,
+      "end_frame": 1282,
+      "event": "回转中的脚轮滚过俯视画面，短提示音为合成拟音",
+      "witness": {
+        "channel": "review.caster.yaw",
+        "previous_range": [
+          4.553589584045346,
+          4.553609584045345
+        ],
+        "range": [
+          4.5196929171311,
+          4.519712917131099
+        ]
+      }
+    }
+  ]
+}

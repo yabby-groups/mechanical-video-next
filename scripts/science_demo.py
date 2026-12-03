@@ -9,7 +9,7 @@ import time
 
 from produce import ROOT, asset, compose, make_shot
 from common import Metrics, budget, filehash, writejson
-from narration import effective_profile, load_env
+from mechanical_video_next.voice_engines import Synthesizer, load_profile
 from mechanical_video_next.three_d import validate_config
 from mechanical_video_next.workflow import lock
 
@@ -22,7 +22,6 @@ def main():
     config_path = ROOT/'tests/fixtures/production/science-demo.json'
     cfg = json.loads(config_path.read_text())
     validate_config(cfg)
-    load_env(args.env_file)
     metrics = Metrics('science-template-demo-' + args.phase)
     stopped = threading.Event()
     errors = []
@@ -42,8 +41,10 @@ def main():
         try:
             if args.phase == 'voice':
                 from produce import tts
-                for row in cfg['storyboard']:
-                    tts(row, effective_profile(cfg), metrics)
+                with Synthesizer() as service:
+                    profile = load_profile()
+                    for row in cfg['storyboard']:
+                        tts(row, profile, metrics, service=service)
             else:
                 if args.phase == 'control':
                     cfg['id'] += '-control'

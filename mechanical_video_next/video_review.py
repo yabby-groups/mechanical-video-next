@@ -434,7 +434,7 @@ def inspect(media, plan, *, measured=None, playback=None, mix=False, blueprint=N
         stop = start + 1 if located else max(actual, end)
         findings.append(finding('picture_timeline', start, stop, error))
     if measured is None:
-        findings.append(finding('audio_reference_missing', 0, end, 'Measured Neil receipt unavailable',
+        findings.append(finding('audio_reference_missing', 0, end, 'Measured narration receipt unavailable',
                                 status='UNKNOWN'))
     else:
         try:

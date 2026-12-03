@@ -176,14 +176,15 @@ class BudgetAndEnvironmentTests(unittest.TestCase):
     def test_sticky_budget_failure_on_all_successful_return_paths(self):
         fixtures = common.ROOT / 'tests/fixtures/production/planetary-01.json'
         with tempfile.TemporaryDirectory() as tmp, patch.object(common, 'ROOT', Path(tmp)), \
-                patch.object(produce, 'ROOT', Path(tmp)), patch('narration.load_env'), \
-                patch('narration.effective_profile'), patch.object(produce, 'assembly_spec', return_value={
+                patch.object(produce, 'ROOT', Path(tmp)), \
+                patch.object(produce, 'assembly_spec', return_value={
                     'id': 'planetary-teaching-v1', 'required_parts': json.loads(fixtures.read_text())['components'],
                     'motion': {'template': json.loads(fixtures.read_text())['motion_template']},
                 }):
             config = Path(tmp) / 'fixture.json'
             cfg = json.loads(fixtures.read_text())
             cfg['id'] = 'budget-fixture'
+            cfg.pop('narration_profile', None)
             config.write_text(json.dumps(cfg))
             task = w.create_task('budget fixture', root=Path(tmp), protocol_version=1)
             data = w.load(task)
