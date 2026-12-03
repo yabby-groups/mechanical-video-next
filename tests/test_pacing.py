@@ -69,6 +69,23 @@ class PacingTests(unittest.TestCase):
         self.assertNotIn('no_directed_progress', {row['code'] for row in result['findings']})
         self.assertEqual(len(result['shots'][0]['information_increments']), 1)
 
+    def test_treatment_connects_an_observation_in_another_cut_to_one_discovery(self):
+        self.plan['shots'][0]['end_frame'] = 60
+        self.plan['shots'].append(dict(id='two', start_frame=60, end_frame=180))
+        self.design['two'] = dict(self.row)
+        fact = dict(discovery='The outlet opens after compression',
+                    evidence=[dict(path='research.md', position='Section 2')])
+        section = dict(discovery='pressure', why='Explain the delay', connection='Follow the outlet',
+                       observation=[dict(shot='one', frames=[20, 55], target='Piston',
+                                         action='Gas chamber shrinks')],
+                       reveal=dict(shot='two', frames=[60, 145], target='Valve',
+                                   action='Valve opens and tracer moves downstream'))
+        result = pacing.place_treatment(self.plan, self.design, {'sections': [section]}, {'pressure': fact})
+        self.assertEqual(result['one']['increments'], [])
+        self.assertEqual(result['one']['observation'][0]['task'], 'Piston')
+        self.assertEqual(result['two']['increments'][0]['supporting_picture'][0]['shot_id'], 'one')
+        self.assertEqual(self.row['observation'], [])
+
     def test_unaccounted_pause_and_repeated_knowledge_detected(self):
         first = dict(frames=[0, 30], id='difference', discovery='Seat is fixed', evidence='Show the housing')
         self.row['increments'] = [first, dict(first, frames=[90, 180])]

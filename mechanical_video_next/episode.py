@@ -51,6 +51,7 @@ FOLEY = {
     'release': (1270, 98, .075),
     'return': (840, 68, .091),
     'vibration': (295, 41, .125),
+    'string_strike': (261.63, 3.4, .105),
 }
 
 
@@ -739,7 +740,8 @@ def mix(picture, bgm, duration, clicks, destination, *, sounds=()):
     for cue in sounds:
         pitch, decay, scale = FOLEY[cue['kind']]
         seconds = (cue['end_frame'] - cue['start_frame']) / FPS
-        effect = (f'aevalsrc={scale}*(sin(2*PI*{pitch}*t)+0.3*sin(2*PI*{1.37*pitch}*t))'
+        partial = 2.003 if cue['kind'] == 'string_strike' else 1.37
+        effect = (f'aevalsrc={scale}*(sin(2*PI*{pitch}*t)+0.3*sin(2*PI*{partial*pitch}*t))'
                   f'*exp(-{decay}*t):s=48000:d={seconds:.8f}')
         effects.append((f"{cue['start_frame'] * joint.SAMPLES_PER_FRAME}S", effect))
     for i, (delay, effect) in enumerate(effects, start=2):
