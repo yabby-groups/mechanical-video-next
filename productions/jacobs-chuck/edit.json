@@ -1,0 +1,179 @@
+{
+  "title": "三个夹爪，怎么把钻头夹在正中心？",
+  "output": "三个夹爪怎么把钻头夹在正中心.mp4",
+  "composition": "ffmpeg",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "close",
+      "frames": 240,
+      "scene_shot": 0,
+      "labels": [
+        [
+          0.25,
+          4.4,
+          "台钻的三爪夹头"
+        ]
+      ],
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "reveal",
+      "frames": 300,
+      "scene_shot": 1,
+      "labels": [
+        [
+          0.25,
+          4.1,
+          "夹头钥匙  →  外齿圈"
+        ],
+        [
+          6.0,
+          9.78,
+          "两半螺母"
+        ]
+      ],
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "thread",
+      "frames": 330,
+      "scene_shot": 2,
+      "labels": [
+        [
+          2.35,
+          9.1,
+          "局部剖视  ·  螺母内螺纹"
+        ]
+      ],
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "guide",
+      "frames": 300,
+      "scene_shot": 3,
+      "labels": [
+        [
+          2.1,
+          9.65,
+          "沿斜孔前进  ·  同时向内"
+        ]
+      ],
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "diameters",
+      "frames": 300,
+      "scene_shot": 4,
+      "labels": [
+        [
+          0.1,
+          2.95,
+          "粗钻柄"
+        ],
+        [
+          6.06,
+          9.86,
+          "细钻柄  ·  轴心位置相同"
+        ]
+      ],
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene": "scene_comparison.py"
+    },
+    {
+      "id": "phase",
+      "frames": 360,
+      "scene_shot": 5,
+      "labels": [
+        [
+          1.45,
+          6.15,
+          "三只夹爪的牙位各有偏移"
+        ],
+        [
+          7.03,
+          11.68,
+          "按顺序装回，爪尖才能齐平"
+        ]
+      ],
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene": "scene_comparison.py"
+    },
+    {
+      "id": "answer",
+      "frames": 150,
+      "scene_shot": 6,
+      "labels": [
+        [
+          0.17,
+          4.87,
+          "同一个螺母  ·  同时带动三只夹爪"
+        ]
+      ],
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene": "scene_comparison.py"
+    }
+  ]
+}

@@ -1,0 +1,595 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "close",
+        "start_frame": 0,
+        "end_frame": 240,
+        "source_start_frame": 0,
+        "action_views": {
+          "close": 0
+        }
+      },
+      {
+        "id": "reveal",
+        "start_frame": 240,
+        "end_frame": 540,
+        "source_start_frame": 0,
+        "action_views": {
+          "reveal": 0
+        }
+      },
+      {
+        "id": "thread",
+        "start_frame": 540,
+        "end_frame": 870,
+        "source_start_frame": 0,
+        "action_views": {
+          "thread": 0
+        }
+      },
+      {
+        "id": "guide",
+        "start_frame": 870,
+        "end_frame": 1170,
+        "source_start_frame": 0,
+        "action_views": {
+          "guide": 0
+        }
+      },
+      {
+        "id": "diameters",
+        "start_frame": 1170,
+        "end_frame": 1470,
+        "source_start_frame": 0,
+        "action_views": {
+          "diameters": 0
+        }
+      },
+      {
+        "id": "phase",
+        "start_frame": 1470,
+        "end_frame": 1830,
+        "source_start_frame": 0,
+        "action_views": {
+          "phase": 0
+        }
+      },
+      {
+        "id": "answer",
+        "start_frame": 1830,
+        "end_frame": 1980,
+        "source_start_frame": 0,
+        "action_views": {
+          "answer": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "close",
+        "start_frame": 0,
+        "end_frame": 240,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "659c19315ca29f8948cf227e6152183d1955fbda0735cce958741687d04c6d51"
+        },
+        "start_state": "夹头、三爪与可辨认的固定主轴",
+        "end_state": "钥匙转，三只夹爪同时碰到钻柄",
+        "curve": "螺母转角与沿斜孔的三爪行程同步",
+        "constraints": "三爪沿周向等分的三个斜孔滑移，螺母绕固定轴线转动。"
+      },
+      {
+        "id": "reveal",
+        "start_frame": 240,
+        "end_frame": 540,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "659c19315ca29f8948cf227e6152183d1955fbda0735cce958741687d04c6d51"
+        },
+        "start_state": "夹头、三爪与可辨认的固定主轴",
+        "end_state": "外齿圈随外套转动，外套内是环形螺母",
+        "curve": "螺母转角与沿斜孔的三爪行程同步",
+        "constraints": "三爪沿周向等分的三个斜孔滑移，螺母绕固定轴线转动。"
+      },
+      {
+        "id": "thread",
+        "start_frame": 540,
+        "end_frame": 870,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "659c19315ca29f8948cf227e6152183d1955fbda0735cce958741687d04c6d51"
+        },
+        "start_state": "夹头、三爪与可辨认的固定主轴",
+        "end_state": "同一个螺母内螺纹推动三个夹爪的背牙",
+        "curve": "螺母转角与沿斜孔的三爪行程同步",
+        "constraints": "三爪沿周向等分的三个斜孔滑移，螺母绕固定轴线转动。"
+      },
+      {
+        "id": "guide",
+        "start_frame": 870,
+        "end_frame": 1170,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "659c19315ca29f8948cf227e6152183d1955fbda0735cce958741687d04c6d51"
+        },
+        "start_state": "夹头、三爪与可辨认的固定主轴",
+        "end_state": "三个夹爪各沿朝向轴心的斜孔走直线",
+        "curve": "螺母转角与沿斜孔的三爪行程同步",
+        "constraints": "三爪沿周向等分的三个斜孔滑移，螺母绕固定轴线转动。"
+      },
+      {
+        "id": "diameters",
+        "start_frame": 1170,
+        "end_frame": 1470,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene_diameter_revision.py",
+          "sha256": "b3b83c5d95442ceb6ab93a44f57ed094f16da83cf795254d913d333be5a21f3c"
+        },
+        "start_state": "夹头、三爪与可辨认的固定主轴",
+        "end_state": "三个径向接触点等距，换粗细钻柄仍共用轴心",
+        "curve": "三爪张开，粗钻头沿主轴退出，细钻头沿同一主轴插入，三爪继续合拢。",
+        "constraints": "三爪沿周向等分的三个斜孔滑移，螺母绕固定轴线转动。"
+      },
+      {
+        "id": "phase",
+        "start_frame": 1470,
+        "end_frame": 1830,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene_comparison.py",
+          "sha256": "c299551d82480a3db40f20c4715bd209e3718f3565575b5b512145d985fb8db1"
+        },
+        "start_state": "夹头、三爪与可辨认的固定主轴",
+        "end_state": "同一圈螺纹沿周向爬升，三个位置牙槽各错开一段",
+        "curve": "螺母转角与沿斜孔的三爪行程同步",
+        "constraints": "三爪沿周向等分的三个斜孔滑移，螺母绕固定轴线转动。"
+      },
+      {
+        "id": "answer",
+        "start_frame": 1830,
+        "end_frame": 1980,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene_comparison.py",
+          "sha256": "c299551d82480a3db40f20c4715bd209e3718f3565575b5b512145d985fb8db1"
+        },
+        "start_state": "夹头、三爪与可辨认的固定主轴",
+        "end_state": "同一螺纹与三道斜孔把单一旋转变成对中",
+        "curve": "螺母转角与沿斜孔的三爪行程同步",
+        "constraints": "三爪沿周向等分的三个斜孔滑移，螺母绕固定轴线转动。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "close-0",
+        "text": "台钻换钻头，转一下夹头钥匙。",
+        "knowledge_ids": [
+          "close"
+        ],
+        "start_frame": 2,
+        "deadline_frame": 103
+      },
+      {
+        "id": "close-1",
+        "text": "三个夹爪同时合拢，钻头怎么就跑到了正中间？",
+        "knowledge_ids": [
+          "close"
+        ],
+        "start_frame": 106,
+        "deadline_frame": 236
+      },
+      {
+        "id": "reveal-0",
+        "text": "钥匙尖插在夹头的孔里，旁边的小齿轮带动外圈。",
+        "knowledge_ids": [
+          "reveal"
+        ],
+        "start_frame": 245,
+        "deadline_frame": 376
+      },
+      {
+        "id": "reveal-1",
+        "text": "把外套让开，里面露出来的，是两半拼成的螺母。",
+        "knowledge_ids": [
+          "reveal"
+        ],
+        "start_frame": 380,
+        "deadline_frame": 530
+      },
+      {
+        "id": "thread-0",
+        "text": "看金色螺母的内壁，还有每只夹爪背面的小牙。",
+        "knowledge_ids": [
+          "thread"
+        ],
+        "start_frame": 544,
+        "deadline_frame": 667
+      },
+      {
+        "id": "thread-1",
+        "text": "一圈螺纹同时咬着三个爪。螺母只转，",
+        "knowledge_ids": [
+          "thread"
+        ],
+        "start_frame": 670,
+        "deadline_frame": 782
+      },
+      {
+        "id": "thread-2",
+        "text": "夹爪却被它推着往前走。",
+        "knowledge_ids": [
+          "thread"
+        ],
+        "start_frame": 785,
+        "deadline_frame": 867
+      },
+      {
+        "id": "guide-0",
+        "text": "夹头本体上有三个斜孔。它们朝向同一根中心线。",
+        "knowledge_ids": [
+          "guide"
+        ],
+        "start_frame": 874,
+        "deadline_frame": 1012
+      },
+      {
+        "id": "guide-1",
+        "text": "顺着斜孔往前滑，爪尖一边伸出来，一边朝中间靠拢。",
+        "knowledge_ids": [
+          "guide"
+        ],
+        "start_frame": 1015,
+        "deadline_frame": 1165
+      },
+      {
+        "id": "diameters-0",
+        "text": "从正面看，三个爪尖到中心的距离一直一样。",
+        "knowledge_ids": [
+          "diameters"
+        ],
+        "start_frame": 1175,
+        "deadline_frame": 1303
+      },
+      {
+        "id": "diameters-1",
+        "text": "换成细钻头，三只爪再多走一段，中心还在原处。",
+        "knowledge_ids": [
+          "diameters"
+        ],
+        "start_frame": 1306,
+        "deadline_frame": 1462
+      },
+      {
+        "id": "phase-0",
+        "text": "拆过夹头的人，会看到三个爪有顺序。",
+        "knowledge_ids": [
+          "phase"
+        ],
+        "start_frame": 1475,
+        "deadline_frame": 1575
+      },
+      {
+        "id": "phase-1",
+        "text": "沿螺纹绕一圈，每走三分之一圈，牙的位置就错开一点。",
+        "knowledge_ids": [
+          "phase"
+        ],
+        "start_frame": 1575,
+        "deadline_frame": 1700
+      },
+      {
+        "id": "phase-2",
+        "text": "三只爪的牙槽也错开。装对位置，爪尖才齐平。",
+        "knowledge_ids": [
+          "phase"
+        ],
+        "start_frame": 1701,
+        "deadline_frame": 1828
+      },
+      {
+        "id": "answer-0",
+        "text": "一圈螺纹，带着三只爪沿斜孔走，钻柄就被夹在轴线上。",
+        "knowledge_ids": [
+          "answer"
+        ],
+        "start_frame": 1833,
+        "deadline_frame": 1976
+      }
+    ],
+    "frame_count": 1980
+  },
+  "pacing": {
+    "close": {
+      "watch_task": "钥匙转，三只夹爪同时碰到钻柄",
+      "mechanical_event": "钥匙转，三只夹爪同时碰到钻柄",
+      "camera_reason": "让操作件、机械界面和本段固定参照同框。",
+      "exit_condition": "看清本段零件的相对运动与结果。",
+      "increments": [
+        {
+          "id": "close",
+          "discovery": "钥匙转，三只夹爪同时碰到钻柄",
+          "evidence": "research.md",
+          "frames": [
+            90,
+            240
+          ],
+          "knowledge_id": "close"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "close-answer",
+          "kind": "answer",
+          "description": "钥匙转，三只夹爪同时碰到钻柄",
+          "frames": [
+            90,
+            91
+          ],
+          "opening": true
+        }
+      ]
+    },
+    "reveal": {
+      "watch_task": "外齿圈随外套转动，外套内是环形螺母",
+      "mechanical_event": "外齿圈随外套转动，外套内是环形螺母",
+      "camera_reason": "让操作件、机械界面和本段固定参照同框。",
+      "exit_condition": "看清本段零件的相对运动与结果。",
+      "increments": [
+        {
+          "id": "reveal",
+          "discovery": "外齿圈随外套转动，外套内是环形螺母",
+          "evidence": "research.md",
+          "frames": [
+            461,
+            540
+          ],
+          "knowledge_id": "reveal"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "reveal-answer",
+          "kind": "answer",
+          "description": "外齿圈随外套转动，外套内是环形螺母",
+          "frames": [
+            461,
+            462
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "thread": {
+      "watch_task": "同一个螺母内螺纹推动三个夹爪的背牙",
+      "mechanical_event": "同一个螺母内螺纹推动三个夹爪的背牙",
+      "camera_reason": "让操作件、机械界面和本段固定参照同框。",
+      "exit_condition": "看清本段零件的相对运动与结果。",
+      "increments": [
+        {
+          "id": "thread",
+          "discovery": "同一个螺母内螺纹推动三个夹爪的背牙",
+          "evidence": "research.md",
+          "frames": [
+            733,
+            870
+          ],
+          "knowledge_id": "thread"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "thread-answer",
+          "kind": "answer",
+          "description": "同一个螺母内螺纹推动三个夹爪的背牙",
+          "frames": [
+            733,
+            734
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "guide": {
+      "watch_task": "三个夹爪各沿朝向轴心的斜孔走直线",
+      "mechanical_event": "三个夹爪各沿朝向轴心的斜孔走直线",
+      "camera_reason": "让操作件、机械界面和本段固定参照同框。",
+      "exit_condition": "看清本段零件的相对运动与结果。",
+      "increments": [
+        {
+          "id": "guide",
+          "discovery": "三个夹爪各沿朝向轴心的斜孔走直线",
+          "evidence": "research.md",
+          "frames": [
+            1079,
+            1170
+          ],
+          "knowledge_id": "guide"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "guide-answer",
+          "kind": "answer",
+          "description": "三个夹爪各沿朝向轴心的斜孔走直线",
+          "frames": [
+            1079,
+            1080
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "diameters": {
+      "watch_task": "三个径向接触点等距，换粗细钻柄仍共用轴心",
+      "mechanical_event": "三个径向接触点等距，换粗细钻柄仍共用轴心",
+      "camera_reason": "正视比较粗细钻柄的中心。换钻时短暂转到斜侧视角，看到实际拔插。",
+      "exit_condition": "看清本段零件的相对运动与结果。",
+      "increments": [
+        {
+          "id": "diameters",
+          "discovery": "三个径向接触点等距，换粗细钻柄仍共用轴心",
+          "evidence": "research.md",
+          "frames": [
+            1428,
+            1470
+          ],
+          "knowledge_id": "diameters"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "diameters-answer",
+          "kind": "answer",
+          "description": "三个径向接触点等距，换粗细钻柄仍共用轴心",
+          "frames": [
+            1428,
+            1429
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "phase": {
+      "watch_task": "同一圈螺纹沿周向爬升，三个位置牙槽各错开一段",
+      "mechanical_event": "同一圈螺纹沿周向爬升，三个位置牙槽各错开一段",
+      "camera_reason": "让操作件、机械界面和本段固定参照同框。",
+      "exit_condition": "看清本段零件的相对运动与结果。",
+      "increments": [
+        {
+          "id": "phase",
+          "discovery": "同一圈螺纹沿周向爬升，三个位置牙槽各错开一段",
+          "evidence": "research.md",
+          "frames": [
+            1629,
+            1830
+          ],
+          "knowledge_id": "phase"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "phase-answer",
+          "kind": "answer",
+          "description": "同一圈螺纹沿周向爬升，三个位置牙槽各错开一段",
+          "frames": [
+            1629,
+            1630
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "answer": {
+      "watch_task": "同一螺纹与三道斜孔把单一旋转变成对中",
+      "mechanical_event": "同一螺纹与三道斜孔把单一旋转变成对中",
+      "camera_reason": "让操作件、机械界面和本段固定参照同框。",
+      "exit_condition": "看清本段零件的相对运动与结果。",
+      "increments": [
+        {
+          "id": "answer",
+          "discovery": "同一螺纹与三道斜孔把单一旋转变成对中",
+          "evidence": "research.md",
+          "frames": [
+            1960,
+            1980
+          ],
+          "knowledge_id": "answer"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "answer-answer",
+          "kind": "answer",
+          "description": "同一螺纹与三道斜孔把单一旋转变成对中",
+          "frames": [
+            1960,
+            1961
+          ],
+          "opening": false
+        }
+      ]
+    }
+  },
+  "creative": {
+    "phenomenon": "钥匙转，三只夹爪同时碰到钻柄",
+    "question": "三个夹爪，怎么把钻头夹在正中心？",
+    "decision": "从用钥匙夹紧钻头开始，同根轴上逐层揭开螺母和斜孔，最后对照粗细与三爪相位。 粗细钻柄用同机位正面对照，换钻时转到斜侧看出入。",
+    "research": {
+      "path": "research.md",
+      "sha256": "f72c83615d429f7393cd90d616cc358fb033b7c21dfbfd1e6d5488c7146d3ae7"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "4f70b573c9729cc2d5f6b5ed397f9fc416057e2beaf806fb955303a9162e0789"
+    },
+    "selection_domain": {
+      "primary": "五金工具",
+      "basis": "台钻夹头以同一个螺母驱动三路斜向滑移",
+      "intended_audience": "见过换钻头，也想看夹头里面如何自动对中的观众"
+    },
+    "topic_selection": {
+      "decision": {
+        "topic": "jacobs-chuck",
+        "mode": "exploration",
+        "decided_at": "2026-12-02T23:27:00+08:00",
+        "stock_hypothesis": "棘轮扳手和滑轨的观众可能关注熟悉操作背后的隐藏传力。",
+        "growth_hypothesis": "台钻换钻头和三个爪同步合拢提供一个非粉丝也好识别的问题。",
+        "verification": "按抖音 24、72、168 小时检查五秒和后段留存、均播、收藏、分享和归因关注。",
+        "uncertainty": "最新可用复盘采于 12 月 1 日。本题粉丝与非粉丝分层需求和转化未知。",
+        "compared": [
+          {
+            "topic": "jacobs-chuck",
+            "content": "三爪同步向心并保留轴心，后段有三爪螺纹错位。",
+            "feasibility": "6A-33 实物和 Jacobs 维修手册可交叉核对。",
+            "disposition": "制作本集。"
+          },
+          {
+            "topic": "printer-bed-contact",
+            "content": "喷嘴碰到热床时，力如何触发检测。",
+            "feasibility": "仍需用同一版喷头确认传感路径和触发示意。",
+            "disposition": "与近期数码片交错。"
+          },
+          {
+            "topic": "torque",
+            "content": "扭矩扳手咔嗒后继续用力会怎样。",
+            "feasibility": "关键同柄内部与低档实拍仍待补。",
+            "disposition": "留待补齐同件资料。"
+          }
+        ]
+      }
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "../../docs/plans/operations-growth-review-20261201.md",
+            "sha256": "467f80e4d17a783fd35983fccf63a34ec33be8d7a04e0c9cc61eb3c34c107d9c"
+          },
+          "location": "12 月 1 日逐篇表现",
+          "finding": "打印机和胡椒的前五秒高于历史过线中位数，播放仍在六百以下。",
+          "implication": "前四秒给三爪夹住的画面，后段独立解释三爪错齿。"
+        }
+      ],
+      "hypothesis": "用同机位的夹紧结果引出问题，后段给有用途的装配相位发现。",
+      "verification": "抖音同龄看前 5 秒、后段留存、收藏、分享及千播归因关注。",
+      "shot_ids": [
+        "close",
+        "diameters",
+        "phase"
+      ]
+    }
+  }
+}

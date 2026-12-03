@@ -1,0 +1,335 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "f72c83615d429f7393cd90d616cc358fb033b7c21dfbfd1e6d5488c7146d3ae7"
+  },
+  "verifier_sha256": "b8e569db536ebd168664a71683311ee35a42a8c4fc6ca567534ea125958a11d9",
+  "claims": {
+    "chuck": {
+      "source": "https://www.jacobschuck.com/uploads/ueditor/file/20200604/1591240255333432.pdf",
+      "quote": "图 G 及正文说明三爪螺纹位置不同，按正确顺序装回，闭合时检查三爪等高。",
+      "expectation": "旋转的螺母与三个不同牙位的爪保持啮合，三个斜孔约束同步滑移。闭合时三个爪的径向抓持面在同一半径，对模型圆柱产生三处接触。"
+    }
+  },
+  "shots": {
+    "e77a8ccda7f5f9d75be0b1dccb6aa09b4c0f02e3630e539ca3680e1e104f98bb": {
+      "kind": "core",
+      "relations": {
+        "chuck": {
+          "channels": [
+            "advance",
+            "tip_radius",
+            "thread_gap",
+            "shank_gap",
+            "separation"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "advance": [
+                  -0.003,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "advance": [
+                  0.637,
+                  0.643
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "07646cc66a13389363474590e1ff07a8a05a7b3dd57cbb1c1f1fe5ba81dff15f": {
+      "kind": "core",
+      "relations": {
+        "chuck": {
+          "channels": [
+            "advance",
+            "tip_radius",
+            "thread_gap",
+            "shank_gap",
+            "separation"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "advance": [
+                  0.637,
+                  0.643
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "advance": [
+                  -0.003,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "a575c51a1cccebb18c8e823989da3a407f2d3edf253db05195855b8b56320975": {
+      "kind": "core",
+      "relations": {
+        "chuck": {
+          "channels": [
+            "advance",
+            "tip_radius",
+            "thread_gap",
+            "shank_gap",
+            "separation"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "advance": [
+                  -0.003,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "advance": [
+                  0.637,
+                  0.643
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "689d33f5ac9fe60e7c08d84ed9cd3e01324e34bef88738705bd74f5179c77245": {
+      "kind": "core",
+      "relations": {
+        "chuck": {
+          "channels": [
+            "advance",
+            "tip_radius",
+            "thread_gap",
+            "shank_gap",
+            "separation"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "advance": [
+                  0.637,
+                  0.643
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "advance": [
+                  -0.003,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "advance": [
+                  0.637,
+                  0.643
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "b4799e194d0b622309c587f949a55f8cbeb4fdad966f95099abce33b3028f57e": {
+      "kind": "core",
+      "relations": {
+        "chuck": {
+          "channels": [
+            "advance",
+            "tip_radius",
+            "thread_gap",
+            "shank_gap",
+            "separation"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "advance": [
+                  0.637,
+                  0.643
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "advance": [
+                  -0.003,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "advance": [
+                  0.907,
+                  0.913
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "224a64dcdbbada80eb6861708040e960ace8ccb773c56e36327a5358e8275e57": {
+      "kind": "core",
+      "relations": {
+        "chuck": {
+          "channels": [
+            "advance",
+            "tip_radius",
+            "thread_gap",
+            "shank_gap",
+            "separation"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "advance": [
+                  0.907,
+                  0.913
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "4abd8d769654064a3bc70c57162aa279f5f022b138ec1f395926a5178c401680": {
+      "kind": "core",
+      "relations": {
+        "chuck": {
+          "channels": [
+            "advance",
+            "tip_radius",
+            "thread_gap",
+            "shank_gap",
+            "separation"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "advance": [
+                  0.907,
+                  0.913
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "advance": [
+                  -0.003,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "advance": [
+                  0.907,
+                  0.913
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "a66150eafd12ae493cf090fbef67a04aa964192d0fc73a608f3bbbdb4e8d35b7": {
+      "kind": "core",
+      "relations": {
+        "chuck": {
+          "channels": [
+            "advance",
+            "tip_radius",
+            "thread_gap",
+            "shank_gap",
+            "separation"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "advance": [
+                  0.637,
+                  0.643
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "advance": [
+                  -0.003,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "advance": [
+                  0.907,
+                  0.913
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  },
+  "presentation": {
+    "e0c9c0bb103b0a0430c4c2db7d398e3c5b3ae2b005dfd1552e10b06cf08d92e4": {
+      "0": "实际 MP4 抽查 0.10、1.60、2.97、5.20 秒。钥匙转动，露出的爪尖沿钻柄向内并在约三秒夹住。画面遮住后爪，正视段补足。",
+      "1": "7.90、8.06、12.45、15.65 秒。接缝保持夹头姿态，钥匙退出后外套沿轴移开，安装位置上的两半螺母变得可见。",
+      "2": "17.90、18.07、22.10、25.30 秒。从拆外套切到同一轴的剖面，可辨认黄铜色螺母、钢爪背牙和钻柄，沿螺纹带动爪推进的方向与源证据一致。",
+      "3": "28.90、29.08、34.40、38.90 秒。钻柄位置及爪的收拢状态延续，侧视把斜向轨迹和夹爪轴向伸出、径向合拢放在同一画面。",
+      "4": "39.10、41.70、44.35、48.10 秒。同一轴向机位在粗钻柄、换入细钻柄和细柄到位时保留中心基准。三爪等距接触。",
+      "5": "49.10、52.35、55.30、59.85 秒。分件展示半螺母、三个长爪、背牙位置和复位姿态。三爪背牙的相位差另由样本网格核证，齿形和分件轨迹为教学表现。",
+      "6": "60.90、61.08、63.05、65.60 秒。由分件对照回到有钻柄的剖面，回放打开再夹紧，同一螺母带动三爪的标注可读。"
+    },
+    "a3816db709dc9a9b0054797ac8c48c6e7d4217a373f7c1ce84f9c52282f8e1b6": {
+      "0": "实际 MP4 抽查 0.10、1.60、2.97、5.20 秒。钥匙转动，露出的爪尖沿钻柄向内并在约三秒夹住。画面遮住后爪，正视段补足。",
+      "1": "7.90、8.06、12.45、15.65 秒。接缝保持夹头姿态，钥匙退出后外套沿轴移开，安装位置上的两半螺母变得可见。",
+      "2": "17.90、18.07、22.10、25.30 秒。从拆外套切到同一轴的剖面，可辨认黄铜色螺母、钢爪背牙和钻柄，沿螺纹带动爪推进的方向与源证据一致。",
+      "3": "28.90、29.08、34.40、38.90 秒。钻柄位置及爪的收拢状态延续，侧视把斜向轨迹和夹爪轴向伸出、径向合拢放在同一画面。",
+      "4": "高清修订成片抽查 38.96、39.03、42.76、43.45、44.27、44.55、45.50、48.96、49.03 秒。由粗钻柄正视转至斜侧，粗钻柄已离开时夹口可见。细钻柄沿同一轴线插入，随后回到原正视机位观察三爪对中。前后切点分别衔接斜孔和分件镜头。",
+      "5": "49.10、52.35、55.30、59.85 秒。分件展示半螺母、三个长爪、背牙位置和复位姿态。三爪背牙的相位差另由样本网格核证，齿形和分件轨迹为教学表现。",
+      "6": "60.90、61.08、63.05、65.60 秒。由分件对照回到有钻柄的剖面，回放打开再夹紧，同一螺母带动三爪的标注可读。"
+    }
+  }
+}
