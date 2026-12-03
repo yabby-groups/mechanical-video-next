@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-03",
   "operations_as_of": "2026-11-30",
   "applications": [
     "工业制造",
@@ -327,6 +327,12 @@
       "title": "Sony TC-WE475 资料入口",
       "location": "https://www.sony.com/electronics/support/audio-components-tape-decks/tc-we475/manuals",
       "finding": "索尼型号文档页可读。主导轴、压带轮和收卷传动需按同版机芯查服务资料或实物。"
+    },
+    "jacobs_33_service": {
+      "kind": "manufacturer",
+      "title": "Jacobs 有钥匙钻夹头维修手册",
+      "location": "https://www.jacobschuck.com/uploads/ueditor/file/20200604/1591240255333432.pdf",
+      "finding": "第 1 页和图 E–G 说明外套、两半螺母、三爪牙位与安装顺序。"
     }
   },
   "future": [
@@ -345,7 +351,6 @@
     "blum-hinge",
     "spinning-reel",
     "watch-escapement",
-    "geneva",
     "dual-pinion-eps",
     "belt-tensioner",
     "breaker",
@@ -2242,32 +2247,31 @@
         "日内瓦机构",
         "马耳他十字槽轮"
       ],
-      "status": "candidate",
+      "status": "completed",
       "applications": [
-        "工业制造"
+        "精密仪器"
       ],
       "principles": [
         "传动",
         "运动转换",
         "锁止"
       ],
-      "question": "输入轴一直转，输出为什么走一步就稳稳停住？",
+      "question": "老式放映机的主动盘一直转，胶片为什么一格一停？",
       "sources": [
         "yt_geneva",
         "peer"
       ],
-      "audience": "看过流水线逐工位停顿、想理解连续到间歇运动的人",
-      "audience_evidence": "搜索定位一条演示，历史机构问答只有邻域线索。原片画面、直接需求与播放 UNKNOWN。",
-      "first_discovery": "连续转动的驱动盘与停走输出同框，标记停歇时拨销和锁止圆弧。",
+      "audience": "对电影胶片、精密传动和旧机械好奇的观众",
+      "audience_evidence": "12 月 2 日查到胶片间歇送片实物演示约 1.1 万播放和 124 个赞。本账号本题粉丝与非粉丝响应待测。",
+      "first_discovery": "胶片画框相对固定片门停走，黄盘继续转动。",
       "depth": [
         "拨销入槽与出槽",
-        "锁止弧保持工位",
-        "速度变化",
-        "和棘轮分度的差异"
+        "圆弧保持停歇",
+        "四分之一圈对应四孔一格"
       ],
-      "technical_evidence": "有实物演示线索，选带明确锁止圆弧的工业工位或可拍教学机构。",
-      "production_risk": "单机构动画已可表达，仍须核进出槽速度连续性和真正的工业用途。",
-      "portfolio_role": "工业分度探索",
+      "technical_evidence": "Simplex X-L 资料提供片门和间歇送片齿轮的观察参照。原创四槽外槽轮模型通过机械核证。",
+      "production_risk": "胶片柔性片路和齿形用教学简化表示。连续观看和听审待确认。",
+      "portfolio_role": "精密设备和运动转换探索",
       "similar": [
         {
           "topic": "pen",
@@ -2280,7 +2284,10 @@
           "new_value": "用槽数和连续回转定工位"
         }
       ],
-      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。",
+      "status_evidence": "71 秒 1080p 转场修复版已导出，机械和技术检查通过，用户审片待确认。",
+      "local_film": "output/geneva-projector/放映机为什么要让胶片停一下-转场修复版.mp4",
+      "local_film_on": "2026-12-02"
     },
     {
       "id": "dual-pinion-eps",
@@ -2733,6 +2740,35 @@
       "status_evidence": "已有通过机械技术检查的本地成片，用户审片待确认。",
       "local_film": "output/cassette-transport/磁带卷越收越粗，声音怎么没变快-转场修复版.mp4",
       "local_film_on": "2026-12-01"
+    },
+    {
+      "id": "jacobs-chuck",
+      "name": "三爪钻夹头",
+      "aliases": [
+        "三爪夹头",
+        "Jacobs 6A-33",
+        "有钥匙钻夹头"
+      ],
+      "status": "completed",
+      "applications": [
+        "五金工具"
+      ],
+      "principles": [
+        "传动",
+        "导向限位",
+        "运动转换"
+      ],
+      "question": "三个夹爪怎么把钻头夹在正中心？",
+      "sources": [
+        "jacobs_33_service",
+        "ops"
+      ],
+      "audience_evidence": "维修需求有同型号公开拆解样本。本账号同题粉丝与非粉丝响应待测。",
+      "first_discovery": "钥匙转动后，三个夹爪沿斜孔前进并向同一轴心合拢。",
+      "technical_evidence": "依据原厂维修手册和 6A-33 实物画面制作原创原理模型。核对螺母背牙、三路夹爪的同步行程、两种钻柄的同轴夹持。",
+      "local_film": "output/jacobs-chuck/三个夹爪怎么把钻头夹在正中心-换钻镜头优化版.mp4",
+      "local_film_on": "2026-12-03",
+      "status_evidence": "66 秒 1080p 优化版已通过机械和技术检查。用户确认原片配音，优化版复用同一音轨。修订画面待用户确认。"
     }
   ]
 }
