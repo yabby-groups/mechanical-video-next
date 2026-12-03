@@ -1,0 +1,147 @@
+{
+  "title": "老式放映机为什么要让胶片停一下？",
+  "output": "放映机为什么要让胶片停一下-转场修复版.mp4",
+  "composition": "ffmpeg",
+  "timeline": "timeline-transitions.json",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "film",
+      "frames": 240,
+      "scene_shot": 0,
+      "labels": [
+        [
+          0.35,
+          4.7,
+          "35 毫米胶片放映机 · 慢速原理示意"
+        ]
+      ],
+      "scene_inputs": [
+        "motion.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "parts",
+      "frames": 330,
+      "scene_shot": 1,
+      "labels": [
+        [
+          3.8,
+          7.4,
+          "四槽槽轮"
+        ],
+        [
+          7.45,
+          10.8,
+          "主动盘上的拨销"
+        ]
+      ],
+      "scene_inputs": [
+        "motion.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "scene.py",
+        "transition_motion.py"
+      ],
+      "scene": "scene_transitions.py"
+    },
+    {
+      "id": "pin",
+      "frames": 330,
+      "scene_shot": 2,
+      "labels": [
+        [
+          2.3,
+          9.6,
+          "拨销入槽 · 蓝轮转过 90°"
+        ]
+      ],
+      "scene_inputs": [
+        "motion.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "scene.py",
+        "transition_motion.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene": "scene_transitions.py"
+    },
+    {
+      "id": "lock",
+      "frames": 330,
+      "scene_shot": 3,
+      "labels": [
+        [
+          1.4,
+          9.9,
+          "圆弧保持 · 蓝轮停歇"
+        ]
+      ],
+      "scene_inputs": [
+        "motion.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "scene.py",
+        "transition_motion.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene": "scene_transitions.py"
+    },
+    {
+      "id": "sprocket",
+      "frames": 420,
+      "scene_shot": 4,
+      "labels": [
+        [
+          4.15,
+          13.55,
+          "四分之一圈 = 四孔 = 一格胶片"
+        ]
+      ],
+      "scene_inputs": [
+        "motion.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "scene.py",
+        "transition_motion.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene": "scene_transitions.py"
+    },
+    {
+      "id": "answer",
+      "frames": 480,
+      "scene_shot": 5,
+      "labels": [
+        [
+          9.55,
+          15.7,
+          "每圈一次换片 · 其余时间保持"
+        ]
+      ],
+      "scene_inputs": [
+        "motion.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "scene.py",
+        "transition_motion.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene": "scene_transitions.py"
+    }
+  ]
+}

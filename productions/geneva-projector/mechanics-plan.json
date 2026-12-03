@@ -1,0 +1,558 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "9a8dfa58e72b8e638b19a279c7b60e961e2756c690e20187402c12ad89b2f640"
+  },
+  "verifier_sha256": "5b9133810c358f297ca2aed44a1c7396d04becc172ad6fd0feb56bfa4adaa014",
+  "claims": {
+    "linkage": {
+      "source": "https://en.wikipedia.org/wiki/Geneva_drive",
+      "quote": "四槽轮在驱动轮每转一周时转动 90°，圆盘在步进之间保持槽轮位置。",
+      "expectation": "在槽期销在同一径向槽内滑移，停歇时保持角度。"
+    }
+  },
+  "shots": {
+    "ab6ea967471ed0672ee1013d7292a5eaf0b52de4f2e0bb3d1739ca48169f8093": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "input",
+            "output",
+            "active",
+            "pin_cross",
+            "film_travel"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "a95924730ccf3e7e00413583790585f32dab1ed7312a1b4f7e8f69111b8efddb": {
+      "kind": "auxiliary",
+      "basis": "拆分标签用于识别，不表示工作运动。"
+    },
+    "3c24d1040f873f9ca1b9583829a700169cb8c10538f96a3e175dafee20876a26": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "input",
+            "output",
+            "active",
+            "pin_cross",
+            "film_travel"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "02254eccb030945c466d7e9f302f65daa974aac8a248c7909f4e6a615c321415": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "input",
+            "output",
+            "active",
+            "pin_cross",
+            "film_travel"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "active": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "83c84a0195a51dfd47e759c2629ffe7acd0c5c565191de68b0ad482696bbf7e0": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "input",
+            "output",
+            "active",
+            "pin_cross",
+            "film_travel"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "256f15e825e4ecf7e3b6e02bc1910ea0dab542e577405a148649c8cc46025ae5": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "input",
+            "output",
+            "active",
+            "pin_cross",
+            "film_travel"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "e522cd402d7a23e05c07669d19d819d1ba89908423322c128ea235d0a5dcd677": {
+      "kind": "auxiliary",
+      "basis": "分层拆解用于定位片齿轮、槽轮和白销。沿用开场的停歇状态，再暂停输入用于观察。"
+    },
+    "cb7feb396945d1d8bdc45e3b466d8ce65d94ccc496886501b3690be43e1873fa": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "input",
+            "output",
+            "active",
+            "pin_cross",
+            "film_travel"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "abb50238fda185b6b9cb8ab733bf05f03e21751cbb7396bc3475f06d64512d9d": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "input",
+            "output",
+            "active",
+            "pin_cross",
+            "film_travel"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "fe6aff0c7cb57e620644d94affca201861071a608e2a18517562b35b6a1179ad": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "input",
+            "output",
+            "active",
+            "pin_cross",
+            "film_travel"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "fc01aaf0f60bf61c4d3798335e2b640c7f0654c137e2541987b72a0a9f89e1e8": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "input",
+            "output",
+            "active",
+            "pin_cross",
+            "film_travel"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "942da4e38964bb0559503a84edb17f25189fb464d6576d0348357450c9273ecb": {
+      "kind": "auxiliary",
+      "basis": "分层拆解用于定位片齿轮、槽轮和白销。沿用开场的停歇状态，再暂停输入用于观察。"
+    },
+    "508c1cfd2e32c879afe75cb472d55e09a2df9db226bc6a314a2e04c40ff1e6f5": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "input",
+            "output",
+            "active",
+            "pin_cross",
+            "film_travel"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "dc143dc1b74a4f24d59f1f6ef238bd8bd1ce590e632276cdaeb5efee2d84d1f7": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "input",
+            "output",
+            "active",
+            "pin_cross",
+            "film_travel"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "136008281d2d9fd84104cf30c26d0ac1de44486d4c5ec2cd78461a6a6f45451e": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "input",
+            "output",
+            "active",
+            "pin_cross",
+            "film_travel"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "6c29458ab4c68e678a630e80f95f09a5f5978666d9efcb16e39fe326c29f25bc": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "input",
+            "output",
+            "active",
+            "pin_cross",
+            "film_travel"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "active": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  },
+  "presentation": {
+    "95e333f3849174ffe91f2b026d6b8eb998faa6d5933c93851f8e146518da2bfc": {
+      "0": "按 0.35、1.45、2.20 秒抽查。片门导轨保持，拨销和画框相对导轨位置变化，蓝轮标记在步进与停歇状态可见。",
+      "2": "按 23.40、25.50、27.71 秒抽查。拨销从径向槽远端进入，移动至槽内再离开，蓝轮白标移至下一角度。",
+      "3": "按 30.03、31.60、36.50 秒抽查。白销退出，黄盘的外圆转至蓝轮凹弧。蓝轮及白标保持同一方位，主动盘继续转。",
+      "4": "按 49.55、51.12、53.02 秒抽查。送片齿轮与蓝轮共轴。十六齿齿轮和胶片画框同框，同一片门参照位置对应换格前后，字幕说明四孔进给。片路和齿形为教学简化。",
+      "5": "按 55.03、57.10、59.00、65.60、70.30 秒抽查。固定片门参照持续可见，胶片在相邻画格间步进并停歇，和拨销及圆弧两阶段对应。"
+    },
+    "a07bfb25a30799bf58c72aa720a43db719d752510519a853dca956c0393a217a": {
+      "0": "按 0.35、1.45、2.20 秒抽查。片门导轨保持，拨销和画框相对导轨位置变化，蓝轮标记在步进与停歇状态可见。 修复版 7.96、8.03、8.45 秒保留同一机位、送片组件和槽轮停歇位置，随后移开上层。",
+      "2": "抽查 18.96、19.03、21.00 秒处定位同一白销与槽轮。24.25、25.55、27.40、28.10 秒可见白销入槽、沿槽推动与脱离。29.96 到 30.03 秒衔接继续同向转。",
+      "3": "按 29.96、30.03、30.65、31.60、32.70 和 40.96 秒抽查。销已离槽，黄盘继续正转，蓝轮白标保持在停歇方向，外圆与凹弧相邻。",
+      "4": "按 40.96、41.03、41.90、43.10、44.20 秒抽查。同一停歇相位贯穿切点，随后在原位置显出同轴片齿轮。49.35、50.50、51.15、52.50 秒显示一格胶片换位，对应理想四孔进给。",
+      "5": "按 54.96、55.03、55.70、56.80 秒抽查，同一画格与齿轮白标延续并拉回全貌。58.90、59.40、64.10、70.60 秒可对照周期性送料和停歇。"
+    }
+  }
+}
