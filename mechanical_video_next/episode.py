@@ -185,6 +185,8 @@ def load_joint_edit(episode, edit):
                            and 'mechanics' in cut and 'graphic' not in cut
                            for slot, cut in zip(plan['shots'], cuts, strict=True))):
             raise ValueError('Foley must identify a visible mechanical event and its output interval')
+        if 'sample' in cue:
+            joint.bound(cue['sample'])
     return document, cuts
 
 
@@ -736,17 +738,24 @@ def mix(picture, bgm, duration, clicks, destination, *, sounds=()):
                    f'volume={gain:.6f}dB,afade=d={min(.45, duration / 2):.6f},'
                    f'afade=t=out:st={duration - fade_out:.6f}:d={fade_out:.6f}[music]')
     buses = ['[voice]', '[music]']
-    effects = [(str(round(time * 1000)), transient) for time in clicks]
+    effects = [(str(round(time * 1000)), transient, None) for time in clicks]
     for cue in sounds:
+        delay = f"{cue['start_frame'] * joint.SAMPLES_PER_FRAME}S"
+        if 'sample' in cue:
+            effects.append((delay, joint.bound(cue['sample']),
+                            (cue['end_frame'] - cue['start_frame']) * joint.SAMPLES_PER_FRAME))
+            continue
         pitch, decay, scale = FOLEY[cue['kind']]
         seconds = (cue['end_frame'] - cue['start_frame']) / FPS
         partial = 2.003 if cue['kind'] == 'string_strike' else 1.37
         effect = (f'aevalsrc={scale}*(sin(2*PI*{pitch}*t)+0.3*sin(2*PI*{partial*pitch}*t))'
                   f'*exp(-{decay}*t):s=48000:d={seconds:.8f}')
-        effects.append((f"{cue['start_frame'] * joint.SAMPLES_PER_FRAME}S", effect))
-    for i, (delay, effect) in enumerate(effects, start=2):
-        args.extend(['-f', 'lavfi', '-i', effect])
-        filters.append(f'[{i}:a]aformat=channel_layouts=stereo,adelay={delay}:all=1[c{i}]')
+        effects.append((delay, effect, None))
+    for i, (delay, effect, limit) in enumerate(effects, start=2):
+        args.extend(['-f', 'lavfi', '-i', effect] if limit is None else ['-i', effect])
+        trim = f'atrim=end_sample={limit},' if limit is not None else ''
+        filters.append(f'[{i}:a]aformat=sample_rates=48000:channel_layouts=stereo,'
+                       f'{trim}asetpts=PTS-STARTPTS,adelay={delay}:all=1[c{i}]')
         buses.append(f'[c{i}]')
     filters.append(''.join(buses) + f'amix=inputs={len(buses)}:normalize=0,'
                    'alimiter=limit=0.85:level=false:latency=true[out]')
