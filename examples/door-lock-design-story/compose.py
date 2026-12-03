@@ -63,13 +63,10 @@ def main():
     plan = build_clock(edit)
     if len(list(frames.glob('frame-*.jpg'))) != plan['frame_count']:
         raise ValueError('Render frame count differs from the complete picture clock')
-    profile = narration.load_profile(ROOT / 'config/narration-neil.json')
-    audio = output / 'neil.wav'
-    measured = joint.measure(plan, lambda line: narration.sentence(line, profile), audio)
     measured_path = output / 'measured-neil.json'
-    writejson(measured_path, measured)
+    measured = joint.archived_narration(measured_path, plan)
+    audio = joint.bound(measured['narration_audio'])
     measured_binding = joint.binding(measured_path)
-    joint.receipt(plan, measured_binding)
     writejson(output / 'preview-blueprint.json',
               dict(title=edit['title'], timeline=plan, measured_timeline=measured_binding))
     captions = CAPTION_FORMAT + cue(0.25, 2.75, 'Title', edit['title'])

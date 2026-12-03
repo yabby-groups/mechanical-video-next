@@ -56,13 +56,10 @@ def main():
     folder = args.folder.resolve()
     edit = json.loads((HERE/'edit.json').read_text())
     plan = plan_for(edit)
-    profile = narration.load_profile(ROOT/'config/narration-neil.json')
-    audio = folder/'neil.wav'
-    measured = joint.measure(plan, lambda line: narration.sentence(line, profile), audio)
-    measured_path = folder/'measured-neil.json'
-    writejson(measured_path, measured)
+    measured_path = folder / 'measured-neil.json'
+    measured = joint.archived_narration(measured_path, plan)
+    audio = joint.bound(measured['narration_audio'])
     measured_ref = joint.binding(measured_path)
-    joint.receipt(plan, measured_ref)
     captions = HEADER + cue(.15, 3.2, 'Title', edit['title'])
     for shot in edit['shots']:
         if 'label' in shot:

@@ -37,7 +37,8 @@ def level_report(path, profile, label):
 
 def measure_quality(timeline, direction, observations=None, *, media=None):
     master = joint.bound(timeline['narration_audio'])
-    profile = narration.load_profile(ROOT / 'config/narration-neil.json')
+    from .voice_engines import load_profile
+    profile = load_profile()['processing']
     observed = observations or {}
     rows = []
     previous_end = 0
@@ -54,7 +55,8 @@ def measure_quality(timeline, direction, observations=None, *, media=None):
         asr = observed.get(speech['id'])
         if asr is not None and asr['audio_sha256'] != speech['audio']['sha256']:
             raise ValueError('ASR observation refers to different audio: ' + speech['id'])
-        differences = transcript_cues(request['text'], asr['text']) if asr else []
+        spoken = speech['cache'].get('applied', {}).get('text', request['text'])
+        differences = transcript_cues(spoken, asr['text']) if asr else []
         if differences:
             cues.append('ASR 文本有差异，需定位核听。')
         if duration_ms > request['target_duration_ms'] + 1:

@@ -5,7 +5,6 @@ from pathlib import Path
 
 from mechanical_video_next.episode import assemble, measure_narration
 from scripts.common import digest, filehash, run
-from scripts.narration import load_env
 
 
 def main():
@@ -16,7 +15,6 @@ def main():
     episode = Path(__file__).resolve().parent
     work = args.cache.resolve() / "growth-preview"
     work.mkdir(exist_ok=True)
-    load_env(args.env_file)
     edit = {
         "title": "", "narration": "growth-narration.txt",
         "output": "M185｜两路触点的先后顺序.mp4",

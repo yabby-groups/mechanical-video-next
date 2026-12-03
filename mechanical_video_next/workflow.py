@@ -861,7 +861,7 @@ def continuation(task, persist=True):
         if review['status'] != 'PASS':
             owner = 'Producer' if review['status'] == 'FAIL' else 'QA'
             missing.insert(0, dict(handoff='diagnostic-qa', owner=owner, action=review.get(
-                'revision', 'Independently watch the current complete picture draft before formal Neil or HD')))
+                'revision', 'Independently watch the current complete picture draft before formal CosyVoice or HD')))
     editorial = creative_gate_next_action(valid) if story_development(data) else None
     if editorial_policy.enabled(data):
         editorial = creative_next_action(data, valid)
@@ -1206,7 +1206,7 @@ data for next-episode hypotheses and measured outcomes.
             formal_instruction += (
                 'Answer the pacing brief in the Treatment before asset work. Use the pinned operations '
                 'review to choose a testable editorial decision. Budget for verified knowledge, source motion, '
-                'observation and measured Neil speech. Aim for a visible functional event by 2 s and '
+                'observation and measured CosyVoice speech. Aim for a visible functional event by 2 s and '
                 'a result or causal advance by 5 s. Maximum 300 s.\n')
         if data.get('reference_search_plan'):
             formal_instruction += (
@@ -1279,12 +1279,12 @@ Author a complete cheap moving test. Use video-review on the actual picture and 
 Make the story, scene order, media, pacing and ending your decisions. Write those decisions into
 the existing Blueprint when ready to bind execution. Pick visuals that earn their screen time.
 Use mechanical-asset, mechanical-animation and the existing editing/audio tools as the cut requires.
-Keep source hashes, evidence boundaries, rights, native action clocks, measured Neil and independent
+Keep source hashes, evidence boundaries, rights, native action clocks, measured CosyVoice and independent
 preview/final QA. Diagnose locally where possible. Deliver through the existing final verification.
 No platform publication or drafts.
 '''
     if producer_directed(data):
-        from .audio_acceptance import MODE
+        from .audio_acceptance import ACCEPTANCE_MODES
         story_direction = ''
         if directed_story(data):
             story_direction = '''
@@ -1332,10 +1332,10 @@ When the animation-manifest and timeline are registered, read their generated vi
 Return timecoded failures to the Producer. After the targeted repair, register the new complete
 media and obtain independent QA on that exact MP4 before advancing.
 '''
-        audio_review = ('Use the verified Neil technical audio gate for the exact final MP4. '
+        audio_review = ('Use the verified narration technical audio gate for the exact final MP4. '
                         'Record actual listening only when it happened. Register any known audio concern '
                         'as a timecoded QA issue for targeted review.'
-                        if data.get('audio_acceptance_policy') == MODE else
+                        if data.get('audio_acceptance_policy') in ACCEPTANCE_MODES else
                         'Have independent QA listen to the exact complete MP4.')
         from . import director_audio
         if director_audio.enabled(data):
@@ -1394,7 +1394,7 @@ unknowns to affected shots. Use inspectable native 3D or rights-verified, indepe
 real footage for core actions. Keep REFERENCE_ONLY media and internal source or model identifiers
 out of audience copy. Explain consequential model limits plainly.
 
-Use the existing Blueprint, Blender/EAS, measured Neil, Joint Timeline and Remotion/FFmpeg.
+Use the existing Blueprint, Blender/EAS, measured CosyVoice, Joint Timeline and Remotion/FFmpeg.
 Inspect key actions and a low-cost full edit, then finish the film. Use existing handoffs, serial
 rendering and caches. Diagnose failed work before retrying. Have independent QA watch
 the exact complete MP4 and check science, motion, clarity, originality and rights. {audio_review} Record
@@ -1452,7 +1452,7 @@ and use local delivery only.
                 'focus, camera, transition, story purpose and source. Connect story scenes and explanatory views '
                 'through a recognizable object, viewpoint or result. Plan the whole picture draft about what '
                 'viewers can see without narration. If a tool fails, test another viable treatment and record '
-                'any missing visual capability. Have QA review the exact complete draft before formal Neil or HD. '
+                'any missing visual capability. Have QA review the exact complete draft before formal CosyVoice or HD. '
                 'Look for text-only explanation, repetitive views and absent events. A hold can earn its time.'
                 if scene_direction_enabled(data) else '')
             competition_instruction = (
@@ -1479,7 +1479,7 @@ moving edit of the complete story before committing to a production method.
 Research owns facts and content value. Asset owns matching and rights. Use CAD
 and Animation where the picture needs spatial geometry or verified mechanism
 motion. Editor co-authors the picture/action/sound rhythm with you, including
-silence, speech across cuts and a visual payoff. Use measured Neil for authored
+silence, speech across cuts and a visual payoff. Use measured CosyVoice for authored
 speech on the joint timeline. Let the story set the duration.
 Build the audience copy intentionally from the story. Keep model provenance,
 identifiers, engineering details and QA in internal evidence. Explain material
@@ -1495,18 +1495,18 @@ Revise the visual story when the evidence warrants it. Final acceptance still
 requires the exact full film and sound, science, rights, both covers and existing
 delivery reports. Preserve historical assets and tasks. No platform writes.
 '''
-        duration_instruction = ('Author picture cuts and source-bound action windows first. Place measured Neil '
+        duration_instruction = ('Author picture cuts and source-bound action windows first. Place measured CosyVoice '
                                 'utterances on one continuous track independent of the cuts. Revise overflowing speech '
                                 'or explicitly re-edit the picture; keep meaningful observation time. '
                                 'Freeze the joint timeline after the dynamic animatic review.'
-                                if joint_timing(data) else 'Use measured Neil audio and the story to set duration.'
-                                if creative else 'Use measured Neil audio to determine knowledge-supported 120–300 s.')
+                                if joint_timing(data) else 'Use measured CosyVoice audio and the story to set duration.'
+                                if creative else 'Use measured CosyVoice audio to determine knowledge-supported 120–300 s.')
         return f'''You are the sole native Codex Producer for {identity}: {topic}.
 Task: {task}. Read docs/history/production-contract-20261124.md as the effective contract, then only
 the applicable role/tool details. This task explicitly uses {data['production_contract']};
 the compatible route remains 3d, but do not claim mixed media is 3D-only.
 {approach}
-Use measured Neil audio/full dynamic animatic -> supported shots -> full composition -> independent
+Use measured CosyVoice audio/full dynamic animatic -> supported shots -> full composition -> independent
 six-dimension exact-media QA -> scoped repair -> complete delivery. Use the current
 native agents and role TOML routing with compact hash-bound assignments. No second
 Producer, scheduler, extra agents or platform writes. Native reasoning remains your
@@ -1600,7 +1600,7 @@ cache and failure evidence; no upload/publication. Token/cost without telemetry 
             'with independent exact-interval observation proving the real mechanism and knowledge claims; '
             'otherwise use verified native 3D. Preserve generated scene provenance and write a separate '
             'media-provenance.json for the full hybrid timeline, never original 3D-only acceptance. '
-            'Mute all source audio; Neil remains the narration. Independent hybrid_media_review binds '
+            'Mute all source audio; CosyVoice supplies the narration. Independent hybrid_media_review binds '
             'the complete manifest, each shot, exact media and actual continuous viewing/listening.'
             ' Independent copyright_review and original_expression_review are separate QA findings; bind '
             'the latter to this task research/script/Blueprint, never determine originality from asset ratios.'
@@ -1630,7 +1630,7 @@ Plan knowledge goals before narration. Reuse exact implementation/asset controls
 combine evidence-bound 3D templates; mark conceptual and mathematical modes visibly.
 For abstract phenomena use a bounded teaching model and identify the measured or
 derived relationship. Never present prescribed motion as a verified solver result.
-Use original narration and arrangement, locked studio style, Neil, measured audio,
+Use original narration and arrangement, locked studio style, CosyVoice, measured audio,
 1920x1080/30fps, readable single-line subtitles and knowledge-driven 120-300 seconds.
 Keep shared narration and validated CAD/cache; subtitle edits only recompose.
 Open with a supported action; every shot advances a new fact or causal step.
@@ -2651,7 +2651,7 @@ def put_handoff(task, role, name, payload, dependencies=None):
             if any(key in payload for key in ('audio_acceptance_mode', 'audio_technical_status',
                                                'audio_technical_evidence')):
                 raise ValueError('Final audio acceptance evidence is generated by the workflow')
-            from .audio_acceptance import MODE, verify
+            from .audio_acceptance import ACCEPTANCE_MODES, verify
             if director_audio.enabled(data):
                 from .audio_acceptance import music_review
                 film = artifact(task, 'timeline')
@@ -2669,10 +2669,10 @@ def put_handoff(task, role, name, payload, dependencies=None):
                     payload, film['media'], require_continuity=require_continuity,
                     require_audibility=((director_audio.contextual_bed(data) or director_audio.fixed_bed(data))
                                         and mix_check.get('music_status') != 'SILENCE_DESIGNED')))
-            elif directed and data.get('audio_acceptance_policy') == MODE and payload.get('full_audio_listened') is not True:
+            elif directed and data.get('audio_acceptance_policy') in ACCEPTANCE_MODES and payload.get('full_audio_listened') is not True:
                 if payload.get('audio_perceptual_review', 'NOT_PERFORMED') != 'NOT_PERFORMED':
                     raise ValueError('Record actual listening results only with the corresponding observations')
-                payload = dict(payload, audio_acceptance_mode=MODE, audio_perceptual_review='NOT_PERFORMED')
+                payload = dict(payload, audio_acceptance_mode=data['audio_acceptance_policy'], audio_perceptual_review='NOT_PERFORMED')
                 try:
                     evidence = verify(artifact(task, 'timeline'), artifact(task, 'creative-blueprint'))
                 except (OSError, ValueError, RuntimeError, KeyError, TypeError,
@@ -2751,9 +2751,9 @@ def check_media(evidence):
 
 
 def technical_audio_review(data, report):
-    from .audio_acceptance import MODE
-    return (producer_directed(data) and data.get('audio_acceptance_policy') == MODE
-            and report.get('audio_acceptance_mode') == MODE)
+    from .audio_acceptance import ACCEPTANCE_MODES
+    return (producer_directed(data) and data.get('audio_acceptance_policy') in ACCEPTANCE_MODES
+            and report.get('audio_acceptance_mode') == data['audio_acceptance_policy'])
 
 
 def check_qa(task, name, *, acceptance=True):
@@ -2858,10 +2858,10 @@ def check_qa(task, name, *, acceptance=True):
             if any(row['status'] == 'FAIL' for row in qa['creative_review'].values()):
                 raise ValueError('Repair the failed creative workprint before final rendering')
         if joint.integrity(data):
-            from .audio_acceptance import MODE
+            from .audio_acceptance import ACCEPTANCE_MODES
             from .production_contract import validate_review_observations
             review = dict(qa, production_thread_ids=[r['thread_id'] for r in data['agent_runs'] if r['role'] != 'QA'])
-            preview_technical = (data.get('audio_acceptance_policy') == MODE
+            preview_technical = (data.get('audio_acceptance_policy') in ACCEPTANCE_MODES
                                  and qa.get('checks', {}).get('listening') in (None, 'UNKNOWN'))
             validate_review_observations(review, [preview], blueprint, technical_audio=preview_technical, workprint=True)
     if not directed and name in {'animatic-qa', 'final-qa'} and creative_first(data):
@@ -2919,8 +2919,8 @@ def check_qa(task, name, *, acceptance=True):
         check_media_duration(blueprint, production['media'])
     checks = qa.get('checks', {})
     required_checks = ANIMATIC_CHECKS if name == 'animatic-qa' else QA_CHECKS
-    from .audio_acceptance import MODE
-    pending_preview_audio = (name == 'preview-qa' and directed and data.get('audio_acceptance_policy') == MODE
+    from .audio_acceptance import ACCEPTANCE_MODES
+    pending_preview_audio = (name == 'preview-qa' and directed and data.get('audio_acceptance_policy') in ACCEPTANCE_MODES
                              and checks.get('listening') in (None, 'UNKNOWN'))
     if technical_audio or pending_preview_audio:
         # Final audio evidence is evaluated on the delivered MP4, after the optional preview.

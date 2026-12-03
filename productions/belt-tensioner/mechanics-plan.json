@@ -51,6 +51,46 @@
           ]
         }
       }
+    },
+    "a1f4b69df9aed1cafe984918c17db5c97a12dd55a5d0eb1113b47131c47dc82f": {
+      "kind": "core",
+      "relations": {
+        "pivot": {
+          "channels": [
+            "gap",
+            "height"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gap": [
+                  -0.018,
+                  0.028
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "gap": [
+                  0.035,
+                  0.33
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "gap": [
+                  -0.018,
+                  0.028
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
     }
   }
 }

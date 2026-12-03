@@ -29,10 +29,6 @@ from mechanical_video_next.render_diagnostics import render_engine_fallback
 
 CACHE = ROOT/'work/cache'
 PUBLIC = ROOT/'remotion/public/cache'
-# Freeze the unchanged legacy say/FFmpeg audio recipe identity. Text-only edits
-# must retain existing audio keys; bump this only when that recipe changes.
-LEGACY_AUDIO_PROCESSING = '499692624f28ded76480fdd5a7519bfd2d2095d73d9fccd50fae3ec1295fbade'
-
 def cached(folder, files):
     marker = folder/'complete.json'
     if not marker.exists():
@@ -137,7 +133,10 @@ def shot_key(shot, quality, render=None, assembly_path=None, *, model=None):
             inputs['external_model_sha256'] = filehash(model)
     inputs['provenance_renderer'] = codehash('blender/render_with_provenance.py')
     if shot.get('visual_profile') == 'cinematic-native-v1':
-        inputs['visual_style_source'] = codehash('blender/cinematic.py', equivalents=False)
+        style_sources = ['blender/cinematic.py']
+        if shot.get('studio_lighting', {}).get('product_stage'):
+            style_sources.append('blender/product_stage.py')
+        inputs['visual_style_source'] = codehash(*style_sources, equivalents=False)
     elif shot.get('visual_profile'):
         inputs['visual_style_source']=codehash('blender/studio_style.py')
     if shot.get('science'):
@@ -313,44 +312,15 @@ def make_shot(shot, quality, model, metrics, render=None, assembly_path=None):
     prepare_shot_evidence(folder)
     return folder/filename,kind,key
 
-def tts(shot, voice, metrics, *, endpoint=None):
+def tts(shot, voice, metrics, *, service):
+    from scripts.narration import synthesize_shot
+
     check_budget()
-    start=time.time()
-    if isinstance(voice,dict):
-        from narration import synthesize_shot
-        path,cues,key,hit=synthesize_shot(shot,voice,endpoint=endpoint)
-        metrics.record('tts:'+shot['id'],start,hit,key=key,model=voice['model'],voice=voice['voice'])
-        return path,cues,key
-    key=digest({'cues':shot['narration'],'voice':voice,'seconds':shot['seconds'],'rate':235,'audio_pipeline':1,
-                'processing':LEGACY_AUDIO_PROCESSING})
-    folder=CACHE/'audio'/key
-    files=['audio.m4a','cues.json']
-    hit=cached(folder,files)
-    if not hit:
-        folder.mkdir(parents=True,exist_ok=True)
-        cues=[]
-        cursor=0.15
-        inputs=[]
-        for i,text in enumerate(shot['narration']):
-            aiff=folder/f'{i}.aiff'
-            run(['say','-v',voice,'-r','235','-o',aiff,text],folder/f'{i}-tts.log')
-            duration=float(probe(aiff)['format']['duration'])
-            assert duration>0.15, 'TTS returned empty audio'
-            cues.append({'text':text,'start':round(cursor,3),'end':round(cursor+duration,3)})
-            inputs+=['-i',aiff]
-            cursor+=duration+0.12
-        assert cursor<=shot['seconds']-0.1, f'Narration too long ({cursor:.2f}s > {shot["seconds"]}s), shorten only this shot'
-        filters=[]
-        for i,c in enumerate(cues):
-            delay=round(c['start']*1000)
-            filters.append(f'[{i}:a]adelay={delay}:all=1[a{i}]')
-        filters.append(''.join(f'[a{i}]' for i in range(len(cues)))+f'amix=inputs={len(cues)}:normalize=0,apad[out]')
-        run(['ffmpeg','-v','error','-y',*inputs,'-filter_complex',';'.join(filters),'-map','[out]','-t',shot['seconds'],'-c:a','aac','-b:a','160k',folder/'audio.m4a'],folder/'encode.log')
-        writejson(folder/'cues.json',cues)
-        for i in range(len(cues)): (folder/f'{i}.aiff').unlink()
-        complete(folder,files)
-    metrics.record('tts:'+shot['id'],start,hit,key=key)
-    return folder/'audio.m4a',json.loads((folder/'cues.json').read_text()),key
+    start = time.time()
+    path, cues, key, hit = synthesize_shot(shot, voice, service=service)
+    metrics.record('tts:' + shot['id'], start, hit, key=key, voice=voice['id'])
+    return path, cues, key
+
 
 def expose(path, key):
     PUBLIC.mkdir(parents=True,exist_ok=True)
@@ -459,8 +429,14 @@ def cached_picture(props, quality):
 
 
 def compose(cfg, quality, media, metrics):
+    from mechanical_video_next.voice_engines import Synthesizer
+    with Synthesizer() as service:
+        return compose_with_voice(cfg, quality, media, metrics, service)
+
+
+def compose_with_voice(cfg, quality, media, metrics, service):
     check_budget()
-    from narration import effective_endpoint, effective_profile
+    from mechanical_video_next.voice_engines import ENGINE, load_profile
     from mechanical_video_next.science_information import information_props, observation_overlay_findings
     from mechanical_video_next.remotion_build import render
     from mechanical_video_next.knowledge_progression import FIELD, enabled
@@ -486,12 +462,13 @@ def compose(cfg, quality, media, metrics):
         plan = joint.validate(cfg['timeline'])
         measured = joint.receipt(plan, cfg['measured_timeline'])
         picture = {s['id']: s for s in plan['shots']}
+        if plan['narration'] and measured.get('actual_engine') != ENGINE:
+            raise ValueError('Re-measure this archived Blueprint with the production CosyVoice voice')
         master = joint.bound(measured['narration_audio'])
         director_audio.validate_arrangement(cfg, measured=measured, require_ready=quality == 'final')
         voice = None
     else:
-        voice=effective_profile(cfg) or cfg['voice']
-    endpoint = effective_endpoint(voice) if isinstance(voice, dict) else None
+        voice = load_profile()
     start=time.time()
     render_shots=[]
     audio_sources=[]
@@ -503,7 +480,7 @@ def compose(cfg, quality, media, metrics):
         row = {k:s[k] for k in ['id','label','note','seconds','accent']} | {
             'formula':s.get('formula'), 'kind':kind}
         if not shared:
-            audio,sc,_=tts(s,voice,metrics,endpoint=endpoint)
+            audio,sc,_=tts(s,voice,metrics,service=service)
             audio_sha = filehash(audio)
             audio_sources.append(audio_sha)
             row['audio'] = expose(audio,audio_sha)
@@ -804,8 +781,6 @@ def main():
                 check_qa(args.task, 'preview-qa', acceptance=False)
         elif not args.legacy_workprint:
             ap.error('Old task requires explicit --legacy-workprint; migrate new production to v2')
-    from narration import load_env,effective_profile
-    load_env(args.env_file or (ROOT/'.env.local' if (ROOT/'.env.local').exists() else None))
     cfg=json.loads(contents)
     if args.phase == 'final':
         from mechanical_video_next.director_audio import validate_arrangement
@@ -831,7 +806,8 @@ def main():
     validate_config(cfg)
     from mechanical_video_next.media_policy import enabled as asset_first
     needs_geometry = not asset_first(cfg) or any(s['visual']['render_engine'] == 'blender' for s in cfg['shots'].values())
-    effective_profile(cfg)
+    if 'narration_profile' in cfg and args.phase in {'preview', 'final', 'all'}:
+        ap.error('Archive voice profile in this config. Remove narration_profile and re-measure with CosyVoice.')
     assembly_path=cfg.get('assembly_config')
     illustrated = cfg.get('render_route', '3d') in {'2d', '2.5d'}
     if illustrated:

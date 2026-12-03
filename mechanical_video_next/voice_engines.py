@@ -7,7 +7,6 @@ from queue import Empty, Queue
 import subprocess
 from tempfile import TemporaryDirectory
 from threading import Thread
-from time import monotonic
 import uuid
 import wave
 
@@ -17,6 +16,9 @@ from . import joint_timeline as joint
 from .voice_direction import DELIVERY, EMOTIONS, finite, require_engine
 from .workflow import lock
 
+ENGINE = 'cosyvoice3'
+PROFILE = ROOT / 'config/voice-profile.json'
+CACHE_VERSION = 3
 DEFAULT_MODELS = ROOT / '.voice-data/models'
 DEFAULT_CACHE = ROOT / '.voice-data/cache'
 WORKER = Path(__file__).with_name('voice_worker.py')
@@ -31,16 +33,13 @@ class EngineError(RuntimeError):
     pass
 
 
-def load_profile(path):
+def load_profile(path=PROFILE):
     profile = json.loads(Path(path).read_text())
     engines = profile['engines']
     for name in engines:
         require_engine(name)
-    fallback = profile.get('fallback_engine')
-    if fallback is not None:
-        require_engine(fallback)
-        if fallback != 'neil' or fallback not in engines:
-            raise ValueError('The fallback engine must be a configured Neil route')
+    if set(engines) != {ENGINE} or 'fallback_engine' in profile:
+        raise ValueError('Migrate the voice profile to the single CosyVoice 3 production route')
     if (type(profile.get('schema_version')) is not int or profile['schema_version'] != 1
             or not all(isinstance(profile[k], str) and profile[k].strip() for k in ('id', 'description'))
             or not engines
@@ -65,16 +64,6 @@ def controls(segment, engine):
     intensity = segment['emotion_intensity']
     emotion = segment['emotion']
     unsupported = []
-    if engine == 'neil':
-        if emotion != 'neutral' or intensity:
-            unsupported.append('emotion_uses_original_neil')
-        if rate != 1:
-            unsupported.append('speaking_rate_uses_neil_native_1x')
-        if words:
-            unsupported.append('emphasis_unsupported')
-        if pronunciations:
-            unsupported.append('pronunciation_override_unsupported')
-        return {'text': text}, unsupported
     # CosyVoice takes a performance instruction. Emotion intensity only affects its wording.
     instruction = f'用标准普通话讲解。{DELIVERY[emotion]}。'
     if intensity < .24:
@@ -194,8 +183,8 @@ class Synthesizer:
         self.run_lock.close()
         self.local_locked = False
 
-    def engine_identity(self, engine, config):
-        identity = (engine, digest(config))
+    def engine_identity(self, engine, config, processing):
+        identity = (engine, digest(config), digest(processing))
         if identity not in self.setup:
             model = (self.models / config.get('model_dir', engine)).resolve()
             files = model_files(model)
@@ -212,7 +201,8 @@ class Synthesizer:
                 'upstream_revision': revision, 'inference_source_sha256': filehash(source),
                 'engine_source_sha256': filehash(__file__), 'worker_sha256': filehash(WORKER),
                 'narration_processing_sha256': filehash(narration.__file__),
-                'processing_profile_sha256': filehash(ROOT / 'config/narration-neil.json'),
+                'processing_profile_sha256': digest(processing),
+                'model_id': config['model_id'], 'method': config['method'], 'sample_rate': config['sample_rate'],
                 'upstream_python_tree': digest({
                     str(path.relative_to(source_root)): filehash(path) for path in source_root.rglob('*.py')
                     if not any(part.startswith('.') for part in path.relative_to(source_root).parts)
@@ -228,27 +218,19 @@ class Synthesizer:
 
     def synthesize(self, segment, voice_profile, engine):
         args, unsupported = controls(segment, engine)
+        if not args['text'].strip() or len(args['text']) > 600 or '<|' in args['text']:
+            raise EngineError('Use one spoken sentence without model control tokens')
         config = voice_profile['engines'][engine]
-        if engine == 'neil':
-            started = monotonic()
-            try:
-                profile = narration.effective_profile(
-                    {'narration_profile': config.get('profile', 'config/narration-neil.json')})
-                clip, legacy = narration.sentence(segment['text'], profile)
-            except (OSError, ValueError, RuntimeError, subprocess.SubprocessError) as error:
-                raise EngineError(f'Neil synthesis unavailable: {error}') from error
-            return clip, dict(engine=engine, cache_hit=legacy['processed_cache_hit'], legacy=legacy,
-                              applied=args, unsupported=unsupported, elapsed_seconds=monotonic() - started)
         try:
-            model, reference, runtime = self.engine_identity(engine, config)
+            model, reference, runtime = self.engine_identity(engine, config, voice_profile['processing'])
             if not self.local_locked:
                 self.run_lock.enter_context(lock(self.cache / 'local-model.lock', wait=True))
                 self.local_locked = True
         except (OSError, ValueError, RuntimeError) as error:
             raise EngineError(str(error)) from error
-        key = digest({'applied': args, 'voice': voice_profile['id'], 'take': segment.get('take'),
+        key = digest({'version': CACHE_VERSION, 'applied': args, 'voice': voice_profile['id'], 'take': segment.get('take'),
                       'engine': engine, 'runtime': {k: v for k, v in runtime.items() if k != 'weights_bytes'}})
-        folder = self.cache / 'sentences' / key
+        folder = self.cache / 'cosyvoice3' / 'sentences' / key
         wav = folder / 'speech.wav'
         with lock(self.cache / 'locks' / (key + '.lock'), wait=True):
             if narration.valid(folder, ('speech.wav', 'receipt.json')):
@@ -259,7 +241,8 @@ class Synthesizer:
             try:
                 with TemporaryDirectory(prefix='tmp-', dir=folder) as scratch:
                     receipt = self._generate(engine, config, model, reference, args, Path(scratch), wav,
-                                             key, runtime)
+                                             key, runtime, voice_profile['processing'])
+                receipt.update(voice_id=voice_profile['id'], take=segment.get('take'))
                 writejson(folder / 'receipt.json', receipt)
                 narration.seal(folder, ('speech.wav', 'receipt.json'))
             except (OSError, ValueError, RuntimeError, subprocess.SubprocessError, wave.Error) as error:
@@ -268,7 +251,7 @@ class Synthesizer:
                 raise EngineError(str(error)) from error
         return wav, dict(receipt, cache_hit=False, unsupported=unsupported)
 
-    def _generate(self, engine, config, model, reference, args, scratch, wav, key, runtime):
+    def _generate(self, engine, config, model, reference, args, scratch, wav, key, runtime, profile):
         worker_key = (engine, model, digest(config))
         if self.worker_key != worker_key:
             self.resources.close()
@@ -278,16 +261,19 @@ class Synthesizer:
             self.worker_key = worker_key
         raw, trimmed, processed = (scratch / name for name in ('raw.wav', 'trim.wav', 'speech.wav'))
         seed = int(key[:8], 16)
-        result = self.worker.request(dict(args=args, reference=str(reference), output=str(raw), seed=seed))
-        profile = narration.load_profile(ROOT / 'config/narration-neil.json')
+        result = self.worker.request(dict(args=args, reference=str(reference), output=str(raw), seed=seed,
+                                          sample_rate=config['sample_rate']))
         alignment = narration.silence_trim(raw, trimmed, profile)
+        raw_levels = narration.measure_loudness(raw, profile)
+        if float(raw_levels['input_tp']) >= 0:
+            raise EngineError('CosyVoice source reached full scale. Revise or regenerate the sentence.')
         levels = narration.normalize(trimmed, processed, profile)
         samples = joint.pcm_frames(processed)
         if samples <= 0:
             raise EngineError('Model produced empty speech')
         processed.replace(wav)
         return dict(engine=engine, key=key, applied=args, samples=samples, seed=seed,
-                    runtime=runtime, inference=result, alignment=alignment, levels=levels)
+                    runtime=runtime, inference=result, alignment=alignment, raw_levels=raw_levels, levels=levels)
 
 
 def synthesize(segment, voice_profile, engine):

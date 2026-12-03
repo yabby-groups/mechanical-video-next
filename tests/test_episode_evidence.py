@@ -38,8 +38,7 @@ class EpisodeEvidenceTests(unittest.TestCase):
 
     def produce(self, cut):
         (self.root / 'edit.json').write_text(json.dumps({'output': 'film.mp4', 'shots': [cut]}))
-        with patch.object(episode, 'measure_narration', return_value=[(None, [], 9)]), \
-                patch.object(episode, 'load_env'):
+        with patch.object(episode, 'measure_narration', return_value=[(None, [], 9)]):
             return episode.produce(self.root, work_dir=self.root, allow_short=True)
 
     def test_formal_core_needs_evaluation_even_if_renamed_auxiliary_or_omitted(self):

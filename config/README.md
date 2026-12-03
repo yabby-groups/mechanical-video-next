@@ -19,3 +19,5 @@ its corresponding historical local inputs.
 plans or accepted scientific/media evidence. The acceptance regression harness
 uses these snapshots. Real production requires task-specific research, assets,
 and actual review of the rendered film.
+
+新制作的正式声音配置为 `voice-profile.json`。旧的 `narration-default.json`、Neil 和 Kai 文件记录历史试听与来源，供历史媒体核证。

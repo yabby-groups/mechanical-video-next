@@ -1,0 +1,137 @@
+{
+  "title": "推车掉头，为什么轮子会先拐一下？",
+  "output": "推车掉头为什么轮子先拐一下.mp4",
+  "composition": "ffmpeg",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "cart",
+      "scene_shot": 0,
+      "frames": 300,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py",
+        "../../blender/observation_path.py"
+      ],
+      "labels": [
+        [
+          0.22,
+          3.35,
+          "推车的万向脚轮"
+        ]
+      ]
+    },
+    {
+      "id": "axes",
+      "scene_shot": 1,
+      "frames": 276,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py",
+        "../../blender/observation_path.py"
+      ]
+    },
+    {
+      "id": "bearing",
+      "scene_shot": 2,
+      "frames": 315,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py",
+        "../../blender/observation_path.py"
+      ],
+      "labels": [
+        [
+          0.22,
+          3.35,
+          "双滚道装配 · 示意"
+        ]
+      ]
+    },
+    {
+      "id": "contact",
+      "scene_shot": 3,
+      "frames": 282,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py",
+        "../../blender/observation_path.py"
+      ]
+    },
+    {
+      "id": "reverse",
+      "scene_shot": 4,
+      "frames": 312,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py",
+        "../../blender/observation_path.py"
+      ]
+    },
+    {
+      "id": "compare",
+      "scene_shot": 5,
+      "frames": 336,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py",
+        "../../blender/observation_path.py"
+      ],
+      "labels": [
+        [
+          0.22,
+          3.35,
+          "上：长偏心　下：短偏心 · 定性试验"
+        ]
+      ]
+    },
+    {
+      "id": "return",
+      "scene_shot": 6,
+      "frames": 288,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py",
+        "../../blender/observation_path.py"
+      ]
+    }
+  ]
+}

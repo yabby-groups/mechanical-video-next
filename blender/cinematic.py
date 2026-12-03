@@ -137,19 +137,28 @@ def apply_shot_lighting(scene, objects, frames, options):
     low = Vector(tuple(min(p[axis] for p in points) for axis in range(3)))
     high = Vector(tuple(max(p[axis] for p in points) for axis in range(3)))
     center, scale = (low + high) / 2, max(high - low) / 4
-    default = {
-        'key': {'position': [-4, -6, 6], 'power': 2350, 'size': [6, 4], 'color': [1, .88, .76]},
-        'fill': {'position': [0, -6, -.8], 'power': 620, 'size': [5, 4], 'color': [.73, .85, 1]},
-        'rim': {'position': [5, 1.3, 4], 'power': 1700, 'size': [2.5, 5], 'color': [.58, .77, 1]},
-    }
-    lights = options.get('lights', default)
-    if not isinstance(lights, dict) or not lights:
-        raise ValueError('Cinematic lamps must be a named mapping')
-    for name, spec in lights.items():
-        power = spec['power'] * scale ** 2 * options.get(name + '_strength', 1)
-        position = center + Vector(spec['position']) * scale
-        target = center + Vector(spec.get('target', [0, 0, 0])) * scale
-        area(scene, name, position, target, power, [size * scale for size in spec['size']], spec['color'])
+    stage = options.get('product_stage')
+    if stage:
+        from product_stage import product_stage
+        if 'lights' in options:
+            raise ValueError('A product stage already defines its lighting rig')
+        product_stage(scene, stage, center, scale,
+                      floor=low.z - .02 * scale if options.get('stage_floor') else None)
+        lights = None
+    else:
+        default = {
+            'key': {'position': [-4, -6, 6], 'power': 2350, 'size': [6, 4], 'color': [1, .88, .76]},
+            'fill': {'position': [0, -6, -.8], 'power': 620, 'size': [5, 4], 'color': [.73, .85, 1]},
+            'rim': {'position': [5, 1.3, 4], 'power': 1700, 'size': [2.5, 5], 'color': [.58, .77, 1]},
+        }
+        lights = options.get('lights', default)
+        if not isinstance(lights, dict) or not lights:
+            raise ValueError('Cinematic lamps must be a named mapping')
+        for name, spec in lights.items():
+            power = spec['power'] * scale ** 2 * options.get(name + '_strength', 1)
+            position = center + Vector(spec['position']) * scale
+            target = center + Vector(spec.get('target', [0, 0, 0])) * scale
+            area(scene, name, position, target, power, [size * scale for size in spec['size']], spec['color'])
     if options.get('preserve_materials') is not True:
         for obj in objects:
             spec = options.get('material_overrides', {}).get(obj.name)
@@ -158,7 +167,7 @@ def apply_shot_lighting(scene, objects, frames, options):
                                     spec.get('roughness', .35), grain=spec.get('grain'),
                                     bump=spec.get('bump', 0), anisotropy=spec.get('anisotropy', 0)))
     return {'profile': 'cinematic-native-v1', 'engine': engine, 'render_samples': samples,
-            'assembly_scale': scale, 'lights': lights, 'lighting_options': options}
+            'assembly_scale': scale, 'lights': lights, 'product_stage': stage, 'lighting_options': options}
 
 
 # Principled defaults for known or explicitly illustrative material families.

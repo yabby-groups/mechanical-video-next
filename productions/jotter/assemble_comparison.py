@@ -2,10 +2,7 @@
 import argparse
 from pathlib import Path
 import re
-import shutil
 import subprocess
-
-from scripts.narration import effective_profile, load_env, sentence
 
 work = Path('work/creation-upgrade/jotter')
 out = Path('output/creation-upgrade/jotter')
@@ -13,16 +10,11 @@ base = Path('output/jotter/按压式圆珠笔的工作原理.mp4')
 music = Path('assets/audio/bgm/starter/quiet-link-curiosity.flac')
 font = '/System/Library/Fonts/STHeiti Medium.ttc'
 
-def prepare_audio(env_file):
-    load_env(env_file)
-    profile = effective_profile({'narration_profile': 'config/narration-neil.json'})
-    script = {
-        'opening': '同样按到底，左边的凸轮停在台阶上，右边却能退进导槽。笔尖就这样一出一进。',
-        'ending': '两个按钮都弹回原位了，只有左边的笔芯还留在前面。记住上一次状态的，是这个转过一格的凸轮。',
-    }
-    for name, text in script.items():
-        path, _ = sentence(text, profile)
-        shutil.copyfile(path, work / f'{name}.wav')
+def check_archived_audio():
+    for name in ('opening', 'ending'):
+        if not (work / f'{name}.wav').is_file():
+            raise ValueError('Archived Neil PCM is missing. Re-measure the narration using CosyVoice.')
+
 
 
 def encode(*args):
@@ -64,7 +56,7 @@ def main():
     parser.add_argument('--env-file', type=Path)
     args = parser.parse_args()
     out.mkdir(parents=True, exist_ok=True)
-    prepare_audio(args.env_file)
+    check_archived_audio()
     opening = [(0.14, 1.24, '同样按到底，'),
                    (1.24, 3.22, '左边的凸轮停在台阶上，'),
                    (3.22, 5.34, '右边却能退进导槽。'),

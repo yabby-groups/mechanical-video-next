@@ -1,10 +1,9 @@
 {
   "schema_version": 1,
-  "id": "mechanical-documentary",
+  "id": "junge-mandarin-v1",
   "description": "清楚、克制的普通话机械讲解",
   "default_emotion": "explanatory",
   "base_speaking_rate": 1.0,
-  "fallback_engine": "neil",
   "emotion_intensity_range": [
     0,
     0.7
@@ -12,32 +11,35 @@
   "pause_before_ms": 0,
   "pause_after_ms": 0,
   "max_emphasis_words": 2,
-  "knowledge_terms": {
-    "hook": [
-      "门把手"
-    ],
-    "reveal": [
-      "把手根部",
-      "压簧"
-    ],
-    "mount": [
-      "壳体"
-    ],
-    "explode": [
-      "方轴",
-      "拨片"
-    ]
-  },
+  "knowledge_terms": {},
   "engines": {
-    "neil": {
-      "profile": "config/narration-neil.json"
-    },
     "cosyvoice3": {
       "model_dir": "cosyvoice3",
       "device": "cpu",
       "runtime_python": ".voice-data/runtime/cosy-runtime/bin/python",
       "source_dir": ".voice-data/runtime/cosyvoice-source",
-      "runtime_revision": "074ca6dc9e80a2f424f1f74b48bdd7d3fea531cc"
+      "runtime_revision": "074ca6dc9e80a2f424f1f74b48bdd7d3fea531cc",
+      "model_id": "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+      "sample_rate": 24000,
+      "method": "instruct2",
+      "reference": {
+        "path": ".voice-data/references/junge-formant-v1.wav",
+        "sha256": "54451a07bd58e7dda852664abd4c34a9deb89f0a79e28a78945ec5db69462844",
+        "usage": "synthetic",
+        "evidence": "Project-authored Mandarin and eSpeak NG 1.51 cmn+m2 formant synthesis. No human voice recording.",
+        "text": "看这里，外壳里面有一组精巧的零件。转动手柄，原来卡住的位置就松开了。"
+      }
+    }
+  },
+  "processing": {
+    "target_speed": 1.0,
+    "sample_rate": 48000,
+    "channels": 1,
+    "format": "pcm_s16le",
+    "loudness": {
+      "integrated_lufs": -16.0,
+      "true_peak_dbtp": -1.5,
+      "lra": 7.0
     }
   }
 }
