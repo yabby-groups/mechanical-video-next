@@ -336,7 +336,6 @@
     }
   },
   "future": [
-    "torque",
     "synchronizer",
     "lockstitch",
     "open-differential",
@@ -1529,7 +1528,7 @@
         "可调式力矩扳手",
         "Park Tool TW-5.2"
       ],
-      "status": "researching",
+      "status": "completed",
       "applications": [
         "五金工具"
       ],
@@ -1570,7 +1569,10 @@
           "new_value": "比较可调扭矩阈值和静音也可见的偏转"
         }
       ],
-      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。",
+      "status_evidence": "101 秒 1080p 复修候选已导出，机械求值、源帧及技术检查通过。独立视听和实际产品内部尺寸待核。",
+      "local_film": "output/click-torque-wrench/扭矩扳手响了怎么还能继续拧-局部复修-candidate.mp4",
+      "local_film_on": "2026-12-03"
     },
     {
       "id": "synchronizer",

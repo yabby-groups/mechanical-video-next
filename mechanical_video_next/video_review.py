@@ -619,8 +619,9 @@ def for_composition(media, blueprint, research, config, public):
     report['technical_status'] = status(report['findings'])
     from . import pacing
     if pacing.enabled(blueprint):
+        discoveries = {row['id']: row for row in blueprint.get('discoveries', ())}
         report['pacing'] = pacing.analyze(media, plan, blueprint['pacing'], measured=measured,
-                                          inputs=inputs, states=states)
+                                          inputs=inputs, states=states, discoveries=discoveries)
     return report
 
 

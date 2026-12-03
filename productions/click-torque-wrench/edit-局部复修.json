@@ -1,0 +1,154 @@
+{
+  "title": "扭矩扳手响了，怎么还能继续拧？",
+  "output": "扭矩扳手响了怎么还能继续拧-局部复修.mp4",
+  "composition": "ffmpeg",
+  "timeline": "timeline-局部复修.json",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "click",
+      "frames": 360,
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "labels": [
+        [
+          0.2,
+          3.85,
+          "咔嗒式扭矩扳手"
+        ]
+      ],
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/observation_path.py",
+        "../../blender/product_visuals.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "inside",
+      "frames": 480,
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "labels": [
+        [
+          0.22,
+          3.8,
+          "结构原理示意"
+        ]
+      ],
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/observation_path.py",
+        "../../blender/product_visuals.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "trip",
+      "frames": 450,
+      "scene": "scene_observation_repair.py",
+      "scene_shot": 2,
+      "labels": [
+        [
+          0.22,
+          3.8,
+          "结构原理示意"
+        ]
+      ],
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/observation_path.py",
+        "../../blender/product_visuals.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "reset",
+      "frames": 360,
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "labels": [
+        [
+          0.22,
+          3.8,
+          "结构原理示意"
+        ]
+      ],
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/observation_path.py",
+        "../../blender/product_visuals.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "adjust",
+      "frames": 450,
+      "scene": "scene_observation_repair.py",
+      "scene_shot": 4,
+      "labels": [
+        [
+          0.22,
+          3.8,
+          "结构原理示意"
+        ]
+      ],
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/observation_path.py",
+        "../../blender/product_visuals.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "test",
+      "frames": 510,
+      "scene": "scene_observation_repair.py",
+      "scene_shot": 5,
+      "labels": [
+        [
+          0.28,
+          16.4,
+          "上｜较高预压　　　下｜较低预压 · 定性对照"
+        ]
+      ],
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/observation_path.py",
+        "../../blender/product_visuals.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "use",
+      "frames": 420,
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "labels": [],
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/observation_path.py",
+        "../../blender/product_visuals.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

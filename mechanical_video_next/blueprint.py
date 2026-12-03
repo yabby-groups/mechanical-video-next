@@ -43,6 +43,8 @@ def validate_story_preview(data, media, *, treatment=None, task=None):
                 or (treatment is not None and data.get('pacing_brief') != treatment['pacing_brief'])):
             raise ValueError('Formal draft must carry the pinned pacing policy, brief and measured speech')
         pacing.validate(plan, data.get('pacing'))
+        if 'discoveries' in data:
+            pacing.review_discoveries(plan, data['pacing'], data['discoveries'], root=ROOT)
         if treatment is not None:
             scenes = {cut.get('scene_id') for cut in plan['shots']}
             if (not scenes <= {scene['id'] for scene in treatment['scenes']}
@@ -96,6 +98,10 @@ def validate(data, *, source_root=Path('.')):
     validate_direction(data)
     director.validate(data)
     director.validate_pacing(data)
+    if shared and 'discoveries' in data:
+        from . import pacing
+
+        pacing.review_discoveries(data['timeline'], data['pacing'], data['discoveries'], root=ROOT)
     from . import director_audio
     if director_audio.enabled(data):
         if not shared:
@@ -324,7 +330,7 @@ def compile_config(blueprint, base, output, draft=False):
         FIELD as CONTRACT_FIELD, STORY_DEVELOPMENT, enabled as science_contract, mechanism_first,
         flexible_story, producer_directed, FORMAL_DURATION_FIELD,
     )
-    for key in (FORMAL_DURATION_FIELD, 'growth_design', 'pacing_brief', 'pacing'):
+    for key in (FORMAL_DURATION_FIELD, 'growth_design', 'pacing_brief', 'pacing', 'discoveries'):
         if key in data:
             result[key] = copy.deepcopy(data[key])
         else:

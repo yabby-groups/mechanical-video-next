@@ -126,7 +126,7 @@ def extract_phone_preview(analysis, directory):
     }
 
 
-def producer_preview(path, directory, *, cut_points=None):
+def producer_preview(path, directory, *, cut_points=None, direction=None):
     """Prepare full moving review material with the exported dialogue and sound."""
     analysis = opening_analysis(path)
     if analysis['audio_stream'] is None:
@@ -144,7 +144,30 @@ def producer_preview(path, directory, *, cut_points=None):
                 analysis, target, ['-ss', str(start / joint.FPS), '-t', str((end - start) / joint.FPS)])
             windows.append(dict(cut, source_sha256=sha, frame_range=[start, end], playback=playback))
         analysis['cut_windows'] = windows
+    if direction:
+        discoveries = []
+        for shot in direction['shots']:
+            for finding in shot['information_increments']:
+                if 'visual' not in finding:
+                    continue
+                start, end = finding['time_range']
+                target = directory / f"discovery-{len(discoveries):03d}-{analysis['media']['sha256'][:16]}.mp4"
+                playback = _encode_playback(analysis, target, [
+                    '-ss', str(start), '-t', str(end - start), '-vf', 'scale=640:-2',
+                ])
+                discoveries.append(dict(finding, shot_id=shot['shot_id'], playback=playback,
+                                        source_sha256=analysis['media']['sha256']))
+        analysis['discovery_windows'] = discoveries
     return analysis
+
+
+def review_discoveries(plan, design, rows, *, root):
+    """Use the same evidence and clock for a Blueprint or an episode."""
+    from .product_research import discoveries
+
+    selected = discoveries(rows, root=root)
+    validate(plan, design, facts=selected, visual_only=True)
+    return selected
 
 
 def producer_observations(review, analysis):
@@ -297,6 +320,7 @@ def opening_arguments(parser):
     parser.add_argument('--phone-preview', type=Path, help='Write full playback at 384 pixels wide')
     parser.add_argument('--through', type=float, help='With --clips, also export through this observation time')
     parser.add_argument('--review', type=Path, help='Import a timed editorial observation for these exact bytes')
+    parser.add_argument('--music-bed', type=Path, help='Compare decoded cuts with the source constant music bed')
     parser.add_argument('--output', type=Path, help='Write the analysis JSON here')
 
 
@@ -314,6 +338,10 @@ def run_opening(args):
         raise ValueError('--through requires --clips')
     if args.phone_preview:
         extract_phone_preview(report, args.phone_preview)
+    if getattr(args, 'music_bed', None):
+        from .media_rhythm import editorial_review
+
+        report['music_rhythm'] = editorial_review(report['media'], args.music_bed)
     if args.output:
         if args.output.resolve() == joint.bound(report['media']).resolve():
             raise ValueError('Analysis output must differ from input media')
@@ -359,7 +387,7 @@ def window(value, start, end):
     return value
 
 
-def validate(plan, design, *, facts=None):
+def validate(plan, design, *, facts=None, visual_only=False):
     """Keep the annotations inside the existing executable film clock."""
     cuts = {cut['id']: cut for cut in plan['shots']}
     actions = {action['id']: action for action in plan['actions']}
@@ -378,9 +406,15 @@ def validate(plan, design, *, facts=None):
         for span in row['increments']:
             window(span['frames'], start, end)
             if (not text_fields(span, ('id', 'discovery', 'evidence'))
-                    or (facts is not None and span.get('knowledge_id') not in facts)
+                    or (facts is not None and (not visual_only or 'visual' in span)
+                        and span.get('knowledge_id') not in facts)
                     or ('speech_id' in span and span['speech_id'] not in speech)):
                 raise ValueError(f'Invalid information increment in {sid}')
+            if 'visual' in span:
+                visual = span['visual']
+                if (not text_fields(visual, ('target', 'action', 'payoff'))
+                        or ('action_id' in visual and visual['action_id'] not in cut.get('action_views', {}))):
+                    raise ValueError(f'Invalid visual observation for {span["id"]} in {sid}')
         for span in row['observation']:
             window(span['frames'], start, end)
             if not text_fields(span, ('task', 'evidence')):
@@ -457,7 +491,8 @@ def measure_event(event, cut, states):
             'motion_ranges': list(intervals(changes, before + 1 - offset))}
 
 
-def analyze(media, plan, design, *, measured=None, states=(), inputs=None, wait_seconds=1.0):
+def analyze(media, plan, design, *, measured=None, states=(), inputs=None, wait_seconds=1.0,
+            discoveries=None):
     """Report authored semantics and technical observations with their evidence scope."""
     from .video_review import finding
     validate(plan, design)
@@ -469,6 +504,7 @@ def analyze(media, plan, design, *, measured=None, states=(), inputs=None, wait_
     state_by_id = {(row['shot_id'], row['action_id'], row['id']): row for row in states}
     findings, shots, events = [], [], []
     known = set()
+    discoveries = discoveries or {}
     wait_frames = math.ceil(wait_seconds * joint.FPS)
     action_by_id = {row['id']: row for row in plan['actions']}
 
@@ -491,12 +527,24 @@ def analyze(media, plan, design, *, measured=None, states=(), inputs=None, wait_
         increments = []
         for span in row['increments']:
             frames = span['frames']
-            if span['id'] in known:
+            discovery = discoveries.get(span.get('knowledge_id'))
+            identity = discovery['id'] if discovery else span['id']
+            repeated = identity in known
+            if repeated:
                 flag('repeated_information', frames, span['discovery'], 'remove_repetition', sid)
             else:
                 cover(frames)
-                increments.append(dict(span, time_range=time_range(frames)))
-                known.add(span['id'])
+                known.add(identity)
+            if not repeated or 'visual' in span:
+                result = dict(span, time_range=time_range(frames))
+                if discovery:
+                    result.update(research=discovery, repeated=repeated)
+                increments.append(result)
+            if span.get('speech_id') in measured_speech:
+                speech_start, speech_end = measured_speech[span['speech_id']]['time_range']
+                start_seconds, end_seconds = time_range(frames)
+                if speech_start >= end_seconds or speech_end <= start_seconds:
+                    flag('speech_discovery_mismatch', frames, span['discovery'], 'revise_narration', sid)
         for observation in row['observation']:
             cover(observation['frames'])
         shot_events = []
@@ -611,8 +659,10 @@ def episode_diagnostics(media, document, count, measured, intervals):
                                        samples=samples[::motion['substeps']]))
         result = analyze(media, dict(plan, shots=cuts, frame_count=count),
                          {cut['id']: authored[cut['id']] for cut in cuts},
-                         measured={'speech': measured_rows}, states=states)
-        starts = sorted(span['frames'][0] for shot in result['shots'] for span in shot['information_increments'])
+                         measured={'speech': measured_rows}, states=states,
+                         discoveries={row['id']: row for row in document.get('creative', {}).get('discoveries', ())})
+        starts = sorted(span['frames'][0] for shot in result['shots']
+                        for span in shot['information_increments'] if not span.get('repeated'))
         report['discovery_gaps_seconds'] = [(end - start) / joint.FPS
                                             for start, end in zip([0, *starts], [*starts, count])]
         report['direction'] = result
