@@ -125,21 +125,60 @@
         }
       }
     },
-    "973cff6f7230562884feea1ff9ab9ff90fa6450e085e6d5140a7f1c92db7d1a4": {
+    "75bc6ba92f16eccfd28f04a3dd7ca1f02abc7de4cebb177f9de1b287ed4a3611": {
       "kind": "core",
       "relations": {
         "pneumatic": {
           "channels": [
             "gate",
             "intake",
-            "outlet"
+            "outlet",
+            "piston"
           ],
           "source_events": [
             {
               "ranges": {
+                "piston": [
+                  1.149,
+                  1.155
+                ],
                 "gate": [
                   0.28,
                   0.291
+                ],
+                "intake": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "piston": [
+                  1.166,
+                  1.19
+                ],
+                "gate": [
+                  0.25,
+                  0.291
+                ],
+                "intake": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "piston": [
+                  1.37,
+                  1.51
+                ],
+                "gate": [
+                  -0.001,
+                  0.001
                 ],
                 "intake": [
                   -0.001,

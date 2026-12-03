@@ -333,6 +333,18 @@
       "title": "Jacobs 有钥匙钻夹头维修手册",
       "location": "https://www.jacobschuck.com/uploads/ueditor/file/20200604/1591240255333432.pdf",
       "finding": "第 1 页和图 E–G 说明外套、两半螺母、三爪牙位与安装顺序。"
+    },
+    "park_pfp8": {
+      "kind": "manufacturer",
+      "title": "Park Tool PFP-8 落地打气筒及备件图",
+      "location": "https://www.parktool.com/en-us/product/home-mechanic-floor-pump-pfp-8",
+      "finding": "原厂规格说明把手、软管、底座表和常用气嘴。零件图第 3 项标出活塞密封圈。"
+    },
+    "yamaha_grand_action": {
+      "kind": "manufacturer",
+      "title": "Yamaha 三角钢琴的击弦机与复奏",
+      "location": "https://www.yamaha.com/en/musical_instrument_guide/piano/mechanism/mechanism003.html",
+      "finding": "原厂文字与示范呈现琴键部分回位后的再次击弦，以及松键后制音毡接触琴弦。"
     }
   },
   "future": [
@@ -2771,6 +2783,57 @@
       "local_film": "output/jacobs-chuck/三个夹爪怎么把钻头夹在正中心-换钻镜头优化版.mp4",
       "local_film_on": "2026-12-03",
       "status_evidence": "66 秒 1080p 优化版已通过机械和技术检查。用户确认原片配音，优化版复用同一音轨。修订画面待用户确认。"
+    },
+    {
+      "id": "floor-pump",
+      "name": "落地自行车打气筒",
+      "aliases": [
+        "自行车打气筒",
+        "Park Tool PFP-8"
+      ],
+      "status": "completed",
+      "applications": [
+        "骑行户外"
+      ],
+      "principles": [
+        "流体机械",
+        "密封",
+        "力的转换"
+      ],
+      "question": "往上拉，为什么轮胎里的气不会被抽走？",
+      "sources": [
+        "park_pfp8",
+        "ops"
+      ],
+      "first_discovery": "活塞压缩在先，足够的压差打开出口才向轮胎送气。",
+      "technical_evidence": "同型外观与活塞密封圈依据原厂，气路用单作用泵教学模型示意。",
+      "status_evidence": "66 秒 1080p 本地候选。来源和运动技术检查完成，原速连续观看、实听及独立验收 UNKNOWN。",
+      "local_film": "output/floor-pump/自行车打气筒-candidate.mp4",
+      "local_film_on": "2026-12-03"
+    },
+    {
+      "id": "grand-piano-action",
+      "name": "三角钢琴击弦机",
+      "aliases": [
+        "钢琴复奏机构",
+        "琴键部分回位后复奏"
+      ],
+      "status": "researching",
+      "applications": [
+        "精密仪器"
+      ],
+      "principles": [
+        "传动",
+        "运动转换",
+        "精密控制"
+      ],
+      "question": "同一琴键为什么不用完全抬起也能再次击弦？",
+      "sources": [
+        "yamaha_grand_action"
+      ],
+      "first_discovery": "部分松键后槌头就能准备下一击，琴键尚未回到原高度。",
+      "technical_evidence": "原厂图示支持作用。实际型号和连击全过程的接触面待核。",
+      "status_evidence": "内容设计泛化验证已完成 Research、Treatment、Blueprint 草案。"
     }
   ]
 }

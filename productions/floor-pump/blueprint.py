@@ -28,6 +28,10 @@ def binding(name):
     return {'path': name, 'sha256': filehash(HERE / name)}
 
 
+def scene_for(sid):
+    return 'scene_return.py' if sid == 'refill' else 'scene.py'
+
+
 def picture_and_speech(*, actions=False):
     plan = dict(shots=[], actions=[], narration=[])
     cursor = 0
@@ -37,7 +41,7 @@ def picture_and_speech(*, actions=False):
         if actions:
             shot['action_views'] = {sid: 0}
             plan['actions'].append(dict(id=sid, start_frame=cursor, end_frame=end,
-                                        source_start_frame=0, source=binding('scene.py'),
+                                        source_start_frame=0, source=binding(scene_for(sid)),
                                         start_state=target, end_state=change,
                                         curve='按同一源动作时钟运行', constraints='核对活塞、阀瓣和方向状态'))
         plan['shots'].append(shot)
@@ -75,7 +79,9 @@ EVENTS = {
     'seal': [{'piston': [6.36,6.401]}, {'piston': [2.81,2.89]}],
     'threshold': [{'piston': [4.1,4.9], 'gate': [-.001,.001], 'outlet': [0,0]},
                   {'gate': [.28,.291], 'outlet': [1,1]}],
-    'refill': [{'gate': [.28,.291], 'intake': [-.001,.001]},
+    'refill': [{'piston': [1.149,1.155], 'gate': [.28,.291], 'intake': [-.001,.001]},
+               {'piston': [1.166,1.19], 'gate': [.25,.291], 'intake': [-.001,.001]},
+               {'piston': [1.37,1.51], 'gate': [-.001,.001], 'intake': [-.001,.001]},
                {'gate': [-.001,.001], 'intake': [.25,.261], 'outlet': [0,0]}],
     'without-check': [{'other_removed': [-.001,.001]},
                       {'other_removed': [.53,.541], 'other_outlet': [1,1], 'outlet': [0,0]}],
@@ -105,8 +111,12 @@ def build():
                             expectation='验证封闭行程、阀的开闭、流向时序和对照中的共同活塞位移。')}, shots={})
     for i, ((sid, seconds, lines, target, change), slot) in enumerate(zip(SPECS, plan['shots'], strict=True)):
         start, end = slot['start_frame'], slot['end_frame']
-        cut = dict(id=sid, scene='scene.py', scene_shot=i, frames=end-start,
-                   scene_inputs=['../quarter-turn-faucet/scene.py', '../../blender/cinematic.py'],
+        scene = scene_for(sid)
+        inputs = ['../quarter-turn-faucet/scene.py', '../../blender/cinematic.py']
+        if scene != 'scene.py':
+            inputs.append('scene.py')
+        cut = dict(id=sid, scene=scene, scene_shot=i, frames=end-start,
+                   scene_inputs=inputs,
                    labels=[[.12, seconds-.1, LABELS[sid]]], mechanics={'evidence': research['path']})
         cuts.append(cut)
         signature = shot_signature(HERE, dict(cut, source_start_frame=0), i, '\n'.join(lines))

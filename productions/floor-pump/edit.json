@@ -68,12 +68,13 @@
     },
     {
       "id": "refill",
-      "scene": "scene.py",
+      "scene": "scene_return.py",
       "scene_shot": 3,
       "frames": 270,
       "scene_inputs": [
         "../quarter-turn-faucet/scene.py",
-        "../../blender/cinematic.py"
+        "../../blender/cinematic.py",
+        "scene.py"
       ],
       "labels": [
         [
