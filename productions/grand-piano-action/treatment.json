@@ -1,66 +1,171 @@
 {
-  "question": "同一个钢琴键不用抬到底，为什么还能弹出第二声？",
-  "modes": [
-    "因果追踪",
-    "方案对比",
-    "故障探索"
-  ],
+  "question": "三角钢琴的琴键没抬到底，为什么还能再响一声？",
   "sections": [
     {
       "discovery": "strike",
-      "why": "给击弦和再次击弦一个共同参照。",
-      "connection": "槌从弦边落下，第二次按下时它已经准备好了吗？",
+      "why": "把键前端的下移接到琴槌向上。",
+      "connection": "需要让弦振动，谁让琴槌适时脱离手指？",
       "reveal": {
-        "shot": "strike",
+        "shot": "jack-drive",
         "frames": [
-          30,
-          210
+          312,
+          426
         ],
-        "target": "琴键、琴槌和同一根弦",
-        "action": "同景中键前端下移、槌头上升、接触后离弦。"
-      }
+        "target": "黑色顶杆顶部、红色滚轮和槌柄",
+        "action": "抬升的顶杆沿滚轮下缘把琴槌送向琴弦。",
+        "action_id": "strike-jack-drive"
+      },
+      "observation": [
+        {
+          "shot": "lever",
+          "frames": [
+            225,
+            312
+          ],
+          "target": "长琴键、键中支点和后方琴槌",
+          "action": "键前端下沉，支点另一侧抬起并带动后方机构。",
+          "action_id": "strike-lever"
+        }
+      ]
+    },
+    {
+      "discovery": "escape",
+      "why": "说明手指持续按住时弦仍可自由振动。",
+      "connection": "槌已经脱手，回落时怎样接住它？",
+      "reveal": {
+        "shot": "free-flight",
+        "frames": [
+          632,
+          709
+        ],
+        "target": "同一槌头顶端与上方琴弦的间隙",
+        "action": "琴槌到达弦面后弹离，蓝色触弦标记及波形显出结果。",
+        "action_id": "escape-free-flight"
+      },
+      "observation": [
+        {
+          "shot": "string-clearance",
+          "frames": [
+            522,
+            543
+          ],
+          "target": "弦下的白色槌头与弦上的制音毡",
+          "action": "留出可见高度，说明向上击弦与上方制音是两个动作。",
+          "action_id": "escape-string-clearance"
+        },
+        {
+          "shot": "let-off",
+          "frames": [
+            543,
+            632
+          ],
+          "target": "顶杆的短臂、固定挡钮和槌柄滚轮",
+          "action": "镜头同时保留短臂与滚轮。顶杆侧摆，顶部退出滚轮下方。",
+          "action_id": "escape-let-off"
+        }
+      ]
+    },
+    {
+      "discovery": "catch",
+      "why": "隔离第一次落槌和下一次复奏。",
+      "connection": "接住的槌还离顶杆太近，怎样腾出空间？",
+      "reveal": {
+        "shot": "backcheck",
+        "frames": [
+          730,
+          894
+        ],
+        "target": "落回的槌尾与浅绿色接槌木",
+        "action": "键保持压下，槌尾回落并进入接槌木的接触位置。",
+        "action_id": "catch-backcheck"
+      },
+      "observation": []
     },
     {
       "discovery": "reset",
-      "why": "解释等待完整回位为何可以省去。",
-      "connection": "用同一组按键输入检验是否多击一次。",
+      "why": "把半抬键变成第二击前的实际几何条件。",
+      "connection": "只失去这项支承时，相同输入还能再击吗？",
       "reveal": {
-        "shot": "reset",
+        "shot": "reset-fork",
         "frames": [
-          270,
-          570
+          1040,
+          1210
         ],
-        "target": "琴键起点与槌头中途被托住的位置",
-        "action": "按后少量松手，跟住复奏杠杆接住回落的槌。"
-      }
+        "target": "从红色滚轮两侧托住槌柄的复奏杆",
+        "action": "支承后出现间隙，黑色顶杆从一个侧位钻回滚轮底下。",
+        "action_id": "reset-reset-fork"
+      },
+      "observation": [
+        {
+          "shot": "release",
+          "frames": [
+            972,
+            1040
+          ],
+          "target": "接槌木和槌柄滚轮",
+          "action": "部分松键时下方接槌木下降，上方槌柄仍留在半程。",
+          "action_id": "reset-release"
+        }
+      ]
     },
     {
       "discovery": "compare",
-      "why": "把连击来自手更快还是机构更早准备好区分开。",
-      "connection": "琴槌负责放开弦，声音还需要另一部件负责终止。",
+      "why": "由同一输入和第二次触弦的差异判断复奏杆的功能。",
+      "connection": "发出下一声之后，谁决定上一声何时收住？",
       "reveal": {
-        "shot": "compare",
+        "shot": "same-input",
         "frames": [
-          630,
-          930
+          1272,
+          1491
         ],
-        "target": "两边共用按键轨迹及琴弦",
-        "action": "两边先有第一击，部分回位后仅现代动作出现第二次接触。"
-      }
+        "target": "两套同尺度单键、琴槌与两组弦",
+        "action": "两组第一击都画出接触圈，第二次输入只有上方出现接触圈。",
+        "action_id": "compare-same-input"
+      },
+      "observation": []
     },
     {
       "discovery": "mute",
-      "why": "解释手指保持和完全释放时声音为何不同。",
-      "connection": "回到同一琴键，把击弦、复奏、停声串起来。",
+      "why": "在同一根弦上区分击弦、持续振动和制音。",
+      "connection": "右踏板能否让制音毡脱离琴键位置的限制？",
       "reveal": {
-        "shot": "mute",
+        "shot": "damper",
         "frames": [
-          990,
-          1230
+          1521,
+          1741
         ],
-        "target": "从上下两侧夹看的同一根弦",
-        "action": "槌已落回，制音毡稍后从上方接触，定性振动随后消失。"
-      }
+        "target": "三根弦上方的制音毡",
+        "action": "完全松开时白毡落到弦上，蓝色波形消失。",
+        "action_id": "mute-damper"
+      },
+      "observation": []
+    },
+    {
+      "discovery": "pedal",
+      "why": "解释同样松开手指为什么仍可延长声音。",
+      "connection": "用同一根弦完成同输入、不同制音结果的比较。",
+      "reveal": {
+        "shot": "sustain",
+        "frames": [
+          1873,
+          1990
+        ],
+        "target": "同一组琴弦的弹起琴槌、制音毡与波形",
+        "action": "松键后制音毡仍悬在弦上，蓝色波形继续。",
+        "action_id": "pedal-sustain"
+      },
+      "observation": [
+        {
+          "shot": "pedal-link",
+          "frames": [
+            1791,
+            1873
+          ],
+          "target": "三踏板中的右踏板及竖直推杆",
+          "action": "右踏板下降，金色推杆上行，另外两只踏板给出不动参照。",
+          "action_id": "pedal-pedal-link"
+        }
+      ]
     }
   ]
 }

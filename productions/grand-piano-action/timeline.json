@@ -1,0 +1,838 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "grand",
+        "start_frame": 0,
+        "end_frame": 93,
+        "source_start_frame": 0,
+        "action_views": {
+          "opening-grand": 0
+        }
+      },
+      {
+        "id": "keys",
+        "start_frame": 93,
+        "end_frame": 192,
+        "source_start_frame": 0,
+        "action_views": {
+          "opening-keys": 0
+        }
+      },
+      {
+        "id": "lever",
+        "start_frame": 192,
+        "end_frame": 312,
+        "source_start_frame": 0,
+        "action_views": {
+          "strike-lever": 0
+        }
+      },
+      {
+        "id": "jack-drive",
+        "start_frame": 312,
+        "end_frame": 435,
+        "source_start_frame": 0,
+        "action_views": {
+          "strike-jack-drive": 0
+        }
+      },
+      {
+        "id": "string-clearance",
+        "start_frame": 435,
+        "end_frame": 543,
+        "source_start_frame": 0,
+        "action_views": {
+          "escape-string-clearance": 0
+        }
+      },
+      {
+        "id": "let-off",
+        "start_frame": 543,
+        "end_frame": 632,
+        "source_start_frame": 0,
+        "action_views": {
+          "escape-let-off": 0
+        }
+      },
+      {
+        "id": "free-flight",
+        "start_frame": 632,
+        "end_frame": 717,
+        "source_start_frame": 0,
+        "action_views": {
+          "escape-free-flight": 0
+        }
+      },
+      {
+        "id": "backcheck",
+        "start_frame": 717,
+        "end_frame": 912,
+        "source_start_frame": 0,
+        "action_views": {
+          "catch-backcheck": 0
+        }
+      },
+      {
+        "id": "release",
+        "start_frame": 912,
+        "end_frame": 1040,
+        "source_start_frame": 0,
+        "action_views": {
+          "reset-release": 0
+        }
+      },
+      {
+        "id": "reset-fork",
+        "start_frame": 1040,
+        "end_frame": 1230,
+        "source_start_frame": 0,
+        "action_views": {
+          "reset-reset-fork": 0
+        }
+      },
+      {
+        "id": "same-input",
+        "start_frame": 1230,
+        "end_frame": 1503,
+        "source_start_frame": 0,
+        "action_views": {
+          "compare-same-input": 0
+        }
+      },
+      {
+        "id": "damper",
+        "start_frame": 1503,
+        "end_frame": 1752,
+        "source_start_frame": 0,
+        "action_views": {
+          "mute-damper": 0
+        }
+      },
+      {
+        "id": "pedal-link",
+        "start_frame": 1752,
+        "end_frame": 1873,
+        "source_start_frame": 0,
+        "action_views": {
+          "pedal-pedal-link": 0
+        }
+      },
+      {
+        "id": "sustain",
+        "start_frame": 1873,
+        "end_frame": 2004,
+        "source_start_frame": 0,
+        "action_views": {
+          "pedal-sustain": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "10b9fec70af2473f99b88db9ef1bf2ea449ea26930cbffbff1a5f2ad94e2469d"
+        },
+        "start_state": "同一白键下沉、回到半途、再次下沉",
+        "end_state": "键盘和三角琴整机建立题面，抽出正在动的单键。",
+        "curve": "连续的单键状态，观察机位沿同一段动作时钟切换。",
+        "constraints": "保持真实接触拓扑。用定性位移说明，尺寸和速度为示意。",
+        "id": "opening-grand",
+        "start_frame": 0,
+        "end_frame": 93
+      },
+      {
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "10b9fec70af2473f99b88db9ef1bf2ea449ea26930cbffbff1a5f2ad94e2469d"
+        },
+        "start_state": "同一白键下沉、回到半途、再次下沉",
+        "end_state": "键盘和三角琴整机建立题面，抽出正在动的单键。",
+        "curve": "连续的单键状态，观察机位沿同一段动作时钟切换。",
+        "constraints": "保持真实接触拓扑。用定性位移说明，尺寸和速度为示意。",
+        "id": "opening-keys",
+        "start_frame": 93,
+        "end_frame": 192
+      },
+      {
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "10b9fec70af2473f99b88db9ef1bf2ea449ea26930cbffbff1a5f2ad94e2469d"
+        },
+        "start_state": "琴键支点、顶杆和槌柄",
+        "end_state": "键前端下沉时，后端、联动杆和琴槌向上运动。",
+        "curve": "连续的单键状态，观察机位沿同一段动作时钟切换。",
+        "constraints": "保持真实接触拓扑。用定性位移说明，尺寸和速度为示意。",
+        "id": "strike-lever",
+        "start_frame": 192,
+        "end_frame": 312
+      },
+      {
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "10b9fec70af2473f99b88db9ef1bf2ea449ea26930cbffbff1a5f2ad94e2469d"
+        },
+        "start_state": "琴键支点、顶杆和槌柄",
+        "end_state": "键前端下沉时，后端、联动杆和琴槌向上运动。",
+        "curve": "连续的单键状态，观察机位沿同一段动作时钟切换。",
+        "constraints": "保持真实接触拓扑。用定性位移说明，尺寸和速度为示意。",
+        "id": "strike-jack-drive",
+        "start_frame": 312,
+        "end_frame": 435
+      },
+      {
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "10b9fec70af2473f99b88db9ef1bf2ea449ea26930cbffbff1a5f2ad94e2469d"
+        },
+        "start_state": "顶杆短臂、挡钮、槌头和弦间的最后一段空隙",
+        "end_state": "先看顶杆侧摆，再看脱离后的触弦、回弹和弦振。",
+        "curve": "连续的单键状态，观察机位沿同一段动作时钟切换。",
+        "constraints": "保持真实接触拓扑。用定性位移说明，尺寸和速度为示意。",
+        "id": "escape-string-clearance",
+        "start_frame": 435,
+        "end_frame": 543
+      },
+      {
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "10b9fec70af2473f99b88db9ef1bf2ea449ea26930cbffbff1a5f2ad94e2469d"
+        },
+        "start_state": "顶杆短臂、挡钮、槌头和弦间的最后一段空隙",
+        "end_state": "先看顶杆侧摆，再看脱离后的触弦、回弹和弦振。",
+        "curve": "连续的单键状态，观察机位沿同一段动作时钟切换。",
+        "constraints": "保持真实接触拓扑。用定性位移说明，尺寸和速度为示意。",
+        "id": "escape-let-off",
+        "start_frame": 543,
+        "end_frame": 632
+      },
+      {
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "10b9fec70af2473f99b88db9ef1bf2ea449ea26930cbffbff1a5f2ad94e2469d"
+        },
+        "start_state": "顶杆短臂、挡钮、槌头和弦间的最后一段空隙",
+        "end_state": "先看顶杆侧摆，再看脱离后的触弦、回弹和弦振。",
+        "curve": "连续的单键状态，观察机位沿同一段动作时钟切换。",
+        "constraints": "保持真实接触拓扑。用定性位移说明，尺寸和速度为示意。",
+        "id": "escape-free-flight",
+        "start_frame": 632,
+        "end_frame": 717
+      },
+      {
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "10b9fec70af2473f99b88db9ef1bf2ea449ea26930cbffbff1a5f2ad94e2469d"
+        },
+        "start_state": "回落的槌尾和接槌木",
+        "end_state": "键维持压下，回落槌尾在弦下方进入接槌位置。",
+        "curve": "连续的单键状态，观察机位沿同一段动作时钟切换。",
+        "constraints": "保持真实接触拓扑。用定性位移说明，尺寸和速度为示意。",
+        "id": "catch-backcheck",
+        "start_frame": 717,
+        "end_frame": 912
+      },
+      {
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "10b9fec70af2473f99b88db9ef1bf2ea449ea26930cbffbff1a5f2ad94e2469d"
+        },
+        "start_state": "接槌木、复奏杆、顶杆与同一槌柄滚轮",
+        "end_state": "轻抬键让出槌尾，复奏杆支承滚轮，顶杆回到滚轮下。",
+        "curve": "连续的单键状态，观察机位沿同一段动作时钟切换。",
+        "constraints": "保持真实接触拓扑。用定性位移说明，尺寸和速度为示意。",
+        "id": "reset-release",
+        "start_frame": 912,
+        "end_frame": 1040
+      },
+      {
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "10b9fec70af2473f99b88db9ef1bf2ea449ea26930cbffbff1a5f2ad94e2469d"
+        },
+        "start_state": "接槌木、复奏杆、顶杆与同一槌柄滚轮",
+        "end_state": "轻抬键让出槌尾，复奏杆支承滚轮，顶杆回到滚轮下。",
+        "curve": "连续的单键状态，观察机位沿同一段动作时钟切换。",
+        "constraints": "保持真实接触拓扑。用定性位移说明，尺寸和速度为示意。",
+        "id": "reset-reset-fork",
+        "start_frame": 1040,
+        "end_frame": 1230
+      },
+      {
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "10b9fec70af2473f99b88db9ef1bf2ea449ea26930cbffbff1a5f2ad94e2469d"
+        },
+        "start_state": "上下两个同尺度动作使用相同按键位移和弦高",
+        "end_state": "上方顶杆归位后产生第二次触弦，下方未归位。",
+        "curve": "连续的单键状态，观察机位沿同一段动作时钟切换。",
+        "constraints": "保持真实接触拓扑。用定性位移说明，尺寸和速度为示意。",
+        "id": "compare-same-input",
+        "start_frame": 1230,
+        "end_frame": 1503
+      },
+      {
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "10b9fec70af2473f99b88db9ef1bf2ea449ea26930cbffbff1a5f2ad94e2469d"
+        },
+        "start_state": "同一组弦与上下方的制音器和槌头",
+        "end_state": "槌头离弦后振动继续，完全松键时制音毡合上弦线。",
+        "curve": "连续的单键状态，观察机位沿同一段动作时钟切换。",
+        "constraints": "保持真实接触拓扑。用定性位移说明，尺寸和速度为示意。",
+        "id": "mute-damper",
+        "start_frame": 1503,
+        "end_frame": 1752
+      },
+      {
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "10b9fec70af2473f99b88db9ef1bf2ea449ea26930cbffbff1a5f2ad94e2469d"
+        },
+        "start_state": "右踏板操作与同一组弦的制音器状态",
+        "end_state": "通过相同松键动作，看到右踏板按下时制音器仍然抬起。",
+        "curve": "连续的单键状态，观察机位沿同一段动作时钟切换。",
+        "constraints": "保持真实接触拓扑。用定性位移说明，尺寸和速度为示意。",
+        "id": "pedal-pedal-link",
+        "start_frame": 1752,
+        "end_frame": 1873
+      },
+      {
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "10b9fec70af2473f99b88db9ef1bf2ea449ea26930cbffbff1a5f2ad94e2469d"
+        },
+        "start_state": "右踏板操作与同一组弦的制音器状态",
+        "end_state": "通过相同松键动作，看到右踏板按下时制音器仍然抬起。",
+        "curve": "连续的单键状态，观察机位沿同一段动作时钟切换。",
+        "constraints": "保持真实接触拓扑。用定性位移说明，尺寸和速度为示意。",
+        "id": "pedal-sustain",
+        "start_frame": 1873,
+        "end_frame": 2004
+      }
+    ],
+    "narration": [
+      {
+        "id": "opening-1",
+        "start_frame": 0,
+        "deadline_frame": 92,
+        "text": "三角钢琴上，同一个键可以连弹。",
+        "knowledge_ids": [
+          "opening"
+        ]
+      },
+      {
+        "id": "opening-2",
+        "start_frame": 92,
+        "deadline_frame": 190,
+        "text": "键还没抬到底，第二下怎么打出来的？",
+        "knowledge_ids": [
+          "opening"
+        ]
+      },
+      {
+        "id": "strike-1",
+        "start_frame": 196,
+        "deadline_frame": 308,
+        "text": "按下这一头，琴键的另一头就翘起来。",
+        "knowledge_ids": [
+          "strike"
+        ]
+      },
+      {
+        "id": "strike-2",
+        "start_frame": 308,
+        "deadline_frame": 430,
+        "text": "顶杆托着槌柄往上送，琴槌从下面去敲弦。",
+        "knowledge_ids": [
+          "strike"
+        ]
+      },
+      {
+        "id": "escape-1",
+        "start_frame": 439,
+        "deadline_frame": 539,
+        "text": "琴槌顶着弦，弦就振不起来。",
+        "knowledge_ids": [
+          "escape"
+        ]
+      },
+      {
+        "id": "escape-2",
+        "start_frame": 539,
+        "deadline_frame": 631,
+        "text": "快碰到弦时，顶杆先被挡钮拨开。",
+        "knowledge_ids": [
+          "escape"
+        ]
+      },
+      {
+        "id": "escape-3",
+        "start_frame": 632,
+        "deadline_frame": 713,
+        "text": "琴槌飞过去，敲一下就弹开。",
+        "knowledge_ids": [
+          "escape"
+        ]
+      },
+      {
+        "id": "catch-1",
+        "start_frame": 722,
+        "deadline_frame": 811,
+        "text": "手指还压着，琴槌落下来，",
+        "knowledge_ids": [
+          "catch"
+        ]
+      },
+      {
+        "id": "catch-2",
+        "start_frame": 811,
+        "deadline_frame": 908,
+        "text": "键尾这块接槌木，把槌尾接在半路。",
+        "knowledge_ids": [
+          "catch"
+        ]
+      },
+      {
+        "id": "reset-1",
+        "start_frame": 916,
+        "deadline_frame": 1013,
+        "text": "手指只松一点，接槌木就让开了。",
+        "knowledge_ids": [
+          "reset"
+        ]
+      },
+      {
+        "id": "reset-2",
+        "start_frame": 1014,
+        "deadline_frame": 1124,
+        "text": "带弹簧的复奏杆接手，托住槌柄。",
+        "knowledge_ids": [
+          "reset"
+        ]
+      },
+      {
+        "id": "reset-3",
+        "start_frame": 1125,
+        "deadline_frame": 1226,
+        "text": "腾出的这条缝，刚好让顶杆钻回去。",
+        "knowledge_ids": [
+          "reset"
+        ]
+      },
+      {
+        "id": "compare-1",
+        "start_frame": 1234,
+        "deadline_frame": 1352,
+        "text": "都松到半路。下面撤掉复奏支承。",
+        "knowledge_ids": [
+          "compare"
+        ]
+      },
+      {
+        "id": "compare-2",
+        "start_frame": 1353,
+        "deadline_frame": 1499,
+        "text": "再按一次，上面打出第二下，下面的顶杆还顶不到槌。",
+        "knowledge_ids": [
+          "compare"
+        ]
+      },
+      {
+        "id": "mute-1",
+        "start_frame": 1507,
+        "deadline_frame": 1624,
+        "text": "槌已经弹开了，按着键，弦还在振。",
+        "knowledge_ids": [
+          "mute"
+        ]
+      },
+      {
+        "id": "mute-2",
+        "start_frame": 1625,
+        "deadline_frame": 1748,
+        "text": "再把手松开，弦上方的制音毡才落下去。",
+        "knowledge_ids": [
+          "mute"
+        ]
+      },
+      {
+        "id": "pedal-1",
+        "start_frame": 1756,
+        "deadline_frame": 1872,
+        "text": "换成踩着右踏板，再松开琴键。",
+        "knowledge_ids": [
+          "pedal"
+        ]
+      },
+      {
+        "id": "pedal-2",
+        "start_frame": 1874,
+        "deadline_frame": 1999,
+        "text": "制音毡被抬着。同一根弦，就能接着响。",
+        "knowledge_ids": [
+          "pedal"
+        ]
+      }
+    ],
+    "frame_count": 2004
+  },
+  "pacing": {
+    "grand": {
+      "watch_task": "三角琴琴箱、打开的琴盖和一排琴键",
+      "camera_reason": "保留键盘与整琴的相对位置，给连续按键一个产品参照。",
+      "mechanical_event": "保留键盘与整琴的相对位置，给连续按键一个产品参照。",
+      "exit_condition": "可见状态变化完成。",
+      "observation": [],
+      "increments": [],
+      "events": []
+    },
+    "keys": {
+      "watch_task": "键盘中部正在起落的白键",
+      "camera_reason": "同一白键部分回位后再按下，两侧邻键保持静止。",
+      "mechanical_event": "同一白键部分回位后再按下，两侧邻键保持静止。",
+      "exit_condition": "可见状态变化完成。",
+      "observation": [],
+      "increments": [],
+      "events": []
+    },
+    "lever": {
+      "watch_task": "长琴键、键中支点和后方琴槌",
+      "camera_reason": "键前端下沉，支点另一侧抬起并带动后方机构。",
+      "mechanical_event": "键前端下沉，支点另一侧抬起并带动后方机构。",
+      "exit_condition": "可见状态变化完成。",
+      "observation": [],
+      "increments": [],
+      "events": []
+    },
+    "jack-drive": {
+      "watch_task": "黑色顶杆顶部、红色滚轮和槌柄",
+      "camera_reason": "抬升的顶杆沿滚轮下缘把琴槌送向琴弦。",
+      "mechanical_event": "抬升的顶杆沿滚轮下缘把琴槌送向琴弦。",
+      "exit_condition": "可见状态变化完成。",
+      "observation": [],
+      "increments": [],
+      "events": []
+    },
+    "string-clearance": {
+      "watch_task": "弦下的白色槌头与弦上的制音毡",
+      "camera_reason": "留出可见高度，说明向上击弦与上方制音是两个动作。",
+      "mechanical_event": "留出可见高度，说明向上击弦与上方制音是两个动作。",
+      "exit_condition": "可见状态变化完成。",
+      "observation": [],
+      "increments": [],
+      "events": []
+    },
+    "let-off": {
+      "watch_task": "顶杆的短臂、固定挡钮和槌柄滚轮",
+      "camera_reason": "镜头同时保留短臂与滚轮。顶杆侧摆，顶部退出滚轮下方。",
+      "mechanical_event": "镜头同时保留短臂与滚轮。顶杆侧摆，顶部退出滚轮下方。",
+      "exit_condition": "可见状态变化完成。",
+      "observation": [],
+      "increments": [],
+      "events": []
+    },
+    "free-flight": {
+      "watch_task": "同一槌头顶端与上方琴弦的间隙",
+      "camera_reason": "琴槌到达弦面后弹离，蓝色触弦标记及波形显出结果。",
+      "mechanical_event": "琴槌到达弦面后弹离，蓝色触弦标记及波形显出结果。",
+      "exit_condition": "可见状态变化完成。",
+      "observation": [],
+      "increments": [],
+      "events": []
+    },
+    "backcheck": {
+      "watch_task": "落回的槌尾与浅绿色接槌木",
+      "camera_reason": "键保持压下，槌尾回落并进入接槌木的接触位置。",
+      "mechanical_event": "键保持压下，槌尾回落并进入接槌木的接触位置。",
+      "exit_condition": "可见状态变化完成。",
+      "observation": [],
+      "increments": [],
+      "events": []
+    },
+    "release": {
+      "watch_task": "接槌木和槌柄滚轮",
+      "camera_reason": "部分松键时下方接槌木下降，上方槌柄仍留在半程。",
+      "mechanical_event": "部分松键时下方接槌木下降，上方槌柄仍留在半程。",
+      "exit_condition": "可见状态变化完成。",
+      "observation": [],
+      "increments": [],
+      "events": []
+    },
+    "reset-fork": {
+      "watch_task": "从红色滚轮两侧托住槌柄的复奏杆",
+      "camera_reason": "支承后出现间隙，黑色顶杆从一个侧位钻回滚轮底下。",
+      "mechanical_event": "支承后出现间隙，黑色顶杆从一个侧位钻回滚轮底下。",
+      "exit_condition": "可见状态变化完成。",
+      "observation": [],
+      "increments": [],
+      "events": []
+    },
+    "same-input": {
+      "watch_task": "两套同尺度单键、琴槌与两组弦",
+      "camera_reason": "两组第一击都画出接触圈，第二次输入只有上方出现接触圈。",
+      "mechanical_event": "两组第一击都画出接触圈，第二次输入只有上方出现接触圈。",
+      "exit_condition": "可见状态变化完成。",
+      "observation": [],
+      "increments": [],
+      "events": []
+    },
+    "damper": {
+      "watch_task": "三根弦上方的制音毡",
+      "camera_reason": "完全松开时白毡落到弦上，蓝色波形消失。",
+      "mechanical_event": "完全松开时白毡落到弦上，蓝色波形消失。",
+      "exit_condition": "可见状态变化完成。",
+      "observation": [],
+      "increments": [],
+      "events": []
+    },
+    "pedal-link": {
+      "watch_task": "三踏板中的右踏板及竖直推杆",
+      "camera_reason": "右踏板下降，金色推杆上行，另外两只踏板给出不动参照。",
+      "mechanical_event": "右踏板下降，金色推杆上行，另外两只踏板给出不动参照。",
+      "exit_condition": "可见状态变化完成。",
+      "observation": [],
+      "increments": [],
+      "events": []
+    },
+    "sustain": {
+      "watch_task": "同一组琴弦的弹起琴槌、制音毡与波形",
+      "camera_reason": "松键后制音毡仍悬在弦上，蓝色波形继续。",
+      "mechanical_event": "松键后制音毡仍悬在弦上，蓝色波形继续。",
+      "exit_condition": "可见状态变化完成。",
+      "observation": [],
+      "increments": [],
+      "events": []
+    }
+  },
+  "creative": {
+    "question": "三角钢琴的琴键没抬到底，为什么还能再响一声？",
+    "phenomenon": "同一白键在未完全回位时还能再次发声。",
+    "decision": "从琴键沿两条机械路径追到结果。先追琴槌如何脱开、接住、重置，再追制音器何时允许弦继续振动。",
+    "research": {
+      "path": "research.md",
+      "sha256": "1867d77b94d1258af9f43d41ab9b0bc71d11cdd245e62a3493628ac39a2b82dd"
+    },
+    "treatment": {
+      "path": "treatment.json",
+      "sha256": "5e9f162c887d23e16c3f9bfcdc372feee280dad6e122c5acfc1d9664b5c625d1"
+    },
+    "discoveries": [
+      {
+        "id": "strike",
+        "discovery": "琴键以支点为轴，后端抬升，顶杆在槌柄下将琴槌抬起。",
+        "relevance": "把键前端的下移接到琴槌向上。",
+        "limitations": "现代三角琴作用机理重构。行程、张弦、时间和抑制支承对照为定性示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "1867d77b94d1258af9f43d41ab9b0bc71d11cdd245e62a3493628ac39a2b82dd",
+            "source": "https://www.piano.christophersmit.com/jack.html",
+            "position": "Jack and Let-off Button，击弦前的滚轮接触"
+          }
+        ]
+      },
+      {
+        "id": "escape",
+        "discovery": "挡钮触发顶杆退出，琴槌短暂自由飞行，触弦随后离开。",
+        "relevance": "说明手指持续按住时弦仍可自由振动。",
+        "limitations": "现代三角琴作用机理重构。行程、张弦、时间和抑制支承对照为定性示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "1867d77b94d1258af9f43d41ab9b0bc71d11cdd245e62a3493628ac39a2b82dd",
+            "source": "https://www.piano.christophersmit.com/jack.html",
+            "position": "Jack and Let-off Button，脱进三幅状态"
+          }
+        ]
+      },
+      {
+        "id": "catch",
+        "discovery": "键保持按下时，接槌木接住回落的槌尾，限制回跳。",
+        "relevance": "隔离第一次落槌和下一次复奏。",
+        "limitations": "现代三角琴作用机理重构。行程、张弦、时间和抑制支承对照为定性示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "1867d77b94d1258af9f43d41ab9b0bc71d11cdd245e62a3493628ac39a2b82dd",
+            "source": "https://www.piano.christophersmit.com/repetitionMech.html",
+            "position": "Repetition Mechanism 及背挡部件动作"
+          }
+        ]
+      },
+      {
+        "id": "reset",
+        "discovery": "部分松键后接槌解除，复奏杆在滚轮下支承，顶杆重新进入。",
+        "relevance": "把半抬键变成第二击前的实际几何条件。",
+        "limitations": "现代三角琴作用机理重构。行程、张弦、时间和抑制支承对照为定性示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "1867d77b94d1258af9f43d41ab9b0bc71d11cdd245e62a3493628ac39a2b82dd",
+            "source": "https://www.piano.christophersmit.com/repetitionMech.html",
+            "position": "Repetition Mechanism 动作和支承示意"
+          }
+        ]
+      },
+      {
+        "id": "compare",
+        "discovery": "部分回位可以完成复奏。对照模型抑制复奏杆支承后，展示顶杆没有重新接到滚轮。",
+        "relevance": "由同一输入和第二次触弦的差异判断复奏杆的功能。",
+        "limitations": "现代三角琴作用机理重构。行程、张弦、时间和抑制支承对照为定性示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "1867d77b94d1258af9f43d41ab9b0bc71d11cdd245e62a3493628ac39a2b82dd",
+            "source": "https://www.yamaha.com/en/musical_instrument_guide/piano/mechanism/mechanism003.html",
+            "position": "Modern action，复奏条件及定性推演"
+          }
+        ]
+      },
+      {
+        "id": "mute",
+        "discovery": "未踩延音踏板时，完全松键使制音毡从上方落弦。",
+        "relevance": "在同一根弦上区分击弦、持续振动和制音。",
+        "limitations": "现代三角琴作用机理重构。行程、张弦、时间和抑制支承对照为定性示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "1867d77b94d1258af9f43d41ab9b0bc71d11cdd245e62a3493628ac39a2b82dd",
+            "source": "https://www.yamaha.com/en/musical_instrument_guide/piano/mechanism/mechanism003.html",
+            "position": "Muting the Sound Is Also Important"
+          }
+        ]
+      },
+      {
+        "id": "pedal",
+        "discovery": "右延音踏板抬起制音器，松开琴键之后对应琴弦仍可自由振动。",
+        "relevance": "解释同样松开手指为什么仍可延长声音。",
+        "limitations": "现代三角琴作用机理重构。行程、张弦、时间和抑制支承对照为定性示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "1867d77b94d1258af9f43d41ab9b0bc71d11cdd245e62a3493628ac39a2b82dd",
+            "source": "https://www.piano.christophersmit.com/pedals.html",
+            "position": "Damper pedal and trapwork"
+          }
+        ]
+      }
+    ],
+    "topic_selection": {
+      "decision": {
+        "topic": "grand-piano-action",
+        "mode": "exploration",
+        "decided_at": "2026-12-03T16:15:00+08:00",
+        "stock_hypothesis": "熟悉键盘的人可能对琴键只松一半仍能复奏产生兴趣。",
+        "growth_hypothesis": "独立呈现第二次触弦及延音结果，让非粉丝也能跟到后半段。",
+        "verification": "按抖音实际龄期比较第二击和制音附近的留存，记录收藏及评论的具体问题。",
+        "uncertainty": "参考现有本地快照。当前没有同题粉丝分层反馈。",
+        "compared": [
+          {
+            "topic": "grand-piano-action",
+            "content": "从按键到击弦、脱进、复奏和制音有实际状态推进。",
+            "feasibility": "有厂商动作图、剖面资料和公开接触图可支持示意重建。",
+            "disposition": "制作"
+          },
+          {
+            "topic": "lockstitch",
+            "content": "沿针、梭、挑线、送料和布面线结追踪真实工作结果。",
+            "feasibility": "Brother 手册支持操作和线迹结果，旋梭的同机芯连续接触待补。",
+            "disposition": "留作后续"
+          },
+          {
+            "topic": "watch-escapement",
+            "content": "锁止、回传能量与摆轮周期共同控制指针推进。",
+            "feasibility": "4R36 同机芯齿面和解锁接触证据还需进一步核对。",
+            "disposition": "留作后续"
+          }
+        ]
+      }
+    },
+    "selection_domain": {
+      "primary": "精密仪器",
+      "basis": "击弦机的复奏和制音",
+      "intended_audience": "看过钢琴或见过延音踏板的观众"
+    },
+    "operations": {
+      "observations": [],
+      "uncertainty": "同题粉丝及非粉丝理解数据未取得。",
+      "hypothesis": "让部分松键和有无第二击同框，检验首个回答后是否还能留住观众。",
+      "verification": "以抖音同龄留存复看第二击和制音段，记录收藏与评论。",
+      "shot_ids": [
+        "same-input",
+        "damper"
+      ]
+    }
+  },
+  "sounds": [
+    {
+      "start_frame": 650,
+      "end_frame": 676,
+      "action_id": "escape-free-flight",
+      "kind": "string_strike",
+      "event": "琴槌接近弦面的定性击弦提示",
+      "witness": {
+        "channel": "review.action.strike_gap",
+        "previous_range": [
+          0.00051,
+          0.026
+        ],
+        "range": [
+          -0.001,
+          0.0005
+        ]
+      }
+    },
+    {
+      "start_frame": 1279,
+      "end_frame": 1305,
+      "action_id": "compare-same-input",
+      "kind": "string_strike",
+      "event": "琴槌接近弦面的定性击弦提示",
+      "witness": {
+        "channel": "review.action.strike_gap",
+        "previous_range": [
+          0.00051,
+          0.026
+        ],
+        "range": [
+          -0.001,
+          0.0005
+        ]
+      }
+    },
+    {
+      "start_frame": 1414,
+      "end_frame": 1440,
+      "action_id": "compare-same-input",
+      "kind": "string_strike",
+      "event": "琴槌接近弦面的定性击弦提示",
+      "witness": {
+        "channel": "review.action.strike_gap",
+        "previous_range": [
+          0.00051,
+          0.026
+        ],
+        "range": [
+          -0.001,
+          0.0005
+        ]
+      }
+    }
+  ]
+}

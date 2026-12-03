@@ -42,7 +42,7 @@
 | 题材 | 旧方案 | 本轮新方案 | 理解成本与画面判断 |
 | --- | --- | --- | --- |
 | 落地自行车打气筒 | 整机使用 → 露出活塞杆与密封 → 下压送气 → 上提复位 → 重做一轮。有效知识是手柄带动活塞和两行程。 | 从上拉为何不抽气追下压密封、压力够不够、回程封出口、外界补气。拿掉唯一的出口止回元件后观察同输入的差异，再只改变下游压力，解释为什么后段费力。回到表盘。 | 在同一筒体和左右方向建立参照。相比逐个命名零件，读图新增了两条气路和一个压力条件，需用局部画面保住气流方向。已完成全片。 [研究](../../productions/floor-pump/research.md) · [Treatment](../../productions/floor-pump/treatment.json) · [Blueprint](../../productions/floor-pump/blueprint.py) |
-| 三角钢琴击弦机 | 琴键 → 键杆 → 琴槌抬起击弦 → 松手复位。如果只展示一击，观众仍不知道快速奏同音为何能够发声。 | 因果追踪首击 → 部分放手观察复奏杆接槌 → 给两套回位方案同一快按输入，观察第二次是否触弦 → 追弦为何在完全松手后停振。第二击不响用作受控异常现象。 | 单键及共同琴弦减少跨视角定位，侧面能同时显示击弦和制音。双组动作观察多，先在单个琴键解释第一击。已核读厂家图与动画，并用同一 Treatment 编排函数生成 Blueprint 草案。具体接触、模拟和完整观感待核。 [研究](../../productions/grand-piano-action/research.md) · [Treatment](../../productions/grand-piano-action/treatment.json) · [Blueprint 草案](../../productions/grand-piano-action/blueprint.json) |
+| 三角钢琴击弦机 | 琴键 → 键杆 → 琴槌抬起击弦 → 松手复位。如果只展示一击，观众仍不知道快速奏同音为何能够发声。 | 因果追踪首击 → 部分放手观察复奏杆接槌 → 给两套回位方案同一快按输入，观察第二次是否触弦 → 追弦为何在完全松手后停振。第二击不响用作受控异常现象。 | 单键及共同琴弦减少跨视角定位，侧面能同时显示击弦和制音。双组动作观察多，先在单个琴键解释第一击。已核读厂家图与动画，并用同一 Treatment 编排函数生成 Blueprint 草案。具体接触、模拟和完整观感待核。 [研究](../../productions/grand-piano-action/research.md) · [Treatment](../../productions/grand-piano-action/treatment.json) · [当时的 Blueprint 草案](https://github.com/yabby-groups/mechanical-video-next/blob/b85fce3/productions/grand-piano-action/blueprint.json) |
 
 ## 打气筒预演复查
 

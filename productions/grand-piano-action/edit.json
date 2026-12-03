@@ -1,0 +1,318 @@
+{
+  "title": "三角钢琴的琴键没抬到底，为什么还能再响一声？",
+  "output": "三角钢琴击弦机.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "grand",
+      "scene_shot": 0,
+      "frames": 93,
+      "scene_inputs": [
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          3.02,
+          "三角钢琴"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "keys",
+      "scene_shot": 1,
+      "frames": 99,
+      "scene_inputs": [
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          3.2199999999999998,
+          "三角钢琴"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "lever",
+      "scene_shot": 2,
+      "frames": 120,
+      "scene_inputs": [
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          3.92,
+          "单键剖视 · 机构示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "jack-drive",
+      "scene_shot": 3,
+      "frames": 123,
+      "scene_inputs": [
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          4.02,
+          "单键剖视 · 机构示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "string-clearance",
+      "scene_shot": 4,
+      "frames": 108,
+      "scene_inputs": [
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          3.52,
+          "慢放示意 · 脱进与自由飞行"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "let-off",
+      "scene_shot": 5,
+      "frames": 89,
+      "scene_inputs": [
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          2.8866666666666667,
+          "慢放示意 · 脱进与自由飞行"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "free-flight",
+      "scene_shot": 6,
+      "frames": 85,
+      "scene_inputs": [
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          2.7533333333333334,
+          "慢放示意 · 脱进与自由飞行"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "backcheck",
+      "scene_shot": 7,
+      "frames": 195,
+      "scene_inputs": [
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          6.42,
+          "琴键保持按下"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "release",
+      "scene_shot": 8,
+      "frames": 128,
+      "scene_inputs": [
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          4.1866666666666665,
+          "琴键部分回位"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "reset-fork",
+      "scene_shot": 9,
+      "frames": 190,
+      "scene_inputs": [
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          6.253333333333333,
+          "琴键部分回位"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "same-input",
+      "scene_shot": 10,
+      "frames": 273,
+      "scene_inputs": [
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          9.02,
+          "原理对照 · 上 有复奏支承 / 下 无复奏支承"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "damper",
+      "scene_shot": 11,
+      "frames": 249,
+      "scene_inputs": [
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          8.22,
+          "松键 · 右踏板未踩"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "pedal-link",
+      "scene_shot": 12,
+      "frames": 121,
+      "scene_inputs": [
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          3.953333333333333,
+          "右踏板 · 推杆上行"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "sustain",
+      "scene_shot": 13,
+      "frames": 131,
+      "scene_inputs": [
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          4.286666666666666,
+          "松键 · 右踏板踩住"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

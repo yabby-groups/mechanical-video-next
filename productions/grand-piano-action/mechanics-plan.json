@@ -1,0 +1,193 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "1867d77b94d1258af9f43d41ab9b0bc71d11cdd245e62a3493628ac39a2b82dd"
+  },
+  "verifier_sha256": "3835a72fbee24dee8a0135b465c5e606292f35d0a25b0d281202c27ae7bb81ac",
+  "claims": {
+    "action": {
+      "source": "https://www.yamaha.com/en/musical_instrument_guide/piano/mechanism/mechanism003.html",
+      "quote": "复奏机构让琴槌在未完全返回静止位置时做好下一击准备",
+      "expectation": "核对琴槌与弦间距离、琴键输入、制音器高度及顶杆位置。"
+    }
+  },
+  "shots": {
+    "910aacb807c33d4632782d06e03a26adc61616b442de5d0a8641bfbb1d9d5f1f": {
+      "kind": "core",
+      "relations": {
+        "action": {
+          "channels": [
+            "key",
+            "pedal"
+          ]
+        }
+      }
+    },
+    "a54959b11ae393f5f396bb04d5f780f3598a38e4ace313903f7b36081ebd533e": {
+      "kind": "core",
+      "relations": {
+        "action": {
+          "channels": [
+            "key",
+            "pedal"
+          ]
+        }
+      }
+    },
+    "fbe66946bb6371d8b5803d7a7d916aa9b02bbea041e7f0de1a8be4776cbf1b15": {
+      "kind": "core",
+      "relations": {
+        "action": {
+          "channels": [
+            "key",
+            "strike_gap",
+            "damper_gap",
+            "jack_offset"
+          ]
+        }
+      }
+    },
+    "b387d6c2017ccf84a22ce694cd48157cd546586f686dbe820abbfffcb9d33596": {
+      "kind": "core",
+      "relations": {
+        "action": {
+          "channels": [
+            "key",
+            "strike_gap",
+            "damper_gap",
+            "jack_offset"
+          ]
+        }
+      }
+    },
+    "3b09fa515484a53d38ca264f2ecab6fdf52fd451d4a23d0b146085c985e86261": {
+      "kind": "core",
+      "relations": {
+        "action": {
+          "channels": [
+            "key",
+            "strike_gap",
+            "damper_gap",
+            "jack_offset"
+          ]
+        }
+      }
+    },
+    "7a989a7fe2083752f27f83fed5cc16d6c2c33049fcc8e5510b908cf842075389": {
+      "kind": "core",
+      "relations": {
+        "action": {
+          "channels": [
+            "key",
+            "strike_gap",
+            "damper_gap",
+            "jack_offset"
+          ]
+        }
+      }
+    },
+    "a496f0d203cdca77e3ae959d0dd6064637f970764ca59bf3b97701382a5b735d": {
+      "kind": "core",
+      "relations": {
+        "action": {
+          "channels": [
+            "key",
+            "strike_gap",
+            "damper_gap",
+            "jack_offset"
+          ]
+        }
+      }
+    },
+    "a912e1fa1f5756a1765ae8d7a6a8c9a97d1cd3585ba19ec93db97fed24cc7f1c": {
+      "kind": "core",
+      "relations": {
+        "action": {
+          "channels": [
+            "key",
+            "strike_gap",
+            "damper_gap",
+            "jack_offset"
+          ]
+        }
+      }
+    },
+    "fdecbab46ea47bd4c87eb3cab407be1baed0cb43641c3014ae71ad972d12c082": {
+      "kind": "core",
+      "relations": {
+        "action": {
+          "channels": [
+            "key",
+            "strike_gap",
+            "damper_gap",
+            "jack_offset"
+          ]
+        }
+      }
+    },
+    "9220b7e93c40e5464d9a14446325b9dcee94d8a27f057fbb04cfe73f1434c7a1": {
+      "kind": "core",
+      "relations": {
+        "action": {
+          "channels": [
+            "key",
+            "strike_gap",
+            "damper_gap",
+            "jack_offset"
+          ]
+        }
+      }
+    },
+    "5294b26aeea5e18d1253df9fd5feac7639660812968adc99cf7506264f96fe1d": {
+      "kind": "core",
+      "relations": {
+        "action": {
+          "channels": [
+            "key",
+            "strike_gap",
+            "damper_gap",
+            "jack_offset",
+            "other_gap"
+          ]
+        }
+      }
+    },
+    "4a026e9fd249c5c486b4f5a4a630883cbf3ac9c0f195715c01846b52a04c4e48": {
+      "kind": "core",
+      "relations": {
+        "action": {
+          "channels": [
+            "key",
+            "strike_gap",
+            "damper_gap",
+            "jack_offset"
+          ]
+        }
+      }
+    },
+    "1143ca8baded7f907a812aaf6cf49bd1c2c698f64e8e9e992bd25a94b49e5bbe": {
+      "kind": "core",
+      "relations": {
+        "action": {
+          "channels": [
+            "key",
+            "pedal"
+          ]
+        }
+      }
+    },
+    "f947d17ff0b7b935c6729ffef223c861dd919bb09e21afbe93b2017425cb5917": {
+      "kind": "core",
+      "relations": {
+        "action": {
+          "channels": [
+            "key",
+            "strike_gap",
+            "damper_gap",
+            "jack_offset"
+          ]
+        }
+      }
+    }
+  }
+}
