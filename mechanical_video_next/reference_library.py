@@ -323,11 +323,14 @@ def product_search_plan(product, question, *, model=None, model_locked=False, lo
             any(not isinstance(line, str) or not line.strip() for line in inquiries)):
         raise ValueError('Research inquiries must be specific search phrases')
     language = next(iter(variants))
-    questions = [dict(language=language, category='audience_question', query=f'{product} {question}')]
-    questions.extend(dict(language=language, category='knowledge', query=line.strip())
-                     for line in dict.fromkeys(inquiries) if line.strip() != question)
+    audience_query = ' '.join(dict.fromkeys((product, question)))
+    questions = [('audience_question', audience_query)]
+    questions.extend(('knowledge', line) for line in dict.fromkeys(s.strip() for s in inquiries)
+                     if line != question)
     # Spend part of the existing search budget on the current question and its branches.
-    queries.extend(questions[:4])
+    queries.extend(dict(language=language, category=category, query=query,
+                        url='https://www.google.com/search?' + urlencode({'q': query}))
+                   for category, query in questions[:4])
     for index, kind in enumerate(('official', 'repair', 'cad')):
         for lang, phrase in variants.items():
             terms = PRODUCT_QUERIES[lang][index]

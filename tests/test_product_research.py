@@ -82,7 +82,8 @@ class ProductResearchTests(unittest.TestCase):
                                                      root=self.library)
 
         def lookup(query):
-            return [('https://example.com/check-valve', 'Check valve cracking pressure')]
+            return [('https://example.com/online-dictionary', 'Online dictionary for pressure'),
+                    ('https://example.com/check-valve', 'Check valve cracking pressure')]
 
         with patch.object(product_research, 'product_implementations', return_value=[{'missing': []}]):
             result = product_research.discover(plan, lookup=lookup)
