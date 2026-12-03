@@ -1,5 +1,11 @@
 {
   "question": "三角钢琴的琴键没抬到底，为什么还能再响一声？",
+  "throughline": "追同一个键的第二声，再听复奏和延音怎样变成一小句演奏。",
+  "resolution": {
+    "observation": "return-to-grand",
+    "reveal": "phrase",
+    "end": "最后一批制音器落下后让琴声落定。"
+  },
   "sections": [
     {
       "discovery": "strike",
@@ -143,7 +149,7 @@
     {
       "discovery": "pedal",
       "why": "解释同样松开手指为什么仍可延长声音。",
-      "connection": "用同一根弦完成同输入、不同制音结果的比较。",
+      "connection": "从同一组弦的延音现象转到一排琴键，观察演奏时几个音怎样接起来。",
       "reveal": {
         "shot": "sustain",
         "frames": [
@@ -164,6 +170,33 @@
           "target": "三踏板中的右踏板及竖直推杆",
           "action": "右踏板下降，金色推杆上行，另外两只踏板给出不动参照。",
           "action_id": "pedal-pedal-link"
+        }
+      ]
+    },
+    {
+      "discovery": "performance",
+      "why": "听见复奏与延音怎样在同一乐句中分工。",
+      "connection": "松踏板后实际听到的衰减完成演示。",
+      "reveal": {
+        "shot": "phrase",
+        "frames": [
+          2067,
+          2238
+        ],
+        "target": "同排琴键、琴槌、制音器和共用抬升杆",
+        "action": "同一键半抬再击。后续换键，右踏板留住几组弦的振动，松踏后共同止音。",
+        "action_id": "phrase"
+      },
+      "observation": [
+        {
+          "shot": "return-to-grand",
+          "frames": [
+            2004,
+            2067
+          ],
+          "target": "开场同一台三角琴和键盘",
+          "action": "回到开头的琴箱，沿键盘推近。",
+          "action_id": "return-to-grand"
         }
       ]
     }

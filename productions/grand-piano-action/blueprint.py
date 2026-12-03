@@ -3,9 +3,11 @@ from pathlib import Path
 
 from mechanical_video_next import joint_timeline as joint
 from mechanical_video_next.episode_evidence import shot_signature
-from scripts.common import filehash, writejson
+from scripts.common import ROOT, filehash, writejson
 
-from .story import FINDINGS, LABELS, SPECS, TITLE, VIEWS, YAMAHA
+from .performance import CUT, FRAMES, NOTES, PEDAL_DOWN, PEDAL_UP
+from .prepare_performance import destination, limits
+from .story import FINDINGS, LABELS, PEDAL, SPECS, TITLE, VIEWS, YAMAHA
 
 HERE = Path(__file__).resolve().parent
 FPS = joint.FPS
@@ -119,10 +121,13 @@ def build():
             stories.append(dict(discovery=beat, why=why, connection=connection,
                                 reveal=visual[-1], observation=visual[:-1]))
         cursor = end
-    plan['frame_count'] = cursor
-    writejson(HERE/'treatment.json', dict(question=TITLE, sections=stories))
+    finish = add_performance(plan, cuts, stories, discoveries, sounds, direction, check, cursor)
+    plan['frame_count'] = cursor + FRAMES
+    writejson(HERE/'treatment.json', dict(question=TITLE,
+        throughline='追同一个键的第二声，再听复奏和延音怎样变成一小句演奏。',
+        resolution=finish, sections=stories))
     creative = dict(question=TITLE, phenomenon='同一白键在未完全回位时还能再次发声。',
-        decision='从琴键沿两条机械路径追到结果。先追琴槌如何脱开、接住、重置，再追制音器何时允许弦继续振动。',
+        decision='从琴键沿两条机械路径追到结果。先追琴槌怎样为第二击重置，再追右踏板如何控制音的尾部。用一小句连续演奏和实际音符对回开场。',
         research=research, treatment=bound('treatment.json'), discoveries=discoveries,
         topic_selection=dict(decision=TOPIC_DECISION),
         selection_domain=dict(primary='精密仪器', basis='击弦机的复奏和制音', intended_audience='看过钢琴或见过延音踏板的观众'),
@@ -130,9 +135,82 @@ def build():
             hypothesis='让部分松键和有无第二击同框，检验首个回答后是否还能留住观众。',
             verification='以抖音同龄留存复看第二击和制音段，记录收藏与评论。', shot_ids=['same-input','damper']))
     writejson(HERE/'timeline.json', dict(plan=plan,pacing=direction,creative=creative,sounds=sounds))
-    writejson(HERE/'edit.json', dict(title=TITLE, output='三角钢琴击弦机.mp4', composition='ffmpeg',
+    writejson(HERE/'edit.json', dict(title=TITLE, output='三角钢琴击弦机-叙事修复.mp4', composition='ffmpeg',
         bgm='assets/audio/bgm/君哥拆机器-V7.wav', timeline='timeline.json', preview_step=5, shots=cuts))
     writejson(HERE/'mechanics-plan.json', check)
+
+
+def add_performance(plan, cuts, stories, discoveries, sounds, direction, check, start):
+    source = bound('performance_scene.py')
+    evidence = bound('performance-research.md')
+    result = '同一键半抬再击。后续换键，右踏板留住几组弦的振动，松踏后共同止音。'
+    spoken = '现在，把它们放回一小句琴声里。'
+    plan['narration'].append(dict(id='performance-1', start_frame=start+3,
+        deadline_frame=start+101, text=spoken, knowledge_ids=['performance']))
+    parts = (
+        ('return-to-grand', 0, CUT, '开场同一台三角琴和键盘', '回到开头的琴箱，沿键盘推近。'),
+        ('phrase', CUT, FRAMES, '同排琴键、琴槌、制音器和共用抬升杆', result),
+    )
+    views = []
+    for index, (sid, first, last, target, action) in enumerate(parts):
+        plan['actions'].append(dict(id=sid, start_frame=start+first, end_frame=start+last,
+            source_start_frame=0, source=source, start_state=target, end_state=action,
+            curve='沿同一原速乐句时钟播放。', constraints='中音区定性剖面。'))
+        plan['shots'].append(dict(id=sid, start_frame=start+first, end_frame=start+last,
+            source_start_frame=0, action_views={sid:0}))
+        if index == 0:
+            label = [[.1, 2., '钢琴采样 · Alexander Holm / CC BY 3.0']]
+        else:
+            press = (PEDAL_DOWN[0]-CUT)/FPS
+            release = (PEDAL_UP[0]-CUT)/FPS
+            label = [[.1, press, '演奏示意 · 同一键半抬复击'],
+                     [press, release, '右踏板踩下 · 制音毡抬起'],
+                     [release, (last-first)/FPS, '松右踏板 · 制音毡落弦']]
+        cut = dict(id=sid, scene='performance_scene.py', scene_shot=index, frames=last-first,
+                   scene_inputs=['performance.py', 'scene.py', *DEPENDENCIES], labels=label,
+                   mechanics={'evidence': 'research.md'}, preview_step=1)
+        cuts.append(cut)
+        direction[sid] = dict(watch_task=target, camera_reason=action, mechanical_event=action,
+                              exit_condition='制音毡落下，琴声衰减。' if index else '键盘可定位。',
+                              observation=[], increments=[], events=[])
+        views.append(dict(shot=sid, frames=[start+first,start+last], target=target,
+                          action=action, action_id=sid))
+        signature = shot_signature(HERE, dict(cut, source_start_frame=0), len(cuts)-1, spoken)
+        if index == 0:
+            check['shots'][signature] = dict(kind='core', relations={'action': dict(channels=['key','pedal'])})
+            continue
+        channels = ['rail', 'key60', *[f'{part}{pitch}' for pitch in (60,64,67)
+                                     for part in ('damper', 'strike')]]
+        events = [dict(window=[strike-CUT, strike-CUT+1], ranges={f'strike{pitch}':[-.001,.001]})
+                  for pitch,strike,*_ in NOTES]
+        trough = NOTES[1][1]-3-CUT
+        events.insert(1, dict(window=[trough, trough+1], ranges={'key60':[-.082,-.077]}))
+        events.append(dict(window=[PEDAL_UP[0]-CUT-7, PEDAL_UP[0]-CUT],
+            ranges={'rail':[.30,.32], 'key60':[-.001,.001],
+                    **{f'damper{pitch}':[.32,.34] for pitch in (60,64,67)}}))
+        events.append(dict(window=[PEDAL_UP[1]-CUT, PEDAL_UP[1]-CUT+6],
+            ranges={'rail':[-.001,.001], **{f'damper{pitch}':[.017,.020] for pitch in (60,64,67)}}))
+        check['shots'][signature] = dict(kind='core', relations={
+            'performance': dict(channels=channels, events=events)})
+    check['claims']['performance'] = dict(source=PEDAL,
+        quote='右踏板通过共用机构抬起有制音器的音区',
+        expectation='核对四次触弦，松键后制音器跟随共用杆，松踏后三组落弦。')
+    for index, (pitch, strike, *_) in enumerate(NOTES):
+        sample = destination(index)
+        sounds.append(dict(start_frame=start+strike, end_frame=start+limits(index)[1],
+            action_id='phrase', kind='string_strike', event=f'原创乐句第 {index+1} 音 · MIDI {pitch}',
+            sample=dict(path=str(sample.relative_to(ROOT)), sha256=filehash(sample)),
+            witness=dict(channel=f'review.performance.strike{pitch}',
+                         previous_range=[.12,.30], range=[-.001,.001])))
+    stories[-1]['connection'] = '从同一组弦的延音现象转到一排琴键，观察演奏时几个音怎样接起来。'
+    discoveries.append(dict(id='performance', discovery=result,
+        relevance='能听见同键复击、后续换音到合响和止音。',
+        limitations='原创乐句由许可采样演奏，三维定性动作与音符采用同一时钟。',
+        evidence=[dict(evidence, source=PEDAL, position='Damper pedal 段及本集乐句时钟')]))
+    stories.append(dict(discovery='performance', why='听见复奏与延音怎样在同一乐句中分工。',
+        connection='松踏板后实际听到的衰减完成演示。', reveal=views[-1], observation=views[:-1]))
+    return dict(observation='return-to-grand', reveal='phrase',
+                end='最后一批制音器落下后让琴声落定。')
 
 
 if __name__ == '__main__':

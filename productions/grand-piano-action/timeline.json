@@ -126,6 +126,24 @@
         "action_views": {
           "pedal-sustain": 0
         }
+      },
+      {
+        "id": "return-to-grand",
+        "start_frame": 2004,
+        "end_frame": 2067,
+        "source_start_frame": 0,
+        "action_views": {
+          "return-to-grand": 0
+        }
+      },
+      {
+        "id": "phrase",
+        "start_frame": 2067,
+        "end_frame": 2238,
+        "source_start_frame": 0,
+        "action_views": {
+          "phrase": 0
+        }
       }
     ],
     "actions": [
@@ -324,6 +342,34 @@
         "id": "pedal-sustain",
         "start_frame": 1873,
         "end_frame": 2004
+      },
+      {
+        "id": "return-to-grand",
+        "start_frame": 2004,
+        "end_frame": 2067,
+        "source_start_frame": 0,
+        "source": {
+          "path": "performance_scene.py",
+          "sha256": "cf49cbde3094c8474c8da11da8ed55b3b565ddc6ef78157824f990e0484e0320"
+        },
+        "start_state": "开场同一台三角琴和键盘",
+        "end_state": "回到开头的琴箱，沿键盘推近。",
+        "curve": "沿同一原速乐句时钟播放。",
+        "constraints": "中音区定性剖面。"
+      },
+      {
+        "id": "phrase",
+        "start_frame": 2067,
+        "end_frame": 2238,
+        "source_start_frame": 0,
+        "source": {
+          "path": "performance_scene.py",
+          "sha256": "cf49cbde3094c8474c8da11da8ed55b3b565ddc6ef78157824f990e0484e0320"
+        },
+        "start_state": "同排琴键、琴槌、制音器和共用抬升杆",
+        "end_state": "同一键半抬再击。后续换键，右踏板留住几组弦的振动，松踏后共同止音。",
+        "curve": "沿同一原速乐句时钟播放。",
+        "constraints": "中音区定性剖面。"
       }
     ],
     "narration": [
@@ -488,9 +534,18 @@
         "knowledge_ids": [
           "pedal"
         ]
+      },
+      {
+        "id": "performance-1",
+        "start_frame": 2007,
+        "deadline_frame": 2105,
+        "text": "现在，把它们放回一小句琴声里。",
+        "knowledge_ids": [
+          "performance"
+        ]
       }
     ],
-    "frame_count": 2004
+    "frame_count": 2238
   },
   "pacing": {
     "grand": {
@@ -618,19 +673,37 @@
       "observation": [],
       "increments": [],
       "events": []
+    },
+    "return-to-grand": {
+      "watch_task": "开场同一台三角琴和键盘",
+      "camera_reason": "回到开头的琴箱，沿键盘推近。",
+      "mechanical_event": "回到开头的琴箱，沿键盘推近。",
+      "exit_condition": "键盘可定位。",
+      "observation": [],
+      "increments": [],
+      "events": []
+    },
+    "phrase": {
+      "watch_task": "同排琴键、琴槌、制音器和共用抬升杆",
+      "camera_reason": "同一键半抬再击。后续换键，右踏板留住几组弦的振动，松踏后共同止音。",
+      "mechanical_event": "同一键半抬再击。后续换键，右踏板留住几组弦的振动，松踏后共同止音。",
+      "exit_condition": "制音毡落下，琴声衰减。",
+      "observation": [],
+      "increments": [],
+      "events": []
     }
   },
   "creative": {
     "question": "三角钢琴的琴键没抬到底，为什么还能再响一声？",
     "phenomenon": "同一白键在未完全回位时还能再次发声。",
-    "decision": "从琴键沿两条机械路径追到结果。先追琴槌如何脱开、接住、重置，再追制音器何时允许弦继续振动。",
+    "decision": "从琴键沿两条机械路径追到结果。先追琴槌怎样为第二击重置，再追右踏板如何控制音的尾部。用一小句连续演奏和实际音符对回开场。",
     "research": {
       "path": "research.md",
       "sha256": "1867d77b94d1258af9f43d41ab9b0bc71d11cdd245e62a3493628ac39a2b82dd"
     },
     "treatment": {
       "path": "treatment.json",
-      "sha256": "5e9f162c887d23e16c3f9bfcdc372feee280dad6e122c5acfc1d9664b5c625d1"
+      "sha256": "569306ffec8057508981e4a278bcc7e08139eb56759f3eee548268029220f048"
     },
     "discoveries": [
       {
@@ -728,6 +801,20 @@
             "sha256": "1867d77b94d1258af9f43d41ab9b0bc71d11cdd245e62a3493628ac39a2b82dd",
             "source": "https://www.piano.christophersmit.com/pedals.html",
             "position": "Damper pedal and trapwork"
+          }
+        ]
+      },
+      {
+        "id": "performance",
+        "discovery": "同一键半抬再击。后续换键，右踏板留住几组弦的振动，松踏后共同止音。",
+        "relevance": "能听见同键复击、后续换音到合响和止音。",
+        "limitations": "原创乐句由许可采样演奏，三维定性动作与音符采用同一时钟。",
+        "evidence": [
+          {
+            "path": "performance-research.md",
+            "sha256": "20cba5d6f3b2987358417e2a47d54586f4cc181e97b05c6aaf3220ee0b13ba99",
+            "source": "https://www.piano.christophersmit.com/pedals.html",
+            "position": "Damper pedal 段及本集乐句时钟"
           }
         ]
       }
@@ -831,6 +918,94 @@
         "range": [
           -0.001,
           0.0005
+        ]
+      }
+    },
+    {
+      "start_frame": 2109,
+      "end_frame": 2122,
+      "action_id": "phrase",
+      "kind": "string_strike",
+      "event": "原创乐句第 1 音 · MIDI 60",
+      "sample": {
+        "path": "assets/audio/grand-piano-performance/phrase-note-1.wav",
+        "sha256": "de81e8a14488902848dee05420e6a3fde13d148717c2466f137bd1d735445fcf"
+      },
+      "witness": {
+        "channel": "review.performance.strike60",
+        "previous_range": [
+          0.12,
+          0.3
+        ],
+        "range": [
+          -0.001,
+          0.001
+        ]
+      }
+    },
+    {
+      "start_frame": 2117,
+      "end_frame": 2226,
+      "action_id": "phrase",
+      "kind": "string_strike",
+      "event": "原创乐句第 2 音 · MIDI 60",
+      "sample": {
+        "path": "assets/audio/grand-piano-performance/phrase-note-2.wav",
+        "sha256": "cbd32e6b27ca5355ee3eb65985d911d4302db60b5bd8cd00ec6fe628aa8efb8f"
+      },
+      "witness": {
+        "channel": "review.performance.strike60",
+        "previous_range": [
+          0.12,
+          0.3
+        ],
+        "range": [
+          -0.001,
+          0.001
+        ]
+      }
+    },
+    {
+      "start_frame": 2132,
+      "end_frame": 2226,
+      "action_id": "phrase",
+      "kind": "string_strike",
+      "event": "原创乐句第 3 音 · MIDI 64",
+      "sample": {
+        "path": "assets/audio/grand-piano-performance/phrase-note-3.wav",
+        "sha256": "e934be6ef1a195c6e04a9d5965d78c0da531c4d58a7f1e29bd456108a116cfdc"
+      },
+      "witness": {
+        "channel": "review.performance.strike64",
+        "previous_range": [
+          0.12,
+          0.3
+        ],
+        "range": [
+          -0.001,
+          0.001
+        ]
+      }
+    },
+    {
+      "start_frame": 2149,
+      "end_frame": 2226,
+      "action_id": "phrase",
+      "kind": "string_strike",
+      "event": "原创乐句第 4 音 · MIDI 67",
+      "sample": {
+        "path": "assets/audio/grand-piano-performance/phrase-note-4.wav",
+        "sha256": "b474058b3484dcfe041e0c10af83087a7ad0aa14ad93e3ee1ffef6307be80bc8"
+      },
+      "witness": {
+        "channel": "review.performance.strike67",
+        "previous_range": [
+          0.12,
+          0.3
+        ],
+        "range": [
+          -0.001,
+          0.001
         ]
       }
     }

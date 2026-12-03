@@ -43,3 +43,32 @@ def action(scene, graph):
 
 
 RELATIONS = {'action': action}
+
+
+def performance(scene, graph):
+    rail = scene.objects['Common damper lift witness']
+    parts = {}
+    for pitch in (60, 64, 67):
+        root = scene.objects[f'Phrase action {pitch}']
+        members = {item.name.split('.')[0]: item for item in reversed(root.children_recursive)}
+        parts[pitch] = tuple(members[name] for name in
+                             ('Key pivot', 'Hammer crown felt', 'Unison piano string', 'Damper felt'))
+
+    def sample(graph):
+        result = {'rail': position(rail, graph).z - .83}
+        for pitch, (key, crown, string, felt) in parts.items():
+            plane = position(string, graph).z + string.data.splines[0].points[0].co.z
+            depth = key.evaluated_get(graph).rotation_euler.y
+            gap = plane - position(crown, graph, (0,0,.157)).z
+            damper = position(felt, graph, (0,0,-.054)).z-plane
+            require_range('Hammer stays below its reference string', gap, -.001, .8)
+            require_range('Damper follows key or common lift', damper,
+                          .018 + max(-depth/.204*.31, result['rail'])-.001,
+                          .018 + max(-depth/.204*.31, result['rail'])+.001)
+            result.update({f'key{pitch}': depth, f'strike{pitch}': gap, f'damper{pitch}': damper})
+        return result
+
+    return sample
+
+
+RELATIONS['performance'] = performance

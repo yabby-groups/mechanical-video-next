@@ -3,12 +3,17 @@
     "path": "research.md",
     "sha256": "1867d77b94d1258af9f43d41ab9b0bc71d11cdd245e62a3493628ac39a2b82dd"
   },
-  "verifier_sha256": "3835a72fbee24dee8a0135b465c5e606292f35d0a25b0d281202c27ae7bb81ac",
+  "verifier_sha256": "b288d91e7cad28fced1bdbbc17f7a598a8dee529df5d73c0d8b9f35f9f67ba12",
   "claims": {
     "action": {
       "source": "https://www.yamaha.com/en/musical_instrument_guide/piano/mechanism/mechanism003.html",
       "quote": "复奏机构让琴槌在未完全返回静止位置时做好下一击准备",
       "expectation": "核对琴槌与弦间距离、琴键输入、制音器高度及顶杆位置。"
+    },
+    "performance": {
+      "source": "https://www.piano.christophersmit.com/pedals.html",
+      "quote": "右踏板通过共用机构抬起有制音器的音区",
+      "expectation": "核对四次触弦，松键后制音器跟随共用杆，松踏后三组落弦。"
     }
   },
   "shots": {
@@ -185,6 +190,148 @@
             "strike_gap",
             "damper_gap",
             "jack_offset"
+          ]
+        }
+      }
+    },
+    "473c0bade18af49feded514c47333546c9f94b01ddba3234cd6b497bf6b890dc": {
+      "kind": "core",
+      "relations": {
+        "action": {
+          "channels": [
+            "key",
+            "pedal"
+          ]
+        }
+      }
+    },
+    "1a0698f8a0f3601c142cbf7e9b2e50e14ac3fae92031c012a07d24ed202eb671": {
+      "kind": "core",
+      "relations": {
+        "performance": {
+          "channels": [
+            "rail",
+            "key60",
+            "damper60",
+            "strike60",
+            "damper64",
+            "strike64",
+            "damper67",
+            "strike67"
+          ],
+          "events": [
+            {
+              "window": [
+                42,
+                43
+              ],
+              "ranges": {
+                "strike60": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                47,
+                48
+              ],
+              "ranges": {
+                "key60": [
+                  -0.082,
+                  -0.077
+                ]
+              }
+            },
+            {
+              "window": [
+                50,
+                51
+              ],
+              "ranges": {
+                "strike60": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                65,
+                66
+              ],
+              "ranges": {
+                "strike64": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                82,
+                83
+              ],
+              "ranges": {
+                "strike67": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                137,
+                144
+              ],
+              "ranges": {
+                "rail": [
+                  0.3,
+                  0.32
+                ],
+                "key60": [
+                  -0.001,
+                  0.001
+                ],
+                "damper60": [
+                  0.32,
+                  0.34
+                ],
+                "damper64": [
+                  0.32,
+                  0.34
+                ],
+                "damper67": [
+                  0.32,
+                  0.34
+                ]
+              }
+            },
+            {
+              "window": [
+                150,
+                156
+              ],
+              "ranges": {
+                "rail": [
+                  -0.001,
+                  0.001
+                ],
+                "damper60": [
+                  0.017,
+                  0.02
+                ],
+                "damper64": [
+                  0.017,
+                  0.02
+                ],
+                "damper67": [
+                  0.017,
+                  0.02
+                ]
+              }
+            }
           ]
         }
       }
