@@ -1,0 +1,150 @@
+{
+  "plan": {
+    "frame_count": 360,
+    "shots": [
+      {
+        "id": "arm",
+        "start_frame": 0,
+        "end_frame": 360,
+        "source_start_frame": 0,
+        "action_views": {
+          "arm": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "arm",
+        "start_frame": 0,
+        "end_frame": 360,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "41aa9e25bfee3218f2da8131db462157d19d3327d422a849079b5812e3adf9e3"
+        },
+        "start_state": "带轮贴住带背",
+        "end_state": "摆臂回到工作位置",
+        "curve": "让开和回位，平滑定性",
+        "constraints": "不模拟实际车辆上的冲击和阻尼"
+      }
+    ],
+    "narration": [
+      {
+        "id": "pivot",
+        "start_frame": 0,
+        "deadline_frame": 160,
+        "text": "看这个固定支点。松开皮带时，带轮跟着摆臂让开。",
+        "knowledge_ids": [
+          "pivot"
+        ]
+      },
+      {
+        "id": "return",
+        "start_frame": 191,
+        "deadline_frame": 354,
+        "text": "手一松，弹簧把它压回来，顶在皮带背面。",
+        "knowledge_ids": [
+          "return"
+        ]
+      }
+    ]
+  },
+  "creative": {
+    "phenomenon": "张紧轮能沿圆弧让开",
+    "question": "为什么有一个皮带轮可以整体移动？",
+    "decision": "固定支点和移动轮同框，放松时进入带背接触。",
+    "research": {
+      "path": "research.md",
+      "sha256": "f0f1b637c7b7384775d723914a06daf235c87c7b90c087d684a910010705d6c9"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "6d9dbc316c5071d1ff9dc912437eec28ef3ea21818718a170ead25803a1ad715"
+    },
+    "operations": {
+      "observations": [],
+      "uncertainty": "这是跨题验证片段，具体作品反馈 UNKNOWN。",
+      "hypothesis": "固定参照有助区分轴转动与整个轴心的移动。",
+      "verification": "在实际片段上观察带轮与固定支点的运动关系。",
+      "shot_ids": [
+        "arm"
+      ]
+    },
+    "discoveries": [
+      {
+        "id": "pivot",
+        "discovery": "看这个固定支点。松开皮带时，带轮跟着摆臂让开。",
+        "relevance": "解释中心可移动的原因。",
+        "limitations": "发动机停机的台架示意，几何和皮带路由为定性。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f0f1b637c7b7384775d723914a06daf235c87c7b90c087d684a910010705d6c9",
+            "source": "https://www.gates.com/us/en/products/automotive-on-highway/belt-drive-components/belt-drive-pulleys-and-tensioners/drivealign-automatic-belt-tensioners/p/7808-000000-000000.html",
+            "position": "DriveAlign 产品系列及台架关系"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "手一松，弹簧把它压回来，顶在皮带背面。",
+        "relevance": "解释中心可移动的原因。",
+        "limitations": "发动机停机的台架示意，几何和皮带路由为定性。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f0f1b637c7b7384775d723914a06daf235c87c7b90c087d684a910010705d6c9",
+            "source": "https://www.gates.com/us/en/products/automotive-on-highway/belt-drive-components/belt-drive-pulleys-and-tensioners/drivealign-automatic-belt-tensioners/p/7808-000000-000000.html",
+            "position": "DriveAlign 产品系列及台架关系"
+          }
+        ]
+      }
+    ]
+  },
+  "pacing": {
+    "arm": {
+      "watch_task": "注视固定支点及运动轴心",
+      "camera_reason": "全景提供所在位置，连续运镜追到接触。",
+      "exit_condition": "带轮贴回皮带背面",
+      "mechanical_event": "摆臂带轮的圆弧移动",
+      "increments": [
+        {
+          "id": "pivot",
+          "discovery": "看这个固定支点。松开皮带时，带轮跟着摆臂让开。",
+          "evidence": "research.md",
+          "knowledge_id": "pivot",
+          "frames": [
+            0,
+            160
+          ],
+          "speech_id": "pivot",
+          "visual": {
+            "target": "固定轴和摆臂端",
+            "action": "保持固定轴的位置，跟随带轮中心移开。",
+            "payoff": "看这个固定支点。松开皮带时，带轮跟着摆臂让开。",
+            "action_id": "arm"
+          }
+        },
+        {
+          "id": "return",
+          "discovery": "手一松，弹簧把它压回来，顶在皮带背面。",
+          "evidence": "research.md",
+          "knowledge_id": "return",
+          "frames": [
+            191,
+            354
+          ],
+          "speech_id": "return",
+          "visual": {
+            "target": "光面带轮和皮带背面",
+            "action": "压回时跟到接触位置，保留转轴参照。",
+            "payoff": "手一松，弹簧把它压回来，顶在皮带背面。",
+            "action_id": "arm"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    }
+  }
+}

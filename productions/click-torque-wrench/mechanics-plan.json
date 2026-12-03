@@ -1,0 +1,588 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68"
+  },
+  "verifier_sha256": "eb857e765223b8ceecf6872eca64a5ac371417bfe78e3eef9eeae57975f09260",
+  "claims": {
+    "wrench": {
+      "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+      "quote": "偏转机构中，手柄调整使弹簧预压变化，扳手头可绕横向枢轴相对管身偏转。",
+      "expectation": "同一枢轴相对管身偏转，受限于管壁。增加预压使两档示意的触发先后有别。"
+    }
+  },
+  "shots": {
+    "ad97f6bac349023b725ad03e11206b73350c51f21f8b95925c12ac885c44dcb5": {
+      "kind": "core",
+      "relations": {
+        "wrench": {
+          "channels": [
+            "bend",
+            "stop_gap",
+            "spring_span",
+            "block_angle",
+            "high"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "bend": [
+                  0,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0.108,
+                  0.111
+                ],
+                "stop_gap": [
+                  0,
+                  0.004
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "e38ed4c43bac3f5928e828d55e39a32ef50d9f509a54bd7717f9540a1ebe32fb": {
+      "kind": "core",
+      "relations": {
+        "wrench": {
+          "channels": [
+            "bend",
+            "stop_gap",
+            "spring_span",
+            "block_angle",
+            "high"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "bend": [
+                  0,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "05b1141ff412f91b050b1dfcfdd6716dea52c38214617ca33c7788b91678a94c": {
+      "kind": "core",
+      "relations": {
+        "wrench": {
+          "channels": [
+            "bend",
+            "stop_gap",
+            "spring_span",
+            "block_angle",
+            "high"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "bend": [
+                  0,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0.108,
+                  0.111
+                ],
+                "stop_gap": [
+                  0,
+                  0.004
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "7f0d300e43e70dd929c442433f26b937e7ba8c0d4f80d2ee28a3c6c860fff48e": {
+      "kind": "core",
+      "relations": {
+        "wrench": {
+          "channels": [
+            "bend",
+            "stop_gap",
+            "spring_span",
+            "block_angle",
+            "high"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "bend": [
+                  0.108,
+                  0.111
+                ],
+                "stop_gap": [
+                  0,
+                  0.004
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0.108,
+                  0.111
+                ],
+                "stop_gap": [
+                  0,
+                  0.004
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "1018dec4c612d853e811df7273cca6ea257076a5210d8291b71fd19eb6c58f61": {
+      "kind": "core",
+      "relations": {
+        "wrench": {
+          "channels": [
+            "bend",
+            "stop_gap",
+            "spring_span",
+            "block_angle",
+            "high"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "spring_span": [
+                  3.94,
+                  4.1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "spring_span": [
+                  3.32,
+                  3.44
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "45aae76b7daacc802fb58f15621bb236c8fa443326cf1cda1803953e7385eb1c": {
+      "kind": "core",
+      "relations": {
+        "wrench": {
+          "channels": [
+            "bend",
+            "stop_gap",
+            "spring_span",
+            "block_angle",
+            "high"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "bend": [
+                  0.108,
+                  0.111
+                ],
+                "stop_gap": [
+                  0,
+                  0.004
+                ],
+                "high": [
+                  0,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0.108,
+                  0.111
+                ],
+                "stop_gap": [
+                  0,
+                  0.004
+                ],
+                "high": [
+                  0.108,
+                  0.111
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "a5dbf07de0426002c38bb7aa0637664c41b36b3c7a0cb1456cb81b5defba6ce6": {
+      "kind": "core",
+      "relations": {
+        "wrench": {
+          "channels": [
+            "bend",
+            "stop_gap",
+            "spring_span",
+            "block_angle",
+            "high"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "bend": [
+                  0,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0.108,
+                  0.111
+                ],
+                "stop_gap": [
+                  0,
+                  0.004
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "8605b5cb321aad51c2dd14881735b2da4e39857955d874c49bad2549d91dfc6c": {
+      "kind": "core",
+      "relations": {
+        "wrench": {
+          "channels": [
+            "bend",
+            "stop_gap",
+            "spring_span",
+            "block_angle",
+            "high"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "bend": [
+                  0,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0.108,
+                  0.111
+                ],
+                "stop_gap": [
+                  0,
+                  0.004
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "87e66a1e759fff1990cc171400cd9121097c60538814085b802cb3a2a70769c4": {
+      "kind": "core",
+      "relations": {
+        "wrench": {
+          "channels": [
+            "bend",
+            "stop_gap",
+            "spring_span",
+            "block_angle",
+            "high"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "spring_span": [
+                  3.94,
+                  4.1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "spring_span": [
+                  3.32,
+                  3.44
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "af421c18e25f51e3af02138c34eb3ee56cbe815a0de16009e6421b48fd305c3a": {
+      "kind": "core",
+      "relations": {
+        "wrench": {
+          "channels": [
+            "bend",
+            "stop_gap",
+            "spring_span",
+            "block_angle",
+            "high"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "bend": [
+                  0.108,
+                  0.111
+                ],
+                "stop_gap": [
+                  0,
+                  0.004
+                ],
+                "high": [
+                  0,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0.108,
+                  0.111
+                ],
+                "stop_gap": [
+                  0,
+                  0.004
+                ],
+                "high": [
+                  0.108,
+                  0.111
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "328de8e62817061646031fb69127bc16e7b9e858e57b36fe9725084f90a4513c": {
+      "kind": "core",
+      "relations": {
+        "wrench": {
+          "channels": [
+            "bend",
+            "stop_gap",
+            "spring_span",
+            "block_angle",
+            "high"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "bend": [
+                  0,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0.108,
+                  0.111
+                ],
+                "stop_gap": [
+                  0,
+                  0.004
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "02a241e4f4e3f6899452fa89a65d0881179794b8791c8e945a2f53b3261b1d40": {
+      "kind": "core",
+      "relations": {
+        "wrench": {
+          "channels": [
+            "bend",
+            "stop_gap",
+            "spring_span",
+            "block_angle",
+            "high"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "spring_span": [
+                  3.94,
+                  4.1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "spring_span": [
+                  3.32,
+                  3.44
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "cba1d9fe21bc4a7c8a49c15905fb5db4ef7ca70d93b4b9134a00c51869bda6b2": {
+      "kind": "core",
+      "relations": {
+        "wrench": {
+          "channels": [
+            "bend",
+            "stop_gap",
+            "spring_span",
+            "block_angle",
+            "high"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "bend": [
+                  0.108,
+                  0.111
+                ],
+                "stop_gap": [
+                  0,
+                  0.004
+                ],
+                "high": [
+                  0,
+                  0.003
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0.108,
+                  0.111
+                ],
+                "stop_gap": [
+                  0,
+                  0.004
+                ],
+                "high": [
+                  0.108,
+                  0.111
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  }
+}

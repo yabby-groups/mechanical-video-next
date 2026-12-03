@@ -1,0 +1,30 @@
+{
+  "title": "皮带张紧轮怎么让开",
+  "output": "皮带张紧轮怎么让开-核心片段.mp4",
+  "composition": "ffmpeg",
+  "timeline": "timeline.json",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "arm",
+      "scene_shot": 0,
+      "frames": 360,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.2,
+          3.9,
+          "附件皮带张紧器 · 静态台架示意"
+        ]
+      ],
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "../../blender/observation_path.py"
+      ]
+    }
+  ]
+}

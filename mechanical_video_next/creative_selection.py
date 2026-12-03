@@ -51,6 +51,8 @@ def episode_direction(document, *, episode):
         validate_episode_selection(direction['topic_selection'], episode=episode)
     source = direction['research']
     joint.bound(source, root=episode)
+    if 'discoveries' in direction:
+        pacing.review_discoveries(document['plan'], document['pacing'], direction['discoveries'], root=episode)
     options = direction.get('alternatives', [])
     if not isinstance(options, list) or any(
             not pacing.text_fields(row, ('approach', 'decision')) for row in options):

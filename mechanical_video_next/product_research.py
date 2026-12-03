@@ -10,11 +10,19 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
 from .reference_library import canonical_video_id, product_implementations
-from .source_policy import check_identity
+from .source_policy import FIELD, NO_PATENT_POLICY_VERSION, check_identity, validate_sources
+from . import joint_timeline as joint
 from scripts.common import ROOT, digest
 
 VERSION = 1
 MAX_RESPONSE = 1024 * 1024
+RESEARCH_QUESTIONS = {
+    'use': '用户操作时能看到什么反差，外观或操作提供什么参照？',
+    'construction': '哪处导向、支撑、限位、紧固、密封或材料影响结果？',
+    'motion': '从输入到输出到回位，接触、速度和自由度如何变化？',
+    'tradeoff': '资料支持哪种设计差异、使用收益或适用条件？',
+    'experiment': '能保持同一观察基准，改变一个条件并直接比较结果吗？',
+}
 
 
 def topic_handoff(topic, sources):
@@ -46,12 +54,39 @@ def production_basis(topic):
         'asset_search_order': ['project assets', 'manufacturer', 'licensed third party',
                                'hybrid reconstruction', 'reference-driven reconstruction'],
         'visual_discoveries': topic.get('depth', []),
+        'research_questions': RESEARCH_QUESTIONS,
         'develop': ['locate visible mechanical findings and a following design tradeoff',
                     'check exact model, source rights and use in each planned shot',
                     'compare representative render angles with actual product references'],
         'duration_guidance_seconds': {'regular': [60, 180], 'deep': [120, 300]},
         'short_format': 'Single visible finding, explicit short request or supported experiment',
     }
+
+
+def discoveries(rows, *, root):
+    """Index selected findings backed by located, locally bound observations."""
+    if not isinstance(rows, list):
+        raise ValueError('Selected research discoveries must be a list')
+    indexed = {}
+    for row in rows:
+        if not isinstance(row, dict) or any(
+                not isinstance(row.get(key), str) or not row[key].strip()
+                for key in ('id', 'discovery', 'relevance', 'limitations')):
+            raise ValueError('A discovery needs an ID, finding, relevance and scope')
+        if row['id'] in indexed:
+            raise ValueError(f"Duplicate discovery {row['id']}")
+        evidence = row.get('evidence')
+        if not isinstance(evidence, list) or not evidence:
+            raise ValueError('A discovery needs located research evidence')
+        for item in evidence:
+            if not isinstance(item, dict) or any(not isinstance(item.get(key), str) or not item[key].strip()
+                                                 for key in ('source', 'position', 'path', 'sha256')):
+                raise ValueError('Bind the actual observation, public source and position')
+            path = joint.bound(item, root=root)
+            validate_sources({'evidence': dict(item, path=str(path.resolve()))},
+                             policy={FIELD: NO_PATENT_POLICY_VERSION})
+        indexed[row['id']] = row
+    return indexed
 
 
 def search(query):

@@ -10,6 +10,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+music-analysis = ["numpy>=2.4,<3", "scipy>=1.18,<2"]
 cad = [
   "cad-server==0.11.9",
   "cad[build123d]==0.11.9",

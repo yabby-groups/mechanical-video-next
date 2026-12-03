@@ -2584,7 +2584,8 @@ def put_handoff(task, role, name, payload, dependencies=None):
                         states = pacing.load_states(inputs['state_manifest'])
                     payload = dict(payload, pacing_review=pacing.analyze(
                         joint.binding(film['path']), plan, draft_plan['pacing'], measured=measured,
-                        inputs=inputs, states=states))
+                        inputs=inputs, states=states,
+                        discoveries={row['id']: row for row in draft_plan.get('discoveries', ())}))
             if competition:
                 if any(row['outcome'] == 'RESELECT_STORY' and row['story_id'] == draft_plan['story_id']
                        for row in history):

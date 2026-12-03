@@ -59,6 +59,25 @@ class PacingTests(unittest.TestCase):
         self.assertEqual(findings['no_directed_progress']['frame_range'], [30, 180])
         self.assertEqual(findings['repeated_information']['frame_range'], [90, 180])
 
+    def test_same_evidenced_knowledge_gets_a_review_cue_even_with_different_edit_ids(self):
+        source = self.root / 'evidence.md'
+        source.write_text('The manual shows a fixed seat.')
+        evidence = dict(joint.binding(source), source='https://example.com/manual', position='p. 2')
+        discoveries = [dict(id='seat', discovery='Fixed seat', relevance='Locate the pivot',
+                            limitations='This assembly only', evidence=[evidence])]
+        visual = dict(target='Seat', action='Show the shaft around the seat', payoff='See which part turns')
+        first = dict(frames=[0, 30], id='observe', knowledge_id='seat', discovery='Fixed seat',
+                     evidence='evidence.md', visual=visual)
+        self.row['increments'] = [first, dict(first, id='another_angle', frames=[90, 120])]
+        selected = pacing.review_discoveries(self.plan, self.design, discoveries, root=self.root)
+        audit = self.audit(discoveries=selected)
+        notes = audit['shots'][0]['information_increments']
+        self.assertEqual([row['repeated'] for row in notes], [False, True])
+        self.assertEqual(notes[1]['research']['evidence'], [evidence])
+        source.write_text('Different evidence')
+        with self.assertRaisesRegex(ValueError, 'missing or changed'):
+            pacing.review_discoveries(self.plan, self.design, discoveries, root=self.root)
+
     def test_motion_clock_detects_delayed_event_and_measured_speech_early(self):
         self.add_action(45, 165)
         self.plan['narration'] = [dict(id='line', text='The latch moves', knowledge_ids=['contact'],

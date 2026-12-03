@@ -1,6 +1,18 @@
 # 视觉叙事制作策略
 
-本文记录旧账本的导演字段和工具用法。新片适用[制作契约](production-contract.md)。
+新片适用 [制作契约](production-contract.md)。旧账本沿用已固定的 Blueprint 和核证规则。
+
+## 发现与观察区间
+
+`produce --next-topic` 为候选返回 `research_handoff`。从使用、结构、运动、取舍和可观察实验中选能继续追问的发现。打开真实资料记录型号、位置和适用条件，搜索命中保留为线索。选中的发现可放进 `creative.discoveries`，每项写 `id`、`discovery`、`relevance`、`limitations` 和 `evidence`。证据条目以 `source` 和 `position` 说明实际查阅位置，`path` 和 `sha256` 绑定本地观察。单集路径相对单集目录解析，历史 Blueprint 使用仓库根目录。证据通过现有禁用专利来源检查。
+
+在原有 `pacing.increments` 给需要复看的发现配 `knowledge_id`、实际输出 `frames` 及 `visual`。`visual.target` 指向物体、接触面或其他真实参照，`action` 说明在这段画面中会发生的事情，`payoff` 给出观众从变化中获得的理解。选填 `visual.action_id` 可引用本镜的实际三维动作，`speech_id` 可用于对照实测 Neil。沿用现有 `observation` 记录有理由的停留和复看。同一事实的第二次陈述会出现定位提示，可以结合新增证据判断编辑取舍。
+
+一条连续镜头可用 `blender/observation_path.py` 在多个观察目标间过渡。在实际动作时钟上选择位置、方向、距离和画面锚点，必要时用求值后的零件位置跟拍。模型切开、透明、机械位姿和试验条件仍由本集证据及实际场景决定。
+
+现代 `produce --episode` 输出全长预演、手机副本和带哈希的 `preview/discovery-*.mp4`。在 `audience-analysis.json` 查找每段的观察目标，在同一次导出上核对实际画面、字幕和片中音轨。Blueprint 与单集共用发现校验及实测旁白诊断，旧项目沿现有执行参数继续。时长和表现形式随内容选择。
+
+正式音乐可以通过 `opening-analysis FILM.mp4 --music-bed MUSIC.wav` 比较实际编码画面的切点候选、源底乐的节拍、能量和重音偏差。安装 `music-analysis` extra 可运行此检查。V7 的混音和机械动作继续由正式生产控制。动得快的画面可能被检测为切点，结合实际片段及成片来源回执复核。实际听感按听审记录。
 
 ## Producer 导演的镜头选择
 

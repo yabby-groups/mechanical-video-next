@@ -1,0 +1,1086 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "click",
+        "start_frame": 0,
+        "end_frame": 360,
+        "source_start_frame": 0,
+        "action_views": {
+          "click": 0
+        }
+      },
+      {
+        "id": "inside",
+        "start_frame": 360,
+        "end_frame": 840,
+        "source_start_frame": 0,
+        "action_views": {
+          "inside": 0
+        }
+      },
+      {
+        "id": "trip",
+        "start_frame": 840,
+        "end_frame": 1290,
+        "source_start_frame": 0,
+        "action_views": {
+          "trip": 0
+        }
+      },
+      {
+        "id": "reset",
+        "start_frame": 1290,
+        "end_frame": 1650,
+        "source_start_frame": 0,
+        "action_views": {
+          "reset": 0
+        }
+      },
+      {
+        "id": "adjust",
+        "start_frame": 1650,
+        "end_frame": 2100,
+        "source_start_frame": 0,
+        "action_views": {
+          "adjust": 0
+        }
+      },
+      {
+        "id": "test",
+        "start_frame": 2100,
+        "end_frame": 2610,
+        "source_start_frame": 0,
+        "action_views": {
+          "test": 0
+        }
+      },
+      {
+        "id": "use",
+        "start_frame": 2610,
+        "end_frame": 3030,
+        "source_start_frame": 0,
+        "action_views": {
+          "use": 0
+        }
+      }
+    ],
+    "narration": [
+      {
+        "id": "signal",
+        "text": "扭矩扳手响了一声，手柄还会继续往前走。",
+        "knowledge_ids": [
+          "signal"
+        ],
+        "start_frame": 0,
+        "deadline_frame": 108
+      },
+      {
+        "id": "question",
+        "text": "拧到设定值的那一下，里面到底发生了什么？",
+        "knowledge_ids": [
+          "question"
+        ],
+        "start_frame": 129,
+        "deadline_frame": 357
+      },
+      {
+        "id": "pivot",
+        "text": "先看头部。棘轮头的尾柄伸进管身，靠一根横销支住。",
+        "knowledge_ids": [
+          "pivot"
+        ],
+        "start_frame": 360,
+        "deadline_frame": 508
+      },
+      {
+        "id": "stack",
+        "text": "往后看，小块顶在尾柄和推座之间，推座后面还有一根弹簧。",
+        "knowledge_ids": [
+          "stack"
+        ],
+        "start_frame": 513,
+        "deadline_frame": 679
+      },
+      {
+        "id": "seated",
+        "text": "没到设定值时，弹簧把这一串零件压在一起。",
+        "knowledge_ids": [
+          "seated"
+        ],
+        "start_frame": 686,
+        "deadline_frame": 810
+      },
+      {
+        "id": "lever",
+        "text": "现在固定套筒，让手柄往一个方向用力。",
+        "knowledge_ids": [
+          "lever"
+        ],
+        "start_frame": 840,
+        "deadline_frame": 966
+      },
+      {
+        "id": "release",
+        "text": "过了触发点，顶块翻过去，尾柄一下子偏到管壁边。",
+        "knowledge_ids": [
+          "release"
+        ],
+        "start_frame": 970,
+        "deadline_frame": 1148
+      },
+      {
+        "id": "impact",
+        "text": "碰到管壁，就是手上这一下震动的来源。",
+        "knowledge_ids": [
+          "impact"
+        ],
+        "start_frame": 1150,
+        "deadline_frame": 1287
+      },
+      {
+        "id": "reset",
+        "text": "手一松，弹簧推回小块。再拉一次，扳手又能提示。",
+        "knowledge_ids": [
+          "reset"
+        ],
+        "start_frame": 1290,
+        "deadline_frame": 1432
+      },
+      {
+        "id": "still-drive",
+        "text": "响过以后，尾柄顶着管壁。继续推，力还能传到套筒。",
+        "knowledge_ids": [
+          "still-drive"
+        ],
+        "start_frame": 1449,
+        "deadline_frame": 1647
+      },
+      {
+        "id": "screw",
+        "text": "设定值从这头调。转动握柄，里面的调节座沿轴线移动。",
+        "knowledge_ids": [
+          "screw"
+        ],
+        "start_frame": 1650,
+        "deadline_frame": 1807
+      },
+      {
+        "id": "preload",
+        "text": "调高以后，还没开始拧，弹簧已经被多压了一截。",
+        "knowledge_ids": [
+          "preload"
+        ],
+        "start_frame": 1811,
+        "deadline_frame": 1953
+      },
+      {
+        "id": "higher",
+        "text": "想让前面那块翻过去，就得给更大的力矩。",
+        "knowledge_ids": [
+          "higher"
+        ],
+        "start_frame": 1965,
+        "deadline_frame": 2097
+      },
+      {
+        "id": "compare",
+        "text": "把两把扳手放到一起看。下方预压低，上方预压高。",
+        "knowledge_ids": [
+          "compare"
+        ],
+        "start_frame": 2100,
+        "deadline_frame": 2263
+      },
+      {
+        "id": "result",
+        "text": "同时加力。下方先偏，继续加力，上方才动。",
+        "knowledge_ids": [
+          "result"
+        ],
+        "start_frame": 2270,
+        "deadline_frame": 2445
+      },
+      {
+        "id": "scope",
+        "text": "这是原理对照。实物的设定值要看刻度和校准。",
+        "knowledge_ids": [
+          "scope"
+        ],
+        "start_frame": 2450,
+        "deadline_frame": 2595
+      },
+      {
+        "id": "quiet",
+        "text": "低档时，偏转的声音可能很轻。留意头部和手柄。",
+        "knowledge_ids": [
+          "quiet"
+        ],
+        "start_frame": 2610,
+        "deadline_frame": 2820
+      },
+      {
+        "id": "grip",
+        "text": "把手放在握柄中间，慢慢加力。",
+        "knowledge_ids": [
+          "grip"
+        ],
+        "start_frame": 2823,
+        "deadline_frame": 2899
+      },
+      {
+        "id": "stop",
+        "text": "一偏就松手。那一下是在提醒你停。",
+        "knowledge_ids": [
+          "stop"
+        ],
+        "start_frame": 2902,
+        "deadline_frame": 3027
+      }
+    ],
+    "actions": [
+      {
+        "id": "click",
+        "start_frame": 0,
+        "end_frame": 360,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0cdb19cb62e6ace3f0694fd82848ef5cb469cf7053a2b6df0bcd63f815a88cc1"
+        },
+        "start_state": "可见起始装配或偏转位置",
+        "end_state": "该段可见的末状态",
+        "curve": "预载与偏转定性重建，按本镜动作时钟",
+        "constraints": "横向枢轴、尾柄管壁间隙、推座和线圈长度。"
+      },
+      {
+        "id": "inside",
+        "start_frame": 360,
+        "end_frame": 840,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0cdb19cb62e6ace3f0694fd82848ef5cb469cf7053a2b6df0bcd63f815a88cc1"
+        },
+        "start_state": "可见起始装配或偏转位置",
+        "end_state": "该段可见的末状态",
+        "curve": "预载与偏转定性重建，按本镜动作时钟",
+        "constraints": "横向枢轴、尾柄管壁间隙、推座和线圈长度。"
+      },
+      {
+        "id": "trip",
+        "start_frame": 840,
+        "end_frame": 1290,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene_observation_repair.py",
+          "sha256": "d834688d79aa027001475fa4f2c4d50c5818cff2b68f7cf635cf57ea32427684"
+        },
+        "start_state": "可见起始装配或偏转位置",
+        "end_state": "该段可见的末状态",
+        "curve": "预载与偏转定性重建，按本镜动作时钟",
+        "constraints": "横向枢轴、尾柄管壁间隙、推座和线圈长度。"
+      },
+      {
+        "id": "reset",
+        "start_frame": 1290,
+        "end_frame": 1650,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0cdb19cb62e6ace3f0694fd82848ef5cb469cf7053a2b6df0bcd63f815a88cc1"
+        },
+        "start_state": "可见起始装配或偏转位置",
+        "end_state": "该段可见的末状态",
+        "curve": "预载与偏转定性重建，按本镜动作时钟",
+        "constraints": "横向枢轴、尾柄管壁间隙、推座和线圈长度。"
+      },
+      {
+        "id": "adjust",
+        "start_frame": 1650,
+        "end_frame": 2100,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene_observation_repair.py",
+          "sha256": "d834688d79aa027001475fa4f2c4d50c5818cff2b68f7cf635cf57ea32427684"
+        },
+        "start_state": "可见起始装配或偏转位置",
+        "end_state": "该段可见的末状态",
+        "curve": "预载与偏转定性重建，按本镜动作时钟",
+        "constraints": "横向枢轴、尾柄管壁间隙、推座和线圈长度。"
+      },
+      {
+        "id": "test",
+        "start_frame": 2100,
+        "end_frame": 2610,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene_observation_repair.py",
+          "sha256": "d834688d79aa027001475fa4f2c4d50c5818cff2b68f7cf635cf57ea32427684"
+        },
+        "start_state": "可见起始装配或偏转位置",
+        "end_state": "该段可见的末状态",
+        "curve": "预载与偏转定性重建，按本镜动作时钟",
+        "constraints": "横向枢轴、尾柄管壁间隙、推座和线圈长度。"
+      },
+      {
+        "id": "use",
+        "start_frame": 2610,
+        "end_frame": 3030,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0cdb19cb62e6ace3f0694fd82848ef5cb469cf7053a2b6df0bcd63f815a88cc1"
+        },
+        "start_state": "可见起始装配或偏转位置",
+        "end_state": "该段可见的末状态",
+        "curve": "预载与偏转定性重建，按本镜动作时钟",
+        "constraints": "横向枢轴、尾柄管壁间隙、推座和线圈长度。"
+      }
+    ],
+    "frame_count": 3030
+  },
+  "creative": {
+    "phenomenon": "固定套筒时，手柄偏后仍可加力。",
+    "question": "扭矩扳手响了，怎么还能继续拧？",
+    "decision": "保留工具和套筒的方位，沿力路从偏转找到弹簧，再以并排实验说明设定差。",
+    "research": {
+      "path": "research.md",
+      "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "cbd37f95c39dbf0fb14208a37e5dcc7dc8987fea7934ab7d7041b293f8e757bf"
+    },
+    "selection_domain": {
+      "primary": "五金工具",
+      "basis": "预载、机械脱扣与可见使用提示",
+      "intended_audience": "修自行车或对咔嗒声好奇的人"
+    },
+    "topic_selection": {
+      "decision": {
+        "topic": "torque",
+        "mode": "exploration",
+        "decided_at": "2026-12-03T09:40:00+08:00",
+        "stock_hypothesis": "以旧棘轮的受众为参照，通过偏转接触展示一种新的使用问题。",
+        "growth_hypothesis": "外观可辨与高低档同条件对照能让维修和日常工具观众理解并收藏。",
+        "verification": "抖音 24、72、168 小时五秒及后段留存、收藏和归因关注。",
+        "uncertainty": "当轮没有可用的同题粉丝响应分层数据。",
+        "compared": [
+          {
+            "topic": "torque",
+            "content": "响后还能加力，解释何时停手及预载造成的差别。",
+            "feasibility": "原厂使用依据与同类切面，尺寸和载荷定性。",
+            "disposition": "制作。"
+          },
+          {
+            "topic": "lockstitch",
+            "content": "缝纫针上升时旋梭抓环。",
+            "feasibility": "同机全行程与软质线圈的接触待核。",
+            "disposition": "延后。"
+          },
+          {
+            "topic": "synchronizer",
+            "content": "拨套接齿前要对转速。",
+            "feasibility": "维修来源需核同版锁环，差速器刚做完。",
+            "disposition": "延后。"
+          }
+        ]
+      }
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "../../docs/plans/operations-growth-review-20261201.md",
+            "sha256": "467f80e4d17a783fd35983fccf63a34ec33be8d7a04e0c9cc61eb3c34c107d9c"
+          },
+          "location": "12 月 1 日逐篇表现",
+          "finding": "近期分纸和胡椒的五秒表现好于历史过线中位数，播放仍不足六百。",
+          "implication": "尽早展示偏转，后段独立安排实用对照。"
+        }
+      ],
+      "hypothesis": "在固定套筒旁展示偏转，再给可复述的设定对照。",
+      "verification": "比较开场与对照位置的留存，记录收藏和归因关注。",
+      "shot_ids": [
+        "click",
+        "test",
+        "use"
+      ]
+    },
+    "discoveries": [
+      {
+        "id": "signal",
+        "discovery": "扭矩扳手响了一声，手柄还会继续往前走。",
+        "relevance": "套筒和蓝色手柄用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      },
+      {
+        "id": "question",
+        "discovery": "拧到设定值的那一下，里面到底发生了什么？",
+        "relevance": "棘轮头颈部用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      },
+      {
+        "id": "pivot",
+        "discovery": "先看头部。棘轮头的尾柄伸进管身，靠一根横销支住。",
+        "relevance": "横销和尾柄用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      },
+      {
+        "id": "stack",
+        "discovery": "往后看，小块顶在尾柄和推座之间，推座后面还有一根弹簧。",
+        "relevance": "块、推座与弹簧用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      },
+      {
+        "id": "seated",
+        "discovery": "没到设定值时，弹簧把这一串零件压在一起。",
+        "relevance": "弹簧与推座端面用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      },
+      {
+        "id": "lever",
+        "discovery": "现在固定套筒，让手柄往一个方向用力。",
+        "relevance": "套筒、横销、管身用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      },
+      {
+        "id": "release",
+        "discovery": "过了触发点，顶块翻过去，尾柄一下子偏到管壁边。",
+        "relevance": "触发块和尾柄侧面用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      },
+      {
+        "id": "impact",
+        "discovery": "碰到管壁，就是手上这一下震动的来源。",
+        "relevance": "管壁与尾柄交界用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      },
+      {
+        "id": "reset",
+        "discovery": "手一松，弹簧推回小块。再拉一次，扳手又能提示。",
+        "relevance": "弹簧、推座与顶块用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      },
+      {
+        "id": "still-drive",
+        "discovery": "响过以后，尾柄顶着管壁。继续推，力还能传到套筒。",
+        "relevance": "头颈外轮廓和套筒用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      },
+      {
+        "id": "screw",
+        "discovery": "设定值从这头调。转动握柄，里面的调节座沿轴线移动。",
+        "relevance": "握柄及调节座用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      },
+      {
+        "id": "preload",
+        "discovery": "调高以后，还没开始拧，弹簧已经被多压了一截。",
+        "relevance": "同一弹簧两端用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      },
+      {
+        "id": "higher",
+        "discovery": "想让前面那块翻过去，就得给更大的力矩。",
+        "relevance": "弹簧到触发块用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      },
+      {
+        "id": "compare",
+        "discovery": "把两把扳手放到一起看。下方预压低，上方预压高。",
+        "relevance": "并排剖开的两个推座用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      },
+      {
+        "id": "result",
+        "discovery": "同时加力。下方先偏，继续加力，上方才动。",
+        "relevance": "两组尾柄的偏转先后用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      },
+      {
+        "id": "scope",
+        "discovery": "这是原理对照。实物的设定值要看刻度和校准。",
+        "relevance": "对照中的两侧机构用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      },
+      {
+        "id": "quiet",
+        "discovery": "低档时，偏转的声音可能很轻。留意头部和手柄。",
+        "relevance": "车座夹紧位置的头部用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      },
+      {
+        "id": "grip",
+        "discovery": "把手放在握柄中间，慢慢加力。",
+        "relevance": "握柄中部的施力位置用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      },
+      {
+        "id": "stop",
+        "discovery": "一偏就松手。那一下是在提醒你停。",
+        "relevance": "工具与座管夹用于解释偏转提示与仍可继续施力的关系。",
+        "limitations": "原厂使用与预载依据，同类可见机构定性重建，未测精确尺寸、声级与触发曲线。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dfcb770918b08415c24bbd842c799616fbd2511f9c2a99f980f13b77bc102e68",
+            "source": "https://www.parktool.com/en-int/blog/repair-help/torque-wrench-use-and-care",
+            "position": "Click Type / TW-5.2 use，加本集来源与边界"
+          }
+        ]
+      }
+    ]
+  },
+  "pacing": {
+    "click": {
+      "watch_task": "套筒和蓝色手柄",
+      "camera_reason": "跟随需观察的零件和相邻固定参照。",
+      "mechanical_event": "从整把工具推进到头部与管身相接的位置。",
+      "exit_condition": "下一处结构进入视野或可见状态稳定。",
+      "increments": [
+        {
+          "id": "signal",
+          "knowledge_id": "signal",
+          "discovery": "扭矩扳手响了一声，手柄还会继续往前走。",
+          "evidence": "research.md",
+          "frames": [
+            0,
+            108
+          ],
+          "speech_id": "signal",
+          "visual": {
+            "target": "套筒和蓝色手柄",
+            "action": "固定套筒作参照，手柄短促偏转。",
+            "action_id": "click",
+            "payoff": "扭矩扳手响了一声，手柄还会继续往前走。"
+          }
+        },
+        {
+          "id": "question",
+          "knowledge_id": "question",
+          "discovery": "拧到设定值的那一下，里面到底发生了什么？",
+          "evidence": "research.md",
+          "frames": [
+            129,
+            357
+          ],
+          "speech_id": "question",
+          "visual": {
+            "target": "棘轮头颈部",
+            "action": "从整把工具推进到头部与管身相接的位置。",
+            "action_id": "click",
+            "payoff": "拧到设定值的那一下，里面到底发生了什么？"
+          }
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "first-deflection",
+          "kind": "answer",
+          "description": "固定套筒旁的手柄偏转",
+          "frames": [
+            73,
+            74
+          ],
+          "opening": true
+        }
+      ]
+    },
+    "inside": {
+      "watch_task": "横销和尾柄",
+      "camera_reason": "跟随需观察的零件和相邻固定参照。",
+      "mechanical_event": "相机停在弹簧端面和推座相抵处。",
+      "exit_condition": "下一处结构进入视野或可见状态稳定。",
+      "increments": [
+        {
+          "id": "pivot",
+          "knowledge_id": "pivot",
+          "discovery": "先看头部。棘轮头的尾柄伸进管身，靠一根横销支住。",
+          "evidence": "research.md",
+          "frames": [
+            360,
+            508
+          ],
+          "speech_id": "pivot",
+          "visual": {
+            "target": "横销和尾柄",
+            "action": "沿管身露出剖面，横销仍在原位。",
+            "action_id": "inside",
+            "payoff": "先看头部。棘轮头的尾柄伸进管身，靠一根横销支住。"
+          }
+        },
+        {
+          "id": "stack",
+          "knowledge_id": "stack",
+          "discovery": "往后看，小块顶在尾柄和推座之间，推座后面还有一根弹簧。",
+          "evidence": "research.md",
+          "frames": [
+            513,
+            679
+          ],
+          "speech_id": "stack",
+          "visual": {
+            "target": "块、推座与弹簧",
+            "action": "镜头沿同一根管的轴心依次跟过去。",
+            "action_id": "inside",
+            "payoff": "往后看，小块顶在尾柄和推座之间，推座后面还有一根弹簧。"
+          }
+        },
+        {
+          "id": "seated",
+          "knowledge_id": "seated",
+          "discovery": "没到设定值时，弹簧把这一串零件压在一起。",
+          "evidence": "research.md",
+          "frames": [
+            686,
+            810
+          ],
+          "speech_id": "seated",
+          "visual": {
+            "target": "弹簧与推座端面",
+            "action": "相机停在弹簧端面和推座相抵处。",
+            "action_id": "inside",
+            "payoff": "没到设定值时，弹簧把这一串零件压在一起。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "trip": {
+      "watch_task": "套筒、横销、管身",
+      "camera_reason": "跟随需观察的零件和相邻固定参照。",
+      "mechanical_event": "留下偏转后的止挡关系，再卸力。",
+      "exit_condition": "下一处结构进入视野或可见状态稳定。",
+      "increments": [
+        {
+          "id": "lever",
+          "knowledge_id": "lever",
+          "discovery": "现在固定套筒，让手柄往一个方向用力。",
+          "evidence": "research.md",
+          "frames": [
+            840,
+            966
+          ],
+          "speech_id": "lever",
+          "visual": {
+            "target": "套筒、横销、管身",
+            "action": "保持套筒画面位置，跟随负载下的尾柄。",
+            "action_id": "trip",
+            "payoff": "现在固定套筒，让手柄往一个方向用力。"
+          }
+        },
+        {
+          "id": "release",
+          "knowledge_id": "release",
+          "discovery": "过了触发点，顶块翻过去，尾柄一下子偏到管壁边。",
+          "evidence": "research.md",
+          "frames": [
+            970,
+            1148
+          ],
+          "speech_id": "release",
+          "visual": {
+            "target": "触发块和尾柄侧面",
+            "action": "跟到接触微距，慢放短促翻转与抵达止挡。",
+            "action_id": "trip",
+            "payoff": "过了触发点，顶块翻过去，尾柄一下子偏到管壁边。"
+          }
+        },
+        {
+          "id": "impact",
+          "knowledge_id": "impact",
+          "discovery": "碰到管壁，就是手上这一下震动的来源。",
+          "evidence": "research.md",
+          "frames": [
+            1150,
+            1287
+          ],
+          "speech_id": "impact",
+          "visual": {
+            "target": "管壁与尾柄交界",
+            "action": "留下偏转后的止挡关系，再卸力。",
+            "action_id": "trip",
+            "payoff": "碰到管壁，就是手上这一下震动的来源。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "reset": {
+      "watch_task": "弹簧、推座与顶块",
+      "camera_reason": "跟随需观察的零件和相邻固定参照。",
+      "mechanical_event": "从止挡拉回套筒，展示锁紧方向仍可继续施力。",
+      "exit_condition": "下一处结构进入视野或可见状态稳定。",
+      "increments": [
+        {
+          "id": "reset",
+          "knowledge_id": "reset",
+          "discovery": "手一松，弹簧推回小块。再拉一次，扳手又能提示。",
+          "evidence": "research.md",
+          "frames": [
+            1290,
+            1432
+          ],
+          "speech_id": "reset",
+          "visual": {
+            "target": "弹簧、推座与顶块",
+            "action": "从偏转状态开始，跟住推座复位和第二次触发。",
+            "action_id": "reset",
+            "payoff": "手一松，弹簧推回小块。再拉一次，扳手又能提示。"
+          }
+        },
+        {
+          "id": "still-drive",
+          "knowledge_id": "still-drive",
+          "discovery": "响过以后，尾柄顶着管壁。继续推，力还能传到套筒。",
+          "evidence": "research.md",
+          "frames": [
+            1449,
+            1647
+          ],
+          "speech_id": "still-drive",
+          "visual": {
+            "target": "头颈外轮廓和套筒",
+            "action": "从止挡拉回套筒，展示锁紧方向仍可继续施力。",
+            "action_id": "reset",
+            "payoff": "响过以后，尾柄顶着管壁。继续推，力还能传到套筒。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "adjust": {
+      "watch_task": "握柄及调节座",
+      "camera_reason": "跟随需观察的零件和相邻固定参照。",
+      "mechanical_event": "沿传力方向回到触发块，保持高设定下的待触发状态。",
+      "exit_condition": "下一处结构进入视野或可见状态稳定。",
+      "increments": [
+        {
+          "id": "screw",
+          "knowledge_id": "screw",
+          "discovery": "设定值从这头调。转动握柄，里面的调节座沿轴线移动。",
+          "evidence": "research.md",
+          "frames": [
+            1650,
+            1807
+          ],
+          "speech_id": "screw",
+          "visual": {
+            "target": "握柄及调节座",
+            "action": "沿蓝色握柄推入，观察转动与调节座的轴向移动。",
+            "action_id": "adjust",
+            "payoff": "设定值从这头调。转动握柄，里面的调节座沿轴线移动。"
+          }
+        },
+        {
+          "id": "preload",
+          "knowledge_id": "preload",
+          "discovery": "调高以后，还没开始拧，弹簧已经被多压了一截。",
+          "evidence": "research.md",
+          "frames": [
+            1811,
+            1953
+          ],
+          "speech_id": "preload",
+          "visual": {
+            "target": "同一弹簧两端",
+            "action": "机位固定，保留调节前后的同一端面参照。",
+            "action_id": "adjust",
+            "payoff": "调高以后，还没开始拧，弹簧已经被多压了一截。"
+          }
+        },
+        {
+          "id": "higher",
+          "knowledge_id": "higher",
+          "discovery": "想让前面那块翻过去，就得给更大的力矩。",
+          "evidence": "research.md",
+          "frames": [
+            1965,
+            2097
+          ],
+          "speech_id": "higher",
+          "visual": {
+            "target": "弹簧到触发块",
+            "action": "沿传力方向回到触发块，保持高设定下的待触发状态。",
+            "action_id": "adjust",
+            "payoff": "想让前面那块翻过去，就得给更大的力矩。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "test": {
+      "watch_task": "并排剖开的两个推座",
+      "camera_reason": "跟随需观察的零件和相邻固定参照。",
+      "mechanical_event": "让状态并置存在，片内标注定性示意。",
+      "exit_condition": "下一处结构进入视野或可见状态稳定。",
+      "increments": [
+        {
+          "id": "compare",
+          "knowledge_id": "compare",
+          "discovery": "把两把扳手放到一起看。下方预压低，上方预压高。",
+          "evidence": "research.md",
+          "frames": [
+            2100,
+            2263
+          ],
+          "speech_id": "compare",
+          "visual": {
+            "target": "并排剖开的两个推座",
+            "action": "相同视角、比例和加载时钟并行演示。",
+            "action_id": "test",
+            "payoff": "把两把扳手放到一起看。下方预压低，上方预压高。"
+          }
+        },
+        {
+          "id": "result",
+          "knowledge_id": "result",
+          "discovery": "同时加力。下方先偏，继续加力，上方才动。",
+          "evidence": "research.md",
+          "frames": [
+            2270,
+            2445
+          ],
+          "speech_id": "result",
+          "visual": {
+            "target": "两组尾柄的偏转先后",
+            "action": "镜头同框保留两套机构，先看到低设定的位移。",
+            "action_id": "test",
+            "payoff": "同时加力。下方先偏，继续加力，上方才动。"
+          }
+        },
+        {
+          "id": "scope",
+          "knowledge_id": "scope",
+          "discovery": "这是原理对照。实物的设定值要看刻度和校准。",
+          "evidence": "research.md",
+          "frames": [
+            2450,
+            2595
+          ],
+          "speech_id": "scope",
+          "visual": {
+            "target": "对照中的两侧机构",
+            "action": "让状态并置存在，片内标注定性示意。",
+            "action_id": "test",
+            "payoff": "这是原理对照。实物的设定值要看刻度和校准。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "use": {
+      "watch_task": "车座夹紧位置的头部",
+      "camera_reason": "跟随需观察的零件和相邻固定参照。",
+      "mechanical_event": "主体偏转后立即卸力，套筒保留在螺栓上。",
+      "exit_condition": "下一处结构进入视野或可见状态稳定。",
+      "increments": [
+        {
+          "id": "quiet",
+          "knowledge_id": "quiet",
+          "discovery": "低档时，偏转的声音可能很轻。留意头部和手柄。",
+          "evidence": "research.md",
+          "frames": [
+            2610,
+            2820
+          ],
+          "speech_id": "quiet",
+          "visual": {
+            "target": "车座夹紧位置的头部",
+            "action": "回到可辨认的座管夹和已套上的套筒。",
+            "action_id": "use",
+            "payoff": "低档时，偏转的声音可能很轻。留意头部和手柄。"
+          }
+        },
+        {
+          "id": "grip",
+          "knowledge_id": "grip",
+          "discovery": "把手放在握柄中间，慢慢加力。",
+          "evidence": "research.md",
+          "frames": [
+            2823,
+            2899
+          ],
+          "speech_id": "grip",
+          "visual": {
+            "target": "握柄中部的施力位置",
+            "action": "顺工具轴退到能看到握柄和夹环的位置。",
+            "action_id": "use",
+            "payoff": "把手放在握柄中间，慢慢加力。"
+          }
+        },
+        {
+          "id": "stop",
+          "knowledge_id": "stop",
+          "discovery": "一偏就松手。那一下是在提醒你停。",
+          "evidence": "research.md",
+          "frames": [
+            2902,
+            3027
+          ],
+          "speech_id": "stop",
+          "visual": {
+            "target": "工具与座管夹",
+            "action": "主体偏转后立即卸力，套筒保留在螺栓上。",
+            "action_id": "use",
+            "payoff": "一偏就松手。那一下是在提醒你停。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    }
+  }
+}

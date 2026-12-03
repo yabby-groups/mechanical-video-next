@@ -4,15 +4,15 @@ from hashlib import file_digest
 import json
 from math import ceil
 from pathlib import Path
-import subprocess
+import sys
 
 import numpy as np
-from scipy import ndimage, signal
 from scipy.io import wavfile
 
-RATE = 48000
-HOP = 240
-FFT = 1920
+if __package__ in (None, ''):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from mechanical_video_next.media_rhythm import RATE, HOP, analyze, decode
 
 
 def digest(path):
@@ -22,55 +22,6 @@ def digest(path):
 
 def save(path, value):
     path.write_text(json.dumps(value, indent=2, ensure_ascii=False) + '\n')
-
-
-def decode(path):
-    pcm = subprocess.check_output([
-        'ffmpeg', '-v', 'error', '-i', str(path), '-map', '0:a:0',
-        '-ar', str(RATE), '-ac', '2', '-f', 'f32le', '-',
-    ])
-    return np.frombuffer(pcm, '<f4').reshape(-1, 2)
-
-
-def analyze(samples):
-    mono = samples.mean(axis=1)
-    windows = np.lib.stride_tricks.sliding_window_view(
-        np.pad(mono, FFT // 2), FFT,
-    )[::HOP]
-    magnitude = np.abs(np.fft.rfft(windows * np.hanning(FFT)))
-    frequencies = np.fft.rfftfreq(FFT, 1 / RATE)
-    bands = [(25, 150), (150, 800), (800, 4000), (4000, 14000)]
-    flux = []
-    for low, high in bands:
-        band = magnitude[:, (frequencies >= low) & (frequencies < high)]
-        change = np.maximum(np.diff(np.log1p(3 * band), axis=0, prepend=0), 0).mean(axis=1)
-        flux.append(ndimage.gaussian_filter1d(change, 1.15))
-    scaled = [value / max(np.quantile(value, .98), 1e-8) for value in flux]
-    novelty = .5 * scaled[0] + .5 * np.mean(scaled[1:], axis=0)
-    rms = np.sqrt(np.mean(windows ** 2, axis=1))
-    # Peak centroids use the centered STFT and can precede waveform maxima.
-    peaks, _ = signal.find_peaks(novelty, distance=16, prominence=.13)
-    kicks, _ = signal.find_peaks(scaled[0], distance=27, prominence=.25)
-    speed = RATE / HOP
-    reference = novelty - novelty.mean()
-    corr = signal.correlate(reference, reference, method='fft')[len(reference)-1:]
-    tempo_peaks, _ = signal.find_peaks(corr)
-    tempos = sorted((lag for lag in tempo_peaks if 60 <= 60*speed/lag <= 180),
-                    key=lambda lag: corr[lag], reverse=True)[:8]
-    energy = []
-    for start in range(0, len(rms), int(speed * .5)):
-        end = start + int(speed * .5)
-        energy.append(dict(time=start/speed, rms_db=round(float(
-            20*np.log10(max(np.mean(rms[start:end]), 1e-8))), 2),
-            onset_count=int(np.sum((peaks >= start) & (peaks < end)))))
-    return dict(duration_seconds=len(samples)/RATE, tempo_candidates=[
-        dict(bpm=round(60*speed/lag, 3), correlation=round(float(corr[lag]/corr[0]), 3))
-        for lag in tempos], onsets=[
-        dict(time=round(i/speed, 3), strength=round(float(novelty[i]), 4),
-             low_frequency_strength=round(float(scaled[0][i]), 4))
-        for i in peaks], low_frequency_impacts=[
-        dict(time=round(i/speed, 3), strength=round(float(scaled[0][i]), 4))
-        for i in kicks], energy=energy)
 
 
 def placement_plan(start, end, loops, target_seconds):

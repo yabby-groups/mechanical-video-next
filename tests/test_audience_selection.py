@@ -50,18 +50,28 @@ class AudienceSelectionTests(unittest.TestCase):
                             portfolio=[dict(topic=topic, role='core', stock_hypothesis='Stock audience',
                                             growth_hypothesis='New viewers', mechanical_discovery='Moving parts',
                                             verification='Viewers by age')
-                                       for topic in ('torque', 'paper-feed')],
+                                       for topic in ('torque', 'lockstitch')],
                             stock_hypothesis='Stock audience', growth_hypothesis='New viewers',
                             verification='Read same-age snapshots', uncertainty='Traffic unknown',
                             compared=[dict(topic=topic, content='Value', feasibility='Evidence',
-                                           disposition='Compare') for topic in ('torque', 'paper-feed')])
+                                           disposition='Compare') for topic in ('torque', 'lockstitch')])
             document.write_text(json.dumps(dict(
                 version=3, observed_at='2026-11-29T08:00:00+08:00',
                 sources={'detail': dict(path=source.name, sha256=filehash(source))},
                 observations=[dict(path=obs.name, sha256=filehash(obs))],
                 decision=decision)))
-            args = SimpleNamespace(topic_register=None, account_evidence=document, observations=[],
-                                   as_of=None, next_topic='')
+            register = json.loads(topic_selection.REGISTER.read_text())
+            selected = ('torque', 'lockstitch')
+            register['future'] = list(dict.fromkeys([*selected, *register['future']]))
+            for topic in register['topics']:
+                if topic['id'] in selected:
+                    topic['status'] = 'candidate'
+                    for key in ('local_film', 'local_film_on', 'status_evidence'):
+                        topic.pop(key, None)
+            registry_snapshot = root / 'register.json'
+            registry_snapshot.write_text(json.dumps(register))
+            args = SimpleNamespace(topic_register=registry_snapshot, account_evidence=document, observations=[],
+                                   as_of=None, next_topic='', content_experience=root / 'no-experience.json')
             result = topic_selection.review(args)
             self.assertFalse(result['decision_needs_review'])
             self.assertEqual(result['last_decision']['topic'], 'torque')
@@ -74,15 +84,15 @@ class AudienceSelectionTests(unittest.TestCase):
             topic_selection.validate_episode_selection(selection, episode=root)
             evidence, _ = topic_selection.read_account_evidence(document)
             with self.assertRaisesRegex(ValueError, 'lead the single candidate portfolio'):
-                topic_selection.validate_decision(dict(decision, topic='paper-feed'), evidence)
+                topic_selection.validate_decision(dict(decision, topic='lockstitch'), evidence)
             with self.assertRaisesRegex(ValueError, 'Douyin operating goal'):
                 topic_selection.validate_decision(dict(decision, primary_platform='xiaohongshu'), evidence)
             with self.assertRaisesRegex(ValueError, 'evidence only'):
                 topic_selection.validate_decision(dict(decision, supporting_observations=[
-                    dict(decision['supporting_observations'][0], preferred_topic='paper-feed'),
+                    dict(decision['supporting_observations'][0], preferred_topic='lockstitch'),
                 ]), evidence)
             old_document = root / 'old.json'
-            legacy = dict(decision, operating_goals={'xiaohongshu': {'preferred_topic': 'paper-feed'}})
+            legacy = dict(decision, operating_goals={'xiaohongshu': {'preferred_topic': 'lockstitch'}})
             old_document.write_text(json.dumps(dict(evidence, version=2, decision=legacy)))
             args.account_evidence = old_document
             archived = topic_selection.review(args)
