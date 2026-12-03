@@ -29,6 +29,8 @@ def infer(tts, request):
     random.seed(seed)
     numpy.random.seed(seed)
     torch.manual_seed(seed)
+    if request.get('sample_rate', tts.sample_rate) != tts.sample_rate:
+        raise RuntimeError(f'Unexpected model sample rate {tts.sample_rate}')
     args = request['args']
     with torch.inference_mode():
         chunks = [row['tts_speech'] for row in tts.inference_instruct2(
@@ -36,10 +38,16 @@ def infer(tts, request):
         )]
         if not chunks:
             raise RuntimeError('CosyVoice 3 returned no speech')
-        torchaudio.save(request['output'], torch.cat(chunks, dim=1), tts.sample_rate)
+        waveform = torch.cat(chunks, dim=1)
+        peak = waveform.abs().max().item()
+        if not torch.isfinite(waveform).all() or peak == 0:
+            raise RuntimeError('CosyVoice returned silent or invalid samples')
+        gain = min(1.0, .92 / peak)
+        torchaudio.save(request['output'], waveform * gain, tts.sample_rate)
         reference = tts.frontend._extract_spk_embedding(request['reference'])
         generated = tts.frontend._extract_spk_embedding(request['output'])
-        return {'speaker_reference_cosine': torch.nn.functional.cosine_similarity(reference, generated).item()}
+        return {'speaker_reference_cosine': torch.nn.functional.cosine_similarity(reference, generated).item(),
+                'model_sample_peak': peak, 'pre_quantization_gain': gain}
 
 
 def main():

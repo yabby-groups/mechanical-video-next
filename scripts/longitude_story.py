@@ -216,25 +216,36 @@ def frame_image(shot, frame, u, subtitle):
 
 
 def measured_edit(out, document):
-    sys.path.insert(0, str(ROOT / 'scripts'))
-    from narration import effective_profile, sentence
-    profile = effective_profile({'narration_profile':'config/narration-neil.json'})
-    cursor, picture, speech, clips = 0, [], [], {}
-    for chapter in document['chapters']:
-        start = cursor
-        cursor += 9
-        for i, line in enumerate(chapter['narration']):
-            wav, cache = clips[line] = sentence(line, profile)
-            count = math.ceil(joint.pcm_frames(wav) / joint.SAMPLES_PER_FRAME)
-            subtitle = chapter.get('captions', {}).get(str(i+1), line)
-            speech.append(dict(id=f"{chapter['id']}-{i+1}", text=line, subtitle=subtitle,
-                               knowledge_ids=chapter['knowledge_ids'], start_frame=cursor,
-                               deadline_frame=cursor+count+1))
-            cursor += count + 7
-        cursor += 12
-        picture.append(dict(id=chapter['id'],start_frame=start,end_frame=cursor))
-    plan = dict(fps=30, frame_count=cursor, shots=picture, narration=speech, actions=[])
-    receipt = joint.measure(plan, clips.__getitem__, out/'neil.wav')
+    from mechanical_video_next.directed_narration import measure
+    from mechanical_video_next.voice_direction import DELIVERY, plan_direction
+    from mechanical_video_next.voice_engines import ENGINE, Synthesizer, load_profile
+
+    profile = load_profile()
+    cursor, picture, speech, beats = 0, [], [], []
+    with Synthesizer() as service:
+        for chapter in document['chapters']:
+            start = cursor
+            cursor += 9
+            entries = []
+            for i, line in enumerate(chapter['narration']):
+                ident = f"{chapter['id']}-{i+1}"
+                emotion = profile['default_emotion']
+                request = dict(segment_id=ident, text=line, emotion=emotion,
+                               emotion_intensity=0., emphasis_words=[], speaking_rate=profile['base_speaking_rate'],
+                               delivery_style=DELIVERY[emotion])
+                wav, _ = service.synthesize(request, profile, ENGINE)
+                count = math.ceil(joint.pcm_frames(wav) / joint.SAMPLES_PER_FRAME)
+                subtitle = chapter.get('captions', {}).get(str(i+1), line)
+                speech.append(dict(id=ident, text=line, subtitle=subtitle, knowledge_ids=chapter['knowledge_ids'],
+                                   start_frame=cursor, deadline_frame=cursor+count+1))
+                entries.append(dict(segment_id=ident))
+                cursor += count + 7
+            cursor += 12
+            picture.append(dict(id=chapter['id'], start_frame=start, end_frame=cursor))
+            beats.append(dict(story_purpose='讲清经度与时间差的关系', segments=entries))
+        plan = dict(fps=30, frame_count=cursor, shots=picture, narration=speech, actions=[])
+        direction = plan_direction(plan, beats, profile, ENGINE)
+        receipt = measure(plan, direction, profile, service, out/'narration.wav')
     writejson(out/'joint-timeline.json',receipt)
     joint.receipt(plan,joint.binding(out/'joint-timeline.json'))
     return receipt
@@ -264,7 +275,7 @@ def render(out, receipt, hd):
     scale = '1920:1080' if hd else '960:540'
     command=['ffmpeg','-hide_banner','-loglevel','error','-nostdin','-y','-f','rawvideo',
              '-pixel_format','rgb24','-video_size',f'{W}x{H}','-framerate','30','-i','pipe:0',
-             '-i',str(out/'neil.wav'),'-vf',f'scale={scale}:flags=lanczos:out_color_matrix=bt709,format=yuv420p',
+             '-i',str(joint.bound(receipt['narration_audio'])),'-vf',f'scale={scale}:flags=lanczos:out_color_matrix=bt709,format=yuv420p',
              '-c:v','libx264','-threads','4','-preset','veryfast','-crf','19','-color_range','tv',
              '-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','192k',
              '-movflags','+faststart',str(path)]
@@ -302,8 +313,8 @@ def main():
             import shutil
             receipt=json.loads(args.measured.read_text())
             joint.receipt(receipt['plan'],joint.binding(args.measured))
-            shutil.copy2(joint.bound(receipt['narration_audio']),out/'neil.wav')
-            receipt['narration_audio']=joint.binding(out/'neil.wav')
+            shutil.copy2(joint.bound(receipt['narration_audio']),out/'narration.wav')
+            receipt['narration_audio']=joint.binding(out/'narration.wav')
             writejson(out/'joint-timeline.json',receipt)
         elif args.workprint:
             receipt=json.loads((out/'joint-timeline.json').read_text())

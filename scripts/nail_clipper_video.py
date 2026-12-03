@@ -15,9 +15,10 @@ import time
 
 from PIL import Image, ImageDraw, ImageFont
 from common import ROOT, budget, digest, filehash, probe, run, writejson
-from narration import load_env, load_profile, sentence, normalize, srt_time
+from narration import normalize, srt_time, synthesize_shot
+from mechanical_video_next.voice_engines import ENGINE, Synthesizer, load_profile
 
-OUT = ROOT / 'output/nail-clipper'
+OUT = ROOT / 'output/nail-clipper-cosyvoice'
 FONT = '/System/Library/Fonts/STHeiti Medium.ttc'
 SCRIPT = [
     ('hook', '轻轻一按，刀口就合拢。小小的指甲刀，怎样放大手指的力量？', '一按之间，力量去了哪里？'),
@@ -31,45 +32,40 @@ SCRIPT = [
 
 def prepare_audio(env_file=None):
     """Synthesize each utterance once; determine all shot lengths from real audio."""
-    load_env(env_file or (ROOT/'.env.local' if (ROOT/'.env.local').exists() else None))
-    profile = load_profile(ROOT / 'config/narration-neil.json')
+    profile = load_profile()
     shared = OUT / 'shared'
     shared.mkdir(parents=True, exist_ok=True)
-    key = digest({'script': SCRIPT, 'profile': profile, 'audio_code': filehash(ROOT/'scripts/narration.py')})
+    with Synthesizer() as service:
+        _, _, identity = service.engine_identity(ENGINE, profile['engines'][ENGINE], profile['processing'])
+        recorded = [(ident, title, text, *synthesize_shot({'narration': [text]}, profile, service=service))
+                    for ident, text, title in SCRIPT]
+    key = digest({'script': SCRIPT, 'profile': profile, 'runtime': identity})
     path = shared / 'timeline.json'
     if path.exists():
         old = json.loads(path.read_text())
         if old.get('audio_key') == key and (shared/'narration.wav').is_file() and filehash(shared/'narration.wav') == old['audio_sha256']:
             return old
     clips, shots, cursor = [], [], 0.0
-    for ident, text, title in SCRIPT:
-        clip, receipt = sentence(text, profile)
+    for ident, title, text, clip, cues, cache_key, hit in recorded:
         duration = float(probe(clip)['format']['duration'])
-        seconds = math.ceil((duration + .7) * 30) / 30
+        seconds = math.ceil((duration + .30) * 30) / 30
         padded = shared / (ident + '.wav')
-        run(['ffmpeg', '-v', 'error', '-y', '-i', clip, '-af', 'adelay=200:all=1,apad',
-             '-t', seconds, '-ar', '48000', '-ac', '1', padded], shared/(ident+'.audio.log'))
-        # Punctuation-sized display cues: timing is utterance proportional, not ASR.
-        pieces = [p for p in __import__('re').split('(?<=[，。？])', text) if p]
-        total = sum(len(p) for p in pieces)
-        cues, local = [], .2
-        for piece in pieces:
-            end = local + duration*len(piece)/total
-            cues.append({'start': round(local, 3), 'end': round(end, 3), 'text': piece})
-            local = end
+        run(['ffmpeg', '-v', 'error', '-y', '-i', clip, '-af', 'apad',
+             '-t', seconds, '-ar', '48000', '-ac', '1', padded], shared / (ident + '.audio.log'))
         shots.append({'id': ident, 'start': cursor, 'seconds': seconds, 'narration': text,
-                      'title': title, 'cues': cues, 'audio': str(padded.relative_to(ROOT)), 'cache': receipt})
+                      'title': title, 'cues': cues, 'audio': str(padded.relative_to(ROOT)),
+                      'cache': {'engine': ENGINE, 'key': cache_key, 'hit': hit}})
         clips.append(padded)
         cursor += seconds
     (shared/'concat.txt').write_text(''.join(f"file '{p.name}'\n" for p in clips))
     joined = shared/'joined.wav'
     run(['ffmpeg','-v','error','-y','-f','concat','-safe','1','-i',shared/'concat.txt','-c:a','copy',joined],shared/'join.log')
-    normalize(joined,shared/'narration.wav',profile)
+    normalize(joined,shared/'narration.wav',profile['processing'])
     cues = [dict(c, start=c['start']+s['start'], end=c['end']+s['start']) for s in shots for c in s['cues']]
     (shared/'captions.srt').write_text('\n\n'.join(f'{i+1}\n{srt_time(c["start"])} --> {srt_time(c["end"])}\n{c["text"]}' for i,c in enumerate(cues))+'\n')
-    result = {'topic': '指甲刀', 'voice':'Neil', 'audio_key':key, 'audio_sha256':filehash(shared/'narration.wav'),
+    result = {'topic': '指甲刀', 'voice':profile['id'], 'actual_engine':ENGINE, 'audio_key':key, 'audio_sha256':filehash(shared/'narration.wav'),
               'width':1920, 'height':1080, 'fps':30, 'seconds':round(cursor,6), 'shots':shots,
-              'subtitle_alignment':'Punctuation units proportioned within measured utterances; not phoneme alignment',
+              'subtitle_alignment':'Exact measured sentence PCM',
               'scope':'原理示意：规定弹性弯曲，不是材料或接触仿真'}
     writejson(path,result)
     return result

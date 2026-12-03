@@ -120,7 +120,7 @@ class FormalDurationTests(unittest.TestCase):
         (preview / 'audience-review.json').write_text(json.dumps({'media_sha256': source['sha256']}))
         analysis = dict(media=source, picture_duration=2)
         with (patch.object(episode, 'load_joint_edit', return_value=(document, [{}])),
-              patch.object(episode, 'load_env'),
+              patch.object(episode.Synthesizer, 'engine_identity', return_value=(None, None, {})),
               patch.object(episode, 'measure_joint_narration', return_value={'speech': []}),
               patch.object(episode.episode_evidence, 'coverage', return_value=(None, None)),
               patch.object(episode, 'picture_sources'),

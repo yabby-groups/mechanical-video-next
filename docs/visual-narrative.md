@@ -6,7 +6,7 @@
 
 `produce --next-topic` 为候选返回 `research_handoff`。从使用、结构、运动、取舍和可观察实验中选能继续追问的发现。打开真实资料记录型号、位置和适用条件，搜索命中保留为线索。选中的发现可放进 `creative.discoveries`，每项写 `id`、`discovery`、`relevance`、`limitations` 和 `evidence`。证据条目以 `source` 和 `position` 说明实际查阅位置，`path` 和 `sha256` 绑定本地观察。单集路径相对单集目录解析，历史 Blueprint 使用仓库根目录。证据通过现有禁用专利来源检查。
 
-在原有 `pacing.increments` 给需要复看的发现配 `knowledge_id`、实际输出 `frames` 及 `visual`。`visual.target` 指向物体、接触面或其他真实参照，`action` 说明在这段画面中会发生的事情，`payoff` 给出观众从变化中获得的理解。选填 `visual.action_id` 可引用本镜的实际三维动作，`speech_id` 可用于对照实测 Neil。沿用现有 `observation` 记录有理由的停留和复看。同一事实的第二次陈述会出现定位提示，可以结合新增证据判断编辑取舍。
+在原有 `pacing.increments` 给需要复看的发现配 `knowledge_id`、实际输出 `frames` 及 `visual`。`visual.target` 指向物体、接触面或其他真实参照，`action` 说明在这段画面中会发生的事情，`payoff` 给出观众从变化中获得的理解。选填 `visual.action_id` 可引用本镜的实际三维动作，`speech_id` 可用于对照实测 CosyVoice。沿用现有 `observation` 记录有理由的停留和复看。同一事实的第二次陈述会出现定位提示，可以结合新增证据判断编辑取舍。
 
 一条连续镜头可用 `blender/observation_path.py` 在多个观察目标间过渡。在实际动作时钟上选择位置、方向、距离和画面锚点，必要时用求值后的零件位置跟拍。模型切开、透明、机械位姿和试验条件仍由本集证据及实际场景决定。
 
@@ -114,3 +114,7 @@ uv run python -m mechanical_video_next.provenance output/correction-tape-visual-
 | 本次成本 | 参考历史指标 | 复用全部三段 3D 原片，新增 Blender 动画渲染 0 秒。合成与技术验证约 55 秒。使用一个独立 QA Agent，账单无计量 |
 
 新版全长 540 帧，完整解码和来源回放通过。逐帧 PSNR 最低 48.93 dB，解码音轨一致，三个 3D 场景的九个见证帧最大 RGB MAE 约 2.00。独立 QA 检查两版的采样帧，确认路径图呈现底膜和涂层的去向。它没有增加卷径与打滑之间的解释，后者仍由原有 3D 特写和旁白承担。本次样片使用 3D 与原创动态图，实拍走来源校验测试。连续视听、观众因果理解以及完整正式制作未在本样片验收。
+
+## 从使用到接触与结果
+
+用 `pacing.increments` 记录当前发现选择的实际表达，例如使用、轴向拆装、接触微距、同方向动态试验、局部图解或应用结果。让观众在尺度改变时仍能定位参与动作的零件。相邻观察点重复时，在动稿找能提供新信息的视图。把真正的接触、脱扣、反转或零件露出作为观察点，在实际动作发生时给足构图空间。拟音按动作轨及求值状态绑定。对照前后状态时保持共享参照。

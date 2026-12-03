@@ -75,14 +75,9 @@ def output_frame(plan, source):
 
 
 def sound(out, plan):
-    profile = compose.narration.load_profile(compose.ROOT / 'config/narration-neil.json')
-    if profile['voice'] != 'Neil' or profile['target_speed'] != 1:
-        raise ValueError('Workprint requires Neil PCM at original speed')
-    voice = out / 'neil.wav'
-    measured = joint.measure(plan, lambda line: compose.narration.sentence(line, profile), voice)
     receipt = out / 'measured-neil.json'
-    writejson(receipt, measured)
-    joint.receipt(plan, joint.binding(receipt))
+    measured = joint.archived_narration(receipt, plan)
+    voice = joint.bound(measured['narration_audio'])
 
     # Keep a single quiet home-stop sound at the end of the exposed cycle.
     foley_base = BASELINE / 'mechanical-foley.wav'

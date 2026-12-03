@@ -6,7 +6,6 @@ from pathlib import Path
 
 from mechanical_video_next.episode import FPS, assemble, measure_narration
 from scripts.common import filehash, probe, run, writejson
-from scripts.narration import load_env
 
 
 def encode(args, frames, output):
@@ -75,7 +74,6 @@ def main():
     episode = Path(__file__).resolve().parent
     work = args.work_dir.resolve()
     work.mkdir(parents=True, exist_ok=True)
-    load_env(args.env_file)
     edit = json.loads((episode / "recut-edit.json").read_text())
     speech = measure_narration(episode, edit)
     source_rows = json.loads(args.source_receipt.read_text())["shots"]
