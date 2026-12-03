@@ -156,6 +156,16 @@ def load_joint_edit(episode, edit):
                          source_start_frame=0 if reference else offset))
         if graphic:
             del cuts[-1]['scene_shot']
+    direction = document.get('creative', {})
+    treatment = direction.get('treatment', {})
+    if Path(treatment.get('path', '')).suffix == '.json':
+        from .product_research import discoveries
+
+        story = json.loads(joint.bound(treatment, root=episode).read_text())
+        if story.get('question') != direction.get('question'):
+            raise ValueError('Treatment and Episode must share the audience question')
+        facts = discoveries(direction.get('discoveries'), root=episode)
+        document['pacing'] = pacing.place_treatment(plan, document['pacing'], story, facts)
     if design := document.get('pacing'):
         pacing.validate(plan, design)
     if 'creative' in document:

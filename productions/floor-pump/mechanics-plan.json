@@ -1,0 +1,291 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "85b612463fa290f17191af42c7fab08003c43d2770dd83b8407669016a6bc6fd"
+  },
+  "verifier_sha256": "cd4d740038918a113ba785d8e6160af815438418abe42381a4a2a644dee0393e",
+  "claims": {
+    "pneumatic": {
+      "source": "https://tameson.com/pages/check-valves",
+      "quote": "活塞带动密封沿筒内往复，出口开启后才显示流向下游的标记",
+      "expectation": "验证封闭行程、阀的开闭、流向时序和对照中的共同活塞位移。"
+    }
+  },
+  "shots": {
+    "d18d814814a569788f7e586185a2be75087bcd921aab8170e51f47a4cacb7df8": {
+      "kind": "core",
+      "relations": {
+        "pneumatic": {
+          "channels": [
+            "piston"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "piston": [
+                  6.36,
+                  6.401
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "piston": [
+                  1.149,
+                  1.19
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "piston": [
+                  6.36,
+                  6.401
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "b7b1b1dd7a85d143ca0e95a7b5a713296284868f36a797eb475ff89be0831b78": {
+      "kind": "core",
+      "relations": {
+        "pneumatic": {
+          "channels": [
+            "piston"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "piston": [
+                  6.36,
+                  6.401
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "piston": [
+                  2.81,
+                  2.89
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "ddba9ae339e49b69cd4f99c132b8bb07f0811549d2bc06c6fbae4814066d8df8": {
+      "kind": "core",
+      "relations": {
+        "pneumatic": {
+          "channels": [
+            "gate",
+            "outlet",
+            "piston"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "piston": [
+                  4.1,
+                  4.9
+                ],
+                "gate": [
+                  -0.001,
+                  0.001
+                ],
+                "outlet": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "gate": [
+                  0.28,
+                  0.291
+                ],
+                "outlet": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "973cff6f7230562884feea1ff9ab9ff90fa6450e085e6d5140a7f1c92db7d1a4": {
+      "kind": "core",
+      "relations": {
+        "pneumatic": {
+          "channels": [
+            "gate",
+            "intake",
+            "outlet"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gate": [
+                  0.28,
+                  0.291
+                ],
+                "intake": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "gate": [
+                  -0.001,
+                  0.001
+                ],
+                "intake": [
+                  0.25,
+                  0.261
+                ],
+                "outlet": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "1f3bd3f38c2c29e95c6f225d9e1cf87e48cc1ce3ae97c56e52115cd750394ed5": {
+      "kind": "core",
+      "relations": {
+        "pneumatic": {
+          "channels": [
+            "other_outlet",
+            "other_removed",
+            "outlet"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "other_removed": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "other_removed": [
+                  0.53,
+                  0.541
+                ],
+                "other_outlet": [
+                  1,
+                  1
+                ],
+                "outlet": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "e47ffee8a653dc550f1f95df656d0c2a9d00055879c1de7e958da2cf57d4549b": {
+      "kind": "core",
+      "relations": {
+        "pneumatic": {
+          "channels": [
+            "gate",
+            "other_gate"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gate": [
+                  0.28,
+                  0.291
+                ],
+                "other_gate": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "gate": [
+                  0.28,
+                  0.291
+                ],
+                "other_gate": [
+                  0.28,
+                  0.291
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "52d559787cd81664e611207d212a636aab1cdf819ceebb115155d9743064472f": {
+      "kind": "core",
+      "relations": {
+        "pneumatic": {
+          "channels": [
+            "piston"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "piston": [
+                  6.36,
+                  6.401
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "piston": [
+                  1.149,
+                  1.19
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "piston": [
+                  6.36,
+                  6.401
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  }
+}

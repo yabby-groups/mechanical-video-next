@@ -76,6 +76,19 @@ class ProductResearchTests(unittest.TestCase):
         source.write_text('Changed')
         self.assertFalse(reference_library.find_product_sources('rice cooker', self.library))
 
+    def test_inquiries_still_run_when_model_evidence_is_complete(self):
+        plan = reference_library.product_search_plan('floor pump', 'Why does the handle push back?',
+                                                     inquiries=['cracking pressure of check valves'],
+                                                     root=self.library)
+
+        def lookup(query):
+            return [('https://example.com/check-valve', 'Check valve cracking pressure')]
+
+        with patch.object(product_research, 'product_implementations', return_value=[{'missing': []}]):
+            result = product_research.discover(plan, lookup=lookup)
+        self.assertEqual([row['category'] for row in result['attempts']], ['audience_question', 'knowledge'])
+        self.assertEqual([(row['category'], row['status']) for row in result['leads']], [('knowledge', 'UNKNOWN')])
+
     def test_compiles_installed_removal_order_and_restores_parts(self):
         graph = {'parts': {name: {'object': name} for name in ('housing', 'cover', 'pin', 'gear')},
                  'connections': {'uncover': {'removal': {'parts': ['cover'], 'path': [[0, 0, 1]]}},

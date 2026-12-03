@@ -19,9 +19,11 @@ MAX_RESPONSE = 1024 * 1024
 RESEARCH_QUESTIONS = {
     'use': '用户操作时能看到什么反差，外观或操作提供什么参照？',
     'construction': '哪处导向、支撑、限位、紧固、密封或材料影响结果？',
-    'motion': '从输入到输出到回位，接触、速度和自由度如何变化？',
+    'motion': '沿力、运动、能量、材料或信号追到结果，哪一环引出下一问？',
     'tradeoff': '资料支持哪种设计差异、使用收益或适用条件？',
-    'experiment': '能保持同一观察基准，改变一个条件并直接比较结果吗？',
+    'experiment': '保留共同条件，撤掉一个部件或改变一个量，会出现什么可观察差别？',
+    'failure': '实际故障和正常状态在哪里分岔？有什么能排除相似症状？',
+    'science': '材料、摩擦、热、压力、流体、电气或控制，哪个实际约束解释了结构为何存在？',
 }
 
 
@@ -57,7 +59,8 @@ def production_basis(topic):
                                'hybrid reconstruction', 'reference-driven reconstruction'],
         'visual_discoveries': topic.get('depth', []),
         'research_questions': RESEARCH_QUESTIONS,
-        'develop': ['locate visible mechanical findings and a following design tradeoff',
+        'develop': ['follow the audience question through verified consequences and unresolved design needs',
+                    'record which new answer warrants a visible demonstration and where its evidence stops',
                     'check exact model, source rights and use in each planned shot',
                     'compare representative render angles with actual product references'],
         'duration_guidance_seconds': {'regular': [60, 180], 'deep': [120, 300]},
@@ -119,7 +122,7 @@ def discover(plan, *, lookup=search):
     product_terms = set(re.findall(r'[a-z0-9][a-z0-9-]{2,}', plan['product'].casefold()))
 
     def relevant(url, title, query):
-        if query['category'] == 'ifixit':
+        if query['category'] in {'ifixit', 'knowledge'}:
             return True
         text = (title + ' ' + url).casefold()
         if plan['product'].casefold() in text or (plan['model'] and plan['model'].casefold() in text):
@@ -146,9 +149,11 @@ def discover(plan, *, lookup=search):
     for url in plan['seeds']:
         add(url, '', 'user_reference')
     complete = any(not candidate['missing'] for candidate in implementations)
-    if not complete:
+    queries = [query for query in plan['queries'][:plan['budget']['total_queries']]
+               if not complete or query['category'] in {'audience_question', 'knowledge'}]
+    if queries:
         attempted = set()
-        for query in plan['queries'][:plan['budget']['total_queries']]:
+        for query in queries:
             key = query['category'], query['language'], query['query']
             if key in attempted:
                 continue
