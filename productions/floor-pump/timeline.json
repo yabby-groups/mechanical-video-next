@@ -1,0 +1,487 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "use",
+        "start_frame": 0,
+        "end_frame": 240,
+        "source_start_frame": 0,
+        "action_views": {
+          "use": 0
+        }
+      },
+      {
+        "id": "seal",
+        "start_frame": 240,
+        "end_frame": 570,
+        "source_start_frame": 0,
+        "action_views": {
+          "seal": 0
+        }
+      },
+      {
+        "id": "threshold",
+        "start_frame": 570,
+        "end_frame": 840,
+        "source_start_frame": 0,
+        "action_views": {
+          "threshold": 0
+        }
+      },
+      {
+        "id": "refill",
+        "start_frame": 840,
+        "end_frame": 1110,
+        "source_start_frame": 0,
+        "action_views": {
+          "refill": 0
+        }
+      },
+      {
+        "id": "without-check",
+        "start_frame": 1110,
+        "end_frame": 1410,
+        "source_start_frame": 0,
+        "action_views": {
+          "without-check": 0
+        }
+      },
+      {
+        "id": "pressure",
+        "start_frame": 1410,
+        "end_frame": 1710,
+        "source_start_frame": 0,
+        "action_views": {
+          "pressure": 0
+        }
+      },
+      {
+        "id": "result",
+        "start_frame": 1710,
+        "end_frame": 1980,
+        "source_start_frame": 0,
+        "action_views": {
+          "result": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "use",
+        "start_frame": 0,
+        "end_frame": 240,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "71757487934b5be7caf4fb307e315a29a49a8596f21885678b8f08cbfd1b5d4b"
+        },
+        "start_state": "T形手柄、软管和阀嘴",
+        "end_state": "手柄压下又拉起，软管始终接在轮胎上。",
+        "curve": "按同一源动作时钟运行",
+        "constraints": "核对活塞、阀瓣和方向状态"
+      },
+      {
+        "id": "seal",
+        "start_frame": 240,
+        "end_frame": 570,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "71757487934b5be7caf4fb307e315a29a49a8596f21885678b8f08cbfd1b5d4b"
+        },
+        "start_state": "橙色密封圈下方的蓝色空气",
+        "end_state": "同一批示踪粒子随可用体积缩小而变密。",
+        "curve": "按同一源动作时钟运行",
+        "constraints": "核对活塞、阀瓣和方向状态"
+      },
+      {
+        "id": "threshold",
+        "start_frame": 570,
+        "end_frame": 840,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "71757487934b5be7caf4fb307e315a29a49a8596f21885678b8f08cbfd1b5d4b"
+        },
+        "start_state": "泵腔、阀瓣和轮胎侧",
+        "end_state": "压缩先发生，随后阀瓣离座、空气示踪粒子通过。",
+        "curve": "按同一源动作时钟运行",
+        "constraints": "核对活塞、阀瓣和方向状态"
+      },
+      {
+        "id": "refill",
+        "start_frame": 840,
+        "end_frame": 1110,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "71757487934b5be7caf4fb307e315a29a49a8596f21885678b8f08cbfd1b5d4b"
+        },
+        "start_state": "出口和教学进气支路",
+        "end_state": "阀瓣先闭合，粒子从外界进入扩大的泵腔。",
+        "curve": "按同一源动作时钟运行",
+        "constraints": "核对活塞、阀瓣和方向状态"
+      },
+      {
+        "id": "without-check",
+        "start_frame": 1110,
+        "end_frame": 1410,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "71757487934b5be7caf4fb307e315a29a49a8596f21885678b8f08cbfd1b5d4b"
+        },
+        "start_state": "同视角两套筒体与并排气路",
+        "end_state": "右边移开阀瓣后反向进气，左边阀瓣关闭且轮胎侧保持。",
+        "curve": "按同一源动作时钟运行",
+        "constraints": "核对活塞、阀瓣和方向状态"
+      },
+      {
+        "id": "pressure",
+        "start_frame": 1410,
+        "end_frame": 1710,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "71757487934b5be7caf4fb307e315a29a49a8596f21885678b8f08cbfd1b5d4b"
+        },
+        "start_state": "同位移下的开阀时机",
+        "end_state": "低回压侧较早打开，高回压侧继续压缩才打开。",
+        "curve": "按同一源动作时钟运行",
+        "constraints": "核对活塞、阀瓣和方向状态"
+      },
+      {
+        "id": "result",
+        "start_frame": 1710,
+        "end_frame": 1980,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "71757487934b5be7caf4fb307e315a29a49a8596f21885678b8f08cbfd1b5d4b"
+        },
+        "start_state": "车轮旁的泵与底座压力表",
+        "end_state": "完整泵送回合与表针增量同框。",
+        "curve": "按同一源动作时钟运行",
+        "constraints": "核对活塞、阀瓣和方向状态"
+      }
+    ],
+    "narration": [
+      {
+        "id": "use-1",
+        "text": "打气筒往下一压，空气进了车胎。",
+        "knowledge_ids": [
+          "use"
+        ],
+        "start_frame": 6,
+        "deadline_frame": 120
+      },
+      {
+        "id": "use-2",
+        "text": "那往上拉，怎么没把这口气抽回来？",
+        "knowledge_ids": [
+          "use"
+        ],
+        "start_frame": 120,
+        "deadline_frame": 236
+      },
+      {
+        "id": "seal-1",
+        "text": "先只看里面。活塞边上一圈密封，把空气留在下方。",
+        "knowledge_ids": [
+          "seal"
+        ],
+        "start_frame": 246,
+        "deadline_frame": 406
+      },
+      {
+        "id": "seal-2",
+        "text": "越往下压，同一团空气占的地方越小，压力就升高。",
+        "knowledge_ids": [
+          "seal"
+        ],
+        "start_frame": 406,
+        "deadline_frame": 566
+      },
+      {
+        "id": "threshold-1",
+        "text": "但你一开始压，气还没进去。",
+        "knowledge_ids": [
+          "threshold"
+        ],
+        "start_frame": 576,
+        "deadline_frame": 705
+      },
+      {
+        "id": "threshold-2",
+        "text": "等筒里的气压高过轮胎，空气才顶开单向阀。",
+        "knowledge_ids": [
+          "threshold"
+        ],
+        "start_frame": 705,
+        "deadline_frame": 836
+      },
+      {
+        "id": "refill-1",
+        "text": "往上拉，筒内气压降下来。出口阀关住，胎里的气回不来。",
+        "knowledge_ids": [
+          "refill"
+        ],
+        "start_frame": 846,
+        "deadline_frame": 984
+      },
+      {
+        "id": "refill-2",
+        "text": "此时外面的空气补进筒里，等下一次下压。",
+        "knowledge_ids": [
+          "refill"
+        ],
+        "start_frame": 984,
+        "deadline_frame": 1106
+      },
+      {
+        "id": "without-check-1",
+        "text": "假如把出口止回去掉呢？两边都是同样的回拉动作。",
+        "knowledge_ids": [
+          "without-check"
+        ],
+        "start_frame": 1116,
+        "deadline_frame": 1262
+      },
+      {
+        "id": "without-check-2",
+        "text": "右边没有这道门，原来送出去的气，现在又倒流回来。",
+        "knowledge_ids": [
+          "without-check"
+        ],
+        "start_frame": 1262,
+        "deadline_frame": 1406
+      },
+      {
+        "id": "pressure-1",
+        "text": "胎压越高，筒里的气就得压得更紧。",
+        "knowledge_ids": [
+          "pressure"
+        ],
+        "start_frame": 1416,
+        "deadline_frame": 1560
+      },
+      {
+        "id": "pressure-2",
+        "text": "所以同一把打气筒，越往后压起来往往越费劲。",
+        "knowledge_ids": [
+          "pressure"
+        ],
+        "start_frame": 1560,
+        "deadline_frame": 1706
+      },
+      {
+        "id": "result-1",
+        "text": "每趟多送一口气。打到多少，看胎压表。",
+        "knowledge_ids": [
+          "result"
+        ],
+        "start_frame": 1716,
+        "deadline_frame": 1844
+      },
+      {
+        "id": "result-2",
+        "text": "下压是送气，回拉是在给下一趟装气。",
+        "knowledge_ids": [
+          "result"
+        ],
+        "start_frame": 1844,
+        "deadline_frame": 1976
+      }
+    ],
+    "frame_count": 1980
+  },
+  "pacing": {
+    "use": {
+      "watch_task": "T形手柄、软管和阀嘴",
+      "camera_reason": "保留当前部件和参照状态。",
+      "mechanical_event": "手柄压下又拉起，软管始终接在轮胎上。",
+      "exit_condition": "本段可见状态变化完成。",
+      "increments": [],
+      "observation": [
+        {
+          "frames": [
+            0,
+            240
+          ],
+          "task": "T形手柄、软管和阀嘴",
+          "evidence": "手柄压下又拉起，软管始终接在轮胎上。"
+        }
+      ],
+      "events": []
+    },
+    "seal": {
+      "watch_task": "橙色密封圈下方的蓝色空气",
+      "camera_reason": "保留当前部件和参照状态。",
+      "mechanical_event": "同一批示踪粒子随可用体积缩小而变密。",
+      "exit_condition": "本段可见状态变化完成。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    },
+    "threshold": {
+      "watch_task": "泵腔、阀瓣和轮胎侧",
+      "camera_reason": "保留当前部件和参照状态。",
+      "mechanical_event": "压缩先发生，随后阀瓣离座、空气示踪粒子通过。",
+      "exit_condition": "本段可见状态变化完成。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    },
+    "refill": {
+      "watch_task": "出口和教学进气支路",
+      "camera_reason": "保留当前部件和参照状态。",
+      "mechanical_event": "阀瓣先闭合，粒子从外界进入扩大的泵腔。",
+      "exit_condition": "本段可见状态变化完成。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    },
+    "without-check": {
+      "watch_task": "同视角两套筒体与并排气路",
+      "camera_reason": "保留当前部件和参照状态。",
+      "mechanical_event": "右边移开阀瓣后反向进气，左边阀瓣关闭且轮胎侧保持。",
+      "exit_condition": "本段可见状态变化完成。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    },
+    "pressure": {
+      "watch_task": "同位移下的开阀时机",
+      "camera_reason": "保留当前部件和参照状态。",
+      "mechanical_event": "低回压侧较早打开，高回压侧继续压缩才打开。",
+      "exit_condition": "本段可见状态变化完成。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    },
+    "result": {
+      "watch_task": "车轮旁的泵与底座压力表",
+      "camera_reason": "保留当前部件和参照状态。",
+      "mechanical_event": "完整泵送回合与表针增量同框。",
+      "exit_condition": "本段可见状态变化完成。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    }
+  },
+  "creative": {
+    "question": "打气筒往上拉，为什么轮胎里的气不会被抽走？",
+    "phenomenon": "手柄下压送气，上拉时轮胎保持充气。",
+    "decision": "从整机进入密封的空气，再逐步建立出口和进气，比较撤去止回与改变下游压力。",
+    "research": {
+      "path": "research.md",
+      "sha256": "85b612463fa290f17191af42c7fab08003c43d2770dd83b8407669016a6bc6fd"
+    },
+    "treatment": {
+      "path": "treatment.json",
+      "sha256": "d1db9f290d8ceb14d8f33fff68e69f2a2acd699d11ef6a8ce857ad771235ad2d"
+    },
+    "discoveries": [
+      {
+        "id": "seal",
+        "discovery": "密封留住一团空气，活塞往下缩小容积，筒内气压升高。",
+        "relevance": "解释下压如何变成更高气压。",
+        "limitations": "外观参照 PFP-8，内部按定性教学模型表达。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "85b612463fa290f17191af42c7fab08003c43d2770dd83b8407669016a6bc6fd",
+            "source": "https://www.grc.nasa.gov/www/k-12/airplane/aboyle.html",
+            "position": "正文 Boyle’s Law 与被活塞封住的定量气体"
+          }
+        ]
+      },
+      {
+        "id": "threshold",
+        "discovery": "排气需要筒内和下游之间有足够的开启压差。",
+        "relevance": "解释为什么压了半程仍可能没有送气。",
+        "limitations": "外观参照 PFP-8，内部按定性教学模型表达。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "85b612463fa290f17191af42c7fab08003c43d2770dd83b8407669016a6bc6fd",
+            "source": "https://tameson.com/pages/check-valves",
+            "position": "Working principle / Cracking pressure"
+          }
+        ]
+      },
+      {
+        "id": "refill",
+        "discovery": "回程封住反向出口，扩大的泵腔从外界补气。",
+        "relevance": "回答开头的疑问并说清上提的用途。",
+        "limitations": "外观参照 PFP-8，内部按定性教学模型表达。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "85b612463fa290f17191af42c7fab08003c43d2770dd83b8407669016a6bc6fd",
+            "source": "https://tameson.com/pages/check-valves",
+            "position": "Working principle / Resealing pressure；结合活塞腔容积变化"
+          }
+        ]
+      },
+      {
+        "id": "without-check",
+        "discovery": "同样回拉时，移走教学模型唯一的出口止回阀会允许倒流。",
+        "relevance": "把止回阀的贡献从其它结构中隔离出来。",
+        "limitations": "外观参照 PFP-8，内部按定性教学模型表达。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "85b612463fa290f17191af42c7fab08003c43d2770dd83b8407669016a6bc6fd",
+            "source": "https://tameson.com/pages/check-valves",
+            "position": "Purpose / Resealing pressure，模型推演"
+          }
+        ]
+      },
+      {
+        "id": "pressure",
+        "discovery": "更高的下游压力意味着要建立更高的筒内压力，等截面下压所需力上升。",
+        "relevance": "解释打到后面常常更费劲。",
+        "limitations": "外观参照 PFP-8，内部按定性教学模型表达。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "85b612463fa290f17191af42c7fab08003c43d2770dd83b8407669016a6bc6fd",
+            "source": "https://openstax.org/books/college-physics-2e/pages/11-3-pressure",
+            "position": "Pressure is force per unit area；结合开阀压差"
+          }
+        ]
+      },
+      {
+        "id": "result",
+        "discovery": "底座压力表让用户读取胎压。",
+        "relevance": "把解释接回给轮胎充气时可实际使用的反馈。",
+        "limitations": "外观参照 PFP-8，内部按定性教学模型表达。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "85b612463fa290f17191af42c7fab08003c43d2770dd83b8407669016a6bc6fd",
+            "source": "https://www.parktool.com/en-us/product/home-mechanic-floor-pump-pfp-8",
+            "position": "Details / easy-to-read gauge"
+          }
+        ]
+      }
+    ],
+    "selection_domain": {
+      "primary": "精巧日常机构",
+      "basis": "正排量压缩与压差止回",
+      "intended_audience": "用过自行车打气筒的人"
+    },
+    "operations": {
+      "observations": [],
+      "uncertainty": "缺少这一题的历史粉丝或非粉丝响应数据。",
+      "hypothesis": "用同动作的阀门对照承接回程解释，增加观众可复述的理解。",
+      "verification": "投稿后以抖音同龄曲线比较反事实段前后留存，记录收藏、评论和归因关注。",
+      "shot_ids": [
+        "refill",
+        "without-check",
+        "pressure"
+      ]
+    }
+  }
+}

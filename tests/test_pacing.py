@@ -42,6 +42,24 @@ class PacingTests(unittest.TestCase):
         self.assertEqual(result['retention_5s']['time_range'], [0, 5])
         self.assertEqual(result['sensory_status'], 'UNKNOWN')
 
+    def test_treatment_places_research_once_and_keeps_observation_time(self):
+        self.row['observation'] = [dict(frames=[0, 50], task='Locate the piston',
+                                       evidence='The seal and tube are visible together')]
+        fact = dict(discovery='The chamber shrinks before the outlet opens',
+                    evidence=[dict(path='research.md', position='Compression')])
+        section = dict(discovery='pressure', why='Explains lost travel',
+                       connection='The pressure difference opens the outlet next', reveal=dict(
+                           shot='one', frames=[50, 130], target='Piston and valve',
+                           action='Piston moves before disk lifts'))
+        result = pacing.place_treatment(self.plan, self.design, {'sections': [section]}, {'pressure': fact})
+        span, = result['one']['increments']
+        self.assertEqual(span['discovery'], fact['discovery'])
+        self.assertEqual(span['frames'], [50, 130])
+        self.assertEqual(result['one']['observation'], self.row['observation'])
+        self.assertEqual(self.row['increments'], [])
+        with self.assertRaisesRegex(ValueError, 'distinct sourced discovery'):
+            pacing.place_treatment(self.plan, self.design, {'sections': [section, section]}, {'pressure': fact})
+
     def test_necessary_static_comparison_keeps_its_registered_observation_time(self):
         self.row['observation'] = [dict(frames=[0, 90], task='Compare angles',
                                         evidence='Both states and the fixed reference appear together')]

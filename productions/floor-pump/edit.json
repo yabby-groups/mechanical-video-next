@@ -1,0 +1,150 @@
+{
+  "title": "打气筒往上拉，为什么轮胎里的气不会被抽走？",
+  "output": "自行车打气筒.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "use",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 240,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          7.9,
+          "自行车落地打气筒"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "seal",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 330,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          10.9,
+          "原理示意　·　活塞与密封"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "threshold",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 270,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          8.9,
+          "原理示意　·　蓝点表示气流"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "refill",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 270,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          8.9,
+          "原理示意　·　从外界补气"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "without-check",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 300,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          9.9,
+          "原理对照　·　左 有止回　／　右 移去唯一止回阀"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "pressure",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 300,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          9.9,
+          "原理对照　·　左 较低胎压　／　右 较高胎压"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "result",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 270,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          8.9,
+          "胎压表　·　读数示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}
