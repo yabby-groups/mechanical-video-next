@@ -151,11 +151,16 @@ def producer_preview(path, directory, *, cut_points=None, direction=None):
                 if 'visual' not in finding:
                     continue
                 start, end = finding['time_range']
+                supporting = finding.get('supporting_picture', ())
+                if supporting:
+                    start = min(start, *(row['time_range'][0] for row in supporting))
+                    end = max(end, *(row['time_range'][1] for row in supporting))
                 target = directory / f"discovery-{len(discoveries):03d}-{analysis['media']['sha256'][:16]}.mp4"
                 playback = _encode_playback(analysis, target, [
                     '-ss', str(start), '-t', str(end - start), '-vf', 'scale=640:-2',
                 ])
                 discoveries.append(dict(finding, shot_id=shot['shot_id'], playback=playback,
+                                        playback_range=[start, end],
                                         source_sha256=analysis['media']['sha256']))
         analysis['discovery_windows'] = discoveries
     return analysis
@@ -171,8 +176,9 @@ def review_discoveries(plan, design, rows, *, root):
 
 
 def place_treatment(plan, design, treatment, facts):
-    """Carry the viewer's discoveries into picture time without copying their wording."""
-    placed = {sid: dict(row, increments=[]) for sid, row in design.items()}
+    """Place a discovery and the visual observations that let viewers follow it."""
+    placed = {sid: dict(row, increments=[], observation=list(row['observation']))
+              for sid, row in design.items()}
     cuts = {row['id']: row for row in plan['shots']}
     seen = set()
     previous_frame = -1
@@ -195,10 +201,25 @@ def place_treatment(plan, design, treatment, facts):
         visual = {key: reveal[key] for key in ('target', 'action', 'action_id') if key in reveal}
         visual['payoff'] = fact['discovery']
         evidence = fact['evidence'][0]
-        placed[sid]['increments'].append(dict(
+        increment = dict(
             id=identity, knowledge_id=identity, discovery=fact['discovery'],
             evidence=f"{evidence['path']} · {evidence['position']}", frames=reveal['frames'],
-            visual=visual, why=section['why'], connection=section['connection']))
+            visual=visual, why=section['why'], connection=section['connection'])
+        supporting = []
+        for view in section.get('observation', ()):
+            support_id = view['shot']
+            if support_id not in cuts or support_id not in placed:
+                raise ValueError(f'Treatment discovery {identity} names an unknown observation cut: {support_id}')
+            cut = cuts[support_id]
+            if 'action_id' in view and view['action_id'] not in cut.get('action_views', {}):
+                raise ValueError(f'Treatment observation needs its action in {support_id}')
+            span = window(view['frames'], cut['start_frame'], cut['end_frame'])
+            observation = dict(frames=span, task=view['target'], evidence=view['action'])
+            placed[support_id]['observation'].append(observation)
+            supporting.append(dict(observation, shot_id=support_id, time_range=time_range(span)))
+        if supporting:
+            increment['supporting_picture'] = supporting
+        placed[sid]['increments'].append(increment)
     validate(plan, placed, facts=facts)
     return placed
 

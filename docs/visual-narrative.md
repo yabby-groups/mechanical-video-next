@@ -6,7 +6,7 @@
 
 `produce --next-topic` 为候选返回 `research_handoff`。从使用、结构、运动、取舍和可观察实验中选能继续追问的发现。打开真实资料记录型号、位置和适用条件，搜索命中保留为线索。选中的发现可放进 `creative.discoveries`，每项写 `id`、`discovery`、`relevance`、`limitations` 和 `evidence`。证据条目以 `source` 和 `position` 说明实际查阅位置，`path` 和 `sha256` 绑定本地观察。单集路径相对单集目录解析，历史 Blueprint 使用仓库根目录。证据通过现有禁用专利来源检查。
 
-在结构化 Treatment 的 `reveal` 给新发现定位输出画面帧、观察对象和可见动作，Episode 会将这些决定放入 `pacing.increments`。`visual.action_id` 可引用本镜的实测三维动作。沿用 `pacing.observation` 记录同一事实的必要补看；报告中的实际发现窗口用于判断继续观察能增加什么理解。历史剪辑可直接保留 `pacing.increments` 中的 `knowledge_id`、`visual` 与实测语音引用 `speech_id`。 [内容设计](production-contract.md#内容设计)
+在结构化 Treatment 的 `reveal` 给新发现定位输出画面帧、观察对象和可见动作，Episode 会将这些决定放入 `pacing.increments`。`visual.action_id` 可引用本镜的实测三维动作。在可选的 Treatment `observation` 引用同一发现需要的其他画面，字段与 `reveal` 一致。Episode 将它们放进既有 `pacing.observation`，发现窗口的 `playback_range` 覆盖这些观察及主证据。历史剪辑可直接保留 `pacing.increments` 中的 `knowledge_id`、`visual` 与实测语音引用 `speech_id`。 [内容设计](production-contract.md#内容设计)
 
 一条连续镜头可用 `blender/observation_path.py` 在多个观察目标间过渡。在实际动作时钟上选择位置、方向、距离和画面锚点，必要时用求值后的零件位置跟拍。模型切开、透明、机械位姿和试验条件仍由本集证据及实际场景决定。
 
