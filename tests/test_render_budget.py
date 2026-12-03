@@ -1,13 +1,18 @@
 """Resource regressions: retained media must not force a larger work limit."""
+import os
 import sys
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from produce import bounded_chunk_frames
 
 
 class RenderBudgetTests(unittest.TestCase):
+    def setUp(self):
+        self.enterContext(patch.dict(os.environ, MVN_WORK_LIMIT_BYTES=str(2 * 1024**3)))
+
     def test_nearly_full_work_uses_smaller_batch_at_same_resolution(self):
         used = 2 * 1024**3 - 25 * 1024**2
         frames = bounded_chunk_frames(16, 215, 960, 540, used)

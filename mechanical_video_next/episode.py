@@ -1010,6 +1010,8 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
                                   for name, result in asset_results.items()}} if asset_results else {}),
             'edit': edit, 'timeline': {key: value for key, value in document.items()
                                       if key not in ('creative', 'pacing')},
+            **({'discovery_direction': [document['creative']['discoveries'], document['pacing']]}
+               if 'discoveries' in document['creative'] else {}),
             'mechanics': plan.get('shots'),
             'claims': plan.get('claims'),
             'shots': [episode_evidence.shot_signature(episode, shot, index, '')
@@ -1023,14 +1025,17 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
             preview = joint.bound(analysis['media']) if analysis.get('inputs') == identity else None
             if preview is not None:
                 joint.bound(analysis['phone_preview']['playback'])
+                for witness in analysis.get('discovery_windows', ()):
+                    joint.bound(witness['playback'])
         except (KeyError, TypeError, ValueError):
             preview = None
         if preview is None:
             preview = render_into(work, len(cuts))
-            if visual_pipeline == 3:
+            if visual_pipeline == 3 or 'discoveries' in document['creative']:
                 cuts_review = json.loads(preview.with_suffix('.mechanics.json').read_text())
                 analysis = pacing.producer_preview(preview, preview_root,
-                                                   cut_points=cuts_review['cut_points'])
+                                                   cut_points=cuts_review.get('cut_points'),
+                                                   direction=cuts_review.get('editing', {}).get('direction'))
             else:
                 analysis = pacing.producer_preview(preview, preview_root)
             analysis['inputs'] = identity

@@ -1,0 +1,56 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "f0f1b637c7b7384775d723914a06daf235c87c7b90c087d684a910010705d6c9"
+  },
+  "verifier_sha256": "fa72076a1c9c38d55aaafcfc0c759e8d405468419d29e5b05aeceec452f2b6fc",
+  "claims": {
+    "pivot": {
+      "source": "https://www.gates.com/us/en/products/automotive-on-highway/belt-drive-components/belt-drive-pulleys-and-tensioners/drivealign-automatic-belt-tensioners/p/7808-000000-000000.html",
+      "quote": "张紧轮安装在摆臂上，摆臂绕固定支点移动",
+      "expectation": "转轴固定，带轮中心走圆弧，回程贴住带背。"
+    }
+  },
+  "shots": {
+    "be208155692a523683e413044fdc4c38baf84f79c94bccefb8ed42a767ba3c95": {
+      "kind": "core",
+      "relations": {
+        "pivot": {
+          "channels": [
+            "gap",
+            "height"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gap": [
+                  -0.018,
+                  0.028
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "gap": [
+                  0.035,
+                  0.33
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "gap": [
+                  -0.018,
+                  0.028
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  }
+}
