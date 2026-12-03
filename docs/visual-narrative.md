@@ -6,7 +6,7 @@
 
 `produce --next-topic` 为候选返回 `research_handoff`。从使用、结构、运动、取舍和可观察实验中选能继续追问的发现。打开真实资料记录型号、位置和适用条件，搜索命中保留为线索。选中的发现可放进 `creative.discoveries`，每项写 `id`、`discovery`、`relevance`、`limitations` 和 `evidence`。证据条目以 `source` 和 `position` 说明实际查阅位置，`path` 和 `sha256` 绑定本地观察。单集路径相对单集目录解析，历史 Blueprint 使用仓库根目录。证据通过现有禁用专利来源检查。
 
-在原有 `pacing.increments` 给需要复看的发现配 `knowledge_id`、实际输出 `frames` 及 `visual`。`visual.target` 指向物体、接触面或其他真实参照，`action` 说明在这段画面中会发生的事情，`payoff` 给出观众从变化中获得的理解。选填 `visual.action_id` 可引用本镜的实际三维动作，`speech_id` 可用于对照实测 CosyVoice。沿用现有 `observation` 记录有理由的停留和复看。同一事实的第二次陈述会出现定位提示，可以结合新增证据判断编辑取舍。
+在结构化 Treatment 的 `reveal` 给新发现定位输出画面帧、观察对象和可见动作，Episode 会将这些决定放入 `pacing.increments`。`visual.action_id` 可引用本镜的实测三维动作。沿用 `pacing.observation` 记录同一事实的必要补看；报告中的实际发现窗口用于判断继续观察能增加什么理解。历史剪辑可直接保留 `pacing.increments` 中的 `knowledge_id`、`visual` 与实测语音引用 `speech_id`。 [内容设计](production-contract.md#内容设计)
 
 一条连续镜头可用 `blender/observation_path.py` 在多个观察目标间过渡。在实际动作时钟上选择位置、方向、距离和画面锚点，必要时用求值后的零件位置跟拍。模型切开、透明、机械位姿和试验条件仍由本集证据及实际场景决定。
 
@@ -14,9 +14,9 @@
 
 正式音乐可以通过 `opening-analysis FILM.mp4 --music-bed MUSIC.wav` 比较实际编码画面的切点候选、源底乐的节拍、能量和重音偏差。安装 `music-analysis` extra 可运行此检查。V7 的混音和机械动作继续由正式生产控制。动得快的画面可能被检测为切点，结合实际片段及成片来源回执复核。实际听感按听审记录。
 
-## Producer 导演的镜头选择
+## 历史账本的 Producer 镜头选择
 
-新建 `producer_direction_version=1` 任务用联合时间轴记录开场现象、第一项发现、关键因果揭示和问题兑现。
+固定 `producer_direction_version=1` 的账本任务用联合时间轴记录开场现象、第一项发现、关键因果揭示和问题兑现。
 比较相邻镜头给观众的观察任务。保留有新证据、尺度关系或必要观察时间的画面。
 利用同一零件、颜色或动作状态连接全景与剖面。用原有
 `source_start_frame` 选择关键动作区间。已知时长的原生科学运动若无法覆盖画面区间，编译会要求重新编辑或明确延长动作。
@@ -53,9 +53,9 @@ uv run python -m mechanical_video_next produce --topic '修正带为什么能收
 
 Producer 根据研究结果选择表达方式和已验证的素材。CLI 建账并写入现有 Producer 指令，由当前 Codex 会话执行研究和制作。机械技术史按有效契约绑定主题与档案，具体机构的结构和动作有各自的证据。
 
-## 先确定观众会发现什么
+## 历史账本的观众发现规划
 
-「君哥拆机器」的新混合任务默认使用 `mechanical-story-v6`。根据真实使用、观众疑问、设计矛盾和可见发现登记创意顺序，再核实科学和制作条件。三维拆解、剖视和运动展示揭示关键设计，历史转折可以用档案或原创重建，设计取舍可以用同条件对比。写下选中的 `audience_decision`，先用完整动稿检查节奏和回报，再确认正式素材。Blueprint 用具体镜头绑定开场与视觉回报。连续三段以上的内部机构视图需要导演说明其因果连贯性的价值。动态预览以实际媒体和时间码评审。局部画面缺陷回到对应镜头，故事缺少观众问题或整条因果进展时回到选题。
+固定 `mechanical-story-v6` 的历史任务沿用当时的账本流程。根据真实使用、观众疑问、设计矛盾和可见发现登记创意顺序，再核实科学和制作条件。三维拆解、剖视和运动展示揭示关键设计，历史转折可以用档案或原创重建，设计取舍可以用同条件对比。写下选中的 `audience_decision`，先用完整动稿检查节奏和回报，再确认正式素材。Blueprint 用具体镜头绑定开场与视觉回报。连续三段以上的内部机构视图需要导演说明其因果连贯性的价值。动态预览以实际媒体和时间码评审。局部画面缺陷回到对应镜头，故事缺少观众问题或整条因果进展时回到选题。
 
 v4 起，研究用 `story_exploration` 保存候选与取舍，并在 `science.facts` 绑定实际查阅位置、文件路径和 SHA256。较早版本的 `visual_research` 使用八个键 `use_context`、`common_misconception`、`science_question`、`causal_relationship`、`comparison`、`technical_background`、`structure_to_phenomenon`、`everyday_conclusion`。可用信息填 `SUPPORTED`、`finding`、`evidence`，其余写 `UNKNOWN` 或 `NOT_APPLICABLE` 及原因。确定要展示的知识、动作和画面任务后，再选用装配或开始 CAD。
 
@@ -94,7 +94,7 @@ Blender 行沿用 `existing_shot` 与 `science.basis`。establish 用全景及�
 
 自动检查重复焦点、景别与角度，以及把复用的事实反复申报为新知识。复用须体现解释、对比、递进或有用回顾。内容 QA 在现有 `content-qa.visual_checks[shot_id]` 审核计划，实际预览和成片的独立 QA 使用同一组检查项并引用实际时间码。十项是 `shot_scale`、`camera_angle`、`shot_value`、`knowledge_progression`、`narration_alignment`、`mechanism_size`、`motion_visibility`、`whole_detail_link`、`cause_comparison_change`、`material_relevance`。每项写 `status` 与 `observation`。缺少连续视听时记 UNKNOWN，正式验收仍须满足既有来源、机构、理解、媒体、封面及增长报告。
 
-## 同知识目标演示
+## 历史同知识目标演示
 
 使用本地既有修正带专利机构预览 v6，保留转印、回收和摩擦环相对于轮缘滑动三段原生 Blender、原旁白与字幕。复用公开专利的文字及图示作为研究依据，流程图使用原创绘制。已有输入与输出均留在本地。
 
@@ -114,7 +114,3 @@ uv run python -m mechanical_video_next.provenance output/correction-tape-visual-
 | 本次成本 | 参考历史指标 | 复用全部三段 3D 原片，新增 Blender 动画渲染 0 秒。合成与技术验证约 55 秒。使用一个独立 QA Agent，账单无计量 |
 
 新版全长 540 帧，完整解码和来源回放通过。逐帧 PSNR 最低 48.93 dB，解码音轨一致，三个 3D 场景的九个见证帧最大 RGB MAE 约 2.00。独立 QA 检查两版的采样帧，确认路径图呈现底膜和涂层的去向。它没有增加卷径与打滑之间的解释，后者仍由原有 3D 特写和旁白承担。本次样片使用 3D 与原创动态图，实拍走来源校验测试。连续视听、观众因果理解以及完整正式制作未在本样片验收。
-
-## 从使用到接触与结果
-
-用 `pacing.increments` 记录当前发现选择的实际表达，例如使用、轴向拆装、接触微距、同方向动态试验、局部图解或应用结果。让观众在尺度改变时仍能定位参与动作的零件。相邻观察点重复时，在动稿找能提供新信息的视图。把真正的接触、脱扣、反转或零件露出作为观察点，在实际动作发生时给足构图空间。拟音按动作轨及求值状态绑定。对照前后状态时保持共享参照。

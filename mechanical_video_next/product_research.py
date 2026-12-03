@@ -16,6 +16,8 @@ from scripts.common import ROOT, digest
 
 VERSION = 1
 MAX_RESPONSE = 1024 * 1024
+SEARCH_FILLER = {'why', 'how', 'what', 'the', 'with', 'and', 'does', 'can', 'for', 'from',
+                 'after', 'before', 'that', 'when'}
 RESEARCH_QUESTIONS = {
     'use': '用户操作时能看到什么反差，外观或操作提供什么参照？',
     'construction': '哪处导向、支撑、限位、紧固、密封或材料影响结果？',
@@ -112,6 +114,18 @@ def search(query):
     return [(row.findtext('link'), row.findtext('title')) for row in root.findall('./channel/item')]
 
 
+def matches_inquiry(query, result):
+    """Filter obvious search noise while allowing subject-independent science sources."""
+    def terms(value):
+        words = set(re.findall(r'[a-z0-9][a-z0-9-]{2,}', value.casefold())) - SEARCH_FILLER
+        for phrase in re.findall(r'[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]+', value):
+            words.update(phrase[index:index + 2] for index in range(len(phrase) - 1))
+        return words
+
+    requested = terms(query)
+    return bool(requested) and len(requested & terms(result)) >= min(2, len(requested))
+
+
 def discover(plan, *, lookup=search):
     """Keep all search hits as leads until a located inspection is registered."""
     pinned = plan['model'] if plan['model_locked'] else None
@@ -122,9 +136,11 @@ def discover(plan, *, lookup=search):
     product_terms = set(re.findall(r'[a-z0-9][a-z0-9-]{2,}', plan['product'].casefold()))
 
     def relevant(url, title, query):
-        if query['category'] in {'ifixit', 'knowledge'}:
+        if query['category'] == 'ifixit':
             return True
         text = (title + ' ' + url).casefold()
+        if query['category'] in {'audience_question', 'knowledge'}:
+            return matches_inquiry(query['query'], text)
         if plan['product'].casefold() in text or (plan['model'] and plan['model'].casefold() in text):
             return True
         # Feeds occasionally substitute unrelated results. Preserve results in
