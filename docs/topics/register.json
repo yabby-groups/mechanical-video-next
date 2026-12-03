@@ -2818,7 +2818,7 @@
         "钢琴复奏机构",
         "琴键部分回位后复奏"
       ],
-      "status": "researching",
+      "status": "completed",
       "applications": [
         "精密仪器"
       ],
@@ -2832,8 +2832,10 @@
         "yamaha_grand_action"
       ],
       "first_discovery": "部分松键后槌头就能准备下一击，琴键尚未回到原高度。",
-      "technical_evidence": "原厂图示支持作用。实际型号和连击全过程的接触面待核。",
-      "status_evidence": "内容设计泛化验证已完成 Research、Treatment、Blueprint 草案。"
+      "technical_evidence": "C3X 外观参照，现代三角琴复奏、制音与踏板按公开资料定性重构。",
+      "status_evidence": "66.8 秒 1080p 本地候选，完整解码及抽样画面复查。连续视听、独立验收和受众理解 UNKNOWN。",
+      "local_film": "output/grand-piano-action/三角钢琴击弦机-candidate.mp4",
+      "local_film_on": "2026-12-03"
     }
   ]
 }
