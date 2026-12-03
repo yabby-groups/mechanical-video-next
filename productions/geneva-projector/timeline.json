@@ -1,0 +1,542 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "film",
+        "start_frame": 0,
+        "end_frame": 240,
+        "source_start_frame": 0,
+        "action_views": {
+          "film": 0
+        }
+      },
+      {
+        "id": "parts",
+        "start_frame": 240,
+        "end_frame": 570,
+        "source_start_frame": 0
+      },
+      {
+        "id": "pin",
+        "start_frame": 570,
+        "end_frame": 900,
+        "source_start_frame": 0,
+        "action_views": {
+          "pin": 0
+        }
+      },
+      {
+        "id": "lock",
+        "start_frame": 900,
+        "end_frame": 1230,
+        "source_start_frame": 0,
+        "action_views": {
+          "lock": 0
+        }
+      },
+      {
+        "id": "sprocket",
+        "start_frame": 1230,
+        "end_frame": 1650,
+        "source_start_frame": 0,
+        "action_views": {
+          "sprocket": 0
+        }
+      },
+      {
+        "id": "answer",
+        "start_frame": 1650,
+        "end_frame": 2130,
+        "source_start_frame": 0,
+        "action_views": {
+          "answer": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "film",
+        "start_frame": 0,
+        "end_frame": 240,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "7166682b7cf1ba03b1996155dd64f724022d0b0a60cd824bf3ab3c7225644823"
+        },
+        "start_state": "槽轮与拨销",
+        "end_state": "输入持续旋转，片门旁的胶片按格停走",
+        "curve": "外槽轮带停歇的转角",
+        "constraints": "白销滑移推槽，离槽时圆弧进入保持段。"
+      },
+      {
+        "id": "pin",
+        "start_frame": 570,
+        "end_frame": 900,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "7166682b7cf1ba03b1996155dd64f724022d0b0a60cd824bf3ab3c7225644823"
+        },
+        "start_state": "槽轮与拨销",
+        "end_state": "白销入径向槽，在槽中滑动并转动槽轮",
+        "curve": "外槽轮带停歇的转角",
+        "constraints": "白销滑移推槽，离槽时圆弧进入保持段。"
+      },
+      {
+        "id": "lock",
+        "start_frame": 900,
+        "end_frame": 1230,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "7166682b7cf1ba03b1996155dd64f724022d0b0a60cd824bf3ab3c7225644823"
+        },
+        "start_state": "槽轮与拨销",
+        "end_state": "销已经离槽，凸圆和凹圆弧仍位于相邻位置",
+        "curve": "外槽轮带停歇的转角",
+        "constraints": "白销滑移推槽，离槽时圆弧进入保持段。"
+      },
+      {
+        "id": "sprocket",
+        "start_frame": 1230,
+        "end_frame": 1650,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "7166682b7cf1ba03b1996155dd64f724022d0b0a60cd824bf3ab3c7225644823"
+        },
+        "start_state": "槽轮与拨销",
+        "end_state": "轴、片齿轮和片孔给出四孔对应一格",
+        "curve": "外槽轮带停歇的转角",
+        "constraints": "白销滑移推槽，离槽时圆弧进入保持段。"
+      },
+      {
+        "id": "answer",
+        "start_frame": 1650,
+        "end_frame": 2130,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "7166682b7cf1ba03b1996155dd64f724022d0b0a60cd824bf3ab3c7225644823"
+        },
+        "start_state": "槽轮与拨销",
+        "end_state": "回到固定片门参照，观察换片与停片",
+        "curve": "外槽轮带停歇的转角",
+        "constraints": "白销滑移推槽，离槽时圆弧进入保持段。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "film-0",
+        "text": "老式放映机里，胶片走一格，停一下。",
+        "knowledge_ids": [
+          "film"
+        ],
+        "start_frame": 6,
+        "deadline_frame": 112
+      },
+      {
+        "id": "film-1",
+        "text": "后面这只盘却一直在转。它是怎么做到的？",
+        "knowledge_ids": [
+          "film"
+        ],
+        "start_frame": 117,
+        "deadline_frame": 238
+      },
+      {
+        "id": "parts-0",
+        "text": "沿着送片齿轮的轴，往里看。",
+        "knowledge_ids": [
+          "parts"
+        ],
+        "start_frame": 248,
+        "deadline_frame": 350
+      },
+      {
+        "id": "parts-1",
+        "text": "蓝色的轮子开了四条槽，叫槽轮。",
+        "knowledge_ids": [
+          "parts"
+        ],
+        "start_frame": 353,
+        "deadline_frame": 460
+      },
+      {
+        "id": "parts-2",
+        "text": "黄盘上有一根白色拨销。",
+        "knowledge_ids": [
+          "parts"
+        ],
+        "start_frame": 464,
+        "deadline_frame": 567
+      },
+      {
+        "id": "pin-0",
+        "text": "黄盘转过来，白销从槽口钻进去。",
+        "knowledge_ids": [
+          "pin"
+        ],
+        "start_frame": 577,
+        "deadline_frame": 710
+      },
+      {
+        "id": "pin-1",
+        "text": "它一边沿槽滑，一边推着槽壁转。",
+        "knowledge_ids": [
+          "pin"
+        ],
+        "start_frame": 713,
+        "deadline_frame": 814
+      },
+      {
+        "id": "pin-2",
+        "text": "槽轮走过四分之一圈。",
+        "knowledge_ids": [
+          "pin"
+        ],
+        "start_frame": 819,
+        "deadline_frame": 899
+      },
+      {
+        "id": "lock-0",
+        "text": "拨销出槽以后，盯住这段圆边。",
+        "knowledge_ids": [
+          "lock"
+        ],
+        "start_frame": 905,
+        "deadline_frame": 1005
+      },
+      {
+        "id": "lock-1",
+        "text": "黄盘的外圆，正好转到槽轮的凹弧里。",
+        "knowledge_ids": [
+          "lock"
+        ],
+        "start_frame": 1010,
+        "deadline_frame": 1132
+      },
+      {
+        "id": "lock-2",
+        "text": "黄盘还能转，蓝轮被这段弧挡住。",
+        "knowledge_ids": [
+          "lock"
+        ],
+        "start_frame": 1137,
+        "deadline_frame": 1228
+      },
+      {
+        "id": "sprocket-0",
+        "text": "槽轮和送片齿轮连在同一根轴上。",
+        "knowledge_ids": [
+          "sprocket"
+        ],
+        "start_frame": 1236,
+        "deadline_frame": 1348
+      },
+      {
+        "id": "sprocket-1",
+        "text": "这个十六齿的轮子，转四分之一圈就是四齿。",
+        "knowledge_ids": [
+          "sprocket"
+        ],
+        "start_frame": 1353,
+        "deadline_frame": 1497
+      },
+      {
+        "id": "sprocket-2",
+        "text": "胶片前进四个孔的位置，刚好换一格。",
+        "knowledge_ids": [
+          "sprocket"
+        ],
+        "start_frame": 1501,
+        "deadline_frame": 1641
+      },
+      {
+        "id": "answer-0",
+        "text": "看窗口旁的记号。画面换到这里，就停住了。",
+        "knowledge_ids": [
+          "answer"
+        ],
+        "start_frame": 1655,
+        "deadline_frame": 1786
+      },
+      {
+        "id": "answer-1",
+        "text": "放映时，一格画面要在镜头前稳稳停一会儿。",
+        "knowledge_ids": [
+          "answer"
+        ],
+        "start_frame": 1797,
+        "deadline_frame": 1928
+      },
+      {
+        "id": "answer-2",
+        "text": "每一圈，拨销负责换一格，圆弧负责守住这一格。",
+        "knowledge_ids": [
+          "answer"
+        ],
+        "start_frame": 1936,
+        "deadline_frame": 2128
+      }
+    ],
+    "frame_count": 2130
+  },
+  "pacing": {
+    "film": {
+      "watch_task": "输入持续旋转，片门旁的胶片按格停走",
+      "mechanical_event": "输入持续旋转，片门旁的胶片按格停走",
+      "camera_reason": "保留动作件和当前观察所用的固定参照。",
+      "exit_condition": "能从画面定位所说的动作和零件。",
+      "increments": [
+        {
+          "id": "film",
+          "discovery": "输入持续旋转，片门旁的胶片按格停走",
+          "evidence": "research.md",
+          "frames": [
+            38,
+            240
+          ],
+          "knowledge_id": "film"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "film-answer",
+          "kind": "answer",
+          "description": "输入持续旋转，片门旁的胶片按格停走",
+          "frames": [
+            38,
+            39
+          ],
+          "opening": true
+        }
+      ]
+    },
+    "parts": {
+      "watch_task": "主动盘、白色拨销和四槽轮的装配位置",
+      "mechanical_event": "主动盘、白色拨销和四槽轮的装配位置",
+      "camera_reason": "保留动作件和当前观察所用的固定参照。",
+      "exit_condition": "能从画面定位所说的动作和零件。",
+      "increments": [
+        {
+          "id": "parts",
+          "discovery": "主动盘、白色拨销和四槽轮的装配位置",
+          "evidence": "research.md",
+          "frames": [
+            356,
+            570
+          ],
+          "knowledge_id": "parts"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "parts-answer",
+          "kind": "answer",
+          "description": "主动盘、白色拨销和四槽轮的装配位置",
+          "frames": [
+            356,
+            357
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "pin": {
+      "watch_task": "白销入径向槽，在槽中滑动并转动槽轮",
+      "mechanical_event": "白销入径向槽，在槽中滑动并转动槽轮",
+      "camera_reason": "保留动作件和当前观察所用的固定参照。",
+      "exit_condition": "能从画面定位所说的动作和零件。",
+      "increments": [
+        {
+          "id": "pin",
+          "discovery": "白销入径向槽，在槽中滑动并转动槽轮",
+          "evidence": "research.md",
+          "frames": [
+            709,
+            900
+          ],
+          "knowledge_id": "pin"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "pin-answer",
+          "kind": "answer",
+          "description": "白销入径向槽，在槽中滑动并转动槽轮",
+          "frames": [
+            709,
+            710
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "lock": {
+      "watch_task": "销已经离槽，凸圆和凹圆弧仍位于相邻位置",
+      "mechanical_event": "销已经离槽，凸圆和凹圆弧仍位于相邻位置",
+      "camera_reason": "保留动作件和当前观察所用的固定参照。",
+      "exit_condition": "能从画面定位所说的动作和零件。",
+      "increments": [
+        {
+          "id": "lock",
+          "discovery": "销已经离槽，凸圆和凹圆弧仍位于相邻位置",
+          "evidence": "research.md",
+          "frames": [
+            972,
+            1230
+          ],
+          "knowledge_id": "lock"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "lock-answer",
+          "kind": "answer",
+          "description": "销已经离槽，凸圆和凹圆弧仍位于相邻位置",
+          "frames": [
+            972,
+            973
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "sprocket": {
+      "watch_task": "轴、片齿轮和片孔给出四孔对应一格",
+      "mechanical_event": "轴、片齿轮和片孔给出四孔对应一格",
+      "camera_reason": "保留动作件和当前观察所用的固定参照。",
+      "exit_condition": "能从画面定位所说的动作和零件。",
+      "increments": [
+        {
+          "id": "sprocket",
+          "discovery": "轴、片齿轮和片孔给出四孔对应一格",
+          "evidence": "research.md",
+          "frames": [
+            1420,
+            1650
+          ],
+          "knowledge_id": "sprocket"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "sprocket-answer",
+          "kind": "answer",
+          "description": "轴、片齿轮和片孔给出四孔对应一格",
+          "frames": [
+            1420,
+            1421
+          ],
+          "opening": false
+        }
+      ]
+    },
+    "answer": {
+      "watch_task": "回到固定片门参照，观察换片与停片",
+      "mechanical_event": "回到固定片门参照，观察换片与停片",
+      "camera_reason": "保留动作件和当前观察所用的固定参照。",
+      "exit_condition": "能从画面定位所说的动作和零件。",
+      "increments": [
+        {
+          "id": "answer",
+          "discovery": "回到固定片门参照，观察换片与停片",
+          "evidence": "research.md",
+          "frames": [
+            1759,
+            2130
+          ],
+          "knowledge_id": "answer"
+        }
+      ],
+      "observation": [],
+      "events": [
+        {
+          "id": "answer-answer",
+          "kind": "answer",
+          "description": "回到固定片门参照，观察换片与停片",
+          "frames": [
+            1759,
+            1760
+          ],
+          "opening": false
+        }
+      ]
+    }
+  },
+  "creative": {
+    "phenomenon": "输入持续旋转，片门旁的胶片按格停走",
+    "question": "老式放映机为什么要让胶片停一下？",
+    "decision": "用片门固定参照进入轮组的机械动作，先看推送，再看停歇约束，回到胶片按孔进给。",
+    "research": {
+      "path": "research.md",
+      "sha256": "9a8dfa58e72b8e638b19a279c7b60e961e2756c690e20187402c12ad89b2f640"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "616f45dc1cf9bfed2ff41115cebbb1f5a225af11e99dd4fe96dc25909518d4a5"
+    },
+    "selection_domain": {
+      "primary": "精密设备和运动转换",
+      "basis": "连续转动驱动间歇精密送料",
+      "intended_audience": "对电影胶片、精密传动和旧机械好奇的观众"
+    },
+    "topic_selection": {
+      "decision": {
+        "topic": "geneva",
+        "mode": "exploration",
+        "decided_at": "2026-12-02T13:43:00+08:00",
+        "stock_hypothesis": "过去棘轮扳手以推进与空回见播放和收藏，本期测试相邻的停歇约束问题。",
+        "growth_hypothesis": "胶片画框与固定片门提供入口，黄盘和蓝轮的速差提供可见的发现。",
+        "verification": "抖音 24、72、168 小时五秒和后段留存、收藏、播放及千播归因关注。",
+        "uncertainty": "具体胶片题粉丝和非粉丝响应与流量来源分层未知。",
+        "compared": [
+          {
+            "topic": "geneva",
+            "content": "胶片一步一停，可沿槽轮看到拨动与保持。",
+            "feasibility": "来源覆盖实机片门和外槽轮运动，可验证关键几何。",
+            "disposition": "本轮制作。"
+          },
+          {
+            "topic": "printer-bed-contact",
+            "content": "喷嘴碰床可以转为不同的数字测试。",
+            "feasibility": "同版喷头的受力与触发资料待核。昨日多色换料已发布。",
+            "disposition": "留待与近期数码题交错。"
+          },
+          {
+            "topic": "torque",
+            "content": "咔嗒之后读数仍能上升，有具体使用价值。",
+            "feasibility": "同件触发面与基准读数尚需实证。",
+            "disposition": "补同件动作证据后再比较。"
+          }
+        ]
+      }
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "../../docs/plans/operations-growth-review-20261201.md",
+            "sha256": "467f80e4d17a783fd35983fccf63a34ec33be8d7a04e0c9cc61eb3c34c107d9c"
+          },
+          "location": "12 月 1 日逐篇表现",
+          "finding": "分纸和胡椒的五秒指标高于历史过线中位数，但两条播放均低于六百。",
+          "implication": "早段看胶片停走，后段另给稳定停歇的圆弧关系和胶片按孔定量。"
+        }
+      ],
+      "hypothesis": "同框先展示能判断的运动反差，再用片孔给可复述的步长。",
+      "verification": "按抖音 24、72、168 小时跟踪五秒和后段留存、收藏与归因关注。",
+      "shot_ids": [
+        "film",
+        "lock",
+        "sprocket"
+      ]
+    }
+  }
+}
