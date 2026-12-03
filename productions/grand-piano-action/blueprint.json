@@ -1,0 +1,239 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "strike",
+        "start_frame": 0,
+        "end_frame": 240,
+        "source_start_frame": 0
+      },
+      {
+        "id": "reset",
+        "start_frame": 240,
+        "end_frame": 600,
+        "source_start_frame": 0
+      },
+      {
+        "id": "compare",
+        "start_frame": 600,
+        "end_frame": 960,
+        "source_start_frame": 0
+      },
+      {
+        "id": "mute",
+        "start_frame": 960,
+        "end_frame": 1260,
+        "source_start_frame": 0
+      }
+    ],
+    "actions": [],
+    "narration": [
+      {
+        "id": "strike",
+        "start_frame": 0,
+        "deadline_frame": 240,
+        "text": "键一按，里面的琴槌从下方敲弦。",
+        "knowledge_ids": [
+          "strike"
+        ]
+      },
+      {
+        "id": "reset",
+        "start_frame": 240,
+        "deadline_frame": 600,
+        "text": "按完只松一点，复奏机构把琴槌托在半路。",
+        "knowledge_ids": [
+          "reset"
+        ]
+      },
+      {
+        "id": "compare",
+        "start_frame": 600,
+        "deadline_frame": 960,
+        "text": "同样只松一半，等完全回位的方案还发不出第二声。",
+        "knowledge_ids": [
+          "compare"
+        ]
+      },
+      {
+        "id": "mute",
+        "start_frame": 960,
+        "deadline_frame": 1260,
+        "text": "完全把手松开，制音毡从上面压住弦。",
+        "knowledge_ids": [
+          "mute"
+        ]
+      }
+    ],
+    "frame_count": 1260
+  },
+  "pacing": {
+    "strike": {
+      "watch_task": "琴键、琴槌和同一根弦",
+      "camera_reason": "给同一琴键和琴弦保留方向参照。",
+      "mechanical_event": "同景中键前端下移、槌头上升、接触后离弦。",
+      "exit_condition": "确认指定状态或第二次触弦。",
+      "increments": [
+        {
+          "id": "strike",
+          "knowledge_id": "strike",
+          "discovery": "按键把手指位移传给琴槌，琴槌自下往上敲弦。",
+          "evidence": "research.md · Grand Piano schematic",
+          "frames": [
+            30,
+            210
+          ],
+          "visual": {
+            "target": "琴键、琴槌和同一根弦",
+            "action": "同景中键前端下移、槌头上升、接触后离弦。",
+            "payoff": "按键把手指位移传给琴槌，琴槌自下往上敲弦。"
+          },
+          "why": "给击弦和再次击弦一个共同参照。",
+          "connection": "槌从弦边落下，第二次按下时它已经准备好了吗？"
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "reset": {
+      "watch_task": "琴键起点与槌头中途被托住的位置",
+      "camera_reason": "给同一琴键和琴弦保留方向参照。",
+      "mechanical_event": "按后少量松手，跟住复奏杠杆接住回落的槌。",
+      "exit_condition": "确认指定状态或第二次触弦。",
+      "increments": [
+        {
+          "id": "reset",
+          "knowledge_id": "reset",
+          "discovery": "复奏机构在琴键只部分释放时准备下一击。",
+          "evidence": "research.md · Modern action figure and repetition mechanism",
+          "frames": [
+            270,
+            570
+          ],
+          "visual": {
+            "target": "琴键起点与槌头中途被托住的位置",
+            "action": "按后少量松手，跟住复奏杠杆接住回落的槌。",
+            "payoff": "复奏机构在琴键只部分释放时准备下一击。"
+          },
+          "why": "解释等待完整回位为何可以省去。",
+          "connection": "用同一组按键输入检验是否多击一次。"
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "compare": {
+      "watch_task": "两边共用按键轨迹及琴弦",
+      "camera_reason": "给同一琴键和琴弦保留方向参照。",
+      "mechanical_event": "两边先有第一击，部分回位后仅现代动作出现第二次接触。",
+      "exit_condition": "确认指定状态或第二次触弦。",
+      "increments": [
+        {
+          "id": "compare",
+          "knowledge_id": "compare",
+          "discovery": "需要完整复位与允许部分复位的机构，在相同输入下出现不同第二击。",
+          "evidence": "research.md · Historical comparison in repetition text, controlled illustration",
+          "frames": [
+            630,
+            930
+          ],
+          "visual": {
+            "target": "两边共用按键轨迹及琴弦",
+            "action": "两边先有第一击，部分回位后仅现代动作出现第二次接触。",
+            "payoff": "需要完整复位与允许部分复位的机构，在相同输入下出现不同第二击。"
+          },
+          "why": "把连击来自手更快还是机构更早准备好区分开。",
+          "connection": "琴槌负责放开弦，声音还需要另一部件负责终止。"
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "mute": {
+      "watch_task": "从上下两侧夹看的同一根弦",
+      "camera_reason": "给同一琴键和琴弦保留方向参照。",
+      "mechanical_event": "槌已落回，制音毡稍后从上方接触，定性振动随后消失。",
+      "exit_condition": "确认指定状态或第二次触弦。",
+      "increments": [
+        {
+          "id": "mute",
+          "knowledge_id": "mute",
+          "discovery": "制音毡接触弦结束振动，击弦和制音由不同部件完成。",
+          "evidence": "research.md · Muting the Sound Is Also Important",
+          "frames": [
+            990,
+            1230
+          ],
+          "visual": {
+            "target": "从上下两侧夹看的同一根弦",
+            "action": "槌已落回，制音毡稍后从上方接触，定性振动随后消失。",
+            "payoff": "制音毡接触弦结束振动，击弦和制音由不同部件完成。"
+          },
+          "why": "解释手指保持和完全释放时声音为何不同。",
+          "connection": "回到同一琴键，把击弦、复奏、停声串起来。"
+        }
+      ],
+      "observation": [],
+      "events": []
+    }
+  },
+  "research": [
+    {
+      "id": "strike",
+      "discovery": "按键把手指位移传给琴槌，琴槌自下往上敲弦。",
+      "relevance": "给击弦和再次击弦一个共同参照。",
+      "limitations": "Yamaha 现代动作图，尺寸、调节及历史机构仅作定性对照。",
+      "evidence": [
+        {
+          "path": "research.md",
+          "sha256": "80e0e4d362c2bcae990ab027037bb39b76e5e7e21dccafd5fd0ec4bed8b19b81",
+          "source": "https://www.yamaha.com/en/musical_instrument_guide/piano/mechanism/mechanism002.html",
+          "position": "Grand Piano schematic"
+        }
+      ]
+    },
+    {
+      "id": "reset",
+      "discovery": "复奏机构在琴键只部分释放时准备下一击。",
+      "relevance": "解释等待完整回位为何可以省去。",
+      "limitations": "Yamaha 现代动作图，尺寸、调节及历史机构仅作定性对照。",
+      "evidence": [
+        {
+          "path": "research.md",
+          "sha256": "80e0e4d362c2bcae990ab027037bb39b76e5e7e21dccafd5fd0ec4bed8b19b81",
+          "source": "https://www.yamaha.com/en/musical_instrument_guide/piano/mechanism/mechanism003.html",
+          "position": "Modern action figure and repetition mechanism"
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "discovery": "需要完整复位与允许部分复位的机构，在相同输入下出现不同第二击。",
+      "relevance": "把连击来自手更快还是机构更早准备好区分开。",
+      "limitations": "Yamaha 现代动作图，尺寸、调节及历史机构仅作定性对照。",
+      "evidence": [
+        {
+          "path": "research.md",
+          "sha256": "80e0e4d362c2bcae990ab027037bb39b76e5e7e21dccafd5fd0ec4bed8b19b81",
+          "source": "https://www.yamaha.com/en/musical_instrument_guide/piano/mechanism/mechanism003.html",
+          "position": "Historical comparison in repetition text, controlled illustration"
+        }
+      ]
+    },
+    {
+      "id": "mute",
+      "discovery": "制音毡接触弦结束振动，击弦和制音由不同部件完成。",
+      "relevance": "解释手指保持和完全释放时声音为何不同。",
+      "limitations": "Yamaha 现代动作图，尺寸、调节及历史机构仅作定性对照。",
+      "evidence": [
+        {
+          "path": "research.md",
+          "sha256": "80e0e4d362c2bcae990ab027037bb39b76e5e7e21dccafd5fd0ec4bed8b19b81",
+          "source": "https://www.yamaha.com/en/musical_instrument_guide/piano/mechanism/mechanism003.html",
+          "position": "Muting the Sound Is Also Important"
+        }
+      ]
+    }
+  ],
+  "scope": "作者校验的时间轴草案。场景、配音和实际成片尚未制作。"
+}

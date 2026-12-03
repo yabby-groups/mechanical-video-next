@@ -1,0 +1,102 @@
+{
+  "question": "打气筒往上拉，为什么轮胎里的气不会被抽走？",
+  "sections": [
+    {
+      "discovery": "seal",
+      "why": "解释下压如何变成更高气压。",
+      "connection": "这个压力积累后，空气才能跨过出口。",
+      "reveal": {
+        "shot": "seal",
+        "frames": [
+          300,
+          456
+        ],
+        "target": "橙色密封圈下方的蓝色空气",
+        "action": "同一批示踪粒子随可用体积缩小而变密。",
+        "action_id": "seal"
+      }
+    },
+    {
+      "discovery": "threshold",
+      "why": "解释为什么压了半程仍可能没有送气。",
+      "connection": "压差方向在回拉时反转，下一段看阀门如何响应。",
+      "reveal": {
+        "shot": "threshold",
+        "frames": [
+          660,
+          801
+        ],
+        "target": "泵腔、阀瓣和轮胎侧",
+        "action": "压缩先发生，随后阀瓣离座、空气示踪粒子通过。",
+        "action_id": "threshold"
+      }
+    },
+    {
+      "discovery": "refill",
+      "why": "回答开头的疑问并说清上提的用途。",
+      "connection": "已经看见阀门关闭，可以有控制地去掉它。",
+      "reveal": {
+        "shot": "refill",
+        "frames": [
+          854,
+          1064
+        ],
+        "target": "出口和教学进气支路",
+        "action": "阀瓣先闭合，粒子从外界进入扩大的泵腔。",
+        "action_id": "refill"
+      }
+    },
+    {
+      "discovery": "without-check",
+      "why": "把止回阀的贡献从其它结构中隔离出来。",
+      "connection": "阀门由压差驱动，下一段只改下游压力。",
+      "reveal": {
+        "shot": "without-check",
+        "frames": [
+          1122,
+          1341
+        ],
+        "target": "同视角两套筒体与并排气路",
+        "action": "右边移开阀瓣后反向进气，左边阀瓣关闭且轮胎侧保持。",
+        "action_id": "without-check"
+      }
+    },
+    {
+      "discovery": "pressure",
+      "why": "解释打到后面常常更费劲。",
+      "connection": "回到整机，手感提供现象，表针提供读数。",
+      "reveal": {
+        "shot": "pressure",
+        "frames": [
+          1494,
+          1647
+        ],
+        "target": "同位移下的开阀时机",
+        "action": "低回压侧较早打开，高回压侧继续压缩才打开。",
+        "action_id": "pressure"
+      }
+    },
+    {
+      "discovery": "result",
+      "why": "把解释接回给轮胎充气时可实际使用的反馈。",
+      "connection": "回到同一辆车的操作，用上行和下行合上整个循环。",
+      "reveal": {
+        "shot": "result",
+        "frames": [
+          1752,
+          1929
+        ],
+        "target": "车轮旁的泵与底座压力表",
+        "action": "完整泵送回合与表针增量同框。",
+        "action_id": "result"
+      }
+    }
+  ],
+  "modes": [
+    "问题驱动",
+    "渐进构建",
+    "反事实演示",
+    "方案对比",
+    "因果追踪"
+  ]
+}

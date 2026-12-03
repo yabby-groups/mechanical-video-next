@@ -170,6 +170,39 @@ def review_discoveries(plan, design, rows, *, root):
     return selected
 
 
+def place_treatment(plan, design, treatment, facts):
+    """Carry the viewer's discoveries into picture time without copying their wording."""
+    placed = {sid: dict(row, increments=[]) for sid, row in design.items()}
+    cuts = {row['id']: row for row in plan['shots']}
+    seen = set()
+    previous_frame = -1
+    for section in treatment['sections']:
+        identity = section['discovery']
+        if identity in seen or identity not in facts:
+            raise ValueError(f'Treatment must introduce a distinct sourced discovery: {identity}')
+        if not text_fields(section, ('why', 'connection')):
+            raise ValueError(f'Treatment section {identity} needs audience value and a story connection')
+        reveal = section['reveal']
+        sid = reveal['shot']
+        if sid not in cuts or sid not in placed:
+            raise ValueError(f'Treatment discovery {identity} names an unknown picture cut: {sid}')
+        first = reveal['frames'][0]
+        if first < previous_frame:
+            raise ValueError(f'Treatment discovery {identity} appears out of story order')
+        previous_frame = first
+        seen.add(identity)
+        fact = facts[identity]
+        visual = {key: reveal[key] for key in ('target', 'action', 'action_id') if key in reveal}
+        visual['payoff'] = fact['discovery']
+        evidence = fact['evidence'][0]
+        placed[sid]['increments'].append(dict(
+            id=identity, knowledge_id=identity, discovery=fact['discovery'],
+            evidence=f"{evidence['path']} · {evidence['position']}", frames=reveal['frames'],
+            visual=visual, why=section['why'], connection=section['connection']))
+    validate(plan, placed, facts=facts)
+    return placed
+
+
 def producer_observations(review, analysis):
     """Record Producer observations without assigning independent sensory acceptance."""
     duration = analysis['picture_duration']

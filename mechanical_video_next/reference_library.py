@@ -304,7 +304,7 @@ PRODUCT_QUERIES = {
 PRODUCT_COVERAGE = {'exterior', 'parts', 'assembly', 'motion'}
 
 
-def product_search_plan(product, question, *, model=None, model_locked=False, localized=None, seeds=(),
+def product_search_plan(product, question, *, model=None, model_locked=False, localized=None, seeds=(), inquiries=(),
                         root=Path('references')):
     """Prepare bounded public lookups and reuse intact inspected sources first."""
     from .source_policy import FIELD, NO_PATENT_POLICY_VERSION, validate_sources
@@ -318,6 +318,16 @@ def product_search_plan(product, question, *, model=None, model_locked=False, lo
     queries = [dict(language='en', category='ifixit', query=subject)]
     if not set(variants) <= PRODUCT_QUERIES.keys() or any(not phrase.strip() for phrase in variants.values()):
         raise ValueError('Product search needs supported languages and localized names')
+    # An explicit follow-up may look outside the product name for the governing science.
+    if (not isinstance(inquiries, (list, tuple)) or
+            any(not isinstance(line, str) or not line.strip() for line in inquiries)):
+        raise ValueError('Research inquiries must be specific search phrases')
+    language = next(iter(variants))
+    questions = [dict(language=language, category='audience_question', query=f'{product} {question}')]
+    questions.extend(dict(language=language, category='knowledge', query=line.strip())
+                     for line in dict.fromkeys(inquiries) if line.strip() != question)
+    # Spend part of the existing search budget on the current question and its branches.
+    queries.extend(questions[:4])
     for index, kind in enumerate(('official', 'repair', 'cad')):
         for lang, phrase in variants.items():
             terms = PRODUCT_QUERIES[lang][index]
@@ -351,6 +361,7 @@ def product_search_plan(product, question, *, model=None, model_locked=False, lo
                 budget=dict(initial_queries=min(6, len(queries)), total_queries=len(queries),
                             distinct_sources=18),
                 stop_when=['selected model supports exterior, parts, assembly and motion',
+                           'relevant follow-up questions have located evidence or a named gap',
                            'query and source budget used with named evidence gaps'])
 
 

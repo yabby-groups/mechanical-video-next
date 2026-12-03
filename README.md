@@ -23,7 +23,7 @@ npm ci --prefix remotion --no-audit --no-fund
 uv run python -m mechanical_video_next produce --episode productions/mx-blue-switch --work-dir work/mx-blue-switch
 ```
 
-青轴示例从白色滑块突跳切入，继续追声源、触点、回位、红轴对比及触发行程。用剪辑 JSON 的 `timeline` 引入联合时间轴。画面切点、逐句 Neil 配音、机械动作源及拟音各用自己的区间。`creative` 存放选题、研究、运营证据与创意取舍，`pacing` 记录镜头给观众的新发现。历史剪辑仍可将旁白按空行分镜、每行一条字幕。 [示例时间轴](productions/mx-blue-switch/timeline.json)
+青轴示例从白色滑块突跳切入，继续追声源、触点、回位、红轴对比及触发行程。用剪辑 JSON 的 `timeline` 引入联合时间轴。画面切点、逐句配音、机械动作源及拟音各用自己的区间。`creative.discoveries` 放 Research 核证后的结论，结构化 Treatment 决定何时讲哪条新知、它与前后问题的关系及画面变化。单集入口把这些发现落入现有 `pacing`，据此生成预演复看区间。 [内容设计](docs/production-contract.md#内容设计) · [打气筒 Blueprint](productions/floor-pump/blueprint.py)
 
 正式入口在渲染前检查实测时间轴，导出后复核画面流。当前单集入口根据故事、动作和观察时间确定成片长度。旧剪辑和历史账本沿用各自的版本规则。
 
