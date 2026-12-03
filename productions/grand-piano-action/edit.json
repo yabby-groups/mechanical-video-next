@@ -1,6 +1,6 @@
 {
   "title": "三角钢琴的琴键没抬到底，为什么还能再响一声？",
-  "output": "三角钢琴击弦机.mp4",
+  "output": "三角钢琴击弦机-叙事修复.mp4",
   "composition": "ffmpeg",
   "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
   "timeline": "timeline.json",
@@ -313,6 +313,68 @@
       "mechanics": {
         "evidence": "research.md"
       }
+    },
+    {
+      "id": "return-to-grand",
+      "scene": "performance_scene.py",
+      "scene_shot": 0,
+      "frames": 63,
+      "scene_inputs": [
+        "performance.py",
+        "scene.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.1,
+          2.0,
+          "钢琴采样 · Alexander Holm / CC BY 3.0"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "preview_step": 1
+    },
+    {
+      "id": "phrase",
+      "scene": "performance_scene.py",
+      "scene_shot": 1,
+      "frames": 171,
+      "scene_inputs": [
+        "performance.py",
+        "scene.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_stage.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.1,
+          1.8,
+          "演奏示意 · 同一键半抬复击"
+        ],
+        [
+          1.8,
+          4.8,
+          "右踏板踩下 · 制音毡抬起"
+        ],
+        [
+          4.8,
+          5.7,
+          "松右踏板 · 制音毡落弦"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "preview_step": 1
     }
   ]
 }
