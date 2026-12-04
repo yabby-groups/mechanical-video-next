@@ -1,0 +1,210 @@
+{
+  "title": "保温瓶怎么同时保热和保冷？",
+  "output": "保温瓶为什么能同时保热和保冷-优化版.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline-optimized.json",
+  "voice_direction": "voice-direction-optimized.json",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "opening",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 240,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          7.75,
+          "同一室温　·　冷瓶吸热　热瓶放热"
+        ]
+      ],
+      "source_frames": 462
+    },
+    {
+      "id": "shell",
+      "scene": "revision_scene.py",
+      "scene_shot": 7,
+      "frames": 242,
+      "scene_inputs": [
+        "scene.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          7.816666666666666,
+          "双层瓶壁　·　低压夹层"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "history",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 202,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          6.483333333333333,
+          "1892　·　杜瓦玻璃瓶示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 648
+    },
+    {
+      "id": "gas",
+      "scene": "revision_scene.py",
+      "scene_shot": 2,
+      "frames": 535,
+      "scene_inputs": [
+        "scene.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          17.583333333333332,
+          "夹层示意　·　左 抽气前　右 抽气后"
+        ]
+      ]
+    },
+    {
+      "id": "radiation",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 586,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          19.283333333333335,
+          "热辐射　·　可穿过真空"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "neck",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 561,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          18.45,
+          "瓶颈传导　·　敞口散热"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "portable",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 421,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          13.783333333333333,
+          "双层不锈钢　·　外盖可作杯"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 592
+    },
+    {
+      "id": "summary",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 265,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          8.583333333333334,
+          "同一结构　·　双向减慢热交换"
+        ]
+      ],
+      "source_frames": 561
+    },
+    {
+      "id": "preparation",
+      "scene": "revision_scene.py",
+      "scene_shot": 8,
+      "frames": 416,
+      "scene_inputs": [
+        "scene.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "revision-cues.json"
+      ],
+      "labels": [
+        [
+          0.17,
+          3.566666666666667,
+          "用热水温一下内胆"
+        ],
+        [
+          3.566666666666667,
+          5.903333333333333,
+          "倒掉预热用的水"
+        ],
+        [
+          5.903333333333333,
+          7.453333333333333,
+          "装入热茶"
+        ],
+        [
+          7.453333333333333,
+          8.723333333333333,
+          "拧回内塞"
+        ],
+        [
+          8.723333333333333,
+          13.616666666666667,
+          "装冰水前也可先把内胆放凉"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

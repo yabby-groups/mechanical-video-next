@@ -55,4 +55,28 @@ def stopper(scene, graph):
     return sample
 
 
-RELATIONS = {'insulated-shell': insulated_shell, 'stopper': stopper}
+def preparation_stopper(scene, graph):
+    bottle = scene.objects['vacuum flask']
+    insert = scene.objects['stopper insert']
+    seat = scene.objects['stopper seat']
+    if max(hypot(vertex.co.x, vertex.co.y) for vertex in insert.data.vertices) > .35:
+        raise ValueError('Stopper insert must fit the bottle throat')
+
+    def sample(depsgraph):
+        world = bottle.evaluated_get(depsgraph).matrix_world
+        center = world.translation
+        top = center.z + 3.82
+        shape = seat.evaluated_get(depsgraph)
+        lateral = hypot(shape.matrix_world.translation.x-center.x,
+                        shape.matrix_world.translation.y-center.y)
+        underside = min((shape.matrix_world @ vertex.co).z for vertex in shape.data.vertices)
+        gap = underside - top
+        if lateral < .03:
+            require_range('Aligned stopper clears the mouth until it seats', gap, -.0001, .891)
+        return {'lateral_distance': lateral, 'seat_gap': gap}
+
+    return sample
+
+
+RELATIONS = {'insulated-shell': insulated_shell, 'stopper': stopper,
+             'preparation-stopper': preparation_stopper}
