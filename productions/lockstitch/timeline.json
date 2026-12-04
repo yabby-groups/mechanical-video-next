@@ -1,0 +1,921 @@
+{
+  "plan": {
+    "frame_count": 2076,
+    "shots": [
+      {
+        "id": "sew",
+        "start_frame": 0,
+        "end_frame": 156,
+        "source_start_frame": 0,
+        "action_views": {
+          "sew": 0
+        }
+      },
+      {
+        "id": "two-sides",
+        "start_frame": 156,
+        "end_frame": 309,
+        "source_start_frame": 0
+      },
+      {
+        "id": "under",
+        "start_frame": 309,
+        "end_frame": 459,
+        "source_start_frame": 0,
+        "action_views": {
+          "under": 0
+        }
+      },
+      {
+        "id": "loop",
+        "start_frame": 459,
+        "end_frame": 672,
+        "source_start_frame": 0,
+        "action_views": {
+          "loop": 0
+        }
+      },
+      {
+        "id": "catch",
+        "start_frame": 672,
+        "end_frame": 813,
+        "source_start_frame": 0,
+        "action_views": {
+          "catch": 0
+        }
+      },
+      {
+        "id": "around",
+        "start_frame": 813,
+        "end_frame": 1035,
+        "source_start_frame": 0,
+        "action_views": {
+          "around": 0
+        }
+      },
+      {
+        "id": "cross",
+        "start_frame": 1035,
+        "end_frame": 1182,
+        "source_start_frame": 0,
+        "action_views": {
+          "cross": 0
+        }
+      },
+      {
+        "id": "take-up",
+        "start_frame": 1182,
+        "end_frame": 1359,
+        "source_start_frame": 0,
+        "action_views": {
+          "take-up": 0
+        }
+      },
+      {
+        "id": "tension",
+        "start_frame": 1359,
+        "end_frame": 1563,
+        "source_start_frame": 0
+      },
+      {
+        "id": "feed",
+        "start_frame": 1563,
+        "end_frame": 1764,
+        "source_start_frame": 0,
+        "action_views": {
+          "feed": 0
+        }
+      },
+      {
+        "id": "repeat",
+        "start_frame": 1764,
+        "end_frame": 1914,
+        "source_start_frame": 0,
+        "action_views": {
+          "repeat": 0
+        }
+      },
+      {
+        "id": "seam",
+        "start_frame": 1914,
+        "end_frame": 2076,
+        "source_start_frame": 0
+      }
+    ],
+    "narration": [
+      {
+        "id": "sew-1",
+        "text": "缝纫机只有一根针。",
+        "knowledge_ids": [
+          "sew"
+        ],
+        "start_frame": 5,
+        "deadline_frame": 59
+      },
+      {
+        "id": "sew-2",
+        "text": "可缝出来的这一排，用了两根线。",
+        "knowledge_ids": [
+          "sew"
+        ],
+        "start_frame": 59,
+        "deadline_frame": 154
+      },
+      {
+        "id": "two-sides-1",
+        "text": "翻过来，底下露的是另一根线。",
+        "knowledge_ids": [
+          "two-sides"
+        ],
+        "start_frame": 167,
+        "deadline_frame": 248
+      },
+      {
+        "id": "two-sides-2",
+        "text": "它们是怎么扣住的？",
+        "knowledge_ids": [
+          "two-sides"
+        ],
+        "start_frame": 248,
+        "deadline_frame": 307
+      },
+      {
+        "id": "under-1",
+        "text": "从针板往下看。",
+        "knowledge_ids": [
+          "under"
+        ],
+        "start_frame": 312,
+        "deadline_frame": 367
+      },
+      {
+        "id": "under-2",
+        "text": "蓝线卷在一个小梭芯里。",
+        "knowledge_ids": [
+          "under"
+        ],
+        "start_frame": 367,
+        "deadline_frame": 457
+      },
+      {
+        "id": "loop-1",
+        "text": "红线穿在针尖上方的孔里。",
+        "knowledge_ids": [
+          "loop"
+        ],
+        "start_frame": 463,
+        "deadline_frame": 563
+      },
+      {
+        "id": "loop-2",
+        "text": "针一往回抬，后面就松出一个小线环。",
+        "knowledge_ids": [
+          "loop"
+        ],
+        "start_frame": 563,
+        "deadline_frame": 670
+      },
+      {
+        "id": "catch-1",
+        "text": "这只银色的钩尖，正好从环里穿过去。",
+        "knowledge_ids": [
+          "catch"
+        ],
+        "start_frame": 681,
+        "deadline_frame": 811
+      },
+      {
+        "id": "around-1",
+        "text": "钩尖越转，红色的环就越大。",
+        "knowledge_ids": [
+          "around"
+        ],
+        "start_frame": 820,
+        "deadline_frame": 919
+      },
+      {
+        "id": "around-2",
+        "text": "它绕过去的，是整个底线梭芯。",
+        "knowledge_ids": [
+          "around"
+        ],
+        "start_frame": 919,
+        "deadline_frame": 1033
+      },
+      {
+        "id": "cross-1",
+        "text": "红环脱开钩尖，把蓝线套在了里面。",
+        "knowledge_ids": [
+          "cross"
+        ],
+        "start_frame": 1049,
+        "deadline_frame": 1180
+      },
+      {
+        "id": "take-up-1",
+        "text": "机头里还有一根挑线杆。",
+        "knowledge_ids": [
+          "take-up"
+        ],
+        "start_frame": 1186,
+        "deadline_frame": 1259
+      },
+      {
+        "id": "take-up-2",
+        "text": "它抬起来，把多余的红线收走。",
+        "knowledge_ids": [
+          "take-up"
+        ],
+        "start_frame": 1259,
+        "deadline_frame": 1357
+      },
+      {
+        "id": "tension-1",
+        "text": "拉得太紧，蓝线就会被拽到正面。",
+        "knowledge_ids": [
+          "tension"
+        ],
+        "start_frame": 1367,
+        "deadline_frame": 1468
+      },
+      {
+        "id": "tension-2",
+        "text": "调得合适，交点藏在布里。",
+        "knowledge_ids": [
+          "tension"
+        ],
+        "start_frame": 1468,
+        "deadline_frame": 1561
+      },
+      {
+        "id": "feed-1",
+        "text": "等针离开布，底下的齿才把布往前送。",
+        "knowledge_ids": [
+          "feed"
+        ],
+        "start_frame": 1567,
+        "deadline_frame": 1679
+      },
+      {
+        "id": "feed-2",
+        "text": "齿沉到布底下，再退回原位。",
+        "knowledge_ids": [
+          "feed"
+        ],
+        "start_frame": 1679,
+        "deadline_frame": 1762
+      },
+      {
+        "id": "repeat-1",
+        "text": "下一针落在新位置，一排线迹就这样接起来。",
+        "knowledge_ids": [
+          "repeat"
+        ],
+        "start_frame": 1783,
+        "deadline_frame": 1912
+      },
+      {
+        "id": "seam-1",
+        "text": "掀开这条缝边，两个颜色就在夹层里扣着。",
+        "knowledge_ids": [
+          "seam"
+        ],
+        "start_frame": 1920,
+        "deadline_frame": 2074
+      }
+    ],
+    "actions": [
+      {
+        "id": "sew",
+        "start_frame": 0,
+        "end_frame": 156,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d6ddd4404a42b22fa7593155488869b92dbd4f35f53f77ffb9b8a6816abdfa4c"
+        },
+        "start_state": "家用缝纫机与布边",
+        "end_state": "压脚下的布逐针移动，红色线迹出现在布面。",
+        "curve": "连续针梭时钟；微距可视化慢放",
+        "constraints": "同一针孔、布面、横置底线梭芯与送料方向"
+      },
+      {
+        "id": "under",
+        "start_frame": 309,
+        "end_frame": 459,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d6ddd4404a42b22fa7593155488869b92dbd4f35f53f77ffb9b8a6816abdfa4c"
+        },
+        "start_state": "针板、压脚与下方梭芯",
+        "end_state": "外壳和布让出剖面，建立针、针板和横放梭芯的位置。",
+        "curve": "连续针梭时钟；微距可视化慢放",
+        "constraints": "同一针孔、布面、横置底线梭芯与送料方向"
+      },
+      {
+        "id": "loop",
+        "start_frame": 459,
+        "end_frame": 672,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d6ddd4404a42b22fa7593155488869b92dbd4f35f53f77ffb9b8a6816abdfa4c"
+        },
+        "start_state": "针眼与针背的线环",
+        "end_state": "针先下降穿过布，再微抬，红色线环从梭尖一侧张开。",
+        "curve": "连续针梭时钟；微距可视化慢放",
+        "constraints": "同一针孔、布面、横置底线梭芯与送料方向"
+      },
+      {
+        "id": "catch",
+        "start_frame": 672,
+        "end_frame": 813,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d6ddd4404a42b22fa7593155488869b92dbd4f35f53f77ffb9b8a6816abdfa4c"
+        },
+        "start_state": "旋梭尖从针背通过",
+        "end_state": "旋梭尖穿入线环，随后把环带离针背。",
+        "curve": "连续针梭时钟；微距可视化慢放",
+        "constraints": "同一针孔、布面、横置底线梭芯与送料方向"
+      },
+      {
+        "id": "around",
+        "start_frame": 813,
+        "end_frame": 1035,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d6ddd4404a42b22fa7593155488869b92dbd4f35f53f77ffb9b8a6816abdfa4c"
+        },
+        "start_state": "旋梭、上线环与梭芯",
+        "end_state": "红线绕过梭芯组件，蓝色底线从中间引向布底。",
+        "curve": "连续针梭时钟；微距可视化慢放",
+        "constraints": "同一针孔、布面、横置底线梭芯与送料方向"
+      },
+      {
+        "id": "cross",
+        "start_frame": 1035,
+        "end_frame": 1182,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d6ddd4404a42b22fa7593155488869b92dbd4f35f53f77ffb9b8a6816abdfa4c"
+        },
+        "start_state": "脱钩后交会的两根线",
+        "end_state": "底线越过红环，两色线保留交叉，梭尖继续转离。",
+        "curve": "连续针梭时钟；微距可视化慢放",
+        "constraints": "同一针孔、布面、横置底线梭芯与送料方向"
+      },
+      {
+        "id": "take-up",
+        "start_frame": 1182,
+        "end_frame": 1359,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d6ddd4404a42b22fa7593155488869b92dbd4f35f53f77ffb9b8a6816abdfa4c"
+        },
+        "start_state": "挑线杆与同一根红线",
+        "end_state": "挑线杆抬高，余线被拉回，红蓝交点移到布层之间。",
+        "curve": "连续针梭时钟；微距可视化慢放",
+        "constraints": "同一针孔、布面、横置底线梭芯与送料方向"
+      },
+      {
+        "id": "feed",
+        "start_frame": 1563,
+        "end_frame": 1764,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d6ddd4404a42b22fa7593155488869b92dbd4f35f53f77ffb9b8a6816abdfa4c"
+        },
+        "start_state": "针板下的送料齿",
+        "end_state": "送料齿上升、送布、下沉并空回，针落在布的新位置。",
+        "curve": "连续针梭时钟；微距可视化慢放",
+        "constraints": "同一针孔、布面、横置底线梭芯与送料方向"
+      },
+      {
+        "id": "repeat",
+        "start_frame": 1764,
+        "end_frame": 1914,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d6ddd4404a42b22fa7593155488869b92dbd4f35f53f77ffb9b8a6816abdfa4c"
+        },
+        "start_state": "压脚和连续生成的线迹",
+        "end_state": "连续几个针脚和同一方向的送料让两色布边接合。",
+        "curve": "连续针梭时钟；微距可视化慢放",
+        "constraints": "同一针孔、布面、横置底线梭芯与送料方向"
+      }
+    ]
+  },
+  "pacing": {
+    "sew": {
+      "watch_task": "家用缝纫机与布边",
+      "mechanical_event": "压脚下的布逐针移动，红色线迹出现在布面。",
+      "camera_reason": "以针孔、布边与线色作观察参照。",
+      "exit_condition": "压脚下的布逐针移动，红色线迹出现在布面。",
+      "increments": [],
+      "observation": [
+        {
+          "frames": [
+            0,
+            156
+          ],
+          "task": "家用缝纫机与布边",
+          "evidence": "压脚下的布逐针移动，红色线迹出现在布面。"
+        }
+      ],
+      "events": []
+    },
+    "two-sides": {
+      "watch_task": "同一条缝的正反面",
+      "mechanical_event": "同一布边翻过来，红上线与蓝底线交替成为可见的一面。",
+      "camera_reason": "以针孔、布边与线色作观察参照。",
+      "exit_condition": "同一布边翻过来，红上线与蓝底线交替成为可见的一面。",
+      "increments": [],
+      "observation": [
+        {
+          "frames": [
+            156,
+            309
+          ],
+          "task": "同一条缝的正反面",
+          "evidence": "同一布边翻过来，红上线与蓝底线交替成为可见的一面。"
+        }
+      ],
+      "events": []
+    },
+    "under": {
+      "watch_task": "针板、压脚与下方梭芯",
+      "mechanical_event": "外壳和布让出剖面，建立针、针板和横放梭芯的位置。",
+      "camera_reason": "以针孔、布边与线色作观察参照。",
+      "exit_condition": "外壳和布让出剖面，建立针、针板和横放梭芯的位置。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    },
+    "loop": {
+      "watch_task": "针眼与针背的线环",
+      "mechanical_event": "针先下降穿过布，再微抬，红色线环从梭尖一侧张开。",
+      "camera_reason": "以针孔、布边与线色作观察参照。",
+      "exit_condition": "针先下降穿过布，再微抬，红色线环从梭尖一侧张开。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    },
+    "catch": {
+      "watch_task": "旋梭尖从针背通过",
+      "mechanical_event": "旋梭尖穿入线环，随后把环带离针背。",
+      "camera_reason": "以针孔、布边与线色作观察参照。",
+      "exit_condition": "旋梭尖穿入线环，随后把环带离针背。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    },
+    "around": {
+      "watch_task": "旋梭、上线环与梭芯",
+      "mechanical_event": "红线绕过梭芯组件，蓝色底线从中间引向布底。",
+      "camera_reason": "以针孔、布边与线色作观察参照。",
+      "exit_condition": "红线绕过梭芯组件，蓝色底线从中间引向布底。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    },
+    "cross": {
+      "watch_task": "脱钩后交会的两根线",
+      "mechanical_event": "底线越过红环，两色线保留交叉，梭尖继续转离。",
+      "camera_reason": "以针孔、布边与线色作观察参照。",
+      "exit_condition": "底线越过红环，两色线保留交叉，梭尖继续转离。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    },
+    "take-up": {
+      "watch_task": "挑线杆与同一根红线",
+      "mechanical_event": "挑线杆抬高，余线被拉回，红蓝交点移到布层之间。",
+      "camera_reason": "以针孔、布边与线色作观察参照。",
+      "exit_condition": "挑线杆抬高，余线被拉回，红蓝交点移到布层之间。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    },
+    "tension": {
+      "watch_task": "偏紧和合适两种张力的断面",
+      "mechanical_event": "同样两层布和线色对比，交会点分别出现在布面及夹层。",
+      "camera_reason": "以针孔、布边与线色作观察参照。",
+      "exit_condition": "同样两层布和线色对比，交会点分别出现在布面及夹层。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    },
+    "feed": {
+      "watch_task": "针板下的送料齿",
+      "mechanical_event": "送料齿上升、送布、下沉并空回，针落在布的新位置。",
+      "camera_reason": "以针孔、布边与线色作观察参照。",
+      "exit_condition": "送料齿上升、送布、下沉并空回，针落在布的新位置。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    },
+    "repeat": {
+      "watch_task": "压脚和连续生成的线迹",
+      "mechanical_event": "连续几个针脚和同一方向的送料让两色布边接合。",
+      "camera_reason": "以针孔、布边与线色作观察参照。",
+      "exit_condition": "连续几个针脚和同一方向的送料让两色布边接合。",
+      "increments": [],
+      "observation": [
+        {
+          "frames": [
+            1764,
+            1914
+          ],
+          "task": "压脚和连续生成的线迹",
+          "evidence": "连续几个针脚和同一方向的送料让两色布边接合。"
+        }
+      ],
+      "events": []
+    },
+    "seam": {
+      "watch_task": "完工缝边与双色交点",
+      "mechanical_event": "布移离机器，沿已完成的缝边轻分两层，交会处与连续缝线同时可辨。",
+      "camera_reason": "以针孔、布边与线色作观察参照。",
+      "exit_condition": "布移离机器，沿已完成的缝边轻分两层，交会处与连续缝线同时可辨。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    }
+  },
+  "creative": {
+    "question": "缝纫机只有一根针，两根线怎么扣在一起？",
+    "phenomenon": "一根往复机针将两色线扣在同一块布内。",
+    "decision": "从布的双色实用结果追一针，再用同一块布完成接合。",
+    "research": {
+      "path": "research.md",
+      "sha256": "adf27b7cc128e86c3f604f6aece35877c967068122fe2e5ded9382ea04e9633c"
+    },
+    "treatment": {
+      "path": "treatment.json",
+      "sha256": "08ecc31c6776ca29e9e9579a2eb949fa426dcb4ed549bda8f3cd03c2c341be53"
+    },
+    "discoveries": [
+      {
+        "id": "under",
+        "discovery": "布底的线来自水平梭芯。",
+        "relevance": "针板、压脚与下方梭芯",
+        "limitations": "工作循环为定性原理重构，订单型号内部尺寸和相位未经实测。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "adf27b7cc128e86c3f604f6aece35877c967068122fe2e5ded9382ea04e9633c",
+            "source": "https://download.brother.com/welcome/doch101975/888_n00_n02_n20_n22_n40_n42_n60_om03en.pdf",
+            "position": "印页 4–5、9、25"
+          }
+        ]
+      },
+      {
+        "id": "loop",
+        "discovery": "针稍回升时，针背出现上线环。",
+        "relevance": "针眼与针背的线环",
+        "limitations": "工作循环为定性原理重构，订单型号内部尺寸和相位未经实测。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "adf27b7cc128e86c3f604f6aece35877c967068122fe2e5ded9382ea04e9633c",
+            "source": "https://download.brother.com/welcome/doch101975/888_n00_n02_n20_n22_n40_n42_n60_om03en.pdf",
+            "position": "成环过程；手册印页 9–11"
+          }
+        ]
+      },
+      {
+        "id": "catch",
+        "discovery": "旋梭尖穿过上线环。",
+        "relevance": "旋梭尖从针背通过",
+        "limitations": "工作循环为定性原理重构，订单型号内部尺寸和相位未经实测。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "adf27b7cc128e86c3f604f6aece35877c967068122fe2e5ded9382ea04e9633c",
+            "source": "https://download.brother.com/welcome/doch101975/888_n00_n02_n20_n22_n40_n42_n60_om03en.pdf",
+            "position": "旋梭取环过程"
+          }
+        ]
+      },
+      {
+        "id": "around",
+        "discovery": "上线环绕到梭芯另一侧。",
+        "relevance": "旋梭、上线环与梭芯",
+        "limitations": "工作循环为定性原理重构，订单型号内部尺寸和相位未经实测。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "adf27b7cc128e86c3f604f6aece35877c967068122fe2e5ded9382ea04e9633c",
+            "source": "https://download.brother.com/welcome/doch101975/888_n00_n02_n20_n22_n40_n42_n60_om03en.pdf",
+            "position": "绕过底线储线组件"
+          }
+        ]
+      },
+      {
+        "id": "cross",
+        "discovery": "蓝线被留在上线环中。",
+        "relevance": "脱钩后交会的两根线",
+        "limitations": "工作循环为定性原理重构，订单型号内部尺寸和相位未经实测。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "adf27b7cc128e86c3f604f6aece35877c967068122fe2e5ded9382ea04e9633c",
+            "source": "https://download.brother.com/welcome/doch101975/888_n00_n02_n20_n22_n40_n42_n60_om03en.pdf",
+            "position": "两线交会；手册印页 17"
+          }
+        ]
+      },
+      {
+        "id": "take-up",
+        "discovery": "挑线杆回收余线，交点被收紧。",
+        "relevance": "挑线杆与同一根红线",
+        "limitations": "工作循环为定性原理重构，订单型号内部尺寸和相位未经实测。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "adf27b7cc128e86c3f604f6aece35877c967068122fe2e5ded9382ea04e9633c",
+            "source": "https://download.brother.com/welcome/doch101975/888_n00_n02_n20_n22_n40_n42_n60_om03en.pdf",
+            "position": "挑线杆；手册印页 4、8"
+          }
+        ]
+      },
+      {
+        "id": "tension",
+        "discovery": "上线过紧时底线可见于正面，合适时交点位于布层内。",
+        "relevance": "偏紧和合适两种张力的断面",
+        "limitations": "工作循环为定性原理重构，订单型号内部尺寸和相位未经实测。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "adf27b7cc128e86c3f604f6aece35877c967068122fe2e5ded9382ea04e9633c",
+            "source": "https://download.brother.com/welcome/doch101975/888_n00_n02_n20_n22_n40_n42_n60_om03en.pdf",
+            "position": "手册印页 17"
+          }
+        ]
+      },
+      {
+        "id": "feed",
+        "discovery": "针离布后送料齿送布，下降后空回。",
+        "relevance": "针板下的送料齿",
+        "limitations": "工作循环为定性原理重构，订单型号内部尺寸和相位未经实测。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "adf27b7cc128e86c3f604f6aece35877c967068122fe2e5ded9382ea04e9633c",
+            "source": "https://download.brother.com/welcome/doch101975/888_n00_n02_n20_n22_n40_n42_n60_om03en.pdf",
+            "position": "手册印页 5、16、21；送布过程"
+          }
+        ]
+      },
+      {
+        "id": "seam",
+        "discovery": "沿同一缝边能看到表面连续线迹和层间相扣的两色线。",
+        "relevance": "完工缝边与双色交点",
+        "limitations": "工作循环为定性原理重构，订单型号内部尺寸和相位未经实测。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "adf27b7cc128e86c3f604f6aece35877c967068122fe2e5ded9382ea04e9633c",
+            "source": "https://download.brother.com/welcome/doch101975/888_n00_n02_n20_n22_n40_n42_n60_om03en.pdf",
+            "position": "手册印页 16–17"
+          }
+        ]
+      }
+    ],
+    "selection_domain": {
+      "primary": "精巧日常机构",
+      "basis": "相位配合和柔性线环互锁",
+      "intended_audience": "认识家用缝纫机或做过简单缝补的观众"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "../../docs/plans/operations-growth-review-20261203.md",
+            "sha256": "c874381b67d38a926ae3f9e9524fccf1a1cc9a2181268cb82ca21cf07b60c65c"
+          },
+          "location": "归因关注及放映机、多色打印开场",
+          "finding": "熟悉结果和同框输入输出已有观看或关注正例，多色打印存在颜色边界不明显的反例。",
+          "implication": "把两色线迹先做成同一布面的可辨结果，再下潜到针板。"
+        }
+      ],
+      "uncertainty": "只有同问法及账号相邻题材证据，缺少同题归因和分人群数据。",
+      "hypothesis": "两色线迹的结果使针板下方的机械问题更容易理解。",
+      "verification": "发布后复核抖音同龄归因关注和每千播归因关注，结合开场留存与观众问题。",
+      "shot_ids": [
+        "sew",
+        "two-sides",
+        "under",
+        "seam"
+      ]
+    }
+  },
+  "sounds": [
+    {
+      "action_id": "repeat",
+      "event": "机针接触布面",
+      "kind": "press",
+      "start_frame": 1767,
+      "end_frame": 1770,
+      "witness": {
+        "channel": "review.stitch_cycle.needle",
+        "previous_range": [
+          0.17000001,
+          1.0
+        ],
+        "range": [
+          -1.12,
+          0.17
+        ]
+      }
+    },
+    {
+      "action_id": "repeat",
+      "event": "机针接触布面",
+      "kind": "press",
+      "start_frame": 1779,
+      "end_frame": 1782,
+      "witness": {
+        "channel": "review.stitch_cycle.needle",
+        "previous_range": [
+          0.17000001,
+          1.0
+        ],
+        "range": [
+          -1.12,
+          0.17
+        ]
+      }
+    },
+    {
+      "action_id": "repeat",
+      "event": "机针接触布面",
+      "kind": "press",
+      "start_frame": 1792,
+      "end_frame": 1795,
+      "witness": {
+        "channel": "review.stitch_cycle.needle",
+        "previous_range": [
+          0.17000001,
+          1.0
+        ],
+        "range": [
+          -1.12,
+          0.17
+        ]
+      }
+    },
+    {
+      "action_id": "repeat",
+      "event": "机针接触布面",
+      "kind": "press",
+      "start_frame": 1804,
+      "end_frame": 1807,
+      "witness": {
+        "channel": "review.stitch_cycle.needle",
+        "previous_range": [
+          0.17000001,
+          1.0
+        ],
+        "range": [
+          -1.12,
+          0.17
+        ]
+      }
+    },
+    {
+      "action_id": "repeat",
+      "event": "机针接触布面",
+      "kind": "press",
+      "start_frame": 1817,
+      "end_frame": 1820,
+      "witness": {
+        "channel": "review.stitch_cycle.needle",
+        "previous_range": [
+          0.17000001,
+          1.0
+        ],
+        "range": [
+          -1.12,
+          0.17
+        ]
+      }
+    },
+    {
+      "action_id": "repeat",
+      "event": "机针接触布面",
+      "kind": "press",
+      "start_frame": 1829,
+      "end_frame": 1832,
+      "witness": {
+        "channel": "review.stitch_cycle.needle",
+        "previous_range": [
+          0.17000001,
+          1.0
+        ],
+        "range": [
+          -1.12,
+          0.17
+        ]
+      }
+    },
+    {
+      "action_id": "repeat",
+      "event": "机针接触布面",
+      "kind": "press",
+      "start_frame": 1842,
+      "end_frame": 1845,
+      "witness": {
+        "channel": "review.stitch_cycle.needle",
+        "previous_range": [
+          0.17000001,
+          1.0
+        ],
+        "range": [
+          -1.12,
+          0.17
+        ]
+      }
+    },
+    {
+      "action_id": "repeat",
+      "event": "机针接触布面",
+      "kind": "press",
+      "start_frame": 1854,
+      "end_frame": 1857,
+      "witness": {
+        "channel": "review.stitch_cycle.needle",
+        "previous_range": [
+          0.17000001,
+          1.0
+        ],
+        "range": [
+          -1.12,
+          0.17
+        ]
+      }
+    },
+    {
+      "action_id": "repeat",
+      "event": "机针接触布面",
+      "kind": "press",
+      "start_frame": 1867,
+      "end_frame": 1870,
+      "witness": {
+        "channel": "review.stitch_cycle.needle",
+        "previous_range": [
+          0.17000001,
+          1.0
+        ],
+        "range": [
+          -1.12,
+          0.17
+        ]
+      }
+    },
+    {
+      "action_id": "repeat",
+      "event": "机针接触布面",
+      "kind": "press",
+      "start_frame": 1879,
+      "end_frame": 1882,
+      "witness": {
+        "channel": "review.stitch_cycle.needle",
+        "previous_range": [
+          0.17000001,
+          1.0
+        ],
+        "range": [
+          -1.12,
+          0.17
+        ]
+      }
+    },
+    {
+      "action_id": "repeat",
+      "event": "机针接触布面",
+      "kind": "press",
+      "start_frame": 1892,
+      "end_frame": 1895,
+      "witness": {
+        "channel": "review.stitch_cycle.needle",
+        "previous_range": [
+          0.17000001,
+          1.0
+        ],
+        "range": [
+          -1.12,
+          0.17
+        ]
+      }
+    }
+  ]
+}

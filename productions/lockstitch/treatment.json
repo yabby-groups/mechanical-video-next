@@ -1,0 +1,143 @@
+{
+  "question": "缝纫机只有一根针，两根线怎么扣在一起？",
+  "sections": [
+    {
+      "discovery": "under",
+      "why": "布底的线来自水平梭芯。",
+      "connection": "从同一针孔转到针眼下方。",
+      "reveal": {
+        "shot": "under",
+        "frames": [
+          385,
+          453
+        ],
+        "target": "针板、压脚与下方梭芯",
+        "action": "外壳和布让出剖面，建立针、针板和横放梭芯的位置。",
+        "action_id": "under"
+      }
+    },
+    {
+      "discovery": "loop",
+      "why": "针稍回升时，针背出现上线环。",
+      "connection": "展开的环给旋梭尖留下穿过的位置。",
+      "reveal": {
+        "shot": "loop",
+        "frames": [
+          567,
+          668
+        ],
+        "target": "针眼与针背的线环",
+        "action": "针先下降穿过布，再微抬，红色线环从梭尖一侧张开。",
+        "action_id": "loop"
+      }
+    },
+    {
+      "discovery": "catch",
+      "why": "旋梭尖穿过上线环。",
+      "connection": "跟着钩尖继续绕梭。",
+      "reveal": {
+        "shot": "catch",
+        "frames": [
+          702,
+          809
+        ],
+        "target": "旋梭尖从针背通过",
+        "action": "旋梭尖穿入线环，随后把环带离针背。",
+        "action_id": "catch"
+      }
+    },
+    {
+      "discovery": "around",
+      "why": "上线环绕到梭芯另一侧。",
+      "connection": "观察脱钩以后蓝线留在哪里。",
+      "reveal": {
+        "shot": "around",
+        "frames": [
+          828,
+          1032
+        ],
+        "target": "旋梭、上线环与梭芯",
+        "action": "红线绕过梭芯组件，蓝色底线从中间引向布底。",
+        "action_id": "around"
+      }
+    },
+    {
+      "discovery": "cross",
+      "why": "蓝线被留在上线环中。",
+      "connection": "交会处还松着，接着找余线去向。",
+      "reveal": {
+        "shot": "cross",
+        "frames": [
+          1045,
+          1177
+        ],
+        "target": "脱钩后交会的两根线",
+        "action": "底线越过红环，两色线保留交叉，梭尖继续转离。",
+        "action_id": "cross"
+      }
+    },
+    {
+      "discovery": "take-up",
+      "why": "挑线杆回收余线，交点被收紧。",
+      "connection": "不同张力会把交点拉向不同表面。",
+      "reveal": {
+        "shot": "take-up",
+        "frames": [
+          1201,
+          1354
+        ],
+        "target": "挑线杆与同一根红线",
+        "action": "挑线杆抬高，余线被拉回，红蓝交点移到布层之间。",
+        "action_id": "take-up"
+      }
+    },
+    {
+      "discovery": "tension",
+      "why": "上线过紧时底线可见于正面，合适时交点位于布层内。",
+      "connection": "沿同一块布回到下一针如何形成。",
+      "reveal": {
+        "shot": "tension",
+        "frames": [
+          1370,
+          1556
+        ],
+        "target": "偏紧和合适两种张力的断面",
+        "action": "同样两层布和线色对比，交会点分别出现在布面及夹层。"
+      }
+    },
+    {
+      "discovery": "feed",
+      "why": "针离布后送料齿送布，下降后空回。",
+      "connection": "同一块布在压脚下逐针接出一条缝。",
+      "reveal": {
+        "shot": "feed",
+        "frames": [
+          1574,
+          1760
+        ],
+        "target": "针板下的送料齿",
+        "action": "送料齿上升、送布、下沉并空回，针落在布的新位置。",
+        "action_id": "feed"
+      }
+    },
+    {
+      "discovery": "seam",
+      "why": "沿同一缝边能看到表面连续线迹和层间相扣的两色线。",
+      "connection": "开场的两面属于同一个接合结果，布离开机器后结束。",
+      "reveal": {
+        "shot": "seam",
+        "frames": [
+          1984,
+          2072
+        ],
+        "target": "完工缝边与双色交点",
+        "action": "布移离机器，沿已完成的缝边轻分两层，交会处与连续缝线同时可辨。"
+      }
+    }
+  ],
+  "modes": [
+    "问题驱动",
+    "因果追踪",
+    "方案对比"
+  ]
+}
