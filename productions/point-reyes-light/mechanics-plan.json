@@ -1,0 +1,103 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "170035f63c514e2e4ecceb6f8ac55b8b93baef3d3699e884113369ee8d008a7b"
+  },
+  "shots": {
+    "34834f7e9033e90979a479e4172a2291f1943c032df574ef63d7c919c065f2f7": {
+      "kind": "auxiliary",
+      "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
+    },
+    "8f96a28d1243d24a7cd720d0d284f56ed4107c22a7f7ab22a883d5f5f32cb623": {
+      "kind": "auxiliary",
+      "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
+    },
+    "efde0b724506cf0d7ed508a153cbdceffdba39fb0d5afa064bd1820081a0ba55": {
+      "kind": "auxiliary",
+      "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
+    },
+    "59ab4af9c675236ae4a68b369f452aba938373a899f9e4078fbe031911bf58e0": {
+      "kind": "auxiliary",
+      "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
+    },
+    "93c230e9328c6c25b41485e11074b628e0a8e43cb1aa941f292538c7f5fd064d": {
+      "kind": "core",
+      "relations": {
+        "flashes": {
+          "channels": [
+            "phase",
+            "count"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "count": [
+                  24,
+                  24
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "e1d18bedf24774de671e2f7d29395d41af1d7f33d097b0c5063f4eee7df4d537": {
+      "kind": "core",
+      "relations": {
+        "gearing": {
+          "channels": [
+            "mass",
+            "cage_angle"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "mass": [
+                  0.2,
+                  1.2
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "87fc3d59627a0e087ababa610efa14cb0c811fa5544c134260b6748b6126eab5": {
+      "kind": "core",
+      "relations": {
+        "flashes": {
+          "channels": [
+            "phase",
+            "count"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "count": [
+                  24,
+                  24
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  },
+  "claims": {
+    "flashes": {
+      "source": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm",
+      "quote": "twenty-four vertical panels",
+      "expectation": "The LED proxy remains lit. Twenty-four evenly spaced sectors turn at one revolution per 120 seconds."
+    },
+    "gearing": {
+      "source": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm",
+      "quote": "170-pound weight",
+      "expectation": "The modeled weight descends on the drum line while the meshing wheels move in opposite directions at their tooth ratio."
+    }
+  },
+  "verifier_sha256": "e34fef867931a14c31ac0d6fe33cedc7a6ca0f8570374170831568968981ce7d"
+}
