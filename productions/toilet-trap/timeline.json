@@ -1,0 +1,1015 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "flush",
+        "start_frame": 0,
+        "end_frame": 283,
+        "source_start_frame": 0
+      },
+      {
+        "id": "crest",
+        "start_frame": 283,
+        "end_frame": 640,
+        "source_start_frame": 0,
+        "action_views": {
+          "crest": 0
+        }
+      },
+      {
+        "id": "prime",
+        "start_frame": 640,
+        "end_frame": 1020,
+        "source_start_frame": 0,
+        "action_views": {
+          "prime": 0
+        }
+      },
+      {
+        "id": "bench",
+        "start_frame": 1020,
+        "end_frame": 1635,
+        "source_start_frame": 0
+      },
+      {
+        "id": "break",
+        "start_frame": 1635,
+        "end_frame": 2180,
+        "source_start_frame": 0
+      },
+      {
+        "id": "london",
+        "start_frame": 2180,
+        "end_frame": 2667,
+        "source_start_frame": 0
+      },
+      {
+        "id": "house",
+        "start_frame": 2667,
+        "end_frame": 3188,
+        "source_start_frame": 0
+      },
+      {
+        "id": "drains",
+        "start_frame": 3188,
+        "end_frame": 3605,
+        "source_start_frame": 0
+      },
+      {
+        "id": "refill",
+        "start_frame": 3605,
+        "end_frame": 4143,
+        "source_start_frame": 0,
+        "action_views": {
+          "refill": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 4143,
+        "end_frame": 4574,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "crest",
+        "start_frame": 283,
+        "end_frame": 640,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "424681e42dce6237c2dfba24644bd0d26d1f32e51169aabe3c94e0cd8cc9eb0c"
+        },
+        "start_state": "开始状态",
+        "end_state": "高过坎的部分从另一侧落下",
+        "curve": "定性水位和水柱状态",
+        "constraints": "液路与口沿位置"
+      },
+      {
+        "id": "prime",
+        "start_frame": 640,
+        "end_frame": 1020,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "424681e42dce6237c2dfba24644bd0d26d1f32e51169aabe3c94e0cd8cc9eb0c"
+        },
+        "start_state": "开始状态",
+        "end_state": "水由水箱入盆并灌满弯管",
+        "curve": "定性水位和水柱状态",
+        "constraints": "液路与口沿位置"
+      },
+      {
+        "id": "refill",
+        "start_frame": 3605,
+        "end_frame": 4143,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "424681e42dce6237c2dfba24644bd0d26d1f32e51169aabe3c94e0cd8cc9eb0c"
+        },
+        "start_state": "开始状态",
+        "end_state": "细管补水到便池，水面回到溢流坎",
+        "curve": "定性水位和水柱状态",
+        "constraints": "液路与口沿位置"
+      },
+      {
+        "id": "return",
+        "start_frame": 4143,
+        "end_frame": 4574,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "424681e42dce6237c2dfba24644bd0d26d1f32e51169aabe3c94e0cd8cc9eb0c"
+        },
+        "start_state": "开始状态",
+        "end_state": "回到马桶冲水，最后看到隔开管道的水带",
+        "curve": "定性水位和水柱状态",
+        "constraints": "液路与口沿位置"
+      }
+    ],
+    "narration": [
+      {
+        "id": "flush-1",
+        "text": "按一下马桶，水面先猛地跌下去，过一会儿又升回来。",
+        "knowledge_ids": [
+          "flush"
+        ],
+        "start_frame": 6,
+        "deadline_frame": 146,
+        "subtitles": [
+          {
+            "text": "按一下马桶，水面先猛地跌下去，",
+            "offset_samples": 0
+          },
+          {
+            "text": "过一会儿又升回来。",
+            "offset_samples": 130800
+          }
+        ]
+      },
+      {
+        "id": "flush-2",
+        "text": "刚排掉一盆水，为什么要再留一汪？得往座圈下面看。",
+        "knowledge_ids": [
+          "flush"
+        ],
+        "start_frame": 148,
+        "deadline_frame": 277,
+        "subtitles": [
+          {
+            "text": "刚排掉一盆水，为什么要再留一汪？",
+            "offset_samples": 0
+          },
+          {
+            "text": "得往座圈下面看。",
+            "offset_samples": 128000
+          }
+        ]
+      },
+      {
+        "id": "crest-1",
+        "text": "盆底接着一条弯管。水得先爬过一道坎，才能掉进下水道。",
+        "knowledge_ids": [
+          "crest"
+        ],
+        "start_frame": 289,
+        "deadline_frame": 432,
+        "subtitles": [
+          {
+            "text": "盆底接着一条弯管。水得先爬过一道坎，",
+            "offset_samples": 0
+          },
+          {
+            "text": "才能掉进下水道。",
+            "offset_samples": 147545
+          }
+        ]
+      },
+      {
+        "id": "crest-2",
+        "text": "平时倒一点水，水面升过坎，多出来的那点就走了。你停手，盆里的水也就留住了。",
+        "knowledge_ids": [
+          "crest"
+        ],
+        "start_frame": 434,
+        "deadline_frame": 634,
+        "subtitles": [
+          {
+            "text": "平时倒一点水，水面升过坎，",
+            "offset_samples": 0
+          },
+          {
+            "text": "多出来的那点就走了。你停手，",
+            "offset_samples": 107261
+          },
+          {
+            "text": "盆里的水也就留住了。",
+            "offset_samples": 222772
+          }
+        ]
+      },
+      {
+        "id": "prime-1",
+        "text": "可冲水的时候，水箱是一下子放出一大股水。",
+        "knowledge_ids": [
+          "prime"
+        ],
+        "start_frame": 646,
+        "deadline_frame": 761,
+        "subtitles": [
+          {
+            "text": "可冲水的时候，水箱是一下子放出一大股水。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "prime-2",
+        "text": "管子里原先有空气。来水够快，弯管就能被水灌满。接下来，水箱的水变少了，便池却还在往下排。",
+        "knowledge_ids": [
+          "prime"
+        ],
+        "start_frame": 763,
+        "deadline_frame": 1014,
+        "subtitles": [
+          {
+            "text": "管子里原先有空气。来水够快，",
+            "offset_samples": 0
+          },
+          {
+            "text": "弯管就能被水灌满。接下来，水箱的水变少了，",
+            "offset_samples": 122793
+          },
+          {
+            "text": "便池却还在往下排。",
+            "offset_samples": 306982
+          }
+        ]
+      },
+      {
+        "id": "bench-1",
+        "text": "桌上这根软管能把这件事拆开看。两根管的出口一样低，左边那根有空气，右边事先灌满了水。",
+        "knowledge_ids": [
+          "bench"
+        ],
+        "start_frame": 1026,
+        "deadline_frame": 1321,
+        "subtitles": [
+          {
+            "text": "桌上这根软管能把这件事拆开看。",
+            "offset_samples": 0
+          },
+          {
+            "text": "两根管的出口一样低，左边那根有空气，",
+            "offset_samples": 162967
+          },
+          {
+            "text": "右边事先灌满了水。",
+            "offset_samples": 358528
+          }
+        ]
+      },
+      {
+        "id": "bench-2",
+        "text": "打开出口，右边的水沿着长腿往下走，管顶的压力就比杯面低。杯里的水能接着爬坡，然后从低处流出去。",
+        "knowledge_ids": [
+          "bench"
+        ],
+        "start_frame": 1323,
+        "deadline_frame": 1629,
+        "subtitles": [
+          {
+            "text": "打开出口，右边的水沿着长腿往下走，",
+            "offset_samples": 0
+          },
+          {
+            "text": "管顶的压力就比杯面低。杯里的水能接着爬坡，",
+            "offset_samples": 171534
+          },
+          {
+            "text": "然后从低处流出去。",
+            "offset_samples": 383428
+          }
+        ]
+      },
+      {
+        "id": "break-1",
+        "text": "所以，决定水往哪儿走，要看出口和杯面谁高。把出口抬过杯面，原来那股水就流不出去了。",
+        "knowledge_ids": [
+          "break"
+        ],
+        "start_frame": 1641,
+        "deadline_frame": 1918,
+        "subtitles": [
+          {
+            "text": "所以，决定水往哪儿走，要看出口和杯面谁高。",
+            "offset_samples": 0
+          },
+          {
+            "text": "把出口抬过杯面，原来那股水就流不出去了。",
+            "offset_samples": 219053
+          }
+        ]
+      },
+      {
+        "id": "break-2",
+        "text": "回到马桶。盆里的水降到入口附近，空气钻进弯管，连续的水柱断开，那阵急流也就结束了。",
+        "knowledge_ids": [
+          "break"
+        ],
+        "start_frame": 1920,
+        "deadline_frame": 2174,
+        "subtitles": [
+          {
+            "text": "回到马桶。盆里的水降到入口附近，",
+            "offset_samples": 0
+          },
+          {
+            "text": "空气钻进弯管，连续的水柱断开，",
+            "offset_samples": 152851
+          },
+          {
+            "text": "那阵急流也就结束了。",
+            "offset_samples": 296148
+          }
+        ]
+      },
+      {
+        "id": "london-1",
+        "text": "可下水道接上了，味道怎么办？把视线转到一百多年前的伦敦。",
+        "knowledge_ids": [
+          "london"
+        ],
+        "start_frame": 2186,
+        "deadline_frame": 2354,
+        "subtitles": [
+          {
+            "text": "可下水道接上了，味道怎么办？",
+            "offset_samples": 0
+          },
+          {
+            "text": "把视线转到一百多年前的伦敦。",
+            "offset_samples": 126720
+          }
+        ]
+      },
+      {
+        "id": "london-2",
+        "text": "一八五八年的夏天，泰晤士河里的污水臭到影响议会。后来，新的截流工程把原本就在城里入河的污水引向下游。",
+        "knowledge_ids": [
+          "london"
+        ],
+        "start_frame": 2356,
+        "deadline_frame": 2661,
+        "subtitles": [
+          {
+            "text": "一八五八年的夏天，",
+            "offset_samples": 0
+          },
+          {
+            "text": "泰晤士河里的污水臭到影响议会。后来，",
+            "offset_samples": 84978
+          },
+          {
+            "text": "新的截流工程把原本就在城里入河的污水引向下游。",
+            "offset_samples": 254935
+          }
+        ]
+      },
+      {
+        "id": "house-1",
+        "text": "缩回一间屋子。排水管通向街下，屋里还得留个能排水、又能隔开管道空气的口。",
+        "knowledge_ids": [
+          "house"
+        ],
+        "start_frame": 2673,
+        "deadline_frame": 2903,
+        "subtitles": [
+          {
+            "text": "缩回一间屋子。排水管通向街下，",
+            "offset_samples": 0
+          },
+          {
+            "text": "屋里还得留个能排水、又能隔开管道空气的口。",
+            "offset_samples": 147109
+          }
+        ]
+      },
+      {
+        "id": "house-2",
+        "text": "把直管低处弯一下，排过水以后，最低处还能存一点。空气想从右边绕回来，走到这儿，就被水挡住了。",
+        "knowledge_ids": [
+          "house"
+        ],
+        "start_frame": 2905,
+        "deadline_frame": 3182,
+        "subtitles": [
+          {
+            "text": "把直管低处弯一下，排过水以后，",
+            "offset_samples": 0
+          },
+          {
+            "text": "最低处还能存一点。空气想从右边绕回来，",
+            "offset_samples": 139617
+          },
+          {
+            "text": "走到这儿，就被水挡住了。",
+            "offset_samples": 316466
+          }
+        ]
+      },
+      {
+        "id": "drains-1",
+        "text": "你家地漏也可能靠这一点水工作。两只同样的地漏，一个存水，一个干了。",
+        "knowledge_ids": [
+          "drains"
+        ],
+        "start_frame": 3194,
+        "deadline_frame": 3374,
+        "subtitles": [
+          {
+            "text": "你家地漏也可能靠这一点水工作。",
+            "offset_samples": 0
+          },
+          {
+            "text": "两只同样的地漏，一个存水，一个干了。",
+            "offset_samples": 123959
+          }
+        ]
+      },
+      {
+        "id": "drains-2",
+        "text": "干的那只，空气有路可走。如果确认是水封干了，加点水，断开的那一挡就接上了。",
+        "knowledge_ids": [
+          "drains"
+        ],
+        "start_frame": 3376,
+        "deadline_frame": 3599,
+        "subtitles": [
+          {
+            "text": "干的那只，空气有路可走。如果确认是水封干了，",
+            "offset_samples": 0
+          },
+          {
+            "text": "加点水，断开的那一挡就接上了。",
+            "offset_samples": 203468
+          }
+        ]
+      },
+      {
+        "id": "refill-1",
+        "text": "马桶也得补回这一段水。水箱重新进水时，细管把一小股水送进溢流管，最后流回便池。",
+        "knowledge_ids": [
+          "refill"
+        ],
+        "start_frame": 3611,
+        "deadline_frame": 3876,
+        "subtitles": [
+          {
+            "text": "马桶也得补回这一段水。水箱重新进水时，",
+            "offset_samples": 0
+          },
+          {
+            "text": "细管把一小股水送进溢流管，最后流回便池。",
+            "offset_samples": 199237
+          }
+        ]
+      },
+      {
+        "id": "refill-2",
+        "text": "水面涨到弯管那道坎，再来的水就越过去。补水停下时，这条水带留在弯里，把屋里和下水道隔开。",
+        "knowledge_ids": [
+          "refill"
+        ],
+        "start_frame": 3878,
+        "deadline_frame": 4137,
+        "subtitles": [
+          {
+            "text": "水面涨到弯管那道坎，再来的水就越过去。",
+            "offset_samples": 0
+          },
+          {
+            "text": "补水停下时，这条水带留在弯里，",
+            "offset_samples": 172451
+          },
+          {
+            "text": "把屋里和下水道隔开。",
+            "offset_samples": 308596
+          }
+        ]
+      },
+      {
+        "id": "return-1",
+        "text": "再看最初那个动作。水跑得快，是因为弯管一度灌满。下一秒空气进去，虹吸结束。",
+        "knowledge_ids": [
+          "return"
+        ],
+        "start_frame": 4149,
+        "deadline_frame": 4397,
+        "subtitles": [
+          {
+            "text": "再看最初那个动作。水跑得快，",
+            "offset_samples": 0
+          },
+          {
+            "text": "是因为弯管一度灌满。下一秒空气进去，",
+            "offset_samples": 144571
+          },
+          {
+            "text": "虹吸结束。",
+            "offset_samples": 330448
+          }
+        ]
+      },
+      {
+        "id": "return-2",
+        "text": "最后留住的这汪水，正堵在下水道通往屋子的路上。",
+        "knowledge_ids": [
+          "return"
+        ],
+        "start_frame": 4399,
+        "deadline_frame": 4548,
+        "subtitles": [
+          {
+            "text": "最后留住的这汪水，",
+            "offset_samples": 0
+          },
+          {
+            "text": "正堵在下水道通往屋子的路上。",
+            "offset_samples": 87151
+          }
+        ]
+      }
+    ],
+    "frame_count": 4574
+  },
+  "pacing": {
+    "flush": {
+      "watch_task": "看见马桶水位先跌再回来",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "看见马桶水位先跌再回来",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "flush-finding",
+          "knowledge_id": "flush",
+          "discovery": "看见马桶水位先跌再回来",
+          "evidence": "https://techcomm.kohler.com/techcomm/pdf/K-3997_spec_US-CA_Kohler_en.pdf 规格第 1、3 页",
+          "frames": [
+            42,
+            276
+          ],
+          "visual": {
+            "target": "一次冲水",
+            "action": "看见马桶水位先跌再回来",
+            "payoff": "看见马桶水位先跌再回来"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "crest": {
+      "watch_task": "高过坎的部分从另一侧落下",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "高过坎的部分从另一侧落下",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "crest-finding",
+          "knowledge_id": "crest",
+          "discovery": "高过坎的部分从另一侧落下",
+          "evidence": "https://techcomm.kohler.com/techcomm/pdf/K-3997_spec_US-CA_Kohler_en.pdf 规格第 2 页",
+          "frames": [
+            426,
+            633
+          ],
+          "visual": {
+            "target": "慢倒水　·　剖面示意",
+            "action": "高过坎的部分从另一侧落下",
+            "payoff": "高过坎的部分从另一侧落下"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "prime": {
+      "watch_task": "水由水箱入盆并灌满弯管",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "水由水箱入盆并灌满弯管",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "prime-finding",
+          "knowledge_id": "prime",
+          "discovery": "水由水箱入盆并灌满弯管",
+          "evidence": "https://techcomm.kohler.com/techcomm/pdf/K-3997_spec_US-CA_Kohler_en.pdf 规格第 1–2 页",
+          "frames": [
+            754,
+            1013
+          ],
+          "visual": {
+            "target": "快速进水　·　剖面示意",
+            "action": "水由水箱入盆并灌满弯管",
+            "payoff": "水由水箱入盆并灌满弯管"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "bench": {
+      "watch_task": "两根软管只有已灌满的一根向外排水",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "两根软管只有已灌满的一根向外排水",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "bench-finding",
+          "knowledge_id": "bench",
+          "discovery": "两根软管只有已灌满的一根向外排水",
+          "evidence": "https://www.nature.com/articles/srep16790 实验和图 1",
+          "frames": [
+            1334,
+            1628
+          ],
+          "visual": {
+            "target": "教学对照　·　空管／预先灌满",
+            "action": "两根软管只有已灌满的一根向外排水",
+            "payoff": "两根软管只有已灌满的一根向外排水"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "break": {
+      "watch_task": "出口抬高停排，马桶进气打断液柱",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "出口抬高停排，马桶进气打断液柱",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "break-finding",
+          "knowledge_id": "break",
+          "discovery": "出口抬高停排，马桶进气打断液柱",
+          "evidence": "https://www.nature.com/articles/srep16790 实验和图 1",
+          "frames": [
+            1842,
+            2173
+          ],
+          "visual": {
+            "target": "出口高度与进气",
+            "action": "出口抬高停排，马桶进气打断液柱",
+            "payoff": "出口抬高停排，马桶进气打断液柱"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "london": {
+      "watch_task": "从河内旧排放转到沿河截流通道",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "从河内旧排放转到沿河截流通道",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "london-finding",
+          "knowledge_id": "london",
+          "discovery": "从河内旧排放转到沿河截流通道",
+          "evidence": "https://www.sciencemuseum.org.uk/objects-and-stories/medicine/cholera-victorian-london The Great Stink",
+          "frames": [
+            2433,
+            2660
+          ],
+          "visual": {
+            "target": "1858 年伦敦　·　排水示意",
+            "action": "从河内旧排放转到沿河截流通道",
+            "payoff": "从河内旧排放转到沿河截流通道"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "house": {
+      "watch_task": "空气由可贯通变为被存水截住",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "空气由可贯通变为被存水截住",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "house-finding",
+          "knowledge_id": "house",
+          "discovery": "空气由可贯通变为被存水截住",
+          "evidence": "https://www.law.cornell.edu/regulations/massachusetts/248-CMR-10-08 §10.08(1)(a),(d)",
+          "frames": [
+            2964,
+            3181
+          ],
+          "visual": {
+            "target": "住宅排水　·　存水弯示意",
+            "action": "空气由可贯通变为被存水截住",
+            "payoff": "空气由可贯通变为被存水截住"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "drains": {
+      "watch_task": "干地漏补水后恢复气相隔断",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "干地漏补水后恢复气相隔断",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "drains-finding",
+          "knowledge_id": "drains",
+          "discovery": "干地漏补水后恢复气相隔断",
+          "evidence": "https://www.law.cornell.edu/regulations/massachusetts/248-CMR-10-08 §10.08(1)(a),(d)",
+          "frames": [
+            3455,
+            3598
+          ],
+          "visual": {
+            "target": "同种地漏　·　湿封／干封",
+            "action": "干地漏补水后恢复气相隔断",
+            "payoff": "干地漏补水后恢复气相隔断"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "refill": {
+      "watch_task": "细管补水到便池，水面回到溢流坎",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "细管补水到便池，水面回到溢流坎",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "refill-finding",
+          "knowledge_id": "refill",
+          "discovery": "细管补水到便池，水面回到溢流坎",
+          "evidence": "https://techcomm.kohler.com/techcomm/pdf/K-3997_spec_US-CA_Kohler_en.pdf 规格第 2 页",
+          "frames": [
+            3777,
+            4136
+          ],
+          "visual": {
+            "target": "补水路线　·　剖面示意",
+            "action": "细管补水到便池，水面回到溢流坎",
+            "payoff": "细管补水到便池，水面回到溢流坎"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "return": {
+      "watch_task": "回到马桶冲水，最后看到隔开管道的水带",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "回到马桶冲水，最后看到隔开管道的水带",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "return-finding",
+          "knowledge_id": "return",
+          "discovery": "回到马桶冲水，最后看到隔开管道的水带",
+          "evidence": "https://www.law.cornell.edu/regulations/massachusetts/248-CMR-10-08 §10.08(1)(d)",
+          "frames": [
+            4238,
+            4567
+          ],
+          "visual": {
+            "target": "排水、进气、恢复水封",
+            "action": "回到马桶冲水，最后看到隔开管道的水带",
+            "payoff": "回到马桶冲水，最后看到隔开管道的水带"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    }
+  },
+  "creative": {
+    "question": "马桶冲完，为什么还要留一汪水？",
+    "phenomenon": "便池水面猛降后回升。",
+    "decision": "跟水跨到软管和城市排水，再逆着空气回家。",
+    "research": {
+      "path": "research.md",
+      "sha256": "726753f056c406f93b88d3fe6d7e08db6d7f4fab432425edadb0ac9e004b5038"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "7e3cbc3f09987e729fbd8f45504c640f69f876fe3ddf7231530c6db131214aaa"
+    },
+    "discoveries": [
+      {
+        "id": "flush",
+        "discovery": "看见马桶水位先跌再回来",
+        "relevance": "看见马桶水位先跌再回来",
+        "limitations": "原厂外观和定性教学结构详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "726753f056c406f93b88d3fe6d7e08db6d7f4fab432425edadb0ac9e004b5038",
+            "source": "https://techcomm.kohler.com/techcomm/pdf/K-3997_spec_US-CA_Kohler_en.pdf",
+            "position": "规格第 1、3 页"
+          }
+        ]
+      },
+      {
+        "id": "crest",
+        "discovery": "高过坎的部分从另一侧落下",
+        "relevance": "高过坎的部分从另一侧落下",
+        "limitations": "原厂外观和定性教学结构详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "726753f056c406f93b88d3fe6d7e08db6d7f4fab432425edadb0ac9e004b5038",
+            "source": "https://techcomm.kohler.com/techcomm/pdf/K-3997_spec_US-CA_Kohler_en.pdf",
+            "position": "规格第 2 页"
+          }
+        ]
+      },
+      {
+        "id": "prime",
+        "discovery": "水由水箱入盆并灌满弯管",
+        "relevance": "水由水箱入盆并灌满弯管",
+        "limitations": "原厂外观和定性教学结构详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "726753f056c406f93b88d3fe6d7e08db6d7f4fab432425edadb0ac9e004b5038",
+            "source": "https://techcomm.kohler.com/techcomm/pdf/K-3997_spec_US-CA_Kohler_en.pdf",
+            "position": "规格第 1–2 页"
+          }
+        ]
+      },
+      {
+        "id": "bench",
+        "discovery": "两根软管只有已灌满的一根向外排水",
+        "relevance": "两根软管只有已灌满的一根向外排水",
+        "limitations": "原厂外观和定性教学结构详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "726753f056c406f93b88d3fe6d7e08db6d7f4fab432425edadb0ac9e004b5038",
+            "source": "https://www.nature.com/articles/srep16790",
+            "position": "实验和图 1"
+          }
+        ]
+      },
+      {
+        "id": "break",
+        "discovery": "出口抬高停排，马桶进气打断液柱",
+        "relevance": "出口抬高停排，马桶进气打断液柱",
+        "limitations": "原厂外观和定性教学结构详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "726753f056c406f93b88d3fe6d7e08db6d7f4fab432425edadb0ac9e004b5038",
+            "source": "https://www.nature.com/articles/srep16790",
+            "position": "实验和图 1"
+          }
+        ]
+      },
+      {
+        "id": "london",
+        "discovery": "从河内旧排放转到沿河截流通道",
+        "relevance": "从河内旧排放转到沿河截流通道",
+        "limitations": "原厂外观和定性教学结构详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "726753f056c406f93b88d3fe6d7e08db6d7f4fab432425edadb0ac9e004b5038",
+            "source": "https://www.sciencemuseum.org.uk/objects-and-stories/medicine/cholera-victorian-london",
+            "position": "The Great Stink"
+          }
+        ]
+      },
+      {
+        "id": "house",
+        "discovery": "空气由可贯通变为被存水截住",
+        "relevance": "空气由可贯通变为被存水截住",
+        "limitations": "原厂外观和定性教学结构详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "726753f056c406f93b88d3fe6d7e08db6d7f4fab432425edadb0ac9e004b5038",
+            "source": "https://www.law.cornell.edu/regulations/massachusetts/248-CMR-10-08",
+            "position": "§10.08(1)(a),(d)"
+          }
+        ]
+      },
+      {
+        "id": "drains",
+        "discovery": "干地漏补水后恢复气相隔断",
+        "relevance": "干地漏补水后恢复气相隔断",
+        "limitations": "原厂外观和定性教学结构详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "726753f056c406f93b88d3fe6d7e08db6d7f4fab432425edadb0ac9e004b5038",
+            "source": "https://www.law.cornell.edu/regulations/massachusetts/248-CMR-10-08",
+            "position": "§10.08(1)(a),(d)"
+          }
+        ]
+      },
+      {
+        "id": "refill",
+        "discovery": "细管补水到便池，水面回到溢流坎",
+        "relevance": "细管补水到便池，水面回到溢流坎",
+        "limitations": "原厂外观和定性教学结构详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "726753f056c406f93b88d3fe6d7e08db6d7f4fab432425edadb0ac9e004b5038",
+            "source": "https://techcomm.kohler.com/techcomm/pdf/K-3997_spec_US-CA_Kohler_en.pdf",
+            "position": "规格第 2 页"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "回到马桶冲水，最后看到隔开管道的水带",
+        "relevance": "回到马桶冲水，最后看到隔开管道的水带",
+        "limitations": "原厂外观和定性教学结构详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "726753f056c406f93b88d3fe6d7e08db6d7f4fab432425edadb0ac9e004b5038",
+            "source": "https://www.law.cornell.edu/regulations/massachusetts/248-CMR-10-08",
+            "position": "§10.08(1)(d)"
+          }
+        ]
+      }
+    ],
+    "topic_selection": {
+      "decision": {
+        "topic": "toilet-trap",
+        "mode": "exploration",
+        "decided_at": "2026-12-04T11:35:00+08:00",
+        "stock_hypothesis": "进水阀受众能顺着一次冲水继续看排水侧。",
+        "growth_hypothesis": "下落与回升同镜及干地漏对比接住排水疑问。",
+        "verification": "抖音 24/72/168 小时归因关注、千播归因关注，辅以 2 秒与 5 秒表现。",
+        "uncertainty": "新问题的直接需求和粉丝分层未知。",
+        "compared": [
+          {
+            "topic": "toilet-trap",
+            "content": "虹吸、水封、城市与家用排水。",
+            "feasibility": "厂家规格、法规及实验资料；半剖面原创建模。",
+            "disposition": "本轮制作"
+          },
+          {
+            "topic": "kettle",
+            "content": "沸腾、蒸汽和断电。",
+            "feasibility": "当前同款开关接触资料待查。",
+            "disposition": "候选"
+          },
+          {
+            "topic": "synchronizer",
+            "content": "换挡、摩擦和转速匹配。",
+            "feasibility": "维修资料可追，实物接触待补。",
+            "disposition": "候选"
+          }
+        ]
+      }
+    },
+    "selection_domain": {
+      "primary": "家居用品",
+      "basis": "虹吸、流体和建筑排水",
+      "intended_audience": "好奇冲水或地漏返味的日用科普观众"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "../../docs/plans/operations-growth-review-20261203.md",
+            "sha256": "c874381b67d38a926ae3f9e9524fccf1a1cc9a2181268cb82ca21cf07b60c65c"
+          },
+          "location": "作品诊断·进水阀",
+          "finding": "小红书 7 收藏及 3 关注，抖音 5 秒完播 28.11%。",
+          "implication": "保留实用答案，首镜让水位结果直接可见。"
+        }
+      ],
+      "uncertainty": "新片独立需求未知。",
+      "hypothesis": "急降与复位的结果同镜支持后续拆解。",
+      "verification": "按抖音作品龄期追归因关注和前段留存。",
+      "shot_ids": [
+        "flush",
+        "drains",
+        "return"
+      ]
+    }
+  }
+}

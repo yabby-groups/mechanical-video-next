@@ -1,0 +1,186 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "726753f056c406f93b88d3fe6d7e08db6d7f4fab432425edadb0ac9e004b5038"
+  },
+  "shots": {
+    "30572d7373c0f731246553e6751299a1c177a033326a4f7a98a4f889cbaf51a0": {
+      "kind": "auxiliary",
+      "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
+    },
+    "bb83a72da84b3d69d91db538a4352cb2306e0b4eae32c16411557659e6f7704a": {
+      "kind": "core",
+      "relations": {
+        "trap": {
+          "channels": [
+            "bowl_level",
+            "full_length",
+            "outlet_height"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "bowl_level": [
+                  1.34,
+                  1.36
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bowl_level": [
+                  1.54,
+                  1.61
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bowl_level": [
+                  1.34,
+                  1.36
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "f02e425b6bed491e3735ee87dff9feda0ffffd048b32b4805b3dd0eee7c4654e": {
+      "kind": "core",
+      "relations": {
+        "trap": {
+          "channels": [
+            "bowl_level",
+            "full_length",
+            "outlet_height"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "full_length": [
+                  0,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "full_length": [
+                  0.99,
+                  1.01
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "c0c712b0aa519928d625c94f1385301ff976761fd83dd4955be07630782aaae4": {
+      "kind": "auxiliary",
+      "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
+    },
+    "3b08eb6ff0f4d77ee0b6d9bb318c924ea504582ef2c8e44bac4df8031bd99574": {
+      "kind": "auxiliary",
+      "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
+    },
+    "b7e100f520114f2cfc7465a3e87a5092152668525e6cccf9ffae4167a36a1a9a": {
+      "kind": "auxiliary",
+      "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
+    },
+    "2f645ff2e46025bf485952738ab6e59e1ce2e7b8c0b39997a08e55b52c5db73d": {
+      "kind": "auxiliary",
+      "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
+    },
+    "adc665e79c3a33c446d402c1eb1c7b234f59a96eb3e76c16d4507fd1008253f8": {
+      "kind": "auxiliary",
+      "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
+    },
+    "e1a0e6f4c0fa5536e7d4d8b9318b03656c86ab8064dcaa7060ae598722bbbb24": {
+      "kind": "core",
+      "relations": {
+        "trap": {
+          "channels": [
+            "bowl_level",
+            "full_length",
+            "outlet_height"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "bowl_level": [
+                  0.77,
+                  0.79
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bowl_level": [
+                  1.34,
+                  1.36
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "40e110f18d7518562347804e83ac7859d5cfa4df7c3f709a78994986d07ac58f": {
+      "kind": "core",
+      "relations": {
+        "trap": {
+          "channels": [
+            "bowl_level",
+            "full_length",
+            "outlet_height"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "full_length": [
+                  0.99,
+                  1.01
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bowl_level": [
+                  0.77,
+                  0.79
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bowl_level": [
+                  1.34,
+                  1.36
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  },
+  "claims": {
+    "trap": {
+      "source": "https://techcomm.kohler.com/techcomm/pdf/K-3997_spec_US-CA_Kohler_en.pdf",
+      "quote": "口径 54 mm 的外露式弯管",
+      "expectation": "The evaluated ceramic path first ascends, then descends. Its outlet is below the resting water surface. The staged water level and continuous water state follow the depicted flush phases."
+    }
+  },
+  "verifier_sha256": "6591c3673c82e142a5c2045c2ac42c058ef7eef038e1ff84eddba6d0b7947870"
+}
