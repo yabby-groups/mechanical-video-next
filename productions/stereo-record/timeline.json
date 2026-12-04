@@ -1,0 +1,1194 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "turntable",
+        "start_frame": 0,
+        "end_frame": 471,
+        "source_start_frame": 0,
+        "action_views": {
+          "turntable": 0
+        }
+      },
+      {
+        "id": "spiral",
+        "start_frame": 471,
+        "end_frame": 747,
+        "source_start_frame": 0
+      },
+      {
+        "id": "foil",
+        "start_frame": 747,
+        "end_frame": 1357,
+        "source_start_frame": 0
+      },
+      {
+        "id": "mono",
+        "start_frame": 1357,
+        "end_frame": 2002,
+        "source_start_frame": 0,
+        "action_views": {
+          "mono": 0
+        }
+      },
+      {
+        "id": "axes",
+        "start_frame": 2002,
+        "end_frame": 2564,
+        "source_start_frame": 0
+      },
+      {
+        "id": "left",
+        "start_frame": 2564,
+        "end_frame": 3094,
+        "source_start_frame": 0,
+        "action_views": {
+          "left": 0
+        }
+      },
+      {
+        "id": "sum",
+        "start_frame": 3094,
+        "end_frame": 3730,
+        "source_start_frame": 0,
+        "action_views": {
+          "sum": 0
+        }
+      },
+      {
+        "id": "room",
+        "start_frame": 3730,
+        "end_frame": 4296,
+        "source_start_frame": 0
+      },
+      {
+        "id": "pickup",
+        "start_frame": 4296,
+        "end_frame": 4947,
+        "source_start_frame": 0,
+        "action_views": {
+          "pickup": 0
+        }
+      },
+      {
+        "id": "radius",
+        "start_frame": 4947,
+        "end_frame": 5655,
+        "source_start_frame": 0
+      },
+      {
+        "id": "return",
+        "start_frame": 5655,
+        "end_frame": 6106,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "turntable",
+        "start_frame": 0,
+        "end_frame": 471,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "2d4f93a31a04164daf711e5fa9b450f4583769219dbf9fdd49823796ae2f67a2"
+        },
+        "start_state": "开始状态",
+        "end_state": "针尖只接触盘面一处，两个声道可以分别响起",
+        "curve": "连续运动的定性教学表示",
+        "constraints": "槽壁、唱针及换能坐标"
+      },
+      {
+        "id": "mono",
+        "start_frame": 1357,
+        "end_frame": 2002,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "2d4f93a31a04164daf711e5fa9b450f4583769219dbf9fdd49823796ae2f67a2"
+        },
+        "start_state": "开始状态",
+        "end_state": "沟槽左右摆动，带针横向走",
+        "curve": "连续运动的定性教学表示",
+        "constraints": "槽壁、唱针及换能坐标"
+      },
+      {
+        "id": "left",
+        "start_frame": 2564,
+        "end_frame": 3094,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "2d4f93a31a04164daf711e5fa9b450f4583769219dbf9fdd49823796ae2f67a2"
+        },
+        "start_state": "开始状态",
+        "end_state": "针沿左轴振动，右轴上的投影为零",
+        "curve": "连续运动的定性教学表示",
+        "constraints": "槽壁、唱针及换能坐标"
+      },
+      {
+        "id": "sum",
+        "start_frame": 3094,
+        "end_frame": 3730,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene_explanations.py",
+          "sha256": "4129bb30fcde748ac1f8e96ec0d927c774def2f0128376d30f26243bf10c85b4"
+        },
+        "start_state": "开始状态",
+        "end_state": "两边同相时横向摆，反相时上下动",
+        "curve": "连续运动的定性教学表示",
+        "constraints": "槽壁、唱针及换能坐标"
+      },
+      {
+        "id": "pickup",
+        "start_frame": 4296,
+        "end_frame": 4947,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "2d4f93a31a04164daf711e5fa9b450f4583769219dbf9fdd49823796ae2f67a2"
+        },
+        "start_state": "开始状态",
+        "end_state": "针尖、小杆和磁体一起摆动，线圈留在壳体内",
+        "curve": "连续运动的定性教学表示",
+        "constraints": "槽壁、唱针及换能坐标"
+      },
+      {
+        "id": "return",
+        "start_frame": 5655,
+        "end_frame": 6106,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "2d4f93a31a04164daf711e5fa9b450f4583769219dbf9fdd49823796ae2f67a2"
+        },
+        "start_state": "开始状态",
+        "end_state": "低音、铃声先分后合，实际立体声和针尖同镜",
+        "curve": "连续运动的定性教学表示",
+        "constraints": "槽壁、唱针及换能坐标"
+      }
+    ],
+    "narration": [
+      {
+        "id": "turntable-1",
+        "text": "黑胶唱片只有一根唱针。可你能从左边听见低音，从右边听见铃声。它俩到底藏在哪儿？",
+        "knowledge_ids": [
+          "turntable"
+        ],
+        "start_frame": 73,
+        "deadline_frame": 356,
+        "subtitles": [
+          {
+            "text": "黑胶唱片只有一根唱针。可你能从左边听见低音，",
+            "offset_samples": 0
+          },
+          {
+            "text": "从右边听见铃声。它俩到底藏在哪儿？",
+            "offset_samples": 246942
+          }
+        ]
+      },
+      {
+        "id": "turntable-2",
+        "text": "今天跟着针尖，找找这两个声音。",
+        "knowledge_ids": [
+          "turntable"
+        ],
+        "start_frame": 358,
+        "deadline_frame": 461,
+        "subtitles": [
+          {
+            "text": "今天跟着针尖，找找这两个声音。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "spiral-1",
+        "text": "把唱针底下放大。看起来一圈圈的纹路，其实是一条往里绕的螺旋。",
+        "knowledge_ids": [
+          "spiral"
+        ],
+        "start_frame": 477,
+        "deadline_frame": 660,
+        "subtitles": [
+          {
+            "text": "把唱针底下放大。看起来一圈圈的纹路，",
+            "offset_samples": 0
+          },
+          {
+            "text": "其实是一条往里绕的螺旋。",
+            "offset_samples": 167040
+          }
+        ]
+      },
+      {
+        "id": "spiral-2",
+        "text": "针沿着它走，一路都在抖。",
+        "knowledge_ids": [
+          "spiral"
+        ],
+        "start_frame": 662,
+        "deadline_frame": 737,
+        "subtitles": [
+          {
+            "text": "针沿着它走，一路都在抖。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "foil-1",
+        "text": "声音原本是空气在振动。一八七七年，爱迪生的留声机让空气推着薄膜，带动刻针，把振动留在转动的锡箔圆筒上。",
+        "knowledge_ids": [
+          "foil"
+        ],
+        "start_frame": 753,
+        "deadline_frame": 1069,
+        "subtitles": [
+          {
+            "text": "声音原本是空气在振动。一八七七年，",
+            "offset_samples": 0
+          },
+          {
+            "text": "爱迪生的留声机让空气推着薄膜，带动刻针，",
+            "offset_samples": 163678
+          },
+          {
+            "text": "把振动留在转动的锡箔圆筒上。",
+            "offset_samples": 356240
+          }
+        ]
+      },
+      {
+        "id": "foil-2",
+        "text": "反过来，刻过的纹路推着针，针又让薄膜振动。一段已经结束的声音，就这样从材料上回来。",
+        "knowledge_ids": [
+          "foil"
+        ],
+        "start_frame": 1071,
+        "deadline_frame": 1347,
+        "subtitles": [
+          {
+            "text": "反过来，刻过的纹路推着针，针又让薄膜振动。",
+            "offset_samples": 0
+          },
+          {
+            "text": "一段已经结束的声音，就这样从材料上回来。",
+            "offset_samples": 218247
+          }
+        ]
+      },
+      {
+        "id": "mono-1",
+        "text": "到了常见的单声道唱片，沟槽可以只在左右方向摆动。原来多大声、振得多快，都能用一连串的摆动记下来。",
+        "knowledge_ids": [
+          "mono"
+        ],
+        "start_frame": 1363,
+        "deadline_frame": 1659,
+        "subtitles": [
+          {
+            "text": "到了常见的单声道唱片，",
+            "offset_samples": 0
+          },
+          {
+            "text": "沟槽可以只在左右方向摆动。",
+            "offset_samples": 105100
+          },
+          {
+            "text": "原来多大声、振得多快，",
+            "offset_samples": 229309
+          },
+          {
+            "text": "都能用一连串的摆动记下来。",
+            "offset_samples": 334409
+          }
+        ]
+      },
+      {
+        "id": "mono-2",
+        "text": "可要弹低音的人留在左边，敲铃的人留在右边，两路就得能各走各的。要是排成两条槽，又得让两根针一直对着同一个时刻。",
+        "knowledge_ids": [
+          "mono"
+        ],
+        "start_frame": 1661,
+        "deadline_frame": 1992,
+        "subtitles": [
+          {
+            "text": "可要弹低音的人留在左边，敲铃的人留在右边，",
+            "offset_samples": 0
+          },
+          {
+            "text": "两路就得能各走各的。要是排成两条槽，",
+            "offset_samples": 196468
+          },
+          {
+            "text": "又得让两根针一直对着同一个时刻。",
+            "offset_samples": 364870
+          }
+        ]
+      },
+      {
+        "id": "axes-1",
+        "text": "先在这条槽上做个小实验。针向左右摆，可以记一路。既然针也能上下动，能不能把第二路藏进深浅？",
+        "knowledge_ids": [
+          "axes"
+        ],
+        "start_frame": 2008,
+        "deadline_frame": 2294,
+        "subtitles": [
+          {
+            "text": "先在这条槽上做个小实验。针向左右摆，",
+            "offset_samples": 0
+          },
+          {
+            "text": "可以记一路。既然针也能上下动，",
+            "offset_samples": 177078
+          },
+          {
+            "text": "能不能把第二路藏进深浅？",
+            "offset_samples": 324642
+          }
+        ]
+      },
+      {
+        "id": "axes-2",
+        "text": "可以。但这样分配，就把两路放在了不一样的位置。老式横向唱头只取左右摆动，剩下的一路就读不到了。",
+        "knowledge_ids": [
+          "axes"
+        ],
+        "start_frame": 2296,
+        "deadline_frame": 2554,
+        "subtitles": [
+          {
+            "text": "可以。但这样分配，",
+            "offset_samples": 0
+          },
+          {
+            "text": "就把两路放在了不一样的位置。",
+            "offset_samples": 76106
+          },
+          {
+            "text": "老式横向唱头只取左右摆动，",
+            "offset_samples": 194492
+          },
+          {
+            "text": "剩下的一路就读不到了。",
+            "offset_samples": 304422
+          }
+        ]
+      },
+      {
+        "id": "left-1",
+        "text": "把这两个方向一起转四十五度。看，两条斜线刚好各自垂直于一面槽壁。",
+        "knowledge_ids": [
+          "left"
+        ],
+        "start_frame": 2570,
+        "deadline_frame": 2745,
+        "subtitles": [
+          {
+            "text": "把这两个方向一起转四十五度。看，",
+            "offset_samples": 0
+          },
+          {
+            "text": "两条斜线刚好各自垂直于一面槽壁。",
+            "offset_samples": 132480
+          }
+        ]
+      },
+      {
+        "id": "left-2",
+        "text": "现在只开左声道。蓝色槽壁推着针沿蓝线走。针在橙色槽壁那边，是贴着壁的方向滑，理想情况下不会给右声道输出。",
+        "knowledge_ids": [
+          "left"
+        ],
+        "start_frame": 2747,
+        "deadline_frame": 3084,
+        "subtitles": [
+          {
+            "text": "现在只开左声道。蓝色槽壁推着针沿蓝线走。",
+            "offset_samples": 0
+          },
+          {
+            "text": "针在橙色槽壁那边，是贴着壁的方向滑，",
+            "offset_samples": 201600
+          },
+          {
+            "text": "理想情况下不会给右声道输出。",
+            "offset_samples": 383040
+          }
+        ]
+      },
+      {
+        "id": "sum-1",
+        "text": "再让两边放同一份声音。一边把针斜着往上推，另一边斜着往下推。上下的分量互相抵消，针又变成左右摆了。",
+        "knowledge_ids": [
+          "sum"
+        ],
+        "start_frame": 3100,
+        "deadline_frame": 3411,
+        "subtitles": [
+          {
+            "text": "再让两边放同一份声音。一边把针斜着往上推，",
+            "offset_samples": 0
+          },
+          {
+            "text": "另一边斜着往下推。上下的分量互相抵消，",
+            "offset_samples": 206537
+          },
+          {
+            "text": "针又变成左右摆了。",
+            "offset_samples": 393404
+          }
+        ]
+      },
+      {
+        "id": "sum-2",
+        "text": "要是把其中一路的正负翻过来，反倒是左右抵消，针只剩上下动。原来左右摆装的是两路的和，上下动装的是两路的差。",
+        "knowledge_ids": [
+          "sum"
+        ],
+        "start_frame": 3413,
+        "deadline_frame": 3720,
+        "subtitles": [
+          {
+            "text": "要是把其中一路的正负翻过来，反倒是左右抵消，",
+            "offset_samples": 0
+          },
+          {
+            "text": "针只剩上下动。原来左右摆装的是两路的和，",
+            "offset_samples": 197651
+          },
+          {
+            "text": "上下动装的是两路的差。",
+            "offset_samples": 377334
+          }
+        ]
+      },
+      {
+        "id": "room-1",
+        "text": "听歌时，人声有时像是从正中间来的。左右音箱放同一份人声，你坐在中间，就会听见这种效果。",
+        "knowledge_ids": [
+          "room"
+        ],
+        "start_frame": 3736,
+        "deadline_frame": 4043,
+        "subtitles": [
+          {
+            "text": "听歌时，人声有时像是从正中间来的。",
+            "offset_samples": 0
+          },
+          {
+            "text": "左右音箱放同一份人声，你坐在中间，",
+            "offset_samples": 188249
+          },
+          {
+            "text": "就会听见这种效果。",
+            "offset_samples": 376499
+          }
+        ]
+      },
+      {
+        "id": "room-2",
+        "text": "这样的声音刻进唱片，主要就是横着摆。两路合在一起的部分，老式横向读法也能取出来。",
+        "knowledge_ids": [
+          "room"
+        ],
+        "start_frame": 4045,
+        "deadline_frame": 4286,
+        "subtitles": [
+          {
+            "text": "这样的声音刻进唱片，主要就是横着摆。",
+            "offset_samples": 0
+          },
+          {
+            "text": "两路合在一起的部分，老式横向读法也能取出来。",
+            "offset_samples": 166947
+          }
+        ]
+      },
+      {
+        "id": "pickup-1",
+        "text": "还剩一步。唱针在抖，音箱要的是电信号。拿常见的双动磁唱头来说，针尖带动一根小杆，小杆另一端的磁体跟着动。",
+        "knowledge_ids": [
+          "pickup"
+        ],
+        "start_frame": 4302,
+        "deadline_frame": 4650,
+        "subtitles": [
+          {
+            "text": "还剩一步。唱针在抖，音箱要的是电信号。",
+            "offset_samples": 0
+          },
+          {
+            "text": "拿常见的双动磁唱头来说，针尖带动一根小杆，",
+            "offset_samples": 197834
+          },
+          {
+            "text": "小杆另一端的磁体跟着动。",
+            "offset_samples": 416492
+          }
+        ]
+      },
+      {
+        "id": "pickup-2",
+        "text": "两组拾音线圈分别感应磁通的变化，把两条斜线上的振动变成两路电信号。信号经过唱放，再交给左右音箱。",
+        "knowledge_ids": [
+          "pickup"
+        ],
+        "start_frame": 4652,
+        "deadline_frame": 4937,
+        "subtitles": [
+          {
+            "text": "两组拾音线圈分别感应磁通的变化，",
+            "offset_samples": 0
+          },
+          {
+            "text": "把两条斜线上的振动变成两路电信号。",
+            "offset_samples": 147085
+          },
+          {
+            "text": "信号经过唱放，再交给左右音箱。",
+            "offset_samples": 303362
+          }
+        ]
+      },
+      {
+        "id": "radius-1",
+        "text": "盘还在往里转。同样一秒，外圈走过的槽更长，内圈更短。我们把同样的高音刻下去，看看波纹在内圈挤成什么样。",
+        "knowledge_ids": [
+          "radius"
+        ],
+        "start_frame": 4953,
+        "deadline_frame": 5287,
+        "subtitles": [
+          {
+            "text": "盘还在往里转。同样一秒，外圈走过的槽更长，",
+            "offset_samples": 0
+          },
+          {
+            "text": "内圈更短。我们把同样的高音刻下去，",
+            "offset_samples": 213866
+          },
+          {
+            "text": "看看波纹在内圈挤成什么样。",
+            "offset_samples": 386995
+          }
+        ]
+      },
+      {
+        "id": "radius-2",
+        "text": "同样多的波峰，挤进更短的距离，针尖就更难跟上细节。所以唱片快到中心时，刻得很响的高音尤其考验切刻和唱头。",
+        "knowledge_ids": [
+          "radius"
+        ],
+        "start_frame": 5289,
+        "deadline_frame": 5645,
+        "subtitles": [
+          {
+            "text": "同样多的波峰，挤进更短的距离，",
+            "offset_samples": 0
+          },
+          {
+            "text": "针尖就更难跟上细节。所以唱片快到中心时，",
+            "offset_samples": 160062
+          },
+          {
+            "text": "刻得很响的高音尤其考验切刻和唱头。",
+            "offset_samples": 373477
+          }
+        ]
+      },
+      {
+        "id": "return-1",
+        "text": "回到开头那两种声音。低音先从左边进来，铃声从右边进来。",
+        "knowledge_ids": [
+          "return"
+        ],
+        "start_frame": 5661,
+        "deadline_frame": 5865,
+        "subtitles": [
+          {
+            "text": "回到开头那两种声音。低音先从左边进来，",
+            "offset_samples": 0
+          },
+          {
+            "text": "铃声从右边进来。",
+            "offset_samples": 218880
+          }
+        ]
+      },
+      {
+        "id": "return-2",
+        "text": "最后两边一起响，镜头里仍然只有这一根针。",
+        "knowledge_ids": [
+          "return"
+        ],
+        "start_frame": 5867,
+        "deadline_frame": 5986,
+        "subtitles": [
+          {
+            "text": "最后两边一起响，镜头里仍然只有这一根针。",
+            "offset_samples": 0
+          }
+        ]
+      }
+    ],
+    "frame_count": 6106
+  },
+  "pacing": {
+    "turntable": {
+      "watch_task": "针尖只接触盘面一处，两个声道可以分别响起",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "针尖只接触盘面一处，两个声道可以分别响起",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "turntable-finding",
+          "knowledge_id": "turntable",
+          "discovery": "针尖只接触盘面一处，两个声道可以分别响起",
+          "evidence": "https://pspatialaudio.com/stylus_grooves.htm Stereo gramophone records",
+          "frames": [
+            66,
+            464
+          ],
+          "visual": {
+            "target": "左声道：低音     右声道：铃声",
+            "action": "针尖只接触盘面一处，两个声道可以分别响起",
+            "payoff": "针尖只接触盘面一处，两个声道可以分别响起"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "spiral": {
+      "watch_task": "盘面多圈纹路展开为一条螺旋",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "盘面多圈纹路展开为一条螺旋",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "spiral-finding",
+          "knowledge_id": "spiral",
+          "discovery": "盘面多圈纹路展开为一条螺旋",
+          "evidence": "https://pspatialaudio.com/stylus_grooves.htm The groove, the modulations and the stylus",
+          "frames": [
+            592,
+            740
+          ],
+          "visual": {
+            "target": "沿同一条螺旋向内",
+            "action": "盘面多圈纹路展开为一条螺旋",
+            "payoff": "盘面多圈纹路展开为一条螺旋"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "foil": {
+      "watch_task": "膜片带动刻针，锡箔重新经过针下时反向驱动膜片",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "膜片带动刻针，锡箔重新经过针下时反向驱动膜片",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "foil-finding",
+          "knowledge_id": "foil",
+          "discovery": "膜片带动刻针，锡箔重新经过针下时反向驱动膜片",
+          "evidence": "https://cylinders.library.ucsb.edu/history-tinfoil.php Tinfoil Recordings",
+          "frames": [
+            1015,
+            1350
+          ],
+          "visual": {
+            "target": "1877 年锡箔留声机 · 原理重建",
+            "action": "膜片带动刻针，锡箔重新经过针下时反向驱动膜片",
+            "payoff": "膜片带动刻针，锡箔重新经过针下时反向驱动膜片"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "mono": {
+      "watch_task": "沟槽左右摆动，带针横向走",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "沟槽左右摆动，带针横向走",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "mono-finding",
+          "knowledge_id": "mono",
+          "discovery": "沟槽左右摆动，带针横向走",
+          "evidence": "https://pspatialaudio.com/stylus_grooves.htm The groove of a mono record",
+          "frames": [
+            1583,
+            1995
+          ],
+          "visual": {
+            "target": "横向刻录 · 单声道",
+            "action": "沟槽左右摆动，带针横向走",
+            "payoff": "沟槽左右摆动，带针横向走"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "axes": {
+      "watch_task": "旧横向读法分别观察台架上的两种输入，只得到一路",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "旧横向读法分别观察台架上的两种输入，只得到一路",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "axes-finding",
+          "knowledge_id": "axes",
+          "discovery": "旧横向读法分别观察台架上的两种输入，只得到一路",
+          "evidence": "https://pspatialaudio.com/stylus_grooves.htm Mono lateral and stereo vertical modulation",
+          "frames": [
+            2261,
+            2557
+          ],
+          "visual": {
+            "target": "教学比较 · 横向／上下",
+            "action": "旧横向读法分别观察台架上的两种输入，只得到一路",
+            "payoff": "旧横向读法分别观察台架上的两种输入，只得到一路"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "left": {
+      "watch_task": "针沿左轴振动，右轴上的投影为零",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "针沿左轴振动，右轴上的投影为零",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "left-finding",
+          "knowledge_id": "left",
+          "discovery": "针沿左轴振动，右轴上的投影为零",
+          "evidence": "https://www.aardvarkmastering.com/riaa.htm Stereophonic disc recording standard",
+          "frames": [
+            2840,
+            3087
+          ],
+          "visual": {
+            "target": "45°／45° · 左声道单独输入",
+            "action": "针沿左轴振动，右轴上的投影为零",
+            "payoff": "针沿左轴振动，右轴上的投影为零"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "sum": {
+      "watch_task": "两边同相时横向摆，反相时上下动",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "两边同相时横向摆，反相时上下动",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "sum-finding",
+          "knowledge_id": "sum",
+          "discovery": "两边同相时横向摆，反相时上下动",
+          "evidence": "https://www.aardvarkmastering.com/riaa.htm Stereophonic disc recording standard",
+          "frames": [
+            3469,
+            3723
+          ],
+          "visual": {
+            "target": "同相／反相 · 定性示意",
+            "action": "两边同相时横向摆，反相时上下动",
+            "payoff": "两边同相时横向摆，反相时上下动"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "room": {
+      "watch_task": "人声始终送进两个音箱，横向运动承载合成分量",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "人声始终送进两个音箱，横向运动承载合成分量",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "room-finding",
+          "knowledge_id": "room",
+          "discovery": "人声始终送进两个音箱，横向运动承载合成分量",
+          "evidence": "https://www.aardvarkmastering.com/riaa.htm Stereophonic disc recording standard",
+          "frames": [
+            3979,
+            4289
+          ],
+          "visual": {
+            "target": "同一信号送入两只音箱",
+            "action": "人声始终送进两个音箱，横向运动承载合成分量",
+            "payoff": "人声始终送进两个音箱，横向运动承载合成分量"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "pickup": {
+      "watch_task": "针尖、小杆和磁体一起摆动，线圈留在壳体内",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "针尖、小杆和磁体一起摆动，线圈留在壳体内",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "pickup-finding",
+          "knowledge_id": "pickup",
+          "discovery": "针尖、小杆和磁体一起摆动，线圈留在壳体内",
+          "evidence": "https://www.audio-technica.co.jp/product/AT-VM95E VM型・ステレオカートリッジ",
+          "frames": [
+            4556,
+            4940
+          ],
+          "visual": {
+            "target": "双动磁唱头 · 原理剖视",
+            "action": "针尖、小杆和磁体一起摆动，线圈留在壳体内",
+            "payoff": "针尖、小杆和磁体一起摆动，线圈留在壳体内"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "radius": {
+      "watch_task": "同时间同峰数，内圈波纹更密",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "同时间同峰数，内圈波纹更密",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "radius-finding",
+          "knowledge_id": "radius",
+          "discovery": "同时间同峰数，内圈波纹更密",
+          "evidence": "https://pspatialaudio.com/stylus_grooves.htm Resolution at inner and outer grooves",
+          "frames": [
+            5301,
+            5648
+          ],
+          "visual": {
+            "target": "同一转速、同一频率 · 定性对比",
+            "action": "同时间同峰数，内圈波纹更密",
+            "payoff": "同时间同峰数，内圈波纹更密"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "return": {
+      "watch_task": "低音、铃声先分后合，实际立体声和针尖同镜",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "低音、铃声先分后合，实际立体声和针尖同镜",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "return-finding",
+          "knowledge_id": "return",
+          "discovery": "低音、铃声先分后合，实际立体声和针尖同镜",
+          "evidence": "https://www.audio-technica.co.jp/product/AT-VM95E VM型・ステレオカートリッジ",
+          "frames": [
+            5948,
+            6099
+          ],
+          "visual": {
+            "target": "两路声音，共用一条沟槽",
+            "action": "低音、铃声先分后合，实际立体声和针尖同镜",
+            "payoff": "低音、铃声先分后合，实际立体声和针尖同镜"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    }
+  },
+  "creative": {
+    "question": "一根唱针，怎么读出左右两个声道？",
+    "phenomenon": "同一根唱针读出左右不同的声响。",
+    "decision": "用开头的一对声音贯穿实体沟槽、空间投影、换能和结尾重放。",
+    "research": {
+      "path": "research.md",
+      "sha256": "49288eb97af967e1f6a10ca1014a400955caa949dd19cb71c9d193c222ad9c03"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "6f052f6c4d13ccb9deb07a2d7c83cf47f0b1b60e196722a0139508fd93fa9109"
+    },
+    "discoveries": [
+      {
+        "id": "turntable",
+        "discovery": "针尖只接触盘面一处，两个声道可以分别响起",
+        "relevance": "针尖只接触盘面一处，两个声道可以分别响起",
+        "limitations": "各教学模型、音源与产品依据详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "49288eb97af967e1f6a10ca1014a400955caa949dd19cb71c9d193c222ad9c03",
+            "source": "https://pspatialaudio.com/stylus_grooves.htm",
+            "position": "Stereo gramophone records"
+          }
+        ]
+      },
+      {
+        "id": "spiral",
+        "discovery": "盘面多圈纹路展开为一条螺旋",
+        "relevance": "盘面多圈纹路展开为一条螺旋",
+        "limitations": "各教学模型、音源与产品依据详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "49288eb97af967e1f6a10ca1014a400955caa949dd19cb71c9d193c222ad9c03",
+            "source": "https://pspatialaudio.com/stylus_grooves.htm",
+            "position": "The groove, the modulations and the stylus"
+          }
+        ]
+      },
+      {
+        "id": "foil",
+        "discovery": "膜片带动刻针，锡箔重新经过针下时反向驱动膜片",
+        "relevance": "膜片带动刻针，锡箔重新经过针下时反向驱动膜片",
+        "limitations": "各教学模型、音源与产品依据详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "49288eb97af967e1f6a10ca1014a400955caa949dd19cb71c9d193c222ad9c03",
+            "source": "https://cylinders.library.ucsb.edu/history-tinfoil.php",
+            "position": "Tinfoil Recordings"
+          }
+        ]
+      },
+      {
+        "id": "mono",
+        "discovery": "沟槽左右摆动，带针横向走",
+        "relevance": "沟槽左右摆动，带针横向走",
+        "limitations": "各教学模型、音源与产品依据详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "49288eb97af967e1f6a10ca1014a400955caa949dd19cb71c9d193c222ad9c03",
+            "source": "https://pspatialaudio.com/stylus_grooves.htm",
+            "position": "The groove of a mono record"
+          }
+        ]
+      },
+      {
+        "id": "axes",
+        "discovery": "旧横向读法分别观察台架上的两种输入，只得到一路",
+        "relevance": "旧横向读法分别观察台架上的两种输入，只得到一路",
+        "limitations": "各教学模型、音源与产品依据详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "49288eb97af967e1f6a10ca1014a400955caa949dd19cb71c9d193c222ad9c03",
+            "source": "https://pspatialaudio.com/stylus_grooves.htm",
+            "position": "Mono lateral and stereo vertical modulation"
+          }
+        ]
+      },
+      {
+        "id": "left",
+        "discovery": "针沿左轴振动，右轴上的投影为零",
+        "relevance": "针沿左轴振动，右轴上的投影为零",
+        "limitations": "各教学模型、音源与产品依据详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "49288eb97af967e1f6a10ca1014a400955caa949dd19cb71c9d193c222ad9c03",
+            "source": "https://www.aardvarkmastering.com/riaa.htm",
+            "position": "Stereophonic disc recording standard"
+          }
+        ]
+      },
+      {
+        "id": "sum",
+        "discovery": "两边同相时横向摆，反相时上下动",
+        "relevance": "两边同相时横向摆，反相时上下动",
+        "limitations": "各教学模型、音源与产品依据详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "49288eb97af967e1f6a10ca1014a400955caa949dd19cb71c9d193c222ad9c03",
+            "source": "https://www.aardvarkmastering.com/riaa.htm",
+            "position": "Stereophonic disc recording standard"
+          }
+        ]
+      },
+      {
+        "id": "room",
+        "discovery": "人声始终送进两个音箱，横向运动承载合成分量",
+        "relevance": "人声始终送进两个音箱，横向运动承载合成分量",
+        "limitations": "各教学模型、音源与产品依据详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "49288eb97af967e1f6a10ca1014a400955caa949dd19cb71c9d193c222ad9c03",
+            "source": "https://www.aardvarkmastering.com/riaa.htm",
+            "position": "Stereophonic disc recording standard"
+          }
+        ]
+      },
+      {
+        "id": "pickup",
+        "discovery": "针尖、小杆和磁体一起摆动，线圈留在壳体内",
+        "relevance": "针尖、小杆和磁体一起摆动，线圈留在壳体内",
+        "limitations": "各教学模型、音源与产品依据详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "49288eb97af967e1f6a10ca1014a400955caa949dd19cb71c9d193c222ad9c03",
+            "source": "https://www.audio-technica.co.jp/product/AT-VM95E",
+            "position": "VM型・ステレオカートリッジ"
+          }
+        ]
+      },
+      {
+        "id": "radius",
+        "discovery": "同时间同峰数，内圈波纹更密",
+        "relevance": "同时间同峰数，内圈波纹更密",
+        "limitations": "各教学模型、音源与产品依据详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "49288eb97af967e1f6a10ca1014a400955caa949dd19cb71c9d193c222ad9c03",
+            "source": "https://pspatialaudio.com/stylus_grooves.htm",
+            "position": "Resolution at inner and outer grooves"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "低音、铃声先分后合，实际立体声和针尖同镜",
+        "relevance": "低音、铃声先分后合，实际立体声和针尖同镜",
+        "limitations": "各教学模型、音源与产品依据详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "49288eb97af967e1f6a10ca1014a400955caa949dd19cb71c9d193c222ad9c03",
+            "source": "https://www.audio-technica.co.jp/product/AT-VM95E",
+            "position": "VM型・ステレオカートリッジ"
+          }
+        ]
+      }
+    ],
+    "topic_selection": {
+      "decision": {
+        "topic": "stereo-record",
+        "mode": "exploration",
+        "decided_at": "2026-12-04T14:00:00+08:00",
+        "stock_hypothesis": "对胶片放映机和机械硬盘好奇的观众愿意追踪另一种物理记录。",
+        "growth_hypothesis": "左右声道的实声对照和针尖单点构成静音也可辨认的入口。",
+        "verification": "抖音 24/72/168 小时归因关注、每千播放归因关注，内圈段配合均播诊断。",
+        "uncertainty": "唱片直接需求、粉丝分层及平台是否保留双声道均未知。",
+        "compared": [
+          {
+            "topic": "stereo-record",
+            "content": "从一根针到双声道、和差及内圈刻录。",
+            "feasibility": "厂商、录音标准和定性仿真可互核。",
+            "disposition": "本轮制作"
+          },
+          {
+            "topic": "synchronizer",
+            "content": "靠摩擦同步转速后啮合。",
+            "feasibility": "具体总成接触仍需补证。",
+            "disposition": "候选"
+          },
+          {
+            "topic": "typeball",
+            "content": "从纸面字符回溯字球索引。",
+            "feasibility": "需要核实同代机型的字符选择与复位。",
+            "disposition": "候选"
+          }
+        ]
+      }
+    },
+    "selection_domain": {
+      "primary": "精密机械",
+      "basis": "沟槽传动、音频和电磁感应",
+      "intended_audience": "听过立体声又想知道唱针怎样拾音的观众"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "../../docs/plans/operations-growth-review-20261203.md",
+            "sha256": "c874381b67d38a926ae3f9e9524fccf1a1cc9a2181268cb82ca21cf07b60c65c"
+          },
+          "location": "逐篇数据·胶片放映机",
+          "finding": "抖音 5 秒完播 53.36%，采样时 1,047 播放及 1 个归因关注。",
+          "implication": "沿用可同时观察输入与结果的解释方法，跟踪吸粉结果。"
+        }
+      ],
+      "uncertainty": "该片龄期和内容不同，唱片直接数据未知。",
+      "hypothesis": "开场同见唱盘和两路输出，拆到唱针时仍能记住这两路。",
+      "verification": "发布后按同龄快照复查相关指标。",
+      "shot_ids": [
+        "turntable",
+        "left",
+        "return"
+      ]
+    }
+  },
+  "sounds": [
+    {
+      "kind": "vibration",
+      "action_id": "turntable",
+      "event": "唱针落到唱片上并开始输出教学音频",
+      "witness": {
+        "channel": "review.playback.contact",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      },
+      "start_frame": 3,
+      "end_frame": 69,
+      "sample": {
+        "path": "productions/stereo-record/intro.wav",
+        "sha256": "fa655244417ac821f5610ee961acec17603e2ab3eae53ef5fe71fe2a6abf81b7"
+      }
+    },
+    {
+      "kind": "vibration",
+      "action_id": "return",
+      "event": "唱针落到唱片上并开始输出教学音频",
+      "witness": {
+        "channel": "review.playback.contact",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      },
+      "start_frame": 5995,
+      "end_frame": 6103,
+      "sample": {
+        "path": "productions/stereo-record/replay.wav",
+        "sha256": "1a55760e2ef85001a4023e505385ef5c7e7f5614a59cb36b6e9aeae5e8e6dda1"
+      }
+    }
+  ]
+}

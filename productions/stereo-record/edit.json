@@ -1,0 +1,270 @@
+{
+  "title": "一根唱针，怎么读出左右两个声道？",
+  "output": "一根唱针怎么读出左右两个声道.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "turntable",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 471,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json",
+        "demo_audio.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          15.58,
+          "左声道：低音     右声道：铃声"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "spiral",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 276,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json",
+        "demo_audio.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          9.08,
+          "沿同一条螺旋向内"
+        ]
+      ]
+    },
+    {
+      "id": "foil",
+      "scene": "scene_explanations.py",
+      "scene_shot": 2,
+      "frames": 610,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json",
+        "demo_audio.py",
+        "scene.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          10.8,
+          "1877 年锡箔留声机 · 原理重建"
+        ],
+        [
+          10.8,
+          20.21333333333333,
+          "重放 · 唱针把振动传回膜片"
+        ]
+      ]
+    },
+    {
+      "id": "mono",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 645,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json",
+        "demo_audio.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          16.157666666666668,
+          "横向刻录 · 单声道"
+        ],
+        [
+          16.157666666666668,
+          21.38,
+          "教学假设 · 两条槽要沿着同一个时刻走"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "axes",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 562,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json",
+        "demo_audio.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          18.613333333333333,
+          "教学比较 · 横向／上下"
+        ]
+      ]
+    },
+    {
+      "id": "left",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 530,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json",
+        "demo_audio.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          6.1,
+          "45°／45° · 左声道单独输入"
+        ],
+        [
+          6.1,
+          17.546666666666667,
+          "蓝轴有变化　·　橙轴无变化"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "sum",
+      "scene": "scene_explanations.py",
+      "scene_shot": 6,
+      "frames": 636,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json",
+        "demo_audio.py",
+        "scene.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          11.633333333333333,
+          "等量同相 · 横向位移"
+        ],
+        [
+          11.633333333333333,
+          21.08,
+          "一路反相 · 上下位移"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "room",
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "frames": 566,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json",
+        "demo_audio.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          10.5,
+          "同一信号送入两只音箱"
+        ],
+        [
+          10.5,
+          18.746666666666666,
+          "两只音箱　·　中间听到人声"
+        ]
+      ]
+    },
+    {
+      "id": "pickup",
+      "scene": "scene.py",
+      "scene_shot": 8,
+      "frames": 651,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json",
+        "demo_audio.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          21.58,
+          "双动磁唱头 · 原理剖视"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "radius",
+      "scene": "scene.py",
+      "scene_shot": 9,
+      "frames": 708,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json",
+        "demo_audio.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          23.48,
+          "同一转速、同一频率 · 定性对比"
+        ]
+      ]
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 10,
+      "frames": 451,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json",
+        "demo_audio.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          7.066666666666666,
+          "两路声音，共用一条沟槽"
+        ],
+        [
+          7.066666666666666,
+          14.913333333333334,
+          "低音／铃声／合奏"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

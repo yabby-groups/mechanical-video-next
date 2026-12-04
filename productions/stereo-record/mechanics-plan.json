@@ -1,0 +1,206 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "49288eb97af967e1f6a10ca1014a400955caa949dd19cb71c9d193c222ad9c03"
+  },
+  "shots": {
+    "ae736c3426a9998afca1d37ebc2fa3ff00de26acb1fb0403b3c5b12871a5e287": {
+      "kind": "core",
+      "relations": {
+        "playback": {
+          "channels": [
+            "contact"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "contact": [
+                  0.99,
+                  1.01
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "43386ee8b3a146ce6c331adb74ebb5a6e6c229b7c7666c3bd572f329c2739d80": {
+      "kind": "auxiliary",
+      "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
+    },
+    "005ff49d787f58048790ee9e08309e6ba74f5b5098da85dd89634b4982ec2ce8": {
+      "kind": "auxiliary",
+      "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
+    },
+    "d8c9bf93ba5b7a63c414108ec5e12bd89ba608d45d313c5ef64ab89ee6ee3c38": {
+      "kind": "core",
+      "relations": {
+        "groove": {
+          "channels": [
+            "dx",
+            "dz",
+            "left",
+            "right"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "dx": [
+                  0.16,
+                  1.0
+                ],
+                "dz": [
+                  -0.01,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "cb866d99cfa059601db48800903dd2d7a44dea8a6fc59fb030b685f932eb79fe": {
+      "kind": "auxiliary",
+      "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
+    },
+    "c1d4c5e9d337f6536e2213b5577f7a2b76734587cebbf8360fdfaf391ad95229": {
+      "kind": "core",
+      "relations": {
+        "groove": {
+          "channels": [
+            "dx",
+            "dz",
+            "left",
+            "right"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "left": [
+                  0.16,
+                  1.0
+                ],
+                "right": [
+                  -0.01,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "5322bf3f0a5fff1cbb88669c3e8ab83ea303d4a42b7f84532afb668f90a743f7": {
+      "kind": "core",
+      "relations": {
+        "groove": {
+          "channels": [
+            "dx",
+            "dz",
+            "left",
+            "right"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "dx": [
+                  0.16,
+                  1.0
+                ],
+                "dz": [
+                  -0.01,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "dx": [
+                  -0.01,
+                  0.01
+                ],
+                "dz": [
+                  0.16,
+                  1.0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "6b8750cb5f4e07e50b35d926821f4a14c71bad5a2a10b3c77fe4461c1c33d4cb": {
+      "kind": "auxiliary",
+      "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
+    },
+    "d718642c3c4e3a027e796a8ac0cc62753698885c177973f4c3d921078197f7b6": {
+      "kind": "core",
+      "relations": {
+        "pickup": {
+          "channels": [
+            "travel"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "travel": [
+                  0.08,
+                  0.3
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "89c4d5b0197aa81331b7a6f53a891f58876ab07c0a9c7cb4b66de31849dc1db0": {
+      "kind": "auxiliary",
+      "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
+    },
+    "f7f238d3fd9387db50bd95b9540cb182226311c3fb01594e89b54359ce905ca2": {
+      "kind": "core",
+      "relations": {
+        "playback": {
+          "channels": [
+            "contact"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "contact": [
+                  0.99,
+                  1.01
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  },
+  "claims": {
+    "groove": {
+      "source": "https://www.aardvarkmastering.com/riaa.htm",
+      "quote": "Standards for Stereophonic Disc Records",
+      "expectation": "The 45-degree walls remain orthogonal and jointly translate the stylus. One-channel, common and difference motion follow the depicted directions."
+    },
+    "playback": {
+      "source": "https://pspatialaudio.com/stylus_grooves.htm",
+      "quote": "Stylus rides in the groove",
+      "expectation": "Stylus enters the record band and stays on the playing surface."
+    },
+    "pickup": {
+      "source": "https://www.audio-technica.co.jp/product/AT-VM95E",
+      "quote": "Dual Moving Magnet",
+      "expectation": "Diamond, cantilever and both magnets share motion around one support. The two pickup coils are stationary."
+    }
+  },
+  "verifier_sha256": "6a534840f1ffef76036cd72a8f7cc7d4f92a93b4b7e753d13a2c97c674fee23e"
+}
