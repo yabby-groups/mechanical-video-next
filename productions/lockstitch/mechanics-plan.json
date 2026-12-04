@@ -1,0 +1,296 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "adf27b7cc128e86c3f604f6aece35877c967068122fe2e5ded9382ea04e9633c"
+  },
+  "verifier_sha256": "9aeb56cf9780b637097a1cf07892cffa900b4d3926c7b39659e0e24f78b8f25d",
+  "claims": {
+    "stitch_cycle": {
+      "source": "https://download.brother.com/welcome/doch101975/888_n00_n02_n20_n22_n40_n42_n60_om03en.pdf",
+      "quote": "家用旋梭锁式线迹的一般过程为针稍上升时形成上线环",
+      "expectation": "测量已求值的针、梭、线环、挑线和送料，并对照正反面结果。"
+    }
+  },
+  "shots": {
+    "aba80c1082c6a7676adc3e5bb3294eeaaea23c15460ce5aafc827eaa468e9d51": {
+      "kind": "core",
+      "relations": {
+        "stitch_cycle": {
+          "channels": [
+            "dog_z",
+            "needle"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "needle": [
+                  -1.12,
+                  -1.06
+                ]
+              },
+              "hold_frames": 0
+            },
+            {
+              "ranges": {
+                "needle": [
+                  0.94,
+                  0.99
+                ],
+                "dog_z": [
+                  0.03,
+                  0.06
+                ]
+              },
+              "hold_frames": 0
+            }
+          ]
+        }
+      }
+    },
+    "33aa42b784d396a6c6f677e426d5a850c419a62ef8b68a6bc52f977472d41434": {
+      "kind": "display",
+      "basis": "双色缝边或静态剖面对照，观察线的位置关系。"
+    },
+    "7a587b9a3f4b0376fecc073ce1a2a13495d50db67c6e722c19da5ede0caaf34f": {
+      "kind": "core",
+      "relations": {
+        "stitch_cycle": {
+          "channels": [
+            "cage_y"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "cage_y": [
+                  0.699,
+                  0.701
+                ]
+              },
+              "hold_frames": 0
+            }
+          ]
+        }
+      }
+    },
+    "07c0a69b86649fe5b6325f4c77a5fc19132806985c6968e77b106fe59ec4a072": {
+      "kind": "core",
+      "relations": {
+        "stitch_cycle": {
+          "channels": [
+            "loop_width",
+            "needle"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "needle": [
+                  -1.12,
+                  -1.09
+                ]
+              },
+              "hold_frames": 0
+            },
+            {
+              "ranges": {
+                "loop_width": [
+                  0.2,
+                  0.43
+                ]
+              },
+              "hold_frames": 0
+            }
+          ]
+        }
+      }
+    },
+    "f4420bac8306902a862924ba37da83b3c695bfaee8fab6f268c78edca44d0953": {
+      "kind": "core",
+      "relations": {
+        "stitch_cycle": {
+          "channels": [
+            "beak_gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "beak_gap": [
+                  0,
+                  0.14
+                ]
+              },
+              "hold_frames": 0
+            },
+            {
+              "ranges": {
+                "beak_gap": [
+                  0.3,
+                  1.4
+                ]
+              },
+              "hold_frames": 0
+            }
+          ]
+        }
+      }
+    },
+    "f0aa3958462f820b7f945c2d2c88feaf0c1f576f09c1ff47580ffaaeec56b058": {
+      "kind": "core",
+      "relations": {
+        "stitch_cycle": {
+          "channels": [
+            "loop_width"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "loop_width": [
+                  1.25,
+                  2.6
+                ]
+              },
+              "hold_frames": 0
+            }
+          ]
+        }
+      }
+    },
+    "660953e2e808bebec3d5258b450913a32f5819075f0f4b6b7ce97d8ca797e1f7": {
+      "kind": "core",
+      "relations": {
+        "stitch_cycle": {
+          "channels": [
+            "loop_width"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "loop_width": [
+                  0.39,
+                  2.6
+                ]
+              },
+              "hold_frames": 0
+            }
+          ]
+        }
+      }
+    },
+    "61a573fd57268a69a08811a51fb13d82c37fb227076742020f4580337d734cb0": {
+      "kind": "core",
+      "relations": {
+        "stitch_cycle": {
+          "channels": [
+            "lever"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "lever": [
+                  1.55,
+                  1.91
+                ]
+              },
+              "hold_frames": 0
+            },
+            {
+              "ranges": {
+                "lever": [
+                  2.34,
+                  2.5
+                ]
+              },
+              "hold_frames": 0
+            }
+          ]
+        }
+      }
+    },
+    "7d8c49a65fa31323384800fba7468120475bf25ec091c7e571b8397dbdd0ede2": {
+      "kind": "display",
+      "basis": "双色缝边或静态剖面对照，观察线的位置关系。"
+    },
+    "d18961d6746831a545b27e3d38f721df2c82bb5a050477b70675fa946ad07552": {
+      "kind": "core",
+      "relations": {
+        "stitch_cycle": {
+          "channels": [
+            "dog_y",
+            "dog_z",
+            "needle"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "dog_z": [
+                  0.03,
+                  0.06
+                ],
+                "needle": [
+                  0.94,
+                  0.99
+                ]
+              },
+              "hold_frames": 0
+            },
+            {
+              "ranges": {
+                "dog_y": [
+                  0.4,
+                  0.44
+                ]
+              },
+              "hold_frames": 0
+            },
+            {
+              "ranges": {
+                "dog_z": [
+                  -0.11,
+                  -0.07
+                ],
+                "dog_y": [
+                  0,
+                  0.15
+                ]
+              },
+              "hold_frames": 0
+            }
+          ]
+        }
+      }
+    },
+    "f4ca8ff93daa13dcea6fe4b187701fe46b1bc9f8dd7af308d92eaaadc4f8bd20": {
+      "kind": "core",
+      "relations": {
+        "stitch_cycle": {
+          "channels": [
+            "cloth"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "cloth": [
+                  0,
+                  0.02
+                ]
+              },
+              "hold_frames": 0
+            },
+            {
+              "ranges": {
+                "cloth": [
+                  4.1,
+                  4.8
+                ]
+              },
+              "hold_frames": 0
+            }
+          ]
+        }
+      }
+    },
+    "b58ab623728c9bbfdeed822466024e284d82f720ec93bddbed9ce7a261b10cbd": {
+      "kind": "display",
+      "basis": "双色缝边或静态剖面对照，观察线的位置关系。"
+    }
+  }
+}

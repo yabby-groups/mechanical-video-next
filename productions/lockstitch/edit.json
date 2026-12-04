@@ -1,0 +1,267 @@
+{
+  "title": "缝纫机只有一根针，两根线怎么扣在一起？",
+  "output": "缝纫机的两根线是怎么扣在一起的.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "sew",
+      "scene_shot": 0,
+      "frames": 156,
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          5.04,
+          "Brother CS7000X · 家用缝纫机"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "two-sides",
+      "scene_shot": 1,
+      "frames": 153,
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          4.9399999999999995,
+          "同一块布 · 两根不同的线"
+        ]
+      ]
+    },
+    {
+      "id": "under",
+      "scene_shot": 2,
+      "frames": 150,
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          4.84,
+          "针板下方 · 梭芯"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "loop",
+      "scene_shot": 3,
+      "frames": 213,
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          6.9399999999999995,
+          "慢速剖视 · 机针回升"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "catch",
+      "scene_shot": 4,
+      "frames": 141,
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          4.54,
+          "旋梭尖 · 取走上线环"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "around",
+      "scene_shot": 5,
+      "frames": 222,
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          7.24,
+          "水平旋梭 · 线环绕过梭芯"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "cross",
+      "scene_shot": 6,
+      "frames": 147,
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          4.74,
+          "脱钩 · 两色线交会"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "take-up",
+      "scene_shot": 7,
+      "frames": 177,
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          5.74,
+          "挑线杆 · 收回余线"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "tension",
+      "scene_shot": 8,
+      "frames": 204,
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          6.64,
+          "张力示意     左：上线过紧     右：张力合适"
+        ]
+      ]
+    },
+    {
+      "id": "feed",
+      "scene_shot": 9,
+      "frames": 201,
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          6.54,
+          "针离开后 · 送料齿送布"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "repeat",
+      "scene_shot": 10,
+      "frames": 150,
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          4.84,
+          "逐针缝合"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "seam",
+      "scene_shot": 11,
+      "frames": 162,
+      "scene_inputs": [
+        "motion.py",
+        "story.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py",
+        "scene.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          5.24,
+          "同一块布的缝边 · 局部剖视"
+        ]
+      ],
+      "scene": "scene_seam.py"
+    }
+  ]
+}
