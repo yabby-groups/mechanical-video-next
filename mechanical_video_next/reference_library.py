@@ -21,6 +21,8 @@ import unicodedata
 from fractions import Fraction
 from urllib.parse import parse_qs, urlencode, urlsplit, urlunsplit
 
+from scripts.common import ROOT
+
 from .viral import date, validate_creative_blueprint
 from .workflow import ANIMATIC_CHECKS, check_media, digest
 
@@ -28,6 +30,11 @@ ALIASES = (('拉链', 'zipper'), ('齿轮', 'gear', 'gears'),
            ('棘轮', 'ratchet'), ('弹簧', 'spring'), ('轴承', 'bearing'),
            ('卷尺', 'tape measure'), ('曲柄', 'crank'), ('连杆', 'linkage'))
 FRESHNESS = 'UNVERIFIED_CACHED_OBSERVATIONS'
+
+
+def creative_cases():
+    """Return the user reference notes before searching mechanics or media assets."""
+    return (ROOT / 'references/creative-cases.md').read_text(encoding='utf-8')
 
 
 def canonical_video_id(url):

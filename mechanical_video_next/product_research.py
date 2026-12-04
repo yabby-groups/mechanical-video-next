@@ -1,4 +1,4 @@
-"""Bounded discovery for the existing Producer research handoff."""
+"""Find product evidence alongside the Producer’s content research."""
 
 import argparse
 import json
@@ -30,7 +30,7 @@ RESEARCH_QUESTIONS = {
 
 
 def topic_handoff(topic, sources):
-    """Carry public leads forward for model and movement inspection."""
+    """Carry the starting question and product evidence leads to the Producer."""
     leads = []
     for source_id in topic['sources']:
         source = sources[source_id]
@@ -45,7 +45,7 @@ def topic_handoff(topic, sources):
 
 
 def production_basis(topic):
-    """Surface reusable records and the creative evidence needed before committing to a model."""
+    """Surface optional mechanical inquiries and resources to evaluate after content exploration."""
     asset_paths = sorted((ROOT / 'productions').glob('*/*.asset.json'))
     records = []
     for path in asset_paths:
@@ -61,10 +61,9 @@ def production_basis(topic):
                                'hybrid reconstruction', 'reference-driven reconstruction'],
         'visual_discoveries': topic.get('depth', []),
         'research_questions': RESEARCH_QUESTIONS,
-        'develop': ['follow an observable operation through verified contacts to its working result',
-                    'record which change the viewer can see and which additional view the explanation needs',
-                    'identify the product, workpiece and parts needed for a demonstration while selecting discoveries',
-                    'check actual model evidence, source rights and observable limits of any teaching comparison'],
+        'develop': ['按创作纲领先展开内容研究和完整文案，可修订台账里的暂定问题。',
+                    '用所选知识和文案决定观众需要看到的实际场景，再检查可用资产。',
+                    '型号核证负责片中涉及的实际产品、装配和接触，其他内容各查相应的一手资料。'],
         'duration_guidance_seconds': {'regular': [60, 180], 'deep': [120, 300]},
         'short_format': 'Single visible finding, explicit short request or supported experiment',
     }
