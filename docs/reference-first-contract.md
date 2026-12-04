@@ -1,6 +1,6 @@
 # Reference-First 历史账本契约
 
-下文适用于固定 `reference_policy_version=1` 的旧账本任务。时长、多路线及锁定摄影棚要求按任务历史版本执行。新片使用[制作契约](production-contract.md)。
+下文适用于固定 `reference_policy_version=1` 的旧账本任务。时长、多路线及锁定摄影棚要求按任务历史版本执行。新片依据 [创作纲领](../CREATIVE_MANIFESTO.md) 启动内容研究，按 [制作契约](production-contract.md#内容设计) 核证片中实际涉及的型号与事实。用户提供的具体参考可从 [案例库](../references/creative-cases.md) 恢复。
 
 2026-11-15 用户要求。只对新建 `reference_policy_version=1` 任务启用；旧任务不迁移、不重制、不自动修复。回力车已完成，保持原样。复用现有 protocol-v2、不可变 handoff、三路线、QA、缓存及渲染入口，不增加 Agent、服务或 CAD 内核。
 

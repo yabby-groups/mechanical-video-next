@@ -1,6 +1,6 @@
 # Producer 创意导演与视觉规划
 
-下文的候选方案、评分和 Blueprint 字段供复现采用旧导演版本的账本任务。新片使用[制作契约](production-contract.md)。
+下文的候选方案、评分和 Blueprint 字段供复现采用旧导演版本的账本任务。新片依 [创作纲领](../CREATIVE_MANIFESTO.md) 和 [制作契约](production-contract.md#内容设计) 编排完整文案及画面。以下三种候选、评分和字段属于旧执行版本。
 
 新建的默认 Producer-directed 混合任务固定 `creative_direction_version=1`。现有实验和历史任务按创建时的版本继续。原生 Producer 负责创意取舍，原有角色按实际需要提供证据、资产、动画、剪辑和独立审查。没有新增调度器。
 

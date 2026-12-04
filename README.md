@@ -11,7 +11,7 @@ uv run python -m mechanical_video_next produce --next-topic
 uv run python -m mechanical_video_next produce --next-topic '咔嗒式扭矩扳手'
 ```
 
-第一条命令读取候选、历史比较、上次取舍和双平台选题组合。Producer 用近期运营和外部研究更新证据，完成本轮比较后定题。第二条用于用户已点题的情况。台账维护、最新研究和 20 条候选见 [选题台账](docs/topics/README.md)。
+第一条命令把 [创作纲领](CREATIVE_MANIFESTO.md) 和 [用户参考案例](references/creative-cases.md) 的正文交给当前会话，同时读取候选、历史比较、上次取舍和双平台选题组合。Producer 用近期运营和外部研究更新证据，完成本轮比较后定题并开展内容研究，撰写完整文案后再编排分镜。第二条用于用户已点题的情况。台账维护、最新研究和 20 条候选见 [选题台账](docs/topics/README.md)。
 
 ## 生产一集
 
