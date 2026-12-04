@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "operations_as_of": "2026-11-30",
   "applications": [
     "工业制造",
@@ -339,6 +339,18 @@
       "title": "Park Tool PFP-8 落地打气筒及备件图",
       "location": "https://www.parktool.com/en-us/product/home-mechanic-floor-pump-pfp-8",
       "finding": "原厂规格说明把手、软管、底座表和常用气嘴。零件图第 3 项标出活塞密封圈。"
+    },
+    "royal_institution_dewar": {
+      "kind": "museum",
+      "title": "Royal Institution 馆藏杜瓦真空瓶",
+      "location": "https://www.rigb.org/explore-science/explore/collection/james-dewars-vacuum-flask",
+      "finding": "1892 年双层玻璃容器用于低温液化气体研究，瓶颈封接，后续使用更窄颈部和反光镀层。"
+    },
+    "thermos_ffx901": {
+      "kind": "manufacturer",
+      "title": "Thermos FFX-901 山专不锈钢瓶",
+      "location": "https://www.thermos.jp/product/detail/ffx-901.html",
+      "finding": "产品页列出保温与保冷测试条件，两种测试均在同室温下装好内塞和兼用外盖杯。"
     },
     "yamaha_grand_action": {
       "kind": "manufacturer",
@@ -2836,6 +2848,35 @@
       "status_evidence": "66.8 秒 1080p 本地候选，完整解码及抽样画面复查。连续视听、独立验收和受众理解 UNKNOWN。",
       "local_film": "output/grand-piano-action/三角钢琴击弦机-candidate.mp4",
       "local_film_on": "2026-12-03"
+    },
+    {
+      "id": "vacuum-flask",
+      "name": "保温瓶",
+      "aliases": [
+        "保温杯",
+        "真空保温瓶",
+        "暖水瓶",
+        "杜瓦瓶"
+      ],
+      "status": "completed",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "热交换",
+        "密封"
+      ],
+      "question": "保温瓶怎么同时保热和保冷？",
+      "sources": [
+        "royal_institution_dewar",
+        "thermos_ffx901",
+        "ops"
+      ],
+      "first_discovery": "同一室温下热茶与冰水的热流方向相反，真空夹层同时减少两种方向的传热。",
+      "technical_evidence": "馆藏玻璃瓶与现代不锈钢实例，传热定性示意，核证夹层、瓶颈及闭合关系。",
+      "status_evidence": "131.5 秒 1080p 本地候选。完整解码与抽样画面复查完成。连续视听及独立验收 UNKNOWN。",
+      "local_film": "output/vacuum-flask/保温瓶为什么能同时保热和保冷-candidate.mp4",
+      "local_film_on": "2026-12-04"
     }
   ]
 }
