@@ -1,0 +1,198 @@
+[p10 "抖音创作者中心" | space "12月3日君哥拆机器数据复盘"(2): 3 managed, 0 untracked — p1 "抖音创作者中心", p2 "小红书创作服务平台", p10* "抖音创作者中心"]
+root
+  svg_root
+  container
+    container
+      container
+        button [ref=1, loc=role:button[name="作品发布"]]
+          image
+            svg_root
+          container
+            text "作品发布"
+            image
+              svg_root
+        menu
+          menuitem [ref=2, loc=role:menuitem[name="首页"]]
+            image
+              svg_root
+            text "首页"
+          menuitem [ref=3, loc=role:menuitem[name="内容管理"]]
+            image
+              svg_root
+            text "内容管理"
+          menuitem [ref=4, loc=role:menuitem[name="数据中心"]]
+            image
+              svg_root
+            text "数据中心"
+          menuitem [ref=5, loc=role:menuitem[name="收入变现"]]
+            image
+              svg_root
+            text "收入变现"
+          list_item [ref=6]
+            menuitem [ref=7, loc=role:menuitem[name="创作服务"]]
+              image
+                svg_root
+              text "创作服务"
+              image "chevron_down"
+                svg_root
+      container
+        container
+          image
+          container "智能创作"
+            button [ref=8, loc=role:button[name="首页"]]
+              svg_root
+              text "首页"
+            button [ref=9, loc=role:button[name="AI分身"]]
+              text "AI分身"
+            button [ref=10, loc=role:button[name="随变"]]
+              text "随变"
+            button [ref=11, loc=role:button[name="世界书"]]
+              text "世界书"
+            button [ref=12, loc=role:button[name="造世界"]]
+              text "造世界"
+            button [ref=13, loc=role:button[name="AI工坊"]]
+              text "AI工坊"
+          container
+            button "星光余额 0，打开星光浮层" [ref=14, loc=css:button[aria-label="星光余额 0，打开星光浮层"]]
+              image
+              text "0"
+            container [ref=15]
+        container
+          text "数据指标说明"
+          container
+            container
+              image
+                svg_root
+              text "内容管理"
+            container
+              button "预览作品" [ref=16, loc=css:button[aria-label="预览作品"]]
+                image
+                text "01:11"
+              container
+                button [ref=17]
+                  text "放映机一直转，胶片为什么一格一停？ 盯住画框。老式放映机的主动盘一直在转，镜头前的胶片却走一格、停一下。 拆开看这两处动作。白色拨销进槽，推着蓝色槽轮转四分之一圈，胶片刚好前进一格。白销离开后，黄盘的圆边贴着蓝轮的凹弧，让这一格稳稳停在片门前。 画面为原创三维原理示意。 #君哥拆机器 #胶片放映机 #槽轮机构 #机械原理 #三维动画"
+                text "2026年12月02日 21:26"
+                container
+                  image
+                  text "作品状态正常"
+            container
+              tab
+                text "总览"
+              tab
+                text "流量分析"
+              tab
+                text "观众分析"
+              tab
+                text "评论热词"
+              tab
+                text "评论管理"
+            container
+              container
+                container
+                  container
+                    container
+                      text "流量"
+                      container [ref=18]
+                        image
+                          svg_root
+                    button [ref=19]
+                      image
+                        svg_root
+                      text "导出"
+                  container
+                    container
+                      text "播放量"
+                      text "1047"
+                    container
+                      text "点赞量"
+                      text "16"
+                    container
+                      text "评论量"
+                      text "1"
+                    container
+                      text "分享量"
+                      text "1"
+                    container
+                      text "收藏量"
+                      text "6"
+                    container
+                      text "弹幕量"
+                      text "0"
+                    container
+                      text "完播率"
+                      container
+                        text "6.81"
+                        text "%"
+                    container
+                      text "2s跳出率"
+                      container
+                        text "21.38"
+                        text "%"
+                  container
+                    container
+                      text "新增"
+                      text "累计"
+                    container
+                      text "每小时"
+                      text "每天"
+                  canvas
+                text "粉丝"
+                button [ref=20]
+                  svg_root
+                  text "导出"
+                container
+                  text "涨粉量"
+                  text "1"
+                container
+                  text "脱粉量"
+                  text "0"
+                container
+                  text "粉丝播放占比"
+                  text "2.3"
+                  text "%"
+                text "新增"
+                text "累计"
+                text "每小时"
+                text "每天"
+                canvas
+              container
+                text "作品诊断"
+                container
+                  container
+                    svg_root
+                    text "流量上涨较多"
+                  container
+                    container
+                      text "完播率"
+                      text "6.81%"
+                      container
+                        text "比往期"
+                        text "+"
+                        text "128.11%"
+                    container
+                      text "2秒跳出率"
+                      text "21.38%"
+                      container
+                        text "比往期"
+                        text "-31.06%"
+                  container
+                    text "播放量较往期上涨"
+                    text "38.77%"
+                    text "， 对比往期有所提升，您的表现非常出色，"
+                    text "其中"
+                    text "完播率"
+                    text "和"
+                    text "2秒跳出率"
+                    text "数据表现很棒。"
+    image
+      svg_root
+  iframe [ref=21, url=https://creator.douyin.com/community_security/v2/general_appeal/listener]
+    root
+      container [ref=22]
+        dialog "审核通知"
+          heading
+            text "审核通知"
+          button "关闭" [ref=23, loc=css:button[aria-label="关闭"]]
+            svg_root
+          svg_root
+          text "加载中，请稍后^_^"

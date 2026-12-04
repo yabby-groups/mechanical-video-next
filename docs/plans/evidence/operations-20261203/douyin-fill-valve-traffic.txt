@@ -1,0 +1,206 @@
+[p14 "抖音创作者中心" | space "12月3日君哥拆机器数据复盘"(2): 4 managed, 0 untracked — p1 "抖音创作者中心", p2 "小红书创作服务平台", p11 "小红书创作服务平台", p14* "抖音创作者中心"]
+root
+  svg_root
+  container
+    container
+      container
+        button [ref=1, loc=role:button[name="作品发布"]]
+          image
+            svg_root
+          container
+            text "作品发布"
+            image
+              svg_root
+        menu
+          menuitem [ref=2, loc=role:menuitem[name="首页"]]
+            image
+              svg_root
+            text "首页"
+          menuitem [ref=3, loc=role:menuitem[name="内容管理"]]
+            image
+              svg_root
+            text "内容管理"
+          menuitem [ref=4, loc=role:menuitem[name="数据中心"]]
+            image
+              svg_root
+            text "数据中心"
+          menuitem [ref=5, loc=role:menuitem[name="收入变现"]]
+            image
+              svg_root
+            text "收入变现"
+          list_item [ref=6]
+            menuitem [ref=7, loc=role:menuitem[name="创作服务"]]
+              image
+                svg_root
+              text "创作服务"
+              image "chevron_down"
+                svg_root
+      container
+        container
+          image
+          container "智能创作"
+            button [ref=8, loc=role:button[name="首页"]]
+              svg_root
+              text "首页"
+            button [ref=9, loc=role:button[name="AI分身"]]
+              text "AI分身"
+            button [ref=10, loc=role:button[name="随变"]]
+              text "随变"
+            button [ref=11, loc=role:button[name="世界书"]]
+              text "世界书"
+            button [ref=12, loc=role:button[name="造世界"]]
+              text "造世界"
+            button [ref=13, loc=role:button[name="AI工坊"]]
+              text "AI工坊"
+          container
+            button "星光余额 0，打开星光浮层" [ref=14, loc=css:button[aria-label="星光余额 0，打开星光浮层"]]
+              image
+              text "0"
+            container [ref=15]
+        container
+          text "数据指标说明"
+          container
+            container
+              image
+                svg_root
+              text "内容管理"
+            container
+              button "预览作品" [ref=16, loc=css:button[aria-label="预览作品"]]
+                image
+                text "01:32"
+              container
+                button [ref=17]
+                  text "马桶水箱怎么知道该停水了？ 水位一到，浮杯只抬了一点，自来水就停了。那点浮力，怎么关得住进水？ 把阀盖剖开看。浮杯带动摇臂关掉小小的泄压口，水压随后把橡胶膜片压回阀座。下次听见水箱一直进水，先看水面有没有从溢流管口边缘漫进去。 画面为原创三维原理示意。 #君哥拆机器 #马桶进水阀 #机械原理 #三维动画"
+                text "2026年12月01日 09:47"
+                container
+                  image
+                  text "作品状态正常"
+            container
+              tab
+                text "总览"
+              tab
+                text "流量分析"
+              tab
+                text "观众分析"
+              tab
+                text "评论热词"
+              tab
+                text "评论管理"
+            container
+              container
+                container
+                  container
+                    text "内容吸引力"
+                    container [ref=24]
+                      image
+                        svg_root
+                  button [ref=25]
+                    image
+                      svg_root
+                    text "导出"
+                container
+                  container
+                    text "完播率"
+                    container
+                      text "1.56"
+                      text "%"
+                    text "比往期-46.99%"
+                  container
+                    text "平均播放时长"
+                    container
+                      text "8"
+                      text "秒"
+                    text "比往期-19.29%"
+                  container
+                    text "2s跳出率"
+                    container
+                      text "39.34"
+                      text "%"
+                    text "比往期+29.33%"
+                  container
+                    text "5s完播率"
+                    container
+                      text "28.11"
+                      text "%"
+                    text "比往期-27.37%"
+                  container
+                    text "平均播放占比"
+                    container
+                      text "8.97"
+                      text "%"
+                    text "比往期-33.24%"
+                container
+                  container
+                    text "观看趋势"
+                    container
+                      text "留存分析"
+                      text "跳出分析"
+                  svg_root
+              text "观众参与度"
+              container [ref=26]
+                svg_root
+              button [ref=27]
+                svg_root
+                text "导出"
+              container
+                text "点赞率"
+                text "0.76"
+                text "%"
+                text "比往期-49.99%"
+                text "评论率"
+                svg_root
+                text "0.19"
+                text "%"
+                text "比往期+580.67%"
+                text "分享率"
+                text "0.06"
+                text "%"
+                text "比往期+143.84%"
+                text "收藏率"
+                svg_root
+                text "0.70"
+                text "%"
+                text "比往期+30.81%"
+                text "弹幕量"
+                text "0"
+                text "比往期--"
+                text "不感兴趣率"
+                text "0.06"
+                text "%"
+                text "比往期+100%"
+              text "弹幕分析"
+              text "弹幕"
+              text "点赞"
+              svg_root
+              container
+                container
+                  container
+                    container
+                      text "流量来源"
+                      container [ref=28]
+                        image
+                          svg_root
+                    button [ref=29]
+                      image
+                        svg_root
+                      text "导出"
+                  svg_root
+                container
+                  container
+                    text "搜索关键词"
+                    container [ref=30]
+                      image
+                        svg_root
+                  svg_root
+    image
+      svg_root
+  iframe [ref=21, url=https://creator.douyin.com/community_security/v2/general_appeal/listener]
+    root
+      container [ref=22]
+        dialog "审核通知"
+          heading
+            text "审核通知"
+          button "关闭" [ref=23, loc=css:button[aria-label="关闭"]]
+            svg_root
+          svg_root
+          text "加载中，请稍后^_^"

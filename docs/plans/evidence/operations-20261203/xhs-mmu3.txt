@@ -1,0 +1,234 @@
+[p2 "小红书创作服务平台" | space "12月3日君哥拆机器数据复盘"(2): 2 managed, 0 untracked — p1 "抖音创作者中心", p2* "小红书创作服务平台"]
+root
+  button "打开创作助手" [ref=32, loc=css:button[aria-label="打开创作助手"]]
+    svg_root
+  container
+    container
+      container
+        svg_root
+        text "创作服务平台"
+      container
+        image
+        text "君哥拆机器"
+        image
+    container
+      container
+        container
+          svg_root
+          text "发布笔记"
+          svg_root
+        container
+          container
+            container
+              svg_root
+              text "首页"
+            container
+              svg_root
+              text "笔记管理"
+            container
+              container
+                svg_root
+                text "Builder hub"
+                svg_root
+              container
+                text "小工具"
+                text "Red Skill"
+            container
+              svg_root
+              text "数据看板"
+              svg_root
+            container
+              svg_root
+              text "活动中心"
+            container
+              svg_root
+              text "笔记灵感"
+            container
+              svg_root
+              text "创作学院"
+            container
+              svg_root
+              text "创作百科"
+          container
+            svg_root
+            text "收起侧边栏"
+      container
+        container
+          svg_root
+          text "笔记数据详情"
+        container [ref=33]
+          container
+            button [ref=34]
+              text "笔记诊断"
+            button [ref=35]
+              text "核心数据"
+            button [ref=38]
+              text "观看趋势"
+            button [ref=36]
+              text "观看来源"
+            button [ref=37]
+              text "观众画像"
+          container
+            container
+              container
+                image
+                image
+              container
+                container
+                  container "3D打印原理｜一个喷嘴怎么在同一层换色？"
+                    text "3D打印原理｜一个喷嘴怎么在同一层换色？"
+                  text "2026-12-01 20:11"
+                  container
+                    image
+                    text "笔记状态正常"
+                  container
+                    container
+                      image
+                      text "166"
+                    container
+                      image
+                      text "2"
+                    container
+                      image
+                      text "3"
+                    container
+                      image
+                      text "3"
+                    container
+                      image
+                      text "0"
+                button [ref=39, loc=role:button[name="切换笔记"]]
+                  image
+                  text "切换笔记"
+            container
+              button [ref=40]
+                text "笔记诊断"
+              button [ref=41]
+                text "核心数据"
+              button [ref=42]
+                text "观看趋势"
+              button [ref=43]
+                text "观看来源"
+              button [ref=44]
+                text "观众画像"
+          container
+            container
+              container
+                text "笔记诊断"
+                image
+              text "数据更新至12-03 00:00"
+            container
+              canvas
+              container
+                container
+                  button [ref=45, loc=role:button[name="流量转化"]]
+                    text "流量转化"
+                  button [ref=46, loc=role:button[name="互动表现"]]
+                    text "互动表现"
+                  button [ref=47, loc=role:button[name="视频画质"]]
+                    text "视频画质"
+                  button [ref=48, loc=role:button[name="内容深度"]]
+                    text "内容深度"
+                  button [ref=49, loc=role:button[name="开头吸引力"]]
+                    text "开头吸引力"
+                container
+                  container
+                    container
+                      text "封面点击率"
+                      text "6.3%"
+                    container
+                      text "同类中位数"
+                      text "7.5%"
+                    container
+                      text "超过"
+                      text "41%"
+                      text "同类作者"
+                  text "好的标题和封面可以帮助你的作品在众多笔记中脱颖而出。选择内容主题明确、画质清晰的封面和简洁准确的标题会有意想不到的效果哦。"
+          container
+            text "核心数据"
+            text "基础数据"
+            image
+            text "数据更新至12-03 00:00"
+            button [ref=50]
+              svg_root
+              text "导出数据"
+            container
+              text "曝光数"
+              text "518"
+              text "粉丝占比 4.2%"
+            container
+              text "实时"
+              text "观看数"
+              text "166"
+              text "粉丝占比 6.7%"
+            container
+              text "封面点击率"
+              text "6.3%"
+              text "粉丝 9.1%"
+            container
+              text "平均观看时长"
+              text "15.1秒"
+              text "粉丝 13.3秒"
+            container
+              text "完播率"
+              text "5.8%"
+              text "粉丝 8.3%"
+            container
+              text "2秒退出率"
+              text "31.1%"
+              text "粉丝 25%"
+            container
+              text "涨粉数"
+              text "0"
+            text "按小时"
+            text "按天"
+            text "数据更新至12-03 00:00"
+            canvas
+            text "互动数据"
+            image
+            text "数据实时更新，粉丝占比次日更新"
+            button [ref=51]
+              svg_root
+              text "导出数据"
+            container
+              text "点赞数"
+              text "3"
+              text "粉丝占比 33.3%"
+            container
+              text "评论数"
+              text "2"
+              text "粉丝占比 0%"
+            container
+              text "收藏数"
+              text "3"
+              text "粉丝占比 66.7%"
+            container
+              text "分享数"
+              text "0"
+              text "粉丝占比 0%"
+            text "按小时"
+            text "按天"
+            text "数据更新至12-03 00:00"
+            canvas
+          text "观看趋势"
+          image
+          text "数据更新至12-03 19:00"
+          text "离开趋势"
+          text "超过"
+          text "53%"
+          text "的用户在5秒内离开，可尝试将精彩内容提至开头，关注「小红书创作学院」掌握更多视频制作技巧！"
+          canvas
+          text "观看来源"
+          text "数据更新至12-03 00:00"
+          canvas
+          text "观众画像"
+          image
+          text "数据更新至12-03 20:00"
+          text "性别分布"
+          canvas
+          text "年龄分布"
+          canvas
+          text "城市分布"
+          canvas
+          text "兴趣分布"
+          canvas
