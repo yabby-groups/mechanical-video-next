@@ -1,0 +1,239 @@
+{
+  "title": "马桶冲完，为什么还要留一汪水？",
+  "output": "马桶冲完为什么还要留一汪水.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "flush",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 283,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          0.15,
+          9.313333333333334,
+          "一次冲水"
+        ]
+      ]
+    },
+    {
+      "id": "crest",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 357,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          0.15,
+          5.933333333333334,
+          "慢倒水　·　剖面示意"
+        ],
+        [
+          5.933333333333334,
+          11.780000000000001,
+          "高过溢流坎的水先流走"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "prime",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 380,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          0.15,
+          12.546666666666667,
+          "快速进水　·　剖面示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "bench",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 615,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          0.15,
+          10.34,
+          "教学对照　·　空管／预先灌满"
+        ],
+        [
+          10.34,
+          20.38,
+          "同样的出口高度　·　右侧形成连续水流"
+        ]
+      ]
+    },
+    {
+      "id": "break",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 545,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          0.15,
+          10.75,
+          "出口高度与进气"
+        ],
+        [
+          10.75,
+          18.046666666666667,
+          "空气进入　·　水柱断开"
+        ]
+      ]
+    },
+    {
+      "id": "london",
+      "scene": "scene_london.py",
+      "scene_shot": 5,
+      "frames": 487,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json",
+        "scene.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          8.116666666666667,
+          "1858 年伦敦　·　排水示意"
+        ],
+        [
+          8.116666666666667,
+          16.113333333333333,
+          "沿河截流　·　污水向下游"
+        ]
+      ]
+    },
+    {
+      "id": "house",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 521,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          0.15,
+          10.583333333333334,
+          "住宅排水　·　存水弯示意"
+        ],
+        [
+          10.583333333333334,
+          17.246666666666666,
+          "空气在这段存水处止步"
+        ]
+      ]
+    },
+    {
+      "id": "drains",
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "frames": 417,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          0.15,
+          10.716666666666667,
+          "同种地漏　·　湿封／干封"
+        ],
+        [
+          10.716666666666667,
+          13.780000000000001,
+          "补水后　·　两侧均有液封"
+        ]
+      ]
+    },
+    {
+      "id": "refill",
+      "scene": "scene.py",
+      "scene_shot": 8,
+      "frames": 538,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          0.15,
+          11.2,
+          "补水路线　·　剖面示意"
+        ],
+        [
+          11.2,
+          17.813333333333333,
+          "便池静水位由溢流坎决定"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 9,
+      "frames": 431,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          0.15,
+          14.246666666666668,
+          "排水、进气、恢复水封"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}
