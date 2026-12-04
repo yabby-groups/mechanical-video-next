@@ -1,0 +1,125 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "f7fae0aa8b9023d921688f54e7e91ad447e2cb54ea11b0311d4df76e3f76b604"
+  },
+  "verifier_sha256": "10b62df2edd3060ccbc5f37886f37a5080b1ab1820a704d634c6c2d4a9598a6d",
+  "shots": {
+    "0b1051c032f2f3d0e282450dbe09ba9a239c46087346f810ed0fc2766a3be383": {
+      "kind": "auxiliary",
+      "basis": "定性传热画面，无机械接口断言。"
+    },
+    "ee47bc2704cde1ae520e9c587dea977a1ec83c33311902d1c5f88646315b60b8": {
+      "kind": "core",
+      "relations": {
+        "insulated-shell": {
+          "channels": [
+            "wall_gap"
+          ]
+        }
+      }
+    },
+    "0edce499699bcd9a5988a6c151dc3de8541beab82bb09ca872cf701a0908aa94": {
+      "kind": "auxiliary",
+      "basis": "定性传热画面，无机械接口断言。"
+    },
+    "6690b3f4508bc8cf29bb0390f84135eb69f98762fbca1ff089b8d87745e7fe84": {
+      "kind": "core",
+      "relations": {
+        "insulated-shell": {
+          "channels": [
+            "wall_gap"
+          ]
+        }
+      }
+    },
+    "4f7314dc0f29f8e2196154ab7beb5d286c686fdc8c8deb0f6550a135695c62a0": {
+      "kind": "core",
+      "relations": {
+        "insulated-shell": {
+          "channels": [
+            "wall_gap"
+          ]
+        },
+        "stopper": {
+          "channels": [
+            "stopper_gap",
+            "cup_height"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "stopper_gap": [
+                  -0.0001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "stopper_gap": [
+                  0.88,
+                  0.9
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "786aac0aa969f9a50a07c97587a55f0c6e64cc9650a90303d33537d2c741f3c8": {
+      "kind": "core",
+      "relations": {
+        "insulated-shell": {
+          "channels": [
+            "wall_gap"
+          ]
+        },
+        "stopper": {
+          "channels": [
+            "stopper_gap",
+            "cup_height"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "stopper_gap": [
+                  0.88,
+                  0.9
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "stopper_gap": [
+                  -0.0001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "c27ee34f38228b3afa9b2305fb0c3b4541cef63b07accd48c0a1f4b67f9b4d61": {
+      "kind": "auxiliary",
+      "basis": "定性传热画面，无机械接口断言。"
+    }
+  },
+  "claims": {
+    "insulated-shell": {
+      "source": "https://www.rigb.org/explore-science/explore/collection/james-dewars-vacuum-flask",
+      "quote": "双层瓶体在瓶颈相接，夹层把两层壁分开。",
+      "expectation": "壁间保持空隙，瓶颈连接件和两壁相接。"
+    },
+    "stopper": {
+      "source": "https://www.thermos.jp/product/detail/ffx-901.html",
+      "quote": "封闭镜头测瓶口承接面和塞子的位置",
+      "expectation": "内塞与口沿处于接触或上升打开状态，兼用外杯在桌面上方运动。"
+    }
+  }
+}

@@ -4,6 +4,7 @@ from pathlib import Path
 import sys
 
 import bpy
+from bpy.app.handlers import persistent
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from cinematic import QUALITY_SAMPLES, episode_quality
@@ -14,6 +15,8 @@ def install(tier):
     if tier not in QUALITY_SAMPLES:
         raise ValueError(f'Unknown quality tier: {tier}')
 
+    # Episode builders may reset Blender before creating their scene.
+    @persistent
     def prepare(scene):
         if applied:
             # Authored scenes may change render settings as they seek a new pose.

@@ -1,0 +1,722 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "table",
+        "start_frame": 0,
+        "end_frame": 462,
+        "source_start_frame": 0
+      },
+      {
+        "id": "laboratory",
+        "start_frame": 462,
+        "end_frame": 1110,
+        "source_start_frame": 0
+      },
+      {
+        "id": "gas",
+        "start_frame": 1110,
+        "end_frame": 1645,
+        "source_start_frame": 0
+      },
+      {
+        "id": "radiation",
+        "start_frame": 1645,
+        "end_frame": 2231,
+        "source_start_frame": 0
+      },
+      {
+        "id": "neck",
+        "start_frame": 2231,
+        "end_frame": 2792,
+        "source_start_frame": 0,
+        "action_views": {
+          "neck": 0
+        }
+      },
+      {
+        "id": "portable",
+        "start_frame": 2792,
+        "end_frame": 3384,
+        "source_start_frame": 0,
+        "action_views": {
+          "portable": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 3384,
+        "end_frame": 3945,
+        "source_start_frame": 0
+      }
+    ],
+    "actions": [
+      {
+        "id": "neck",
+        "start_frame": 2231,
+        "end_frame": 2792,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "fd563d01d5df69c7dc84237e918b6d5f0417fbff3754590e2c3b534d2914cfa8"
+        },
+        "start_state": "切开后的瓶口、塞子和口沿连接",
+        "end_state": "热路沿瓶颈转过，塞子上升后出现蒸发示意",
+        "curve": "塞子升降，外盖旋转",
+        "constraints": "开口和接触顺序"
+      },
+      {
+        "id": "portable",
+        "start_frame": 2792,
+        "end_frame": 3384,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "fd563d01d5df69c7dc84237e918b6d5f0417fbff3754590e2c3b534d2914cfa8"
+        },
+        "start_state": "现代瓶、可旋转的外盖和内塞",
+        "end_state": "外盖翻到桌面，内塞旋转下降至口沿",
+        "curve": "塞子升降，外盖旋转",
+        "constraints": "开口和接触顺序"
+      }
+    ],
+    "narration": [
+      {
+        "id": "table-1",
+        "text": "一只保温瓶，早上能装热茶，下午也能带冰水。它到底在保什么？",
+        "knowledge_ids": [
+          "table"
+        ],
+        "start_frame": 6,
+        "deadline_frame": 190,
+        "subtitles": [
+          {
+            "text": "一只保温瓶，早上能装热茶，下午也能带冰水。",
+            "offset_samples": 0
+          },
+          {
+            "text": "它到底在保什么？",
+            "offset_samples": 198240
+          }
+        ]
+      },
+      {
+        "id": "table-2",
+        "text": "把两只瓶子放在同样的室温里，热茶会往外放热，冰水却在从外面吸热。两边的热，走的是同几条路。",
+        "knowledge_ids": [
+          "table"
+        ],
+        "start_frame": 191,
+        "deadline_frame": 453,
+        "subtitles": [
+          {
+            "text": "把两只瓶子放在同样的室温里，热茶会往外放热，",
+            "offset_samples": 0
+          },
+          {
+            "text": "冰水却在从外面吸热。两边的热，走的是同几条路。",
+            "offset_samples": 212160
+          }
+        ]
+      },
+      {
+        "id": "laboratory-1",
+        "text": "把时间往前拨一百多年。实验室里有人遇到了一个更麻烦的问题。液化的气体刚做出来，放在普通容器里就容易吸热蒸发。",
+        "knowledge_ids": [
+          "laboratory"
+        ],
+        "start_frame": 468,
+        "deadline_frame": 765,
+        "subtitles": [
+          {
+            "text": "把时间往前拨一百多年。",
+            "offset_samples": 0
+          },
+          {
+            "text": "实验室里有人遇到了一个更麻烦的问题。",
+            "offset_samples": 95520
+          },
+          {
+            "text": "液化的气体刚做出来，放在普通容器里就容易吸热蒸发。",
+            "offset_samples": 240480
+          }
+        ]
+      },
+      {
+        "id": "laboratory-2",
+        "text": "一八九二年，杜瓦做了这样一只玻璃瓶。把一个瓶套进另一个，瓶颈封在一起，再抽走夹层里大部分空气。",
+        "knowledge_ids": [
+          "laboratory"
+        ],
+        "start_frame": 766,
+        "deadline_frame": 1101,
+        "subtitles": [
+          {
+            "text": "一八九二年，杜瓦做了这样一只玻璃瓶。",
+            "offset_samples": 0
+          },
+          {
+            "text": "把一个瓶套进另一个，瓶颈封在一起，",
+            "offset_samples": 198720
+          },
+          {
+            "text": "再抽走夹层里大部分空气。",
+            "offset_samples": 395520
+          }
+        ]
+      },
+      {
+        "id": "gas-1",
+        "text": "这和穿两件衣服，有一点像。空气被困在很窄的夹层里，比让它绕着热表面自由流动要好。",
+        "knowledge_ids": [
+          "gas"
+        ],
+        "start_frame": 1116,
+        "deadline_frame": 1342,
+        "subtitles": [
+          {
+            "text": "这和穿两件衣服，有一点像。空气被困在很窄的夹层里，",
+            "offset_samples": 0
+          },
+          {
+            "text": "比让它绕着热表面自由流动要好。",
+            "offset_samples": 219840
+          }
+        ]
+      },
+      {
+        "id": "gas-2",
+        "text": "但只要里面还有气体，分子就能把能量从热的一边传给冷的一边。把气抽得足够稀，这条路就会难走得多。",
+        "knowledge_ids": [
+          "gas"
+        ],
+        "start_frame": 1343,
+        "deadline_frame": 1636,
+        "subtitles": [
+          {
+            "text": "但只要里面还有气体，",
+            "offset_samples": 0
+          },
+          {
+            "text": "分子就能把能量从热的一边传给冷的一边。把气抽得足够稀，",
+            "offset_samples": 95040
+          },
+          {
+            "text": "这条路就会难走得多。",
+            "offset_samples": 368640
+          }
+        ]
+      },
+      {
+        "id": "radiation-1",
+        "text": "可中间都快空了，为什么还要把瓶壁做得像镜子？想想烤箱。隔着一段距离，你也能感觉到发热管在烤你的手。",
+        "knowledge_ids": [
+          "radiation"
+        ],
+        "start_frame": 1651,
+        "deadline_frame": 1966,
+        "subtitles": [
+          {
+            "text": "可中间都快空了，为什么还要把瓶壁做得像镜子？想想烤箱。",
+            "offset_samples": 0
+          },
+          {
+            "text": "隔着一段距离，你也能感觉到发热管在烤你的手。",
+            "offset_samples": 267840
+          }
+        ]
+      },
+      {
+        "id": "radiation-2",
+        "text": "那是热辐射。它能穿过真空。杜瓦后来给瓶壁加上银色反射层，明亮的表面少吸收、也少发出一些热辐射。",
+        "knowledge_ids": [
+          "radiation"
+        ],
+        "start_frame": 1967,
+        "deadline_frame": 2222,
+        "subtitles": [
+          {
+            "text": "那是热辐射。它能穿过真空。",
+            "offset_samples": 0
+          },
+          {
+            "text": "杜瓦后来给瓶壁加上银色反射层，明亮的表面少吸收、",
+            "offset_samples": 112320
+          },
+          {
+            "text": "也少发出一些热辐射。",
+            "offset_samples": 326880
+          }
+        ]
+      },
+      {
+        "id": "neck-1",
+        "text": "再看瓶口。内胆要能悬在外壳里，两层壁得在这里连起来。热还可以顺着这段固体走。",
+        "knowledge_ids": [
+          "neck"
+        ],
+        "start_frame": 2237,
+        "deadline_frame": 2462,
+        "subtitles": [
+          {
+            "text": "再看瓶口。内胆要能悬在外壳里，两层壁得在这里连起来。",
+            "offset_samples": 0
+          },
+          {
+            "text": "热还可以顺着这段固体走。",
+            "offset_samples": 231840
+          }
+        ]
+      },
+      {
+        "id": "neck-2",
+        "text": "盖子同样重要。把塞子拿开，热水就多了一个能和空气接触的面。翻腾的空气和跑出去的水蒸气，都会带走能量。",
+        "knowledge_ids": [
+          "neck"
+        ],
+        "start_frame": 2463,
+        "deadline_frame": 2783,
+        "subtitles": [
+          {
+            "text": "盖子同样重要。把塞子拿开，",
+            "offset_samples": 0
+          },
+          {
+            "text": "热水就多了一个能和空气接触的面。",
+            "offset_samples": 135840
+          },
+          {
+            "text": "翻腾的空气和跑出去的水蒸气，都会带走能量。",
+            "offset_samples": 293760
+          }
+        ]
+      },
+      {
+        "id": "portable-1",
+        "text": "到了今天，很多保温瓶把玻璃换成了双层不锈钢。材料变了，瓶壁之间的低压夹层还在。",
+        "knowledge_ids": [
+          "portable"
+        ],
+        "start_frame": 2798,
+        "deadline_frame": 3050,
+        "subtitles": [
+          {
+            "text": "到了今天，很多保温瓶把玻璃换成了双层不锈钢。材料变了，",
+            "offset_samples": 0
+          },
+          {
+            "text": "瓶壁之间的低压夹层还在。",
+            "offset_samples": 281760
+          }
+        ]
+      },
+      {
+        "id": "portable-2",
+        "text": "外盖取下来能当杯子，内塞拧紧还能把瓶口封住。实验室想留住低温，出门的人想喝口热茶，靠的都是让热交换慢一点。",
+        "knowledge_ids": [
+          "portable"
+        ],
+        "start_frame": 3051,
+        "deadline_frame": 3375,
+        "subtitles": [
+          {
+            "text": "外盖取下来能当杯子，内塞拧紧还能把瓶口封住。",
+            "offset_samples": 0
+          },
+          {
+            "text": "实验室想留住低温，出门的人想喝口热茶，",
+            "offset_samples": 219360
+          },
+          {
+            "text": "靠的都是让热交换慢一点。",
+            "offset_samples": 408960
+          }
+        ]
+      },
+      {
+        "id": "return-1",
+        "text": "所以冬天带热茶，夏天带冰水，同一个瓶子就够了。往外走的热难出去，往里走的热也难进来。",
+        "knowledge_ids": [
+          "return"
+        ],
+        "start_frame": 3390,
+        "deadline_frame": 3648,
+        "subtitles": [
+          {
+            "text": "所以冬天带热茶，夏天带冰水，同一个瓶子就够了。",
+            "offset_samples": 0
+          },
+          {
+            "text": "往外走的热难出去，往里走的热也难进来。",
+            "offset_samples": 220320
+          }
+        ]
+      },
+      {
+        "id": "return-2",
+        "text": "还有个小办法。装热饮前先用热水温一下内胆，装冷饮前先把内胆放凉。这样饮料一进去，和瓶壁交换的热量就更少。",
+        "knowledge_ids": [
+          "return"
+        ],
+        "start_frame": 3649,
+        "deadline_frame": 3925,
+        "subtitles": [
+          {
+            "text": "还有个小办法。装热饮前先用热水温一下内胆，",
+            "offset_samples": 0
+          },
+          {
+            "text": "装冷饮前先把内胆放凉。这样饮料一进去，",
+            "offset_samples": 173280
+          },
+          {
+            "text": "和瓶壁交换的热量就更少。",
+            "offset_samples": 341760
+          }
+        ]
+      }
+    ],
+    "frame_count": 3945
+  },
+  "pacing": {
+    "table": {
+      "watch_task": "冰块、热茶、两只外形相同的瓶子",
+      "camera_reason": "同画面保留当前科学或机械参照。",
+      "mechanical_event": "热路箭头分别指向冷瓶和远离热瓶",
+      "exit_condition": "观察目标在画面中出现。",
+      "increments": [
+        {
+          "id": "table-finding",
+          "knowledge_id": "table",
+          "discovery": "热路箭头分别指向冷瓶和远离热瓶",
+          "evidence": "https://openstax.org/books/college-physics-2e/pages/14-4-heat-transfer-methods 14.4 Heat Transfer Methods",
+          "frames": [
+            9,
+            452
+          ],
+          "visual": {
+            "target": "冰块、热茶、两只外形相同的瓶子",
+            "action": "热路箭头分别指向冷瓶和远离热瓶",
+            "payoff": "冰块、热茶、两只外形相同的瓶子"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "laboratory": {
+      "watch_task": "实验室里的开口容器与套在一起的玻璃壁",
+      "camera_reason": "同画面保留当前科学或机械参照。",
+      "mechanical_event": "单壁容器出现蒸发示意，切面显示两层瓶壁和瓶颈连接",
+      "exit_condition": "观察目标在画面中出现。",
+      "increments": [
+        {
+          "id": "laboratory-finding",
+          "knowledge_id": "laboratory",
+          "discovery": "单壁容器出现蒸发示意，切面显示两层瓶壁和瓶颈连接",
+          "evidence": "https://www.rigb.org/explore-science/explore/collection/james-dewars-vacuum-flask Object",
+          "frames": [
+            471,
+            1100
+          ],
+          "visual": {
+            "target": "实验室里的开口容器与套在一起的玻璃壁",
+            "action": "单壁容器出现蒸发示意，切面显示两层瓶壁和瓶颈连接",
+            "payoff": "实验室里的开口容器与套在一起的玻璃壁"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "gas": {
+      "watch_task": "相同的冷热壁，夹层粒子密度不同",
+      "camera_reason": "同画面保留当前科学或机械参照。",
+      "mechanical_event": "左侧有较多粒子跨越夹层，右侧明显稀疏",
+      "exit_condition": "观察目标在画面中出现。",
+      "increments": [
+        {
+          "id": "gas-finding",
+          "knowledge_id": "gas",
+          "discovery": "左侧有较多粒子跨越夹层，右侧明显稀疏",
+          "evidence": "https://openstax.org/books/college-physics-2e/pages/14-4-heat-transfer-methods 14.4 Conduction and Convection",
+          "frames": [
+            1119,
+            1635
+          ],
+          "visual": {
+            "target": "相同的冷热壁，夹层粒子密度不同",
+            "action": "左侧有较多粒子跨越夹层，右侧明显稀疏",
+            "payoff": "相同的冷热壁，夹层粒子密度不同"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "radiation": {
+      "watch_task": "烤箱发热管与反光瓶壁",
+      "camera_reason": "同画面保留当前科学或机械参照。",
+      "mechanical_event": "发热管向外辐射，右侧瓶壁折回射线示意",
+      "exit_condition": "观察目标在画面中出现。",
+      "increments": [
+        {
+          "id": "radiation-finding",
+          "knowledge_id": "radiation",
+          "discovery": "发热管向外辐射，右侧瓶壁折回射线示意",
+          "evidence": "https://openstax.org/books/college-physics-2e/pages/14-7-radiation 14.7 Radiation, emissivity",
+          "frames": [
+            1654,
+            2221
+          ],
+          "visual": {
+            "target": "烤箱发热管与反光瓶壁",
+            "action": "发热管向外辐射，右侧瓶壁折回射线示意",
+            "payoff": "烤箱发热管与反光瓶壁"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "neck": {
+      "watch_task": "切开后的瓶口、塞子和口沿连接",
+      "camera_reason": "同画面保留当前科学或机械参照。",
+      "mechanical_event": "热路沿瓶颈转过，塞子上升后出现蒸发示意",
+      "exit_condition": "观察目标在画面中出现。",
+      "increments": [
+        {
+          "id": "neck-finding",
+          "knowledge_id": "neck",
+          "discovery": "热路沿瓶颈转过，塞子上升后出现蒸发示意",
+          "evidence": "https://www.rigb.org/explore-science/explore/collection/james-dewars-vacuum-flask Object, sealed at the neck",
+          "frames": [
+            2555,
+            2782
+          ],
+          "visual": {
+            "target": "切开后的瓶口、塞子和口沿连接",
+            "action": "热路沿瓶颈转过，塞子上升后出现蒸发示意",
+            "payoff": "切开后的瓶口、塞子和口沿连接"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "portable": {
+      "watch_task": "现代瓶、可旋转的外盖和内塞",
+      "camera_reason": "同画面保留当前科学或机械参照。",
+      "mechanical_event": "外盖翻到桌面，内塞旋转下降至口沿",
+      "exit_condition": "观察目标在画面中出现。",
+      "increments": [
+        {
+          "id": "portable-finding",
+          "knowledge_id": "portable",
+          "discovery": "外盖翻到桌面，内塞旋转下降至口沿",
+          "evidence": "https://www.thermos.jp/product/detail/ffx-901.html FFX-901 Product details and thermal test conditions",
+          "frames": [
+            2801,
+            3374
+          ],
+          "visual": {
+            "target": "现代瓶、可旋转的外盖和内塞",
+            "action": "外盖翻到桌面，内塞旋转下降至口沿",
+            "payoff": "现代瓶、可旋转的外盖和内塞"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "return": {
+      "watch_task": "重新观察热茶、冰水和两只瓶的内胆",
+      "camera_reason": "同画面保留当前科学或机械参照。",
+      "mechanical_event": "冷热水进入敞口内胆示意预热和预冷",
+      "exit_condition": "观察目标在画面中出现。",
+      "increments": [
+        {
+          "id": "return-finding",
+          "knowledge_id": "return",
+          "discovery": "冷热水进入敞口内胆示意预热和预冷",
+          "evidence": "https://openstax.org/books/college-physics-2e/pages/14-4-heat-transfer-methods 14.4 Heat Transfer Methods",
+          "frames": [
+            3657,
+            3935
+          ],
+          "visual": {
+            "target": "重新观察热茶、冰水和两只瓶的内胆",
+            "action": "冷热水进入敞口内胆示意预热和预冷",
+            "payoff": "重新观察热茶、冰水和两只瓶的内胆"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    }
+  },
+  "creative": {
+    "question": "保温瓶怎么同时保热和保冷？",
+    "phenomenon": "同样的瓶子可以减慢冰融化，也能减慢热茶降温。",
+    "decision": "用相反热流提出问题，跨到低温实验与烤箱，再回瓶口和日常操作。",
+    "research": {
+      "path": "research.md",
+      "sha256": "f7fae0aa8b9023d921688f54e7e91ad447e2cb54ea11b0311d4df76e3f76b604"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "8a87926377a7501bc57dce47433715926c59338427e927721644b4e408772f16"
+    },
+    "discoveries": [
+      {
+        "id": "table",
+        "discovery": "热路箭头分别指向冷瓶和远离热瓶",
+        "relevance": "冰块、热茶、两只外形相同的瓶子",
+        "limitations": "定性重建或图解，具体材料与数值适用条件见资料。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f7fae0aa8b9023d921688f54e7e91ad447e2cb54ea11b0311d4df76e3f76b604",
+            "source": "https://openstax.org/books/college-physics-2e/pages/14-4-heat-transfer-methods",
+            "position": "14.4 Heat Transfer Methods"
+          }
+        ]
+      },
+      {
+        "id": "laboratory",
+        "discovery": "单壁容器出现蒸发示意，切面显示两层瓶壁和瓶颈连接",
+        "relevance": "实验室里的开口容器与套在一起的玻璃壁",
+        "limitations": "定性重建或图解，具体材料与数值适用条件见资料。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f7fae0aa8b9023d921688f54e7e91ad447e2cb54ea11b0311d4df76e3f76b604",
+            "source": "https://www.rigb.org/explore-science/explore/collection/james-dewars-vacuum-flask",
+            "position": "Object"
+          }
+        ]
+      },
+      {
+        "id": "gas",
+        "discovery": "左侧有较多粒子跨越夹层，右侧明显稀疏",
+        "relevance": "相同的冷热壁，夹层粒子密度不同",
+        "limitations": "定性重建或图解，具体材料与数值适用条件见资料。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f7fae0aa8b9023d921688f54e7e91ad447e2cb54ea11b0311d4df76e3f76b604",
+            "source": "https://openstax.org/books/college-physics-2e/pages/14-4-heat-transfer-methods",
+            "position": "14.4 Conduction and Convection"
+          }
+        ]
+      },
+      {
+        "id": "radiation",
+        "discovery": "发热管向外辐射，右侧瓶壁折回射线示意",
+        "relevance": "烤箱发热管与反光瓶壁",
+        "limitations": "定性重建或图解，具体材料与数值适用条件见资料。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f7fae0aa8b9023d921688f54e7e91ad447e2cb54ea11b0311d4df76e3f76b604",
+            "source": "https://openstax.org/books/college-physics-2e/pages/14-7-radiation",
+            "position": "14.7 Radiation, emissivity"
+          }
+        ]
+      },
+      {
+        "id": "neck",
+        "discovery": "热路沿瓶颈转过，塞子上升后出现蒸发示意",
+        "relevance": "切开后的瓶口、塞子和口沿连接",
+        "limitations": "定性重建或图解，具体材料与数值适用条件见资料。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f7fae0aa8b9023d921688f54e7e91ad447e2cb54ea11b0311d4df76e3f76b604",
+            "source": "https://www.rigb.org/explore-science/explore/collection/james-dewars-vacuum-flask",
+            "position": "Object, sealed at the neck"
+          }
+        ]
+      },
+      {
+        "id": "portable",
+        "discovery": "外盖翻到桌面，内塞旋转下降至口沿",
+        "relevance": "现代瓶、可旋转的外盖和内塞",
+        "limitations": "定性重建或图解，具体材料与数值适用条件见资料。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f7fae0aa8b9023d921688f54e7e91ad447e2cb54ea11b0311d4df76e3f76b604",
+            "source": "https://www.thermos.jp/product/detail/ffx-901.html",
+            "position": "FFX-901 Product details and thermal test conditions"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "冷热水进入敞口内胆示意预热和预冷",
+        "relevance": "重新观察热茶、冰水和两只瓶的内胆",
+        "limitations": "定性重建或图解，具体材料与数值适用条件见资料。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f7fae0aa8b9023d921688f54e7e91ad447e2cb54ea11b0311d4df76e3f76b604",
+            "source": "https://openstax.org/books/college-physics-2e/pages/14-4-heat-transfer-methods",
+            "position": "14.4 Heat Transfer Methods"
+          }
+        ]
+      }
+    ],
+    "topic_selection": {
+      "decision": {
+        "topic": "vacuum-flask",
+        "mode": "exploration",
+        "decided_at": "2026-12-04T09:16:00+08:00",
+        "stock_hypothesis": "继续为日用产品受众解释一件常见物品的设计。",
+        "growth_hypothesis": "热与冷的同屏对照吸引有生活经验的非粉丝。",
+        "verification": "抖音同龄归因关注、千播归因关注及辐射段留存。",
+        "uncertainty": "缺保温瓶同龄及粉丝分层样本。",
+        "compared": [
+          {
+            "topic": "vacuum-flask",
+            "content": "跨冷热、实验室历史与三种传热。",
+            "feasibility": "馆藏和厂家资料可核，三维可演示所需关系。",
+            "disposition": "本轮制作。"
+          },
+          {
+            "topic": "kettle",
+            "content": "定点观察蒸汽如何触发断电。",
+            "feasibility": "已有研究，触发部位取证需细查。",
+            "disposition": "沿原台账保留。"
+          }
+        ]
+      }
+    },
+    "selection_domain": {
+      "primary": "家居用品",
+      "basis": "双壁几何和传热",
+      "intended_audience": "用过保温瓶并好奇冷热原理的人"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "../../docs/plans/operations-growth-review-20261203.md",
+            "sha256": "c874381b67d38a926ae3f9e9524fccf1a1cc9a2181268cb82ca21cf07b60c65c"
+          },
+          "location": "抖音同龄作品与关注分析",
+          "finding": "日用机构与精密题材均有关注转化案例。",
+          "implication": "用熟悉物品连接陌生科学，而后给能应用的方法。"
+        }
+      ],
+      "uncertainty": "本题分层需求与留存未知。",
+      "hypothesis": "相反热流和逐段换观察对象可延续开头的好奇。",
+      "verification": "看抖音同龄归因关注、千播归因关注及辐射段留存。",
+      "shot_ids": [
+        "table",
+        "radiation",
+        "return"
+      ]
+    }
+  }
+}
