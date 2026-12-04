@@ -369,6 +369,12 @@
       "title": "虹吸、伦敦截流及住宅水封",
       "location": "../../productions/toilet-trap/research.md",
       "finding": "开放软管实验、公共排污史、液封规范与三维教学范围。"
+    },
+    "stereo_record_research": {
+      "kind": "local",
+      "title": "留声记录、沟槽几何与磁电拾音",
+      "location": "../../productions/stereo-record/research.md",
+      "finding": "锡箔留声机史料、45/45 沟槽约定、双动磁唱头资料及内外圈线速对照。"
     }
   },
   "future": [
@@ -2916,6 +2922,35 @@
       "technical_evidence": "以 Wellworth K-3997 外观为参照，弯管、回补和地漏用教学剖面。完整解码、运动求值及切点对照通过。",
       "status_evidence": "152.467 秒 1080p 本地候选，连续原速观看、实际听音及独立验收 UNKNOWN。",
       "local_film": "output/toilet-trap/马桶冲完为什么还要留一汪水-candidate.mp4",
+      "local_film_on": "2026-12-04"
+    },
+    {
+      "id": "stereo-record",
+      "name": "黑胶唱片立体声",
+      "aliases": [
+        "唱针读声道",
+        "唱片沟槽",
+        "黑胶唱机",
+        "双动磁唱头"
+      ],
+      "status": "completed",
+      "applications": [
+        "精密仪器",
+        "家居生活"
+      ],
+      "principles": [
+        "机械信号",
+        "运动转换"
+      ],
+      "question": "一根唱针，怎么读出左右两个声道？",
+      "sources": [
+        "stereo_record_research",
+        "ops"
+      ],
+      "first_discovery": "单根针沿螺旋运动，左低音和右铃声先后从同一张唱片示范输出。",
+      "technical_evidence": "原理重建与原创声源，已检查 45°／45° 位移、触针与悬臂动作以及编码后左右声道。",
+      "status_evidence": "203.533 秒 1080p 本地候选，技术检查、完整解码及抽帧复核完成。连续视听和受众验收 UNKNOWN。",
+      "local_film": "output/stereo-record/一根唱针怎么读出左右两个声道-candidate.mp4",
       "local_film_on": "2026-12-04"
     }
   ]
