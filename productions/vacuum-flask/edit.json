@@ -1,0 +1,142 @@
+{
+  "title": "保温瓶怎么同时保热和保冷？",
+  "output": "保温瓶为什么能同时保热和保冷.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "table",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 462,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          15.15,
+          "同一室温　·　冷热两杯"
+        ]
+      ]
+    },
+    {
+      "id": "laboratory",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 648,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          21.35,
+          "1892　·　杜瓦玻璃瓶示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "gas",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 535,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          17.583333333333332,
+          "夹层示意　·　左 抽气前　右 抽气后"
+        ]
+      ]
+    },
+    {
+      "id": "radiation",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 586,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          19.283333333333335,
+          "热辐射　·　可穿过真空"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "neck",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 561,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          18.45,
+          "瓶颈传导　·　敞口散热"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "portable",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 592,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          19.483333333333334,
+          "双层不锈钢　·　外盖可作杯"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 561,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          18.45,
+          "双向减少热交换"
+        ]
+      ]
+    }
+  ]
+}

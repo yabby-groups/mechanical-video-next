@@ -21,4 +21,4 @@
 
 ## 圆珠笔
 
-项目保存了 Parker Jotter 文案、模型和 Bill Hammack 实物参考链接。本轮复开第三方《How a Retractable Ballpoint Pen Works》，可访问 283.281 秒原页。抽查字幕读到 01:23 附近的凸轮旋转和升降、02:05 附近的回位弹簧、02:50 附近的锁止。视频帧停在封面，原项目约 0:49–3:49 的关键画面记录仍是实际画面来源，本轮第三方画面和听审待核。本项目实际稿让按下按钮改变笔尖位置，由同一笔尖接到滚珠转动、带墨和笔迹。由一次操作连接尾部锁止、笔尖材料与书写结果，是这份案例可回查的创作路径。 [本项目文案](../productions/jotter/narration.txt) · [证据及制作记录](../productions/jotter/README.md) · [实物原作](https://www.youtube.com/watch?v=MhVw-MHGv4s)
+项目保存了 Parker Jotter 文案、模型和 Bill Hammack 实物参考链接。本轮复开第三方《How a Retractable Ballpoint Pen Works》，可访问 283.281 秒原页。抽查字幕读到 01:23 附近的凸轮旋转和升降、02:05 附近的回位弹簧、02:50 附近的锁止。视频帧停在封面，原项目约 0:49–3:49 的关键画面记录仍是实际画面来源，本轮第三方画面和听审待核。本项目实际稿让按下按钮改变笔尖位置，由同一笔尖接到滚珠转动、带墨和笔迹。本轮另从本项目 64.433 秒开场优化成片按时码解码，约 0–43 秒主要观察尾部锁止和笔芯行程，约 46–57 秒移到放大的球座、滚珠和桌面上增长的墨线，末尾回到凸轮落点。该成片 SHA-256 为 `b796282465c3b46149d8881f3d03cdf5bec2139bfad455d5f9da59d46f8753fc`。由一次操作连接尾部锁止、带墨和书写结果，是这份案例可以回查的创作路径。 [本项目文案](../productions/jotter/narration.txt) · [证据及制作记录](../productions/jotter/README.md) · [实物原作](https://www.youtube.com/watch?v=MhVw-MHGv4s)
