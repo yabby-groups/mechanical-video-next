@@ -8,7 +8,9 @@ from statistics import median
 import unicodedata
 from zoneinfo import ZoneInfo
 
-from . import content_experience, feedback, product_research
+from scripts.common import ROOT
+
+from . import content_experience, feedback, product_research, reference_library
 from .workflow import filehash
 
 REGISTER = Path('docs/topics/register.json')
@@ -337,16 +339,20 @@ def review(args):
     status_groups = defaultdict(list)
     for row in topics.values():
         status_groups[row['status']].append(row)
-    result = dict(register=str(path), register_updated_at=register['updated_at'],
-                  observations=[str(path) for path in paths.values()] or 'UNKNOWN',
-                  observation_count=len(records),
-                  publication_mix=publication_mix(records, topics, as_of),
-                  documented_local_films=production_mix(topics, film_as_of),
-                  register_mix={status: dict(topics=len(rows), **label_counts(rows))
-                                for status, rows in sorted(status_groups.items())},
-                  sources=register['sources'], account_history=list(feedback.account_history(records)),
-                  account_observations=evidence.get('accounts', 'UNKNOWN'),
-                  audience_strategy=evidence.get('strategy', 'UNKNOWN'))
+    result = dict(
+        creative_manifesto=(ROOT / 'CREATIVE_MANIFESTO.md').read_text(encoding='utf-8'),
+        creative_references=reference_library.creative_cases(),
+        register=str(path), register_updated_at=register['updated_at'],
+        observations=[str(path) for path in paths.values()] or 'UNKNOWN',
+        observation_count=len(records),
+        publication_mix=publication_mix(records, topics, as_of),
+        documented_local_films=production_mix(topics, film_as_of),
+        register_mix={status: dict(topics=len(rows), **label_counts(rows))
+                      for status, rows in sorted(status_groups.items())},
+        sources=register['sources'], account_history=list(feedback.account_history(records)),
+        account_observations=evidence.get('accounts', 'UNKNOWN'),
+        audience_strategy=evidence.get('strategy', 'UNKNOWN'),
+    )
     experience_path = getattr(args, 'content_experience', None) or content_experience.STORE
     experience_rows = []
     if experience_path.is_file():
