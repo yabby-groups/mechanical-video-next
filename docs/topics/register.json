@@ -357,6 +357,18 @@
       "title": "Yamaha 三角钢琴的击弦机与复奏",
       "location": "https://www.yamaha.com/en/musical_instrument_guide/piano/mechanism/mechanism003.html",
       "finding": "原厂文字与示范呈现琴键部分回位后的再次击弦，以及松键后制音毡接触琴弦。"
+    },
+    "kohler_wellworth_trap": {
+      "kind": "manufacturer",
+      "title": "Kohler Wellworth K-3997 规格",
+      "location": "https://techcomm.kohler.com/techcomm/pdf/K-3997_spec_US-CA_Kohler_en.pdf",
+      "finding": "规格第 1 至 3 页可核两件式座便器、重力罐阀、外露弯管和静水位。"
+    },
+    "trap_seal_research": {
+      "kind": "local",
+      "title": "虹吸、伦敦截流及住宅水封",
+      "location": "../../productions/toilet-trap/research.md",
+      "finding": "开放软管实验、公共排污史、液封规范与三维教学范围。"
     }
   },
   "future": [
@@ -2876,6 +2888,34 @@
       "technical_evidence": "馆藏玻璃瓶与现代不锈钢实例，传热定性示意，核证夹层、瓶颈及闭合关系。",
       "status_evidence": "131.5 秒 1080p 本地候选。完整解码与抽样画面复查完成。连续视听及独立验收 UNKNOWN。",
       "local_film": "output/vacuum-flask/保温瓶为什么能同时保热和保冷-candidate.mp4",
+      "local_film_on": "2026-12-04"
+    },
+    {
+      "id": "toilet-trap",
+      "name": "虹吸式马桶冲水与水封",
+      "aliases": [
+        "马桶排水虹吸",
+        "马桶留水",
+        "坐便器水封"
+      ],
+      "status": "completed",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "流体机械",
+        "密封"
+      ],
+      "question": "马桶冲完，为什么还要留一汪水？",
+      "sources": [
+        "kohler_wellworth_trap",
+        "trap_seal_research",
+        "ops"
+      ],
+      "first_discovery": "同一座便器剖面中冲水时便池水位快速下降，进气后补回水封。",
+      "technical_evidence": "以 Wellworth K-3997 外观为参照，弯管、回补和地漏用教学剖面。完整解码、运动求值及切点对照通过。",
+      "status_evidence": "152.467 秒 1080p 本地候选，连续原速观看、实际听音及独立验收 UNKNOWN。",
+      "local_film": "output/toilet-trap/马桶冲完为什么还要留一汪水-candidate.mp4",
       "local_film_on": "2026-12-04"
     }
   ]
