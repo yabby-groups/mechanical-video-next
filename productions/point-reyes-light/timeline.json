@@ -1,0 +1,714 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "coast",
+        "start_frame": 0,
+        "end_frame": 400,
+        "source_start_frame": 0
+      },
+      {
+        "id": "bench",
+        "start_frame": 400,
+        "end_frame": 974,
+        "source_start_frame": 0
+      },
+      {
+        "id": "steps",
+        "start_frame": 974,
+        "end_frame": 1605,
+        "source_start_frame": 0
+      },
+      {
+        "id": "voyage",
+        "start_frame": 1605,
+        "end_frame": 2105,
+        "source_start_frame": 0
+      },
+      {
+        "id": "wheel",
+        "start_frame": 2105,
+        "end_frame": 2723,
+        "source_start_frame": 0,
+        "action_views": {
+          "wheel": 0
+        }
+      },
+      {
+        "id": "drive",
+        "start_frame": 2723,
+        "end_frame": 3057,
+        "source_start_frame": 0,
+        "action_views": {
+          "drive": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 3057,
+        "end_frame": 3425,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "wheel",
+        "start_frame": 2105,
+        "end_frame": 2723,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "6a5c13351d7ad4d3ddade8a8f1935daa548f35bc7cf069e1170a2fe1147f0e40"
+        },
+        "start_state": "开始状态",
+        "end_state": "24 个镜片扇区让光束等间隔扫过固定方向",
+        "curve": "原理模型的连续旋转和下落",
+        "constraints": "定轴转动、轴向均布和齿数比"
+      },
+      {
+        "id": "drive",
+        "start_frame": 2723,
+        "end_frame": 3057,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "6a5c13351d7ad4d3ddade8a8f1935daa548f35bc7cf069e1170a2fe1147f0e40"
+        },
+        "start_state": "开始状态",
+        "end_state": "重锤下降收放绳索，齿轮减速驱动透镜架",
+        "curve": "原理模型的连续旋转和下落",
+        "constraints": "定轴转动、轴向均布和齿数比"
+      },
+      {
+        "id": "return",
+        "start_frame": 3057,
+        "end_frame": 3425,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "6a5c13351d7ad4d3ddade8a8f1935daa548f35bc7cf069e1170a2fe1147f0e40"
+        },
+        "start_state": "开始状态",
+        "end_state": "用真实五秒间隔回到船上，看到稳定发光与两次过境闪光",
+        "curve": "原理模型的连续旋转和下落",
+        "constraints": "定轴转动、轴向均布和齿数比"
+      }
+    ],
+    "narration": [
+      {
+        "id": "coast-1",
+        "text": "船上的人每隔五秒，看见雷耶斯角灯塔闪一下。可守塔人点燃的，明明是一盏一直亮着的油灯。",
+        "knowledge_ids": [
+          "coast"
+        ],
+        "start_frame": 5,
+        "deadline_frame": 269,
+        "subtitles": [
+          {
+            "text": "船上的人每隔五秒，看见雷耶斯角灯塔闪一下。",
+            "offset_samples": 0
+          },
+          {
+            "text": "可守塔人点燃的，明明是一盏一直亮着的油灯。",
+            "offset_samples": 203520
+          }
+        ]
+      },
+      {
+        "id": "coast-2",
+        "text": "油灯怎么把光送出那么远，还能让光按时出现？",
+        "knowledge_ids": [
+          "coast"
+        ],
+        "start_frame": 271,
+        "deadline_frame": 391,
+        "subtitles": [
+          {
+            "text": "油灯怎么把光送出那么远，还能让光按时出现？",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "bench-1",
+        "text": "把油灯搬到桌上。它朝各个方向发光，远处这块小屏，接到的光只是其中一小束。",
+        "knowledge_ids": [
+          "bench"
+        ],
+        "start_frame": 405,
+        "deadline_frame": 648,
+        "subtitles": [
+          {
+            "text": "把油灯搬到桌上。它朝各个方向发光，",
+            "offset_samples": 0
+          },
+          {
+            "text": "远处这块小屏，接到的光只是其中一小束。",
+            "offset_samples": 176699
+          }
+        ]
+      },
+      {
+        "id": "bench-2",
+        "text": "让一块凸透镜站到油灯前，把光源放在焦点附近。原来散开的几条光线，过了玻璃以后，就朝着差不多同一个方向走了。",
+        "knowledge_ids": [
+          "bench"
+        ],
+        "start_frame": 650,
+        "deadline_frame": 965,
+        "subtitles": [
+          {
+            "text": "让一块凸透镜站到油灯前，把光源放在焦点附近。",
+            "offset_samples": 0
+          },
+          {
+            "text": "原来散开的几条光线，过了玻璃以后，",
+            "offset_samples": 203230
+          },
+          {
+            "text": "就朝着差不多同一个方向走了。",
+            "offset_samples": 360272
+          }
+        ]
+      },
+      {
+        "id": "steps-1",
+        "text": "要截住更宽的一片光，整块玻璃会变得又厚又重。可让光拐弯，主要靠的是玻璃表面的斜度。",
+        "knowledge_ids": [
+          "steps"
+        ],
+        "start_frame": 979,
+        "deadline_frame": 1245,
+        "subtitles": [
+          {
+            "text": "要截住更宽的一片光，整块玻璃会变得又厚又重。",
+            "offset_samples": 0
+          },
+          {
+            "text": "可让光拐弯，主要靠的是玻璃表面的斜度。",
+            "offset_samples": 220472
+          }
+        ]
+      },
+      {
+        "id": "steps-2",
+        "text": "试着把凸透镜分成一圈一圈。每圈保留起作用的斜面，去掉大块玻璃，就成了玻璃的台阶。这就是菲涅尔透镜的思路。",
+        "knowledge_ids": [
+          "steps"
+        ],
+        "start_frame": 1247,
+        "deadline_frame": 1596,
+        "subtitles": [
+          {
+            "text": "试着把凸透镜分成一圈一圈。",
+            "offset_samples": 0
+          },
+          {
+            "text": "每圈保留起作用的斜面，去掉大块玻璃，",
+            "offset_samples": 135840
+          },
+          {
+            "text": "就成了玻璃的台阶。这就是菲涅尔透镜的思路。",
+            "offset_samples": 323926
+          }
+        ]
+      },
+      {
+        "id": "voyage-1",
+        "text": "雷耶斯角伸进太平洋。驶向旧金山的船，需要在靠近险岸之前认出这片海岬。",
+        "knowledge_ids": [
+          "voyage"
+        ],
+        "start_frame": 1610,
+        "deadline_frame": 1849,
+        "subtitles": [
+          {
+            "text": "雷耶斯角伸进太平洋。驶向旧金山的船，",
+            "offset_samples": 0
+          },
+          {
+            "text": "需要在靠近险岸之前认出这片海岬。",
+            "offset_samples": 194146
+          }
+        ]
+      },
+      {
+        "id": "voyage-2",
+        "text": "法国造的玻璃和钟机绕过南美洲到旧金山，再换船、上牛车。一八七零年，这座灯塔在海边亮了起来。",
+        "knowledge_ids": [
+          "voyage"
+        ],
+        "start_frame": 1851,
+        "deadline_frame": 2096,
+        "subtitles": [
+          {
+            "text": "法国造的玻璃和钟机绕过南美洲到旧金山，",
+            "offset_samples": 0
+          },
+          {
+            "text": "再换船、上牛车。一八七零年，",
+            "offset_samples": 158891
+          },
+          {
+            "text": "这座灯塔在海边亮了起来。",
+            "offset_samples": 275968
+          }
+        ]
+      },
+      {
+        "id": "wheel-1",
+        "text": "塔里有二十四片竖着排开的透镜，围成一圈。油灯守在中间，光从玻璃向四周射出去，像二十四根辐条。",
+        "knowledge_ids": [
+          "wheel"
+        ],
+        "start_frame": 2110,
+        "deadline_frame": 2380,
+        "subtitles": [
+          {
+            "text": "塔里有二十四片竖着排开的透镜，围成一圈。",
+            "offset_samples": 0
+          },
+          {
+            "text": "油灯守在中间，光从玻璃向四周射出去，",
+            "offset_samples": 181148
+          },
+          {
+            "text": "像二十四根辐条。",
+            "offset_samples": 344181
+          }
+        ]
+      },
+      {
+        "id": "wheel-2",
+        "text": "转动的玻璃每两分钟绕一圈。对着一条航线看，两分钟里会有二十四束光依次扫过，也就是每隔五秒亮一次。",
+        "knowledge_ids": [
+          "wheel"
+        ],
+        "start_frame": 2382,
+        "deadline_frame": 2714,
+        "subtitles": [
+          {
+            "text": "转动的玻璃每两分钟绕一圈。对着一条航线看，",
+            "offset_samples": 0
+          },
+          {
+            "text": "两分钟里会有二十四束光依次扫过，",
+            "offset_samples": 225960
+          },
+          {
+            "text": "也就是每隔五秒亮一次。",
+            "offset_samples": 398120
+          }
+        ]
+      },
+      {
+        "id": "drive-1",
+        "text": "转玻璃的力从哪儿来？守塔人每天给钟机上弦，把吊着的重物提起来。重物慢慢下降，经齿轮带动透镜转。",
+        "knowledge_ids": [
+          "drive"
+        ],
+        "start_frame": 2728,
+        "deadline_frame": 3048,
+        "subtitles": [
+          {
+            "text": "转玻璃的力从哪儿来？守塔人每天给钟机上弦，",
+            "offset_samples": 0
+          },
+          {
+            "text": "把吊着的重物提起来。重物慢慢下降，",
+            "offset_samples": 222189
+          },
+          {
+            "text": "经齿轮带动透镜转。",
+            "offset_samples": 402056
+          }
+        ]
+      },
+      {
+        "id": "return-1",
+        "text": "从塔里看，油灯始终亮着。从船上看，每隔五秒扫来的一束光，就能用来辨认这座灯塔。",
+        "knowledge_ids": [
+          "return"
+        ],
+        "start_frame": 3062,
+        "deadline_frame": 3313,
+        "subtitles": [
+          {
+            "text": "从塔里看，油灯始终亮着。从船上看，",
+            "offset_samples": 0
+          },
+          {
+            "text": "每隔五秒扫来的一束光，就能用来辨认这座灯塔。",
+            "offset_samples": 168657
+          }
+        ]
+      },
+      {
+        "id": "return-2",
+        "text": "开头那个闪光又来了。",
+        "knowledge_ids": [
+          "return"
+        ],
+        "start_frame": 3315,
+        "deadline_frame": 3368,
+        "subtitles": [
+          {
+            "text": "开头那个闪光又来了。",
+            "offset_samples": 0
+          }
+        ]
+      }
+    ],
+    "frame_count": 3425
+  },
+  "pacing": {
+    "coast": {
+      "watch_task": "塔里的灯常亮，船在固定方位收到一束扫过的光",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "塔里的灯常亮，船在固定方位收到一束扫过的光",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "coast-finding",
+          "knowledge_id": "coast",
+          "discovery": "塔里的灯常亮，船在固定方位收到一束扫过的光",
+          "evidence": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm The Fresnel Lens",
+          "frames": [
+            100,
+            393
+          ],
+          "visual": {
+            "target": "1870 年雷耶斯角灯塔 · 历史场景示意",
+            "action": "塔里的灯常亮，船在固定方位收到一束扫过的光",
+            "payoff": "塔里的灯常亮，船在固定方位收到一束扫过的光"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "bench": {
+      "watch_task": "同一光源的光线经透镜后趋于平行，远处光斑收拢",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "同一光源的光线经透镜后趋于平行，远处光斑收拢",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "bench-finding",
+          "knowledge_id": "bench",
+          "discovery": "同一光源的光线经透镜后趋于平行，远处光斑收拢",
+          "evidence": "https://www.rp-photonics.com/fresnel_lenses.html Basic Principle",
+          "frames": [
+            767,
+            967
+          ],
+          "visual": {
+            "target": "光路示意 · 光源在焦点附近",
+            "action": "同一光源的光线经透镜后趋于平行，远处光斑收拢",
+            "payoff": "同一光源的光线经透镜后趋于平行，远处光斑收拢"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "steps": {
+      "watch_task": "厚凸面切成环带，去除多余厚度，保留各段的折射斜面",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "厚凸面切成环带，去除多余厚度，保留各段的折射斜面",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "steps-finding",
+          "knowledge_id": "steps",
+          "discovery": "厚凸面切成环带，去除多余厚度，保留各段的折射斜面",
+          "evidence": "https://www.rp-photonics.com/fresnel_lenses.html Basic Principle",
+          "frames": [
+            1353,
+            1598
+          ],
+          "visual": {
+            "target": "同一口径的教学对照",
+            "action": "厚凸面切成环带，去除多余厚度，保留各段的折射斜面",
+            "payoff": "厚凸面切成环带，去除多余厚度，保留各段的折射斜面"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "voyage": {
+      "watch_task": "跨洋路线到达海岬，包装内的光学与机械装进灯塔",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "跨洋路线到达海岬，包装内的光学与机械装进灯塔",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "voyage-finding",
+          "knowledge_id": "voyage",
+          "discovery": "跨洋路线到达海岬，包装内的光学与机械装进灯塔",
+          "evidence": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm Construction of the Lighthouse",
+          "frames": [
+            1805,
+            2098
+          ],
+          "visual": {
+            "target": "运输路线概略 · 1867–1870",
+            "action": "跨洋路线到达海岬，包装内的光学与机械装进灯塔",
+            "payoff": "跨洋路线到达海岬，包装内的光学与机械装进灯塔"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "wheel": {
+      "watch_task": "24 个镜片扇区让光束等间隔扫过固定方向",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "24 个镜片扇区让光束等间隔扫过固定方向",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "wheel-finding",
+          "knowledge_id": "wheel",
+          "discovery": "24 个镜片扇区让光束等间隔扫过固定方向",
+          "evidence": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm The Fresnel Lens",
+          "frames": [
+            2383,
+            2716
+          ],
+          "visual": {
+            "target": "点光源与 24 束光 · 俯视示意",
+            "action": "24 个镜片扇区让光束等间隔扫过固定方向",
+            "payoff": "24 个镜片扇区让光束等间隔扫过固定方向"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "drive": {
+      "watch_task": "重锤下降收放绳索，齿轮减速驱动透镜架",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "重锤下降收放绳索，齿轮减速驱动透镜架",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "drive-finding",
+          "knowledge_id": "drive",
+          "discovery": "重锤下降收放绳索，齿轮减速驱动透镜架",
+          "evidence": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm The Life of a Lighthouse Keeper",
+          "frames": [
+            2823,
+            3050
+          ],
+          "visual": {
+            "target": "重锤钟机 · 传动原理重建",
+            "action": "重锤下降收放绳索，齿轮减速驱动透镜架",
+            "payoff": "重锤下降收放绳索，齿轮减速驱动透镜架"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "return": {
+      "watch_task": "用真实五秒间隔回到船上，看到稳定发光与两次过境闪光",
+      "camera_reason": "保留该段输入与结果的空间参照。",
+      "mechanical_event": "用真实五秒间隔回到船上，看到稳定发光与两次过境闪光",
+      "exit_condition": "结果留在画面中供观察。",
+      "increments": [
+        {
+          "id": "return-finding",
+          "knowledge_id": "return",
+          "discovery": "用真实五秒间隔回到船上，看到稳定发光与两次过境闪光",
+          "evidence": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm The Fresnel Lens",
+          "frames": [
+            3311,
+            3418
+          ],
+          "visual": {
+            "target": "同一时钟 · 塔内常亮／船上间歇可见",
+            "action": "用真实五秒间隔回到船上，看到稳定发光与两次过境闪光",
+            "payoff": "用真实五秒间隔回到船上，看到稳定发光与两次过境闪光"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    }
+  },
+  "creative": {
+    "question": "灯塔的油灯一直亮着，海上的人为什么只看见它闪？",
+    "phenomenon": "油灯持续发光，一条航线上每五秒看到一次。",
+    "decision": "沿船眼的闪光回到灯塔，用桌面光学和俯视扫光演示两个不同的约束。",
+    "research": {
+      "path": "research.md",
+      "sha256": "170035f63c514e2e4ecceb6f8ac55b8b93baef3d3699e884113369ee8d008a7b"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "4aab13e45f39957586a6b2beb862809253bc173b27bfc8ea382913a4ea885232"
+    },
+    "discoveries": [
+      {
+        "id": "coast",
+        "discovery": "塔里的灯常亮，船在固定方位收到一束扫过的光",
+        "relevance": "塔里的灯常亮，船在固定方位收到一束扫过的光",
+        "limitations": "各教学模型、音源与产品依据详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "170035f63c514e2e4ecceb6f8ac55b8b93baef3d3699e884113369ee8d008a7b",
+            "source": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm",
+            "position": "The Fresnel Lens"
+          }
+        ]
+      },
+      {
+        "id": "bench",
+        "discovery": "同一光源的光线经透镜后趋于平行，远处光斑收拢",
+        "relevance": "同一光源的光线经透镜后趋于平行，远处光斑收拢",
+        "limitations": "各教学模型、音源与产品依据详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "170035f63c514e2e4ecceb6f8ac55b8b93baef3d3699e884113369ee8d008a7b",
+            "source": "https://www.rp-photonics.com/fresnel_lenses.html",
+            "position": "Basic Principle"
+          }
+        ]
+      },
+      {
+        "id": "steps",
+        "discovery": "厚凸面切成环带，去除多余厚度，保留各段的折射斜面",
+        "relevance": "厚凸面切成环带，去除多余厚度，保留各段的折射斜面",
+        "limitations": "各教学模型、音源与产品依据详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "170035f63c514e2e4ecceb6f8ac55b8b93baef3d3699e884113369ee8d008a7b",
+            "source": "https://www.rp-photonics.com/fresnel_lenses.html",
+            "position": "Basic Principle"
+          }
+        ]
+      },
+      {
+        "id": "voyage",
+        "discovery": "跨洋路线到达海岬，包装内的光学与机械装进灯塔",
+        "relevance": "跨洋路线到达海岬，包装内的光学与机械装进灯塔",
+        "limitations": "各教学模型、音源与产品依据详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "170035f63c514e2e4ecceb6f8ac55b8b93baef3d3699e884113369ee8d008a7b",
+            "source": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm",
+            "position": "Construction of the Lighthouse"
+          }
+        ]
+      },
+      {
+        "id": "wheel",
+        "discovery": "24 个镜片扇区让光束等间隔扫过固定方向",
+        "relevance": "24 个镜片扇区让光束等间隔扫过固定方向",
+        "limitations": "各教学模型、音源与产品依据详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "170035f63c514e2e4ecceb6f8ac55b8b93baef3d3699e884113369ee8d008a7b",
+            "source": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm",
+            "position": "The Fresnel Lens"
+          }
+        ]
+      },
+      {
+        "id": "drive",
+        "discovery": "重锤下降收放绳索，齿轮减速驱动透镜架",
+        "relevance": "重锤下降收放绳索，齿轮减速驱动透镜架",
+        "limitations": "各教学模型、音源与产品依据详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "170035f63c514e2e4ecceb6f8ac55b8b93baef3d3699e884113369ee8d008a7b",
+            "source": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm",
+            "position": "The Life of a Lighthouse Keeper"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "用真实五秒间隔回到船上，看到稳定发光与两次过境闪光",
+        "relevance": "用真实五秒间隔回到船上，看到稳定发光与两次过境闪光",
+        "limitations": "各教学模型、音源与产品依据详见研究记录。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "170035f63c514e2e4ecceb6f8ac55b8b93baef3d3699e884113369ee8d008a7b",
+            "source": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm",
+            "position": "The Fresnel Lens"
+          }
+        ]
+      }
+    ],
+    "topic_selection": {
+      "decision": {
+        "topic": "point-reyes-light",
+        "mode": "exploration",
+        "decided_at": "2026-12-04T18:30:00+08:00",
+        "stock_hypothesis": "放映机观众熟悉跟光路找到隐藏机构。",
+        "growth_hypothesis": "海上闪、塔中恒亮的对照能为工程和航海题材建立独立入口。",
+        "verification": "按抖音实际发布龄期核对两秒、五秒和归因关注。",
+        "uncertainty": "尚无灯塔题材直接同龄表现。",
+        "compared": [
+          {
+            "topic": "point-reyes-light",
+            "content": "稳定光源变航海暗号。",
+            "feasibility": "NPS 原站机械、历史资料及简化光路可互核。",
+            "disposition": "制作"
+          },
+          {
+            "topic": "spiral-escalator",
+            "content": "曲线方向的梯级运动。",
+            "feasibility": "方向变化有趣，内部独有结构资料仍缺。",
+            "disposition": "后移"
+          },
+          {
+            "topic": "typeball",
+            "content": "机械字球索引与同步。",
+            "feasibility": "可见机构与字形接力充分，具体结构仍待核。",
+            "disposition": "后移"
+          }
+        ]
+      }
+    },
+    "selection_domain": {
+      "primary": "工程建筑",
+      "basis": "折射、齿轮和航海灯质",
+      "intended_audience": "好奇航海与精密机械的观众"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "../../docs/plans/operations-growth-review-20261203.md",
+            "sha256": "c874381b67d38a926ae3f9e9524fccf1a1cc9a2181268cb82ca21cf07b60c65c"
+          },
+          "location": "逐篇数据·胶片放映机",
+          "finding": "抖音 5 秒完播 53.36%，采样时 1,047 播放及 1 个归因关注。",
+          "implication": "用输入和输出同镜建立问题，再用实际声画验证。"
+        }
+      ],
+      "uncertainty": "题材不同且缺灯塔直接数据。",
+      "hypothesis": "灯塔与航线同镜能建立现象辨识。",
+      "verification": "发布后按同龄快照复查留存与关注。",
+      "shot_ids": [
+        "coast",
+        "wheel",
+        "return"
+      ]
+    }
+  }
+}

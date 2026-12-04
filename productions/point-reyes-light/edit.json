@@ -1,0 +1,164 @@
+{
+  "title": "灯塔的油灯一直亮着，海上的人为什么只看见它闪？",
+  "output": "灯塔的油灯一直亮着为什么会闪.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "coast",
+      "scene": "scene_revisions.py",
+      "scene_shot": 0,
+      "frames": 400,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json",
+        "scene.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          13.213333333333335,
+          "1870 年雷耶斯角灯塔 · 历史场景示意"
+        ]
+      ]
+    },
+    {
+      "id": "bench",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 574,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          0.15,
+          9.433333333333334,
+          "同一油灯 · 裸灯"
+        ],
+        [
+          9.433333333333334,
+          19.013333333333332,
+          "放入凸透镜 · 出射光束收拢"
+        ]
+      ]
+    },
+    {
+      "id": "steps",
+      "scene": "scene_revisions.py",
+      "scene_shot": 2,
+      "frames": 631,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json",
+        "scene.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          9.1,
+          "大口径凸透镜 · 中心厚"
+        ],
+        [
+          9.1,
+          20.913333333333334,
+          "菲涅尔透镜 · 环带保留折射斜度"
+        ]
+      ]
+    },
+    {
+      "id": "voyage",
+      "scene": "scene_revisions.py",
+      "scene_shot": 3,
+      "frames": 500,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json",
+        "scene.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          13.7,
+          "运输路线概略 · 1867–1870"
+        ],
+        [
+          13.7,
+          16.546666666666667,
+          "1870 年 · 部件抵达并在雷耶斯角点灯"
+        ]
+      ]
+    },
+    {
+      "id": "wheel",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 618,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          0.15,
+          20.48,
+          "点光源与 24 束光 · 俯视示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "drive",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 334,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          0.15,
+          11.013333333333334,
+          "重锤钟机 · 传动原理重建"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 368,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          0.15,
+          12.146666666666668,
+          "同一时钟 · 塔内常亮／船上间歇可见"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}
