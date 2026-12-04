@@ -375,6 +375,12 @@
       "title": "留声记录、沟槽几何与磁电拾音",
       "location": "../../productions/stereo-record/research.md",
       "finding": "锡箔留声机史料、45/45 沟槽约定、双动磁唱头资料及内外圈线速对照。"
+    },
+    "point_reyes_lighthouse_research": {
+      "kind": "local",
+      "title": "雷耶斯角灯塔史料与定性光学",
+      "location": "../../productions/point-reyes-light/research.md",
+      "finding": "美国国家公园管理局所记运输路线、24 片镜架、五秒灯质和重锤钟机。"
     }
   },
   "future": [
@@ -2951,6 +2957,34 @@
       "technical_evidence": "原理重建与原创声源，已检查 45°／45° 位移、触针与悬臂动作以及编码后左右声道。",
       "status_evidence": "203.533 秒 1080p 本地候选，技术检查、完整解码及抽帧复核完成。连续视听和受众验收 UNKNOWN。",
       "local_film": "output/stereo-record/一根唱针怎么读出左右两个声道-candidate.mp4",
+      "local_film_on": "2026-12-04"
+    },
+    {
+      "id": "point-reyes-light",
+      "name": "雷耶斯角灯塔光学与钟机",
+      "aliases": [
+        "灯塔菲涅尔透镜",
+        "雷耶斯角灯塔",
+        "灯塔为何一闪一闪"
+      ],
+      "status": "completed",
+      "applications": [
+        "工程建筑",
+        "精密仪器"
+      ],
+      "principles": [
+        "传动",
+        "机械信号"
+      ],
+      "question": "灯塔的油灯一直亮着，海上的人为什么只看见它闪？",
+      "sources": [
+        "point_reyes_lighthouse_research",
+        "ops"
+      ],
+      "first_discovery": "灯室中的灯焰持续发光，船位只能在一束光扫过时看到闪光。",
+      "technical_evidence": "原型 24 片镜架和五秒灯质有史料，本地教具核对角速度、绳重行程与传动比。",
+      "status_evidence": "114.167 秒 1080p 本地候选。完整解码、技术核验及抽帧复核完成。连续视听及独立验收待核。",
+      "local_film": "output/point-reyes-light/灯塔的油灯一直亮着为什么会闪-candidate.mp4",
       "local_film_on": "2026-12-04"
     }
   ]
