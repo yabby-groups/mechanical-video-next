@@ -3,7 +3,7 @@
     "path": "research.md",
     "sha256": "f7fae0aa8b9023d921688f54e7e91ad447e2cb54ea11b0311d4df76e3f76b604"
   },
-  "verifier_sha256": "10b62df2edd3060ccbc5f37886f37a5080b1ab1820a704d634c6c2d4a9598a6d",
+  "verifier_sha256": "7ff3a8be6e2253b342568e60ec968946009f257e98d254a35eeba74706dfdf63",
   "shots": {
     "0b1051c032f2f3d0e282450dbe09ba9a239c46087346f810ed0fc2766a3be383": {
       "kind": "auxiliary",
@@ -108,6 +108,168 @@
     "c27ee34f38228b3afa9b2305fb0c3b4541cef63b07accd48c0a1f4b67f9b4d61": {
       "kind": "auxiliary",
       "basis": "定性传热画面，无机械接口断言。"
+    },
+    "13d08a6f59ccc3c9fdc85d2707fc71334b1a3e0c4420faf627149c3bd7a30ae4": {
+      "kind": "auxiliary",
+      "basis": "定性传热画面，无机械接口断言。"
+    },
+    "543a2f3fddfa5e3a645b2304c3f0cb09649027eb18d4b34ef5f1771ca04b529e": {
+      "kind": "core",
+      "relations": {
+        "insulated-shell": {
+          "channels": [
+            "wall_gap"
+          ]
+        }
+      }
+    },
+    "899caf7def47003c13d2498ccce04dedf1ed26baae4e03a304bd676dcdb40f05": {
+      "kind": "core",
+      "relations": {
+        "insulated-shell": {
+          "channels": [
+            "wall_gap"
+          ]
+        }
+      }
+    },
+    "8f57b72e22ed8ddf20d1fbbdefec22cb18e6f60e265e6dd0d2f8cd6186453a89": {
+      "kind": "auxiliary",
+      "basis": "定性传热画面，无机械接口断言。"
+    },
+    "c356eef25fd5be2b13092606a0bcb91be2c3f56c663c45b7d66bb1fc0ec1b835": {
+      "kind": "core",
+      "relations": {
+        "insulated-shell": {
+          "channels": [
+            "wall_gap"
+          ]
+        },
+        "stopper": {
+          "channels": [
+            "stopper_gap",
+            "cup_height"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "stopper_gap": [
+                  0.88,
+                  0.9
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "stopper_gap": [
+                  -0.0001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "608b3d741f9139cadb363682508955ca30e969a39ca0b27d69b332135a05b9e7": {
+      "kind": "auxiliary",
+      "basis": "沿用双瓶定性剖视，配合已解释的冷热交换总结。"
+    },
+    "4eb2afb273650f44f849380bd8652a97bc456fe0614715e44050e0f68e832aab": {
+      "kind": "core",
+      "relations": {
+        "insulated-shell": {
+          "channels": [
+            "wall_gap"
+          ]
+        },
+        "preparation-stopper": {
+          "channels": [
+            "lateral_distance",
+            "seat_gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "lateral_distance": [
+                  2.5,
+                  2.6
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "lateral_distance": [
+                  0,
+                  0.002
+                ],
+                "seat_gap": [
+                  -0.0001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "34b5e391198be67d3d31bf24c70fca3cc7f6d80f22dbdb83cc95e6dee4a5ac43": {
+      "kind": "core",
+      "relations": {
+        "insulated-shell": {
+          "channels": [
+            "wall_gap"
+          ]
+        }
+      }
+    },
+    "e7fa081d8d4d24eb5588247dced00a96c4f99d9005231b55b70a2c2d5b34f02a": {
+      "kind": "auxiliary",
+      "basis": "定性传热画面，无机械接口断言。"
+    },
+    "28de4c4279cbcb16c14339d13bd0d1760e7be86e15039b66f2fc22b960cca7d8": {
+      "kind": "core",
+      "relations": {
+        "insulated-shell": {
+          "channels": [
+            "wall_gap"
+          ]
+        },
+        "preparation-stopper": {
+          "channels": [
+            "lateral_distance",
+            "seat_gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "lateral_distance": [
+                  2.5,
+                  2.6
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "lateral_distance": [
+                  0,
+                  0.002
+                ],
+                "seat_gap": [
+                  -0.0001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
     }
   },
   "claims": {
@@ -120,6 +282,11 @@
       "source": "https://www.thermos.jp/product/detail/ffx-901.html",
       "quote": "封闭镜头测瓶口承接面和塞子的位置",
       "expectation": "内塞与口沿处于接触或上升打开状态，兼用外杯在桌面上方运动。"
+    },
+    "preparation-stopper": {
+      "source": "https://www.thermos.jp/product/detail/ffx-901.html",
+      "quote": "封闭镜头测瓶口承接面和塞子的位置",
+      "expectation": "内塞抬起、移到瓶口上方，再落到口沿。"
     }
   }
 }
