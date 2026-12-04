@@ -1,0 +1,88 @@
+[p7 "小红书创作服务平台" | space "12月3日君哥拆机器数据复盘"(2): 3 managed, 0 untracked — p1 "抖音创作者中心", p2 "小红书创作服务平台", p7* "小红书创作服务平台"]
+root
+  button "打开创作助手" [ref=1, loc=css:button[aria-label="打开创作助手"]]
+    svg_root
+  container
+    container
+      container
+        svg_root
+        text "创作服务平台"
+      container
+        image
+        text "君哥拆机器"
+        image
+    container
+      container
+        container
+          svg_root
+          text "发布笔记"
+          svg_root
+        container
+          container
+            container
+              svg_root
+              text "首页"
+            container
+              svg_root
+              text "笔记管理"
+            container
+              container
+                svg_root
+                text "Builder hub"
+                svg_root
+              container
+                text "小工具"
+                text "Red Skill"
+            container
+              svg_root
+              text "数据看板"
+              svg_root
+            container
+              svg_root
+              text "活动中心"
+            container
+              svg_root
+              text "笔记灵感"
+            container
+              svg_root
+              text "创作学院"
+            container
+              svg_root
+              text "创作百科"
+          container
+            svg_root
+            text "收起侧边栏"
+      container
+        container
+          svg_root
+          text "笔记数据详情"
+        container [ref=2]
+          container
+            button [ref=3, loc=role:button[name="笔记诊断"]]
+              text "笔记诊断"
+            button [ref=4, loc=role:button[name="核心数据"]]
+              text "核心数据"
+            button [ref=5, loc=role:button[name="观看来源"]]
+              text "观看来源"
+            button [ref=6, loc=role:button[name="观众画像"]]
+              text "观众画像"
+          container
+            container
+              text "笔记诊断"
+              image
+            container
+              image
+              text "观看数不足100，暂时无法分析"
+          container
+            text "核心数据"
+            container
+              image
+              text "数据量过少时无法生成分析"
+            image
+            text "数据量过少时无法生成分析"
+          text "观看来源"
+          image
+          text "观众画像"
+          image
+          image
+          svg_root
