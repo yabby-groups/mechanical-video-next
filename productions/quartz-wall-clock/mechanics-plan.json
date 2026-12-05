@@ -1,0 +1,113 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "60c7e1df832cc13f3742f52294ac1d6691150a1163ddff80e00c6f9ccac6d907"
+  },
+  "shots": {
+    "3205aec9074110c3fac7ce68526877c33a6b75410b906598daadf9f6b12a7e01": {
+      "kind": "core",
+      "relations": {
+        "tick": {
+          "channels": [
+            "dial"
+          ]
+        }
+      }
+    },
+    "f6a86dfd28c2794c1c8f68fb5cc75af289bff7f35eccd64742dd03bf3ca246a1": {
+      "kind": "core",
+      "relations": {
+        "train": {
+          "channels": [
+            "rotor",
+            "transfer",
+            "dial"
+          ]
+        }
+      }
+    },
+    "9c2749de4fb7d83a03ff37bbbaaa6a2ce206396cd2f253980e9e78d578b0a451": {
+      "kind": "auxiliary",
+      "basis": "原理、历史、尺寸对照或展示效果的教学示意。"
+    },
+    "312c4d03a3976bd547a397c2c022fd1e778ae0693f5178da7356be638ac86f22": {
+      "kind": "auxiliary",
+      "basis": "原理、历史、尺寸对照或展示效果的教学示意。"
+    },
+    "9667c29b06f817de75559437970ecc1b6fde1b7a77b2ab66918de3f97c2222ee": {
+      "kind": "auxiliary",
+      "basis": "原理、历史、尺寸对照或展示效果的教学示意。"
+    },
+    "c2a52cfdd6353c156bd64a44e2acd3035c9d13e49b54644cb78f4cda6172e341": {
+      "kind": "auxiliary",
+      "basis": "原理、历史、尺寸对照或展示效果的教学示意。"
+    },
+    "cfcd40affd7120cd02188073c4c84398585dbe917824036a2e01107b3cb3875b": {
+      "kind": "core",
+      "relations": {
+        "stepper": {
+          "channels": [
+            "rotor",
+            "polarity"
+          ]
+        }
+      }
+    },
+    "b090a2565080fb351ef7afae1798d73cb07d8fd8d7aa866c796902dfe12b67dc": {
+      "kind": "core",
+      "relations": {
+        "train": {
+          "channels": [
+            "rotor",
+            "transfer",
+            "dial"
+          ]
+        }
+      }
+    },
+    "f07845f4395b662a5f7f620be93ba9b0d6021253c171482f515183268ac3412f": {
+      "kind": "core",
+      "relations": {
+        "compare": {
+          "channels": [
+            "dial",
+            "sweep"
+          ]
+        }
+      }
+    },
+    "a3c446367fbf326f2e466bc696fd88d5703e1f9f11326f5c4a9e661c266af390": {
+      "kind": "core",
+      "relations": {
+        "tick": {
+          "channels": [
+            "dial"
+          ]
+        }
+      }
+    }
+  },
+  "verifier_sha256": "8316d54e730d994d6421baa8baff4fc2e86da6ed96cd63eb133a144893cf1ac3",
+  "claims": {
+    "tick": {
+      "source": "https://www.explainthatstuff.com/quartzclockwatch.html",
+      "quote": "Seconds hand driven by gears",
+      "expectation": "秒针每个一秒周期前进一格，整格间有停留。"
+    },
+    "train": {
+      "source": "https://www.explainthatstuff.com/quartzclockwatch.html",
+      "quote": "Stepping motor drives gears which move the hands",
+      "expectation": "输入、复合轴和秒针同轴轮满足两级 6 × 5 比例及外啮合反向。"
+    },
+    "stepper": {
+      "source": "https://handwiki.org/wiki/Engineering:Lavet-type_stepping_motor",
+      "quote": "Alternating pulses and asymmetrical stator",
+      "expectation": "定子保留永久磁铁的停车偏角，两个不同极性的通电状态保持一一对应的同向步进。"
+    },
+    "compare": {
+      "source": "https://www.youngtownco.com/en/product-493625/Continuous-Sweep-Clock-Movement-12888ST.html",
+      "quote": "Second Hand Motion:Sweep",
+      "expectation": "三秒同框，两针都前进三格，右侧逐小步前进。"
+    }
+  }
+}
