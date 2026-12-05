@@ -1,0 +1,478 @@
+2026-12-04T14:26:02.254Z https://creator.xiaohongshu.com/statistics/data-analysis
+[p2 "小红书创作服务平台" | space "君哥拆机器 12 月 4 日数据复盘"(7): 2 managed, 0 untracked — p1 "抖音创作者中心", p2* "小红书创作服务平台"]
+root
+  button "打开创作助手" [ref=1, loc=css:button[aria-label="打开创作助手"]]
+    svg_root
+  container
+    container
+      container
+        svg_root
+        text "创作服务平台"
+      container
+        image
+        text "君哥拆机器"
+        image
+    container
+      container
+        container
+          svg_root
+          text "发布笔记"
+          svg_root
+        container
+          container
+            container
+              svg_root
+              text "首页"
+            container
+              svg_root
+              text "笔记管理"
+            container
+              container
+                svg_root
+                text "Builder hub"
+                svg_root
+              container
+                text "小工具"
+                text "Red Skill"
+            container
+              container
+                svg_root
+                text "数据看板"
+                svg_root
+              container
+                text "账号概览"
+                text "内容分析"
+                text "粉丝数据"
+            container
+              svg_root
+              text "活动中心"
+            container
+              svg_root
+              text "笔记灵感"
+            container
+              svg_root
+              text "创作学院"
+            container
+              svg_root
+              text "创作百科"
+          container
+            svg_root
+            text "收起侧边栏"
+      container
+        container
+          text "笔记数据"
+          text "直播数据"
+        container
+          paragraph
+            text "仅支持查看近半年发布的笔记数据 (不含未发布的定时笔记)"
+          container
+            container
+              container [ref=15]
+                text "笔记类型"
+                text "全部"
+                svg_root
+              container
+                text "笔记首发时间"
+                container
+                  textbox [ref=16]
+                    text "2026-11-04"
+                  text "至"
+                  textbox [ref=17]
+                    text "2026-12-04"
+                svg_root
+            button [ref=18, loc=role:button[name="导出数据"]]
+              svg_root
+              text "导出数据"
+          container [ref=19]
+            table
+              table_row
+                table_cell
+                  text "笔记基础信息"
+                table_cell
+                  text "曝光"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "观看"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "封面点击率"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "点赞"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "评论"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "收藏"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "涨粉"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "分享"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "人均观看时长"
+                  svg_root
+                table_cell
+                  text "弹幕"
+                  svg_root
+                table_cell
+                  text "操作"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  container
+                    text "保温瓶为什么能保热又能保冷？"
+                    text "发布于2026-12-04 21:19"
+                table_cell
+                  text "-"
+                table_cell
+                  text "22"
+                table_cell
+                  text "-"
+                table_cell
+                  text "1"
+                table_cell
+                  text "0"
+                table_cell
+                  text "0"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0"
+                table_cell
+                  text "-"
+                table_cell
+                  text "-"
+                table_cell
+                  anchor [ref=20]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  container
+                    text "琴键只松一点，钢琴怎么连弹？"
+                    text "发布于2026-12-04 10:54"
+                table_cell
+                  text "-"
+                table_cell
+                  text "82"
+                table_cell
+                  text "-"
+                table_cell
+                  text "4"
+                table_cell
+                  text "0"
+                table_cell
+                  text "2"
+                table_cell
+                  text "-"
+                table_cell
+                  text "0"
+                table_cell
+                  text "-"
+                table_cell
+                  text "-"
+                table_cell
+                  anchor [ref=21]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  container
+                    text "三爪夹头怎么把钻头夹在正中？"
+                    text "发布于2026-12-03 10:56"
+                table_cell
+                  text "508"
+                table_cell
+                  text "184"
+                table_cell
+                  text "5.80%"
+                table_cell
+                  text "10"
+                table_cell
+                  text "0"
+                table_cell
+                  text "4"
+                table_cell
+                  text "0"
+                table_cell
+                  text "1"
+                table_cell
+                  text "10s"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=22]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  container
+                    text "老式放映机怎样让胶片一格一停？"
+                    text "发布于2026-12-02 21:28"
+                table_cell
+                  text "817"
+                table_cell
+                  text "192"
+                table_cell
+                  text "7.50%"
+                table_cell
+                  text "18"
+                table_cell
+                  text "0"
+                table_cell
+                  text "12"
+                table_cell
+                  text "3"
+                table_cell
+                  text "0"
+                table_cell
+                  text "27s"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=23]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  container
+                    text "山地车花鼓拆解｜两圈棘轮怎么接上？"
+                    text "发布于2026-12-02 11:14"
+                table_cell
+                  text "1032"
+                table_cell
+                  text "162"
+                table_cell
+                  text "5.50%"
+                table_cell
+                  text "3"
+                table_cell
+                  text "0"
+                table_cell
+                  text "1"
+                table_cell
+                  text "1"
+                table_cell
+                  text "0"
+                table_cell
+                  text "12s"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=24]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  container
+                    text "3D打印原理｜一个喷嘴怎么在同一层换色？"
+                    text "发布于2026-12-01 20:11"
+                table_cell
+                  text "553"
+                table_cell
+                  text "168"
+                table_cell
+                  text "6.20%"
+                table_cell
+                  text "3"
+                table_cell
+                  text "2"
+                table_cell
+                  text "3"
+                table_cell
+                  text "0"
+                table_cell
+                  text "0"
+                table_cell
+                  text "23s"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=27]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  text "马桶水箱一直补水，先看哪里？"
+                  text "发布于2026-12-01 09:50"
+                table_cell
+                  text "567"
+                table_cell
+                  text "157"
+                table_cell
+                  text "3.70%"
+                table_cell
+                  text "1"
+                table_cell
+                  text "0"
+                table_cell
+                  text "7"
+                table_cell
+                  text "3"
+                table_cell
+                  text "2"
+                table_cell
+                  text "27s"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=28]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  text "硬盘拆解｜磁头怎么找准磁道？"
+                  text "发布于2026-11-30 19:40"
+                table_cell
+                  text "484"
+                table_cell
+                  text "141"
+                table_cell
+                  text "3.10%"
+                table_cell
+                  text "5"
+                table_cell
+                  text "0"
+                table_cell
+                  text "4"
+                table_cell
+                  text "5"
+                table_cell
+                  text "0"
+                table_cell
+                  text "20s"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=29]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  text "打印机为什么每次只抽一张纸？"
+                  text "发布于2026-11-29 21:32"
+                table_cell
+                  text "1782"
+                table_cell
+                  text "361"
+                table_cell
+                  text "13.10%"
+                table_cell
+                  text "8"
+                table_cell
+                  text "0"
+                table_cell
+                  text "7"
+                table_cell
+                  text "4"
+                table_cell
+                  text "0"
+                table_cell
+                  text "28s"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=30]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  text "同一瓶胡椒，怎么磨出两种粗细？"
+                  text "发布于2026-11-28 20:36"
+                table_cell
+                  text "515"
+                table_cell
+                  text "119"
+                table_cell
+                  text "3.90%"
+                table_cell
+                  text "2"
+                table_cell
+                  text "0"
+                table_cell
+                  text "3"
+                table_cell
+                  text "0"
+                table_cell
+                  text "0"
+                table_cell
+                  text "8s"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=31]
+                    text "分析详情"
+          container
+            container
+              container [ref=25]
+                text "10 条/页"
+                svg_root
+              text "共 36 条，4 页"
+            container
+              container
+                svg_root
+                container
+                  text "1"
+                  text "1"
+                container
+                  text "2"
+                  text "2"
+                container
+                  text "3"
+                  text "3"
+                container
+                  text "4"
+                  text "4"
+                svg_root
+              container
+                text "跳至"
+                textbox [ref=26]
+                text "页"
