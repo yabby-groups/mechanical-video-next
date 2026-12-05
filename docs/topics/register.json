@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-06",
   "operations_as_of": "2026-11-30",
   "applications": [
     "工业制造",
@@ -381,6 +381,12 @@
       "title": "雷耶斯角灯塔史料与定性光学",
       "location": "../../productions/point-reyes-light/research.md",
       "finding": "美国国家公园管理局所记运输路线、24 片镜架、五秒灯质和重锤钟机。"
+    },
+    "quartz_wall_clock_research": {
+      "kind": "local",
+      "title": "石英挂钟机芯、分频和小型化史",
+      "location": "../../productions/quartz-wall-clock/research.md",
+      "finding": "Young Town 跳秒与扫秒规格、实物闹钟拆解、石英器件规格及精工广播钟至腕表档案。"
     }
   },
   "future": [
@@ -2986,6 +2992,35 @@
       "status_evidence": "114.167 秒 1080p 本地候选。完整解码、技术核验及抽帧复核完成。连续视听及独立验收待核。",
       "local_film": "output/point-reyes-light/灯塔的油灯一直亮着为什么会闪-candidate.mp4",
       "local_film_on": "2026-12-04"
+    },
+    {
+      "id": "quartz-wall-clock",
+      "name": "石英挂钟的跳秒和扫秒",
+      "aliases": [
+        "石英挂钟",
+        "石英钟",
+        "石英钟的秒针为什么每秒跳一次"
+      ],
+      "status": "completed",
+      "applications": [
+        "家居生活",
+        "精密仪器"
+      ],
+      "principles": [
+        "传动",
+        "精密控制",
+        "机械信号"
+      ],
+      "question": "石英钟的秒针，为什么每秒跳一次？",
+      "sources": [
+        "quartz_wall_clock_research",
+        "ops_report"
+      ],
+      "first_discovery": "同一节拍下，小转子转半圈，秒针只前进六度。",
+      "technical_evidence": "两级教学轮系及步进相位用 Blender 求值核对。资料范围见研究记录。",
+      "status_evidence": "163.167 秒 1080p 本地候选，完整解码、音轨及运动技术核验通过。连续视听与独立验收待核。",
+      "local_film": "output/quartz-wall-clock/石英钟的秒针为什么每秒跳一次-candidate.mp4",
+      "local_film_on": "2026-12-06"
     }
   ]
 }
