@@ -1,0 +1,20 @@
+{
+  "radio-1": {
+    "take": "clock-1"
+  },
+  "radio-2": {
+    "take": "clock-1"
+  },
+  "fork-2": {
+    "take": "clock-1"
+  },
+  "fork-3": {
+    "take": "clock-2"
+  },
+  "motor-1": {
+    "take": "clock-1"
+  },
+  "return-1": {
+    "take": "clock-1"
+  }
+}
