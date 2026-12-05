@@ -1,0 +1,163 @@
+{
+  "title": "自行车打气筒，为什么越打越费劲？",
+  "output": "自行车打气筒为什么越打越费劲.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "use",
+      "scene": "../floor-pump/scene.py",
+      "scene_shot": 0,
+      "frames": 210,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          6.75,
+          "自行车落地打气筒"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 240
+    },
+    {
+      "id": "pressure",
+      "scene": "../floor-pump/scene.py",
+      "scene_shot": 5,
+      "frames": 270,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          8.9,
+          "相同行程　｜　左 低胎压　　右 高胎压"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 300
+    },
+    {
+      "id": "seal",
+      "scene": "../floor-pump/scene.py",
+      "scene_shot": 1,
+      "frames": 270,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          8.9,
+          "原理示意　｜　橙色为活塞密封圈"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 330
+    },
+    {
+      "id": "threshold",
+      "scene": "../floor-pump/scene.py",
+      "scene_shot": 2,
+      "frames": 270,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          8.9,
+          "原理示意　｜　出口阀与蓝色流向标记"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 270
+    },
+    {
+      "id": "refill",
+      "scene": "../floor-pump/scene_return.py",
+      "scene_shot": 3,
+      "frames": 270,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py",
+        "../floor-pump/scene.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          8.9,
+          "原理示意　｜　回拉从外界补气"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 270
+    },
+    {
+      "id": "bore",
+      "scene": "bore_scene.py",
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../floor-pump/scene.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 360,
+      "labels": [
+        [
+          0.12,
+          6.75,
+          "相同行程　｜　左 细筒　　右 粗筒"
+        ],
+        [
+          6.8,
+          11.9,
+          "同一压差下，箭头越长，气压阻力越大"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "result",
+      "scene": "../floor-pump/scene.py",
+      "scene_shot": 6,
+      "frames": 270,
+      "scene_inputs": [
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.12,
+          8.9,
+          "胎压表　｜　读数示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 270
+    }
+  ]
+}

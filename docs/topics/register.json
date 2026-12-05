@@ -2836,16 +2836,16 @@
         "密封",
         "力的转换"
       ],
-      "question": "往上拉，为什么轮胎里的气不会被抽走？",
+      "question": "自行车打气筒，为什么越打越费劲？",
       "sources": [
         "park_pfp8",
         "ops"
       ],
-      "first_discovery": "活塞压缩在先，足够的压差打开出口才向轮胎送气。",
-      "technical_evidence": "同型外观与活塞密封圈依据原厂，气路用单作用泵教学模型示意。",
-      "status_evidence": "66 秒 1080p 本地候选。来源和运动技术检查完成，原速连续观看、实听及独立验收 UNKNOWN。",
-      "local_film": "output/floor-pump/自行车打气筒-candidate.mp4",
-      "local_film_on": "2026-12-03"
+      "first_discovery": "两边活塞走过同样的行程，高胎压的一侧需要压得更深才开始送气。",
+      "technical_evidence": "外观及活塞密封圈依据原厂资料，气路用单作用泵教学模型示意。粗细筒在相同行程下比较扫过体积，在相同压差下比较活塞受力。",
+      "status_evidence": "56.4 秒 1080p 观众审核优化版，通过机械和音画技术检查，七镜取帧依据绑定最终 MP4。原速连续观看及实听 UNKNOWN。",
+      "local_film": "output/floor-pump-growth/自行车打气筒为什么越打越费劲-优化版.mp4",
+      "local_film_on": "2026-12-05"
     },
     {
       "id": "grand-piano-action",

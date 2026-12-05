@@ -1,0 +1,101 @@
+{
+  "question": "自行车打气筒，为什么越打越费劲？",
+  "sections": [
+    {
+      "discovery": "pressure",
+      "why": "解释打到后面常常更费劲。",
+      "connection": "先解释右侧需要压到更高压力，再进入筒内看压缩如何发生。",
+      "reveal": {
+        "shot": "pressure",
+        "frames": [
+          168,
+          237
+        ],
+        "target": "同位移下的开阀时机",
+        "action": "低回压侧较早打开，高回压侧继续压缩才打开。",
+        "action_id": "pressure"
+      }
+    },
+    {
+      "discovery": "seal",
+      "why": "解释下压如何变成更高气压。",
+      "connection": "继续追气体经过哪一道边界才能进入轮胎。",
+      "reveal": {
+        "shot": "seal",
+        "frames": [
+          354,
+          589
+        ],
+        "target": "橙色密封圈下方的蓝色空气",
+        "action": "同一批示踪粒子随可用体积缩小而变密。",
+        "action_id": "seal"
+      }
+    },
+    {
+      "discovery": "threshold",
+      "why": "解释为什么压了半程仍可能没有送气。",
+      "connection": "气顺出口进胎，随后切到回程看它为什么回不来。",
+      "reveal": {
+        "shot": "threshold",
+        "frames": [
+          624,
+          859
+        ],
+        "target": "泵腔、阀瓣和轮胎侧",
+        "action": "压缩先发生，随后阀瓣离座、空气示踪粒子通过。",
+        "action_id": "threshold"
+      }
+    },
+    {
+      "discovery": "refill",
+      "why": "回答开头的疑问并说清上提的用途。",
+      "connection": "回到手上费力的问题，比较不同筒径。",
+      "reveal": {
+        "shot": "refill",
+        "frames": [
+          894,
+          1129
+        ],
+        "target": "出口和教学进气支路",
+        "action": "阀瓣先闭合，粒子从外界进入扩大的泵腔。",
+        "action_id": "refill"
+      }
+    },
+    {
+      "discovery": "bore",
+      "why": "给打气筒的气量与操作力取舍一个可见解释。",
+      "connection": "切回实物表盘，看同一只车轮的结果。",
+      "reveal": {
+        "shot": "bore",
+        "frames": [
+          1164,
+          1489
+        ],
+        "target": "并列的两只剖开筒、蓝色扫过体积及橙色箭头",
+        "action": "两个活塞移动相同距离，宽筒扫过的体积和气压阻力都更大。",
+        "action_id": "bore"
+      }
+    },
+    {
+      "discovery": "result",
+      "why": "把解释接回给轮胎充气时可实际使用的反馈。",
+      "connection": "让表针在旁白结束后完成一次看得见的上移。",
+      "reveal": {
+        "shot": "result",
+        "frames": [
+          1524,
+          1687
+        ],
+        "target": "连接车轮的气筒底座和胎压表",
+        "action": "视线进入表盘，下一次下压时表针上移后停住。",
+        "action_id": "result"
+      }
+    }
+  ],
+  "modes": [
+    "问题驱动",
+    "方案对比",
+    "因果追踪"
+  ],
+  "series_value": "观众能在熟悉的小工具里看见操作手感由什么结构决定。"
+}

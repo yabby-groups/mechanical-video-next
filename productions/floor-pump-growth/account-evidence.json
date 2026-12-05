@@ -1,0 +1,95 @@
+{
+  "version": 3,
+  "observed_at": "2026-12-04T22:31:00+08:00",
+  "sources": {
+    "review": {
+      "path": "../../docs/plans/operations-growth-review-20261204.md",
+      "sha256": "180045ab3e5f96b9edf7001d1412e9b4c1d42cafa35650b0a5cf2369d9a13e16"
+    },
+    "douyin": {
+      "path": "../../docs/plans/evidence/operations-20261204/douyin-works.xlsx",
+      "sha256": "2381082a3992a5d81a2a7d99b4b3f0494a2ccbf297da0fbdb3e599eed87ed8c3"
+    },
+    "xhs": {
+      "path": "../../docs/plans/evidence/operations-20261204/xhs-works.xlsx",
+      "sha256": "a757aae384efc4b95ce86b592344cedd9ccf07e8164cf024f511b26bd5132fc6"
+    }
+  },
+  "observations": [],
+  "accounts": {
+    "douyin": {
+      "follows_net": 20,
+      "follows_gross": 23,
+      "unfollows": 3
+    },
+    "xiaohongshu": {
+      "follows_net": 27
+    }
+  },
+  "decision": {
+    "topic": "floor-pump",
+    "primary_platform": "douyin",
+    "mode": "exploration",
+    "decided_at": "2026-12-04T23:34:44+08:00",
+    "evidence_ids": [
+      "review",
+      "douyin",
+      "xhs"
+    ],
+    "stock_hypothesis": "沿用观众已熟悉的拆解日常机构，说明轮胎升压前后为何手感变化。",
+    "growth_hypothesis": "可复述的使用经验与粗细筒的取舍能给看过单条的新观众持续关注的理由。",
+    "verification": "抖音主验。按实际发布龄期记录 24 小时、72 小时和 7 天的归因新增关注及每千播放归因新增关注。以皂液泵作转化参照，放映机作高留存反例。",
+    "uncertainty": "新题缺粉丝分层留存和非粉丝曝光。近期公开作品导出未搜到同题，历史下架或未覆盖的记录未知。",
+    "operating_goal": {
+      "stage": "恢复每周净增",
+      "objective": "提高同龄抖音作品的实际归因新增关注",
+      "core_audience_evidence": "皂液泵约 47 小时有 8 个归因关注，放映机约 49 小时有 1 个。",
+      "metric": "归因新增关注和每千播放归因关注",
+      "reason": "近一周抖音净增由 29 降至 20，两周各取关 3 个。",
+      "evidence_ids": [
+        "review",
+        "douyin"
+      ]
+    },
+    "supporting_observations": [
+      {
+        "platform": "xiaohongshu",
+        "finding": "皂液泵 525 观看有 19 个关注，提供实用问题的旁证。",
+        "evidence_ids": [
+          "review",
+          "xhs"
+        ]
+      }
+    ],
+    "compared": [
+      {
+        "topic": "floor-pump",
+        "content": "日常手感变化可以接到活塞、止回和筒径选用。",
+        "feasibility": "有原厂零件图、已核证循环和新增筒径对照。",
+        "disposition": "本集采用"
+      },
+      {
+        "topic": "toilet-trap",
+        "content": "冲完留下的水能隔开气体，有实用价值，近期已有进水阀作品。",
+        "feasibility": "现有候选含卫生基础设施历史。",
+        "disposition": "后移，避免连续覆盖马桶应用"
+      },
+      {
+        "topic": "torque",
+        "content": "一声响之后还能继续加力，有使用取舍。",
+        "feasibility": "现有精细模型可复用，已审素材还包括局部修复。",
+        "disposition": "排入后续五金组选题"
+      }
+    ],
+    "portfolio": [
+      {
+        "topic": "floor-pump",
+        "role": "core",
+        "stock_hypothesis": "用生活动作连到内部结构。",
+        "growth_hypothesis": "用气量与省力的对照交付可迁移知识。",
+        "mechanical_discovery": "胎压越高，排气需要越高的筒内压力。同样压差下，较细的活塞承受的气压阻力较小。",
+        "verification": "抖音主验。按实际发布龄期记录 24 小时、72 小时和 7 天的归因新增关注及每千播放归因新增关注。以皂液泵作转化参照，放映机作高留存反例。"
+      }
+    ]
+  }
+}
