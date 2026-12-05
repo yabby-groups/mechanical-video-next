@@ -27,6 +27,8 @@ uv run python -m mechanical_video_next produce --next-topic --account-evidence p
 
 旧版证据仍可验证历史单集。默认选题入口遇到旧决定会提示复审，新增抖音观测晚于已审证据也会提示复审。较新的辅助平台观察可继续供复盘参考。
 
+默认运营归档里的本地视频已移走时，立项结果在 `unavailable_local_media` 报告对应条目，保留独立核验的运营指标并提示复审。显式传入的归档及仍在磁盘的文件继续核对完整绑定。
+
 调用从 `workflow.main` 到 `topic_selection.review`，由 `feedback` 读取并汇总完整历史、两周组合及 24/72/168 小时实测窗口。入口在结果最前面提供 [创作纲领](../../CREATIVE_MANIFESTO.md) 全文及 [用户参考案例](../../references/creative-cases.md)。Producer 继续开展内容研究，选中后由 `product_research.topic_handoff` 附上具体型号及动作的检索线索。将入口返回的 `episode_topic_selection` 放入新片联合时间轴的 `creative.topic_selection`。正式入口在 `load_joint_edit` 校验决定、证据内容和哈希。历史时间轴仍按原契约运行。
 
 候选的 `production_basis` 列出同题已登记资产、资产查找顺序及可继续展开的视觉发现。对照资料、使用范围和镜头需求核实资产后，用选定产品的观察、设计取舍和视觉证据安排片长。 [视觉资产注册](../visual-assets.md)

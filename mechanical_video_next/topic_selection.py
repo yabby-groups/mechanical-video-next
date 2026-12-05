@@ -304,17 +304,35 @@ def review(args):
     evidence_path = args.account_evidence or (ACCOUNT_EVIDENCE if ACCOUNT_EVIDENCE.is_file() else None)
     evidence, evidence_observations = read_account_evidence(evidence_path) if evidence_path else ({}, [])
     roots = {source.resolve(): source.parent for source in evidence_observations}
+    explicit_paths = {source.resolve() for source in args.observations or []}
     paths = {source.resolve(): source for source in [*evidence_observations, *(args.observations or [])]}
     if not paths and OBSERVATIONS.is_file():
         paths = {OBSERVATIONS.resolve(): OBSERVATIONS}
     records = []
+    unavailable_media = []
     seen = set()
     for resolved, source in paths.items():
         data = json.loads(source.read_text())
         if not isinstance(data, list):
             raise ValueError(f'{source} must contain a list of feedback observations')
         for row in data:
-            observation = feedback.ingest(row, root=roots.get(resolved, Path('.')))
+            root = roots.get(resolved, Path('.'))
+            try:
+                observation = feedback.ingest(row, root=root)
+            except ValueError as error:
+                media = row.get('local_media') or {}
+                if (args.account_evidence or resolved in explicit_paths
+                        or str(error) != 'Missing or changed local_media binding'
+                        or not media.get('path') or not media.get('sha256')
+                        or (root / media['path']).exists()):
+                    raise
+                # The built-in archive can outlive its local analysis copies.
+                # Keep platform measurements without reusing those picture claims.
+                metrics = {key: value for key, value in row.items()
+                           if key not in {'local_media', 'creative_features'}}
+                observation = feedback.ingest(metrics, root=root)
+                unavailable_media.append(dict(platform=row['platform'], video_id=row['video_id'],
+                                              path=media['path'], source=str(source)))
             key = json.dumps(observation, sort_keys=True, ensure_ascii=False)
             if key not in seen:
                 records.append(observation)
@@ -353,6 +371,8 @@ def review(args):
         account_observations=evidence.get('accounts', 'UNKNOWN'),
         audience_strategy=evidence.get('strategy', 'UNKNOWN'),
     )
+    if unavailable_media:
+        result['unavailable_local_media'] = unavailable_media
     experience_path = getattr(args, 'content_experience', None) or content_experience.STORE
     experience_rows = []
     if experience_path.is_file():
@@ -385,7 +405,8 @@ def review(args):
     if unified:
         cutoff = datetime.fromisoformat(evidence['observed_at'])
         current = bool(
-            decision['topic'] in candidate_ids
+            not unavailable_media
+            and decision['topic'] in candidate_ids
             and all(row['topic'] in candidate_ids for row in decision['portfolio'])
             and channel_day(evidence['observed_at']) <= as_of
             and all(row['platform'] != PRIMARY_PLATFORM or not row.get('observed_at')

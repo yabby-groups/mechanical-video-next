@@ -2,7 +2,7 @@
 
 「君哥拆机器」拆开机器，发现那些不可思议的机械设计。
 
-从选题出发，查清具体型号的结构与动作，联合编写旁白、分镜和动画，再完成配音、字幕、剪辑和混音。新片以原创三维机械画面为主，按知识表达需要使用二维和分层动画。 [制作契约](docs/production-contract.md)
+从选题出发，研究值得讲的知识、设计和故事，写成完整文案，再核实入片的型号、结构及动作。按各段知识编排原创三维、二维或分层画面，完成配音、字幕、剪辑和混音。 [制作契约](docs/production-contract.md)
 
 ## 发现和选择下一题
 
@@ -11,7 +11,7 @@ uv run python -m mechanical_video_next produce --next-topic
 uv run python -m mechanical_video_next produce --next-topic '咔嗒式扭矩扳手'
 ```
 
-第一条命令把 [创作纲领](CREATIVE_MANIFESTO.md) 和 [用户参考案例](references/creative-cases.md) 的正文交给当前会话，同时读取候选、历史比较、上次取舍和双平台选题组合。Producer 用近期运营和外部研究更新证据，完成本轮比较后定题并开展内容研究，撰写完整文案后再编排分镜。第二条用于用户已点题的情况。台账维护、最新研究和 20 条候选见 [选题台账](docs/topics/README.md)。
+第一条命令把创作纲领、用户原作和项目成片案例的正文交给当前会话，同时读取候选、历史比较、上次取舍和双平台选题组合。Producer 用近期运营和外部研究更新证据，完成本轮比较后定题并开展内容研究，撰写完整文案后再编排分镜。第二条用于用户已点题的情况。 [创作纲领](CREATIVE_MANIFESTO.md) · [创作案例](references/creative-cases.md) · [选题台账](docs/topics/README.md)
 
 ## 生产一集
 

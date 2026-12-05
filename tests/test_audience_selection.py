@@ -3,12 +3,45 @@ import tempfile
 import unittest
 from pathlib import Path
 from types import SimpleNamespace
+from unittest.mock import patch
 
 from mechanical_video_next import feedback, topic_selection
 from scripts.common import filehash
 
 
 class AudienceSelectionTests(unittest.TestCase):
+    def test_default_archive_retains_metrics_when_local_video_was_removed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            local = root / 'local.mp4'
+            local.write_bytes(b'original')
+            observations = root / 'observations.json'
+            observations.write_text(json.dumps([dict(
+                platform='douyin', video_id='one', views=800, attributed_followers=3,
+                local_media=dict(path=local.name, sha256=filehash(local)),
+            )]))
+            document = root / 'account.json'
+            document.write_text(json.dumps(dict(
+                version=3, observed_at='2026-12-04T22:00:00+08:00', sources={},
+                observations=[dict(path=observations.name, sha256=filehash(observations))],
+            )))
+            args = SimpleNamespace(topic_register=None, account_evidence=None, observations=[],
+                                   as_of=None, next_topic='',
+                                   content_experience=root / 'absent-experience.json')
+            with patch.object(topic_selection, 'ACCOUNT_EVIDENCE', document):
+                self.assertNotIn('unavailable_local_media', topic_selection.review(args))
+                local.write_bytes(b'changed')
+                with self.assertRaisesRegex(ValueError, 'local_media binding'):
+                    topic_selection.review(args)
+                local.unlink()
+                result = topic_selection.review(args)
+                self.assertEqual(result['account_history'][0]['lifetime']['attributed_followers'], 3)
+                self.assertEqual(result['unavailable_local_media'][0]['video_id'], 'one')
+                self.assertTrue(result['decision_needs_review'])
+                args.account_evidence = document
+                with self.assertRaisesRegex(ValueError, 'local_media binding'):
+                    topic_selection.review(args)
+
     def test_separate_lifetime_and_segmented_same_age(self):
         start = dict(video_id='id', account_id='a', platform='douyin',
                      published_at='2026-11-01T10:00:00+08:00',
