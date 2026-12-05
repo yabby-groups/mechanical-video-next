@@ -1,6 +1,6 @@
 {
   "title": "马桶冲完，为什么还要留一汪水？",
-  "output": "马桶冲完为什么还要留一汪水.mp4",
+  "output": "马桶冲完为什么还要留一汪水-观众体验修订版.mp4",
   "composition": "ffmpeg",
   "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
   "timeline": "timeline.json",
@@ -9,13 +9,14 @@
   "shots": [
     {
       "id": "flush",
-      "scene": "scene.py",
+      "scene": "scene_revision.py",
       "scene_shot": 0,
       "frames": 283,
       "scene_inputs": [
         "../../blender/cinematic.py",
         "../quarter-turn-faucet/scene.py",
-        "visual-clock.json"
+        "visual-clock.json",
+        "scene.py"
       ],
       "labels": [
         [
@@ -120,14 +121,15 @@
     },
     {
       "id": "london",
-      "scene": "scene_london.py",
+      "scene": "scene_revision.py",
       "scene_shot": 5,
       "frames": 487,
       "scene_inputs": [
         "../../blender/cinematic.py",
         "../quarter-turn-faucet/scene.py",
         "visual-clock.json",
-        "scene.py"
+        "scene.py",
+        "scene_london.py"
       ],
       "labels": [
         [
@@ -137,8 +139,13 @@
         ],
         [
           8.116666666666667,
-          16.113333333333333,
+          13.803333333333335,
           "沿河截流　·　污水向下游"
+        ],
+        [
+          13.803333333333335,
+          16.113333333333333,
+          "街下干管与住宅支管　·　示意"
         ]
       ]
     },
@@ -190,19 +197,35 @@
     },
     {
       "id": "refill",
-      "scene": "scene.py",
+      "scene": "scene_revision.py",
       "scene_shot": 8,
       "frames": 538,
       "scene_inputs": [
         "../../blender/cinematic.py",
         "../quarter-turn-faucet/scene.py",
-        "visual-clock.json"
+        "visual-clock.json",
+        "scene.py"
       ],
       "labels": [
         [
           0.15,
-          11.2,
+          3.43,
           "补水路线　·　剖面示意"
+        ],
+        [
+          3.43,
+          5.21,
+          "补水细管"
+        ],
+        [
+          5.21,
+          7.35,
+          "细管送水进入溢流管"
+        ],
+        [
+          7.35,
+          9.28,
+          "溢流通道通向便池"
         ],
         [
           11.2,
@@ -216,19 +239,30 @@
     },
     {
       "id": "return",
-      "scene": "scene.py",
+      "scene": "scene_revision.py",
       "scene_shot": 9,
       "frames": 431,
       "scene_inputs": [
         "../../blender/cinematic.py",
         "../quarter-turn-faucet/scene.py",
-        "visual-clock.json"
+        "visual-clock.json",
+        "scene.py"
       ],
       "labels": [
         [
           0.15,
+          6.71,
+          "排水时弯管满水"
+        ],
+        [
+          6.71,
+          8.55,
+          "空气进入　·　水柱断开"
+        ],
+        [
+          8.55,
           14.246666666666668,
-          "排水、进气、恢复水封"
+          "补水后恢复水封"
         ]
       ],
       "mechanics": {

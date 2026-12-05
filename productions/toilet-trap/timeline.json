@@ -803,14 +803,14 @@
   "creative": {
     "question": "马桶冲完，为什么还要留一汪水？",
     "phenomenon": "便池水面猛降后回升。",
-    "decision": "跟水跨到软管和城市排水，再逆着空气回家。",
+    "decision": "把手动作接同角度剖面，沿住宅支管从截流工程切回室内，在水箱特写中标清细管与溢流通道，结尾让水柱断开与字幕靠近。",
     "research": {
       "path": "research.md",
       "sha256": "726753f056c406f93b88d3fe6d7e08db6d7f4fab432425edadb0ac9e004b5038"
     },
     "treatment": {
       "path": "treatment.md",
-      "sha256": "7e3cbc3f09987e729fbd8f45504c640f69f876fe3ddf7231530c6db131214aaa"
+      "sha256": "692d7231738aff0a1d3d4864c48b73880d655fa5f38444aa1dfa223d10ce2275"
     },
     "discoveries": [
       {

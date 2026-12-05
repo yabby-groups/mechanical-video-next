@@ -4,7 +4,7 @@
     "sha256": "726753f056c406f93b88d3fe6d7e08db6d7f4fab432425edadb0ac9e004b5038"
   },
   "shots": {
-    "30572d7373c0f731246553e6751299a1c177a033326a4f7a98a4f889cbaf51a0": {
+    "bfa2d7a4a5d7f69c8e5ace85e0e2f47a7e91c4ebe4102514f5995a59e67ea9d5": {
       "kind": "auxiliary",
       "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
     },
@@ -89,7 +89,7 @@
       "kind": "auxiliary",
       "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
     },
-    "b7e100f520114f2cfc7465a3e87a5092152668525e6cccf9ffae4167a36a1a9a": {
+    "1869a5457fc21e0d01aa41c67ab5a4f1343e2ef1a9a96b9c2958e7559f5f702b": {
       "kind": "auxiliary",
       "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
     },
@@ -101,7 +101,7 @@
       "kind": "auxiliary",
       "basis": "外观与工作状态定性说明，或独立科学及历史示意。"
     },
-    "e1a0e6f4c0fa5536e7d4d8b9318b03656c86ab8064dcaa7060ae598722bbbb24": {
+    "1f75e9cf2b0f124155f55625d0f945e72f19f6d455390668978440e9c45ae711": {
       "kind": "core",
       "relations": {
         "trap": {
@@ -133,7 +133,7 @@
         }
       }
     },
-    "40e110f18d7518562347804e83ac7859d5cfa4df7c3f709a78994986d07ac58f": {
+    "d7b1aad592073a237a703e2dc3eac9894c100f427e39e5906dfe0d7bc363e238": {
       "kind": "core",
       "relations": {
         "trap": {
