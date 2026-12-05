@@ -1,0 +1,587 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "use",
+        "start_frame": 0,
+        "end_frame": 210,
+        "source_start_frame": 0,
+        "action_views": {
+          "use": 0
+        }
+      },
+      {
+        "id": "pressure",
+        "start_frame": 210,
+        "end_frame": 480,
+        "source_start_frame": 0,
+        "action_views": {
+          "pressure": 0
+        }
+      },
+      {
+        "id": "seal",
+        "start_frame": 480,
+        "end_frame": 750,
+        "source_start_frame": 0,
+        "action_views": {
+          "seal": 0
+        }
+      },
+      {
+        "id": "threshold",
+        "start_frame": 750,
+        "end_frame": 1020,
+        "source_start_frame": 0,
+        "action_views": {
+          "threshold": 0
+        }
+      },
+      {
+        "id": "refill",
+        "start_frame": 1020,
+        "end_frame": 1290,
+        "source_start_frame": 0,
+        "action_views": {
+          "refill": 0
+        }
+      },
+      {
+        "id": "bore",
+        "start_frame": 1290,
+        "end_frame": 1650,
+        "source_start_frame": 0,
+        "action_views": {
+          "bore": 0
+        }
+      },
+      {
+        "id": "result",
+        "start_frame": 1650,
+        "end_frame": 1920,
+        "source_start_frame": 0,
+        "action_views": {
+          "result": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "use",
+        "start_frame": 0,
+        "end_frame": 210,
+        "source_start_frame": 0,
+        "source": {
+          "path": "../floor-pump/scene.py",
+          "sha256": "71757487934b5be7caf4fb307e315a29a49a8596f21885678b8f08cbfd1b5d4b"
+        },
+        "start_state": "轮胎、气筒手柄与软管",
+        "end_state": "手柄完成下压再上提，轮胎持续接在软管上。",
+        "curve": "按源动画的实际帧推进。",
+        "constraints": "独立核对参与解释的可见部件。"
+      },
+      {
+        "id": "pressure",
+        "start_frame": 210,
+        "end_frame": 480,
+        "source_start_frame": 0,
+        "source": {
+          "path": "../floor-pump/scene.py",
+          "sha256": "71757487934b5be7caf4fb307e315a29a49a8596f21885678b8f08cbfd1b5d4b"
+        },
+        "start_state": "同位移下的开阀时机",
+        "end_state": "低回压侧较早打开，高回压侧继续压缩才打开。",
+        "curve": "按源动画的实际帧推进。",
+        "constraints": "独立核对参与解释的可见部件。"
+      },
+      {
+        "id": "seal",
+        "start_frame": 480,
+        "end_frame": 750,
+        "source_start_frame": 0,
+        "source": {
+          "path": "../floor-pump/scene.py",
+          "sha256": "71757487934b5be7caf4fb307e315a29a49a8596f21885678b8f08cbfd1b5d4b"
+        },
+        "start_state": "橙色密封圈下方的蓝色空气",
+        "end_state": "同一批示踪粒子随可用体积缩小而变密。",
+        "curve": "按源动画的实际帧推进。",
+        "constraints": "独立核对参与解释的可见部件。"
+      },
+      {
+        "id": "threshold",
+        "start_frame": 750,
+        "end_frame": 1020,
+        "source_start_frame": 0,
+        "source": {
+          "path": "../floor-pump/scene.py",
+          "sha256": "71757487934b5be7caf4fb307e315a29a49a8596f21885678b8f08cbfd1b5d4b"
+        },
+        "start_state": "泵腔、阀瓣和轮胎侧",
+        "end_state": "压缩先发生，随后阀瓣离座、空气示踪粒子通过。",
+        "curve": "按源动画的实际帧推进。",
+        "constraints": "独立核对参与解释的可见部件。"
+      },
+      {
+        "id": "refill",
+        "start_frame": 1020,
+        "end_frame": 1290,
+        "source_start_frame": 0,
+        "source": {
+          "path": "../floor-pump/scene_return.py",
+          "sha256": "a2bc489ecf2011bf4428e87f883d2aaee776d7f39d6a7129b5c4d34d9205bf76"
+        },
+        "start_state": "出口和教学进气支路",
+        "end_state": "阀瓣先闭合，粒子从外界进入扩大的泵腔。",
+        "curve": "按源动画的实际帧推进。",
+        "constraints": "独立核对参与解释的可见部件。"
+      },
+      {
+        "id": "bore",
+        "start_frame": 1290,
+        "end_frame": 1650,
+        "source_start_frame": 0,
+        "source": {
+          "path": "bore_scene.py",
+          "sha256": "c61047d965d23915583cc9bc85fbd7f66d1f371d8a144427d2a3fa1b627bcb51"
+        },
+        "start_state": "并列的两只剖开筒、蓝色扫过体积及橙色箭头",
+        "end_state": "两个活塞移动相同距离，宽筒扫过的体积和气压阻力都更大。",
+        "curve": "按源动画的实际帧推进。",
+        "constraints": "独立核对参与解释的可见部件。"
+      },
+      {
+        "id": "result",
+        "start_frame": 1650,
+        "end_frame": 1920,
+        "source_start_frame": 0,
+        "source": {
+          "path": "../floor-pump/scene.py",
+          "sha256": "71757487934b5be7caf4fb307e315a29a49a8596f21885678b8f08cbfd1b5d4b"
+        },
+        "start_state": "车轮旁的泵与底座压力表",
+        "end_state": "完整泵送回合与表针增量同框。",
+        "curve": "按源动画的实际帧推进。",
+        "constraints": "独立核对参与解释的可见部件。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "use-1",
+        "text": "给自行车打气，头几下很轻。",
+        "knowledge_ids": [
+          "use"
+        ],
+        "start_frame": 4,
+        "deadline_frame": 100
+      },
+      {
+        "id": "use-2",
+        "text": "怎么越往后，打气筒越难压？",
+        "knowledge_ids": [
+          "use"
+        ],
+        "start_frame": 100,
+        "deadline_frame": 207
+      },
+      {
+        "id": "pressure-1",
+        "text": "同一只筒，接上胎压不同的车轮。",
+        "knowledge_ids": [
+          "pressure"
+        ],
+        "start_frame": 213,
+        "deadline_frame": 325
+      },
+      {
+        "id": "pressure-2",
+        "text": "两边一起压。左边已经送气，右边还要再压一段。",
+        "knowledge_ids": [
+          "pressure"
+        ],
+        "start_frame": 325,
+        "deadline_frame": 477
+      },
+      {
+        "id": "seal-1",
+        "text": "筒里有个活塞，边上一圈密封。",
+        "knowledge_ids": [
+          "seal"
+        ],
+        "start_frame": 483,
+        "deadline_frame": 608
+      },
+      {
+        "id": "seal-2",
+        "text": "空气被挤进更小的空间，气压就升上去。",
+        "knowledge_ids": [
+          "seal"
+        ],
+        "start_frame": 608,
+        "deadline_frame": 746
+      },
+      {
+        "id": "threshold-1",
+        "text": "刚开始压，出口还是关着的。",
+        "knowledge_ids": [
+          "threshold"
+        ],
+        "start_frame": 753,
+        "deadline_frame": 855
+      },
+      {
+        "id": "threshold-2",
+        "text": "筒里的气压得高过胎压，压差够了，才顶得开它。",
+        "knowledge_ids": [
+          "threshold"
+        ],
+        "start_frame": 855,
+        "deadline_frame": 1019
+      },
+      {
+        "id": "refill-1",
+        "text": "一回拉，筒里压力下降，出口就关了。",
+        "knowledge_ids": [
+          "refill"
+        ],
+        "start_frame": 1023,
+        "deadline_frame": 1146
+      },
+      {
+        "id": "refill-2",
+        "text": "胎里的气留住了，外面的气补进筒里。",
+        "knowledge_ids": [
+          "refill"
+        ],
+        "start_frame": 1146,
+        "deadline_frame": 1285
+      },
+      {
+        "id": "bore-1",
+        "text": "如果要打到同样的压力呢？",
+        "knowledge_ids": [
+          "bore"
+        ],
+        "start_frame": 1294,
+        "deadline_frame": 1407
+      },
+      {
+        "id": "bore-2",
+        "text": "压一样长，细筒扫过的空间小一些。",
+        "knowledge_ids": [
+          "bore"
+        ],
+        "start_frame": 1407,
+        "deadline_frame": 1527
+      },
+      {
+        "id": "bore-3",
+        "text": "可气压顶住的面积也小，手上就省力。",
+        "knowledge_ids": [
+          "bore"
+        ],
+        "start_frame": 1527,
+        "deadline_frame": 1645
+      },
+      {
+        "id": "result-1",
+        "text": "同一把筒，胎压越高，越难往下压。",
+        "knowledge_ids": [
+          "result"
+        ],
+        "start_frame": 1652,
+        "deadline_frame": 1770
+      },
+      {
+        "id": "result-2",
+        "text": "手感只能当个提示，打到多少，看表。",
+        "knowledge_ids": [
+          "result"
+        ],
+        "start_frame": 1770,
+        "deadline_frame": 1893
+      }
+    ],
+    "frame_count": 1920
+  },
+  "pacing": {
+    "use": {
+      "watch_task": "轮胎、气筒手柄与软管",
+      "camera_reason": "保留足以定位当前动作的部件和参照物。",
+      "mechanical_event": "手柄完成下压再上提，轮胎持续接在软管上。",
+      "exit_condition": "本段状态差异已可见。",
+      "increments": [],
+      "observation": [
+        {
+          "frames": [
+            0,
+            210
+          ],
+          "task": "轮胎、气筒手柄与软管",
+          "evidence": "手柄完成下压再上提，轮胎持续接在软管上。"
+        }
+      ],
+      "events": []
+    },
+    "pressure": {
+      "watch_task": "同位移下的开阀时机",
+      "camera_reason": "保留足以定位当前动作的部件和参照物。",
+      "mechanical_event": "低回压侧较早打开，高回压侧继续压缩才打开。",
+      "exit_condition": "本段状态差异已可见。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    },
+    "seal": {
+      "watch_task": "橙色密封圈下方的蓝色空气",
+      "camera_reason": "保留足以定位当前动作的部件和参照物。",
+      "mechanical_event": "同一批示踪粒子随可用体积缩小而变密。",
+      "exit_condition": "本段状态差异已可见。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    },
+    "threshold": {
+      "watch_task": "泵腔、阀瓣和轮胎侧",
+      "camera_reason": "保留足以定位当前动作的部件和参照物。",
+      "mechanical_event": "压缩先发生，随后阀瓣离座、空气示踪粒子通过。",
+      "exit_condition": "本段状态差异已可见。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    },
+    "refill": {
+      "watch_task": "出口和教学进气支路",
+      "camera_reason": "保留足以定位当前动作的部件和参照物。",
+      "mechanical_event": "阀瓣先闭合，粒子从外界进入扩大的泵腔。",
+      "exit_condition": "本段状态差异已可见。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    },
+    "bore": {
+      "watch_task": "并列的两只剖开筒、蓝色扫过体积及橙色箭头",
+      "camera_reason": "保留足以定位当前动作的部件和参照物。",
+      "mechanical_event": "两个活塞移动相同距离，宽筒扫过的体积和气压阻力都更大。",
+      "exit_condition": "本段状态差异已可见。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    },
+    "result": {
+      "watch_task": "车轮旁的泵与底座压力表",
+      "camera_reason": "保留足以定位当前动作的部件和参照物。",
+      "mechanical_event": "完整泵送回合与表针增量同框。",
+      "exit_condition": "本段状态差异已可见。",
+      "increments": [],
+      "observation": [],
+      "events": []
+    }
+  },
+  "creative": {
+    "question": "自行车打气筒，为什么越打越费劲？",
+    "phenomenon": "轮胎越鼓，给它继续打气通常越费劲。",
+    "decision": "从整机切到同一行程的两种胎压，再沿气路追因，末段用等压差、等行程粗细筒比较回到表盘。",
+    "research": {
+      "path": "research.md",
+      "sha256": "dd920360feace42a72ae0d5f2e808666ad904cd79ddb66c20e771ab86d3d0f8a"
+    },
+    "treatment": {
+      "path": "treatment.json",
+      "sha256": "dcbba2d2a8288c51024f902a80b92f5f1ee962a112d4cb719e1d36b07cbcb095"
+    },
+    "discoveries": [
+      {
+        "id": "pressure",
+        "discovery": "更高的下游压力意味着要建立更高的筒内压力，等截面下压所需力上升。",
+        "relevance": "解释打到后面常常更费劲。",
+        "limitations": "外观参照 PFP-8，内部按定性教学模型表达。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dd920360feace42a72ae0d5f2e808666ad904cd79ddb66c20e771ab86d3d0f8a",
+            "source": "https://openstax.org/books/college-physics-2e/pages/11-3-pressure",
+            "position": "Pressure is force per unit area；结合开阀压差"
+          }
+        ]
+      },
+      {
+        "id": "seal",
+        "discovery": "密封留住一团空气，活塞往下缩小容积，筒内气压升高。",
+        "relevance": "解释下压如何变成更高气压。",
+        "limitations": "外观参照 PFP-8，内部按定性教学模型表达。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dd920360feace42a72ae0d5f2e808666ad904cd79ddb66c20e771ab86d3d0f8a",
+            "source": "https://www.grc.nasa.gov/www/k-12/airplane/aboyle.html",
+            "position": "正文 Boyle’s Law 与被活塞封住的定量气体"
+          }
+        ]
+      },
+      {
+        "id": "threshold",
+        "discovery": "排气需要筒内和下游之间有足够的开启压差。",
+        "relevance": "解释为什么压了半程仍可能没有送气。",
+        "limitations": "外观参照 PFP-8，内部按定性教学模型表达。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dd920360feace42a72ae0d5f2e808666ad904cd79ddb66c20e771ab86d3d0f8a",
+            "source": "https://tameson.com/pages/check-valves",
+            "position": "Working principle / Cracking pressure"
+          }
+        ]
+      },
+      {
+        "id": "refill",
+        "discovery": "回程封住反向出口，扩大的泵腔从外界补气。",
+        "relevance": "回答开头的疑问并说清上提的用途。",
+        "limitations": "外观参照 PFP-8，内部按定性教学模型表达。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dd920360feace42a72ae0d5f2e808666ad904cd79ddb66c20e771ab86d3d0f8a",
+            "source": "https://tameson.com/pages/check-valves",
+            "position": "Working principle / Resealing pressure；结合活塞腔容积变化"
+          }
+        ]
+      },
+      {
+        "id": "bore",
+        "discovery": "两个活塞移动相同距离，宽筒扫过的体积和气压阻力都更大。",
+        "relevance": "给打气筒的气量与操作力取舍一个可见解释。",
+        "limitations": "同压差、等行程的教学对照，忽略摩擦，蓝色体积为扫过的空间。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dd920360feace42a72ae0d5f2e808666ad904cd79ddb66c20e771ab86d3d0f8a",
+            "source": "https://openstax.org/books/college-physics-2e/pages/11-3-pressure",
+            "position": "Pressure as force per unit area"
+          }
+        ]
+      },
+      {
+        "id": "result",
+        "discovery": "底座压力表让用户读取胎压。",
+        "relevance": "把解释接回给轮胎充气时可实际使用的反馈。",
+        "limitations": "外观参照 PFP-8，内部按定性教学模型表达。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "dd920360feace42a72ae0d5f2e808666ad904cd79ddb66c20e771ab86d3d0f8a",
+            "source": "https://www.parktool.com/en-us/product/home-mechanic-floor-pump-pfp-8",
+            "position": "Details / easy-to-read gauge"
+          }
+        ]
+      }
+    ],
+    "topic_selection": {
+      "decision": {
+        "topic": "floor-pump",
+        "primary_platform": "douyin",
+        "mode": "exploration",
+        "decided_at": "2026-12-04T23:34:44+08:00",
+        "evidence_ids": [
+          "review",
+          "douyin",
+          "xhs"
+        ],
+        "stock_hypothesis": "沿用观众已熟悉的拆解日常机构，说明轮胎升压前后为何手感变化。",
+        "growth_hypothesis": "可复述的使用经验与粗细筒的取舍能给看过单条的新观众持续关注的理由。",
+        "verification": "抖音主验。按实际发布龄期记录 24 小时、72 小时和 7 天的归因新增关注及每千播放归因新增关注。以皂液泵作转化参照，放映机作高留存反例。",
+        "uncertainty": "新题缺粉丝分层留存和非粉丝曝光。近期公开作品导出未搜到同题，历史下架或未覆盖的记录未知。",
+        "operating_goal": {
+          "stage": "恢复每周净增",
+          "objective": "提高同龄抖音作品的实际归因新增关注",
+          "core_audience_evidence": "皂液泵约 47 小时有 8 个归因关注，放映机约 49 小时有 1 个。",
+          "metric": "归因新增关注和每千播放归因关注",
+          "reason": "近一周抖音净增由 29 降至 20，两周各取关 3 个。",
+          "evidence_ids": [
+            "review",
+            "douyin"
+          ]
+        },
+        "supporting_observations": [
+          {
+            "platform": "xiaohongshu",
+            "finding": "皂液泵 525 观看有 19 个关注，提供实用问题的旁证。",
+            "evidence_ids": [
+              "review",
+              "xhs"
+            ]
+          }
+        ],
+        "compared": [
+          {
+            "topic": "floor-pump",
+            "content": "日常手感变化可以接到活塞、止回和筒径选用。",
+            "feasibility": "有原厂零件图、已核证循环和新增筒径对照。",
+            "disposition": "本集采用"
+          },
+          {
+            "topic": "toilet-trap",
+            "content": "冲完留下的水能隔开气体，有实用价值，近期已有进水阀作品。",
+            "feasibility": "现有候选含卫生基础设施历史。",
+            "disposition": "后移，避免连续覆盖马桶应用"
+          },
+          {
+            "topic": "torque",
+            "content": "一声响之后还能继续加力，有使用取舍。",
+            "feasibility": "现有精细模型可复用，已审素材还包括局部修复。",
+            "disposition": "排入后续五金组选题"
+          }
+        ],
+        "portfolio": [
+          {
+            "topic": "floor-pump",
+            "role": "core",
+            "stock_hypothesis": "用生活动作连到内部结构。",
+            "growth_hypothesis": "用气量与省力的对照交付可迁移知识。",
+            "mechanical_discovery": "胎压越高，排气需要越高的筒内压力。同样压差下，较细的活塞承受的气压阻力较小。",
+            "verification": "抖音主验。按实际发布龄期记录 24 小时、72 小时和 7 天的归因新增关注及每千播放归因新增关注。以皂液泵作转化参照，放映机作高留存反例。"
+          }
+        ]
+      },
+      "account_evidence": {
+        "path": "account-evidence.json",
+        "sha256": "e37074a3b71d6881b6a05a43dc234646fb9d3fcd42a812fed5f3ef58646946ff"
+      }
+    },
+    "selection_domain": {
+      "primary": "精巧日常机构",
+      "basis": "单作用泵及截面积的力和容积取舍",
+      "intended_audience": "日常骑行或曾给自行车轮胎打气的人"
+    },
+    "operations": {
+      "observations": [
+        {
+          "location": "涨粉目标完成情况",
+          "source": {
+            "path": "../../docs/plans/operations-growth-review-20261204.md",
+            "sha256": "180045ab3e5f96b9edf7001d1412e9b4c1d42cafa35650b0a5cf2369d9a13e16"
+          },
+          "finding": "相近龄期皂液泵归因关注 8 个，放映机 1 个。",
+          "implication": "选日常操作中确实能体会的现象，加一个可以转用的知识。"
+        },
+        {
+          "location": "播放、留存与吸粉",
+          "source": {
+            "path": "../../docs/plans/operations-growth-review-20261204.md",
+            "sha256": "180045ab3e5f96b9edf7001d1412e9b4c1d42cafa35650b0a5cf2369d9a13e16"
+          },
+          "finding": "放映机五秒留存高，归因关注仍低。",
+          "implication": "早段用同画面比较动作和结果，后半把解释接回打气筒怎么选和怎么看。"
+        }
+      ],
+      "hypothesis": "熟悉手感加上可以带走的筒径取舍，可能提高面向新观众的同龄关注转化。",
+      "verification": "抖音主验。按实际发布龄期记录 24 小时、72 小时和 7 天的归因新增关注及每千播放归因新增关注。以皂液泵作转化参照，放映机作高留存反例。",
+      "shot_ids": [
+        "use",
+        "pressure",
+        "bore",
+        "result"
+      ]
+    }
+  }
+}
