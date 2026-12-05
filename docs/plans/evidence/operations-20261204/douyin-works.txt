@@ -1,0 +1,853 @@
+2026-12-04T14:26:02.253Z https://creator.douyin.com/creator-micro/content/manage
+[p1 "抖音创作者中心" | space "君哥拆机器 12 月 4 日数据复盘"(7): 2 managed, 0 untracked — p1* "抖音创作者中心", p2 "小红书创作服务平台"]
+root
+  svg_root
+  container
+    container
+      container
+        button [ref=1, loc=role:button[name="作品发布"]]
+          image
+            svg_root
+          container
+            text "作品发布"
+            image
+              svg_root
+        menu
+          menuitem [ref=2, loc=role:menuitem[name="首页"]]
+            image
+              svg_root
+            text "首页"
+          menuitem [ref=3, loc=role:menuitem[name="内容管理"]]
+            image
+              svg_root
+            text "内容管理"
+          menuitem [ref=4, loc=role:menuitem[name="数据中心"]]
+            image
+              svg_root
+            text "数据中心"
+          menuitem [ref=5, loc=role:menuitem[name="收入变现"]]
+            image
+              svg_root
+            text "收入变现"
+          list_item [ref=6]
+            menuitem [ref=7, loc=role:menuitem[name="创作服务"]]
+              image
+                svg_root
+              text "创作服务"
+              image "chevron_down"
+                svg_root
+      container
+        container
+          image
+          container "智能创作"
+            button [ref=8, loc=role:button[name="首页"]]
+              svg_root
+              text "首页"
+            button [ref=9, loc=role:button[name="AI分身"]]
+              text "AI分身"
+            button [ref=10, loc=role:button[name="随变"]]
+              text "随变"
+            button [ref=11, loc=role:button[name="世界书"]]
+              text "世界书"
+            button [ref=12, loc=role:button[name="造世界"]]
+              text "造世界"
+            button [ref=13, loc=role:button[name="AI工坊"]]
+              text "AI工坊"
+          container
+            button "星光余额 0，打开星光浮层" [ref=14, loc=css:button[aria-label="星光余额 0，打开星光浮层"]]
+              image
+              text "0"
+            container [ref=15]
+        container
+          container
+            container
+              text "内容管理"
+              button [ref=50, loc=role:button[name="作品 (189)"]]
+                text "作品 (189)"
+            container
+              comboboxgrouping [ref=51]
+                text "审核状态"
+                image
+                  svg_root
+              comboboxgrouping [ref=52]
+                text "体裁"
+                image
+                  svg_root
+              comboboxgrouping "Choose date" [ref=53, loc=role:combobox[name="Choose date"]]
+                button "发布日期" [ref=54, loc=css:button[aria-label="发布日期"]]
+                  text "发布日期"
+                  image "chevron_down"
+                    svg_root
+              comboboxgrouping "selected" [ref=55, loc=role:combobox[name="selected"]]
+                image
+                  image
+                    svg_root
+                text "最新发布"
+                image
+                  svg_root
+              container
+                image
+                  image
+                    svg_root
+                textbox [ref=56, loc=css:input[placeholder="搜索作品标题、正文"]]
+                  text "搜索作品标题、正文"
+              button [ref=57, loc=role:button[name="导出数据"]]
+                image
+                text "导出数据"
+              container [ref=58]
+                button [ref=59, loc=role:button[name="合集管理"]]
+                  text "合集管理"
+                  image
+          container [ref=60]
+            container
+              container
+                button "预览作品" [ref=61]
+                  image
+                  text "置顶"
+                  text "02:06"
+                container
+                  container
+                    button [ref=62]
+                      text "修正带没有电机，谁在收底膜？ 白色留在纸上，透明底膜却被卷回壳里。两卷一边变细、一边变粗，所需的转速比一直在变。看接触处的蓝橙标记怎么错开，再看卷芯里的弹指怎么让位，就能顺着这条底膜找到答案。 #修正带 #机械原理 #三维动画 #科普 #君哥拆机器"
+                    container
+                      container
+                        svg_root
+                        text "编辑作品"
+                        svg_root
+                      container
+                        svg_root
+                        text "设置权限"
+                      container
+                        svg_root
+                        text "取消置顶"
+                      button [ref=63]
+                        svg_root
+                        text "分享"
+                      container
+                        svg_root
+                        text "删除作品"
+                  text "2026年11月19日 21:37"
+                  container
+                    container
+                      container "播放"
+                        text "播放"
+                      text "4474"
+                      svg_root
+                    container
+                      container "点赞"
+                        text "点赞"
+                      text "45"
+                      svg_root
+                    container
+                      container "评论"
+                        text "评论"
+                      text "4"
+                      svg_root
+                    container
+                      container "分享"
+                        text "分享"
+                      text "1"
+                      svg_root
+                    container
+                      container "收藏"
+                        text "收藏"
+                      text "7"
+                      svg_root
+                    container
+                      container "完播率"
+                        text "完播率"
+                      text "2.45%"
+                      svg_root
+                    container
+                      container "2秒跳出率"
+                        text "2秒跳出率"
+                      text "26.73%"
+                      svg_root
+                    container
+                      container "吸粉量"
+                        text "吸粉量"
+                      text "7"
+                      svg_root
+              container
+                button "预览作品" [ref=64]
+                  image
+                  text "置顶"
+                  text "00:37"
+                container
+                  container
+                    button [ref=65]
+                      text "棘轮扳手怎么做到一程传力、一程空回？ 咬住时传力，回扳时越齿，再重新咬合。 看懂棘爪，才明白棘轮扳手为什么能来回拧。 日常机械01｜原理教学三维重建，非特定商品实测。AI合成配音，合成机械拟音。 #机械原理 #棘轮扳手 #三维动画 #君哥拆机器"
+                    container
+                      container
+                        svg_root
+                        text "编辑作品"
+                        svg_root
+                      container
+                        svg_root
+                        text "设置权限"
+                      container
+                        svg_root
+                        text "取消置顶"
+                      button [ref=66]
+                        svg_root
+                        text "分享"
+                      container
+                        svg_root
+                        text "删除作品"
+                  text "2026年11月07日 20:24"
+                  container
+                    container
+                      container "播放"
+                        text "播放"
+                      text "8781"
+                      svg_root
+                    container
+                      container "点赞"
+                        text "点赞"
+                      text "52"
+                      svg_root
+                    container
+                      container "评论"
+                        text "评论"
+                      text "4"
+                      svg_root
+                    container
+                      container "分享"
+                        text "分享"
+                      text "4"
+                      svg_root
+                    container
+                      container "收藏"
+                        text "收藏"
+                      text "31"
+                      svg_root
+                    container
+                      container "完播率"
+                        text "完播率"
+                      text "17.05%"
+                      svg_root
+                    container
+                      container "2秒跳出率"
+                        text "2秒跳出率"
+                      text "23.07%"
+                      svg_root
+                    container
+                      container "吸粉量"
+                        text "吸粉量"
+                      text "7"
+                      svg_root
+              container
+                button "预览作品" [ref=67]
+                  image
+                  text "置顶"
+                  text "01:47"
+                container
+                  container
+                    button [ref=68]
+                      text "只转一台电机，喷头竟然斜着走？ 一台管左右，一台管前后？CoreXY 的两台电机可不是这样分工的。沿着皮带，看两路输入怎样配合，让喷头从斜线走成直线。 君哥拆机器 EP03｜三维机械原理示意，非实机测试。 模型来源：Voron Design contributors / Voron 2.4r2。 #3D打印 #机械原理 #CoreXY #三维动画 #君哥拆机器"
+                    container
+                      container
+                        svg_root
+                        text "编辑作品"
+                        svg_root
+                      container
+                        svg_root
+                        text "设置权限"
+                      container
+                        svg_root
+                        text "取消置顶"
+                      button [ref=69]
+                        svg_root
+                        text "分享"
+                      container
+                        svg_root
+                        text "删除作品"
+                  text "2026年10月31日 20:29"
+                  container
+                    container
+                      container "播放"
+                        text "播放"
+                      text "2.3万"
+                      svg_root
+                    container
+                      container "点赞"
+                        text "点赞"
+                      text "346"
+                      svg_root
+                    container
+                      container "评论"
+                        text "评论"
+                      text "25"
+                      svg_root
+                    container
+                      container "分享"
+                        text "分享"
+                      text "56"
+                      svg_root
+                    container
+                      container "收藏"
+                        text "收藏"
+                      text "224"
+                      svg_root
+                    container
+                      container "完播率"
+                        text "完播率"
+                      text "2.85%"
+                      svg_root
+                    container
+                      container "2秒跳出率"
+                        text "2秒跳出率"
+                      text "29.84%"
+                      svg_root
+                    container
+                      container "吸粉量"
+                        text "吸粉量"
+                      text "37"
+                      svg_root
+              container
+                button "预览作品" [ref=70]
+                  image
+                  text "01:56"
+                container
+                  container
+                    button [ref=71]
+                      text "同一只保温瓶，为什么既能保热又能保冷？ 热茶的热往外跑，冰水却从外面吸热。同一个保温瓶，凭什么两头都能保？ 拆开看，内胆和外壳之间有一层抽走了大部分空气的夹层。可热辐射还能穿过真空，所以那层银色瓶壁也有用。最后看瓶口，内塞一拔，热水又多了一处和空气交换热量的地方。 #君哥拆机器 #保温瓶 #真空隔热 #生活科普 #三维动画"
+                    container
+                      container
+                        svg_root
+                        text "编辑作品"
+                        svg_root
+                      container
+                        svg_root
+                        text "设置权限"
+                      container
+                        svg_root
+                        text "作品置顶"
+                      button [ref=72]
+                        svg_root
+                        text "分享"
+                      container
+                        svg_root
+                        text "删除作品"
+                  text "2026年12月04日 21:19"
+                  container
+                    container
+                      text "播放"
+                      text "466"
+                      svg_root
+                    container
+                      text "点赞"
+                      text "5"
+                      svg_root
+                    container
+                      text "评论"
+                      text "1"
+                      svg_root
+                    container
+                      text "分享"
+                      text "0"
+                      svg_root
+                    container
+                      text "收藏"
+                      text "2"
+                      svg_root
+                    container
+                      text "完播率"
+                      text "0.87%"
+                      svg_root
+                    container
+                      text "2秒跳出率"
+                      text "27.12%"
+                      svg_root
+                    container
+                      text "吸粉量"
+                      text "0"
+                      svg_root
+              container
+                button "预览作品" [ref=73]
+                  image
+                  text "01:15"
+                container
+                  button [ref=74]
+                    text "琴键还没抬完，三角钢琴怎么连弹？ 同一个琴键只松一点，再按就能打出第二声。拆开三角钢琴，看看复奏杆怎么托住琴槌，让顶杆赶在下一次按键前回到位。片尾用一小句琴声，把连弹和右踏板的延音连起来听。 #君哥拆机器 #机械原理 #三角钢琴 #三维动画"
+                  container
+                    container
+                      svg_root
+                      text "编辑作品"
+                      svg_root
+                    container
+                      svg_root
+                      text "设置权限"
+                    container
+                      svg_root
+                      text "作品置顶"
+                    button [ref=75]
+                      svg_root
+                      text "分享"
+                    container
+                      svg_root
+                      text "删除作品"
+                  text "2026年12月04日 10:50"
+                  container
+                    container
+                      text "播放"
+                      text "1567"
+                      svg_root
+                    container
+                      text "点赞"
+                      text "31"
+                      svg_root
+                    container
+                      text "评论"
+                      text "0"
+                      svg_root
+                    container
+                      text "分享"
+                      text "2"
+                      svg_root
+                    container
+                      text "收藏"
+                      text "8"
+                      svg_root
+                    container
+                      text "完播率"
+                      text "3.39%"
+                      svg_root
+                    container
+                      text "2秒跳出率"
+                      text "30.7%"
+                      svg_root
+                    container
+                      text "吸粉量"
+                      text "1"
+                      svg_root
+              container
+                button "预览作品" [ref=76]
+                  image
+                  text "01:06"
+                container
+                  button [ref=77]
+                    text "转一下钥匙，钻头怎么就夹在正中间？ 给台钻换钻头，转动夹头钥匙，三个爪就一起收拢。换根更细的钻头，爪尖多走一段，钻柄的中心还在原处。 拆开 Jacobs 6A-33 看看。钥匙带动外齿圈和里面的螺母。螺母推动三个爪沿斜孔滑动，爪尖一边伸出，一边往中心靠。最后还有一个拆装细节。三个爪背面的牙位各有偏移，装回时得认准顺序。 #君哥拆机器 #三爪钻夹头 #机械原理 #五金工具 #三维动画"
+                  container
+                    container
+                      svg_root
+                      text "编辑作品"
+                      svg_root
+                    container
+                      svg_root
+                      text "设置权限"
+                    container
+                      svg_root
+                      text "作品置顶"
+                    button [ref=78]
+                      svg_root
+                      text "分享"
+                    container
+                      svg_root
+                      text "删除作品"
+                  text "2026年12月03日 10:55"
+                  container
+                    container
+                      text "播放"
+                      text "1950"
+                      svg_root
+                    container
+                      text "点赞"
+                      text "19"
+                      svg_root
+                    container
+                      text "评论"
+                      text "0"
+                      svg_root
+                    container
+                      text "分享"
+                      text "2"
+                      svg_root
+                    container
+                      text "收藏"
+                      text "13"
+                      svg_root
+                    container
+                      text "完播率"
+                      text "1.6%"
+                      svg_root
+                    container
+                      text "2秒跳出率"
+                      text "31.05%"
+                      svg_root
+                    container
+                      text "吸粉量"
+                      text "1"
+                      svg_root
+              container
+                button "预览作品" [ref=79]
+                  image
+                  text "01:11"
+                container
+                  button [ref=80]
+                    text "放映机一直转，胶片为什么一格一停？ 盯住画框。老式放映机的主动盘一直在转，镜头前的胶片却走一格、停一下。 拆开看这两处动作。白色拨销进槽，推着蓝色槽轮转四分之一圈，胶片刚好前进一格。白销离开后，黄盘的圆边贴着蓝轮的凹弧，让这一格稳稳停在片门前。 画面为原创三维原理示意。 #君哥拆机器 #胶片放映机 #槽轮机构 #机械原理 #三维动画"
+                  container
+                    container
+                      svg_root
+                      text "编辑作品"
+                      svg_root
+                    container
+                      svg_root
+                      text "设置权限"
+                    container
+                      svg_root
+                      text "作品置顶"
+                    button [ref=81]
+                      svg_root
+                      text "分享"
+                    container
+                      svg_root
+                      text "删除作品"
+                  text "2026年12月02日 21:26"
+                  container
+                    container
+                      text "播放"
+                      text "1062"
+                      svg_root
+                    container
+                      text "点赞"
+                      text "16"
+                      svg_root
+                    container
+                      text "评论"
+                      text "1"
+                      svg_root
+                    container
+                      text "分享"
+                      text "1"
+                      svg_root
+                    container
+                      text "收藏"
+                      text "6"
+                      svg_root
+                    container
+                      text "完播率"
+                      text "6.87%"
+                      svg_root
+                    container
+                      text "2秒跳出率"
+                      text "21.35%"
+                      svg_root
+                    container
+                      text "吸粉量"
+                      text "1"
+                      svg_root
+              container
+                button "预览作品" [ref=82]
+                  image
+                  text "01:02"
+                container
+                  button [ref=83]
+                    text "跟着鼓点，拆开一颗山地车花鼓 飞轮抽出来，塔基沿轴滑开，两圈 36 齿棘轮露出来。听到下一轮鼓点，看铜色棘轮怎么后退、弹回，再跟蓝色棘轮接上。 这次把 DT Swiss 350 山地车花鼓的拆解、越齿和回装做成了一条纯音乐三维动画。 #君哥拆机器 #山地车 #花鼓拆解 #机械卡点 #三维动画"
+                  container
+                    container
+                      svg_root
+                      text "编辑作品"
+                      svg_root
+                    container
+                      svg_root
+                      text "设置权限"
+                    container
+                      svg_root
+                      text "作品置顶"
+                    button [ref=84]
+                      svg_root
+                      text "分享"
+                    container
+                      svg_root
+                      text "删除作品"
+                  text "2026年12月02日 11:13"
+                  container
+                    container
+                      text "播放"
+                      text "237"
+                      svg_root
+                    container
+                      text "点赞"
+                      text "3"
+                      svg_root
+                    container
+                      text "评论"
+                      text "1"
+                      svg_root
+                    container
+                      text "分享"
+                      text "0"
+                      svg_root
+                    container
+                      text "收藏"
+                      text "2"
+                      svg_root
+                    container
+                      text "完播率"
+                      text "4.03%"
+                      svg_root
+                    container
+                      text "2秒跳出率"
+                      text "39.46%"
+                      svg_root
+                    container
+                      text "吸粉量"
+                      text "1"
+                      svg_root
+              container
+                button "预览作品" [ref=85]
+                  image
+                  text "01:25"
+                container
+                  button [ref=86]
+                    text "一个喷嘴，3D打印机怎么在同一层换色？ 五路线材轮流进一个喷嘴，换色时哪根先动？ 拆开 Prusa MMU3 看一遍。旧线先退出，给横移的选择器让路。选中下一路后，压料轴承把那根线压到送料轮上，新线才会被送往打印头。 喷嘴里还有上一个颜色，所以打印头会先去旁边的小塔挤一段，再回到零件上继续打。 #君哥拆机器 #3D打印 #多色打印 #机械原理 #三维动画"
+                  container
+                    container
+                      svg_root
+                      text "编辑作品"
+                      svg_root
+                    container
+                      svg_root
+                      text "设置权限"
+                    container
+                      svg_root
+                      text "作品置顶"
+                    button [ref=87]
+                      svg_root
+                      text "分享"
+                    container
+                      svg_root
+                      text "删除作品"
+                  text "2026年12月01日 20:09"
+                  container
+                    container
+                      text "播放"
+                      text "2002"
+                      svg_root
+                    container
+                      text "点赞"
+                      text "26"
+                      svg_root
+                    container
+                      text "评论"
+                      text "4"
+                      svg_root
+                    container
+                      text "分享"
+                      text "2"
+                      svg_root
+                    container
+                      text "收藏"
+                      text "3"
+                      svg_root
+                    container
+                      text "完播率"
+                      text "6.7%"
+                      svg_root
+                    container
+                      text "2秒跳出率"
+                      text "29.61%"
+                      svg_root
+                    container
+                      text "吸粉量"
+                      text "2"
+                      svg_root
+              container
+                button "预览作品" [ref=88]
+                  image
+                  text "01:32"
+                container
+                  button [ref=89]
+                    text "马桶水箱怎么知道该停水了？ 水位一到，浮杯只抬了一点，自来水就停了。那点浮力，怎么关得住进水？ 把阀盖剖开看。浮杯带动摇臂关掉小小的泄压口，水压随后把橡胶膜片压回阀座。下次听见水箱一直进水，先看水面有没有从溢流管口边缘漫进去。 画面为原创三维原理示意。 #君哥拆机器 #马桶进水阀 #机械原理 #三维动画"
+                  container
+                    container
+                      svg_root
+                      text "编辑作品"
+                      svg_root
+                    container
+                      svg_root
+                      text "设置权限"
+                    container
+                      svg_root
+                      text "作品置顶"
+                    button [ref=90]
+                      svg_root
+                      text "分享"
+                    container
+                      svg_root
+                      text "删除作品"
+                  text "2026年12月01日 09:47"
+                  container
+                    container
+                      text "播放"
+                      text "1599"
+                      svg_root
+                    container
+                      text "点赞"
+                      text "13"
+                      svg_root
+                    container
+                      text "评论"
+                      text "3"
+                      svg_root
+                    container
+                      text "分享"
+                      text "1"
+                      svg_root
+                    container
+                      text "收藏"
+                      text "11"
+                      svg_root
+                    container
+                      text "完播率"
+                      text "1.76%"
+                      svg_root
+                    container
+                      text "2秒跳出率"
+                      text "39.27%"
+                      svg_root
+                    container
+                      text "吸粉量"
+                      text "2"
+                      svg_root
+              container
+                button "预览作品" [ref=91]
+                  image
+                  text "01:16"
+                container
+                  button [ref=92]
+                    text "盘片每分钟转 7200 圈，磁头怎么知道自己对准了？ 盯住金色磁头旁边的紫色标记。磁头每扫过一组定位标记，就能判断自己在哪条磁道、离中心线偏了多少。 这期拆开希捷 Barracuda 7200.12，看看铜色音圈怎么让摇臂换方向，以及磁头偏了之后，硬盘怎么把它拉回去。 画面为原创三维原理示意。 #君哥拆机器 #机械硬盘 #硬盘拆解 #机械原理 #三维动画"
+                  container
+                    container
+                      svg_root
+                      text "编辑作品"
+                      svg_root
+                    container
+                      svg_root
+                      text "设置权限"
+                    container
+                      svg_root
+                      text "作品置顶"
+                    button [ref=93]
+                      svg_root
+                      text "分享"
+                    container
+                      svg_root
+                      text "删除作品"
+                  text "2026年11月30日 19:38"
+                  container
+                    container
+                      text "播放"
+                      text "910"
+                      svg_root
+                    container
+                      text "点赞"
+                      text "8"
+                      svg_root
+                    container
+                      text "评论"
+                      text "1"
+                      svg_root
+                    container
+                      text "分享"
+                      text "0"
+                      svg_root
+                    container
+                      text "收藏"
+                      text "3"
+                      svg_root
+                    container
+                      text "完播率"
+                      text "3.15%"
+                      svg_root
+                    container
+                      text "2秒跳出率"
+                      text "33.88%"
+                      svg_root
+                    container
+                      text "吸粉量"
+                      text "0"
+                      svg_root
+              container
+                button "预览作品" [ref=94]
+                  image
+                  text "01:03"
+                container
+                  button [ref=95]
+                    text "一摞纸放进去，打印机为什么只抽走一张？ 盯住黄纸。蓝纸被卷进去时，黄纸就在滚轮底下，却没有跟着走。 拆开 HP CP2025 的前翻纸盘看看。上面的取纸轮把第一张往里带，下面的分离垫留住第二张。接着用同一机位看两个常见状况，一次卷进去两张，或者轮在转、纸却还在原地。 画面为原创三维原理示意。 #君哥拆机器 #打印机 #机械原理 #三维动画"
+                  container
+                    container
+                      svg_root
+                      text "编辑作品"
+                      svg_root
+                    container
+                      svg_root
+                      text "设置权限"
+                    container
+                      svg_root
+                      text "作品置顶"
+                    button [ref=96]
+                      svg_root
+                      text "分享"
+                    container
+                      svg_root
+                      text "删除作品"
+                  text "2026年11月29日 21:31"
+                  container
+                    container
+                      text "播放"
+                      text "561"
+                      svg_root
+                    container
+                      text "点赞"
+                      text "8"
+                      svg_root
+                    container
+                      text "评论"
+                      text "0"
+                      svg_root
+                    container
+                      text "分享"
+                      text "0"
+                      svg_root
+                    container
+                      text "收藏"
+                      text "3"
+                      svg_root
+                    container
+                      text "完播率"
+                      text "4.49%"
+                      svg_root
+                    container
+                      text "2秒跳出率"
+                      text "30%"
+                      svg_root
+                    container
+                      text "吸粉量"
+                      text "1"
+                      svg_root
+            svg_root
+            text "加载中…"
+    image
+      svg_root
+  iframe [ref=97, url=https://creator.douyin.com/community_security/v2/general_appeal/listener]
+    root
+      container [ref=98]
+        dialog "审核通知"
+          heading
+            text "审核通知"
+          button "关闭" [ref=99]
+            svg_root
+          svg_root
+          text "加载中，请稍后^_^"
+  iframe [ref=100, url=https://creator.douyin.com/community_security/v2/general_appeal/listener]
+    root
+      container [ref=101]
+        dialog "审核通知"
+          heading
+            text "审核通知"
+          button "关闭" [ref=102]
+            svg_root
+          svg_root
+          text "加载中，请稍后^_^"
