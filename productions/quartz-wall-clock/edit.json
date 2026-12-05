@@ -1,0 +1,192 @@
+{
+  "title": "石英钟的秒针，为什么每秒跳一次？",
+  "output": "石英钟的秒针为什么每秒跳一次.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "dial",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 114,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "reveal",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 558,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          18.48,
+          "家用跳秒机芯 · 工作示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "radio",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 614,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          20.346666666666664,
+          "1959 年广播用钟 → 1969 年石英腕表 · 示意"
+        ]
+      ]
+    },
+    {
+      "id": "fork",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 634,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          21.013333333333332,
+          "音叉共振 · 动作放大及放慢"
+        ]
+      ]
+    },
+    {
+      "id": "feedback",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 441,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          14.58,
+          "压电反馈 · 变形放大"
+        ]
+      ]
+    },
+    {
+      "id": "divider",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 656,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          21.746666666666666,
+          "分频示意 · 每一级减半"
+        ]
+      ]
+    },
+    {
+      "id": "motor",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 632,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          20.946666666666665,
+          "单线圈步进电机 · 放慢示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "gears",
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "frames": 560,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          18.546666666666667,
+          "减速比教学模型 · 6 × 5 = 30"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "sweep",
+      "scene": "scene.py",
+      "scene_shot": 8,
+      "frames": 492,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          16.279999999999998,
+          "等时对照 · 跳秒／扫秒"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 9,
+      "frames": 194,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          3.8666666666666667,
+          6.346666666666667,
+          "秒针 1 格 · 石英 32,768 次振动"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

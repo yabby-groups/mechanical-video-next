@@ -1,0 +1,218 @@
+{
+  "media_sha256": "72dfecf6826002be89f75d39825bf50713266283494fb8c8daf403b8e831fc27",
+  "retention_2s": {
+    "coverage": "sampled_picture",
+    "conclusion": "以整钟的秒针跳格建立问题。",
+    "evidence": [
+      {
+        "time_range": [
+          0.68,
+          1.4
+        ],
+        "observation": "完整挂钟与搁板可见。红秒针在同一刻度环上前进，粗时针与分针维持原位。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "retention_5s": {
+    "coverage": "sampled_picture",
+    "conclusion": "先看到一格，再看到背面更大的动作。",
+    "evidence": [
+      {
+        "time_range": [
+          3.72,
+          4.95
+        ],
+        "observation": "3.80 秒从整钟切到并排的机芯和表盘，机芯转子改变朝向，右侧秒针移动一小格。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "opening_context": {
+    "product_context": {
+      "time_range": [
+        0.2,
+        1.4
+      ],
+      "observation": "钟盘、指针、刻度及墙边环境在一画面。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "first_narration": "UNKNOWN",
+    "mechanism_location": {
+      "time_range": [
+        3.8,
+        5.7
+      ],
+      "observation": "机芯画面保留右侧表盘作产品参照，左侧用背板、铜线圈和两段齿轮引出机芯。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "phenomenon": {
+      "time_range": [
+        0.68,
+        1.4
+      ],
+      "observation": "秒针在两个六度相邻刻度位置停住。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "terminology": {
+      "time_range": [
+        4.48,
+        8.3
+      ],
+      "observation": "字幕的电机对应背板左下的线圈及邻接转子，右边的表盘作为运动输出。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "muted_phone": {
+      "time_range": [
+        1.4,
+        4.95
+      ],
+      "observation": "384 像素手机版能分辨红秒针和转子，细齿接触由后段轮系补足。",
+      "coverage": "phone_sampled_picture",
+      "status": "OBSERVED"
+    },
+    "observation_time": "UNKNOWN",
+    "causal_order": "UNKNOWN",
+    "interaction": "UNKNOWN"
+  },
+  "knowledge_progression": {
+    "coverage": "sampled_picture",
+    "conclusion": "从同一格刻度进入机芯，再跨机柜、材料、数字电路、磁场和两种走针方式。",
+    "evidence": [
+      {
+        "time_range": [
+          4.5,
+          19.3
+        ],
+        "observation": "转子与秒针同框。从相差三十倍的运动推进到机芯控制板。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          23.4,
+          39.2
+        ],
+        "observation": "广播机柜出场，尺寸对照出现后转入腕表近景。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          44.0,
+          62.9
+        ],
+        "observation": "两种音叉对照，依次靠近金属叉和石英叉。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          65.0,
+          77.5
+        ],
+        "observation": "换到振荡电路板，输入和输出沿不同路径交替。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          82.0,
+          99.6
+        ],
+        "observation": "指示灯翻转从密到疏，末级亮起并给出 1 Hz。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          107.2,
+          119.5
+        ],
+        "observation": "定子缺口、两极转子与交替极性的画面可对照。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          122.1,
+          138.9
+        ],
+        "observation": "斜视第一处齿轮接触，转向秒轴端的大轮和刻度。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          147.8,
+          154.0
+        ],
+        "observation": "同尺寸表盘在相同三秒范围内都走三格，逐帧能定位两种走法。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          158.0,
+          162.9
+        ],
+        "observation": "回到墙上红针，字幕把一格接回晶体振动，末句后仍有跳格。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ],
+    "opportunities": [
+      {
+        "kind": "save",
+        "evidence": 7,
+        "reason": "以同一三秒判断家中计时器采用跳秒或扫秒显示。"
+      }
+    ]
+  },
+  "issues": [
+    {
+      "time_range": [
+        22.4,
+        42.86
+      ],
+      "finding": "广播机柜与腕表出现在相近比例下，无法从画面读尺寸矛盾。",
+      "next_step": "把腕表降至和机柜并排可比较的尺寸，再单独推近。",
+      "recheck": "22.4 秒后见机柜，在本段中点读到同框尺寸对照，末段见已放大的腕表。",
+      "before_sha256": "6f94154907a6e88d661759b35e596067dc50a844fea1f183a170d05b6176b822",
+      "status": "FIXED"
+    },
+    {
+      "time_range": [
+        42.86,
+        64.0
+      ],
+      "finding": "两种叉齿全段使用近似尺寸和固定双物构图，叙述的观察对象变化不明显。",
+      "next_step": "先保留两物定位，再随敲击靠近钢叉，换到石英叉看局部。",
+      "recheck": "45、51、59 秒取样对照，从双物画面到两次不同的近景。",
+      "before_sha256": "6f94154907a6e88d661759b35e596067dc50a844fea1f183a170d05b6176b822",
+      "status": "FIXED"
+    },
+    {
+      "time_range": [
+        121.64,
+        140.3
+      ],
+      "finding": "首稿再使用早段机芯加整表构图，两个齿轮级和秒轴与前段的观察任务接近。",
+      "next_step": "独立斜视轮系，标实际输出轮和六度刻度，随旁白从输入推进到输出。",
+      "recheck": "124、130、137 秒重取样，整表退出，输入轮、复合轴和秒轴端分别成像。",
+      "before_sha256": "6f94154907a6e88d661759b35e596067dc50a844fea1f183a170d05b6176b822",
+      "status": "FIXED"
+    }
+  ],
+  "coverage_gaps": {
+    "continuous_viewing": "全片顺序抽样，重点动作和镜头两侧密集取帧，384 像素手机版按事件抽样。连续原速观看仍待核。",
+    "perceptual_listening": "实际 AAC、逐句 CosyVoice 3.0 实测时钟、混音和 SenseVoice 转录已检查。工具无法提供听觉输入。ASR 差异不能替代听审。",
+    "independent_review": "待独立观众及发布后分龄数据。"
+  }
+}
