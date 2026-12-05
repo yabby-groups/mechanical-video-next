@@ -16,6 +16,7 @@ KOHLER = 'https://techcomm.kohler.com/techcomm/pdf/K-3997_spec_US-CA_Kohler_en.p
 SIPHON = 'https://www.nature.com/articles/srep16790'
 SEAL = 'https://www.law.cornell.edu/regulations/massachusetts/248-CMR-10-08'
 LONDON = 'https://www.sciencemuseum.org.uk/objects-and-stories/medicine/cholera-victorian-london'
+OUTPUT = '马桶冲完为什么还要留一汪水-观众体验修订版.mp4'
 SHOTS = (
     ('flush', '一次冲水', '看见马桶水位先跌再回来', KOHLER, '规格第 1、3 页', .15),
     ('crest', '慢倒水　·　剖面示意', '高过坎的部分从另一侧落下', KOHLER, '规格第 2 页', .40),
@@ -107,9 +108,28 @@ def build(measured=None, audition=False):
         if sid in observations:
             cue, updated_label = observations[sid]
             cut['labels'] = [[.15, cue, label], [cue, count / 30 - .12, updated_label]]
-        if sid == 'london':
-            cut['scene'] = 'scene_london.py'
+        if sid in {'flush', 'london', 'refill', 'return'}:
+            cut['scene'] = 'scene_revision.py'
             cut['scene_inputs'].append('scene.py')
+            if sid == 'london':
+                cut['scene_inputs'].append('scene_london.py')
+        if sid == 'london':
+            cut['labels'][-1][1] = count / 30 - 2.43
+            cut['labels'].append([count / 30 - 2.43, count / 30 - .12, '街下干管与住宅支管　·　示意'])
+        if sid == 'refill':
+            cut['labels'] = [
+                [.15, 3.43, label],
+                [3.43, 5.21, '补水细管'],
+                [5.21, 7.35, '细管送水进入溢流管'],
+                [7.35, 9.28, '溢流通道通向便池'],
+                [11.2, count / 30 - .12, '便池静水位由溢流坎决定'],
+            ]
+        if sid == 'return':
+            cut['labels'] = [
+                [.15, 6.71, '排水时弯管满水'],
+                [6.71, 8.55, '空气进入　·　水柱断开'],
+                [8.55, count / 30 - .12, '补水后恢复水封'],
+            ]
         cuts.append(cut)
         if sid in CORE:
             claim, events = CORE[sid]
@@ -144,7 +164,8 @@ def build(measured=None, audition=False):
             shot.pop('action_views', None)
     operations = '../../docs/plans/operations-growth-review-20261203.md'
     creative = dict(question=TITLE, phenomenon='便池水面猛降后回升。',
-                    decision='跟水跨到软管和城市排水，再逆着空气回家。',
+                    decision='把手动作接同角度剖面，沿住宅支管从截流工程切回室内，'
+                             '在水箱特写中标清细管与溢流通道，结尾让水柱断开与字幕靠近。',
                     research=research, treatment=bind('treatment.md'), discoveries=discoveries,
                     topic_selection=dict(decision=dict(
                         topic='toilet-trap', mode='exploration', decided_at='2026-12-04T11:35:00+08:00',
@@ -183,7 +204,7 @@ def build(measured=None, audition=False):
     }
     writejson(HERE / 'voice_direction.json', direction)
     writejson(HERE / 'timeline.json', dict(plan=plan, pacing=pacing, creative=creative))
-    writejson(HERE / 'edit.json', dict(title=TITLE, output='马桶冲完为什么还要留一汪水.mp4',
+    writejson(HERE / 'edit.json', dict(title=TITLE, output=OUTPUT,
               composition='ffmpeg', bgm='assets/audio/bgm/君哥拆机器-V7.wav',
               timeline='timeline.json', voice_direction='voice_direction.json', preview_step=5, shots=cuts))
     writejson(HERE / 'mechanics-plan.json', review)
