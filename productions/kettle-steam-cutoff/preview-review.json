@@ -1,0 +1,213 @@
+{
+  "media_sha256": "ca99e260c73d298f21e50f342dd14003012b76305a505bb7d02661a5c7c2d863",
+  "retention_2s": {
+    "coverage": "sampled_picture",
+    "conclusion": "厨房全景给出水壶状态变化。",
+    "evidence": [
+      {
+        "time_range": [
+          0.85,
+          1.62
+        ],
+        "observation": "在壶嘴仍有蒸汽的画面里，手柄下的橙色灯由亮变暗。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "retention_5s": {
+    "coverage": "sampled_picture",
+    "conclusion": "第一句结束前，画面已有进水窗、壶嘴、手柄和断电后的状态。",
+    "evidence": [
+      {
+        "time_range": [
+          3.0,
+          4.81
+        ],
+        "observation": "壶在通电底座上，雾还在，开关灯已暗，旁边留着待用的空杯。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "opening_context": {
+    "product_context": {
+      "time_range": [
+        0.12,
+        1.65
+      ],
+      "observation": "完整水壶和杯子在台面同框，水壶的底座可见。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "first_narration": "UNKNOWN",
+    "mechanism_location": {
+      "time_range": [
+        18.233,
+        26.233
+      ],
+      "observation": "切面保留壶体外廓。起点在盖下，终点落到手柄侧底部与开关相邻。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "phenomenon": {
+      "time_range": [
+        0.85,
+        1.62
+      ],
+      "observation": "指示灯熄灭时壶嘴仍见蒸汽。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "terminology": {
+      "time_range": [
+        57.433,
+        60.333
+      ],
+      "observation": "字幕的触点对应相叠的两片金属圆面，侧向微距明确看到空气间隙。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "muted_phone": {
+      "time_range": [
+        59.983,
+        62.033
+      ],
+      "observation": "384 像素抽帧时仍能分辨两枚触点间的空隙。",
+      "coverage": "phone_sampled_picture",
+      "status": "OBSERVED"
+    },
+    "observation_time": "UNKNOWN",
+    "causal_order": "UNKNOWN",
+    "interaction": "UNKNOWN"
+  },
+  "knowledge_progression": {
+    "coverage": "sampled_picture",
+    "conclusion": "从水开和断电的日常场景进入时代需求、蒸汽路径、材料、突跳、接触及过热反例。",
+    "evidence": [
+      {
+        "time_range": [
+          9.2,
+          15.9
+        ],
+        "observation": "泡茶杯在两件器具之间。灶具旋钮和自动壶电源线给出两种操作环境。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          23.333,
+          27.033
+        ],
+        "observation": "亮青示踪由取汽口下行，壶底感温片成为下一镜的目标。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          33.533,
+          39.333
+        ],
+        "observation": "自由态两条末端分开，贴合后高膨胀层始终处于外弧。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          45.267,
+          47.267
+        ],
+        "observation": "夹片保持位置，舌片从凹侧翻到凸侧。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          51.1,
+          52.8
+        ],
+        "observation": "瓶盖边不动，指尖按下，盖心翻面。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          57.333,
+          60.333
+        ],
+        "observation": "舌片与推块的动作之后，触点分离。侧向近景留下间隙观察时间。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          71.8,
+          79.8
+        ],
+        "observation": "左壶看水面和蒸汽，右壶看扩大到盘边的热区。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          87.2,
+          90.9
+        ],
+        "observation": "倒水入杯，结尾壶重新坐到底座上。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "issues": [
+    {
+      "time_range": [
+        0.0,
+        2.0
+      ],
+      "finding": "原动稿在手机尺寸上灯熄灭后仍偏橙，和通电状态不易对比。",
+      "next_step": "用深色灭灯材质区分开关状态。",
+      "recheck": "重新抽取 1.10 与 1.55 秒，橙光在前一帧组可见，后一帧组为深色。",
+      "before_sha256": "30a4e3587bc522aa16249754369d483d34cd700257a3f5582f775ed9ca0f4168",
+      "status": "FIXED"
+    },
+    {
+      "time_range": [
+        17.433,
+        30.133
+      ],
+      "finding": "首版白色示踪和浅壶壁接近，镜头在交代盖下位置时就向下离开。",
+      "next_step": "用青色示踪和深色管唇，从整段下行再跟到感温件。",
+      "recheck": "按入口、途中和到达三段抽帧，终点有独立近景。",
+      "before_sha256": "30a4e3587bc522aa16249754369d483d34cd700257a3f5582f775ed9ca0f4168",
+      "status": "FIXED"
+    },
+    {
+      "time_range": [
+        55.733,
+        70.3
+      ],
+      "finding": "原动稿靠同一斜视角展示触点，间隙在手机上较小。",
+      "next_step": "开闭在关联镜头内发生，随后切至同一组触点的侧向近景。",
+      "recheck": "比较同一阶段的新旧编码画面，开路后的空隙与下方定触点分离。",
+      "before_sha256": "30a4e3587bc522aa16249754369d483d34cd700257a3f5582f775ed9ca0f4168",
+      "status": "FIXED"
+    },
+    {
+      "time_range": [
+        82.3,
+        91.866667
+      ],
+      "finding": "初稿出点时壶仍在半空。",
+      "next_step": "壶恢复竖直后下降，停在底座上再出片。",
+      "recheck": "末段帧看到杯子有水，壶底后半段重新接触底座。",
+      "before_sha256": "30a4e3587bc522aa16249754369d483d34cd700257a3f5582f775ed9ca0f4168",
+      "status": "FIXED"
+    }
+  ],
+  "coverage_gaps": {
+    "continuous_viewing": "全片顺序抽帧并检查关键动作前后和切点，手机抽样及技术全量解码完成。原速连续感知未覆盖。",
+    "perceptual_listening": "CosyVoice 3.0、字幕时钟、AAC 和响度以实际媒体核验。转写用于定位语句差异。主观听审未覆盖。",
+    "independent_review": "独立观众及发布后复盘均待验证。"
+  }
+}

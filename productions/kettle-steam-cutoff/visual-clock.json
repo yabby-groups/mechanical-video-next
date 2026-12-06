@@ -1,0 +1,78 @@
+{
+  "0": {
+    "id": "counter",
+    "frames": 159,
+    "speech": [
+      0.4
+    ]
+  },
+  "1": {
+    "id": "question",
+    "frames": 90,
+    "speech": [
+      0.166667
+    ]
+  },
+  "2": {
+    "id": "history",
+    "frames": 274,
+    "speech": [
+      0.166667,
+      3.7
+    ]
+  },
+  "3": {
+    "id": "duct",
+    "frames": 381,
+    "speech": [
+      0.166667,
+      5.3
+    ]
+  },
+  "4": {
+    "id": "strips",
+    "frames": 340,
+    "speech": [
+      0.166667,
+      5.533333
+    ]
+  },
+  "5": {
+    "id": "snap",
+    "frames": 202,
+    "speech": [
+      0.166667
+    ]
+  },
+  "6": {
+    "id": "lid",
+    "frames": 226,
+    "speech": [
+      0.166667
+    ]
+  },
+  "7": {
+    "id": "contacts",
+    "frames": 437,
+    "speech": [
+      0.166667,
+      7.7
+    ]
+  },
+  "8": {
+    "id": "protection",
+    "frames": 360,
+    "speech": [
+      0.166667,
+      5.333333
+    ]
+  },
+  "9": {
+    "id": "return",
+    "frames": 287,
+    "speech": [
+      0.166667,
+      4.666667
+    ]
+  }
+}

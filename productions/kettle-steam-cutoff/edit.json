@@ -1,0 +1,173 @@
+{
+  "title": "电热水壶为什么水开就断电？",
+  "output": "电热水壶为什么水开就断电.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 4,
+  "visual_pipeline": 1,
+  "shots": [
+    {
+      "id": "counter",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 159,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "question",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 90,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ]
+    },
+    {
+      "id": "history",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 274,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          9.0,
+          "1955 年 · 自动壶使用情境示意"
+        ]
+      ]
+    },
+    {
+      "id": "duct",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 381,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          12.566666666666666,
+          "蒸汽路径 · 实物资料重建"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "strips",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 340,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          11.2,
+          "双金属 · 热伸长和弯曲放大"
+        ]
+      ]
+    },
+    {
+      "id": "snap",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 202,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          6.6,
+          "碟形双金属片 · 形变量放大"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "lid",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 226,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          7.4,
+          "弹性翻面类比"
+        ]
+      ]
+    },
+    {
+      "id": "contacts",
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "frames": 437,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          14.433333333333334,
+          "开关受力和触点 · 放慢的教学剖面"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "protection",
+      "scene": "scene.py",
+      "scene_shot": 8,
+      "frames": 360,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          11.866666666666667,
+          "有水／空壶 · 过热路径定性示意"
+        ]
+      ]
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 9,
+      "frames": 287,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../quarter-turn-faucet/scene.py"
+      ]
+    }
+  ]
+}
