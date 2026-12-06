@@ -1,0 +1,919 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "counter",
+        "start_frame": 0,
+        "end_frame": 159,
+        "source_start_frame": 0,
+        "action_views": {
+          "counter": 0
+        }
+      },
+      {
+        "id": "question",
+        "start_frame": 159,
+        "end_frame": 249,
+        "source_start_frame": 0
+      },
+      {
+        "id": "history",
+        "start_frame": 249,
+        "end_frame": 523,
+        "source_start_frame": 0
+      },
+      {
+        "id": "duct",
+        "start_frame": 523,
+        "end_frame": 904,
+        "source_start_frame": 0,
+        "action_views": {
+          "duct": 0
+        }
+      },
+      {
+        "id": "strips",
+        "start_frame": 904,
+        "end_frame": 1244,
+        "source_start_frame": 0
+      },
+      {
+        "id": "snap",
+        "start_frame": 1244,
+        "end_frame": 1446,
+        "source_start_frame": 0,
+        "action_views": {
+          "snap": 0
+        }
+      },
+      {
+        "id": "lid",
+        "start_frame": 1446,
+        "end_frame": 1672,
+        "source_start_frame": 0
+      },
+      {
+        "id": "contacts",
+        "start_frame": 1672,
+        "end_frame": 2109,
+        "source_start_frame": 0,
+        "action_views": {
+          "contacts": 0
+        }
+      },
+      {
+        "id": "protection",
+        "start_frame": 2109,
+        "end_frame": 2469,
+        "source_start_frame": 0
+      },
+      {
+        "id": "return",
+        "start_frame": 2469,
+        "end_frame": 2756,
+        "source_start_frame": 0
+      }
+    ],
+    "narration": [
+      {
+        "id": "counter-1",
+        "text": "水刚滚起来，电热水壶就咔哒一声，自己断电了。",
+        "start_frame": 12,
+        "deadline_frame": 144,
+        "knowledge_ids": [
+          "counter"
+        ],
+        "subtitles": [
+          {
+            "text": "水刚滚起来，电热水壶就咔哒一声，",
+            "offset_samples": 0
+          },
+          {
+            "text": "自己断电了。",
+            "offset_samples": 146618
+          }
+        ]
+      },
+      {
+        "id": "question-1",
+        "text": "开关没人碰，电怎么断的？",
+        "start_frame": 164,
+        "deadline_frame": 234,
+        "knowledge_ids": [
+          "question"
+        ],
+        "subtitles": [
+          {
+            "text": "开关没人碰，电怎么断的？",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "history-1",
+        "text": "以前烧水，水开了，人还得回来关。",
+        "start_frame": 254,
+        "deadline_frame": 359,
+        "knowledge_ids": [
+          "history"
+        ],
+        "subtitles": [
+          {
+            "text": "以前烧水，水开了，人还得回来关。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "history-2",
+        "text": "一九五五年，罗素霍布斯的自动电水壶，把这一步交给了蒸汽。",
+        "start_frame": 360,
+        "deadline_frame": 508,
+        "knowledge_ids": [
+          "history"
+        ],
+        "subtitles": [
+          {
+            "text": "一九五五年，罗素霍布斯的自动电水壶，",
+            "offset_samples": 0
+          },
+          {
+            "text": "把这一步交给了蒸汽。",
+            "offset_samples": 145869
+          }
+        ]
+      },
+      {
+        "id": "duct-1",
+        "text": "现在把这只壶沿着手柄切开。盖下有个口，通往壶底的开关。",
+        "start_frame": 528,
+        "deadline_frame": 681,
+        "knowledge_ids": [
+          "duct"
+        ],
+        "subtitles": [
+          {
+            "text": "现在把这只壶沿着手柄切开。盖下有个口，",
+            "offset_samples": 0
+          },
+          {
+            "text": "通往壶底的开关。",
+            "offset_samples": 164836
+          }
+        ]
+      },
+      {
+        "id": "duct-2",
+        "text": "水一滚，蒸汽就沿这条小路往下走。那里藏着一片指甲盖大小的金属。",
+        "start_frame": 682,
+        "deadline_frame": 889,
+        "knowledge_ids": [
+          "duct"
+        ],
+        "subtitles": [
+          {
+            "text": "水一滚，蒸汽就沿这条小路往下走。",
+            "offset_samples": 0
+          },
+          {
+            "text": "那里藏着一片指甲盖大小的金属。",
+            "offset_samples": 165492
+          }
+        ]
+      },
+      {
+        "id": "strips-1",
+        "text": "先看两根叠在一起的金属条。分开加热，上面这根伸得更长。",
+        "start_frame": 909,
+        "deadline_frame": 1069,
+        "knowledge_ids": [
+          "strips"
+        ],
+        "subtitles": [
+          {
+            "text": "先看两根叠在一起的金属条。分开加热，",
+            "offset_samples": 0
+          },
+          {
+            "text": "上面这根伸得更长。",
+            "offset_samples": 163840
+          }
+        ]
+      },
+      {
+        "id": "strips-2",
+        "text": "把它们牢牢贴在一起，长的这一层只好走外弧，整条就弯了。",
+        "start_frame": 1070,
+        "deadline_frame": 1229,
+        "knowledge_ids": [
+          "strips"
+        ],
+        "subtitles": [
+          {
+            "text": "把它们牢牢贴在一起，",
+            "offset_samples": 0
+          },
+          {
+            "text": "长的这一层只好走外弧，整条就弯了。",
+            "offset_samples": 90311
+          }
+        ]
+      },
+      {
+        "id": "snap-1",
+        "text": "可壶底的这片金属，做成了带舌片的浅碟。它弯到一定程度，会突然翻过去。",
+        "start_frame": 1249,
+        "deadline_frame": 1431,
+        "knowledge_ids": [
+          "snap"
+        ],
+        "subtitles": [
+          {
+            "text": "可壶底的这片金属，做成了带舌片的浅碟。",
+            "offset_samples": 0
+          },
+          {
+            "text": "它弯到一定程度，会突然翻过去。",
+            "offset_samples": 156474
+          }
+        ]
+      },
+      {
+        "id": "lid-1",
+        "text": "想想那种一按就响的瓶盖。手慢慢下压，盖子中间却突然翻了面。",
+        "start_frame": 1451,
+        "deadline_frame": 1657,
+        "knowledge_ids": [
+          "lid"
+        ],
+        "subtitles": [
+          {
+            "text": "想想那种一按就响的瓶盖。手慢慢下压，",
+            "offset_samples": 0
+          },
+          {
+            "text": "盖子中间却突然翻了面。",
+            "offset_samples": 198561
+          }
+        ]
+      },
+      {
+        "id": "contacts-1",
+        "text": "慢放这一下。舌片顶开开关机构，两枚原本贴合的触点分开，加热就停了。",
+        "start_frame": 1677,
+        "deadline_frame": 1902,
+        "knowledge_ids": [
+          "contacts"
+        ],
+        "subtitles": [
+          {
+            "text": "慢放这一下。舌片顶开开关机构，",
+            "offset_samples": 0
+          },
+          {
+            "text": "两枚原本贴合的触点分开，加热就停了。",
+            "offset_samples": 158836
+          }
+        ]
+      },
+      {
+        "id": "contacts-2",
+        "text": "盖下那股蒸汽，先改变了金属的形状，再变成一次干净利落的断电。",
+        "start_frame": 1903,
+        "deadline_frame": 2094,
+        "knowledge_ids": [
+          "contacts"
+        ],
+        "subtitles": [
+          {
+            "text": "盖下那股蒸汽，先改变了金属的形状，",
+            "offset_samples": 0
+          },
+          {
+            "text": "再变成一次干净利落的断电。",
+            "offset_samples": 167296
+          }
+        ]
+      },
+      {
+        "id": "protection-1",
+        "text": "可壶里要是没水呢？蒸汽这一路就等不到信号，加热盘却会更快变热。",
+        "start_frame": 2114,
+        "deadline_frame": 2268,
+        "knowledge_ids": [
+          "protection"
+        ],
+        "subtitles": [
+          {
+            "text": "可壶里要是没水呢？",
+            "offset_samples": 0
+          },
+          {
+            "text": "蒸汽这一路就等不到信号，",
+            "offset_samples": 68563
+          },
+          {
+            "text": "加热盘却会更快变热。",
+            "offset_samples": 159979
+          }
+        ]
+      },
+      {
+        "id": "protection-2",
+        "text": "有防干烧保护的壶，还会监测加热部位过热。这和等水沸腾，是两件不同的事。",
+        "start_frame": 2269,
+        "deadline_frame": 2454,
+        "knowledge_ids": [
+          "protection"
+        ],
+        "subtitles": [
+          {
+            "text": "有防干烧保护的壶，还会监测加热部位过热。",
+            "offset_samples": 0
+          },
+          {
+            "text": "这和等水沸腾，是两件不同的事。",
+            "offset_samples": 163474
+          }
+        ]
+      },
+      {
+        "id": "return-1",
+        "text": "下次听见那声咔哒，可以想想壶盖底下的那条小路。",
+        "start_frame": 2474,
+        "deadline_frame": 2608,
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "下次听见那声咔哒，",
+            "offset_samples": 0
+          },
+          {
+            "text": "可以想想壶盖底下的那条小路。",
+            "offset_samples": 79630
+          }
+        ]
+      },
+      {
+        "id": "return-2",
+        "text": "蒸汽触发了开关，这壶水可以拿来泡茶了。",
+        "start_frame": 2609,
+        "deadline_frame": 2707,
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "蒸汽触发了开关，这壶水可以拿来泡茶了。",
+            "offset_samples": 0
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "counter",
+        "start_frame": 0,
+        "end_frame": 159,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "25a4db22dbe938a0e29dec684d2b8295c8eadcd52972680762dd54a2b1c47b8c"
+        },
+        "start_state": "动作输入",
+        "end_state": "壶嘴蒸汽和灯灭在同一个视野内发生",
+        "curve": "按状态演示，关键接触慢放",
+        "constraints": "壶开关的姿态和面板指示同一帧变化，停留在断电状态。"
+      },
+      {
+        "id": "duct",
+        "start_frame": 523,
+        "end_frame": 904,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "25a4db22dbe938a0e29dec684d2b8295c8eadcd52972680762dd54a2b1c47b8c"
+        },
+        "start_state": "动作输入",
+        "end_state": "沿盖下取汽口向下找到手柄侧底部温控件",
+        "curve": "按状态演示，关键接触慢放",
+        "constraints": "蒸汽由液面上方的取汽口沿连续路径到低处温控件。"
+      },
+      {
+        "id": "snap",
+        "start_frame": 1244,
+        "end_frame": 1446,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "25a4db22dbe938a0e29dec684d2b8295c8eadcd52972680762dd54a2b1c47b8c"
+        },
+        "start_state": "动作输入",
+        "end_state": "开槽的金属舌片越过翻转点",
+        "curve": "按状态演示，关键接触慢放",
+        "constraints": "外圈保持在座内，舌片的曲率改变方向并保持翻转后的姿态。"
+      },
+      {
+        "id": "contacts",
+        "start_frame": 1672,
+        "end_frame": 2109,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "25a4db22dbe938a0e29dec684d2b8295c8eadcd52972680762dd54a2b1c47b8c"
+        },
+        "start_state": "动作输入",
+        "end_state": "舌片顶动绝缘推块，动触点离开定触点",
+        "curve": "按状态演示，关键接触慢放",
+        "constraints": "舌片先触及推块，随后断开触点，开关保持在断开位置。"
+      }
+    ],
+    "frame_count": 2756
+  },
+  "creative": {
+    "question": "电热水壶为什么水开就断电？",
+    "phenomenon": "开关没人碰，水滚后指示灯却灭了。",
+    "decision": "从水壶蒸汽追到金属形变和触点，再通过空壶反例看出第二种保护为何存在。",
+    "research": {
+      "path": "research.md",
+      "sha256": "b43997df9b84bd9ff1f2759494770a1c2c65086cefa9795f2d55684b29c5d4b6"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "54cf35403674188bd1175df4ee0dc0d1ebaa5655ca7698b3f672a44357c5d41a"
+    },
+    "discoveries": [
+      {
+        "id": "counter",
+        "discovery": "壶嘴蒸汽和灯灭在同一个视野内发生",
+        "relevance": "壶嘴蒸汽和灯灭在同一个视野内发生",
+        "limitations": "重建、定性图示及类比的范围见本集研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "b43997df9b84bd9ff1f2759494770a1c2c65086cefa9795f2d55684b29c5d4b6",
+            "source": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff",
+            "position": "拆机及自动断电说明"
+          }
+        ]
+      },
+      {
+        "id": "question",
+        "discovery": "暖色指示灯已灭，壶口仍有余汽",
+        "relevance": "暖色指示灯已灭，壶口仍有余汽",
+        "limitations": "重建、定性图示及类比的范围见本集研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "b43997df9b84bd9ff1f2759494770a1c2c65086cefa9795f2d55684b29c5d4b6",
+            "source": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff",
+            "position": "断电行为"
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "discovery": "炉上壶与有电源线的自动壶共享泡茶任务",
+        "relevance": "炉上壶与有电源线的自动壶共享泡茶任务",
+        "limitations": "重建、定性图示及类比的范围见本集研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "b43997df9b84bd9ff1f2759494770a1c2c65086cefa9795f2d55684b29c5d4b6",
+            "source": "https://web.archive.org/web/20140401082637/http://mosi.org.uk/media/33871691/electrickettles.pdf",
+            "position": "第 2 页，1955 年 K1"
+          }
+        ]
+      },
+      {
+        "id": "duct",
+        "discovery": "沿盖下取汽口向下找到手柄侧底部温控件",
+        "relevance": "沿盖下取汽口向下找到手柄侧底部温控件",
+        "limitations": "重建、定性图示及类比的范围见本集研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "b43997df9b84bd9ff1f2759494770a1c2c65086cefa9795f2d55684b29c5d4b6",
+            "source": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff",
+            "position": "实物照片左边黄色标记与底部橙色标记"
+          }
+        ]
+      },
+      {
+        "id": "strips",
+        "discovery": "同一加热条件下比较两条材料的伸长，再看贴合后的外弧",
+        "relevance": "同一加热条件下比较两条材料的伸长，再看贴合后的外弧",
+        "limitations": "重建、定性图示及类比的范围见本集研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "b43997df9b84bd9ff1f2759494770a1c2c65086cefa9795f2d55684b29c5d4b6",
+            "source": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff",
+            "position": "不同金属的热膨胀"
+          }
+        ]
+      },
+      {
+        "id": "snap",
+        "discovery": "开槽的金属舌片越过翻转点",
+        "relevance": "开槽的金属舌片越过翻转点",
+        "limitations": "重建、定性图示及类比的范围见本集研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "b43997df9b84bd9ff1f2759494770a1c2c65086cefa9795f2d55684b29c5d4b6",
+            "source": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff",
+            "position": "碟片近照及 snap and flex"
+          }
+        ]
+      },
+      {
+        "id": "lid",
+        "discovery": "浅拱瓶盖持续受压后突然翻向另一侧",
+        "relevance": "浅拱瓶盖持续受压后突然翻向另一侧",
+        "limitations": "重建、定性图示及类比的范围见本集研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "b43997df9b84bd9ff1f2759494770a1c2c65086cefa9795f2d55684b29c5d4b6",
+            "source": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff",
+            "position": "对比说明突然翻转"
+          }
+        ]
+      },
+      {
+        "id": "contacts",
+        "discovery": "舌片顶动绝缘推块，动触点离开定触点",
+        "relevance": "舌片顶动绝缘推块，动触点离开定触点",
+        "limitations": "重建、定性图示及类比的范围见本集研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "b43997df9b84bd9ff1f2759494770a1c2c65086cefa9795f2d55684b29c5d4b6",
+            "source": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff",
+            "position": "实物照片与 lever trips the circuit"
+          }
+        ]
+      },
+      {
+        "id": "protection",
+        "discovery": "有水壶的盖下有蒸汽，空壶的热集中在加热盘",
+        "relevance": "有水壶的盖下有蒸汽，空壶的热集中在加热盘",
+        "limitations": "重建、定性图示及类比的范围见本集研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "b43997df9b84bd9ff1f2759494770a1c2c65086cefa9795f2d55684b29c5d4b6",
+            "source": "https://www.breville.com/en-us/product/bke820",
+            "position": "Auto shut off and boil dry protection"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "灯灭后壶离座，将水倒进杯子",
+        "relevance": "灯灭后壶离座，将水倒进杯子",
+        "limitations": "重建、定性图示及类比的范围见本集研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "b43997df9b84bd9ff1f2759494770a1c2c65086cefa9795f2d55684b29c5d4b6",
+            "source": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff",
+            "position": "自动关断结果"
+          }
+        ]
+      }
+    ],
+    "selection_domain": {
+      "primary": "家居生活",
+      "basis": "熟悉的电水壶操作连接热学、结构与电气状态",
+      "intended_audience": "每天烧水，认得水滚和咔哒声的观众"
+    },
+    "topic_selection": {
+      "decision": {
+        "topic": "kettle",
+        "mode": "exploration",
+        "decided_at": "2026-12-06T10:34:00+08:00",
+        "stock_hypothesis": "沿皂液泵的日常操作，把输出和隐藏触发放在同一条因果链上。",
+        "growth_hypothesis": "沸腾断电与无蒸汽时的第二种保护可形成能带回厨房的发现。",
+        "verification": "抖音按约 24、72 小时和 7 天记录归因新增关注、千播归因关注、5 秒留存及非粉丝观看，小红书补充收藏和归因关注。",
+        "uncertainty": "同题作品归因与非粉丝分层缺失。",
+        "compared": [
+          {
+            "topic": "kettle",
+            "content": "沿蒸汽从厨房走进薄片、开关和空壶反例。",
+            "feasibility": "馆方历史、原厂功能与实物拆解照片互补。",
+            "disposition": "制作"
+          },
+          {
+            "topic": "zipper",
+            "content": "两排齿在滑块后合拢。",
+            "feasibility": "频道已有核心动作成片。",
+            "disposition": "查重后移"
+          },
+          {
+            "topic": "tape",
+            "content": "尺带横向弧度和伸出距离。",
+            "feasibility": "已发布卷尺，另角度需独立补充试验。",
+            "disposition": "查重后移"
+          }
+        ]
+      }
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "../../docs/plans/operations-growth-review-20261204.md",
+            "sha256": "180045ab3e5f96b9edf7001d1412e9b4c1d42cafa35650b0a5cf2369d9a13e16"
+          },
+          "location": "涨粉目标与逐篇数据",
+          "finding": "皂液泵约 47 小时有 8 个归因关注，放映机约 49 小时有 1 个，后者五秒留存更高。",
+          "implication": "从能认出的操作进入，把第二个发现留给空壶条件。"
+        }
+      ],
+      "uncertainty": "题材和曝光来源不同，日期更近的导出另见研究记录。",
+      "hypothesis": "用有水与空壶的实际条件区分两种功能有后段转化价值。",
+      "verification": "抖音按约 24、72 小时和 7 天记录归因新增关注、千播归因关注、5 秒留存及非粉丝观看，小红书补充收藏和归因关注。",
+      "shot_ids": [
+        "counter",
+        "protection",
+        "return"
+      ]
+    }
+  },
+  "pacing": {
+    "counter": {
+      "watch_task": "壶嘴蒸汽和灯灭在同一个视野内发生",
+      "camera_reason": "厨房里的水壶",
+      "mechanical_event": "壶嘴蒸汽和灯灭在同一个视野内发生",
+      "exit_condition": "画面给出本段结果。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "counter-finding",
+          "knowledge_id": "counter",
+          "discovery": "壶嘴蒸汽和灯灭在同一个视野内发生",
+          "evidence": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff 拆机及自动断电说明",
+          "frames": [
+            56,
+            155
+          ],
+          "visual": {
+            "target": "厨房里的水壶",
+            "action": "壶嘴蒸汽和灯灭在同一个视野内发生",
+            "payoff": "壶嘴蒸汽和灯灭在同一个视野内发生"
+          }
+        }
+      ]
+    },
+    "question": {
+      "watch_task": "暖色指示灯已灭，壶口仍有余汽",
+      "camera_reason": "水开了，谁关开关",
+      "mechanical_event": "暖色指示灯已灭，壶口仍有余汽",
+      "exit_condition": "画面给出本段结果。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "question-finding",
+          "knowledge_id": "question",
+          "discovery": "暖色指示灯已灭，壶口仍有余汽",
+          "evidence": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff 断电行为",
+          "frames": [
+            190,
+            245
+          ],
+          "visual": {
+            "target": "水开了，谁关开关",
+            "action": "暖色指示灯已灭，壶口仍有余汽",
+            "payoff": "暖色指示灯已灭，壶口仍有余汽"
+          }
+        }
+      ]
+    },
+    "history": {
+      "watch_task": "炉上壶与有电源线的自动壶共享泡茶任务",
+      "camera_reason": "1955 年 · 自动壶使用情境示意",
+      "mechanical_event": "炉上壶与有电源线的自动壶共享泡茶任务",
+      "exit_condition": "画面给出本段结果。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "history-finding",
+          "knowledge_id": "history",
+          "discovery": "炉上壶与有电源线的自动壶共享泡茶任务",
+          "evidence": "https://web.archive.org/web/20140401082637/http://mosi.org.uk/media/33871691/electrickettles.pdf 第 2 页，1955 年 K1",
+          "frames": [
+            345,
+            519
+          ],
+          "visual": {
+            "target": "1955 年 · 自动壶使用情境示意",
+            "action": "炉上壶与有电源线的自动壶共享泡茶任务",
+            "payoff": "炉上壶与有电源线的自动壶共享泡茶任务"
+          }
+        }
+      ]
+    },
+    "duct": {
+      "watch_task": "沿盖下取汽口向下找到手柄侧底部温控件",
+      "camera_reason": "蒸汽路径 · 实物资料重建",
+      "mechanical_event": "沿盖下取汽口向下找到手柄侧底部温控件",
+      "exit_condition": "画面给出本段结果。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "duct-finding",
+          "knowledge_id": "duct",
+          "discovery": "沿盖下取汽口向下找到手柄侧底部温控件",
+          "evidence": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff 实物照片左边黄色标记与底部橙色标记",
+          "frames": [
+            656,
+            900
+          ],
+          "visual": {
+            "target": "蒸汽路径 · 实物资料重建",
+            "action": "沿盖下取汽口向下找到手柄侧底部温控件",
+            "payoff": "沿盖下取汽口向下找到手柄侧底部温控件"
+          }
+        }
+      ]
+    },
+    "strips": {
+      "watch_task": "同一加热条件下比较两条材料的伸长，再看贴合后的外弧",
+      "camera_reason": "双金属 · 热伸长和弯曲放大",
+      "mechanical_event": "同一加热条件下比较两条材料的伸长，再看贴合后的外弧",
+      "exit_condition": "画面给出本段结果。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "strips-finding",
+          "knowledge_id": "strips",
+          "discovery": "同一加热条件下比较两条材料的伸长，再看贴合后的外弧",
+          "evidence": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff 不同金属的热膨胀",
+          "frames": [
+            1023,
+            1240
+          ],
+          "visual": {
+            "target": "双金属 · 热伸长和弯曲放大",
+            "action": "同一加热条件下比较两条材料的伸长，再看贴合后的外弧",
+            "payoff": "同一加热条件下比较两条材料的伸长，再看贴合后的外弧"
+          }
+        }
+      ]
+    },
+    "snap": {
+      "watch_task": "开槽的金属舌片越过翻转点",
+      "camera_reason": "碟形双金属片 · 形变量放大",
+      "mechanical_event": "开槽的金属舌片越过翻转点",
+      "exit_condition": "画面给出本段结果。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "snap-finding",
+          "knowledge_id": "snap",
+          "discovery": "开槽的金属舌片越过翻转点",
+          "evidence": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff 碟片近照及 snap and flex",
+          "frames": [
+            1315,
+            1442
+          ],
+          "visual": {
+            "target": "碟形双金属片 · 形变量放大",
+            "action": "开槽的金属舌片越过翻转点",
+            "payoff": "开槽的金属舌片越过翻转点"
+          }
+        }
+      ]
+    },
+    "lid": {
+      "watch_task": "浅拱瓶盖持续受压后突然翻向另一侧",
+      "camera_reason": "弹性翻面类比",
+      "mechanical_event": "浅拱瓶盖持续受压后突然翻向另一侧",
+      "exit_condition": "画面给出本段结果。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "lid-finding",
+          "knowledge_id": "lid",
+          "discovery": "浅拱瓶盖持续受压后突然翻向另一侧",
+          "evidence": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff 对比说明突然翻转",
+          "frames": [
+            1525,
+            1668
+          ],
+          "visual": {
+            "target": "弹性翻面类比",
+            "action": "浅拱瓶盖持续受压后突然翻向另一侧",
+            "payoff": "浅拱瓶盖持续受压后突然翻向另一侧"
+          }
+        }
+      ]
+    },
+    "contacts": {
+      "watch_task": "舌片顶动绝缘推块，动触点离开定触点",
+      "camera_reason": "开关受力和触点 · 放慢的教学剖面",
+      "mechanical_event": "舌片顶动绝缘推块，动触点离开定触点",
+      "exit_condition": "画面给出本段结果。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "contacts-finding",
+          "knowledge_id": "contacts",
+          "discovery": "舌片顶动绝缘推块，动触点离开定触点",
+          "evidence": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff 实物照片与 lever trips the circuit",
+          "frames": [
+            1825,
+            2105
+          ],
+          "visual": {
+            "target": "开关受力和触点 · 放慢的教学剖面",
+            "action": "舌片顶动绝缘推块，动触点离开定触点",
+            "payoff": "舌片顶动绝缘推块，动触点离开定触点"
+          }
+        }
+      ]
+    },
+    "protection": {
+      "watch_task": "有水壶的盖下有蒸汽，空壶的热集中在加热盘",
+      "camera_reason": "有水／空壶 · 过热路径定性示意",
+      "mechanical_event": "有水壶的盖下有蒸汽，空壶的热集中在加热盘",
+      "exit_condition": "画面给出本段结果。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "protection-finding",
+          "knowledge_id": "protection",
+          "discovery": "有水壶的盖下有蒸汽，空壶的热集中在加热盘",
+          "evidence": "https://www.breville.com/en-us/product/bke820 Auto shut off and boil dry protection",
+          "frames": [
+            2235,
+            2465
+          ],
+          "visual": {
+            "target": "有水／空壶 · 过热路径定性示意",
+            "action": "有水壶的盖下有蒸汽，空壶的热集中在加热盘",
+            "payoff": "有水壶的盖下有蒸汽，空壶的热集中在加热盘"
+          }
+        }
+      ]
+    },
+    "return": {
+      "watch_task": "灯灭后壶离座，将水倒进杯子",
+      "camera_reason": "回到泡茶",
+      "mechanical_event": "灯灭后壶离座，将水倒进杯子",
+      "exit_condition": "画面给出本段结果。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "return-finding",
+          "knowledge_id": "return",
+          "discovery": "灯灭后壶离座，将水倒进杯子",
+          "evidence": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff 自动关断结果",
+          "frames": [
+            2569,
+            2752
+          ],
+          "visual": {
+            "target": "回到泡茶",
+            "action": "灯灭后壶离座，将水倒进杯子",
+            "payoff": "灯灭后壶离座，将水倒进杯子"
+          }
+        }
+      ]
+    }
+  },
+  "sounds": [
+    {
+      "action_id": "counter",
+      "kind": "latch",
+      "event": "开关脱扣",
+      "start_frame": 37,
+      "end_frame": 40,
+      "witness": {
+        "channel": "review.cutoff.state",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    }
+  ]
+}

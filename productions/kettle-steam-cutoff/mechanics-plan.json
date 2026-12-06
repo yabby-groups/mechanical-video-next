@@ -1,0 +1,97 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "b43997df9b84bd9ff1f2759494770a1c2c65086cefa9795f2d55684b29c5d4b6"
+  },
+  "shots": {
+    "119895c04d0c20143d4669670260305fe1566bbd9aa2baa9ed740504927ab90c": {
+      "kind": "core",
+      "relations": {
+        "cutoff": {
+          "channels": [
+            "state"
+          ]
+        }
+      }
+    },
+    "ada888f69d177194eaf72516c26ac9f42d7ea73b97e513512d50a61a5edc533a": {
+      "kind": "auxiliary",
+      "basis": "厨房使用、年代情境、材料类比或定性对照。"
+    },
+    "24ef46a77911b9921bcba09fcf0177e1e4f6c603736cc9552fa429534377c885": {
+      "kind": "auxiliary",
+      "basis": "厨房使用、年代情境、材料类比或定性对照。"
+    },
+    "868c2e9da3a48488a97765a676db7222dba383e6047127bfbde4c0e6fac8f171": {
+      "kind": "core",
+      "relations": {
+        "duct": {
+          "channels": [
+            "steam",
+            "height"
+          ]
+        }
+      }
+    },
+    "f11a795c711e4b4d541fd871c2592c52bacb37ad6ada9d5880d04f455913c8f8": {
+      "kind": "auxiliary",
+      "basis": "厨房使用、年代情境、材料类比或定性对照。"
+    },
+    "da91962bae8b4ca3784deb4e1bae0b350666b14a78cf9c10dfdee71fb47f4c0c": {
+      "kind": "core",
+      "relations": {
+        "snap": {
+          "channels": [
+            "lift"
+          ]
+        }
+      }
+    },
+    "5a5b84a91670b1c4c66758477886c3fdf4c9945cc2c7c724f2c49e31eab6e2ec": {
+      "kind": "auxiliary",
+      "basis": "厨房使用、年代情境、材料类比或定性对照。"
+    },
+    "31b3f1f23818100bbbcfeb7dac6055a39087160dc0555b6c40b7cca55c99902a": {
+      "kind": "core",
+      "relations": {
+        "contacts": {
+          "channels": [
+            "lift",
+            "gap"
+          ]
+        }
+      }
+    },
+    "609345abee992cc693250a308b7067cca909ebdaa16f534162f8fbe4d8e875ca": {
+      "kind": "auxiliary",
+      "basis": "厨房使用、年代情境、材料类比或定性对照。"
+    },
+    "d93551e22df42432409daf80ea371c30680b81bbdffe03bf00b144c1749856cd": {
+      "kind": "auxiliary",
+      "basis": "厨房使用、年代情境、材料类比或定性对照。"
+    }
+  },
+  "verifier_sha256": "aeb0af38b94cc7dc1fb34808ddf3f53846afee6aa167ce4af8de9f73033a2704",
+  "claims": {
+    "cutoff": {
+      "source": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff",
+      "quote": "switches the kettle off",
+      "expectation": "壶开关的姿态和面板指示同一帧变化，停留在断电状态。"
+    },
+    "duct": {
+      "source": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff",
+      "quote": "steam tube",
+      "expectation": "蒸汽由液面上方的取汽口沿连续路径到低处温控件。"
+    },
+    "snap": {
+      "source": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff",
+      "quote": "snap and flex",
+      "expectation": "外圈保持在座内，舌片的曲率改变方向并保持翻转后的姿态。"
+    },
+    "contacts": {
+      "source": "https://www.explainthatstuff.com/how-electric-kettles-work.html#switchoff",
+      "quote": "pushes a lever",
+      "expectation": "舌片先触及推块，随后断开触点，开关保持在断开位置。"
+    }
+  }
+}

@@ -382,6 +382,12 @@
       "location": "../../productions/point-reyes-light/research.md",
       "finding": "美国国家公园管理局所记运输路线、24 片镜架、五秒灯质和重锤钟机。"
     },
+    "kettle_steam_cutoff_research": {
+      "kind": "local",
+      "title": "电热水壶取汽、双金属与触点",
+      "location": "../../productions/kettle-steam-cutoff/research.md",
+      "finding": "馆方历史材料、Strix 实物照片和原厂的防干烧功能说明。"
+    },
     "quartz_wall_clock_research": {
       "kind": "local",
       "title": "石英挂钟机芯、分频和小型化史",
@@ -1516,7 +1522,7 @@
       "aliases": [
         "蒸汽开关"
       ],
-      "status": "researching",
+      "status": "completed",
       "applications": [
         "家居生活"
       ],
@@ -1526,11 +1532,13 @@
       ],
       "question": "蒸汽怎样触发开关切断加热？",
       "sources": [
-        "history"
+        "history",
+        "kettle_steam_cutoff_research"
       ],
-      "previous_visual": "UNKNOWN",
-      "status_evidence": "output/tasks/kettle-editorial-research 与 kettle-steam-switch，归并研究任务",
-      "portfolio_role": "已有任务的研究储备"
+      "previous_visual": "从厨房操作进入取汽管、双金属温控片和触点，再对照空壶过热。",
+      "status_evidence": "既有研究归并见 output/tasks/kettle-editorial-research 与 kettle-steam-switch。本轮 91.867 秒 1080p 本地候选，完成解码和实际画面抽查。连续视听与独立验收待核。",
+      "local_film": "output/kettle-steam-cutoff/电热水壶为什么水开就断电-candidate.mp4",
+      "local_film_on": "2026-12-06"
     },
     {
       "id": "cart",
