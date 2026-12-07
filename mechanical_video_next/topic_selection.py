@@ -1,7 +1,7 @@
 """Review the channel's topic register and its observed publication mix."""
 
 from collections import Counter, defaultdict
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, time, timedelta
 import json
 from pathlib import Path
 from statistics import median
@@ -10,7 +10,8 @@ from zoneinfo import ZoneInfo
 
 from scripts.common import ROOT
 
-from . import content_experience, feedback, product_research, reference_library
+from . import (content_experience, douyin_inspiration, feedback, product_research,
+               reference_library, topic_discovery)
 from .workflow import filehash
 
 REGISTER = Path('docs/topics/register.json')
@@ -36,6 +37,16 @@ def add_arguments(parser):
     parser.add_argument('--account-evidence', type=Path,
                         help='Versioned local account evidence and editorial selection')
     parser.add_argument('--content-experience', type=Path, help='Use a different local operations store')
+    parser.add_argument('--discovery-input', type=Path, action='append',
+                        help='Append a local research or observation batch. Repeat to import more than one.')
+    parser.add_argument('--offline-discovery', action='store_true',
+                        help='Review saved discovery evidence without opening the browser')
+    parser.add_argument('--refresh-discovery', action='store_true',
+                        help='Refresh the Douyin browser observations now')
+    parser.add_argument('--mobile-inbox', action='append', type=Path,
+                        help='Also check an existing local or shared screenshot directory')
+    parser.add_argument('--mobile-screenshot', action='append', type=Path,
+                        help='Queue a screenshot provided in this conversation')
 
 
 def normalized(name):
@@ -64,6 +75,10 @@ def name_matches(name, names):
 
 def load_register(path):
     register = json.loads(path.read_text())
+    return register, validate_register(register)
+
+
+def validate_register(register):
     if register.get('version') != 1:
         raise ValueError('Unsupported topic register version')
     topics = {row['id']: row for row in register['topics']}
@@ -85,7 +100,43 @@ def load_register(path):
     future = register['future']
     if len(future) != len(set(future)) or set(future) - topics.keys():
         raise ValueError('The candidate list contains duplicate or unknown topic IDs')
-    return register, topics
+    return topics
+
+
+def merge_discovery(register, topics, research, signals, revisions):
+    """Apply reviewed discoveries as local additions to the same register."""
+    known = names_for(topics)
+    questions = {normalized(row['question']): key for key, row in topics.items()}
+    linked = {}
+    sources = register['sources']
+    for key, candidate in research.items():
+        if key in topics:
+            linked[key] = candidate
+            continue
+        if not (topic := candidate.get('topic')):
+            raise ValueError('A new candidate needs its register entry: ' + key)
+        topic_names = [topic['name'], *topic.get('aliases', [])]
+        matches = set().union(*(known.get(normalized(name), set()) for name in topic_names))
+        if existing := questions.get(normalized(topic['question'])):
+            matches.add(existing)
+        if matches:
+            candidate['duplicate_of'] = sorted(matches)
+            continue
+        refs = topic_discovery.provenance(candidate, revisions)['signals']
+        for ref in refs:
+            signal = signals[ref]
+            sources[ref] = dict(kind='url' if signal.get('url') else 'local',
+                                title=signal['original'],
+                                location=signal.get('url') or signal['batch']['path'],
+                                finding=signal['scope'])
+        topic = dict(topic, sources=list(dict.fromkeys([*topic.get('sources', []), *refs])))
+        register['topics'].append(topic)
+        register['future'].append(key)
+        linked[key] = candidate
+        for name in [key, *topic_names]:
+            known[normalized(name)].add(key)
+        questions[normalized(topic['question'])] = key
+    return validate_register(register), linked
 
 
 def compare_history(topic, history):
@@ -216,6 +267,10 @@ def read_account_evidence(path):
     for source in evidence['sources'].values():
         bound(source, root=path.parent)
     observations = [bound(source, root=path.parent) for source in evidence['observations']]
+    decision = evidence.get('decision') or {}
+    if discovery := decision.get('discovery'):
+        topic_discovery.validate_provenance(decision['topic'], discovery, root=path.parent,
+                                            decided_at=decision['decided_at'])
     return evidence, observations
 
 
@@ -293,7 +348,8 @@ def validate_episode_selection(selection, *, episode):
     if source := selection.get('account_evidence'):
         evidence, _ = read_account_evidence(bound(source, root=episode))
     decision = selection['decision']
-    if evidence and decision['mode'] == 'open_discovery' and decision != evidence.get('decision'):
+    if (decision.get('discovery') or (evidence and decision['mode'] == 'open_discovery')) and (
+            not evidence or decision != evidence.get('decision')):
         raise ValueError('The episode topic decision differs from the versioned account decision')
     validate_decision(decision, evidence)
 
@@ -301,6 +357,30 @@ def validate_episode_selection(selection, *, episode):
 def review(args):
     path = args.topic_register or REGISTER
     register, topics = load_register(path)
+    now = datetime.now(CHANNEL_TIMEZONE)
+    cutoff = datetime.combine(args.as_of, time.max, CHANNEL_TIMEZONE) if args.as_of else now
+    capture = {'status': 'NOT_REQUESTED'}
+    if not args.next_topic and not (args.as_of or args.topic_register
+                                    or not hasattr(args, 'offline_discovery')
+                                    or getattr(args, 'offline_discovery', False)):
+        capture = topic_discovery.collect(topic_discovery.STORE, now, force=args.refresh_discovery)
+        cutoff = datetime.now(CHANNEL_TIMEZONE)
+    for batch in getattr(args, 'discovery_input', None) or []:
+        topic_discovery.import_batch(batch, topic_discovery.STORE)
+    signals, research, revisions, discovery_errors = topic_discovery.review(
+        topic_discovery.STORE, as_of=cutoff) if not args.topic_register else ({}, {}, {}, [])
+    topics, linked = merge_discovery(register, topics, research, signals, revisions)
+    productions = (topic_discovery.production_links(topic_discovery.STORE, as_of=cutoff)
+                   if not args.topic_register else {})
+    for key in productions.keys() & topics.keys():
+        if topics[key]['status'] in ACTIVE:
+            topics[key]['status'] = 'completed'
+    mobile = {'status': 'NOT_REQUESTED'}
+    if not args.topic_register and not args.as_of and (not args.next_topic or getattr(args, 'mobile_screenshot', None)):
+        recognized = {row['evidence']['sha256'] for versions in revisions.values() for row in versions.values()
+                      if row['type'] == 'mobile_inspiration' and row.get('evidence')}
+        mobile = douyin_inspiration.queue(recognized, folders=getattr(args, 'mobile_inbox', None) or [],
+                                        received=getattr(args, 'mobile_screenshot', None) or [])
     evidence_path = args.account_evidence or (ACCOUNT_EVIDENCE if ACCOUNT_EVIDENCE.is_file() else None)
     evidence, evidence_observations = read_account_evidence(evidence_path) if evidence_path else ({}, [])
     roots = {source.resolve(): source.parent for source in evidence_observations}
@@ -386,6 +466,13 @@ def review(args):
                               experiments=[row for row in experience['experiments']
                                            if channel_day(row['recorded_at']) <= args.as_of])
         result['content_experience'] = content_experience.editorial_digest(experience, topics=known_topics)
+    outcomes = topic_discovery.outcomes([*records, *experience_rows], productions)
+    result['discovery'] = dict(
+        capture=capture, mobile=mobile, signals=signals, research=research, errors=discovery_errors,
+        productions=productions, outcomes=outcomes, source_cohorts=topic_discovery.compare_outcomes(outcomes),
+        producer_next='Review current signals, check actual works and audience questions, then import '
+                      'creative conversions and record the comparative decision in account evidence.',
+    )
     if args.next_topic:
         matches = name_matches(args.next_topic, names_for(topics))
         matched = [topics[topic_id] for topic_id in sorted(matches)]
@@ -395,6 +482,8 @@ def review(args):
                       history={row['id']: compare_history(row, history) for row in matched},
                       research_handoff=[product_research.topic_handoff(row, register['sources'])
                                         for row in matched])
+        if len(matched) == 1:
+            result['publication'] = douyin_inspiration.publication(linked.get(matched[0]['id']), signals)
         return result
     decision = evidence.get('decision')
     candidate_ids = {row['id'] for row in proposed}
@@ -404,8 +493,13 @@ def review(args):
     current = False
     if unified:
         cutoff = datetime.fromisoformat(evidence['observed_at'])
+        research_refs = decision.get('discovery')
+        chosen = linked.get(decision['topic'])
+        provenance_current = chosen is None or (
+            research_refs == topic_discovery.provenance(chosen, revisions))
         current = bool(
             not unavailable_media
+            and provenance_current
             and decision['topic'] in candidate_ids
             and all(row['topic'] in candidate_ids for row in decision['portfolio'])
             and channel_day(evidence['observed_at']) <= as_of
@@ -418,7 +512,8 @@ def review(args):
         result['audience_strategy'] = 'UNKNOWN'
     result.update(mode='open_discovery', last_decision=decision or 'UNKNOWN',
                   decision_needs_review=not current,
-                  candidates=[dict(row, production_basis=product_research.production_basis(row),
+                  candidates=[dict(row, discovery=linked.get(row['id']),
+                                   production_basis=product_research.production_basis(row),
                                    research_handoff=product_research.topic_handoff(row, register['sources']))
                               for row in proposed],
                   candidate_mix=label_counts(proposed),
@@ -431,4 +526,10 @@ def review(args):
         )
         result['research_handoff'] = product_research.topic_handoff(
             topics[decision['topic']], register['sources'])
+        result['publication'] = douyin_inspiration.publication(chosen, signals)
+    for key, candidate in research.items():
+        candidate['register_status'] = topics[key]['status'] if key in linked else 'NOT_REGISTERED'
+        candidate['selected'] = bool(current and decision['topic'] == key)
+        candidate['production_status'] = topics[key]['status'] if key in linked and (
+            topics[key]['status'] in {'in_production', 'completed', 'published'}) else 'UNKNOWN'
     return result
