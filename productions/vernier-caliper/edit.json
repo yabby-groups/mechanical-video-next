@@ -1,0 +1,145 @@
+{
+  "title": "游标卡尺，怎么从两排线读出小数？",
+  "output": "游标卡尺怎么从两排线读出小数.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "pin",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 278,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          0.12,
+          2.65,
+          "游标卡尺"
+        ]
+      ]
+    },
+    {
+      "id": "integer",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 391,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          6.516666666666667,
+          12.933333333333334,
+          "先读主尺　·　12 mm"
+        ]
+      ]
+    },
+    {
+      "id": "pitch",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 405,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          0.18,
+          13.4,
+          "刻线间距示意"
+        ]
+      ]
+    },
+    {
+      "id": "align",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 425,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          8.5,
+          14.066666666666666,
+          "第 7 格对齐"
+        ]
+      ]
+    },
+    {
+      "id": "result",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 341,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          6.82,
+          11.266666666666667,
+          "12 + 7 × 0.05 = 12.35 mm"
+        ]
+      ]
+    },
+    {
+      "id": "zero",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 453,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "visual-clock.json"
+      ],
+      "labels": [
+        [
+          0.18,
+          15.0,
+          "合拢检查零点　·　薄屑放大示意"
+        ]
+      ]
+    },
+    {
+      "id": "bore",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 404,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "visual-clock.json"
+      ],
+      "labels": []
+    }
+  ]
+}
