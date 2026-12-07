@@ -1,0 +1,1052 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "dial",
+        "start_frame": 0,
+        "end_frame": 36,
+        "source_start_frame": 0,
+        "action_views": {
+          "dial": 0
+        }
+      },
+      {
+        "id": "reveal",
+        "start_frame": 36,
+        "end_frame": 372,
+        "source_start_frame": 0,
+        "action_views": {
+          "reveal": 0
+        }
+      },
+      {
+        "id": "radio",
+        "start_frame": 372,
+        "end_frame": 986,
+        "source_start_frame": 0
+      },
+      {
+        "id": "fork",
+        "start_frame": 986,
+        "end_frame": 1620,
+        "source_start_frame": 0
+      },
+      {
+        "id": "feedback",
+        "start_frame": 1620,
+        "end_frame": 2061,
+        "source_start_frame": 0
+      },
+      {
+        "id": "divider",
+        "start_frame": 2061,
+        "end_frame": 2485,
+        "source_start_frame": 0
+      },
+      {
+        "id": "motor",
+        "start_frame": 2485,
+        "end_frame": 3117,
+        "source_start_frame": 0,
+        "action_views": {
+          "motor": 0
+        }
+      },
+      {
+        "id": "gears",
+        "start_frame": 3117,
+        "end_frame": 3677,
+        "source_start_frame": 0,
+        "action_views": {
+          "gears": 0
+        }
+      },
+      {
+        "id": "sweep",
+        "start_frame": 3677,
+        "end_frame": 3915,
+        "source_start_frame": 0,
+        "action_views": {
+          "sweep": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 3915,
+        "end_frame": 4109,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      }
+    ],
+    "narration": [
+      {
+        "id": "dial-1",
+        "text": "看石英钟这根红色秒针。",
+        "start_frame": 4,
+        "deadline_frame": 68,
+        "knowledge_ids": [
+          "dial",
+          "reveal"
+        ],
+        "subtitles": [
+          {
+            "text": "看石英钟这根红色秒针。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "dial-2",
+        "text": "里面的电机转半圈，秒针却只走六度。它怎么知道什么时候该转？",
+        "start_frame": 70,
+        "deadline_frame": 217,
+        "knowledge_ids": [
+          "reveal"
+        ],
+        "subtitles": [
+          {
+            "text": "里面的电机转半圈，秒针却只走六度。",
+            "offset_samples": 0
+          },
+          {
+            "text": "它怎么知道什么时候该转？",
+            "offset_samples": 132811
+          }
+        ]
+      },
+      {
+        "id": "reveal-1",
+        "text": "齿轮把半圈缩成一格。电池供能，发号施令的是这块电路。",
+        "start_frame": 218,
+        "deadline_frame": 359,
+        "knowledge_ids": [
+          "reveal"
+        ],
+        "subtitles": [
+          {
+            "text": "齿轮把半圈缩成一格。电池供能，",
+            "offset_samples": 0
+          },
+          {
+            "text": "发号施令的是这块电路。",
+            "offset_samples": 125420
+          }
+        ]
+      },
+      {
+        "id": "radio-1",
+        "text": "把时间拨回一九五九年。日本广播机构用的石英钟，比一个大书柜还大。",
+        "start_frame": 376,
+        "deadline_frame": 569,
+        "knowledge_ids": [
+          "radio"
+        ],
+        "subtitles": [
+          {
+            "text": "把时间拨回一九五九年。",
+            "offset_samples": 0
+          },
+          {
+            "text": "日本广播机构用的石英钟，比一个大书柜还大。",
+            "offset_samples": 101790
+          }
+        ]
+      },
+      {
+        "id": "radio-2",
+        "text": "广播用得上它的准，可如果想戴出门，还得把振荡电路和电源一起装进表壳。",
+        "start_frame": 570,
+        "deadline_frame": 755,
+        "knowledge_ids": [
+          "radio"
+        ],
+        "subtitles": [
+          {
+            "text": "广播用得上它的准，可如果想戴出门，",
+            "offset_samples": 0
+          },
+          {
+            "text": "还得把振荡电路和电源一起装进表壳。",
+            "offset_samples": 142080
+          }
+        ]
+      },
+      {
+        "id": "radio-3",
+        "text": "到了一九六九年，精工把石英表做成了能上市的手表。稳得住的节拍，终于能跟着人走。",
+        "start_frame": 756,
+        "deadline_frame": 977,
+        "knowledge_ids": [
+          "radio"
+        ],
+        "subtitles": [
+          {
+            "text": "到了一九六九年，",
+            "offset_samples": 0
+          },
+          {
+            "text": "精工把石英表做成了能上市的手表。",
+            "offset_samples": 69913
+          },
+          {
+            "text": "稳得住的节拍，终于能跟着人走。",
+            "offset_samples": 209738
+          }
+        ]
+      },
+      {
+        "id": "fork-1",
+        "text": "拆开常见的石英计时晶体，能看到两条细细的叉齿，像一把微型音叉。",
+        "start_frame": 990,
+        "deadline_frame": 1179,
+        "knowledge_ids": [
+          "fork"
+        ],
+        "subtitles": [
+          {
+            "text": "拆开常见的石英计时晶体，",
+            "offset_samples": 0
+          },
+          {
+            "text": "能看到两条细细的叉齿，像一把微型音叉。",
+            "offset_samples": 112227
+          }
+        ]
+      },
+      {
+        "id": "fork-2",
+        "text": "想想敲一下音叉。力气大小会改变声音有多响，可同一把音叉还是唱同一个音。",
+        "start_frame": 1180,
+        "deadline_frame": 1411,
+        "knowledge_ids": [
+          "fork"
+        ],
+        "subtitles": [
+          {
+            "text": "想想敲一下音叉。力气大小会改变声音有多响，",
+            "offset_samples": 0
+          },
+          {
+            "text": "可同一把音叉还是唱同一个音。",
+            "offset_samples": 214272
+          }
+        ]
+      },
+      {
+        "id": "fork-3",
+        "text": "石英叉也有自己偏爱的振动频率。叉齿的尺寸和形状，参与决定这个频率。",
+        "start_frame": 1412,
+        "deadline_frame": 1611,
+        "knowledge_ids": [
+          "fork"
+        ],
+        "subtitles": [
+          {
+            "text": "石英叉也有自己偏爱的振动频率。",
+            "offset_samples": 0
+          },
+          {
+            "text": "叉齿的尺寸和形状，参与决定这个频率。",
+            "offset_samples": 139636
+          }
+        ]
+      },
+      {
+        "id": "feedback-1",
+        "text": "石英还有个特别的地方。给它加电压，它会轻微变形。让它变形，电极又能收到电信号。",
+        "start_frame": 1624,
+        "deadline_frame": 1829,
+        "knowledge_ids": [
+          "feedback"
+        ],
+        "subtitles": [
+          {
+            "text": "石英还有个特别的地方。给它加电压，",
+            "offset_samples": 0
+          },
+          {
+            "text": "它会轻微变形。让它变形，电极又能收到电信号。",
+            "offset_samples": 138006
+          }
+        ]
+      },
+      {
+        "id": "feedback-2",
+        "text": "电路接住这个信号，在合适的时机补一点能量，就像顺着秋千的节奏推。电池供能，石英定拍。",
+        "start_frame": 1830,
+        "deadline_frame": 2052,
+        "knowledge_ids": [
+          "feedback"
+        ],
+        "subtitles": [
+          {
+            "text": "电路接住这个信号，在合适的时机补一点能量，",
+            "offset_samples": 0
+          },
+          {
+            "text": "就像顺着秋千的节奏推。电池供能，石英定拍。",
+            "offset_samples": 171942
+          }
+        ]
+      },
+      {
+        "id": "divider-1",
+        "text": "常见的这种石英叉，每秒振动三万两千七百六十八次。芯片怎么从里面数出一秒？",
+        "start_frame": 2065,
+        "deadline_frame": 2279,
+        "knowledge_ids": [
+          "divider"
+        ],
+        "subtitles": [
+          {
+            "text": "常见的这种石英叉，",
+            "offset_samples": 0
+          },
+          {
+            "text": "每秒振动三万两千七百六十八次。",
+            "offset_samples": 83574
+          },
+          {
+            "text": "芯片怎么从里面数出一秒？",
+            "offset_samples": 222865
+          }
+        ]
+      },
+      {
+        "id": "divider-2",
+        "text": "输入走完两个周期，输出只走完一个。",
+        "start_frame": 2280,
+        "deadline_frame": 2362,
+        "knowledge_ids": [
+          "divider"
+        ],
+        "subtitles": [
+          {
+            "text": "输入走完两个周期，输出只走完一个。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "divider-3",
+        "text": "连续减半十五次，就是每秒一个周期。",
+        "start_frame": 2363,
+        "deadline_frame": 2472,
+        "knowledge_ids": [
+          "divider"
+        ],
+        "subtitles": [
+          {
+            "text": "连续减半十五次，就是每秒一个周期。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "motor-1",
+        "text": "现在回到电机。一秒到了，线圈通一下电。下一秒再通时，电流方向反过来。",
+        "start_frame": 2489,
+        "deadline_frame": 2693,
+        "knowledge_ids": [
+          "motor"
+        ],
+        "subtitles": [
+          {
+            "text": "现在回到电机。一秒到了，线圈通一下电。",
+            "offset_samples": 0
+          },
+          {
+            "text": "下一秒再通时，电流方向反过来。",
+            "offset_samples": 175962
+          }
+        ]
+      },
+      {
+        "id": "motor-2",
+        "text": "转子是一块小磁铁。定子内圈的缺口让磁铁停在略偏的位置，下一次来电，它又朝同一个方向补上半圈。",
+        "start_frame": 2694,
+        "deadline_frame": 2970,
+        "knowledge_ids": [
+          "motor"
+        ],
+        "subtitles": [
+          {
+            "text": "转子是一块小磁铁。",
+            "offset_samples": 0
+          },
+          {
+            "text": "定子内圈的缺口让磁铁停在略偏的位置，",
+            "offset_samples": 84146
+          },
+          {
+            "text": "下一次来电，它又朝同一个方向补上半圈。",
+            "offset_samples": 252438
+          }
+        ]
+      },
+      {
+        "id": "motor-3",
+        "text": "所以你看，电流交替换向，小转子却能连续往一个方向走。",
+        "start_frame": 2971,
+        "deadline_frame": 3108,
+        "knowledge_ids": [
+          "motor"
+        ],
+        "subtitles": [
+          {
+            "text": "所以你看，电流交替换向，",
+            "offset_samples": 0
+          },
+          {
+            "text": "小转子却能连续往一个方向走。",
+            "offset_samples": 95705
+          }
+        ]
+      },
+      {
+        "id": "gears-1",
+        "text": "半圈传到指针，得变成表盘上的一小格。小齿轮带大齿轮，每一级都把转动放慢。",
+        "start_frame": 3121,
+        "deadline_frame": 3333,
+        "knowledge_ids": [
+          "gears"
+        ],
+        "subtitles": [
+          {
+            "text": "半圈传到指针，得变成表盘上的一小格。",
+            "offset_samples": 0
+          },
+          {
+            "text": "小齿轮带大齿轮，每一级都把转动放慢。",
+            "offset_samples": 163272
+          }
+        ]
+      },
+      {
+        "id": "gears-2",
+        "text": "这里用两级齿轮做示意，合起来减速三十倍。转子转一百八十度，秒针就走六度。再往后，齿轮也能把节拍送给分针和时针。",
+        "start_frame": 3334,
+        "deadline_frame": 3668,
+        "knowledge_ids": [
+          "gears"
+        ],
+        "subtitles": [
+          {
+            "text": "这里用两级齿轮做示意，合起来减速三十倍。",
+            "offset_samples": 0
+          },
+          {
+            "text": "转子转一百八十度，秒针就走六度。再往后，",
+            "offset_samples": 189905
+          },
+          {
+            "text": "齿轮也能把节拍送给分针和时针。",
+            "offset_samples": 379811
+          }
+        ]
+      },
+      {
+        "id": "sweep-1",
+        "text": "跳秒和扫秒，放在一起走三秒。",
+        "start_frame": 3681,
+        "deadline_frame": 3758,
+        "knowledge_ids": [
+          "sweep"
+        ],
+        "subtitles": [
+          {
+            "text": "跳秒和扫秒，放在一起走三秒。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "sweep-2",
+        "text": "左边跳三大步，右边走小步，最后都走了三格。",
+        "start_frame": 3759,
+        "deadline_frame": 3902,
+        "knowledge_ids": [
+          "sweep"
+        ],
+        "subtitles": [
+          {
+            "text": "左边跳三大步，右边走小步，最后都走了三格。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "return-1",
+        "text": "再等墙上这根秒针跳一次。这一格里，电路已经数完了三万多次振动。",
+        "start_frame": 3919,
+        "deadline_frame": 4055,
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "再等墙上这根秒针跳一次。这一格里，",
+            "offset_samples": 0
+          },
+          {
+            "text": "电路已经数完了三万多次振动。",
+            "offset_samples": 112661
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "dial",
+        "start_frame": 0,
+        "end_frame": 36,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "b66e655b51469cdf3aa167b196d4c7a02573b8e7d66ab7e9b29231a9e16d15da"
+        },
+        "start_state": "初始角度",
+        "end_state": "表盘上的秒针停一下，随后跳一格",
+        "curve": "原速或标明减速的离散步进",
+        "constraints": "同轴或外啮合联动，逐帧检查相对位置"
+      },
+      {
+        "id": "reveal",
+        "start_frame": 36,
+        "end_frame": 372,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "b66e655b51469cdf3aa167b196d4c7a02573b8e7d66ab7e9b29231a9e16d15da"
+        },
+        "start_state": "初始角度",
+        "end_state": "同一脉冲让小转子转半圈，表盘只前进一格",
+        "curve": "原速或标明减速的离散步进",
+        "constraints": "同轴或外啮合联动，逐帧检查相对位置"
+      },
+      {
+        "id": "motor",
+        "start_frame": 2485,
+        "end_frame": 3117,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "b66e655b51469cdf3aa167b196d4c7a02573b8e7d66ab7e9b29231a9e16d15da"
+        },
+        "start_state": "初始角度",
+        "end_state": "线圈换向两次，两极转子同向各转半圈",
+        "curve": "原速或标明减速的离散步进",
+        "constraints": "同轴或外啮合联动，逐帧检查相对位置"
+      },
+      {
+        "id": "gears",
+        "start_frame": 3117,
+        "end_frame": 3677,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "b66e655b51469cdf3aa167b196d4c7a02573b8e7d66ab7e9b29231a9e16d15da"
+        },
+        "start_state": "初始角度",
+        "end_state": "两级共减速三十倍，秒轴转六度",
+        "curve": "原速或标明减速的离散步进",
+        "constraints": "同轴或外啮合联动，逐帧检查相对位置"
+      },
+      {
+        "id": "sweep",
+        "start_frame": 3677,
+        "end_frame": 3915,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "b66e655b51469cdf3aa167b196d4c7a02573b8e7d66ab7e9b29231a9e16d15da"
+        },
+        "start_state": "初始角度",
+        "end_state": "两秒针在同一三秒中以不同分步方式走完三格",
+        "curve": "原速或标明减速的离散步进",
+        "constraints": "同轴或外啮合联动，逐帧检查相对位置"
+      },
+      {
+        "id": "return",
+        "start_frame": 3915,
+        "end_frame": 4109,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "b66e655b51469cdf3aa167b196d4c7a02573b8e7d66ab7e9b29231a9e16d15da"
+        },
+        "start_state": "初始角度",
+        "end_state": "回到熟悉的整钟，让下一跳落在尾句之后",
+        "curve": "原速或标明减速的离散步进",
+        "constraints": "同轴或外啮合联动，逐帧检查相对位置"
+      }
+    ],
+    "frame_count": 4109
+  },
+  "creative": {
+    "question": "石英钟的秒针，为什么每秒跳一次？",
+    "phenomenon": "机芯转半圈与表盘半径上的六度同时发生。",
+    "decision": "从一格走针追到一声广播报时的尺度，再从材料返回指针，比较同一时间下两种显示。原版 00:03.80 才出现机芯。新片第一跳后说明半圈与六度。原版分频面板约 22 秒，改为共用时间轴。双表约等 7.7 秒才起走，改为开口即示范。",
+    "research": {
+      "path": "research.md",
+      "sha256": "60c7e1df832cc13f3742f52294ac1d6691150a1163ddff80e00c6f9ccac6d907"
+    },
+    "treatment": {
+      "path": "treatment-revision.md",
+      "sha256": "8af7ceae939d1c8c00e221457ef8b51276f5a7f12bc1ed775a6462039ac6abe5"
+    },
+    "discoveries": [
+      {
+        "id": "dial",
+        "discovery": "表盘上的秒针停一下，随后跳一格",
+        "relevance": "表盘上的秒针停一下，随后跳一格",
+        "limitations": "历史、放大变形及机芯教学模型的范围见研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "60c7e1df832cc13f3742f52294ac1d6691150a1163ddff80e00c6f9ccac6d907",
+            "source": "https://www.explainthatstuff.com/quartzclockwatch.html",
+            "position": "How does a quartz clock work?"
+          }
+        ]
+      },
+      {
+        "id": "reveal",
+        "discovery": "同一脉冲让小转子转半圈，表盘只前进一格",
+        "relevance": "同一脉冲让小转子转半圈，表盘只前进一格",
+        "limitations": "历史、放大变形及机芯教学模型的范围见研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "60c7e1df832cc13f3742f52294ac1d6691150a1163ddff80e00c6f9ccac6d907",
+            "source": "https://www.explainthatstuff.com/quartzclockwatch.html",
+            "position": "How does the motor work?"
+          }
+        ]
+      },
+      {
+        "id": "radio",
+        "discovery": "从机柜经过尺寸变化切到能佩戴的石英表",
+        "relevance": "从机柜经过尺寸变化切到能佩戴的石英表",
+        "limitations": "历史、放大变形及机芯教学模型的范围见研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "60c7e1df832cc13f3742f52294ac1d6691150a1163ddff80e00c6f9ccac6d907",
+            "source": "https://www.seikowatches.com/global-en/special/heritage/",
+            "position": "The quartz revolution"
+          }
+        ]
+      },
+      {
+        "id": "fork",
+        "discovery": "日常音叉与微型石英叉共享双齿振动方式",
+        "relevance": "日常音叉与微型石英叉共享双齿振动方式",
+        "limitations": "历史、放大变形及机芯教学模型的范围见研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "60c7e1df832cc13f3742f52294ac1d6691150a1163ddff80e00c6f9ccac6d907",
+            "source": "https://www.epsondevice.com/crystal/en/products/crystal-unit/",
+            "position": "Tuning Fork Crystal Units"
+          }
+        ]
+      },
+      {
+        "id": "feedback",
+        "discovery": "交替显示电压引起变形和形变引起信号",
+        "relevance": "交替显示电压引起变形和形变引起信号",
+        "limitations": "历史、放大变形及机芯教学模型的范围见研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "60c7e1df832cc13f3742f52294ac1d6691150a1163ddff80e00c6f9ccac6d907",
+            "source": "https://www.explainthatstuff.com/quartzclockwatch.html",
+            "position": "How does the quartz crystal work?"
+          }
+        ]
+      },
+      {
+        "id": "divider",
+        "discovery": "两个同窗输入周期换一个输出周期，连续减半十五次得到 1 Hz。",
+        "relevance": "指示灯显示前三级翻转，把 32768 级进到 1 Hz",
+        "limitations": "历史、放大变形及机芯教学模型的范围见研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "60c7e1df832cc13f3742f52294ac1d6691150a1163ddff80e00c6f9ccac6d907",
+            "source": "https://www.explainthatstuff.com/quartzclockwatch.html",
+            "position": "Binary divider / 32768 Hz"
+          }
+        ]
+      },
+      {
+        "id": "motor",
+        "discovery": "线圈换向两次，两极转子同向各转半圈",
+        "relevance": "线圈换向两次，两极转子同向各转半圈",
+        "limitations": "历史、放大变形及机芯教学模型的范围见研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "60c7e1df832cc13f3742f52294ac1d6691150a1163ddff80e00c6f9ccac6d907",
+            "source": "https://handwiki.org/wiki/Engineering:Lavet-type_stepping_motor",
+            "position": "Magnetic detent and alternating polarity"
+          }
+        ]
+      },
+      {
+        "id": "gears",
+        "discovery": "两级共减速三十倍，秒轴转六度",
+        "relevance": "两级共减速三十倍，秒轴转六度",
+        "limitations": "历史、放大变形及机芯教学模型的范围见研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "60c7e1df832cc13f3742f52294ac1d6691150a1163ddff80e00c6f9ccac6d907",
+            "source": "https://www.explainthatstuff.com/quartzclockwatch.html",
+            "position": "Photo with gears installed and seconds shaft"
+          }
+        ]
+      },
+      {
+        "id": "sweep",
+        "discovery": "两秒针在同一三秒中以不同分步方式走完三格",
+        "relevance": "两秒针在同一三秒中以不同分步方式走完三格",
+        "limitations": "历史、放大变形及机芯教学模型的范围见研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "60c7e1df832cc13f3742f52294ac1d6691150a1163ddff80e00c6f9ccac6d907",
+            "source": "https://www.youngtownco.com/en/product-493625/Continuous-Sweep-Clock-Movement-12888ST.html",
+            "position": "Continuous Sweep movement specifications"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "回到熟悉的整钟，让下一跳落在尾句之后",
+        "relevance": "回到熟悉的整钟，让下一跳落在尾句之后",
+        "limitations": "历史、放大变形及机芯教学模型的范围见研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "60c7e1df832cc13f3742f52294ac1d6691150a1163ddff80e00c6f9ccac6d907",
+            "source": "https://www.explainthatstuff.com/quartzclockwatch.html",
+            "position": "Quartz oscillator and ticking movement"
+          }
+        ]
+      }
+    ],
+    "selection_domain": {
+      "primary": "精密设备",
+      "basis": "同一节拍在材料、电路、数学和机械中的不同表现。",
+      "intended_audience": "用过指针钟并好奇秒针为何以不同方式走的观众"
+    },
+    "topic_selection": {
+      "decision": {
+        "topic": "quartz-wall-clock",
+        "mode": "exploration",
+        "decided_at": "2026-12-06T00:06:00+08:00",
+        "stock_hypothesis": "放映机样本显示旧设备观众能跟上输入与间歇输出同框。",
+        "growth_hypothesis": "熟悉的跳秒和扫秒对照能给非粉丝一个可以回家验证的发现。",
+        "verification": "抖音按实际发布龄期记录约 24、72 小时和 7 天的归因关注及千播归因关注，同时观察非粉丝观看、2 秒跳出、5 秒留存和主页访问。",
+        "uncertainty": "缺石英挂钟同题归因和新一轮分层反馈。",
+        "compared": [
+          {
+            "topic": "quartz-wall-clock",
+            "content": "一秒从材料振动变成可见位移。",
+            "feasibility": "原厂走秒变体、历史及独立实物拆解能够交叉核证。",
+            "disposition": "制作"
+          },
+          {
+            "topic": "spiral-escalator",
+            "content": "同级两侧行程不同，追到商场建筑与传动。",
+            "feasibility": "同一机型完整路径和回程资料不足。",
+            "disposition": "后移"
+          },
+          {
+            "topic": "watch-escapement",
+            "content": "机械表的擒纵和储能。",
+            "feasibility": "同类精密计时领域，具体机型证据待补。",
+            "disposition": "后移"
+          }
+        ]
+      }
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "../../docs/plans/operations-growth-review-20261204.md",
+            "sha256": "180045ab3e5f96b9edf7001d1412e9b4c1d42cafa35650b0a5cf2369d9a13e16"
+          },
+          "location": "逐篇数据及下一轮涨粉验证",
+          "finding": "皂液泵约 47 小时带来 8 个归因关注，放映机约 49 小时带来 1 个，放映机同期 5 秒留存高。",
+          "implication": "开场兑现一格，片尾用跳秒和扫秒的实际差异提供后续可观察的价值。"
+        }
+      ],
+      "uncertainty": "领域不同，已发布样本内容、曝光和来源不同。",
+      "hypothesis": "能直接看出的同时间不同运动有系列关注价值。",
+      "verification": "抖音按实际发布龄期记录约 24、72 小时和 7 天的归因关注及千播归因关注，同时观察非粉丝观看、2 秒跳出、5 秒留存和主页访问。",
+      "shot_ids": [
+        "dial",
+        "reveal",
+        "sweep"
+      ]
+    }
+  },
+  "pacing": {
+    "dial": {
+      "watch_task": "表盘上的秒针停一下，随后跳一格",
+      "camera_reason": "家用跳秒石英钟",
+      "mechanical_event": "表盘上的秒针停一下，随后跳一格",
+      "exit_condition": "观察到本段结果。",
+      "increments": [
+        {
+          "id": "dial-finding",
+          "knowledge_id": "dial",
+          "discovery": "表盘上的秒针停一下，随后跳一格",
+          "evidence": "https://www.explainthatstuff.com/quartzclockwatch.html How does a quartz clock work?",
+          "frames": [
+            24,
+            32
+          ],
+          "visual": {
+            "target": "家用跳秒石英钟",
+            "action": "表盘上的秒针停一下，随后跳一格",
+            "payoff": "表盘上的秒针停一下，随后跳一格"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "reveal": {
+      "watch_task": "同一脉冲让小转子转半圈，表盘只前进一格",
+      "camera_reason": "家用跳秒机芯 · 工作示意",
+      "mechanical_event": "同一脉冲让小转子转半圈，表盘只前进一格",
+      "exit_condition": "观察到本段结果。",
+      "increments": [
+        {
+          "id": "reveal-finding",
+          "knowledge_id": "reveal",
+          "discovery": "同一脉冲让小转子转半圈，表盘只前进一格",
+          "evidence": "https://www.explainthatstuff.com/quartzclockwatch.html How does the motor work?",
+          "frames": [
+            63,
+            368
+          ],
+          "visual": {
+            "target": "家用跳秒机芯 · 工作示意",
+            "action": "同一脉冲让小转子转半圈，表盘只前进一格",
+            "payoff": "同一脉冲让小转子转半圈，表盘只前进一格"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "radio": {
+      "watch_task": "从机柜经过尺寸变化切到能佩戴的石英表",
+      "camera_reason": "1959 年广播用钟 → 1969 年石英腕表 · 示意",
+      "mechanical_event": "从机柜经过尺寸变化切到能佩戴的石英表",
+      "exit_condition": "观察到本段结果。",
+      "increments": [
+        {
+          "id": "radio-finding",
+          "knowledge_id": "radio",
+          "discovery": "从机柜经过尺寸变化切到能佩戴的石英表",
+          "evidence": "https://www.seikowatches.com/global-en/special/heritage/ The quartz revolution",
+          "frames": [
+            552,
+            982
+          ],
+          "visual": {
+            "target": "1959 年广播用钟 → 1969 年石英腕表 · 示意",
+            "action": "从机柜经过尺寸变化切到能佩戴的石英表",
+            "payoff": "从机柜经过尺寸变化切到能佩戴的石英表"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "fork": {
+      "watch_task": "日常音叉与微型石英叉共享双齿振动方式",
+      "camera_reason": "音叉共振 · 动作放大及放慢",
+      "mechanical_event": "日常音叉与微型石英叉共享双齿振动方式",
+      "exit_condition": "观察到本段结果。",
+      "increments": [
+        {
+          "id": "fork-finding",
+          "knowledge_id": "fork",
+          "discovery": "日常音叉与微型石英叉共享双齿振动方式",
+          "evidence": "https://www.epsondevice.com/crystal/en/products/crystal-unit/ Tuning Fork Crystal Units",
+          "frames": [
+            1136,
+            1616
+          ],
+          "visual": {
+            "target": "音叉共振 · 动作放大及放慢",
+            "action": "日常音叉与微型石英叉共享双齿振动方式",
+            "payoff": "日常音叉与微型石英叉共享双齿振动方式"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "feedback": {
+      "watch_task": "交替显示电压引起变形和形变引起信号",
+      "camera_reason": "压电反馈 · 变形放大",
+      "mechanical_event": "交替显示电压引起变形和形变引起信号",
+      "exit_condition": "观察到本段结果。",
+      "increments": [
+        {
+          "id": "feedback-finding",
+          "knowledge_id": "feedback",
+          "discovery": "交替显示电压引起变形和形变引起信号",
+          "evidence": "https://www.explainthatstuff.com/quartzclockwatch.html How does the quartz crystal work?",
+          "frames": [
+            1716,
+            2057
+          ],
+          "visual": {
+            "target": "压电反馈 · 变形放大",
+            "action": "交替显示电压引起变形和形变引起信号",
+            "payoff": "交替显示电压引起变形和形变引起信号"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "divider": {
+      "watch_task": "指示灯显示前三级翻转，把 32768 级进到 1 Hz",
+      "camera_reason": "分频示意 · 每一级减半",
+      "mechanical_event": "指示灯显示前三级翻转，把 32768 级进到 1 Hz",
+      "exit_condition": "观察到本段结果。",
+      "increments": [
+        {
+          "id": "divider-finding",
+          "knowledge_id": "divider",
+          "discovery": "一次减半的输入与输出可以直接沿同一时间轴数出来",
+          "evidence": "https://www.explainthatstuff.com/quartzclockwatch.html Binary divider / 32768 Hz",
+          "frames": [
+            2276,
+            2481
+          ],
+          "visual": {
+            "target": "同一时间轴上的两个波形",
+            "action": "输入两个周期，输出一个周期",
+            "payoff": "15 级连续减半得到每秒一个周期"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "motor": {
+      "watch_task": "线圈换向两次，两极转子同向各转半圈",
+      "camera_reason": "单线圈步进电机 · 放慢示意",
+      "mechanical_event": "线圈换向两次，两极转子同向各转半圈",
+      "exit_condition": "观察到本段结果。",
+      "increments": [
+        {
+          "id": "motor-finding",
+          "knowledge_id": "motor",
+          "discovery": "线圈换向两次，两极转子同向各转半圈",
+          "evidence": "https://handwiki.org/wiki/Engineering:Lavet-type_stepping_motor Magnetic detent and alternating polarity",
+          "frames": [
+            2611,
+            3113
+          ],
+          "visual": {
+            "target": "单线圈步进电机 · 放慢示意",
+            "action": "线圈换向两次，两极转子同向各转半圈",
+            "payoff": "线圈换向两次，两极转子同向各转半圈"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "gears": {
+      "watch_task": "两级共减速三十倍，秒轴转六度",
+      "camera_reason": "减速比教学模型 · 6 × 5 = 30",
+      "mechanical_event": "两级共减速三十倍，秒轴转六度",
+      "exit_condition": "观察到本段结果。",
+      "increments": [
+        {
+          "id": "gears-finding",
+          "knowledge_id": "gears",
+          "discovery": "两级共减速三十倍，秒轴转六度",
+          "evidence": "https://www.explainthatstuff.com/quartzclockwatch.html Photo with gears installed and seconds shaft",
+          "frames": [
+            3213,
+            3673
+          ],
+          "visual": {
+            "target": "减速比教学模型 · 6 × 5 = 30",
+            "action": "两级共减速三十倍，秒轴转六度",
+            "payoff": "两级共减速三十倍，秒轴转六度"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "sweep": {
+      "watch_task": "两秒针在同一三秒中以不同分步方式走完三格",
+      "camera_reason": "等时对照 · 跳秒／扫秒",
+      "mechanical_event": "两秒针在同一三秒中以不同分步方式走完三格",
+      "exit_condition": "观察到本段结果。",
+      "increments": [
+        {
+          "id": "sweep-finding",
+          "knowledge_id": "sweep",
+          "discovery": "两秒针在同一三秒中以不同分步方式走完三格",
+          "evidence": "https://www.youngtownco.com/en/product-493625/Continuous-Sweep-Clock-Movement-12888ST.html Continuous Sweep movement specifications",
+          "frames": [
+            3752,
+            3911
+          ],
+          "visual": {
+            "target": "等时对照 · 跳秒／扫秒",
+            "action": "两秒针在同一三秒中以不同分步方式走完三格",
+            "payoff": "两秒针在同一三秒中以不同分步方式走完三格"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "return": {
+      "watch_task": "回到熟悉的整钟，让下一跳落在尾句之后",
+      "camera_reason": "秒针 1 格 · 石英 32,768 次振动",
+      "mechanical_event": "回到熟悉的整钟，让下一跳落在尾句之后",
+      "exit_condition": "观察到本段结果。",
+      "increments": [
+        {
+          "id": "return-finding",
+          "knowledge_id": "return",
+          "discovery": "回到熟悉的整钟，让下一跳落在尾句之后",
+          "evidence": "https://www.explainthatstuff.com/quartzclockwatch.html Quartz oscillator and ticking movement",
+          "frames": [
+            3945,
+            4105
+          ],
+          "visual": {
+            "target": "秒针 1 格 · 石英 32,768 次振动",
+            "action": "回到熟悉的整钟，让下一跳落在尾句之后",
+            "payoff": "回到熟悉的整钟，让下一跳落在尾句之后"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    }
+  }
+}

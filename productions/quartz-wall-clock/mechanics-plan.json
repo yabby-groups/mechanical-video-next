@@ -85,6 +85,170 @@
           ]
         }
       }
+    },
+    "1d52b5238abb5d05f52a158b1890d44f402fab2daf7c0094355a68eaeaaa6ae0": {
+      "kind": "core",
+      "relations": {
+        "tick": {
+          "channels": [
+            "dial"
+          ]
+        }
+      }
+    },
+    "69fefa5a753ba428521895a96512e1d18c737f05b5de2c0369ad69283b6944d5": {
+      "kind": "core",
+      "relations": {
+        "train": {
+          "channels": [
+            "rotor",
+            "transfer",
+            "dial"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "rotor": [
+                  -3.142,
+                  -3.141
+                ]
+              },
+              "hold_frames": 8
+            },
+            {
+              "ranges": {
+                "rotor": [
+                  -6.284,
+                  -6.282
+                ],
+                "dial": [
+                  -0.21,
+                  -0.209
+                ]
+              },
+              "hold_frames": 8
+            }
+          ]
+        }
+      }
+    },
+    "5da8574c4aefea1639522e990685e0c8c153d9a666679b3393ae114d25d17f2a": {
+      "kind": "auxiliary",
+      "basis": "原理、历史、尺寸对照或展示效果的教学示意。"
+    },
+    "427921a084012b7edb97bbc913b10238f644c70b227567229c2a06a25cd2b538": {
+      "kind": "core",
+      "relations": {
+        "compare": {
+          "channels": [
+            "dial",
+            "sweep"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "dial": [
+                  -0.001,
+                  0.001
+                ],
+                "sweep": [
+                  0.12,
+                  0.89
+                ]
+              },
+              "hold_frames": 5
+            },
+            {
+              "ranges": {
+                "dial": [
+                  2.99,
+                  3.01
+                ],
+                "sweep": [
+                  2.99,
+                  3.01
+                ]
+              },
+              "hold_frames": 8
+            }
+          ]
+        }
+      }
+    },
+    "42a3b8ae4d84aeac4e6c0d9f603a1c5152112bd4bdb2a89edb18561d12c71eba": {
+      "kind": "core",
+      "relations": {
+        "train": {
+          "channels": [
+            "rotor",
+            "transfer",
+            "dial"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "rotor": [
+                  -3.142,
+                  -3.141
+                ]
+              },
+              "hold_frames": 8
+            },
+            {
+              "ranges": {
+                "rotor": [
+                  -6.284,
+                  -6.282
+                ],
+                "dial": [
+                  -0.21,
+                  -0.209
+                ]
+              },
+              "hold_frames": 8
+            }
+          ]
+        }
+      }
+    },
+    "0c28e35584b05b837390b02bc8f56f10c80a07d74f939cb5294f935bb2d32253": {
+      "kind": "core",
+      "relations": {
+        "compare": {
+          "channels": [
+            "dial",
+            "sweep"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "dial": [
+                  -0.001,
+                  0.001
+                ],
+                "sweep": [
+                  0.12,
+                  0.89
+                ]
+              },
+              "hold_frames": 5
+            },
+            {
+              "ranges": {
+                "dial": [
+                  2.99,
+                  3.01
+                ],
+                "sweep": [
+                  2.99,
+                  3.01
+                ]
+              },
+              "hold_frames": 8
+            }
+          ]
+        }
+      }
     }
   },
   "verifier_sha256": "8316d54e730d994d6421baa8baff4fc2e86da6ed96cd63eb133a144893cf1ac3",
