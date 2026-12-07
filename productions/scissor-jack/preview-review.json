@@ -1,0 +1,175 @@
+{
+  "media_sha256": "5f01afef582024c2c823a41cd50dc8541e393a9a6e8dee6cb1cd4915deea48c7",
+  "retention_2s": {
+    "coverage": "sampled_picture",
+    "conclusion": "完整车轮给出换胎场景，千斤顶随车身上升。",
+    "evidence": [
+      {
+        "time_range": [
+          0.35,
+          1.65
+        ],
+        "observation": "轮胎下出现缝隙。右端摇柄与横丝杆和红色支臂同框。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "retention_5s": {
+    "coverage": "sampled_picture",
+    "conclusion": "举升持续改变菱形和胎下间隙。",
+    "evidence": [
+      {
+        "time_range": [
+          1.65,
+          4.7
+        ],
+        "observation": "左右支点距离缩小，托头和车轮整体升高。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "opening_context": {
+    "product_context": {
+      "time_range": [
+        0.35,
+        1.65
+      ],
+      "observation": "车轮、车侧、摇杆和千斤顶组成明确的举升场景。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "first_narration": "UNKNOWN",
+    "mechanism_location": {
+      "time_range": [
+        10.83,
+        20.1
+      ],
+      "observation": "同一红色支臂围住横丝杆，摇杆保留在画面右端，两侧销轴均在画内。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "phenomenon": {
+      "time_range": [
+        0.35,
+        4.7
+      ],
+      "observation": "车轮下面由贴地变为可见的空间。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "terminology": {
+      "time_range": [
+        15.2,
+        20.1
+      ],
+      "observation": "横杆、左端铜色螺母位置、右端亮金属止推关系有可见锚点。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "muted_phone": {
+      "time_range": [
+        29.5,
+        31.6
+      ],
+      "observation": "左右两台之间有空隙。较低的一台黄色竖向标记明显较长，蓝线仍细。",
+      "coverage": "phone_sampled_picture",
+      "status": "OBSERVED"
+    },
+    "observation_time": "UNKNOWN",
+    "causal_order": "UNKNOWN",
+    "interaction": "UNKNOWN"
+  },
+  "knowledge_progression": {
+    "coverage": "sampled_picture",
+    "conclusion": "从车轮离地进入螺杆近景，比较行程，再加入同重负载与收纳条件。",
+    "evidence": [
+      {
+        "time_range": [
+          12.0,
+          20.1
+        ],
+        "observation": "近摄看到螺纹与两只销轴，丝杆转动并缩短两边间距。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          29.5,
+          31.6
+        ],
+        "observation": "同尺度台架可比较两侧黄色抬升区间。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          38.8,
+          40.7
+        ],
+        "observation": "同样大小的两只深色配重分别在两台托头上，黄色标记保留实际比较。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          49.4,
+          55.8
+        ],
+        "observation": "支臂进一步压平后进入低车底示意空间。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          62.9,
+          65.2
+        ],
+        "observation": "低位千斤顶与四脚支架并置，最后一秒保留器具对照。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "issues": [
+    {
+      "time_range": [
+        0.35,
+        10.3
+      ],
+      "finding": "初稿 4.70 和 9.70 秒的操作画面同态，解说仍在描述抬升。",
+      "next_step": "延长实际动作，把抬升结束接近解说落点，同时保留早期离地。",
+      "recheck": "修订稿 .35、1.65、4.70、8.75 秒的胎下间隙逐步增大。",
+      "before_sha256": "50d7ca29315dac89c4f78df03acf904faa417c0ed53ba26750f8c26a5b58a8b1",
+      "status": "FIXED"
+    },
+    {
+      "time_range": [
+        10.83,
+        22.86
+      ],
+      "finding": "初稿手机画面中螺母端贴左边，部分动作被挤到画外。",
+      "next_step": "略微拉开镜头并重新取中。",
+      "recheck": "修订稿 15.2 和 20.1 秒两侧销轴和两端均在画内。",
+      "before_sha256": "50d7ca29315dac89c4f78df03acf904faa417c0ed53ba26750f8c26a5b58a8b1",
+      "status": "FIXED"
+    },
+    {
+      "time_range": [
+        22.86,
+        33.66
+      ],
+      "finding": "初稿手机画面上对比标签与两台的位置不完全对应，抬升标记细。",
+      "next_step": "明确蓝线和黄线各代表的量，增加标记色块和宽度。",
+      "recheck": "修订稿 29.5 和 31.6 秒可见两侧黄色标记长短差异，蓝线贴着机构，缩小后较细。",
+      "before_sha256": "50d7ca29315dac89c4f78df03acf904faa417c0ed53ba26750f8c26a5b58a8b1",
+      "status": "FIXED"
+    }
+  ],
+  "coverage_gaps": {
+    "continuous_viewing": "跨全片顺序抽帧和手机画面检查，连续原速观看未覆盖。",
+    "perceptual_listening": "配音技术身份、逐句实际 PCM 和字幕时钟核对，连续主观听审未覆盖。",
+    "independent_review": "独立观众理解和增长数据待发布后验证。"
+  }
+}

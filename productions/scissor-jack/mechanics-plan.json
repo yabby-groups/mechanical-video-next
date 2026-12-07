@@ -1,0 +1,177 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "ca2bf3de6d4309fee8719581df92c6e976c03f9b58afe5cc092ece5205764737"
+  },
+  "verifier_sha256": "b3fce8cb6e9c5d3d772fdd8f83f11ae3b03cd518694360f5066fb6b244c016b3",
+  "claims": {
+    "linkage": {
+      "source": "https://mechanics.stackexchange.com/questions/92527/why-does-my-brand-new-scissor-jack-struggle-so-hard-to-lift-my-car",
+      "quote": "两侧端点靠近，等长支臂抬高中央托头。",
+      "position": "实物图 2–5 与研究中的原理模型",
+      "expectation": "枢轴共轴、转数与闭合量相符、托头跟随上支点。"
+    }
+  },
+  "shots": {
+    "19bdd21ffb0a84afd7bac8f4308d74f22cf62fbdd8e601fc847aa67bab1debad": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "turns",
+            "left_rise",
+            "tire_gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "turns": [
+                  0,
+                  0.01
+                ],
+                "tire_gap": [
+                  -0.001,
+                  0.006
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "turns": [
+                  2.19,
+                  2.21
+                ],
+                "tire_gap": [
+                  0.8,
+                  1.0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "8df898ccb81e5db7873d0bf534dcc5aba89e9fd4cb7d8bed1792d332d944144d": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "turns",
+            "left_rise"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "turns": [
+                  0,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "turns": [
+                  1.64,
+                  1.66
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "0c361d37e0b204fde911a01a562696824e3d2787dbf90272bebcec4c7ccf2efc": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "turns",
+            "left_rise",
+            "right_rise"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "turns": [
+                  0.99,
+                  1.01
+                ],
+                "left_rise": [
+                  0.46,
+                  0.5
+                ],
+                "right_rise": [
+                  0.19,
+                  0.21
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "aa9f8c5405cfa9e4ed13044cc4674d0275ab7b12ebde0b1aa646b5ea58229193": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "turns",
+            "left_rise",
+            "right_rise"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "turns": [
+                  0.99,
+                  1.01
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "85c91c5e089e47a3ad0edc4f824ca0584a3623f45990c822e7b63c43f217c59e": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "turns",
+            "left_rise"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "turns": [
+                  -0.56,
+                  -0.54
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "9b0f7e6d7e64a011634ad478d4e396b561f2159a763a2aa577d29410d7d9d2b1": {
+      "kind": "display",
+      "basis": "固定支架与折叠举升器的静态并排用途对比。"
+    }
+  },
+  "presentation": {
+    "106c9f6ca2479b80fb99f3e7c259494520612177a95981a86f81ea439e4827ad": {
+      "0": "0.32、2.15、8.86 秒对照。车轮从贴地到抬起，四臂张开的同时两侧支点内收，托头和示意车身同向上升。",
+      "1": "11.12、17.06、19.97 秒对照。摇杆、止推端和丝杆在同一轴上，左侧亮色支点相对螺纹进给。近景内保留两端，联动变化可见。内牙为教学简化。",
+      "2": "24.30、27.53、30.73、31.90 秒对照。两套构型保持同一比例，横向参照缩短，低位黄色抬升标记长于高位。",
+      "3": "35.23、38.90、39.96 秒对照。两个同尺寸物块贴着托头，左边升高区间比右边长。画面注明同重、相同角位移与忽略摩擦。",
+      "4": "47.00、54.60 秒对照。支臂向更平姿态收缩，托头下降并移入蓝色车底示意边界下方。"
+    }
+  }
+}

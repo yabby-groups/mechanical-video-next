@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated_at": "2026-12-06",
-  "operations_as_of": "2026-11-30",
+  "operations_as_of": "2026-12-06",
   "applications": [
     "工业制造",
     "工程建筑",
@@ -382,6 +382,12 @@
       "location": "../../productions/point-reyes-light/research.md",
       "finding": "美国国家公园管理局所记运输路线、24 片镜架、五秒灯质和重锤钟机。"
     },
+    "vernier_caliper_research": {
+      "kind": "local",
+      "title": "Mitutoyo 530-101 游标卡尺与长游标",
+      "location": "../../productions/vernier-caliper/research.md",
+      "finding": "型号、内外量爪、刻线间距、校零和原厂量面检查。"
+    },
     "kettle_steam_cutoff_research": {
       "kind": "local",
       "title": "电热水壶取汽、双金属与触点",
@@ -393,6 +399,18 @@
       "title": "石英挂钟机芯、分频和小型化史",
       "location": "../../productions/quartz-wall-clock/research.md",
       "finding": "Young Town 跳秒与扫秒规格、实物闹钟拆解、石英器件规格及精工广播钟至腕表档案。"
+    },
+    "ops_20261206_followup": {
+      "kind": "local",
+      "title": "2026 年 12 月 6 日晚间双平台增长补采",
+      "location": "../plans/operations-growth-review-20261206-followup.md",
+      "finding": "双平台已发游标卡尺。抖音首 7 小时 4,004 播、2 个归因关注。"
+    },
+    "scissor_jack_research": {
+      "kind": "local",
+      "title": "剪式千斤顶实物和受控几何对照",
+      "location": "../../productions/scissor-jack/research.md",
+      "finding": "BIG RED 2 吨实物照片支持安装外形，原理演示用理想菱形机构说明导程、位移和功。"
     }
   },
   "future": [
@@ -3002,6 +3020,41 @@
       "local_film_on": "2026-12-04"
     },
     {
+      "id": "vernier-caliper",
+      "name": "游标卡尺读数",
+      "aliases": [
+        "游标卡尺",
+        "长游标",
+        "卡尺怎么读小数",
+        "Mitutoyo 530-101"
+      ],
+      "status": "published",
+      "applications": [
+        "五金工具",
+        "精密仪器"
+      ],
+      "principles": [
+        "导向限位",
+        "精密控制",
+        "机械信号"
+      ],
+      "question": "游标卡尺怎么从两排线读出小数？",
+      "sources": [
+        "vernier_caliper_research",
+        "ops",
+        "ops_20261206_followup"
+      ],
+      "first_discovery": "金属销夹住后零线在两格之间，第七根游标刻线与主尺接齐。",
+      "technical_evidence": "39 mm 长游标按 20 格绘制，按 1.95 mm 节距核对。模型给出 12.35 mm 外径与 24.60 mm 内径。",
+      "status_evidence": "双平台 12 月 6 日创作者后台已发布。抖音 16:25，小红书 16:26。具体上传文件哈希未公开。",
+      "local_film": "output/vernier-caliper/游标卡尺怎么从两排线读出小数.mp4",
+      "local_film_on": "2026-12-06",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
       "id": "quartz-wall-clock",
       "name": "石英挂钟的跳秒和扫秒",
       "aliases": [
@@ -3028,6 +3081,33 @@
       "technical_evidence": "两级教学轮系及步进相位用 Blender 求值核对。资料范围见研究记录。",
       "status_evidence": "163.167 秒 1080p 本地候选，完整解码、音轨及运动技术核验通过。连续视听与独立验收待核。",
       "local_film": "output/quartz-wall-clock/石英钟的秒针为什么每秒跳一次-candidate.mp4",
+      "local_film_on": "2026-12-06"
+    },
+    {
+      "id": "scissor-jack",
+      "name": "剪式千斤顶",
+      "aliases": [
+        "剪式车载千斤顶",
+        "螺旋千斤顶"
+      ],
+      "status": "completed",
+      "applications": [
+        "汽车交通",
+        "五金工具"
+      ],
+      "principles": [
+        "运动转换",
+        "力的转换",
+        "传动"
+      ],
+      "question": "剪式千斤顶为什么刚顶起来最费劲？",
+      "sources": [
+        "scissor_jack_research",
+        "ops_20261206_followup"
+      ],
+      "first_discovery": "横丝杆让左右支点靠近，车轮升高。同样转一圈，低位托头升得更高。",
+      "status_evidence": "65.6 秒 1080p 成片，机械和编码核证通过。连续原速视听待确认。",
+      "local_film": "output/scissor-jack/剪式千斤顶为什么刚顶起来最费劲.mp4",
       "local_film_on": "2026-12-06"
     }
   ]
