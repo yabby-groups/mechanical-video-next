@@ -1,0 +1,299 @@
+2026-12-06T02:35:03.670Z https://creator.douyin.com/creator-micro/work-management/work-detail/7715674128614706442?enter_from=content&work_card_context=1ca16bae-c515-45fa-8bee-46f85a72f5a4
+[p4 "抖音创作者中心" | space "君哥拆机器 12 月 6 日数据复盘"(1): 5 managed, 0 untracked — p1 "抖音创作者中心", p2 "小红书创作服务平台", p3 "小红书创作服务平台", p4* "抖音创作者中心", p5 "抖音创作者中心"]
+root
+  svg_root
+  container
+    container
+      container
+        button [ref=1, loc=role:button[name="作品发布"]]
+          image
+            svg_root
+          container
+            text "作品发布"
+            image
+              svg_root
+        menu
+          menuitem [ref=2, loc=role:menuitem[name="首页"]]
+            image
+              svg_root
+            text "首页"
+          menuitem [ref=3, loc=role:menuitem[name="内容管理"]]
+            image
+              svg_root
+            text "内容管理"
+          menuitem [ref=4, loc=role:menuitem[name="数据中心"]]
+            image
+              svg_root
+            text "数据中心"
+          menuitem [ref=5, loc=role:menuitem[name="收入变现"]]
+            image
+              svg_root
+            text "收入变现"
+          list_item [ref=6]
+            menuitem [ref=7, loc=role:menuitem[name="创作服务"]]
+              image
+                svg_root
+              text "创作服务"
+              image "chevron_down"
+                svg_root
+      container
+        container
+          image
+          container "智能创作"
+            button [ref=8, loc=role:button[name="首页"]]
+              svg_root
+              text "首页"
+            button [ref=9, loc=role:button[name="AI分身"]]
+              text "AI分身"
+            button [ref=10, loc=role:button[name="随变"]]
+              text "随变"
+            button [ref=11, loc=role:button[name="世界书"]]
+              text "世界书"
+            button [ref=12, loc=role:button[name="造世界"]]
+              text "造世界"
+            button [ref=13, loc=role:button[name="AI工坊"]]
+              text "AI工坊"
+          container
+            button "星光余额 0，打开星光浮层" [ref=14, loc=css:button[aria-label="星光余额 0，打开星光浮层"]]
+              image
+              text "0"
+            container [ref=15]
+        container
+          text "数据指标说明"
+          container
+            container
+              image
+                svg_root
+              text "内容管理"
+            container
+              button "预览作品" [ref=16, loc=css:button[aria-label="预览作品"]]
+                image
+                text "02:32"
+              container
+                button [ref=17]
+                  text "马桶刚把水冲走，为什么又要补回来？ 按一下马桶，水面先猛地跌下去，转眼又升回来。跟着三维剖面看一次冲水。弯管灌满后，虹吸继续排水。空气一进去，水柱就断了。最后补回的那一汪水，正好堵在下水道空气回屋的路上。 #君哥拆机器 #马桶原理 #虹吸 #生活科普 #三维动画"
+                text "2026年12月05日 12:36"
+                container
+                  image
+                  text "作品状态正常"
+            container
+              tab
+                text "总览"
+              tab
+                text "流量分析"
+              tab
+                text "观众分析"
+              tab
+                text "评论热词"
+              tab
+                text "评论管理"
+            container
+              container
+                container
+                  container
+                    text "内容吸引力"
+                    container [ref=21]
+                      image
+                        svg_root
+                  button [ref=22]
+                    image
+                      svg_root
+                    text "导出"
+                container
+                  container
+                    text "完播率"
+                    container
+                      text "1.07"
+                      text "%"
+                    text "比往期-67.12%"
+                  container
+                    text "平均播放时长"
+                    container
+                      text "10"
+                      text "秒"
+                    text "比往期-8.53%"
+                  container
+                    text "2s跳出率"
+                    container
+                      text "36.96"
+                      text "%"
+                    text "比往期+24.12%"
+                  container
+                    text "5s完播率"
+                    container
+                      text "39.23"
+                      text "%"
+                    text "比往期-8.7%"
+                  container
+                    text "平均播放占比"
+                    container
+                      text "6.74"
+                      text "%"
+                    text "比往期-53.57%"
+                container
+                  container
+                    text "观看趋势"
+                    container
+                      text "留存分析"
+                      text "跳出分析"
+                  canvas
+                  container
+                    container
+                      text "低谷1"
+                      text "推荐学习以下热门同类作者视频"
+                    container
+                      container
+                        image
+                        image
+                        text "68"
+                      container
+                        image
+                        image
+                        text "25"
+                text "章节点击率"
+                container [ref=28]
+                  svg_root
+                text "1"
+                text "01:14"
+                text "下水道的味道问题"
+                text "40.0%"
+                text "2"
+                text "01:30"
+                text "水封的作用"
+                text "40.0%"
+                text "3"
+                text "02:03"
+                text "补水的过程与作用"
+                text "20.0%"
+              text "观众参与度"
+              container [ref=23]
+                svg_root
+              button [ref=24]
+                svg_root
+                text "导出"
+              container
+                text "点赞率"
+                text "0.72"
+                text "%"
+                text "比往期-45.21%"
+                text "评论率"
+                text "0.00"
+                text "%"
+                text "比往期-100%"
+                text "分享率"
+                text "0.07"
+                text "%"
+                text "比往期+6.54%"
+                text "收藏率"
+                svg_root
+                text "0.59"
+                text "%"
+                text "比往期+31.25%"
+                text "弹幕量"
+                text "0"
+                text "比往期--"
+                text "不感兴趣率"
+                text "0.00"
+                text "%"
+                text "比往期--"
+              text "弹幕分析"
+              text "弹幕"
+              text "点赞"
+              svg_root
+              text "视频未收到弹幕，暂无分析"
+              container
+                container
+                  container
+                    container
+                      text "流量来源"
+                      container [ref=25]
+                        image
+                          svg_root
+                    button [ref=26]
+                      image
+                        svg_root
+                      text "导出"
+                  table
+                    table_row
+                      table_cell
+                        text "抖音 App"
+                      table_cell
+                        text "来源占比"
+                      table_cell
+                        text "对比7日"
+                    table_row
+                      table_cell
+                        text "推荐页"
+                      table_cell
+                        container
+                          text "99"
+                          text "%"
+                      table_cell
+                        text "+"
+                        text "21.1"
+                        text "%"
+                    table_row
+                      table_cell
+                        text "朋友页"
+                      table_cell
+                        container
+                          text "0.4"
+                          text "%"
+                      table_cell
+                        text "-0.4"
+                        text "%"
+                    table_row
+                      table_cell
+                        text "个人主页"
+                      table_cell
+                        container
+                          text "0.3"
+                          text "%"
+                      table_cell
+                        text "-1.6"
+                        text "%"
+                    table_row
+                      table_cell
+                        text "其他"
+                      table_cell
+                        container
+                          text "0.1"
+                          text "%"
+                      table_cell
+                        text "-0.7"
+                        text "%"
+                    table_row
+                      table_cell
+                        text "关注页"
+                      table_cell
+                        container
+                          text "0.1"
+                          text "%"
+                      table_cell
+                        text "0"
+                        text "%"
+                  container
+                    text "展开更多"
+                    image
+                      svg_root
+                container
+                  container
+                    text "搜索关键词"
+                    container [ref=27]
+                      image
+                        svg_root
+                  container
+                    svg_root
+                    text "暂无数据"
+    image
+      svg_root
+  iframe [ref=18, url=https://creator.douyin.com/community_security/v2/general_appeal/listener]
+    root
+      container [ref=19]
+        dialog "审核通知"
+          heading
+            text "审核通知"
+          button "关闭" [ref=20, loc=css:button[aria-label="关闭"]]
+            svg_root
+          svg_root
+          text "加载中，请稍后^_^"

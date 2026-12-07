@@ -1,0 +1,186 @@
+2026-12-06T02:31:52.226Z https://creator.xiaohongshu.com/statistics/account/v2
+[p2 "小红书创作服务平台" | space "君哥拆机器 12 月 6 日数据复盘"(1): 2 managed, 0 untracked — p1 "抖音创作者中心", p2* "小红书创作服务平台"]
+root
+  button "打开创作助手" [ref=19, loc=css:button[aria-label="打开创作助手"]]
+    svg_root
+  container
+    container
+      container
+        svg_root
+        text "创作服务平台"
+      container
+        image
+        text "君哥拆机器"
+        image
+    container
+      container
+        container
+          svg_root
+          text "发布笔记"
+          svg_root
+        container
+          container
+            container
+              svg_root
+              text "首页"
+            container
+              svg_root
+              text "笔记管理"
+            container
+              container
+                svg_root
+                text "Builder hub"
+                svg_root
+              container
+                text "小工具"
+                text "Red Skill"
+            container
+              svg_root
+              text "数据看板"
+              svg_root
+            container
+              svg_root
+              text "活动中心"
+            container
+              svg_root
+              text "笔记灵感"
+            container
+              svg_root
+              text "创作学院"
+            container
+              svg_root
+              text "创作百科"
+          container
+            svg_root
+            text "收起侧边栏"
+      container [ref=20]
+        container
+          container
+            text "账号诊断"
+            svg_root
+            text "统计周期 11-29 至 12-05"
+          container
+            canvas
+            container
+              container
+                container
+                  text "观看数："
+                  container
+                    text "你的观看数为"
+                    text " 2891"
+                    text "，超过"
+                    text "96%"
+                    text "的同类创作者"
+                text "提升建议"
+              container
+                container
+                  text "涨粉数："
+                  container
+                    text "你的涨粉数为"
+                    text " 31"
+                    text "，超过"
+                    text "98%"
+                    text "的同类创作者"
+                text "提升建议"
+              container
+                container
+                  text "主页访客数："
+                  container
+                    text "你的主页访客数为"
+                    text " 36"
+                    text "，超过"
+                    text "91%"
+                    text "的同类创作者"
+                text "提升建议"
+              container
+                container
+                  text "发布数："
+                  container
+                    text "你的发布数为"
+                    text " 10"
+                    text "，超过"
+                    text "99%"
+                    text "的同类创作者"
+                text "提升建议"
+              container
+                container
+                  text "互动数："
+                  container
+                    text "你的互动数为"
+                    text " 173"
+                    text "，超过"
+                    text "96%"
+                    text "的同类创作者"
+                text "提升建议"
+        container
+          container
+            text "笔记数据"
+            text "直播数据"
+          container
+            container
+              container
+                heading
+                  text "观看数据"
+                heading
+                  text "互动数据"
+                heading
+                  text "涨粉数据"
+                heading
+                  text "发布数据"
+              container
+                text "近7日"
+                text "近30日"
+            container
+              container
+                container
+                  text "数据总览"
+                  svg_root
+                  text "统计周期 11-29 至 12-05"
+                container
+                  image
+                  text "导出数据"
+              container
+                container
+                  text "曝光数"
+                  text "1.5"
+                  text "万"
+                  text "环比"
+                  text "+41%"
+                container
+                  text "观看数"
+                  text "2,891"
+                  text "环比"
+                  text "+6%"
+                container
+                  text "封面点击率"
+                  text "8.8"
+                  text "%"
+                  text "环比"
+                  text "-1%"
+                container
+                  text "平均观看时长"
+                  text "27"
+                  text "秒"
+                  text "环比"
+                  text "+23%"
+                container
+                  text "观看总时长"
+                  text "15.8"
+                  text "小时"
+                  text "环比"
+                  text "+23%"
+                container
+                  text "视频完播率"
+                  text "10.3"
+                  text "%"
+                  text "环比"
+                  text "+41%"
+              canvas
+            text "观看来源"
+            svg_root
+            text "统计周期 11-29 至 12-05"
+            canvas
+            text "观看时段"
+            svg_root
+            text "统计周期 11-29 至 12-05"
+            canvas
