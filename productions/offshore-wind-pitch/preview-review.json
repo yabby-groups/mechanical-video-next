@@ -1,0 +1,166 @@
+{
+  "media_sha256": "88711b641b2cc10775ade4beca83b43636fcab04eca4ccf039ab98fedcbe9b9c",
+  "retention_2s": {
+    "coverage": "sampled_picture",
+    "conclusion": "海面上的三叶风机及其它机组建立题材。",
+    "evidence": [
+      {
+        "time_range": [
+          0.3,
+          1.85
+        ],
+        "observation": "海岸线之外的海面和数台完整风机可见，叶轮角度在变化。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "retention_5s": {
+    "coverage": "sampled_picture",
+    "conclusion": "远近机组处于不同的转动阶段，白叶在灰蓝天空上反差较柔。",
+    "evidence": [
+      {
+        "time_range": [
+          1.85,
+          4.5
+        ],
+        "observation": "近处叶轮往停转位置移动，邻机方位继续变。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "opening_context": {
+    "product_context": {
+      "time_range": [
+        0.3,
+        1.85
+      ],
+      "observation": "白塔、海面、轮毂和三个叶片同框。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "first_narration": {
+      "time_range": [
+        0.1,
+        4.5
+      ],
+      "observation": "第一句字幕和实际逐句音轨覆盖海上风机和遇大风停机问题。",
+      "coverage": "text_timeline",
+      "status": "OBSERVED"
+    },
+    "phenomenon": {
+      "time_range": [
+        1.85,
+        4.5
+      ],
+      "observation": "参考邻机观察主机叶轮进入较慢状态。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "mechanism_location": {
+      "time_range": [
+        10,
+        14
+      ],
+      "observation": "轮毂、机舱和叶片根部同框。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "terminology": {
+      "time_range": [
+        22.5,
+        27
+      ],
+      "observation": "青线保持同一方向，黄色线在剖面上转动。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "muted_phone": {
+      "time_range": [
+        13,
+        25
+      ],
+      "observation": "手机版抽看，叶根和剖面可辨，上方图例及下方话语各有独立位置。",
+      "coverage": "phone_sampled_picture",
+      "status": "OBSERVED"
+    }
+  },
+  "knowledge_progression": {
+    "coverage": "sampled_picture",
+    "conclusion": "整机现象进入叶根、切面和偏航，最后回到并存运行状态。",
+    "evidence": [
+      {
+        "time_range": [
+          10,
+          14
+        ],
+        "observation": "静止金属环旁的黄色叶根位置改变。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          22.5,
+          27
+        ],
+        "observation": "剖面为固定风向做了同机位对照。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          46,
+          52
+        ],
+        "observation": "塔上机头整体转向。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          64,
+          74
+        ],
+        "observation": "正常调节与不同机组状态分开展示。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          80.8,
+          86.4
+        ],
+        "observation": "修复后邻机继续改变角度，画面留出海平线。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          94,
+          96
+        ],
+        "observation": "结尾保留风场与字幕退出后的画面。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "issues": [
+    {
+      "finding": "旧预演在比较完成后把仍应运行的邻机一起定格；近处塔顶和叶尖出框。",
+      "next_step": "改用独立邻机时间和更宽视野。",
+      "status": "FIXED",
+      "before_sha256": "390bb0aa4b045e1bff9b1fb43449a58c2d747cf7039c36cb1808adec1509ba6f",
+      "recheck": "用新版 0.30、1.85、4.5 和 80.8、86.4、94、96 秒抽帧检查叶角和构图。",
+      "time_range": [
+        0.3,
+        94
+      ]
+    }
+  ],
+  "coverage_gaps": {
+    "continuous_viewing": "全片逐段抽看及 Blender 连续机械通道校验，连续观看 UNKNOWN。",
+    "perceptual_listening": "有声文件和 CosyVoice 实测 PCM 时钟已核，连续人工听审 UNKNOWN。"
+  }
+}
