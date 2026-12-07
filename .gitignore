@@ -47,3 +47,6 @@ output/narration-audition/neil-documentary-audition-v1/*
 
 !/config/cache-code-equivalence.json
 !/config/cinematic-shots.json
+
+# Account decision references in this episode's measured timeline stay local.
+/productions/offshore-wind-pitch/timeline.json
