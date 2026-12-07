@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "operations_as_of": "2026-12-06",
   "applications": [
     "工业制造",
@@ -1735,7 +1735,7 @@
         "挑线收紧",
         "送布与针距何时发生"
       ],
-      "technical_evidence": "Brother 工业机手册是来源候选。应先锁定能拍到旋梭、上线、挑线和送料的同台可拆机。",
+      "technical_evidence": "已有 Brother CS7000X 锁式线迹本地候选，覆盖旋梭抓环、挑线、送料和张力对照。原厂手册支持操作及线迹结果，候选的旋梭内部相位为通用示意，具体同件时序待核。旧题延伸可研究布料拉伸与针迹路径，避免重讲勾线。见 references/creative-cases.md。",
       "production_risk": "已有硬构件联动，与线圈连续几何不同。要验证线环在每个角度避让、收紧和相邻针脚。",
       "portfolio_role": "家用与工业交叉",
       "similar": [

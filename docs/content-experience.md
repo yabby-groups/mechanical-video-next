@@ -19,3 +19,5 @@
 `produce --next-topic` 读取有覆盖范围的案例与最近实验，现有账号证据继续供选择。选题的视觉判断依靠真实动作、观众参照、后续发现、参考质量及成本。锁定题材后用 `--topic-id ID --excerpt FILE` 导出小份摘要，以文件哈希绑定到 `creative.operations.experience`。将它支持的改变写进 Treatment，沿用时间轴的 `shot_ids`、假设和验证指标，使改变进入本集剪辑与预演。检查实际成片后，具体问题沿既有局部修复流程反馈。
 
 使用 `--experiments FILE` 追加 JSON 数组。每项含稳定 `id`，以及 `hypothesis`、`basis`、`decision`、`measure` 和可选 `topics`。初始状态 `hypothesis`。有后续证据时用同 ID 追加 `supported`、`mixed`、`unsuccessful` 或 `withdrawn`，并给 `outcome_evidence`。历史版本和失败结果保存在库中。摘要只携带相关的近期版本。题材样本小、策略与时间变化叠加时，记录相关性及替代解释。 [首轮实验](plans/content-experiments-20261130.md)
+
+对照实际动稿、观众问题和同龄作品，主动找出值得改变的创作选择。用受影响片段做可回看的对照，把有效方法、失败结果与适用条件补进现有案例或实验。下一题可复用、修正或放下旧经验。实践若暴露长期指导中的具体问题，Agent 可以附证据和预期收益提出纲领修订建议。正式修改由用户明确授权。 [创作纲领](../CREATIVE_MANIFESTO.md)
