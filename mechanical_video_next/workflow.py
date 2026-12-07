@@ -4112,7 +4112,9 @@ def main():
         return
     if args.command == 'produce':
         if args.next_topic is None and any((args.topic_register, args.observations, args.as_of,
-                                            args.account_evidence, args.content_experience)):
+                                            args.account_evidence, args.content_experience,
+                                            args.discovery_input, args.offline_discovery, args.refresh_discovery,
+                                            args.mobile_inbox, args.mobile_screenshot)):
             parser.error('Topic evidence options apply to --next-topic')
         if args.episode is None and any((args.work_dir, args.env_file, args.edit,
                                         args.preview_shots is not None, args.allow_short)):

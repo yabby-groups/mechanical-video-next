@@ -60,3 +60,19 @@ uv run python -m mechanical_video_next produce --next-topic --account-evidence p
 | IBM 打字机字球 | 办公、精密仪器 | 字球转动又倾斜，选择字符后才打到纸上，展开编码与回位 | 博物馆资料线索。具体代际、实际传力与单题需求待核 |
 | 3D 打印自动多色换料 | 数码 | 旧线退出、选择器对准另一路、送入新线 | Prusa 确认自动五色换料。同机型内部时序待核 |
 | 磁带恒速走带 | 精密设备 | 卷径改变时，磁头处的磁带仍等速 | Sony 卡座有型号资料入口。主导轴与收卷路径待核 |
+
+## 每轮补采与创作
+
+开放入口会尝试读取登录态抖音指数的实时与飙升榜首屏。自动读取有超时，间隔内复用结果。平台功能失联时，返回当次状态和仍可使用的旧观察，然后继续账号分析、候选比较和自主探索。用 `--refresh-discovery` 手动重试，用 `--offline-discovery` 使用本地证据。账号和平台数据均写在 Git 忽略的 `output/operations/topic-discovery/` 和原运营目录。指定题与按日期复盘沿用原模式。
+
+手机端把截图放到 `output/operations/topic-discovery/inbox/`，也可在 Codex 对话附图。Producer 首次运行看到 `discovery.mobile.pending` 后，逐张打开预览，识别实际栏目、话题、顺位、逐字标签、作品数、参与人数和采集时间。对话里能读取附件文件时可用 `--mobile-screenshot <文件>` 入队。共享文件夹可用 `MECHANICAL_DOUYIN_INBOX` 一次配置，或用 `--mobile-inbox <目录>` 临时读取。截图按原始字节保存至同一运营目录下的 `screenshots/`。使用 Codex 的图像理解完成转录，CLI 负责排队、校验、去重和保存。用户只需提供图。
+
+`为你推荐` 用于观察账号相关性，`实时追热` 用于观察时效，`官方活动` 用于判断参与条件和内容匹配，`大家在搜` 用于还原问题，粉丝栏目使用截图中的完整名称。高热播放、高热涨粉、高热点赞保留为推荐标签。作品数、参与人数、播放、点赞和归因新增关注各保留原口径。只有转录时用 `user_transcription`，记录实际收到或登记时间，并将截图时间记 UNKNOWN。
+
+Producer 用 `--discovery-input <batch.json>` 导入观察和候选转化。一个批次含 `version: 1`、带时区的 `recorded_at`、`signals` 和 `candidates`，可分别导入。观察含稳定的 `key`、`platform`、`type`、`original`、`observed_at`、`scope`、`credibility`、`metrics`，按需带原始 `url`、`expires_at` 和 `evidence: {path, sha256}`。手机类型为 `mobile_inspiration`，增补 `column`、`observation_basis`；标签、作品数、参与人数与顺序存 `metrics.recommendation_labels/works/participants/rank`。截图用 `screenshot` 并绑定原图。滚动榜和手机样本分别按观察范围设置复查时间，逾期仍可看到先前版本和日期。多个账号分别保留来源标识，避免混用。
+
+候选沿用台账的 topic 条目。用 `id`、`origin`、`signal_ids`、`audience`、`conversion`、`feasibility` 和 `disposition` 记录转化。新的 `topic` 提供台账字段，旧题直接引用已有 ID。查看 `discovery.research`、`historical_comparisons` 和独立研究，人工判断核心问题、视觉因果与知识增量是否重合。来源可用 `douyin_demand`、`douyin_mobile`、`peer_work`、`account_extension`、`original_exploration`、`other_platform`。使用对照内容和证据形成同一份账号决定。 `decision.discovery` 绑定转化批次、所用信号版本及来源组，正式入口验证后输出 `episode_topic_selection`。手机转录入池只是研究证据，最终理由以本轮比较为准。
+
+定稿时可在候选的 `publication` 记录经 Producer 核对的 `title`、`body`、`tags`、`match_reason` 和 `mobile_signal_ids`。指定题查询会复查已记录话题的观察时间，返回仍有效的匹配。发布时按实际 App 可选项复核标签，保留经授权实际使用的话题。
+
+完成视频后用批次的 `productions` 记录 `topic`、`format` 及带哈希的 `timeline`、`media`。入口把已完成的本地题从待做候选移到历史，保留已使用的源头。发布后给真实快照绑定本集 `topic_id` 和平台作品 ID。知道实际发布话题时，在 JSON 快照带 `publication_topics` 字符串列表，继续使用 `import-operations`。 `discovery.outcomes` 返回约 24、72、168 小时实测匹配，`source_cohorts` 按平台、账号、形式和片长档汇总。结合实际龄期、发布时间和适用样本比较不同来源的归因关注，缺少足够可比样本就累计。
