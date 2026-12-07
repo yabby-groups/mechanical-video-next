@@ -1,0 +1,165 @@
+{
+  "title": "海上风机遇到大风，怎么反倒可能停下来？",
+  "output": "海上风机为什么会停下来.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 4,
+  "visual_pipeline": 1,
+  "shots": [
+    {
+      "id": "farm",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 268,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.2,
+          3.9,
+          "海上风机"
+        ]
+      ]
+    },
+    {
+      "id": "root",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 257,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.2,
+          8.396666666666667,
+          "叶根变桨"
+        ]
+      ]
+    },
+    {
+      "id": "section",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 381,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.2,
+          12.53,
+          "青色 · 相对来流　　黄色 · 弦线"
+        ]
+      ]
+    },
+    {
+      "id": "feather",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 344,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.2,
+          11.296666666666667,
+          "顺桨方向 · 减小转子驱动"
+        ]
+      ]
+    },
+    {
+      "id": "yaw",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 464,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.2,
+          15.296666666666667,
+          "偏航 · 整副叶轮转向"
+        ]
+      ]
+    },
+    {
+      "id": "regulate",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 347,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.2,
+          11.396666666666667,
+          "额定运行区 · 一边转一边调"
+        ]
+      ]
+    },
+    {
+      "id": "shutdown",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 498,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.2,
+          16.43,
+          "切出 · 受控减速"
+        ]
+      ]
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "frames": 350,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

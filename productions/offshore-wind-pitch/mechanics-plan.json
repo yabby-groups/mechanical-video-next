@@ -1,0 +1,243 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "4e5e8ab67d5358fae17e07334fa2f792aac1a0e1c8cbd1599730627953c06ef9"
+  },
+  "verifier_sha256": "11a9193e5dab39adf0ee010995dcf6bf42bc4d4cf2f1a552a37a264f0601130a",
+  "claims": {
+    "turbine": {
+      "source": "https://www.energy.gov/eere/wind/inside-wind-turbine-0",
+      "quote": "三片叶根各沿自身展向轴转动，改变桨距角。",
+      "expectation": "轮毂上三个叶根的展向轴固定，三叶角度一致，偏航绕塔顶。"
+    },
+    "section": {
+      "source": "https://www.energy.gov/eere/wind/inside-wind-turbine-0",
+      "quote": "转动弦线说明相对来流与弦线的夹角会改变。",
+      "expectation": "弦线转动，示意来流箭头在同一来流方向保持固定。"
+    }
+  },
+  "shots": {
+    "6e0865ac1b1570363d9a16733c6f6c1fd40842d357bbbdc5f02c4442dcdc8679": {
+      "kind": "core",
+      "relations": {
+        "turbine": {
+          "channels": [
+            "spin",
+            "pitch",
+            "heading"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "pitch": [
+                  1.2,
+                  1.24
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "35ceed57ece19b4fbb3e295f7a1c60d44a1f7f011d827caea811fb964934d1f0": {
+      "kind": "core",
+      "relations": {
+        "turbine": {
+          "channels": [
+            "spin",
+            "pitch",
+            "heading"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "pitch": [
+                  0.06,
+                  0.09
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "pitch": [
+                  1.13,
+                  1.17
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "0582d9084e84b2e18e44ed7281c31d48f8f959fdbcd0be2235c1d90c1a5494b4": {
+      "kind": "core",
+      "relations": {
+        "section": {
+          "channels": [
+            "incidence",
+            "pitch"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "pitch": [
+                  -0.84,
+                  -0.8
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "pitch": [
+                  -1.13,
+                  -1.1
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "8ba286b2e502b11a02619eeffef519142ebb79d885dec0428b8eebda4c56e615": {
+      "kind": "core",
+      "relations": {
+        "turbine": {
+          "channels": [
+            "spin",
+            "pitch",
+            "heading"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "pitch": [
+                  1.38,
+                  1.41
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "3a2b6e593ad653197ad3395dc783d2e252a4f3b4fc2224b158fc39e258a3a278": {
+      "kind": "core",
+      "relations": {
+        "turbine": {
+          "channels": [
+            "spin",
+            "pitch",
+            "heading"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "heading": [
+                  -0.65,
+                  -0.62
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "heading": [
+                  -0.01,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "2f7e6b166161c38c455934edb4925ed8ff42a25d98253f9fd1456b14cce0bef9": {
+      "kind": "core",
+      "relations": {
+        "turbine": {
+          "channels": [
+            "spin",
+            "pitch",
+            "heading"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "pitch": [
+                  0.61,
+                  0.7
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "af022d47279ecaaf89dfc994bb2883cd3d252fefeb4805bf03d8dc21b70e8bc3": {
+      "kind": "core",
+      "relations": {
+        "turbine": {
+          "channels": [
+            "spin",
+            "pitch",
+            "heading"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "pitch": [
+                  1.4,
+                  1.43
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "e3005fe77f5b09c400153fbec0b2df22991df9a8c5aa3982683233eb683ba814": {
+      "kind": "core",
+      "relations": {
+        "turbine": {
+          "channels": [
+            "spin",
+            "pitch",
+            "heading"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "pitch": [
+                  1.39,
+                  1.41
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  },
+  "presentation": {
+    "ae234dbb8e8aaa0f3560a21b6a8f117bc52cfcf60685f2657db6616da5d30332": {
+      "0": "1.85 秒可见整机和多组三叶转子，邻机对照结合此段连续源运动通道核对。",
+      "1": "14 秒可辨轮毂、深色环和黄色叶根指示，源帧验证黄件相对轮毂转动。",
+      "2": "27 秒剖面内黄线与青色箭头可辨。源帧验证来流不动、弦线角度改变。",
+      "3": "33 与 38 秒叶根和叶片组合状态可辨，转角与桨距在源帧确认。",
+      "4": "52 秒机头、塔轴和转子同框。逐帧结构证据确认机舱与转子的层级。",
+      "5": "61 秒叶轮及来流箭头可辨。额定控制为定性示意，源帧有转动与集体变桨。",
+      "6": "70.5、74、81 秒可对照场内已减速和继续运动的机组。镜头示意运行状态，切出设定见参考报告。",
+      "7": "87 与 95 秒分别检视静止机组和邻机叶轮相位。海面画面保留时姿态差异仍可见。"
+    }
+  }
+}
