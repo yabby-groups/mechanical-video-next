@@ -1,0 +1,233 @@
+2026-12-06T02:36:36.319Z https://creator.xiaohongshu.com/statistics/note-detail?noteId=6b1394fd000000002501cfd4
+[p3 "小红书创作服务平台" | space "君哥拆机器 12 月 6 日数据复盘"(1): 6 managed, 0 untracked — p1 "抖音创作者中心", p2 "小红书创作服务平台", p3* "小红书创作服务平台", p4 "抖音创作者中心", p5 "抖音创作者中心", p6 "马桶刚把水冲走，为什么又要补回来？ 按一下马桶，水面先猛地跌下去，转眼又升回来。跟着三维剖面看一次冲水。弯管灌满后，虹吸继续排水。空气一进去，水柱就断了。..."]
+root
+  button "打开创作助手" [ref=1, loc=css:button[aria-label="打开创作助手"]]
+    svg_root
+  container
+    container
+      container
+        svg_root
+        text "创作服务平台"
+      container
+        image
+        text "君哥拆机器"
+        image
+    container
+      container
+        container
+          svg_root
+          text "发布笔记"
+          svg_root
+        container
+          container
+            container
+              svg_root
+              text "首页"
+            container
+              svg_root
+              text "笔记管理"
+            container
+              container
+                svg_root
+                text "Builder hub"
+                svg_root
+              container
+                text "小工具"
+                text "Red Skill"
+            container
+              svg_root
+              text "数据看板"
+              svg_root
+            container
+              svg_root
+              text "活动中心"
+            container
+              svg_root
+              text "笔记灵感"
+            container
+              svg_root
+              text "创作学院"
+            container
+              svg_root
+              text "创作百科"
+          container
+            svg_root
+            text "收起侧边栏"
+      container
+        container
+          svg_root
+          text "笔记数据详情"
+        container [ref=2]
+          container
+            button [ref=3]
+              text "笔记诊断"
+            button [ref=4]
+              text "核心数据"
+            button [ref=5]
+              text "观看趋势"
+            button [ref=6]
+              text "观看来源"
+            button [ref=7]
+              text "观众画像"
+          container
+            container
+              container
+                image
+                image
+              container
+                container
+                  container "马桶冲完为什么总要留一汪水？"
+                    text "马桶冲完为什么总要留一汪水？"
+                  text "2026-12-05 12:37"
+                  container
+                    image
+                    text "笔记状态正常"
+                  container
+                    container
+                      image
+                      text "177"
+                    container
+                      image
+                      text "1"
+                    container
+                      image
+                      text "3"
+                    container
+                      image
+                      text "4"
+                    container
+                      image
+                      text "1"
+                button [ref=8, loc=role:button[name="切换笔记"]]
+                  image
+                  text "切换笔记"
+            container
+              button [ref=9]
+                text "笔记诊断"
+              button [ref=10]
+                text "核心数据"
+              button [ref=11]
+                text "观看趋势"
+              button [ref=12]
+                text "观看来源"
+              button [ref=13]
+                text "观众画像"
+          container
+            container
+              container
+                text "笔记诊断"
+                image
+              text "数据更新至12-06 00:00"
+            container
+              canvas
+              container
+                container
+                  button [ref=14, loc=role:button[name="流量转化"]]
+                    text "流量转化"
+                  button [ref=15, loc=role:button[name="互动表现"]]
+                    text "互动表现"
+                  button [ref=16, loc=role:button[name="视频画质"]]
+                    text "视频画质"
+                  button [ref=17, loc=role:button[name="内容深度"]]
+                    text "内容深度"
+                  button [ref=18, loc=role:button[name="开头吸引力"]]
+                    text "开头吸引力"
+                container
+                  container
+                    container
+                      text "5秒完播率"
+                      text "43.2%"
+                    container
+                      text "同类中位数"
+                      text "42.9%"
+                    container
+                      text "超过"
+                      text "50%"
+                      text "同类作者"
+                  text "5秒完播率表现还不错，可以看看这篇笔记在开头几秒的内容亮点、剪辑节奏、字幕配音等方面有哪些特点，用在后续的创作中会有奇效哦。"
+          container
+            text "核心数据"
+            text "基础数据"
+            image
+            text "部分数据统计中，次日可查看"
+            button [ref=19]
+              svg_root
+              text "导出数据"
+            container
+              text "曝光数"
+              text "636"
+              text "粉丝占比 0.9%"
+            container
+              text "实时"
+              text "观看数"
+              text "177"
+              text "粉丝占比 3.2%"
+            container
+              text "封面点击率"
+              text "4.4%"
+              text "粉丝 0%"
+            container
+              text "平均观看时长"
+              text "18.6秒"
+              text "粉丝 2.6秒"
+            container
+              text "完播率"
+              text "3%"
+              text "粉丝 0%"
+            container
+              text "2秒退出率"
+              text "45.7%"
+              text "粉丝 75%"
+            container
+              text "涨粉数"
+              text "1"
+            text "按小时"
+            text "按天"
+            canvas
+            text "互动数据"
+            image
+            text "数据实时更新"
+            button [ref=20]
+              svg_root
+              text "导出数据"
+            container
+              text "点赞数"
+              text "3"
+              text "粉丝占比 0%"
+            container
+              text "评论数"
+              text "1"
+              text "粉丝占比 0%"
+            container
+              text "收藏数"
+              text "4"
+              text "粉丝占比 0%"
+            container
+              text "分享数"
+              text "1"
+              text "粉丝占比 0%"
+            text "按小时"
+            text "按天"
+            canvas
+          text "观看趋势"
+          image
+          text "数据更新至12-06 07:00"
+          text "离开趋势"
+          text "超过"
+          text "65%"
+          text "的用户在5秒内离开，可尝试将精彩内容提至开头，关注「小红书创作学院」掌握更多视频制作技巧！"
+          canvas
+          text "观看来源"
+          text "数据更新至12-06 00:00"
+          canvas
+          text "观众画像"
+          image
+          text "数据更新至12-06 08:00"
+          text "性别分布"
+          canvas
+          text "年龄分布"
+          canvas
+          text "城市分布"
+          canvas
+          text "兴趣分布"
+          canvas
