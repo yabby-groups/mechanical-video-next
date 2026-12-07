@@ -1,0 +1,678 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "use",
+        "start_frame": 0,
+        "end_frame": 325,
+        "source_start_frame": 0,
+        "action_views": {
+          "use": 0
+        }
+      },
+      {
+        "id": "drive",
+        "start_frame": 325,
+        "end_frame": 686,
+        "source_start_frame": 0,
+        "action_views": {
+          "drive": 0
+        }
+      },
+      {
+        "id": "compare",
+        "start_frame": 686,
+        "end_frame": 1010,
+        "source_start_frame": 0,
+        "action_views": {
+          "compare": 0
+        }
+      },
+      {
+        "id": "work",
+        "start_frame": 1010,
+        "end_frame": 1373,
+        "source_start_frame": 0,
+        "action_views": {
+          "work": 0
+        }
+      },
+      {
+        "id": "stow",
+        "start_frame": 1373,
+        "end_frame": 1592,
+        "source_start_frame": 0,
+        "action_views": {
+          "stow": 0
+        }
+      },
+      {
+        "id": "support",
+        "start_frame": 1592,
+        "end_frame": 1812,
+        "source_start_frame": 0
+      }
+    ],
+    "actions": [
+      {
+        "id": "use",
+        "start_frame": 0,
+        "end_frame": 325,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "14530ef476046bf390351f02988e95521c34ec87afcf399b4285f6d00f31f016"
+        },
+        "start_state": "各枢轴和丝杆处在该镜头开始位置",
+        "end_state": "摇杆转动，丝杆两端靠近，红色支臂撑起车身。",
+        "curve": "按丝杆导程闭合菱形",
+        "constraints": "连杆端点共轴，丝杆轴向相对位移符合导程，托头随中央支点升降。"
+      },
+      {
+        "id": "drive",
+        "start_frame": 325,
+        "end_frame": 686,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "14530ef476046bf390351f02988e95521c34ec87afcf399b4285f6d00f31f016"
+        },
+        "start_state": "各枢轴和丝杆处在该镜头开始位置",
+        "end_state": "金属端环捕获丝杆轴向位置，另一头的螺母与右支点靠近。",
+        "curve": "按丝杆导程闭合菱形",
+        "constraints": "连杆端点共轴，丝杆轴向相对位移符合导程，托头随中央支点升降。"
+      },
+      {
+        "id": "compare",
+        "start_frame": 686,
+        "end_frame": 1010,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "14530ef476046bf390351f02988e95521c34ec87afcf399b4285f6d00f31f016"
+        },
+        "start_state": "各枢轴和丝杆处在该镜头开始位置",
+        "end_state": "左右各转一圈，低位托头升得更高。",
+        "curve": "按丝杆导程闭合菱形",
+        "constraints": "连杆端点共轴，丝杆轴向相对位移符合导程，托头随中央支点升降。"
+      },
+      {
+        "id": "work",
+        "start_frame": 1010,
+        "end_frame": 1373,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "14530ef476046bf390351f02988e95521c34ec87afcf399b4285f6d00f31f016"
+        },
+        "start_state": "各枢轴和丝杆处在该镜头开始位置",
+        "end_state": "同样输入转角，低位托头给同重载荷更大位移，模型中的输入功更大。",
+        "curve": "按丝杆导程闭合菱形",
+        "constraints": "连杆端点共轴，丝杆轴向相对位移符合导程，托头随中央支点升降。"
+      },
+      {
+        "id": "stow",
+        "start_frame": 1373,
+        "end_frame": 1592,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "14530ef476046bf390351f02988e95521c34ec87afcf399b4285f6d00f31f016"
+        },
+        "start_state": "各枢轴和丝杆处在该镜头开始位置",
+        "end_state": "支臂越平，整体越低，可以放进较低的车底。",
+        "curve": "按丝杆导程闭合菱形",
+        "constraints": "连杆端点共轴，丝杆轴向相对位移符合导程，托头随中央支点升降。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "part-0-0",
+        "text": "用剪式千斤顶换轮胎，车刚离地的那一段，为什么往往最难摇？",
+        "start_frame": 4,
+        "deadline_frame": 179,
+        "knowledge_ids": [
+          "use"
+        ],
+        "subtitles": [
+          {
+            "text": "用剪式千斤顶换轮胎，",
+            "offset_samples": 0
+          },
+          {
+            "text": "车刚离地的那一段，",
+            "offset_samples": 96687
+          },
+          {
+            "text": "为什么往往最难摇？",
+            "offset_samples": 183700
+          }
+        ]
+      },
+      {
+        "id": "part-0-1",
+        "text": "摇杆在转，丝杆横着拉，两边一收，车就往上走。",
+        "start_frame": 184,
+        "deadline_frame": 314,
+        "knowledge_ids": [
+          "use"
+        ],
+        "subtitles": [
+          {
+            "text": "摇杆在转，",
+            "offset_samples": 0
+          },
+          {
+            "text": "丝杆横着拉，",
+            "offset_samples": 45381
+          },
+          {
+            "text": "两边一收，",
+            "offset_samples": 99840
+          },
+          {
+            "text": "车就往上走。",
+            "offset_samples": 145221
+          }
+        ]
+      },
+      {
+        "id": "part-1-0",
+        "text": "顺着摇杆看进去。丝杆在右端被轴向挡住，另一边拧在螺母里。",
+        "start_frame": 329,
+        "deadline_frame": 507,
+        "knowledge_ids": [
+          "drive"
+        ],
+        "subtitles": [
+          {
+            "text": "顺着摇杆看进去。",
+            "offset_samples": 0
+          },
+          {
+            "text": "丝杆在右端被轴向挡住，",
+            "offset_samples": 79015
+          },
+          {
+            "text": "另一边拧在螺母里。",
+            "offset_samples": 187663
+          }
+        ]
+      },
+      {
+        "id": "part-1-1",
+        "text": "丝杆一转，螺母和右边的支点靠近，四条支臂就立了起来。",
+        "start_frame": 512,
+        "deadline_frame": 675,
+        "knowledge_ids": [
+          "drive"
+        ],
+        "subtitles": [
+          {
+            "text": "丝杆一转，",
+            "offset_samples": 0
+          },
+          {
+            "text": "螺母和右边的支点靠近，",
+            "offset_samples": 48370
+          },
+          {
+            "text": "四条支臂就立了起来。",
+            "offset_samples": 154779
+          }
+        ]
+      },
+      {
+        "id": "part-2-0",
+        "text": "让两台一样的千斤顶各转一圈。左边压得扁，右边已经撑高。",
+        "start_frame": 690,
+        "deadline_frame": 836,
+        "knowledge_ids": [
+          "compare"
+        ],
+        "subtitles": [
+          {
+            "text": "让两台一样的千斤顶各转一圈。",
+            "offset_samples": 0
+          },
+          {
+            "text": "左边压得扁，",
+            "offset_samples": 116481
+          },
+          {
+            "text": "右边已经撑高。",
+            "offset_samples": 166402
+          }
+        ]
+      },
+      {
+        "id": "part-2-1",
+        "text": "看这两条蓝线。两边各收同样的距离，低位的托头却升得更多。",
+        "start_frame": 841,
+        "deadline_frame": 999,
+        "knowledge_ids": [
+          "compare"
+        ],
+        "subtitles": [
+          {
+            "text": "看这两条蓝线。",
+            "offset_samples": 0
+          },
+          {
+            "text": "两边各收同样的距离，",
+            "offset_samples": 60960
+          },
+          {
+            "text": "低位的托头却升得更多。",
+            "offset_samples": 148046
+          }
+        ]
+      },
+      {
+        "id": "part-3-0",
+        "text": "同样重的东西，每一圈抬得更高，这一圈就得做更多的功。",
+        "start_frame": 1014,
+        "deadline_frame": 1172,
+        "knowledge_ids": [
+          "work"
+        ],
+        "subtitles": [
+          {
+            "text": "同样重的东西，",
+            "offset_samples": 0
+          },
+          {
+            "text": "每一圈抬得更高，",
+            "offset_samples": 65649
+          },
+          {
+            "text": "这一圈就得做更多的功。",
+            "offset_samples": 140675
+          }
+        ]
+      },
+      {
+        "id": "part-3-1",
+        "text": "在忽略摩擦的模型里，低位就得用更大的扭矩。起步费劲，也和支臂的角度有关。",
+        "start_frame": 1177,
+        "deadline_frame": 1362,
+        "knowledge_ids": [
+          "work"
+        ],
+        "subtitles": [
+          {
+            "text": "在忽略摩擦的模型里，",
+            "offset_samples": 0
+          },
+          {
+            "text": "低位就得用更大的扭矩。",
+            "offset_samples": 79998
+          },
+          {
+            "text": "起步费劲，",
+            "offset_samples": 168000
+          },
+          {
+            "text": "也和支臂的角度有关。",
+            "offset_samples": 208002
+          }
+        ]
+      },
+      {
+        "id": "part-4-0",
+        "text": "那为什么还做得这么扁？因为收起后得塞进车底，才能从低处开始顶。",
+        "start_frame": 1377,
+        "deadline_frame": 1586,
+        "knowledge_ids": [
+          "stow"
+        ],
+        "subtitles": [
+          {
+            "text": "那为什么还做得这么扁？",
+            "offset_samples": 0
+          },
+          {
+            "text": "因为收起后得塞进车底，",
+            "offset_samples": 115818
+          },
+          {
+            "text": "才能从低处开始顶。",
+            "offset_samples": 231642
+          }
+        ]
+      },
+      {
+        "id": "part-4-2",
+        "text": "千斤顶只负责升降。需要在车底作业时，要用合适的支架承重。",
+        "start_frame": 1596,
+        "deadline_frame": 1786,
+        "knowledge_ids": [
+          "support"
+        ],
+        "subtitles": [
+          {
+            "text": "千斤顶只负责升降。",
+            "offset_samples": 0
+          },
+          {
+            "text": "需要在车底作业时，",
+            "offset_samples": 95043
+          },
+          {
+            "text": "要用合适的支架承重。",
+            "offset_samples": 190079
+          }
+        ]
+      }
+    ],
+    "frame_count": 1812
+  },
+  "pacing": {
+    "use": {
+      "watch_task": "车轮离地",
+      "camera_reason": "使观众能对回同一托头、丝杆或承重面。",
+      "mechanical_event": "摇杆转动，丝杆两端靠近，红色支臂撑起车身。",
+      "exit_condition": "保持当前结果以便对照后切走。",
+      "increments": [
+        {
+          "id": "use-finding",
+          "knowledge_id": "use",
+          "discovery": "摇杆转动，丝杆两端靠近，红色支臂撑起车身。",
+          "evidence": "https://mechanics.stackexchange.com/questions/92527/why-does-my-brand-new-scissor-jack-struggle-so-hard-to-lift-my-car 实物图 1–3、车主问题",
+          "frames": [
+            28,
+            321
+          ],
+          "visual": {
+            "target": "车轮离地",
+            "action": "摇杆转动，丝杆两端靠近，红色支臂撑起车身。",
+            "payoff": "摇杆转动，丝杆两端靠近，红色支臂撑起车身。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "drive": {
+      "watch_task": "横丝杆与支点",
+      "camera_reason": "使观众能对回同一托头、丝杆或承重面。",
+      "mechanical_event": "金属端环捕获丝杆轴向位置，另一头的螺母与右支点靠近。",
+      "exit_condition": "保持当前结果以便对照后切走。",
+      "increments": [
+        {
+          "id": "drive-finding",
+          "knowledge_id": "drive",
+          "discovery": "金属端环捕获丝杆轴向位置，另一头的螺母与右支点靠近。",
+          "evidence": "https://mechanics.stackexchange.com/questions/92527/why-does-my-brand-new-scissor-jack-struggle-so-hard-to-lift-my-car 实物图 3、5",
+          "frames": [
+            534,
+            682
+          ],
+          "visual": {
+            "target": "横丝杆与支点",
+            "action": "金属端环捕获丝杆轴向位置，另一头的螺母与右支点靠近。",
+            "payoff": "金属端环捕获丝杆轴向位置，另一头的螺母与右支点靠近。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "compare": {
+      "watch_task": "低位与高位的托头行程",
+      "camera_reason": "使观众能对回同一托头、丝杆或承重面。",
+      "mechanical_event": "左右各转一圈，低位托头升得更高。",
+      "exit_condition": "保持当前结果以便对照后切走。",
+      "increments": [
+        {
+          "id": "compare-finding",
+          "knowledge_id": "compare",
+          "discovery": "左右各转一圈，低位托头升得更高。",
+          "evidence": "https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines Simple Machines · Work",
+          "frames": [
+            844,
+            1006
+          ],
+          "visual": {
+            "target": "低位与高位的托头行程",
+            "action": "左右各转一圈，低位托头升得更高。",
+            "payoff": "左右各转一圈，低位托头升得更高。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "work": {
+      "watch_task": "同重物块的举升距离",
+      "camera_reason": "使观众能对回同一托头、丝杆或承重面。",
+      "mechanical_event": "同样输入转角，低位托头给同重载荷更大位移，模型中的输入功更大。",
+      "exit_condition": "保持当前结果以便对照后切走。",
+      "increments": [
+        {
+          "id": "work-finding",
+          "knowledge_id": "work",
+          "discovery": "同样输入转角，低位托头给同重载荷更大位移，模型中的输入功更大。",
+          "evidence": "https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines Simple Machines · ideal energy transfer",
+          "frames": [
+            1058,
+            1369
+          ],
+          "visual": {
+            "target": "同重物块的举升距离",
+            "action": "同样输入转角，低位托头给同重载荷更大位移，模型中的输入功更大。",
+            "payoff": "同样输入转角，低位托头给同重载荷更大位移，模型中的输入功更大。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "stow": {
+      "watch_task": "收拢后在低车底的余量",
+      "camera_reason": "使观众能对回同一托头、丝杆或承重面。",
+      "mechanical_event": "支臂越平，整体越低，可以放进较低的车底。",
+      "exit_condition": "等到可见收拢后的净空与进车底说明结束。",
+      "increments": [
+        {
+          "id": "stow-finding",
+          "knowledge_id": "stow",
+          "discovery": "支臂越平，整体越低，可以放进较低的车底。",
+          "evidence": "https://mechanics.stackexchange.com/questions/92527/why-does-my-brand-new-scissor-jack-struggle-so-hard-to-lift-my-car 实物图 2 · 折叠状态",
+          "frames": [
+            1399,
+            1588
+          ],
+          "visual": {
+            "target": "收拢后在低车底的余量",
+            "action": "支臂越平，整体越低，可以放进较低的车底。",
+            "payoff": "支臂越平，整体越低，可以放进较低的车底。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "support": {
+      "watch_task": "千斤顶与支架",
+      "camera_reason": "使观众能对回同一托头、丝杆或承重面。",
+      "mechanical_event": "用四脚支架的固定支撑面区别于摇杆和丝杆的举升面。",
+      "exit_condition": "保持当前结果以便对照后切走。",
+      "increments": [
+        {
+          "id": "support-finding",
+          "knowledge_id": "support",
+          "discovery": "用四脚支架的固定支撑面区别于摇杆和丝杆的举升面。",
+          "evidence": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.305 1926.305(d)(1)(i)–(ii)",
+          "frames": [
+            1599,
+            1808
+          ],
+          "visual": {
+            "target": "千斤顶与支架",
+            "action": "用四脚支架的固定支撑面区别于摇杆和丝杆的举升面。",
+            "payoff": "用四脚支架的固定支撑面区别于摇杆和丝杆的举升面。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    }
+  },
+  "creative": {
+    "question": "剪式千斤顶为什么刚顶起来最费劲？",
+    "phenomenon": "车轮离地时支臂较平，摇杆更难转。",
+    "decision": "让实际举升动作先出现，然后在同样导程与载荷下比较低位、高位。离地时给出问题，近景按解说依次点亮止推端和螺母端。并排示意按同一倍率显示两端间距缩短量，保留托头真实的对比幅度。收拢结果和支架的承重用途直接相接。",
+    "research": {
+      "path": "research.md",
+      "sha256": "ca2bf3de6d4309fee8719581df92c6e976c03f9b58afe5cc092ece5205764737"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "f3cf7e7d2417dd8622961ae42f33bb3cdd66ed4acb8fcfc46e0fa6723e90c55b"
+    },
+    "discoveries": [
+      {
+        "id": "use",
+        "discovery": "摇杆转动，丝杆两端靠近，红色支臂撑起车身。",
+        "relevance": "车轮离地",
+        "limitations": "定性教学重建。各车的实际条件以型号说明为准。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "ca2bf3de6d4309fee8719581df92c6e976c03f9b58afe5cc092ece5205764737",
+            "source": "https://mechanics.stackexchange.com/questions/92527/why-does-my-brand-new-scissor-jack-struggle-so-hard-to-lift-my-car",
+            "position": "实物图 1–3、车主问题"
+          }
+        ]
+      },
+      {
+        "id": "drive",
+        "discovery": "金属端环捕获丝杆轴向位置，另一头的螺母与右支点靠近。",
+        "relevance": "横丝杆与支点",
+        "limitations": "定性教学重建。各车的实际条件以型号说明为准。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "ca2bf3de6d4309fee8719581df92c6e976c03f9b58afe5cc092ece5205764737",
+            "source": "https://mechanics.stackexchange.com/questions/92527/why-does-my-brand-new-scissor-jack-struggle-so-hard-to-lift-my-car",
+            "position": "实物图 3、5"
+          }
+        ]
+      },
+      {
+        "id": "compare",
+        "discovery": "左右各转一圈，低位托头升得更高。",
+        "relevance": "低位与高位的托头行程",
+        "limitations": "定性教学重建。各车的实际条件以型号说明为准。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "ca2bf3de6d4309fee8719581df92c6e976c03f9b58afe5cc092ece5205764737",
+            "source": "https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines",
+            "position": "Simple Machines · Work"
+          }
+        ]
+      },
+      {
+        "id": "work",
+        "discovery": "同样输入转角，低位托头给同重载荷更大位移，模型中的输入功更大。",
+        "relevance": "同重物块的举升距离",
+        "limitations": "定性教学重建。各车的实际条件以型号说明为准。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "ca2bf3de6d4309fee8719581df92c6e976c03f9b58afe5cc092ece5205764737",
+            "source": "https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines",
+            "position": "Simple Machines · ideal energy transfer"
+          }
+        ]
+      },
+      {
+        "id": "stow",
+        "discovery": "支臂越平，整体越低，可以放进较低的车底。",
+        "relevance": "收拢后在低车底的余量",
+        "limitations": "定性教学重建。各车的实际条件以型号说明为准。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "ca2bf3de6d4309fee8719581df92c6e976c03f9b58afe5cc092ece5205764737",
+            "source": "https://mechanics.stackexchange.com/questions/92527/why-does-my-brand-new-scissor-jack-struggle-so-hard-to-lift-my-car",
+            "position": "实物图 2 · 折叠状态"
+          }
+        ]
+      },
+      {
+        "id": "support",
+        "discovery": "用四脚支架的固定支撑面区别于摇杆和丝杆的举升面。",
+        "relevance": "千斤顶与支架",
+        "limitations": "定性教学重建。各车的实际条件以型号说明为准。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "ca2bf3de6d4309fee8719581df92c6e976c03f9b58afe5cc092ece5205764737",
+            "source": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.305",
+            "position": "1926.305(d)(1)(i)–(ii)"
+          }
+        ]
+      }
+    ],
+    "topic_selection": {
+      "decision": {
+        "topic": "scissor-jack",
+        "mode": "exploration",
+        "decided_at": "2026-12-06T23:23:00+08:00",
+        "stock_hypothesis": "用熟悉的换胎情景延续观众对日常工具的兴趣。",
+        "growth_hypothesis": "同一圈换来两种可见结果，原理能复述也能应用，有机会把触达转化成关注。",
+        "verification": "抖音约 24、72、168 小时采样归因关注数、千播关注、5 秒留存及非粉丝触达。小红书补充收藏和归因关注。",
+        "uncertainty": "同题频道数据和粉丝分层未取得，车主问题为单个观察。",
+        "compared": [
+          {
+            "topic": "scissor-jack",
+            "content": "同一圈对比两种抬升，解释负载与收纳。",
+            "feasibility": "同一实物的装配照片和受控力学模型。",
+            "disposition": "制作"
+          },
+          {
+            "topic": "blum-hinge",
+            "content": "柜角避让与安装间隙。",
+            "feasibility": "已有 39 秒候选。",
+            "disposition": "查重后移"
+          },
+          {
+            "topic": "synchronizer",
+            "content": "换挡接齿前先匹配转速。",
+            "feasibility": "同件阻挡环实证待补。",
+            "disposition": "后续候选"
+          }
+        ]
+      }
+    },
+    "selection_domain": {
+      "primary": "汽车交通",
+      "basis": "五金工具与旋转转线性运动",
+      "intended_audience": "用过车载工具或对机械省力好奇的观众"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "../../docs/plans/operations-growth-review-20261206-followup.md",
+            "sha256": "7dcb19f53672adbf4a8d652d8799a778687841ba08b04461f6f9b930e91d7322"
+          },
+          "location": "晚间作品和同龄对照",
+          "finding": "游标卡尺约 7 小时 4,004 播、2 个关注。旋转拖把约 21.6 小时 2,426 播、7 个关注。",
+          "implication": "让实用场景、第一处视觉答案同框，中后段兑现能复述的比较。"
+        }
+      ],
+      "uncertainty": "题材、片龄、推荐入口不同。后续按同龄验证。",
+      "hypothesis": "同一圈换来两种可见结果，原理能复述也能应用，有机会把触达转化成关注。",
+      "verification": "抖音约 24、72、168 小时采样归因关注数、千播关注、5 秒留存及非粉丝触达。小红书补充收藏和归因关注。",
+      "shot_ids": [
+        "use",
+        "compare",
+        "stow"
+      ]
+    }
+  }
+}
