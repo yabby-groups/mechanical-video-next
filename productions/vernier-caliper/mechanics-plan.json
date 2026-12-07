@@ -1,0 +1,299 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "e97d504efcfc9df00eec3c98c210ebcbe5f122416b4a801a667bdd1a31512f42"
+  },
+  "verifier_sha256": "f70d564a599762a63083971d4521e2a4c6991a342a9ac11078e23b432d5fc9c6",
+  "claims": {
+    "pin": {
+      "source": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf",
+      "quote": "外量爪相对的内侧平面",
+      "position": "D-10–11",
+      "expectation": "外量爪夹住金属销，下面的零线停在两格之间。"
+    },
+    "integer": {
+      "source": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf",
+      "quote": "若游标零线在主尺的 12.35 mm",
+      "position": "D-34",
+      "expectation": "主尺十二毫米在游标零线左侧。"
+    },
+    "pitch": {
+      "source": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf",
+      "quote": "长游标 20 格占 39 mm",
+      "position": "D-35",
+      "expectation": "游标每格比主尺两毫米短零点零五毫米。"
+    },
+    "align": {
+      "source": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf",
+      "quote": "间距每格短 0.05 mm",
+      "position": "D-35",
+      "expectation": "游标右移零点三五毫米，第七格对齐。"
+    },
+    "result": {
+      "source": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf",
+      "quote": "12.35 + 7 × 1.95 = 26 mm",
+      "position": "D-34–35",
+      "expectation": "同一根销的整毫米和小数组成读数。"
+    },
+    "zero": {
+      "source": "https://www.mitutoyo.com/Images/E12024_Check_Points_for_Measuring_Instruments.pdf",
+      "quote": "检查接触面清洁并轻合",
+      "position": "Vernier Calipers, p. 11, Fig. 1–3",
+      "expectation": "清洁量面后轻合，零线重新对齐。"
+    },
+    "bore": {
+      "source": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf",
+      "quote": "相背的量面触到环孔的直径两端",
+      "position": "D-11",
+      "expectation": "两爪外侧张开到孔壁，沿用同样的读数。"
+    }
+  },
+  "shots": {
+    "809fd8df641df5caf8aaa62b79f3fa8e900716e22043de8b41153a6febb5469a": {
+      "kind": "core",
+      "relations": {
+        "pin": {
+          "channels": [
+            "travel",
+            "jaw_clearance",
+            "alignment",
+            "pitch",
+            "touch_gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "travel": [
+                  16,
+                  25
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "travel": [
+                  12.349,
+                  12.351
+                ],
+                "touch_gap": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "465f172a8938d548abee250be4acf65e1138a1ed08164d9c3cf7aea87921b8de": {
+      "kind": "core",
+      "relations": {
+        "integer": {
+          "channels": [
+            "travel",
+            "jaw_clearance",
+            "alignment",
+            "pitch",
+            "touch_gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "travel": [
+                  12.349,
+                  12.351
+                ],
+                "alignment": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "24eba924db0a4fcb62b3c94feefe511dd9da3d1afeb3420879849a98d8eff6b9": {
+      "kind": "core",
+      "relations": {
+        "pitch": {
+          "channels": [
+            "travel",
+            "jaw_clearance",
+            "alignment",
+            "pitch",
+            "touch_gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "travel": [
+                  -0.001,
+                  0.001
+                ],
+                "pitch": [
+                  1.949,
+                  1.951
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "00fe06d4083245fc6ad4950141ede448cee336c8edc4a91063a0bb30c9c213e5": {
+      "kind": "core",
+      "relations": {
+        "align": {
+          "channels": [
+            "travel",
+            "jaw_clearance",
+            "alignment",
+            "pitch",
+            "touch_gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "travel": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "travel": [
+                  0.349,
+                  0.351
+                ],
+                "alignment": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "0f6ae5db6329fb25b11cfad842b45756bead7e78b870be78e457270e4dde8a51": {
+      "kind": "core",
+      "relations": {
+        "result": {
+          "channels": [
+            "travel",
+            "jaw_clearance",
+            "alignment",
+            "pitch",
+            "touch_gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "travel": [
+                  12.349,
+                  12.351
+                ],
+                "alignment": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "44370edd652149e17dff9176062a881e3054cd16b46dc481ddfc314776f97892": {
+      "kind": "core",
+      "relations": {
+        "zero": {
+          "channels": [
+            "travel",
+            "jaw_clearance",
+            "alignment",
+            "pitch",
+            "touch_gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "travel": [
+                  0.349,
+                  0.351
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "travel": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "063b418e48ba013017c8fa48edab15d74484bb8023bb60a307e907eddd13a240": {
+      "kind": "core",
+      "relations": {
+        "bore": {
+          "channels": [
+            "travel",
+            "jaw_clearance",
+            "alignment",
+            "pitch",
+            "touch_gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "travel": [
+                  5,
+                  20
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "travel": [
+                  24.599,
+                  24.601
+                ],
+                "touch_gap": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  },
+  "presentation": {
+    "efed784422c91398a1962e0cc065e204497713cae5ebb642689347beb2c73f7e": {
+      "0": "0.20 与 1.40 秒核对活动大爪从有间隙到贴住销。4.15 至 8.10 秒近景保留同一根销并显示零线、右侧对齐线。",
+      "1": "9.30 与 17.90 秒核对切入同一外测姿态，放大后橙色零线略过主尺 12 mm，处于 12 与 13 之间。",
+      "2": "22.33 与 32.90 秒核对上方每隔两毫米用于比较，下排格距更短，放大框同一对刻线错开，0.05 mm 注记独立于字幕。",
+      "3": "37.50、41.60、48.50 秒核对游标向右位移时，放大框与整排同向，第七格的剩余差从 0.35 mm 经 0.26 mm 到 0.00 mm。",
+      "4": "50.03、53.20、58.40 秒核对整毫米标线与第七格标线分开显示，出算式时重新带回金属销。",
+      "5": "61.40、64.50、69.80、72.80、75.80 秒核对薄屑处的间隙、松开和取出、最后干净量面闭合及零线对齐。",
+      "6": "76.47、82.50、85.50、89.75 秒核对两小爪相背张开，最终分别靠住圆孔左右内壁。24.60 mm 出现在孔右。"
+    }
+  }
+}

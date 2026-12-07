@@ -1,0 +1,789 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "pin",
+        "start_frame": 0,
+        "end_frame": 278,
+        "source_start_frame": 0,
+        "action_views": {
+          "pin": 0
+        }
+      },
+      {
+        "id": "integer",
+        "start_frame": 278,
+        "end_frame": 669,
+        "source_start_frame": 0,
+        "action_views": {
+          "integer": 0
+        }
+      },
+      {
+        "id": "pitch",
+        "start_frame": 669,
+        "end_frame": 1074,
+        "source_start_frame": 0,
+        "action_views": {
+          "pitch": 0
+        }
+      },
+      {
+        "id": "align",
+        "start_frame": 1074,
+        "end_frame": 1499,
+        "source_start_frame": 0,
+        "action_views": {
+          "align": 0
+        }
+      },
+      {
+        "id": "result",
+        "start_frame": 1499,
+        "end_frame": 1840,
+        "source_start_frame": 0,
+        "action_views": {
+          "result": 0
+        }
+      },
+      {
+        "id": "zero",
+        "start_frame": 1840,
+        "end_frame": 2293,
+        "source_start_frame": 0,
+        "action_views": {
+          "zero": 0
+        }
+      },
+      {
+        "id": "bore",
+        "start_frame": 2293,
+        "end_frame": 2697,
+        "source_start_frame": 0,
+        "action_views": {
+          "bore": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "pin",
+        "start_frame": 0,
+        "end_frame": 278,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d41156f2027984a137970a9b96da1c0cac2dfb2be41700a513eb34879102f00e"
+        },
+        "start_state": "起始量爪或刻线位置",
+        "end_state": "外量爪夹住金属销，下面的零线停在两格之间。",
+        "curve": "沿主尺平移并保持读数",
+        "constraints": "量爪间距与滑尺位移同步，刻线按真实节距排布。"
+      },
+      {
+        "id": "integer",
+        "start_frame": 278,
+        "end_frame": 669,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d41156f2027984a137970a9b96da1c0cac2dfb2be41700a513eb34879102f00e"
+        },
+        "start_state": "起始量爪或刻线位置",
+        "end_state": "主尺十二毫米在游标零线左侧。",
+        "curve": "沿主尺平移并保持读数",
+        "constraints": "量爪间距与滑尺位移同步，刻线按真实节距排布。"
+      },
+      {
+        "id": "pitch",
+        "start_frame": 669,
+        "end_frame": 1074,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d41156f2027984a137970a9b96da1c0cac2dfb2be41700a513eb34879102f00e"
+        },
+        "start_state": "起始量爪或刻线位置",
+        "end_state": "游标每格比主尺两毫米短零点零五毫米。",
+        "curve": "沿主尺平移并保持读数",
+        "constraints": "量爪间距与滑尺位移同步，刻线按真实节距排布。"
+      },
+      {
+        "id": "align",
+        "start_frame": 1074,
+        "end_frame": 1499,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d41156f2027984a137970a9b96da1c0cac2dfb2be41700a513eb34879102f00e"
+        },
+        "start_state": "起始量爪或刻线位置",
+        "end_state": "游标右移零点三五毫米，第七格对齐。",
+        "curve": "沿主尺平移并保持读数",
+        "constraints": "量爪间距与滑尺位移同步，刻线按真实节距排布。"
+      },
+      {
+        "id": "result",
+        "start_frame": 1499,
+        "end_frame": 1840,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d41156f2027984a137970a9b96da1c0cac2dfb2be41700a513eb34879102f00e"
+        },
+        "start_state": "起始量爪或刻线位置",
+        "end_state": "同一根销的整毫米和小数组成读数。",
+        "curve": "沿主尺平移并保持读数",
+        "constraints": "量爪间距与滑尺位移同步，刻线按真实节距排布。"
+      },
+      {
+        "id": "zero",
+        "start_frame": 1840,
+        "end_frame": 2293,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d41156f2027984a137970a9b96da1c0cac2dfb2be41700a513eb34879102f00e"
+        },
+        "start_state": "起始量爪或刻线位置",
+        "end_state": "清洁量面后轻合，零线重新对齐。",
+        "curve": "沿主尺平移并保持读数",
+        "constraints": "量爪间距与滑尺位移同步，刻线按真实节距排布。"
+      },
+      {
+        "id": "bore",
+        "start_frame": 2293,
+        "end_frame": 2697,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d41156f2027984a137970a9b96da1c0cac2dfb2be41700a513eb34879102f00e"
+        },
+        "start_state": "起始量爪或刻线位置",
+        "end_state": "两爪外侧张开到孔壁，沿用同样的读数。",
+        "curve": "沿主尺平移并保持读数",
+        "constraints": "量爪间距与滑尺位移同步，刻线按真实节距排布。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "pin-1",
+        "text": "游标卡尺夹住这根金属销，下面的零线停在十二和十三之间。",
+        "knowledge_ids": [
+          "pin"
+        ],
+        "start_frame": 6,
+        "deadline_frame": 175,
+        "subtitles": [
+          {
+            "text": "游标卡尺夹住这根金属销，",
+            "offset_samples": 0
+          },
+          {
+            "text": "下面的零线停在十二和十三之间。",
+            "offset_samples": 113493
+          }
+        ]
+      },
+      {
+        "id": "pin-2",
+        "text": "往右看，两根刻线刚好接成了一根。",
+        "knowledge_ids": [
+          "pin"
+        ],
+        "start_frame": 178,
+        "deadline_frame": 269,
+        "subtitles": [
+          {
+            "text": "往右看，两根刻线刚好接成了一根。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "integer-1",
+        "text": "上面是主尺，下面这排线叫游标。活动量爪一滑，游标也跟着走。",
+        "knowledge_ids": [
+          "integer"
+        ],
+        "start_frame": 284,
+        "deadline_frame": 484,
+        "subtitles": [
+          {
+            "text": "上面是主尺，下面这排线叫游标。",
+            "offset_samples": 0
+          },
+          {
+            "text": "活动量爪一滑，游标也跟着走。",
+            "offset_samples": 157903
+          }
+        ]
+      },
+      {
+        "id": "integer-2",
+        "text": "零线越过了十二毫米，所以先记下十二。剩下的小数，要到另一处找。",
+        "knowledge_ids": [
+          "integer"
+        ],
+        "start_frame": 487,
+        "deadline_frame": 660,
+        "subtitles": [
+          {
+            "text": "零线越过了十二毫米，所以先记下十二。",
+            "offset_samples": 0
+          },
+          {
+            "text": "剩下的小数，要到另一处找。",
+            "offset_samples": 151618
+          }
+        ]
+      },
+      {
+        "id": "pitch-1",
+        "text": "把两排刻线分开看。主尺每两毫米取一根线，游标相邻两根线，只隔一点九五毫米。",
+        "knowledge_ids": [
+          "pitch"
+        ],
+        "start_frame": 675,
+        "deadline_frame": 896,
+        "subtitles": [
+          {
+            "text": "把两排刻线分开看。主尺每两毫米取一根线，",
+            "offset_samples": 0
+          },
+          {
+            "text": "游标相邻两根线，只隔一点九五毫米。",
+            "offset_samples": 182659
+          }
+        ]
+      },
+      {
+        "id": "pitch-2",
+        "text": "从同一个零点出发，往右数一格，两根线就错开零点零五毫米。",
+        "knowledge_ids": [
+          "pitch"
+        ],
+        "start_frame": 899,
+        "deadline_frame": 1065,
+        "subtitles": [
+          {
+            "text": "从同一个零点出发，往右数一格，",
+            "offset_samples": 0
+          },
+          {
+            "text": "两根线就错开零点零五毫米。",
+            "offset_samples": 134203
+          }
+        ]
+      },
+      {
+        "id": "align-1",
+        "text": "数到第七格，错开的距离就攒到了零点三五毫米。",
+        "knowledge_ids": [
+          "align"
+        ],
+        "start_frame": 1080,
+        "deadline_frame": 1218,
+        "subtitles": [
+          {
+            "text": "数到第七格，",
+            "offset_samples": 0
+          },
+          {
+            "text": "错开的距离就攒到了零点三五毫米。",
+            "offset_samples": 56029
+          }
+        ]
+      },
+      {
+        "id": "align-2",
+        "text": "这时把整个游标往右推零点三五，前面的零线仍然夹在两格之间，第七根线却正好接上了。",
+        "knowledge_ids": [
+          "align"
+        ],
+        "start_frame": 1221,
+        "deadline_frame": 1490,
+        "subtitles": [
+          {
+            "text": "这时把整个游标往右推零点三五，",
+            "offset_samples": 0
+          },
+          {
+            "text": "前面的零线仍然夹在两格之间，",
+            "offset_samples": 155830
+          },
+          {
+            "text": "第七根线却正好接上了。",
+            "offset_samples": 301272
+          }
+        ]
+      },
+      {
+        "id": "result-1",
+        "text": "回到金属销。零线越过十二，接上的那根是从零数起的第七格。",
+        "knowledge_ids": [
+          "result"
+        ],
+        "start_frame": 1505,
+        "deadline_frame": 1687,
+        "subtitles": [
+          {
+            "text": "回到金属销。零线越过十二，",
+            "offset_samples": 0
+          },
+          {
+            "text": "接上的那根是从零数起的第七格。",
+            "offset_samples": 128366
+          }
+        ]
+      },
+      {
+        "id": "result-2",
+        "text": "十二，加上零点三五，读数就是十二点三五毫米。",
+        "knowledge_ids": [
+          "result"
+        ],
+        "start_frame": 1690,
+        "deadline_frame": 1831,
+        "subtitles": [
+          {
+            "text": "十二，加上零点三五，",
+            "offset_samples": 0
+          },
+          {
+            "text": "读数就是十二点三五毫米。",
+            "offset_samples": 95936
+          }
+        ]
+      },
+      {
+        "id": "zero-1",
+        "text": "同一根金属销，换个地方夹之前，可以先把两只量爪轻轻合上。",
+        "knowledge_ids": [
+          "zero"
+        ],
+        "start_frame": 1846,
+        "deadline_frame": 2026,
+        "subtitles": [
+          {
+            "text": "同一根金属销，换个地方夹之前，",
+            "offset_samples": 0
+          },
+          {
+            "text": "可以先把两只量爪轻轻合上。",
+            "offset_samples": 146325
+          }
+        ]
+      },
+      {
+        "id": "zero-2",
+        "text": "这时如果两条零线还错开，先检查量面有没有夹着东西。夹着一层薄屑，闭合的位置就变了。",
+        "knowledge_ids": [
+          "zero"
+        ],
+        "start_frame": 2029,
+        "deadline_frame": 2284,
+        "subtitles": [
+          {
+            "text": "这时如果两条零线还错开，",
+            "offset_samples": 0
+          },
+          {
+            "text": "先检查量面有没有夹着东西。夹着一层薄屑，",
+            "offset_samples": 115200
+          },
+          {
+            "text": "闭合的位置就变了。",
+            "offset_samples": 307200
+          }
+        ]
+      },
+      {
+        "id": "bore-1",
+        "text": "同一根尺还能测孔径。换到上面这对小量爪，把外侧顶到孔壁上。",
+        "knowledge_ids": [
+          "bore"
+        ],
+        "start_frame": 2299,
+        "deadline_frame": 2487,
+        "subtitles": [
+          {
+            "text": "同一根尺还能测孔径。换到上面这对小量爪，",
+            "offset_samples": 0
+          },
+          {
+            "text": "把外侧顶到孔壁上。",
+            "offset_samples": 197297
+          }
+        ]
+      },
+      {
+        "id": "bore-2",
+        "text": "从夹住金属销，到撑住孔壁，贴住工件的面变了，读数的办法没变。",
+        "knowledge_ids": [
+          "bore"
+        ],
+        "start_frame": 2490,
+        "deadline_frame": 2665,
+        "subtitles": [
+          {
+            "text": "从夹住金属销，到撑住孔壁，",
+            "offset_samples": 0
+          },
+          {
+            "text": "贴住工件的面变了，读数的办法没变。",
+            "offset_samples": 114600
+          }
+        ]
+      }
+    ],
+    "frame_count": 2697
+  },
+  "pacing": {
+    "pin": {
+      "watch_task": "外量爪夹住金属销，下面的零线停在两格之间。",
+      "camera_reason": "保持刻线或量爪的空间参照。",
+      "mechanical_event": "外量爪夹住金属销，下面的零线停在两格之间。",
+      "exit_condition": "结果保持在画面上。",
+      "increments": [
+        {
+          "id": "pin-finding",
+          "knowledge_id": "pin",
+          "discovery": "外量爪夹住金属销，下面的零线停在两格之间。",
+          "evidence": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf D-10–11",
+          "frames": [
+            125,
+            271
+          ],
+          "visual": {
+            "target": "游标卡尺",
+            "action": "外量爪夹住金属销，下面的零线停在两格之间。",
+            "payoff": "外量爪夹住金属销，下面的零线停在两格之间。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "integer": {
+      "watch_task": "主尺十二毫米在游标零线左侧。",
+      "camera_reason": "保持刻线或量爪的空间参照。",
+      "mechanical_event": "主尺十二毫米在游标零线左侧。",
+      "exit_condition": "结果保持在画面上。",
+      "increments": [
+        {
+          "id": "integer-finding",
+          "knowledge_id": "integer",
+          "discovery": "主尺十二毫米在游标零线左侧。",
+          "evidence": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf D-34",
+          "frames": [
+            520,
+            662
+          ],
+          "visual": {
+            "target": "先读主尺　·　12 mm",
+            "action": "主尺十二毫米在游标零线左侧。",
+            "payoff": "主尺十二毫米在游标零线左侧。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "pitch": {
+      "watch_task": "游标每格比主尺两毫米短零点零五毫米。",
+      "camera_reason": "保持刻线或量爪的空间参照。",
+      "mechanical_event": "游标每格比主尺两毫米短零点零五毫米。",
+      "exit_condition": "结果保持在画面上。",
+      "increments": [
+        {
+          "id": "pitch-finding",
+          "knowledge_id": "pitch",
+          "discovery": "游标每格比主尺两毫米短零点零五毫米。",
+          "evidence": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf D-35",
+          "frames": [
+            884,
+            1067
+          ],
+          "visual": {
+            "target": "刻线间距示意",
+            "action": "游标每格比主尺两毫米短零点零五毫米。",
+            "payoff": "游标每格比主尺两毫米短零点零五毫米。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "align": {
+      "watch_task": "游标右移零点三五毫米，第七格对齐。",
+      "camera_reason": "保持刻线或量爪的空间参照。",
+      "mechanical_event": "游标右移零点三五毫米，第七格对齐。",
+      "exit_condition": "结果保持在画面上。",
+      "increments": [
+        {
+          "id": "align-finding",
+          "knowledge_id": "align",
+          "discovery": "游标右移零点三五毫米，第七格对齐。",
+          "evidence": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf D-35",
+          "frames": [
+            1380,
+            1492
+          ],
+          "visual": {
+            "target": "第 7 格对齐",
+            "action": "游标右移零点三五毫米，第七格对齐。",
+            "payoff": "游标右移零点三五毫米，第七格对齐。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "result": {
+      "watch_task": "同一根销的整毫米和小数组成读数。",
+      "camera_reason": "保持刻线或量爪的空间参照。",
+      "mechanical_event": "同一根销的整毫米和小数组成读数。",
+      "exit_condition": "结果保持在画面上。",
+      "increments": [
+        {
+          "id": "result-finding",
+          "knowledge_id": "result",
+          "discovery": "同一根销的整毫米和小数组成读数。",
+          "evidence": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf D-34–35",
+          "frames": [
+            1745,
+            1833
+          ],
+          "visual": {
+            "target": "12 + 7 × 0.05 = 12.35 mm",
+            "action": "同一根销的整毫米和小数组成读数。",
+            "payoff": "同一根销的整毫米和小数组成读数。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "zero": {
+      "watch_task": "清洁量面后轻合，零线重新对齐。",
+      "camera_reason": "保持刻线或量爪的空间参照。",
+      "mechanical_event": "清洁量面后轻合，零线重新对齐。",
+      "exit_condition": "结果保持在画面上。",
+      "increments": [
+        {
+          "id": "zero-finding",
+          "knowledge_id": "zero",
+          "discovery": "清洁量面后轻合，零线重新对齐。",
+          "evidence": "https://www.mitutoyo.com/Images/E12024_Check_Points_for_Measuring_Instruments.pdf Vernier Calipers, p. 11, Fig. 1–3",
+          "frames": [
+            2202,
+            2286
+          ],
+          "visual": {
+            "target": "合拢检查零点　·　薄屑放大示意",
+            "action": "清洁量面后轻合，零线重新对齐。",
+            "payoff": "清洁量面后轻合，零线重新对齐。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    },
+    "bore": {
+      "watch_task": "两爪外侧张开到孔壁，沿用同样的读数。",
+      "camera_reason": "保持刻线或量爪的空间参照。",
+      "mechanical_event": "两爪外侧张开到孔壁，沿用同样的读数。",
+      "exit_condition": "结果保持在画面上。",
+      "increments": [
+        {
+          "id": "bore-finding",
+          "knowledge_id": "bore",
+          "discovery": "两爪外侧张开到孔壁，沿用同样的读数。",
+          "evidence": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf D-11",
+          "frames": [
+            2584,
+            2690
+          ],
+          "visual": {
+            "target": "内量爪　·　24.60 mm",
+            "action": "两爪外侧张开到孔壁，沿用同样的读数。",
+            "payoff": "两爪外侧张开到孔壁，沿用同样的读数。"
+          }
+        }
+      ],
+      "observation": [],
+      "events": []
+    }
+  },
+  "creative": {
+    "question": "游标卡尺，怎么从两排线读出小数？",
+    "phenomenon": "零线夹在两格之间，另一对刻线正好接齐。",
+    "decision": "从量爪夹销切进同一把尺，沿零线和第七刻线演示读数，再换内量爪追实际用途。",
+    "research": {
+      "path": "research.md",
+      "sha256": "e97d504efcfc9df00eec3c98c210ebcbe5f122416b4a801a667bdd1a31512f42"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "1707628e5f808653b989653c661132d379cea2fec9faf0d36133280c06bd77b8"
+    },
+    "discoveries": [
+      {
+        "id": "pin",
+        "discovery": "外量爪夹住金属销，下面的零线停在两格之间。",
+        "relevance": "外量爪夹住金属销，下面的零线停在两格之间。",
+        "limitations": "定性外形重建和理想尺寸示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "e97d504efcfc9df00eec3c98c210ebcbe5f122416b4a801a667bdd1a31512f42",
+            "source": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf",
+            "position": "D-10–11"
+          }
+        ]
+      },
+      {
+        "id": "integer",
+        "discovery": "主尺十二毫米在游标零线左侧。",
+        "relevance": "主尺十二毫米在游标零线左侧。",
+        "limitations": "定性外形重建和理想尺寸示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "e97d504efcfc9df00eec3c98c210ebcbe5f122416b4a801a667bdd1a31512f42",
+            "source": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf",
+            "position": "D-34"
+          }
+        ]
+      },
+      {
+        "id": "pitch",
+        "discovery": "游标每格比主尺两毫米短零点零五毫米。",
+        "relevance": "游标每格比主尺两毫米短零点零五毫米。",
+        "limitations": "定性外形重建和理想尺寸示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "e97d504efcfc9df00eec3c98c210ebcbe5f122416b4a801a667bdd1a31512f42",
+            "source": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf",
+            "position": "D-35"
+          }
+        ]
+      },
+      {
+        "id": "align",
+        "discovery": "游标右移零点三五毫米，第七格对齐。",
+        "relevance": "游标右移零点三五毫米，第七格对齐。",
+        "limitations": "定性外形重建和理想尺寸示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "e97d504efcfc9df00eec3c98c210ebcbe5f122416b4a801a667bdd1a31512f42",
+            "source": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf",
+            "position": "D-35"
+          }
+        ]
+      },
+      {
+        "id": "result",
+        "discovery": "同一根销的整毫米和小数组成读数。",
+        "relevance": "同一根销的整毫米和小数组成读数。",
+        "limitations": "定性外形重建和理想尺寸示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "e97d504efcfc9df00eec3c98c210ebcbe5f122416b4a801a667bdd1a31512f42",
+            "source": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf",
+            "position": "D-34–35"
+          }
+        ]
+      },
+      {
+        "id": "zero",
+        "discovery": "清洁量面后轻合，零线重新对齐。",
+        "relevance": "清洁量面后轻合，零线重新对齐。",
+        "limitations": "定性外形重建和理想尺寸示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "e97d504efcfc9df00eec3c98c210ebcbe5f122416b4a801a667bdd1a31512f42",
+            "source": "https://www.mitutoyo.com/Images/E12024_Check_Points_for_Measuring_Instruments.pdf",
+            "position": "Vernier Calipers, p. 11, Fig. 1–3"
+          }
+        ]
+      },
+      {
+        "id": "bore",
+        "discovery": "两爪外侧张开到孔壁，沿用同样的读数。",
+        "relevance": "两爪外侧张开到孔壁，沿用同样的读数。",
+        "limitations": "定性外形重建和理想尺寸示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "e97d504efcfc9df00eec3c98c210ebcbe5f122416b4a801a667bdd1a31512f42",
+            "source": "https://www.mitutoyo.com/webfoo/wp-content/uploads/D_section.pdf",
+            "position": "D-11"
+          }
+        ]
+      }
+    ],
+    "topic_selection": {
+      "decision": {
+        "topic": "vernier-caliper",
+        "mode": "exploration",
+        "decided_at": "2026-12-05T23:57:00+08:00",
+        "stock_hypothesis": "爱看五金工具的观众可以把夹头之后的问题推进到如何读出工件直径。",
+        "growth_hypothesis": "把一次外径读数演示放进开场和中段，实用发现有望推动关注。",
+        "verification": "抖音 24/72/168 小时比较归因关注、千播关注和前段留存。",
+        "uncertainty": "独立需求和粉丝分层数据未知。",
+        "compared": [
+          {
+            "topic": "vernier-caliper",
+            "content": "真实量爪操作、双刻度几何、归零和测孔。",
+            "feasibility": "原厂同型号规格、读法示意和测量动作。",
+            "disposition": "本轮制作"
+          },
+          {
+            "topic": "synchronizer",
+            "content": "相差转速的轴由同步环先匹配。",
+            "feasibility": "同型号拨套和同步环接触待补。",
+            "disposition": "后续候选"
+          },
+          {
+            "topic": "scroll-compressor",
+            "content": "移动气室从边缘走向中央。",
+            "feasibility": "同型号排气相位和防自转件待补。",
+            "disposition": "后续候选"
+          }
+        ]
+      }
+    },
+    "selection_domain": {
+      "primary": "五金工具",
+      "basis": "量爪滑移与游标差分读数",
+      "intended_audience": "使用尺或好奇尺寸测量的观众"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "../../docs/plans/operations-growth-review-20261204.md",
+            "sha256": "180045ab3e5f96b9edf7001d1412e9b4c1d42cafa35650b0a5cf2369d9a13e16"
+          },
+          "location": "逐篇数据与同龄关注复盘",
+          "finding": "皂液泵约 47 小时归因关注 8 个，放映机约 49 小时 1 个。",
+          "implication": "从可辨用途开始，展示观众可以自己复算的答案。"
+        }
+      ],
+      "uncertainty": "题材转化和作品年龄结果待测。",
+      "hypothesis": "一次真实用途和一个可迁移的读数办法能带来关注。",
+      "verification": "记录抖音作品同龄归因关注、千播关注和前段留存。",
+      "shot_ids": [
+        "pin",
+        "result",
+        "bore"
+      ]
+    }
+  }
+}
