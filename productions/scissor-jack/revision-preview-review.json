@@ -1,0 +1,177 @@
+{
+  "media_sha256": "c5335297246edf7121a4a7c74890387b9636c30cb45b1a82373b32c9f0cb35c8",
+  "retention_2s": {
+    "coverage": "sampled_picture",
+    "conclusion": "第一处提问和离地同框。",
+    "evidence": [
+      {
+        "time_range": [
+          0.42,
+          1.97
+        ],
+        "observation": "产品名先出现，约 0.97 秒已有提问，黄色小标记位于轮胎下方。",
+        "coverage": "phone_sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "retention_5s": {
+    "coverage": "sampled_picture",
+    "conclusion": "保留同一车轮、摇杆和支臂之间的参照。",
+    "evidence": [
+      {
+        "time_range": [
+          1.55,
+          2.08
+        ],
+        "observation": "黄标变长，车轮和托头一起抬高。",
+        "coverage": "phone_sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "opening_context": {
+    "product_context": {
+      "time_range": [
+        0.42,
+        0.97
+      ],
+      "observation": "轮胎、车侧、摇杆和剪式结构同框。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "first_narration": "UNKNOWN",
+    "mechanism_location": {
+      "time_range": [
+        13.2,
+        15.8
+      ],
+      "observation": "蓝色指示分别围绕右侧止推端和左侧螺母端。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "phenomenon": {
+      "time_range": [
+        0.97,
+        2.08
+      ],
+      "observation": "轮胎底缘和地面之间的黄色标记随间隙变长。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "terminology": {
+      "time_range": [
+        13.2,
+        15.8
+      ],
+      "observation": "字幕、端点名称和蓝色圆环指向同一个结构。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "muted_phone": {
+      "time_range": [
+        29.1,
+        32.5
+      ],
+      "observation": "丝杆下方两条蓝色行程最终等长，两台托头旁的黄色高度不同。",
+      "coverage": "phone_sampled_picture",
+      "status": "OBSERVED"
+    },
+    "observation_time": "UNKNOWN",
+    "causal_order": "UNKNOWN",
+    "interaction": "UNKNOWN"
+  },
+  "knowledge_progression": {
+    "coverage": "sampled_picture",
+    "conclusion": "从举升进入端点特写，再比较横移与抬升，最后回到车底净空和支架。",
+    "evidence": [
+      {
+        "time_range": [
+          11.3,
+          17.6
+        ],
+        "observation": "蓝环先后指出两端，到丝杆开始转时让出整机。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          27.1,
+          32.5
+        ],
+        "observation": "蓝色行程条从起点到终点，左边黄色行程长于右边。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          48,
+          53.17
+        ],
+        "observation": "看清收拢后的净空，接到支架与千斤顶的用途对照。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          53.17,
+          59.83
+        ],
+        "observation": "原支架提示的构图和解说区间保留，结尾延时缩短。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "issues": [
+    {
+      "time_range": [
+        0.42,
+        2.08
+      ],
+      "finding": "原版核心问句字幕约 3.96 秒才出现。",
+      "next_step": "离地时显示问句并用黄色短标标出空隙。",
+      "recheck": "手机抽帧约 0.97 秒已经看到问句和胎下间隙标记。",
+      "before_sha256": "106c9f6ca2479b80fb99f3e7c259494520612177a95981a86f81ea439e4827ad",
+      "status": "FIXED"
+    },
+    {
+      "time_range": [
+        11.3,
+        17.6
+      ],
+      "finding": "原版两个端点的字幕出现时，主体没有对应的视觉指示。",
+      "next_step": "按原配音依次点亮止推端和螺母端。",
+      "recheck": "13.2、15.8 秒对照看到右、左端点分别突出。",
+      "before_sha256": "106c9f6ca2479b80fb99f3e7c259494520612177a95981a86f81ea439e4827ad",
+      "status": "FIXED"
+    },
+    {
+      "time_range": [
+        27.1,
+        32.5
+      ],
+      "finding": "原版蓝线贴近丝杆，手机画面难以比较行程。",
+      "next_step": "在机构下方用同一倍率放大两端间距缩短量，标出共同尺度的起终点。",
+      "recheck": "29.1 和 32.5 秒两条蓝色行程清楚可辨，最终等长。",
+      "before_sha256": "106c9f6ca2479b80fb99f3e7c259494520612177a95981a86f81ea439e4827ad",
+      "status": "FIXED"
+    },
+    {
+      "time_range": [
+        49.73,
+        57.77
+      ],
+      "finding": "原版看清车底净空后还有一整句重复总结。",
+      "next_step": "移除该句，保留净空解释和支架提示。",
+      "recheck": "52.93 秒仍可见净空，53.17 秒已切到支架镜头。",
+      "before_sha256": "106c9f6ca2479b80fb99f3e7c259494520612177a95981a86f81ea439e4827ad",
+      "status": "FIXED"
+    }
+  ],
+  "coverage_gaps": {
+    "continuous_viewing": "抽看对应成片时点及手机等宽副本，原速连续观看未覆盖。",
+    "perceptual_listening": "按使用的原 CosyVoice 3.0 语音样本和实际字幕时间轴核对，连续实听未覆盖。",
+    "independent_review": "本次为剪辑修订后的制作复查，独立观众观察待确认。"
+  }
+}

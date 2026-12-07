@@ -163,6 +163,236 @@
     "9b0f7e6d7e64a011634ad478d4e396b561f2159a763a2aa577d29410d7d9d2b1": {
       "kind": "display",
       "basis": "固定支架与折叠举升器的静态并排用途对比。"
+    },
+    "641d5aa5b4e0f24e41d1fe5f16d0a3a56b07f1757189781cc6a9917e5b717169": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "turns",
+            "left_rise",
+            "tire_gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "turns": [
+                  0,
+                  0.01
+                ],
+                "tire_gap": [
+                  -0.001,
+                  0.006
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "turns": [
+                  2.19,
+                  2.21
+                ],
+                "tire_gap": [
+                  0.8,
+                  1.0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "885f24ec8afbbf2e35f89d3309919035b47763a708580b567b74aea64ad1c5b3": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "turns",
+            "left_rise"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "turns": [
+                  0,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "turns": [
+                  1.64,
+                  1.66
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "d3ac8c8ec19b4eeade34450e9640cff16571ae9cd9299bfe73b2ece8cea0c084": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "turns",
+            "left_rise",
+            "right_rise"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "turns": [
+                  0.99,
+                  1.01
+                ],
+                "left_rise": [
+                  0.46,
+                  0.5
+                ],
+                "right_rise": [
+                  0.19,
+                  0.21
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "ac7a84b05bc4da274e066aff300f23e607ff1d7f38fa4a16a5afd0eb1b6c2091": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "turns",
+            "left_rise"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "turns": [
+                  -0.56,
+                  -0.54
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "8a92929d9627f935a3f438a84c5b2e89fdad1f24d4298a4ac89546f730f90cf1": {
+      "kind": "display",
+      "basis": "固定支架与折叠举升器的静态并排用途对比。"
+    },
+    "79a6016341bf321d1c8809dc751dd7253ce534bb5e2894d37609183fcbf27c80": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "turns",
+            "left_rise",
+            "tire_gap"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "turns": [
+                  0,
+                  0.01
+                ],
+                "tire_gap": [
+                  -0.001,
+                  0.006
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "turns": [
+                  2.19,
+                  2.21
+                ],
+                "tire_gap": [
+                  0.8,
+                  1.0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "efa1d0aeaa0b53c6e4f91942f501aef124bcc883beb4bc7b400f1704d187fedd": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "turns",
+            "left_rise"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "turns": [
+                  0,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "turns": [
+                  1.64,
+                  1.66
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "f2604241c14195f12f1159ad99e36a6ae5646369ec7f791392329d2762b81fe4": {
+      "kind": "core",
+      "relations": {
+        "linkage": {
+          "channels": [
+            "turns",
+            "left_rise",
+            "right_rise"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "turns": [
+                  0.99,
+                  1.01
+                ],
+                "left_rise": [
+                  0.46,
+                  0.5
+                ],
+                "right_rise": [
+                  0.19,
+                  0.21
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
     }
   },
   "presentation": {
@@ -172,6 +402,13 @@
       "2": "24.30、27.53、30.73、31.90 秒对照。两套构型保持同一比例，横向参照缩短，低位黄色抬升标记长于高位。",
       "3": "35.23、38.90、39.96 秒对照。两个同尺寸物块贴着托头，左边升高区间比右边长。画面注明同重、相同角位移与忽略摩擦。",
       "4": "47.00、54.60 秒对照。支臂向更平姿态收缩，托头下降并移入蓝色车底示意边界下方。"
+    },
+    "89f6327ce073974ffd5481fc3d2366dd42c4a2e4c56e2af03cc2e0a6265148e3": {
+      "0": "0.98、2.04、8.80 秒核对。提问和胎下间隙同框，黄色竖标跟随间隙。两侧支点收拢并维持托头对车身的连续举升。",
+      "1": "13.20、15.80、18.74、22.77 秒核对。蓝环依次标在右侧止推端与左侧螺母端。丝杆转动后两端靠近，曲柄、螺纹和支臂均可见。",
+      "2": "27.13、29.12、32.50 秒核对。两条蓝色行程从相同尺度的起点生长至等长，黄色区间显示低位抬升更多。画面说明蓝色行程经过放大。",
+      "3": "42.80 秒可见两块等重物块和两种抬升标记。本镜沿用已经检查过的机构画源及测量动画。",
+      "4": "51.30、53.01 秒核对。支臂压平后的托头和车底净空可见，53.23 秒进入支架用途对照。"
     }
   }
 }
