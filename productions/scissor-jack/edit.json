@@ -1,0 +1,129 @@
+{
+  "title": "剪式千斤顶为什么刚顶起来最费劲？",
+  "output": "剪式千斤顶为什么刚顶起来最费劲.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 4,
+  "visual_pipeline": 1,
+  "shots": [
+    {
+      "id": "use",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 325,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.2,
+          2.85,
+          "剪式千斤顶"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "drive",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 361,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.2,
+          11.903333333333332,
+          "螺母端　·　丝杆　·　止推端"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "compare",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 324,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.2,
+          10.67,
+          "各转一圈　·　蓝线看横移，黄线看抬升"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "work",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 363,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.2,
+          11.969999999999999,
+          "同重　·　忽略摩擦　·　角位移相同"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "stow",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 363,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.2,
+          11.969999999999999,
+          "收拢后的高度"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "support",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 232,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.2,
+          7.6033333333333335,
+          "千斤顶负责升降　　支架用于承重"
+        ]
+      ]
+    }
+  ]
+}
