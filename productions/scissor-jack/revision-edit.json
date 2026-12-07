@@ -1,0 +1,144 @@
+{
+  "title": "剪式千斤顶为什么刚顶起来最费劲？",
+  "output": "剪式千斤顶为什么刚顶起来最费劲-优化版.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "revision-timeline.json",
+  "voice_direction": "revision-voice.json",
+  "preview_step": 4,
+  "visual_pipeline": 1,
+  "shots": [
+    {
+      "id": "use",
+      "scene": "revision_scene.py",
+      "scene_shot": 0,
+      "frames": 325,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py",
+        "scene.py"
+      ],
+      "labels": [
+        [
+          0.17,
+          0.93,
+          "剪式千斤顶"
+        ],
+        [
+          0.93,
+          5.78,
+          "刚离地，为什么最难摇？"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "drive",
+      "scene": "revision_scene.py",
+      "scene_shot": 1,
+      "frames": 361,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py",
+        "scene.py"
+      ],
+      "labels": [
+        [
+          1.76,
+          4.04,
+          "右侧 · 止推端"
+        ],
+        [
+          4.04,
+          6.2,
+          "左侧 · 螺母端"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "compare",
+      "scene": "revision_scene.py",
+      "scene_shot": 2,
+      "frames": 324,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py",
+        "scene.py"
+      ],
+      "labels": [
+        [
+          0.2,
+          10.67,
+          "各转一圈　·　蓝线为横移量（放大）　·　黄线为抬升量"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "work",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 363,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.2,
+          11.969999999999999,
+          "同重　·　忽略摩擦　·　角位移相同"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "stow",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 219,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.2,
+          7.17,
+          "收拢后的高度"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "source_frames": 363
+    },
+    {
+      "id": "support",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 220,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.2,
+          7.203333333333333,
+          "千斤顶负责升降　　支架用于承重"
+        ]
+      ],
+      "source_frames": 232
+    }
+  ]
+}
