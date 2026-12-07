@@ -1,0 +1,247 @@
+2026-12-06T02:32:01.005Z https://creator.douyin.com/creator-micro/data-center/operation
+[p1 "抖音创作者中心" | space "君哥拆机器 12 月 6 日数据复盘"(1): 2 managed, 0 untracked — p1* "抖音创作者中心", p2 "小红书创作服务平台"]
+root
+  svg_root
+  container
+    container
+      container
+        button [ref=1, loc=role:button[name="作品发布"]]
+          image
+            svg_root
+          container
+            text "作品发布"
+            image
+              svg_root
+        menu
+          menuitem [ref=2, loc=role:menuitem[name="首页"]]
+            image
+              svg_root
+            text "首页"
+          menuitem [ref=3, loc=role:menuitem[name="内容管理"]]
+            image
+              svg_root
+            text "内容管理"
+          menuitem [ref=4, loc=role:menuitem[name="数据中心"]]
+            image
+              svg_root
+            text "数据中心"
+          menuitem [ref=5, loc=role:menuitem[name="收入变现"]]
+            image
+              svg_root
+            text "收入变现"
+          list_item [ref=6]
+            menuitem [ref=7, loc=role:menuitem[name="创作服务"]]
+              image
+                svg_root
+              text "创作服务"
+              image "chevron_down"
+                svg_root
+      container
+        container
+          image
+          container "智能创作"
+            button [ref=8, loc=role:button[name="首页"]]
+              svg_root
+              text "首页"
+            button [ref=9, loc=role:button[name="AI分身"]]
+              text "AI分身"
+            button [ref=10, loc=role:button[name="随变"]]
+              text "随变"
+            button [ref=11, loc=role:button[name="世界书"]]
+              text "世界书"
+            button [ref=12, loc=role:button[name="造世界"]]
+              text "造世界"
+            button [ref=13, loc=role:button[name="AI工坊"]]
+              text "AI工坊"
+          container
+            button "星光余额 0，打开星光浮层" [ref=14, loc=css:button[aria-label="星光余额 0，打开星光浮层"]]
+              image
+              text "0"
+            container [ref=15]
+        container
+          text "数据总览"
+          image "help_circle" [ref=16]
+            svg_root
+          text "统计周期：2026-11-29 至 2026-12-05（获取权限后次日起生产数据，每日12点更新）"
+          canvas
+          container
+            text "播放量"
+            text "1.68万"
+            text "优秀"
+            text "超过96%同类作者"
+          container
+            text "互动率"
+            text "2.0%"
+            text "超过92%同类作者"
+          container
+            text "完播率"
+            text "4.1%"
+            text "低于78%同类作者"
+          container
+            text "作品数"
+            text "10"
+            text "超过91%同类作者"
+          container
+            text "粉丝净增"
+            text "19"
+            text "超过84%同类作者"
+          text "我的指标"
+          text "同类作者"
+          text "播放量"
+          text "分析"
+          text "您的"
+          text "视频播放量"
+          text "为"
+          text "1.68万"
+          text "，"
+          text "高于"
+          text "95.73%"
+          text "的同类创作者"
+          text "播放量贡献TOP3"
+          button [ref=17]
+            text "查看所有作品"
+            svg_root
+          link [ref=18, loc=role:link[name="一个喷嘴，3D打印机怎么在同一层换色？ 7日新增播放量 2,040"]]
+            image
+            text "一个喷嘴，3D打印机怎么在同一层换色？"
+            text "7日新增播放量"
+            text "2,040"
+          link [ref=19, loc=role:link[name="琴键还没抬完，三角钢琴怎么连弹？ 7日新增播放量 1,659"]]
+            image
+            text "琴键还没抬完，三角钢琴怎么连弹？"
+            text "7日新增播放量"
+            text "1,659"
+          link [ref=20, loc=role:link[name="转一下钥匙，钻头怎么就夹在正中间？ 7日新增播放量 2,035"]]
+            image
+            text "转一下钥匙，钻头怎么就夹在正中间？"
+            text "7日新增播放量"
+            text "2,035"
+          container
+            text "作品数据"
+            text "统计周期：2026-11-06 至 2026-12-05（每日10点更新前一日数据）"
+            container
+              radio "昨天" [ref=21]
+              text "昨天"
+            container
+              radio "近7天" [ref=22]
+              text "近7天"
+            container
+              radio "近30天" [ref=23]
+              svg_root
+              text "近30天"
+            comboboxgrouping "Change date" [ref=24]
+              button [ref=25]
+                svg_root
+                text "11.06-12.05"
+            button [ref=26]
+              svg_root
+              text "导出数据"
+            container
+              tab [ref=27, loc=role:tab[name="投稿"]]
+                text "投稿"
+              tab [ref=28, loc=role:tab[name="合集"]]
+                text "合集"
+              tab [ref=29, loc=role:tab[name="直播"]]
+                text "直播"
+              tabpanel "投稿" [ref=30]
+                container
+                  container
+                    text "投稿量"
+                    text "41"
+                  container
+                    text "总播放量"
+                    image "info_circle" [ref=31]
+                      svg_root
+                    container
+                      text "7.8"
+                      text "万"
+                  container
+                    text "总点赞量"
+                    text "743"
+                  container
+                    text "总分享量"
+                    text "65"
+                  container
+                    text "总评论量"
+                    text "35"
+                  container
+                    text "5秒完播率"
+                    container
+                      text "43.58"
+                      text "%"
+                  container
+                    text "2秒跳出率"
+                    container
+                      text "32.69"
+                      text "%"
+                  container
+                    text "封面点击率"
+                    image "info_circle" [ref=32]
+                      svg_root
+                    container
+                      text "11.99"
+                      text "%"
+                  container
+                    text "平均播放时长"
+                    container
+                      text "12.1"
+                      text "s"
+                canvas
+          container "粉丝分析"
+            container
+              svg_root
+              container
+                container
+                  container
+                    text "粉丝数据"
+                    text "统计周期：2026-11-06 至 2026-12-05（每日10点更新前一日数据）"
+                  container
+                    container
+                      container
+                        radio "昨天" [ref=33]
+                        text "昨天"
+                      container
+                        radio "近7天" [ref=34]
+                        text "近7天"
+                      container
+                        container
+                          radio "近30天" [ref=35]
+                          image "radio"
+                            svg_root
+                        text "近30天"
+                    comboboxgrouping "Change date" [ref=36]
+                      button [ref=37]
+                        image "calendar_stroked"
+                          svg_root
+                        text "11.06-12.05"
+                    button [ref=38]
+                      image "download_stroked"
+                        svg_root
+                      text "导出数据"
+                container
+                  container
+                    container
+                      text "总粉丝量"
+                      text "224"
+                    container
+                      text "粉丝净增"
+                      text "19"
+                    container
+                      text "吸粉量"
+                      text "20"
+                    container
+                      text "脱粉量"
+                      text "1"
+                    container
+                      text "回访粉丝量"
+                      text "7"
+                  canvas
+            container "粉丝画像"
+              text "粉丝画像"
+              svg_root
+              text "粉丝数达到300可查看粉丝画像，积极创作吸引更多粉丝吧"
+              text "粉丝数首次达到300，数据次日计算产出"
+          container [ref=39]
+            text "数据指标说明"
+    image
+      svg_root

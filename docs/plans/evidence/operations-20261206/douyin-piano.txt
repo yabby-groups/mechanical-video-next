@@ -1,0 +1,200 @@
+2026-12-06T02:37:11.214Z https://creator.douyin.com/creator-micro/work-management/work-detail/7715275847287966985
+[p5 "抖音创作者中心" | space "君哥拆机器 12 月 6 日数据复盘"(1): 6 managed, 0 untracked — p1 "抖音创作者中心", p2 "小红书创作服务平台", p3 "小红书创作服务平台", p4 "抖音创作者中心", p5* "抖音创作者中心", p6 "马桶刚把水冲走，为什么又要补回来？ 按一下马桶，水面先猛地跌下去，转眼又升回来。跟着三维剖面看一次冲水。弯管灌满后，虹吸继续排水。空气一进去，水柱就断了。..."]
+root
+  svg_root
+  container
+    container
+      container
+        button [ref=87, loc=role:button[name="作品发布"]]
+          image
+            svg_root
+          container
+            text "作品发布"
+            image
+              svg_root
+        menu
+          menuitem [ref=88, loc=role:menuitem[name="首页"]]
+            image
+              svg_root
+            text "首页"
+          menuitem [ref=89, loc=role:menuitem[name="内容管理"]]
+            image
+              svg_root
+            text "内容管理"
+          menuitem [ref=90, loc=role:menuitem[name="数据中心"]]
+            image
+              svg_root
+            text "数据中心"
+          menuitem [ref=91, loc=role:menuitem[name="收入变现"]]
+            image
+              svg_root
+            text "收入变现"
+          list_item [ref=92]
+            menuitem [ref=93, loc=role:menuitem[name="创作服务"]]
+              image
+                svg_root
+              text "创作服务"
+              image "chevron_down"
+                svg_root
+      container
+        container
+          image
+          container "智能创作"
+            button [ref=94, loc=role:button[name="首页"]]
+              svg_root
+              text "首页"
+            button [ref=95, loc=role:button[name="AI分身"]]
+              text "AI分身"
+            button [ref=96, loc=role:button[name="随变"]]
+              text "随变"
+            button [ref=97, loc=role:button[name="世界书"]]
+              text "世界书"
+            button [ref=98, loc=role:button[name="造世界"]]
+              text "造世界"
+            button [ref=99, loc=role:button[name="AI工坊"]]
+              text "AI工坊"
+          container
+            button "星光余额 0，打开星光浮层" [ref=100, loc=css:button[aria-label="星光余额 0，打开星光浮层"]]
+              image
+              text "0"
+            container [ref=101]
+        container
+          text "数据指标说明"
+          container
+            container
+              image
+                svg_root
+              text "内容管理"
+            container
+              button "预览作品" [ref=102, loc=css:button[aria-label="预览作品"]]
+                image
+                text "01:15"
+              container
+                button [ref=103]
+                  text "琴键还没抬完，三角钢琴怎么连弹？ 同一个琴键只松一点，再按就能打出第二声。拆开三角钢琴，看看复奏杆怎么托住琴槌，让顶杆赶在下一次按键前回到位。片尾用一小句琴声，把连弹和右踏板的延音连起来听。 #君哥拆机器 #机械原理 #三角钢琴 #三维动画"
+                text "2026年12月04日 10:50"
+                container
+                  image
+                  text "作品状态正常"
+            container
+              tab
+                text "总览"
+              tab
+                text "流量分析"
+              tab
+                text "观众分析"
+              tab
+                text "评论热词"
+              tab
+                text "评论管理"
+            container
+              container
+                container
+                  container
+                    container
+                      text "流量"
+                      container [ref=104]
+                        image
+                          svg_root
+                    button [ref=105]
+                      image
+                        svg_root
+                      text "导出"
+                  container
+                    container
+                      text "播放量"
+                      text "1663"
+                    container
+                      text "点赞量"
+                      text "33"
+                    container
+                      text "评论量"
+                      text "0"
+                    container
+                      text "分享量"
+                      text "2"
+                    container
+                      text "收藏量"
+                      text "8"
+                    container
+                      text "弹幕量"
+                      text "0"
+                    container
+                      text "完播率"
+                      container
+                        text "3.41"
+                        text "%"
+                    container
+                      text "2s跳出率"
+                      container
+                        text "30.19"
+                        text "%"
+                  container
+                    container
+                      text "新增"
+                      text "累计"
+                    container
+                      text "每小时"
+                      text "每天"
+                  svg_root
+                text "粉丝"
+                button [ref=106]
+                  svg_root
+                  text "导出"
+                container
+                  text "涨粉量"
+                  text "1"
+                container
+                  text "脱粉量"
+                  text "0"
+                container
+                  text "粉丝播放占比"
+                  text "1.5"
+                  text "%"
+                text "新增"
+                text "累计"
+                text "每小时"
+                text "每天"
+                svg_root
+              container
+                text "作品诊断"
+                container
+                  container
+                    svg_root
+                    text "流量上涨较多"
+                  container
+                    container
+                      text "分享率"
+                      text "0.12%"
+                      container
+                        text "比往期"
+                        text "+"
+                        text "105.06%"
+                    container
+                      text "点赞率"
+                      text "1.98%"
+                      container
+                        text "比往期"
+                        text "+"
+                        text "53.35%"
+                  container
+                    text "播放量较往期上涨"
+                    text "69.87%"
+                    text "， 对比往期有所提升，您的表现非常出色，"
+                    text "其中"
+                    text "分享率"
+                    text "和"
+                    text "点赞率"
+                    text "数据表现很棒。"
+    image
+      svg_root
+  iframe [ref=107, url=https://creator.douyin.com/community_security/v2/general_appeal/listener]
+    root
+      container [ref=108]
+        dialog "审核通知"
+          heading
+            text "审核通知"
+          button "关闭" [ref=109, loc=css:button[aria-label="关闭"]]
+            svg_root
+          svg_root
+          text "加载中，请稍后^_^"
