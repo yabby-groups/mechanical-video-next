@@ -2,6 +2,16 @@
 
 从 [创作纲领](../CREATIVE_MANIFESTO.md) 进入这里。已找回的原作、项目成片和纲领里的创作构想各按实际来源记录。第三方作品仅供研究。
 
+## 外部作品对照 · 玻璃的裂纹与洗衣机的震动
+
+2026 年 12 月 8 日核对公开页面。YouTube 观看与 B 站播放为各自平台累计数，订阅和粉丝为当天页面值。发布时的粉丝数、作者通常的传播规模、分享、涨粉、连续原速观看和听审均为 UNKNOWN。观察区间以下方时码为准。不同龄期、分发、受众和内容任务都可能影响累计值。
+
+- **玻璃快实验。** Vincent Tjeng 的 18 秒短片在 2015 年 12 月 5 日发布，约 24 万观看，当前 48 订阅，34 条评论。约 00:00.5 可见标称 25,000 fps 的固定近景，00:08 的 100,000 fps 画面可见尾端下落，00:17 剩扩散的碎片。Chris VanDerschaaf 的同题约 14 秒短片有 787 观看，当前约 5.97 万订阅，页面显示约四年前发布。约 00:04 能看到钳子和玻璃，文字逐步显现，约 00:12 并列标称 875,000 与 56,000 fps 的画面。标称帧率更高的作品累积观看更少，传播差异的成因 UNKNOWN。这两条可以比较怎样让观众在破碎时继续定位细尾、粗头和彩色或明暗参照。 [Vincent Tjeng](https://www.youtube.com/watch?v=AZXPiTEg6bE) · [Chris VanDerschaaf](https://www.youtube.com/watch?v=0dMf-JQt0Vc)
+- **同现象的长片与问题需求。** Smarter Every Day 同题解说原页约 1,517 万观看、13 年前发布，B 站老大南约 39.2 万播放、1,790 弹幕、当前约 64.6 万粉丝，发布于 2021 年 1 月 24 日。播放器未获得可靠原画，画面与音频 UNKNOWN。抖音搜索可见「原理」「能承受多大的重量」「烧掉尾巴就没弱点了」等提示。同题作品卡互动数字和真实播放口径未核实，同题官方推荐 UNKNOWN。现有 12 月 7 日灵感记录中的设备原理和机械知识属于邻域线索。 [Smarter Every Day](https://www.youtube.com/watch?v=xe-f4gokRBs) · [B 站原页](https://www.bilibili.com/video/BV1Xz4y1S7V2/) · [抖音搜索](https://www.douyin.com/search/%E9%B2%81%E7%8F%80%E7%89%B9%E4%B9%8B%E6%B3%AA?type=video)
+- **家电的两种解释任务。** GE 的洗衣机短片约 44 万观看，01:31 把偏载说明叠在真实舷窗上，02:16 转进一步排查。Whirlpool 的 W Service 原页约 1.6 万观看、当前约 5.05 万订阅，页面显示约一年前发布。00:50 的讲解者和机身同框，字幕讲运输螺栓，01:50 的画面仍见讲解者和机身，页面章节进入底座安装。GE 用舷窗给偏载定位，Whirlpool 把相似症状放在多原因的检查流程里。Josh Cobb 的维修角度约 49 万观看，The Efficient Engineer 的振动与共振课约 183 万观看，两条实画 UNKNOWN。传播差异的成因 UNKNOWN。 [GE 原片](https://www.youtube.com/watch?v=pNIdzEzjM1U) · [Whirlpool 原片](https://www.youtube.com/watch?v=U6xN-QnBKlY) · [维修角度](https://www.youtube.com/watch?v=Th6wp8qmxbg) · [工程课](https://www.youtube.com/watch?v=vLaFAKnaRJU)
+
+短时破裂和重复偏载有一个共同的画面问题。变化快时，观众需要能定位它从何处开始、经过哪里。玻璃可让同一条裂纹从细尾追到粗头，原创图解释表层残余压应力怎样影响裂纹扩展。论文摘要所报的约 400–700 MPa 是其泪滴样本的表层压应力。硬度、头部耐载和整滴破裂是各自的现象，延伸到平板钢化玻璃要另查几何、应力和边缘证据。洗衣机已用真实候选试验同一浴巾在机位变化时的辨识度。两处均需用自己的作品检验表达和传播。 [材料论文](https://doi.org/10.1063/1.4971339) · [材料探索题](../docs/topics/register.json) · [洗衣机机位试验](../docs/productions/stable-breakout-20261208.md#开场机位试验)
+
 ## 3D 打印机
 
 用户保存在仓库根目录的 `ref.mp4`，65.248 秒，SHA-256 `9d24f26ae016d2fd8ffbc38fda2aaed5c57e6ce8158bb0491313cd85e8cfdd90`。本轮全长每两秒解码画面并阅读烧录字幕。实听和完整连续观看待核。
