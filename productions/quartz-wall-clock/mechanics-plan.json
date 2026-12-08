@@ -249,6 +249,76 @@
           ]
         }
       }
+    },
+    "570837adf932997058542b81bd365635fbc2e7ab0f2ae671dab1aadd9f85bb8a": {
+      "kind": "auxiliary",
+      "basis": "原理、历史、尺寸对照或展示效果的教学示意。"
+    },
+    "cc83ad16ed078959b8511803b6bb43bcee0da3670d7a748f2f43bb23f9b98b93": {
+      "kind": "auxiliary",
+      "basis": "原理、历史、尺寸对照或展示效果的教学示意。"
+    },
+    "904fc9e67d3d1392384d27969086f6d1e86cb3b5c37e7c6a5b6fe3d64ab66117": {
+      "kind": "core",
+      "relations": {
+        "stepper": {
+          "channels": [
+            "rotor",
+            "polarity"
+          ]
+        }
+      }
+    },
+    "ed4335d4209d5a0be48e04334f9f11561be0049dd473631c5ffe429260d47cdc": {
+      "kind": "core",
+      "relations": {
+        "train": {
+          "channels": [
+            "rotor",
+            "transfer",
+            "dial"
+          ]
+        }
+      }
+    },
+    "2d33e9a70a481e1ee5cd16e68bb846056c825fae7fd83fffe716db2f7095984a": {
+      "kind": "core",
+      "relations": {
+        "compare": {
+          "channels": [
+            "dial",
+            "sweep"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "dial": [
+                  -0.001,
+                  0.001
+                ],
+                "sweep": [
+                  0.12,
+                  0.89
+                ]
+              },
+              "hold_frames": 5
+            },
+            {
+              "ranges": {
+                "dial": [
+                  2.99,
+                  3.01
+                ],
+                "sweep": [
+                  2.99,
+                  3.01
+                ]
+              },
+              "hold_frames": 8
+            }
+          ]
+        }
+      }
     }
   },
   "verifier_sha256": "8316d54e730d994d6421baa8baff4fc2e86da6ed96cd63eb133a144893cf1ac3",
