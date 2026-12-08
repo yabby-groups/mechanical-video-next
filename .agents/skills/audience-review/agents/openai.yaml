@@ -1,2 +1,6 @@
+interface:
+  display_name: "成片观众与传播审核"
+  short_description: "检查实际科普成片的观看体验、创意与知识价值、分享和关注理由"
+  default_prompt: "使用 $audience-review 只读审核这条成片，给出带时码的创作判断和最多三条修改建议。"
 policy:
   allow_implicit_invocation: false
