@@ -1002,6 +1002,10 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
             raise ValueError('FFmpeg subtitle_center_y requires shot IDs mapped to fractions of frame height')
     document, cuts = load_joint_edit(episode, edit) if 'timeline' in edit else (None, edit['shots'])
     modern = document is not None and 'creative' in document
+    ending_start = edit.get('ending_start_frame')
+    if ending_start is not None and (not modern or type(ending_start) is not int
+                                     or not 0 <= ending_start < document['plan']['frame_count']):
+        raise ValueError('ending_start_frame must locate the final observation on the joint timeline')
     visual_pipeline = select_visual_pipeline(episode, edit, joint_edit=document is not None)
     visual_quality = None
     if visual_pipeline in (2, 3):
@@ -1124,6 +1128,8 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
             preview = joint.bound(analysis['media']) if analysis.get('inputs') == identity else None
             if preview is not None:
                 joint.bound(analysis['phone_preview']['playback'])
+                if ending_start is not None:
+                    joint.bound(analysis['ending']['playback'])
                 for witness in analysis.get('discovery_windows', ()):
                     joint.bound(witness['playback'])
         except (KeyError, TypeError, ValueError):
@@ -1134,9 +1140,10 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
                 cuts_review = json.loads(preview.with_suffix('.mechanics.json').read_text())
                 analysis = pacing.producer_preview(preview, preview_root,
                                                    cut_points=cuts_review.get('cut_points'),
-                                                   direction=cuts_review.get('editing', {}).get('direction'))
+                                                   direction=cuts_review.get('editing', {}).get('direction'),
+                                                   ending_start_frame=ending_start)
             else:
-                analysis = pacing.producer_preview(preview, preview_root)
+                analysis = pacing.producer_preview(preview, preview_root, ending_start_frame=ending_start)
             analysis['inputs'] = identity
             writejson(receipt, analysis)
         elif 'opening_context' not in analysis:

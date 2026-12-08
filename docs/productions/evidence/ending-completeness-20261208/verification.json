@@ -1,0 +1,401 @@
+{
+  "media": {
+    "music-box-cylinder": {
+      "A": {
+        "media": "output/music-box-cylinder/music-box-cylinder-score-subtitle-revision-candidate.mp4",
+        "sha256": "0d6ffcea9561d514d0024c63d7b079890c737210a0856d75f17c48c0ce3cd9a9",
+        "frames": 2290,
+        "resolution": [
+          1920,
+          1080
+        ],
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 48000,
+          "channels": 2,
+          "seconds": 76.333333
+        },
+        "full_decode": "PASS"
+      },
+      "B": {
+        "media": "output/music-box-cylinder/music-box-cylinder-ending-revision-candidate.mp4",
+        "sha256": "5496c88099803529ec0bf43c8cfab3be901fb08e7f1b47216bda45cd999e4689",
+        "frames": 2290,
+        "resolution": [
+          1920,
+          1080
+        ],
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 48000,
+          "channels": 2,
+          "seconds": 76.333333
+        },
+        "full_decode": "PASS"
+      },
+      "comparison": {
+        "media": "output/ending-completeness-20261208/music-box-cylinder-ending-AB.mp4",
+        "sha256": "f1f3c4511094281baa1e4ca30ea1f54127f04189207478e79e37cd02913b4dc9",
+        "frames": 440,
+        "resolution": [
+          1920,
+          1080
+        ],
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 48000,
+          "channels": 2,
+          "seconds": 14.666667
+        },
+        "full_decode": "PASS"
+      },
+      "clip_source_frames": [
+        2070,
+        2290
+      ],
+      "comparison_B_start_frame": 220,
+      "archived_comparison": {
+        "media": "docs/productions/evidence/ending-completeness-20261208/music-box-cylinder-ending-AB.mp4",
+        "sha256": "6fceb3cbe8b37cc44cbaca15eb2ab177aa680fc68d9d11763ae892acd147416a",
+        "frames": 440,
+        "resolution": [
+          960,
+          540
+        ],
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 48000,
+          "channels": 2,
+          "seconds": 14.666667
+        },
+        "aac_packet_sha256_matches_1080p": "5c7a78aa1b2ed12b0a3be4c1fb9188c3e487dff42436efd09f3aab6c9881ccde",
+        "full_decode": "PASS"
+      }
+    },
+    "bike-corner-reflector": {
+      "A": {
+        "media": "output/bike-corner-reflector/bike-corner-reflector-text-revision-candidate.mp4",
+        "sha256": "75d2e9f0329e29c58a4e7dfd7b8abd67eb0b0e2e888bddbb648fd45405e3aadd",
+        "frames": 2239,
+        "resolution": [
+          1920,
+          1080
+        ],
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 48000,
+          "channels": 2,
+          "seconds": 74.633333
+        },
+        "full_decode": "PASS"
+      },
+      "B": {
+        "media": "output/bike-corner-reflector/bike-corner-reflector-ending-revision-candidate.mp4",
+        "sha256": "a043a7e475cdb7241ba7615aee10f5c2eeca814f4c771a835c97e71149a9ab90",
+        "frames": 2239,
+        "resolution": [
+          1920,
+          1080
+        ],
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 48000,
+          "channels": 2,
+          "seconds": 74.633333
+        },
+        "full_decode": "PASS"
+      },
+      "comparison": {
+        "media": "output/ending-completeness-20261208/bike-corner-reflector-ending-AB.mp4",
+        "sha256": "7322a4595151c72619cafe51060176942c10facc7f42b63e59f440236d698f6c",
+        "frames": 826,
+        "resolution": [
+          1920,
+          1080
+        ],
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 48000,
+          "channels": 2,
+          "seconds": 27.533333
+        },
+        "full_decode": "PASS"
+      },
+      "clip_source_frames": [
+        1826,
+        2239
+      ],
+      "comparison_B_start_frame": 413,
+      "archived_comparison": {
+        "media": "docs/productions/evidence/ending-completeness-20261208/bike-corner-reflector-ending-AB.mp4",
+        "sha256": "75434bbaf9b97c52334a68b8027d0df7e6177a2482d90420f98d7ac1957b3c73",
+        "frames": 826,
+        "resolution": [
+          960,
+          540
+        ],
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 48000,
+          "channels": 2,
+          "seconds": 27.533333
+        },
+        "aac_packet_sha256_matches_1080p": "616a34348e9991a7287d3b5a2d9b90c812b856169199f7b9335f12d0b913a752",
+        "full_decode": "PASS"
+      }
+    }
+  },
+  "observations": {
+    "music-box-cylinder": {
+      "identical_source_picture_shots": [
+        "shot-0",
+        "shot-1",
+        "shot-2",
+        "shot-3",
+        "shot-4"
+      ],
+      "same_bgm_source": true,
+      "last_line_samples": {
+        "A": [
+          3083200,
+          3424960
+        ],
+        "B": [
+          3083200,
+          3424960
+        ]
+      },
+      "same_lines": 6,
+      "final_pair": {
+        "A": {
+          "event_frames": [
+            2260,
+            2281
+          ],
+          "source_sample_counts": [
+            33600,
+            33600
+          ],
+          "source_last_samples": [
+            0.0,
+            0.0
+          ],
+          "decoded_fit": [
+            {
+              "window_samples": [
+                0,
+                4800
+              ],
+              "gains": [
+                0.966,
+                1.0
+              ],
+              "aligned_signal_rms_db": [
+                -22.91,
+                -22.61
+              ],
+              "correlation": 0.8434
+            },
+            {
+              "window_samples": [
+                4800,
+                14400
+              ],
+              "gains": [
+                0.8696,
+                0.9905
+              ],
+              "aligned_signal_rms_db": [
+                -30.23,
+                -29.1
+              ],
+              "correlation": 0.5905
+            },
+            {
+              "window_samples": [
+                14400,
+                24000
+              ],
+              "gains": [
+                1.1824,
+                1.0001
+              ],
+              "aligned_signal_rms_db": [
+                -36.95,
+                -38.39
+              ],
+              "correlation": 0.4596
+            },
+            {
+              "window_samples": [
+                24000,
+                33600
+              ],
+              "gains": [
+                2.8023,
+                1.0176
+              ],
+              "aligned_signal_rms_db": [
+                -39.15,
+                -47.96
+              ],
+              "correlation": 0.3684
+            }
+          ]
+        },
+        "B": {
+          "event_frames": [
+            2240,
+            2261
+          ],
+          "source_sample_counts": [
+            33600,
+            33600
+          ],
+          "source_last_samples": [
+            0.0,
+            0.0
+          ],
+          "decoded_fit": [
+            {
+              "window_samples": [
+                0,
+                4800
+              ],
+              "gains": [
+                0.94,
+                0.9903
+              ],
+              "aligned_signal_rms_db": [
+                -23.15,
+                -22.7
+              ],
+              "correlation": 0.8959
+            },
+            {
+              "window_samples": [
+                4800,
+                14400
+              ],
+              "gains": [
+                0.8549,
+                1.0092
+              ],
+              "aligned_signal_rms_db": [
+                -30.37,
+                -28.94
+              ],
+              "correlation": 0.7505
+            },
+            {
+              "window_samples": [
+                14400,
+                24000
+              ],
+              "gains": [
+                2.7146,
+                1.0356
+              ],
+              "aligned_signal_rms_db": [
+                -29.73,
+                -38.09
+              ],
+              "correlation": 0.4325
+            },
+            {
+              "window_samples": [
+                24000,
+                33600
+              ],
+              "gains": [
+                6.2125,
+                1.0131
+              ],
+              "aligned_signal_rms_db": [
+                -32.23,
+                -47.99
+              ],
+              "correlation": 0.4972
+            }
+          ]
+        }
+      }
+    },
+    "bike-corner-reflector": {
+      "identical_source_picture_shots": [
+        "shot-0",
+        "shot-1",
+        "shot-2",
+        "shot-3",
+        "shot-4",
+        "shot-5"
+      ],
+      "same_bgm_source": true,
+      "last_line_samples": {
+        "A": [
+          2929600,
+          3534400
+        ],
+        "B": [
+          3016000,
+          3247360
+        ]
+      },
+      "same_lines": 5
+    },
+    "historical": {
+      "bridging": {
+        "media": "output/3d-print-bridging/3d-print-bridging-candidate.mp4",
+        "sha256": "3979f644870da27807334cd5136cd014e3f4f80b61eaf3e313294f92ead93a66",
+        "frames": 2775,
+        "duration": 92.5,
+        "full_decode": "PASS"
+      },
+      "washer": {
+        "media": "output/washer-balance/washer-balance-candidate.mp4",
+        "sha256": "8e4823794987979acfeee702f863a31745fb8d1f9e0999c0bca6b8595885c171",
+        "frames": 2353,
+        "duration": 78.433333,
+        "full_decode": "PASS"
+      },
+      "rail": {
+        "media": "output/rail-wheelset/火车过弯为什么能用同一根车轴-candidate.mp4",
+        "sha256": "f28682795fd53c7c7bd255e66cca8bb5e89d773cfa47ce7b5eae6c310dde0235",
+        "frames": 2082,
+        "duration": 69.4,
+        "full_decode": "PASS"
+      },
+      "toaster": {
+        "media": "output/pop-up-toaster/toaster-visual-narrative-candidate.mp4",
+        "sha256": "2a211dd3472220cc3c392254df67286b6079304827adda9facb4002a1cdbebb9",
+        "frames": 3422,
+        "duration": 114.066667,
+        "full_decode": "PASS"
+      },
+      "toaster-short": {
+        "media": "output/narrative-closure-review/烤面包机-B-完整对照片.mp4",
+        "sha256": "162a6a939fc3c49fa350529f5d27fe8039253bc7d64052a4b9984ecd3b9f27b3",
+        "frames": 3249,
+        "duration": 108.3,
+        "full_decode": "PASS"
+      },
+      "floor-pump-ending": {
+        "media": "output/narrative-closure-review/打气筒-原片结尾.mp4",
+        "sha256": "3c218cdc77b1d41a049cfb6d05314bfde11255c50f282c3703904a637a3e98ee",
+        "frames": 270,
+        "duration": 9.0,
+        "full_decode": "PASS"
+      },
+      "torque-ending": {
+        "media": "output/narrative-closure-review/扭矩扳手-原片结尾.mp4",
+        "sha256": "de8ab2703842addf24dc6586c7b6effb6c514dd6878b9aa65023bbf09375608b",
+        "frames": 420,
+        "duration": 14.0,
+        "full_decode": "PASS"
+      }
+    }
+  },
+  "continuous_original_speed_av": "UNKNOWN",
+  "subjective_listening": "UNKNOWN",
+  "independent_audience_acceptance": "UNKNOWN"
+}

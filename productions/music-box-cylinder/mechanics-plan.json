@@ -212,6 +212,28 @@
           ]
         }
       }
+    },
+    "1fc9750a9158a23e0fcf99149274948fc92415dac7c094fb4385f2cd4fb9091b": {
+      "kind": "core",
+      "relations": {
+        "release": {
+          "channels": [
+            "rotation",
+            "pin_0",
+            "pin_1",
+            "pin_2",
+            "pin_3",
+            "pin_4",
+            "pin_5",
+            "pin_6",
+            "tooth_0",
+            "tooth_1",
+            "tooth_2",
+            "tooth_3",
+            "tooth_4"
+          ]
+        }
+      }
     }
   }
 }
