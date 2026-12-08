@@ -143,6 +143,17 @@
           ]
         }
       }
+    },
+    "a5dc05d56b2a0c114c19a14972dbde33d0c26c9e912d1173b6e9c7df96d3425c": {
+      "kind": "core",
+      "relations": {
+        "road": {
+          "channels": [
+            "brightness",
+            "viewpoint"
+          ]
+        }
+      }
     }
   }
 }
