@@ -1,0 +1,374 @@
+[
+  {
+    "platform": "douyin",
+    "account_id": "君哥拆机器",
+    "format": "video",
+    "topic": "剪式千斤顶",
+    "video_id": "7716388334129384746",
+    "id_basis": "platform_work_detail",
+    "title": "剪式千斤顶刚把车顶离地，为什么最难摇？ 两台一样的千斤顶，各摇一圈。盯住蓝线和黄线，横着收拢的距离一样，压得更扁的那台却抬得更多。同样的重量，多抬这一截，每圈就得多做功。 \n#君哥拆机器  #剪式千斤顶  #机械原理  #三维动画  #汽车科普",
+    "published_at": "2026-12-07T10:47:52+08:00",
+    "observed_at": "2026-12-07T13:44:30+08:00",
+    "views": 1029.0,
+    "completion_rate": 0.040797,
+    "retention_5s": 0.455616,
+    "bounce_2s": 0.327899,
+    "average_watch_seconds": 9.873188,
+    "likes": 6.0,
+    "shares": 0.0,
+    "comments": 0.0,
+    "saves": 4.0,
+    "attributed_followers": 0.0,
+    "unmapped_fields": {
+      "审核状态": "公开",
+      "主页访问量": "0"
+    },
+    "platform_evidence": {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/docs/plans/evidence/operations-20261207/douyin-works.xlsx",
+      "sha256": "22e1cae55ada662c0341a3d08c26f90e0bd4fe7a6d9fed45165e628768be8eb0",
+      "sheet": "Sheet1",
+      "row": 2
+    }
+  },
+  {
+    "platform": "douyin",
+    "account_id": "君哥拆机器",
+    "format": "video",
+    "topic": "游标卡尺",
+    "video_id": "7716104196604448000",
+    "id_basis": "platform_work_detail",
+    "title": "游标卡尺的零线卡在两格之间，怎么读出 12.35？ 夹住一根金属销，零线过了 12，还没到 13。往右看，第七根游标刻线刚好跟主尺接上。两排线为什么会在那里对齐？把游标放大，看看每格短的 0.05 毫米是怎么攒成 0.35 的。 \n#君哥拆机器  #游标卡尺  #机械原理  #三维动画  #五金工具",
+    "published_at": "2026-12-06T16:25:30+08:00",
+    "observed_at": "2026-12-07T13:44:30+08:00",
+    "views": 5357.0,
+    "completion_rate": 0.019272,
+    "retention_5s": 0.306558,
+    "bounce_2s": 0.419753,
+    "average_watch_seconds": 8.985733,
+    "likes": 47.0,
+    "shares": 3.0,
+    "comments": 8.0,
+    "saves": 30.0,
+    "attributed_followers": 3.0,
+    "unmapped_fields": {
+      "审核状态": "公开",
+      "主页访问量": "10"
+    },
+    "platform_evidence": {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/docs/plans/evidence/operations-20261207/douyin-works.xlsx",
+      "sha256": "22e1cae55ada662c0341a3d08c26f90e0bd4fe7a6d9fed45165e628768be8eb0",
+      "sheet": "Sheet1",
+      "row": 3
+    }
+  },
+  {
+    "platform": "douyin",
+    "account_id": "君哥拆机器",
+    "format": "video",
+    "topic": "马桶水封",
+    "video_id": "export:4d8e577de7a628b453a9e97b",
+    "id_basis": "exact_title_and_publication",
+    "title": "马桶刚把水冲走，为什么又要补回来？ 按一下马桶，水面先猛地跌下去，转眼又升回来。跟着三维剖面看一次冲水。弯管灌满后，虹吸继续排水。空气一进去，水柱就断了。最后补回的那一汪水，正好堵在下水道空气回屋的路上。 \n#君哥拆机器  #马桶原理  #虹吸  #生活科普  #三维动画",
+    "published_at": "2026-12-05T12:36:24+08:00",
+    "observed_at": "2026-12-07T13:44:30+08:00",
+    "views": 1779.0,
+    "completion_rate": 0.01056,
+    "retention_5s": 0.408799,
+    "bounce_2s": 0.360356,
+    "average_watch_seconds": 10.816609,
+    "likes": 14.0,
+    "shares": 1.0,
+    "comments": 0.0,
+    "saves": 9.0,
+    "attributed_followers": 0.0,
+    "unmapped_fields": {
+      "审核状态": "公开",
+      "主页访问量": "5"
+    },
+    "platform_evidence": {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/docs/plans/evidence/operations-20261207/douyin-works.xlsx",
+      "sha256": "22e1cae55ada662c0341a3d08c26f90e0bd4fe7a6d9fed45165e628768be8eb0",
+      "sheet": "Sheet1",
+      "row": 4
+    }
+  },
+  {
+    "platform": "douyin",
+    "account_id": "君哥拆机器",
+    "format": "video",
+    "topic": "保温瓶",
+    "video_id": "export:ae96a87156517ddb51076a02",
+    "id_basis": "exact_title_and_publication",
+    "title": "同一只保温瓶，为什么既能保热又能保冷？ 热茶的热往外跑，冰水却从外面吸热。同一个保温瓶，凭什么两头都能保？ \n拆开看，内胆和外壳之间有一层抽走了大部分空气的夹层。可热辐射还能穿过真空，所以那层银色瓶壁也有用。最后看瓶口，内塞一拔，热水又多了一处和空气交换热量的地方。 \n#君哥拆机器  #保温瓶  #真空隔热  #生活科普  #三维动画",
+    "published_at": "2026-12-04T21:19:19+08:00",
+    "observed_at": "2026-12-07T13:44:30+08:00",
+    "views": 1373.0,
+    "completion_rate": 0.015225,
+    "retention_5s": 0.389569,
+    "bounce_2s": 0.287186,
+    "average_watch_seconds": 14.872505,
+    "likes": 13.0,
+    "shares": 0.0,
+    "comments": 1.0,
+    "saves": 6.0,
+    "attributed_followers": 0.0,
+    "unmapped_fields": {
+      "审核状态": "公开",
+      "主页访问量": "2"
+    },
+    "platform_evidence": {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/docs/plans/evidence/operations-20261207/douyin-works.xlsx",
+      "sha256": "22e1cae55ada662c0341a3d08c26f90e0bd4fe7a6d9fed45165e628768be8eb0",
+      "sheet": "Sheet1",
+      "row": 5
+    }
+  },
+  {
+    "platform": "douyin",
+    "account_id": "君哥拆机器",
+    "format": "video",
+    "topic": "三角钢琴",
+    "video_id": "export:626773adec485cdae3bd49eb",
+    "id_basis": "exact_title_and_publication",
+    "title": "琴键还没抬完，三角钢琴怎么连弹？ 同一个琴键只松一点，再按就能打出第二声。拆开三角钢琴，看看复奏杆怎么托住琴槌，让顶杆赶在下一次按键前回到位。片尾用一小句琴声，把连弹和右踏板的延音连起来听。 \n#君哥拆机器  #机械原理  #三角钢琴  #三维动画",
+    "published_at": "2026-12-04T10:50:50+08:00",
+    "observed_at": "2026-12-07T13:44:30+08:00",
+    "views": 1667.0,
+    "completion_rate": 0.034014,
+    "retention_5s": 0.514477,
+    "bounce_2s": 0.30245,
+    "average_watch_seconds": 11.878842,
+    "likes": 33.0,
+    "shares": 2.0,
+    "comments": 0.0,
+    "saves": 8.0,
+    "attributed_followers": 1.0,
+    "unmapped_fields": {
+      "审核状态": "公开",
+      "主页访问量": "3"
+    },
+    "platform_evidence": {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/docs/plans/evidence/operations-20261207/douyin-works.xlsx",
+      "sha256": "22e1cae55ada662c0341a3d08c26f90e0bd4fe7a6d9fed45165e628768be8eb0",
+      "sheet": "Sheet1",
+      "row": 6
+    }
+  },
+  {
+    "platform": "douyin",
+    "account_id": "君哥拆机器",
+    "format": "video",
+    "topic": "三爪夹头",
+    "video_id": "export:e8f03177acac558d85beaa34",
+    "id_basis": "exact_title_and_publication",
+    "title": "转一下钥匙，钻头怎么就夹在正中间？ 给台钻换钻头，转动夹头钥匙，三个爪就一起收拢。换根更细的钻头，爪尖多走一段，钻柄的中心还在原处。 \n拆开 Jacobs 6A-33 看看。钥匙带动外齿圈和里面的螺母。螺母推动三个爪沿斜孔滑动，爪尖一边伸出，一边往中心靠。最后还有一个拆装细节。三个爪背面的牙位各有偏移，装回时得认准顺序。 \n#君哥拆机器  #三爪钻夹头  #机械原理  #五金工具  #三维动画",
+    "published_at": "2026-12-03T10:55:24+08:00",
+    "observed_at": "2026-12-07T13:44:30+08:00",
+    "views": 2114.0,
+    "completion_rate": 0.015685,
+    "retention_5s": 0.326149,
+    "bounce_2s": 0.319235,
+    "average_watch_seconds": 6.903003,
+    "likes": 18.0,
+    "shares": 2.0,
+    "comments": 1.0,
+    "saves": 13.0,
+    "attributed_followers": 1.0,
+    "unmapped_fields": {
+      "审核状态": "公开",
+      "主页访问量": "5"
+    },
+    "platform_evidence": {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/docs/plans/evidence/operations-20261207/douyin-works.xlsx",
+      "sha256": "22e1cae55ada662c0341a3d08c26f90e0bd4fe7a6d9fed45165e628768be8eb0",
+      "sheet": "Sheet1",
+      "row": 7
+    }
+  },
+  {
+    "platform": "douyin",
+    "account_id": "君哥拆机器",
+    "format": "video",
+    "topic": "胶片放映机",
+    "video_id": "export:62cd87efb3608992e2b220e4",
+    "id_basis": "exact_title_and_publication",
+    "title": "放映机一直转，胶片为什么一格一停？ 盯住画框。老式放映机的主动盘一直在转，镜头前的胶片却走一格、停一下。 \n拆开看这两处动作。白色拨销进槽，推着蓝色槽轮转四分之一圈，胶片刚好前进一格。白销离开后，黄盘的圆边贴着蓝轮的凹弧，让这一格稳稳停在片门前。 \n画面为原创三维原理示意。 \n#君哥拆机器  #胶片放映机  #槽轮机构  #机械原理  #三维动画",
+    "published_at": "2026-12-02T21:26:48+08:00",
+    "observed_at": "2026-12-07T13:44:30+08:00",
+    "views": 1088.0,
+    "completion_rate": 0.0682,
+    "retention_5s": 0.530102,
+    "bounce_2s": 0.220485,
+    "average_watch_seconds": 12.304754,
+    "likes": 17.0,
+    "shares": 2.0,
+    "comments": 1.0,
+    "saves": 6.0,
+    "attributed_followers": 1.0,
+    "unmapped_fields": {
+      "审核状态": "公开",
+      "主页访问量": "5"
+    },
+    "platform_evidence": {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/docs/plans/evidence/operations-20261207/douyin-works.xlsx",
+      "sha256": "22e1cae55ada662c0341a3d08c26f90e0bd4fe7a6d9fed45165e628768be8eb0",
+      "sheet": "Sheet1",
+      "row": 8
+    }
+  },
+  {
+    "platform": "douyin",
+    "account_id": "君哥拆机器",
+    "format": "video",
+    "topic": "山地车花鼓",
+    "video_id": "export:09b36043dea30e36e4db2961",
+    "id_basis": "exact_title_and_publication",
+    "title": "跟着鼓点，拆开一颗山地车花鼓 飞轮抽出来，塔基沿轴滑开，两圈 36 齿棘轮露出来。听到下一轮鼓点，看铜色棘轮怎么后退、弹回，再跟蓝色棘轮接上。 \n这次把 DT Swiss 350 山地车花鼓的拆解、越齿和回装做成了一条纯音乐三维动画。 \n#君哥拆机器  #山地车  #花鼓拆解  #机械卡点  #三维动画",
+    "published_at": "2026-12-02T11:13:03+08:00",
+    "observed_at": "2026-12-07T13:44:30+08:00",
+    "views": 250.0,
+    "completion_rate": 0.038062,
+    "retention_5s": 0.321543,
+    "bounce_2s": 0.401929,
+    "average_watch_seconds": 9.530547,
+    "likes": 3.0,
+    "shares": 0.0,
+    "comments": 1.0,
+    "saves": 2.0,
+    "attributed_followers": 1.0,
+    "unmapped_fields": {
+      "审核状态": "公开",
+      "主页访问量": "2"
+    },
+    "platform_evidence": {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/docs/plans/evidence/operations-20261207/douyin-works.xlsx",
+      "sha256": "22e1cae55ada662c0341a3d08c26f90e0bd4fe7a6d9fed45165e628768be8eb0",
+      "sheet": "Sheet1",
+      "row": 9
+    }
+  },
+  {
+    "platform": "douyin",
+    "account_id": "君哥拆机器",
+    "format": "video",
+    "topic": "多色打印",
+    "video_id": "export:308683d3df482a3071734fa2",
+    "id_basis": "exact_title_and_publication",
+    "title": "一个喷嘴，3D打印机怎么在同一层换色？ 五路线材轮流进一个喷嘴，换色时哪根先动？ \n拆开 Prusa MMU3 看一遍。旧线先退出，给横移的选择器让路。选中下一路后，压料轴承把那根线压到送料轮上，新线才会被送往打印头。 \n喷嘴里还有上一个颜色，所以打印头会先去旁边的小塔挤一段，再回到零件上继续打。 \n#君哥拆机器  #3D打印  #多色打印  #机械原理  #三维动画",
+    "published_at": "2026-12-01T20:09:49+08:00",
+    "observed_at": "2026-12-07T13:44:30+08:00",
+    "views": 2055.0,
+    "completion_rate": 0.067751,
+    "retention_5s": 0.468375,
+    "bounce_2s": 0.29599,
+    "average_watch_seconds": 14.413466,
+    "likes": 27.0,
+    "shares": 2.0,
+    "comments": 4.0,
+    "saves": 3.0,
+    "attributed_followers": 2.0,
+    "unmapped_fields": {
+      "审核状态": "公开",
+      "主页访问量": "15"
+    },
+    "platform_evidence": {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/docs/plans/evidence/operations-20261207/douyin-works.xlsx",
+      "sha256": "22e1cae55ada662c0341a3d08c26f90e0bd4fe7a6d9fed45165e628768be8eb0",
+      "sheet": "Sheet1",
+      "row": 10
+    }
+  },
+  {
+    "platform": "douyin",
+    "account_id": "君哥拆机器",
+    "format": "video",
+    "topic": "马桶进水阀",
+    "video_id": "export:afb0550ad0bdd2b0cdde8420",
+    "id_basis": "exact_title_and_publication",
+    "title": "马桶水箱怎么知道该停水了？ 水位一到，浮杯只抬了一点，自来水就停了。那点浮力，怎么关得住进水？ \n把阀盖剖开看。浮杯带动摇臂关掉小小的泄压口，水压随后把橡胶膜片压回阀座。下次听见水箱一直进水，先看水面有没有从溢流管口边缘漫进去。 \n画面为原创三维原理示意。 \n#君哥拆机器  #马桶进水阀  #机械原理  #三维动画",
+    "published_at": "2026-12-01T09:47:59+08:00",
+    "observed_at": "2026-12-07T13:44:30+08:00",
+    "views": 1695.0,
+    "completion_rate": 0.0218,
+    "retention_5s": 0.295864,
+    "bounce_2s": 0.389714,
+    "average_watch_seconds": 11.210859,
+    "likes": 14.0,
+    "shares": 1.0,
+    "comments": 3.0,
+    "saves": 13.0,
+    "attributed_followers": 2.0,
+    "unmapped_fields": {
+      "审核状态": "公开",
+      "主页访问量": "4"
+    },
+    "platform_evidence": {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/docs/plans/evidence/operations-20261207/douyin-works.xlsx",
+      "sha256": "22e1cae55ada662c0341a3d08c26f90e0bd4fe7a6d9fed45165e628768be8eb0",
+      "sheet": "Sheet1",
+      "row": 11
+    }
+  },
+  {
+    "platform": "douyin",
+    "account_id": "君哥拆机器",
+    "format": "video",
+    "topic": "硬盘寻道",
+    "video_id": "export:b827c4ac7445f9a77808581e",
+    "id_basis": "exact_title_and_publication",
+    "title": "盘片每分钟转 7200 圈，磁头怎么知道自己对准了？ 盯住金色磁头旁边的紫色标记。磁头每扫过一组定位标记，就能判断自己在哪条磁道、离中心线偏了多少。 \n这期拆开希捷 Barracuda 7200.12，看看铜色音圈怎么让摇臂换方向，以及磁头偏了之后，硬盘怎么把它拉回去。 \n画面为原创三维原理示意。 \n#君哥拆机器  #机械硬盘  #硬盘拆解  #机械原理  #三维动画",
+    "published_at": "2026-11-30T19:38:47+08:00",
+    "observed_at": "2026-12-07T13:44:30+08:00",
+    "views": 914.0,
+    "completion_rate": 0.031219,
+    "retention_5s": 0.355916,
+    "bounce_2s": 0.342557,
+    "average_watch_seconds": 10.186069,
+    "likes": 7.0,
+    "shares": 0.0,
+    "comments": 1.0,
+    "saves": 3.0,
+    "attributed_followers": 0.0,
+    "unmapped_fields": {
+      "审核状态": "公开",
+      "主页访问量": "5"
+    },
+    "platform_evidence": {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/docs/plans/evidence/operations-20261207/douyin-works.xlsx",
+      "sha256": "22e1cae55ada662c0341a3d08c26f90e0bd4fe7a6d9fed45165e628768be8eb0",
+      "sheet": "Sheet1",
+      "row": 12
+    }
+  },
+  {
+    "platform": "douyin",
+    "account_id": "君哥拆机器",
+    "format": "video",
+    "topic": "打印机分纸",
+    "video_id": "export:e7acc7741bcf502258d010f3",
+    "id_basis": "exact_title_and_publication",
+    "title": "一摞纸放进去，打印机为什么只抽走一张？ 盯住黄纸。蓝纸被卷进去时，黄纸就在滚轮底下，却没有跟着走。 \n拆开 HP CP2025 的前翻纸盘看看。上面的取纸轮把第一张往里带，下面的分离垫留住第二张。接着用同一机位看两个常见状况，一次卷进去两张，或者轮在转、纸却还在原地。 \n画面为原创三维原理示意。 \n#君哥拆机器  #打印机  #机械原理  #三维动画",
+    "published_at": "2026-11-29T21:31:08+08:00",
+    "observed_at": "2026-12-07T13:44:30+08:00",
+    "views": 590.0,
+    "completion_rate": 0.046178,
+    "retention_5s": 0.473842,
+    "bounce_2s": 0.297459,
+    "average_watch_seconds": 10.985207,
+    "likes": 8.0,
+    "shares": 0.0,
+    "comments": 0.0,
+    "saves": 3.0,
+    "attributed_followers": 1.0,
+    "unmapped_fields": {
+      "审核状态": "公开",
+      "主页访问量": "5"
+    },
+    "platform_evidence": {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/docs/plans/evidence/operations-20261207/douyin-works.xlsx",
+      "sha256": "22e1cae55ada662c0341a3d08c26f90e0bd4fe7a6d9fed45165e628768be8eb0",
+      "sheet": "Sheet1",
+      "row": 13
+    }
+  }
+]
