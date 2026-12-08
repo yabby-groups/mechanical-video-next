@@ -1,0 +1,152 @@
+{
+  "media_sha256": "90944cc4d43053a667f60fb74cd5280e5038c045e73bbeb2a59de3c6c03eb6b0",
+  "retention_2s": {
+    "coverage": "sampled_picture",
+    "conclusion": "先辨认客车和内外双轨。",
+    "evidence": [
+      {
+        "time_range": [
+          0.75,
+          1.8
+        ],
+        "observation": "银灰客车、车窗和弯曲钢轨同框。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "retention_5s": {
+    "coverage": "sampled_picture",
+    "conclusion": "客车沿曲线驶过，随后切到同一用途的轮对。",
+    "evidence": [
+      {
+        "time_range": [
+          1,
+          4.95
+        ],
+        "observation": "车轮沿枕木移动，4.8 秒的切点后露出刚性轴。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "opening_context": {
+    "product_context": {
+      "time_range": [
+        1,
+        4
+      ],
+      "observation": "车窗、轨道和钢轮建立铁路语境。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "mechanism_location": {
+      "time_range": [
+        4.8,
+        6.1
+      ],
+      "observation": "切出车身，轮轴仍铺在同一双轨上。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "phenomenon": {
+      "time_range": [
+        4.8,
+        9.6
+      ],
+      "observation": "外轨暖色与内轨冷色的路径同框，两个车轮由一根轴连接。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "first_narration": {
+      "time_range": [
+        0.13,
+        8.4
+      ],
+      "observation": "旁白文本和实测语音区间先提出外轮路程，再交代共轴。",
+      "coverage": "text_timeline",
+      "status": "OBSERVED"
+    },
+    "muted_phone": {
+      "time_range": [
+        30,
+        37
+      ],
+      "observation": "地面钢轨不动，两侧色带与轮面相对位置变化。",
+      "coverage": "phone_sampled_picture",
+      "status": "OBSERVED"
+    }
+  },
+  "knowledge_progression": {
+    "coverage": "sampled_picture",
+    "conclusion": "由铁路实物进入等角比较、轮面、横移、路径差和边界。",
+    "evidence": [
+      {
+        "time_range": [
+          6,
+          17
+        ],
+        "observation": "俯视轨道显示弯道两侧的颜色，轮对保持在画面内，外轮到下缘时余量仍较小。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          22,
+          27
+        ],
+        "observation": "同一个钢轮上能辨认暖冷两道不同大小的圆。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          30,
+          37
+        ],
+        "observation": "顺着轨面短色带定位轮面，横移改变接触位置。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          40,
+          45
+        ],
+        "observation": "暖色和冷色的滚动距离条从同一侧长出，橙色长出一截。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          49,
+          55
+        ],
+        "observation": "从宽弯切到更紧的曲线，轮对可用横移受轮面宽度限制。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          63,
+          68
+        ],
+        "observation": "两轮仍共轴，能在最后看到暖冷位置沿弯道移动后保持。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ],
+    "opportunities": [
+      {
+        "kind": "share",
+        "evidence": 3,
+        "reason": "可把同轴下两条不同位移直接转述给乘车观众。"
+      }
+    ]
+  },
+  "coverage_gaps": {
+    "continuous_viewing": "检查原速播放器之外的逐段编码取帧和手机取帧，连续观看未获得。",
+    "perceptual_listening": "用文本、实测语音区间和字幕核对；主观连续听审 UNKNOWN。",
+    "audience_acceptance": "独立观众理解、分享和关注待观众数据验证。"
+  }
+}

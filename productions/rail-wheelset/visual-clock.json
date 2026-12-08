@@ -1,0 +1,30 @@
+{
+  "0": {
+    "id": "train",
+    "action_seconds": 3.8
+  },
+  "1": {
+    "id": "flat",
+    "action_seconds": 5.8
+  },
+  "2": {
+    "id": "profile",
+    "action_seconds": 3.8
+  },
+  "3": {
+    "id": "shift",
+    "action_seconds": 5.35
+  },
+  "4": {
+    "id": "distance",
+    "action_seconds": 6.1
+  },
+  "5": {
+    "id": "tight",
+    "action_seconds": 5.2
+  },
+  "6": {
+    "id": "return",
+    "action_seconds": 6.0
+  }
+}

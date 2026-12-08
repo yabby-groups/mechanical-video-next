@@ -1,0 +1,151 @@
+{
+  "title": "火车过弯，两个车轮为什么能走不同的距离？",
+  "output": "火车过弯为什么能用同一根车轴.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 4,
+  "shots": [
+    {
+      "id": "train",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 144,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.18,
+          4.64,
+          "轨道和车身 · 教学重建"
+        ]
+      ]
+    },
+    {
+      "id": "flat",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 449,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.18,
+          14.806666666666667,
+          "橙色外轨 · 蓝色内轨"
+        ]
+      ]
+    },
+    {
+      "id": "profile",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 275,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.18,
+          9.006666666666666,
+          "锥度放大 · 踏面上的两个圆"
+        ]
+      ]
+    },
+    {
+      "id": "shift",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 283,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.18,
+          9.273333333333333,
+          "同一轮对向外侧偏移"
+        ]
+      ]
+    },
+    {
+      "id": "distance",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 263,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.18,
+          8.606666666666667,
+          "同一转角 · 滚过的距离"
+        ]
+      ]
+    },
+    {
+      "id": "tight",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 275,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.18,
+          9.006666666666666,
+          "紧弯 · 滚动半径差有上限"
+        ]
+      ]
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 393,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.18,
+          12.94,
+          "同转角 · 两种滚动距离"
+        ]
+      ]
+    }
+  ]
+}
