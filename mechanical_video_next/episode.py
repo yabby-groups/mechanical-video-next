@@ -572,6 +572,8 @@ def subtitle_cues(words, breaks):
 
 def edit_props(edit, pictures, speech, public, asset_prefix, *, measured=None, counts=None):
     shots, cues, labels, clicks = [], [], [], []
+    subtitle_positions = edit.get('subtitle_center_y', {})
+    subtitle_windows = []
     if measured is None:
         counts = [frames for _, _, frames in speech]
     else:
@@ -607,6 +609,14 @@ def edit_props(edit, pictures, speech, public, asset_prefix, *, measured=None, c
                 labels.append({'layer': 'part', 'start': left, 'end': right, 'text': text})
         clicks.extend(start + seconds for seconds in shot.get('clicks', ()))
         cursor += frames
+        if row['id'] in subtitle_positions:
+            subtitle_windows.append((start, cursor / FPS, subtitle_positions[row['id']]))
+    for cue in cues:
+        # Keep a cue that crosses a cut at the default position for its whole duration.
+        for start, end, center in subtitle_windows:
+            if start <= cue['start'] and cue['end'] <= end:
+                cue['center_y'] = center
+                break
     props = {'title': edit['title'], 'width': 1920, 'height': 1080, 'fps': FPS,
              'duration': cursor / FPS, 'frameCount': cursor, 'shots': shots, 'cues': cues,
              'annotations': labels}
@@ -625,7 +635,12 @@ def compose_ffmpeg(props, output, log, *, preview, formal_crf=17):
     style = text_layout.scaled_style(width, height)
     items = [dict(cue, layer='subtitle') for cue in props['cues']] + props['annotations']
     items = [dict(item, box=style[item['layer']]['safe_box']) for item in items]
-    errors = text_layout.validate_layout(items, width=width, height=height)
+    for item in items:
+        if item['layer'] == 'subtitle' and 'center_y' in item:
+            left, top, right, bottom = item['box']
+            offset = item['center_y'] * height - (top + bottom) / 2
+            item['box'] = [left, top + offset, right, bottom + offset]
+    errors = text_layout.validate_layout(items, width=width, height=height, movable_subtitles=True)
     if errors:
         raise ValueError(f'Invalid text layout: {errors}')
 
@@ -978,6 +993,13 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
     edit = json.loads((episode / (edit_file or 'edit.json')).read_text(encoding='utf-8'))
     if Path(edit['output']).name != edit['output'] or not edit['output'].endswith('.mp4'):
         raise ValueError('Episode output must be an MP4 filename')
+    if 'subtitle_center_y' in edit:
+        positions = edit['subtitle_center_y']
+        shot_ids = {shot.get('id', f'shot-{i}') for i, shot in enumerate(edit['shots'])}
+        if (edit.get('composition') != 'ffmpeg' or not isinstance(positions, dict)
+                or positions.keys() - shot_ids or any(type(y) not in (int, float) or not 0 < y < 1
+                                                       for y in positions.values())):
+            raise ValueError('FFmpeg subtitle_center_y requires shot IDs mapped to fractions of frame height')
     document, cuts = load_joint_edit(episode, edit) if 'timeline' in edit else (None, edit['shots'])
     modern = document is not None and 'creative' in document
     visual_pipeline = select_visual_pipeline(episode, edit, joint_edit=document is not None)

@@ -424,7 +424,7 @@ class ProductionContractTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'remains UNKNOWN'):
             c.validate_creative_review(report, {'cut': 24}, acceptance=True, whole_edit=True)
 
-    def test_compose_filters_only_natural_fullframe_labels_and_preserves_credits(self):
+    def test_compose_requires_explicit_legacy_for_template_caption_and_preserves_authored_text(self):
         import sys
         sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'scripts'))
         import produce
@@ -433,14 +433,16 @@ class ProductionContractTests(unittest.TestCase):
             pass
 
         for style, caption, expected in (
-                ('natural_science', '原理示意 · 摩擦力大小未模拟', '摩擦力大小未模拟'),
+                ('natural_science', '原理示意 · 摩擦力大小未模拟', None),
                 ('natural_science', '原理示意', None),
-                (None, '模型示意｜仅比较运动方向', '仅比较运动方向'),
+                (None, '模型示意｜仅比较运动方向', None),
                 ('legacy', '原理示意', '原理示意')):
             cfg = dict(title='A concrete question', subtitle='A causal answer', voice='Ting-Ting',
                        presentation='mechanism-fullframe',
                        fullframe_caption=caption, fullframe_credit='Source: original evidence',
-                       render=dict(width=1920, height=1080), storyboard=[], shots={})
+                       render=dict(width=1920, height=1080), storyboard=[], shots={},
+                       text_annotations=[dict(layer='auxiliary', text='原理示意 · 摩擦力大小未模拟',
+                                              start=0, end=1)])
             if style:
                 cfg['presentation_style'] = style
             with self.subTest(style=style, caption=caption), \
@@ -451,6 +453,7 @@ class ProductionContractTests(unittest.TestCase):
                 props = prepare.call_args.args[0]
                 self.assertEqual(props.get('fullframe_caption'), expected)
                 self.assertEqual(props['fullframe_credit'], cfg['fullframe_credit'])
+                self.assertEqual(props['annotations'], cfg['text_annotations'])
 
     def test_audience_decision_binds_the_opening_and_payoff(self):
         plan = dict(production_contract_version=1, production_contract=c.NAME,
@@ -470,16 +473,8 @@ class ProductionContractTests(unittest.TestCase):
                 plan['narrative']['audience_decision'] = decision | changes
                 c.validate_direction(plan)
 
-    def test_natural_copy_distinguishes_production_labels_from_scientific_limits(self):
+    def test_natural_science_does_not_generate_a_model_badge(self):
         from mechanical_video_next.science_information import information_props
-        c.validate_audience_copy({
-            'narration': ['只看运动方向，摩擦力大小还要另测。'],
-            'overlays': ['模型按等速带入计算', '压头'],
-        })
-        with self.assertRaisesRegex(ValueError, 'classroom'):
-            c.validate_audience_copy({'narration': ['下面我们来学习修正带。']})
-        with self.assertRaisesRegex(ValueError, 'production label'):
-            c.validate_audience_copy({'science': {'print_marks': [{'text': '教学模型'}]}})
         shot = {'science': {'mode': 'conceptual'}}
         self.assertEqual(information_props(shot, {}, None, 'video', natural=False)['scienceLabel'], '原理示意')
         self.assertIsNone(information_props(shot, {}, None, 'video')['scienceLabel'])

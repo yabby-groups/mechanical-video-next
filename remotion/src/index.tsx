@@ -1,4 +1,4 @@
-import {TextOverlay, defaultTextStyle, TextStyle, Annotation, TextLayer, assertOverlayRegions, audienceCopy, openingTitle} from './TextOverlay';
+import {TextOverlay, defaultTextStyle, TextStyle, Annotation, TextLayer, assertOverlayRegions} from './TextOverlay';
 import {ShotInfo, ShotInformation, informationRegions, scienceBadge} from './ShotInformation';
 import React from 'react';
 import {AbsoluteFill, Audio, Composition, Img, OffthreadVideo, Sequence, registerRoot, staticFile, useCurrentFrame} from 'remotion';
@@ -30,7 +30,7 @@ const Video:React.FC<Props> = p => {
   const wide=p.width>p.height;
   const legacy=p.presentation_style==='legacy';
   const fullframe=!legacy || p.presentation==='mechanism-fullframe';
-  const title=openingTitle(p.title,frame,p.fps,legacy);
+  const title=legacy && p.title;
   const lastShotFrame=p.shots.slice(0,-1).reduce((total,shot)=>total+Math.round(shot.seconds*p.fps),0);
   let shotOffset=0;
   const current=p.shots.find(shot=>{
@@ -44,7 +44,7 @@ const Video:React.FC<Props> = p => {
   const profile=p.text_style ?? defaultTextStyle;
   const cue = p.cues.find(c=>frame/p.fps>=c.start && frame/p.fps<c.end);
   const auxiliary = !(current && scienceBadge(current,legacy)) &&
-    ((frame>=lastShotFrame && p.fullframe_credit) || audienceCopy(p.fullframe_caption,legacy));
+    ((frame>=lastShotFrame && p.fullframe_credit) || (legacy && p.fullframe_caption));
   if(fullframe){
     const items:{layer:TextLayer;box?:number[]}[]=[];
     if(title)items.push({layer:'chapter'});

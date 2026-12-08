@@ -134,7 +134,8 @@ def split_text(text, *, style=None, protected_terms=()):
     return result
 
 
-def validate_layout(items, *, width=1920, height=1080, route='3d', critical_boxes=(), platform_insets=None):
+def validate_layout(items, *, width=1920, height=1080, route='3d', critical_boxes=(), platform_insets=None,
+                    movable_subtitles=False):
     """Validate actual text boxes; overlapping layers need disjoint display times.
 
     Items: layer, text, box=[left,top,right,bottom], optional font_size/start/end.
@@ -150,6 +151,8 @@ def validate_layout(items, *, width=1920, height=1080, route='3d', critical_boxe
         if size < layer['min_font_size']:
             errors.append(f'{i}: font below minimum')
         allowed = layer['safe_box']
+        if movable_subtitles and item['layer'] == 'subtitle' and 'center_y' in item:
+            allowed = [allowed[0], 0, allowed[2], height]
         if not (max(allowed[0], insets['left']) <= box[0] < box[2] <= min(allowed[2], width-insets['right'])
                 and max(allowed[1], insets['top']) <= box[1] < box[3] <= min(allowed[3], height-insets['bottom'])):
             errors.append(f'{i}: outside layer or platform safe area')
@@ -228,7 +231,6 @@ def prepare_text_props(props, *, audio_sha256=None, critical_boxes=None, platfor
     share the auxiliary region at disjoint times. The renderer must implement
     that same timing and use the returned measured ``text_style``.
     """
-    from .production_contract import audience_caption
     width, height = props.get('width', 1920), props.get('height', 1080)
     route = props.get('route', '3d')
     style = scaled_style(width, height, route)
@@ -256,16 +258,13 @@ def prepare_text_props(props, *, audio_sha256=None, critical_boxes=None, platfor
     legacy = props.get('presentation_style') == 'legacy'
     title = props.get('title')
     caption = props.get('fullframe_caption')
-    if not legacy:
-        title = audience_caption(title) if title else title
-        caption = audience_caption(caption) if caption else caption
-    if title:
-        add('chapter', title, 0, duration if legacy else min(duration, 3))
+    if legacy and title:
+        add('chapter', title, 0, duration)
     shots = props.get('shots', [])
     credit = props.get('fullframe_credit')
     credit_start = sum(round(shot['seconds'] * fps) for shot in shots[:-1]) / fps if shots else 0
     caption_end = credit_start if credit else duration
-    if caption and caption_end > 0:
+    if legacy and caption and caption_end > 0:
         add('auxiliary', caption, 0, caption_end)
     if credit:
         add('auxiliary', credit, credit_start, duration)
@@ -273,8 +272,8 @@ def prepare_text_props(props, *, audio_sha256=None, critical_boxes=None, platfor
         add('subtitle', cue['text'], cue['start'], cue['end'])
     annotations = []
     for annotation in props.get('annotations', []):
-        if annotation['layer'] not in ('part', 'principle', 'numeric', 'auxiliary'):
-            raise ValueError('Annotation must use a name, principle, numeric or auxiliary layer')
+        if annotation['layer'] not in ('chapter', 'part', 'principle', 'numeric', 'auxiliary'):
+            raise ValueError('Annotation must use a title, name, principle, numeric or auxiliary layer')
         add(annotation['layer'], annotation['text'], annotation['start'], annotation['end'], annotation.get('box'))
         annotations.append(dict(annotation))
     errors = validate_layout(items, width=width, height=height, route=route,
