@@ -1,0 +1,132 @@
+{
+  "title": "八音盒怎样把旋律刻进滚筒",
+  "composition": "ffmpeg",
+  "timeline": "timeline.json",
+  "preview_step": 5,
+  "voice_direction": "voice_direction.json",
+  "output": "music-box-cylinder.mp4",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "shots": [
+    {
+      "id": "listen",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 356,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "stage.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          3.3,
+          "木盒全景"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "pluck",
+      "scene": "pluck.py",
+      "scene_shot": 1,
+      "frames": 342,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "stage.py",
+        "scene.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          3.3,
+          "凸点拨齿 · 形变放大"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "pitch",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 367,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "stage.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          3.3,
+          "短齿振得更快"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "score",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 525,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "stage.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          3.3,
+          "滚筒外表面展开示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "governor",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 332,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "stage.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          3.3,
+          "风叶调速 · 传动示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "reprise",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 368,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "stage.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          3.3,
+          "找到最后一起响的两个音"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

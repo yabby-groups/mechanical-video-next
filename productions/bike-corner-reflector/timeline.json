@@ -1,0 +1,702 @@
+{
+  "plan": {
+    "frame_count": 2239,
+    "shots": [
+      {
+        "id": "road",
+        "start_frame": 0,
+        "end_frame": 283,
+        "source_start_frame": 0,
+        "action_views": {
+          "road": 0
+        }
+      },
+      {
+        "id": "swap",
+        "start_frame": 283,
+        "end_frame": 639,
+        "source_start_frame": 0,
+        "action_views": {
+          "swap": 0
+        }
+      },
+      {
+        "id": "array",
+        "start_frame": 639,
+        "end_frame": 1007,
+        "source_start_frame": 0,
+        "action_views": {
+          "array": 0
+        }
+      },
+      {
+        "id": "corner",
+        "start_frame": 1007,
+        "end_frame": 1460,
+        "source_start_frame": 0,
+        "action_views": {
+          "corner": 0
+        }
+      },
+      {
+        "id": "cone",
+        "start_frame": 1460,
+        "end_frame": 1826,
+        "source_start_frame": 0,
+        "action_views": {
+          "cone": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 1826,
+        "end_frame": 2239,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "road",
+        "start_frame": 0,
+        "end_frame": 283,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "88c9f7f9628f670f02397d8fccd5f92c3d461b1a9d112fc4a34dcb03413bc541"
+        },
+        "start_state": "定位后座下红色尾片并比较亮暗",
+        "end_state": "亮度取决于光源和观察位置之间的角分离",
+        "curve": "连续动作与观察",
+        "constraints": "按研究中对应模型的假设表达"
+      },
+      {
+        "id": "swap",
+        "start_frame": 283,
+        "end_frame": 639,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "88c9f7f9628f670f02397d8fccd5f92c3d461b1a9d112fc4a34dcb03413bc541"
+        },
+        "start_state": "固定入射光线后观察两种出射方向",
+        "end_state": "平面镜中入射角等于反射角",
+        "curve": "连续动作与观察",
+        "constraints": "按研究中对应模型的假设表达"
+      },
+      {
+        "id": "array",
+        "start_frame": 639,
+        "end_frame": 1007,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "88c9f7f9628f670f02397d8fccd5f92c3d461b1a9d112fc4a34dcb03413bc541"
+        },
+        "start_state": "把红片阵列的空间位置接到单元",
+        "end_state": "角立方结构包含三个两两垂直的反射面",
+        "curve": "连续动作与观察",
+        "constraints": "按研究中对应模型的假设表达"
+      },
+      {
+        "id": "corner",
+        "start_frame": 1007,
+        "end_frame": 1460,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "88c9f7f9628f670f02397d8fccd5f92c3d461b1a9d112fc4a34dcb03413bc541"
+        },
+        "start_state": "跟着光碰三个不同颜色的面",
+        "end_state": "对正交平面各反射一次，各反射翻转对应的方向分量",
+        "curve": "连续动作与观察",
+        "constraints": "按研究中对应模型的假设表达"
+      },
+      {
+        "id": "cone",
+        "start_frame": 1460,
+        "end_frame": 1826,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "88c9f7f9628f670f02397d8fccd5f92c3d461b1a9d112fc4a34dcb03413bc541"
+        },
+        "start_state": "比较灯旁与侧面观察者的位置",
+        "end_state": "实物的返回光具有角分布，适用入射角也有限",
+        "curve": "连续动作与观察",
+        "constraints": "按研究中对应模型的假设表达"
+      },
+      {
+        "id": "return",
+        "start_frame": 1826,
+        "end_frame": 2239,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "88c9f7f9628f670f02397d8fccd5f92c3d461b1a9d112fc4a34dcb03413bc541"
+        },
+        "start_state": "回到片头的同一辆车",
+        "end_state": "亮度取决于光源和观察位置之间的角分离",
+        "curve": "连续动作与观察",
+        "constraints": "按研究中对应模型的假设表达"
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "晚上从这边照自行车，后面的红片就亮了。把眼睛往旁边挪，亮斑却淡下去。光被送到哪儿了？",
+        "start_frame": 5,
+        "deadline_frame": 278,
+        "knowledge_ids": [
+          "road"
+        ],
+        "subtitles": [
+          {
+            "text": "晚上从这边照自行车，",
+            "offset_samples": 0
+          },
+          {
+            "text": "后面的红片就亮了。把眼睛往旁边挪，",
+            "offset_samples": 92863
+          },
+          {
+            "text": "亮斑却淡下去。光被送到哪儿了？",
+            "offset_samples": 250731
+          }
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "先把红片换成一面平镜。灯斜着照过来，光往另一侧弹开。再把原来的反光片放回去，光绕回来，回到了灯这边。",
+        "start_frame": 289,
+        "deadline_frame": 634,
+        "knowledge_ids": [
+          "swap"
+        ],
+        "subtitles": [
+          {
+            "text": "先把红片换成一面平镜。灯斜着照过来，",
+            "offset_samples": 0
+          },
+          {
+            "text": "光往另一侧弹开。",
+            "offset_samples": 186934
+          },
+          {
+            "text": "再把原来的反光片放回去，光绕回来，",
+            "offset_samples": 270016
+          },
+          {
+            "text": "回到了灯这边。",
+            "offset_samples": 446565
+          }
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "放大红片背面，你会看见一排排微小的棱镜。挑出一个看，它的三个面两两垂直，就像房间的墙角加上地板。",
+        "start_frame": 644,
+        "deadline_frame": 1002,
+        "knowledge_ids": [
+          "array"
+        ],
+        "subtitles": [
+          {
+            "text": "放大红片背面，",
+            "offset_samples": 0
+          },
+          {
+            "text": "你会看见一排排微小的棱镜。",
+            "offset_samples": 78540
+          },
+          {
+            "text": "挑出一个看，它的三个面两两垂直，",
+            "offset_samples": 224400
+          },
+          {
+            "text": "就像房间的墙角加上地板。",
+            "offset_samples": 403920
+          }
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "想象光沿着三个方向同时往前走。每碰一个面，就有一个方向掉头。都碰完，三个方向全反过来，出射光就平行地往回走。",
+        "start_frame": 1012,
+        "deadline_frame": 1455,
+        "knowledge_ids": [
+          "corner"
+        ],
+        "subtitles": [
+          {
+            "text": "想象光沿着三个方向同时往前走。",
+            "offset_samples": 0
+          },
+          {
+            "text": "每碰一个面，就有一个方向掉头。",
+            "offset_samples": 184267
+          },
+          {
+            "text": "都碰完，三个方向全反过来，",
+            "offset_samples": 368533
+          },
+          {
+            "text": "出射光就平行地往回走。",
+            "offset_samples": 528231
+          }
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "实物返回的是一小束光，靠近车灯的眼睛能接到一些。眼睛偏得太远，或者光斜到没在棱镜里走完三次反射，亮度就会下来。",
+        "start_frame": 1465,
+        "deadline_frame": 1821,
+        "knowledge_ids": [
+          "cone"
+        ],
+        "subtitles": [
+          {
+            "text": "实物返回的是一小束光，",
+            "offset_samples": 0
+          },
+          {
+            "text": "靠近车灯的眼睛能接到一些。",
+            "offset_samples": 106987
+          },
+          {
+            "text": "眼睛偏得太远，",
+            "offset_samples": 233427
+          },
+          {
+            "text": "或者光斜到没在棱镜里走完三次反射，",
+            "offset_samples": 301509
+          },
+          {
+            "text": "亮度就会下来。",
+            "offset_samples": 466853
+          }
+        ]
+      },
+      {
+        "id": "line-06",
+        "text": "所以，同一辆自行车，你站在灯旁边能看到亮红色，走到侧面却可能看不见。它把照来的光送了回来，自己并不会发光。",
+        "start_frame": 1831,
+        "deadline_frame": 2234,
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "所以，同一辆自行车，",
+            "offset_samples": 0
+          },
+          {
+            "text": "你站在灯旁边能看到亮红色，",
+            "offset_samples": 114113
+          },
+          {
+            "text": "走到侧面却可能看不见。",
+            "offset_samples": 262460
+          },
+          {
+            "text": "它把照来的光送了回来，",
+            "offset_samples": 387985
+          },
+          {
+            "text": "自己并不会发光。",
+            "offset_samples": 513509
+          }
+        ]
+      }
+    ]
+  },
+  "creative": {
+    "question": "自行车尾片为什么把光送回灯边？",
+    "phenomenon": "定位后座下红色尾片并比较亮暗",
+    "decision": "路边换站位的生活经验与同场光路比较能否促成转述。",
+    "research": {
+      "path": "research.md",
+      "sha256": "52cdeb389524dbf24789923472e915c3ccf8f73f505e302488c24b71e17e9e2e"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "67e4af8d6d297e41cd23d6411d8810054c08ee68d6e4f18483f88c17a97d1a15"
+    },
+    "discoveries": [
+      {
+        "id": "road",
+        "discovery": "亮度取决于光源和观察位置之间的角分离",
+        "relevance": "定位后座下红色尾片并比较亮暗",
+        "limitations": "定性教学示意",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52cdeb389524dbf24789923472e915c3ccf8f73f505e302488c24b71e17e9e2e",
+            "source": "https://www.rp-photonics.com/retroreflectors.html",
+            "position": "入片事实"
+          }
+        ]
+      },
+      {
+        "id": "swap",
+        "discovery": "平面镜中入射角等于反射角",
+        "relevance": "固定入射光线后观察两种出射方向",
+        "limitations": "定性教学示意",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52cdeb389524dbf24789923472e915c3ccf8f73f505e302488c24b71e17e9e2e",
+            "source": "https://openstax.org/books/university-physics-volume-3/pages/1-2-the-law-of-reflection",
+            "position": "入片事实"
+          }
+        ]
+      },
+      {
+        "id": "array",
+        "discovery": "角立方结构包含三个两两垂直的反射面",
+        "relevance": "把红片阵列的空间位置接到单元",
+        "limitations": "定性教学示意",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52cdeb389524dbf24789923472e915c3ccf8f73f505e302488c24b71e17e9e2e",
+            "source": "https://www.rp-photonics.com/retroreflectors.html",
+            "position": "入片事实"
+          }
+        ]
+      },
+      {
+        "id": "corner",
+        "discovery": "对正交平面各反射一次，各反射翻转对应的方向分量",
+        "relevance": "跟着光碰三个不同颜色的面",
+        "limitations": "定性教学示意",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52cdeb389524dbf24789923472e915c3ccf8f73f505e302488c24b71e17e9e2e",
+            "source": "https://www.rp-photonics.com/retroreflectors.html",
+            "position": "入片事实"
+          }
+        ]
+      },
+      {
+        "id": "cone",
+        "discovery": "实物的返回光具有角分布，适用入射角也有限",
+        "relevance": "比较灯旁与侧面观察者的位置",
+        "limitations": "定性教学示意",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52cdeb389524dbf24789923472e915c3ccf8f73f505e302488c24b71e17e9e2e",
+            "source": "https://openstax.org/books/university-physics-volume-3/pages/1-2-the-law-of-reflection",
+            "position": "入片事实"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "亮度取决于光源和观察位置之间的角分离",
+        "relevance": "回到片头的同一辆车",
+        "limitations": "定性教学示意",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52cdeb389524dbf24789923472e915c3ccf8f73f505e302488c24b71e17e9e2e",
+            "source": "https://www.rp-photonics.com/retroreflectors.html",
+            "position": "入片事实"
+          }
+        ]
+      }
+    ],
+    "selection_domain": {
+      "primary": "交通与光学",
+      "basis": "定位后座下红色尾片并比较亮暗",
+      "intended_audience": "对日常设计感兴趣的观众"
+    },
+    "operations": {
+      "observations": [],
+      "uncertainty": "同题平台表现、实际观众反馈 UNKNOWN。",
+      "hypothesis": "路边换站位的生活经验与同场光路比较能否促成转述。",
+      "verification": "经授权发布后分别记录 24、72、168 小时播放、非粉触达、分享、收藏、归因关注、千播归因关注和账号净增，回看真实评论。",
+      "shot_ids": [
+        "road",
+        "swap",
+        "array",
+        "corner",
+        "cone",
+        "return"
+      ]
+    },
+    "topic_selection": {
+      "decision": {
+        "topic": "bike-corner-reflector",
+        "mode": "exploration",
+        "decided_at": "2026-12-08T15:15:39+08:00",
+        "primary_platform": "douyin",
+        "stock_hypothesis": "骑行用品的实际用途接续自行车铃与飞轮的设计观察。",
+        "growth_hypothesis": "通勤与夜骑观众可能转述灯旁能看见同一块红片的原因。",
+        "verification": "经授权发布后比较抖音 24、72、168 小时的分享、收藏、非粉触达、绝对及千播归因关注和真实评论，小红书单独记录。",
+        "uncertainty": "正式入口的前次账号决定需复审，本集独立探索。题材直接需求、实际观众理解与转化 UNKNOWN。",
+        "compared": [
+          {
+            "topic": "bike-corner-reflector",
+            "content": "同一盏灯下的镜面反射与回归反射，连到正交三面和旅途站位。",
+            "feasibility": "采用有资料约束的原创教学模型，按动作与回程条件核验。",
+            "disposition": "本集选题。"
+          },
+          {
+            "topic": "music-box-cylinder",
+            "content": "旋律在耳边响过之后，看见凸点分列及其脱离钢齿的时点。",
+            "feasibility": "画面与原理有公开资料，需独立的运动和声音安排。",
+            "disposition": "另一集验证不同创意路径。"
+          },
+          {
+            "topic": "rear-derailleur",
+            "content": "换片后的链长变化适合骑行者，重点是链条容量和现实调校。",
+            "feasibility": "同件档位及链长配置缺实物对照。",
+            "disposition": "暂缓，反光题有可画出的同灯异光路。"
+          },
+          {
+            "topic": "point-reyes-light",
+            "content": "已有灯与观察者的亮暗故事，闪烁由旋转透镜头的窄束扫描产生。",
+            "feasibility": "已有同题 1080p 候选。",
+            "disposition": "查重对照，反光片改的是回程方向与观察角。"
+          },
+          {
+            "topic": "bike-freewheel",
+            "content": "同属通勤经验，核心是空回和棘轮，画面随轮与驱动状态变化。",
+            "feasibility": "已有本地成片。",
+            "disposition": "查重对照，尾片的光学条件是新知识。"
+          }
+        ],
+        "portfolio": [
+          {
+            "topic": "bike-corner-reflector",
+            "role": "exploration",
+            "stock_hypothesis": "骑行用品的实际用途接续自行车铃与飞轮的设计观察。",
+            "growth_hypothesis": "通勤与夜骑观众可能转述灯旁能看见同一块红片的原因。",
+            "mechanical_discovery": "同一盏灯下的镜面反射与回归反射，连到正交三面和旅途站位。",
+            "verification": "经授权发布后比较抖音 24、72、168 小时的分享、收藏、非粉触达、绝对及千播归因关注和真实评论，小红书单独记录。"
+          },
+          {
+            "topic": "music-box-cylinder",
+            "role": "adjacent",
+            "stock_hypothesis": "日常小机构延续现有观众的观察兴趣。",
+            "growth_hypothesis": "音乐与手作观众可能因为能跟着点阵再听原旋律而转述或收藏。",
+            "mechanical_discovery": "旋律在耳边响过之后，看见凸点分列及其脱离钢齿的时点。",
+            "verification": "经授权发布后比较抖音 24、72、168 小时的分享、收藏、非粉触达、绝对及千播归因关注和真实评论，小红书单独记录。"
+          }
+        ]
+      }
+    }
+  },
+  "pacing": {
+    "road": {
+      "watch_task": "定位后座下红色尾片并比较亮暗",
+      "camera_reason": "定位后座下红色尾片并比较亮暗",
+      "mechanical_event": "亮度取决于光源和观察位置之间的角分离",
+      "exit_condition": "保持可辨认的结果后切换观察任务",
+      "observation": [
+        {
+          "frames": [
+            14,
+            126
+          ],
+          "task": "定位后座下红色尾片并比较亮暗",
+          "evidence": "亮度取决于光源和观察位置之间的角分离"
+        }
+      ],
+      "events": [],
+      "increments": [
+        {
+          "id": "road-proof",
+          "knowledge_id": "road",
+          "discovery": "亮度取决于光源和观察位置之间的角分离",
+          "evidence": "research.md",
+          "frames": [
+            14,
+            126
+          ],
+          "visual": {
+            "target": "定位后座下红色尾片并比较亮暗",
+            "action": "亮度取决于光源和观察位置之间的角分离",
+            "payoff": "定位后座下红色尾片并比较亮暗"
+          }
+        }
+      ]
+    },
+    "swap": {
+      "watch_task": "固定入射光线后观察两种出射方向",
+      "camera_reason": "固定入射光线后观察两种出射方向",
+      "mechanical_event": "平面镜中入射角等于反射角",
+      "exit_condition": "保持可辨认的结果后切换观察任务",
+      "observation": [
+        {
+          "frames": [
+            327,
+            515
+          ],
+          "task": "固定入射光线后观察两种出射方向",
+          "evidence": "平面镜中入射角等于反射角"
+        }
+      ],
+      "events": [],
+      "increments": [
+        {
+          "id": "swap-proof",
+          "knowledge_id": "swap",
+          "discovery": "平面镜中入射角等于反射角",
+          "evidence": "research.md",
+          "frames": [
+            327,
+            515
+          ],
+          "visual": {
+            "target": "固定入射光线后观察两种出射方向",
+            "action": "平面镜中入射角等于反射角",
+            "payoff": "固定入射光线后观察两种出射方向"
+          }
+        }
+      ]
+    },
+    "array": {
+      "watch_task": "把红片阵列的空间位置接到单元",
+      "camera_reason": "把红片阵列的空间位置接到单元",
+      "mechanical_event": "角立方结构包含三个两两垂直的反射面",
+      "exit_condition": "保持可辨认的结果后切换观察任务",
+      "observation": [
+        {
+          "frames": [
+            713,
+            854
+          ],
+          "task": "把红片阵列的空间位置接到单元",
+          "evidence": "角立方结构包含三个两两垂直的反射面"
+        }
+      ],
+      "events": [],
+      "increments": [
+        {
+          "id": "array-proof",
+          "knowledge_id": "array",
+          "discovery": "角立方结构包含三个两两垂直的反射面",
+          "evidence": "research.md",
+          "frames": [
+            713,
+            854
+          ],
+          "visual": {
+            "target": "把红片阵列的空间位置接到单元",
+            "action": "角立方结构包含三个两两垂直的反射面",
+            "payoff": "把红片阵列的空间位置接到单元"
+          }
+        }
+      ]
+    },
+    "corner": {
+      "watch_task": "跟着光碰三个不同颜色的面",
+      "camera_reason": "跟着光碰三个不同颜色的面",
+      "mechanical_event": "对正交平面各反射一次，各反射翻转对应的方向分量",
+      "exit_condition": "保持可辨认的结果后切换观察任务",
+      "observation": [
+        {
+          "frames": [
+            1069,
+            1296
+          ],
+          "task": "跟着光碰三个不同颜色的面",
+          "evidence": "对正交平面各反射一次，各反射翻转对应的方向分量"
+        }
+      ],
+      "events": [],
+      "increments": [
+        {
+          "id": "corner-proof",
+          "knowledge_id": "corner",
+          "discovery": "对正交平面各反射一次，各反射翻转对应的方向分量",
+          "evidence": "research.md",
+          "frames": [
+            1069,
+            1296
+          ],
+          "visual": {
+            "target": "跟着光碰三个不同颜色的面",
+            "action": "对正交平面各反射一次，各反射翻转对应的方向分量",
+            "payoff": "跟着光碰三个不同颜色的面"
+          }
+        }
+      ]
+    },
+    "cone": {
+      "watch_task": "比较灯旁与侧面观察者的位置",
+      "camera_reason": "比较灯旁与侧面观察者的位置",
+      "mechanical_event": "实物的返回光具有角分布，适用入射角也有限",
+      "exit_condition": "保持可辨认的结果后切换观察任务",
+      "observation": [
+        {
+          "frames": [
+            1521,
+            1661
+          ],
+          "task": "比较灯旁与侧面观察者的位置",
+          "evidence": "实物的返回光具有角分布，适用入射角也有限"
+        }
+      ],
+      "events": [],
+      "increments": [
+        {
+          "id": "cone-proof",
+          "knowledge_id": "cone",
+          "discovery": "实物的返回光具有角分布，适用入射角也有限",
+          "evidence": "research.md",
+          "frames": [
+            1521,
+            1661
+          ],
+          "visual": {
+            "target": "比较灯旁与侧面观察者的位置",
+            "action": "实物的返回光具有角分布，适用入射角也有限",
+            "payoff": "比较灯旁与侧面观察者的位置"
+          }
+        }
+      ]
+    },
+    "return": {
+      "watch_task": "回到片头的同一辆车",
+      "camera_reason": "回到片头的同一辆车",
+      "mechanical_event": "亮度取决于光源和观察位置之间的角分离",
+      "exit_condition": "保持可辨认的结果后切换观察任务",
+      "observation": [
+        {
+          "frames": [
+            1889,
+            2042
+          ],
+          "task": "回到片头的同一辆车",
+          "evidence": "亮度取决于光源和观察位置之间的角分离"
+        }
+      ],
+      "events": [],
+      "increments": [
+        {
+          "id": "return-proof",
+          "knowledge_id": "return",
+          "discovery": "亮度取决于光源和观察位置之间的角分离",
+          "evidence": "research.md",
+          "frames": [
+            1889,
+            2042
+          ],
+          "visual": {
+            "target": "回到片头的同一辆车",
+            "action": "亮度取决于光源和观察位置之间的角分离",
+            "payoff": "回到片头的同一辆车"
+          }
+        }
+      ]
+    }
+  },
+  "sounds": []
+}

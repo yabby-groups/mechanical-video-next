@@ -1,0 +1,130 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "768f6b2441a276367f4de868ac89ed9ded24330039e744547cbb8148ce2fe378"
+  },
+  "claims": {
+    "release": {
+      "quote": "凸点随滚筒转动，先抬起钢梳的弹性齿",
+      "source": "https://www.youtube.com/watch?v=COty6_oDEkk",
+      "expectation": "辨认木盒和黄铜滚筒"
+    },
+    "drive": {
+      "quote": "空气阻力随转速增加",
+      "source": "https://www.youtube.com/watch?v=COty6_oDEkk",
+      "expectation": "定位滚筒右侧的高速小风叶"
+    }
+  },
+  "verifier_sha256": "845008d857398efd98e30719145e2d2f58b479e5235c41d30cc59c54560af7f4",
+  "shots": {
+    "1d4829c85a01f303f173a54534bfc55da8bd719e48b3c948a5d65761d634c8e1": {
+      "kind": "core",
+      "relations": {
+        "release": {
+          "channels": [
+            "rotation",
+            "pin_0",
+            "pin_1",
+            "pin_2",
+            "pin_3",
+            "pin_4",
+            "pin_5",
+            "pin_6",
+            "tooth_0",
+            "tooth_1",
+            "tooth_2",
+            "tooth_3",
+            "tooth_4"
+          ]
+        }
+      }
+    },
+    "55d9e8069fb9d2cb4ab4c1f43368ccfcb915a034bfec9d1a1ffc46f891aa5f80": {
+      "kind": "core",
+      "relations": {
+        "release": {
+          "channels": [
+            "rotation",
+            "pin_0",
+            "pin_1",
+            "tooth_0",
+            "tooth_1",
+            "tooth_2",
+            "tooth_3",
+            "tooth_4"
+          ]
+        }
+      }
+    },
+    "ca09c9f7f0a9ffa1e575e102dbd41200a5432e121ee7d05d46add9ea64c4e651": {
+      "kind": "core",
+      "relations": {
+        "release": {
+          "channels": [
+            "rotation",
+            "pin_0",
+            "pin_1",
+            "pin_2",
+            "pin_3",
+            "pin_4",
+            "pin_5",
+            "pin_6",
+            "tooth_0",
+            "tooth_1",
+            "tooth_2",
+            "tooth_3",
+            "tooth_4"
+          ]
+        }
+      }
+    },
+    "bd2ae4aa3c3d207be1549e1b8efc745da4ce9313dc73bc633d9dbeef4e444691": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "fan_rotation"
+          ]
+        }
+      }
+    },
+    "7483e5da8e7d00c48fc561e3076d32e16a9c650111873f1738ed8b2e728581c8": {
+      "kind": "core",
+      "relations": {
+        "release": {
+          "channels": [
+            "rotation",
+            "pin_0",
+            "pin_1",
+            "pin_2",
+            "pin_3",
+            "pin_4",
+            "pin_5",
+            "pin_6",
+            "tooth_0",
+            "tooth_1",
+            "tooth_2",
+            "tooth_3",
+            "tooth_4"
+          ]
+        }
+      }
+    },
+    "48d49c2b2597ce31a09a2899d9da3eed6eebc11164363edbd1a4c13a985e0b7d": {
+      "kind": "core",
+      "relations": {
+        "release": {
+          "channels": [
+            "rotation",
+            "pin_0",
+            "tooth_0",
+            "tooth_1",
+            "tooth_2",
+            "tooth_3",
+            "tooth_4"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "media_sha256": "01f849ae9d6d11359bad01dd619b4a9151f40a864be5217e679e826b7c047f35",
+  "retention_2s": {
+    "coverage": "sampled_picture",
+    "conclusion": "车轮、车架和车尾红片可辨，红面在灯旁取景下很亮。",
+    "evidence": [
+      {
+        "time_range": [
+          1,
+          1.04
+        ],
+        "observation": "车轮、车架和车尾红片可辨，红面在灯旁取景下很亮。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "retention_5s": {
+    "coverage": "sampled_picture",
+    "conclusion": "5 秒移到侧面，尾片变暗。字幕已提示移动眼睛。",
+    "evidence": [
+      {
+        "time_range": [
+          4.8,
+          5
+        ],
+        "observation": "5 秒移到侧面，尾片变暗。字幕已提示移动眼睛。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "opening_context": {
+    "product_context": {
+      "time_range": [
+        1,
+        5
+      ],
+      "observation": "同一自行车从车尾偏左和侧面取景，红片位置可追踪。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "mechanism_location": {
+      "time_range": [
+        21.4,
+        33.57
+      ],
+      "observation": "先进入红片阵列，33.53→33.57 秒从被标出的单元切到三面模型。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "first_narration": {
+      "time_range": [
+        0.167,
+        8.292
+      ],
+      "observation": "实测语音槽和字幕提出站位变化后亮斑为何淡下去。",
+      "coverage": "text_timeline",
+      "status": "OBSERVED"
+    },
+    "muted_phone": {
+      "time_range": [
+        38,
+        72
+      ],
+      "observation": "384×216 取帧辨认三次折向及回程，63、66.5、69、72 秒依次亮、亮、暗、亮。",
+      "coverage": "phone_sampled_picture",
+      "status": "OBSERVED"
+    },
+    "observation_time": "UNKNOWN",
+    "causal_order": "UNKNOWN",
+    "terminology": {
+      "time_range": [
+        0.167,
+        8.292
+      ],
+      "observation": "字幕使用自行车尾部红片和手电描述实验条件。",
+      "coverage": "text_timeline",
+      "status": "OBSERVED"
+    },
+    "phenomenon": {
+      "time_range": [
+        1,
+        5
+      ],
+      "observation": "灯旁取景的红片较亮，侧面取景明显变暗。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    }
+  },
+  "knowledge_progression": {
+    "coverage": "sampled_picture",
+    "conclusion": "首次解释后增加独立问题，结尾回到开场的可见现象。",
+    "evidence": [
+      {
+        "time_range": [
+          10,
+          13
+        ],
+        "observation": "桌上实验固定灯和入射方向，镜面橙色出射线完整进入画幅。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          38,
+          44.7
+        ],
+        "observation": "38、39.6、41.1 秒逐次显示第一、第二、第三处交点，44.7 秒区分蓝色入射与暖色回程。384×216 取帧仍可辨。33.53→33.57 秒进入三面单元，48.63→48.67 秒回到观察位置实验。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          48.6,
+          53
+        ],
+        "observation": "切回光源与红片，在两个观察点中只有靠光源的点落在返回范围。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          63,
+          72
+        ],
+        "observation": "同一辆车在 63、66.5 秒亮，69 秒侧面暗，72 秒回到灯旁亮。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ],
+    "opportunities": [
+      {
+        "kind": "share",
+        "evidence": 2,
+        "reason": "同一束灯下换个站位就能尝试复现亮暗变化。"
+      }
+    ]
+  },
+  "issues": [
+    {
+      "time_range": [
+        60.87,
+        74.5
+      ],
+      "finding": "旧版说走到侧面时红片反而变亮。",
+      "next_step": "调整末镜机位移动和返回光亮度时序。",
+      "before_sha256": "e8c539631d5fe234d9f2eb14c5adda822fd30193acf0b4b4787884216f3666f8",
+      "recheck": "新版 63、66.5、69、72 秒亮亮暗亮，69 秒暗片与对应字幕一致。",
+      "status": "FIXED"
+    },
+    {
+      "time_range": [
+        33.57,
+        48.67
+      ],
+      "finding": "此前三次折向的交点与短光路在手机画面难以分辨。",
+      "next_step": "在三个真实计算交点上逐次显示编号，并拉开来光与回程线的视觉区分。",
+      "before_sha256": "2a1f867e4c35a75f0b5e641af4afc2a0f9e1622604739ab667e676acbddf0964",
+      "recheck": "38、39.6、41.1 秒逐次显示第一、第二、第三处交点，44.7 秒区分蓝色入射与暖色回程。384×216 取帧仍可辨。33.53→33.57 秒进入三面单元，48.63→48.67 秒回到观察位置实验。",
+      "status": "FIXED"
+    }
+  ],
+  "coverage_gaps": {
+    "continuous_viewing": "关键时刻和相邻切点抽帧已查看。连续原速观看 UNKNOWN。",
+    "perceptual_listening": "实测时间轴与音轨可检查，主观实听 UNKNOWN。",
+    "audience_acceptance": "独立验收与实际观众反馈 UNKNOWN。"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "title": "自行车尾片为什么把光送回灯边",
+  "composition": "ffmpeg",
+  "timeline": "timeline.json",
+  "preview_step": 5,
+  "voice_direction": "voice_direction.json",
+  "output": "bike-corner-reflector.mp4",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "shots": [
+    {
+      "id": "road",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 283,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          3.3,
+          "自行车尾部反光片 · 亮度示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "swap",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 356,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          1.55,
+          "固定光源与入射方向"
+        ],
+        [
+          1.6,
+          5.883333333333334,
+          "平面镜"
+        ],
+        [
+          5.933333333333334,
+          11.566666666666666,
+          "回归反射片"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "array",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 368,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          3.3,
+          "阵列与单元放大示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "corner",
+      "scene": "corner.py",
+      "scene_shot": 3,
+      "frames": 453,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py",
+        "scene.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          2.65,
+          "三面几何剖面 · 蓝进红回"
+        ],
+        [
+          3.68,
+          4.96,
+          "第一次反射"
+        ],
+        [
+          4.99,
+          6.27,
+          "第二次反射"
+        ],
+        [
+          6.31,
+          8.19,
+          "第三次反射"
+        ],
+        [
+          8.26,
+          13.7,
+          "出射与入射反向平行"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "cone",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 366,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          3.3,
+          "光束扩展定性示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 413,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          3.3,
+          "同一辆自行车 · 亮度示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}
