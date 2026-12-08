@@ -194,6 +194,41 @@ class PacingTests(unittest.TestCase):
         self.assertEqual(analysis['continuous_viewing'], 'UNKNOWN')
         self.assertEqual(analysis['perceptual_listening'], 'UNKNOWN')
 
+    def test_producer_ending_keeps_the_selected_audio_through_picture_out(self):
+        clip = self.root / 'actual.mp4'
+        subprocess.run(['ffmpeg', '-v', 'error', '-f', 'lavfi', '-i', 'color=s=64x64:r=30',
+                        '-f', 'lavfi', '-i', 'sine=frequency=250:sample_rate=48000',
+                        '-f', 'lavfi', '-i', 'sine=frequency=500:sample_rate=48000',
+                        '-map', '0:v', '-map', '1:a', '-map', '2:a',
+                        '-disposition:a:0', '0', '-disposition:a:1', 'default',
+                        '-t', '3', '-c:v', 'libx264', '-c:a', 'aac', clip], check=True)
+        analysis = pacing.producer_preview(clip, self.root / 'preview', ending_start_frame=45)
+        ending = analysis['ending']
+        self.assertEqual(ending['time_range'], [1.5, 3])
+        self.assertEqual(ending['source_sha256'], joint.binding(clip)['sha256'])
+        playback = joint.bound(ending['playback'])
+        info = pacing.opening_analysis(playback)
+        self.assertAlmostEqual(info['picture_duration'], 1.5)
+        self.assertEqual(info['audio_stream'], 1)
+        samples = subprocess.check_output(['ffmpeg', '-v', 'error', '-ss', '1', '-i', playback,
+                                           '-t', '0.4', '-f', 's8', '-acodec', 'pcm_s8', '-'])
+        signed = [value if value < 128 else value - 256 for value in samples]
+        rises = sum(left <= 0 < right for left, right in zip(signed, signed[1:]))
+        self.assertAlmostEqual(rises, 200, delta=2)
+
+    def test_producer_ending_coverage_cannot_stop_at_the_last_discovery(self):
+        analysis = {'media': self.media, 'picture_duration': 6, 'ending': {'time_range': [4, 6]}}
+        review = {'media_sha256': self.media['sha256']}
+        self.assertIn('ending', pacing.producer_observations(review, analysis)['unobserved'])
+        review['ending'] = {'coverage': 'continuous_av', 'conclusion': 'The carriage settles.',
+                            'evidence': [{'time_range': [4, 5.5], 'observation': 'Lift and stop'}]}
+        with self.assertRaisesRegex(ValueError, 'ending'):
+            pacing.producer_observations(review, analysis)
+        review['ending']['coverage'] = 'UNKNOWN'
+        checked = pacing.producer_observations(review, analysis)
+        self.assertIn('ending', checked['unobserved'])
+        self.assertEqual(checked['audience_acceptance'], 'UNKNOWN')
+
     def test_producer_checks_apply_only_to_the_reviewed_preview(self):
         analysis = {'media': self.media, 'picture_duration': 6}
         review = {'media_sha256': self.media['sha256']}

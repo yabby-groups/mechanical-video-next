@@ -1,0 +1,102 @@
+{
+  "title": "八音盒怎样把旋律刻进滚筒",
+  "composition": "ffmpeg",
+  "timeline": "timeline-ending.json",
+  "preview_step": 5,
+  "voice_direction": "voice_direction.json",
+  "output": "music-box-cylinder-ending-revision.mp4",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "shots": [
+    {
+      "id": "listen",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 356,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "pluck",
+      "scene": "pluck.py",
+      "scene_shot": 1,
+      "frames": 342,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "stage.py",
+        "scene.py"
+      ],
+      "labels": [
+        [
+          0.15,
+          3.3,
+          "钢齿振幅已放大"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "pitch",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 367,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "score",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 525,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "governor",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 332,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "reprise",
+      "scene": "reprise.py",
+      "scene_shot": 5,
+      "frames": 368,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "stage.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ],
+  "subtitle_center_y": {
+    "score": 0.561
+  },
+  "ending_start_frame": 1922
+}

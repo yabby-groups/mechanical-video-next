@@ -126,12 +126,21 @@ def extract_phone_preview(analysis, directory):
     }
 
 
-def producer_preview(path, directory, *, cut_points=None, direction=None):
+def producer_preview(path, directory, *, cut_points=None, direction=None, ending_start_frame=None):
     """Prepare full moving review material with the exported dialogue and sound."""
     analysis = opening_analysis(path)
     if analysis['audio_stream'] is None:
         raise ValueError('Episode preview needs its exported audio track')
     extract_phone_preview(analysis, directory)
+    if ending_start_frame is not None:
+        sha = analysis['media']['sha256']
+        start = ending_start_frame / joint.FPS
+        target = directory / f'ending-{ending_start_frame:06d}-{sha[:16]}.mp4'
+        playback = _encode_playback(analysis, target, ['-ss', str(start)])
+        analysis['ending'] = {
+            'time_range': [start, analysis['picture_duration']],
+            'source_sha256': sha, 'playback': playback,
+        }
     if cut_points is not None:
         sha = analysis['media']['sha256']
         frame_count = round(analysis['picture_duration'] * joint.FPS)
@@ -227,7 +236,9 @@ def place_treatment(plan, design, treatment, facts):
 def producer_observations(review, analysis):
     """Record Producer observations without assigning independent sensory acceptance."""
     duration = analysis['picture_duration']
-    checked = opening_review(review, analysis['media'], duration)
+    ending = analysis.get('ending')
+    checked = opening_review(review, analysis['media'], duration,
+                             ending_start=ending['time_range'][0] if ending else None)
     issues = review.get('issues', [])
     if not isinstance(issues, list) or any(
             not text_fields(issue, ('finding', 'next_step'))
@@ -256,6 +267,8 @@ def producer_observations(review, analysis):
     unobserved = [key for key, row in checked['opening_context'].items() if row == 'UNKNOWN']
     unobserved.extend(key for key in ('retention_2s', 'retention_5s', 'knowledge_progression')
                       if key not in checked or checked[key]['coverage'] == 'UNKNOWN')
+    if ending and checked.get('ending', {}).get('coverage') != 'continuous_av':
+        unobserved.append('ending')
     return dict(media=analysis['media'], observations=checked, issues=issues,
                 coverage_gaps=gaps, unobserved=unobserved,
                 user_participation=review.get('user_participation'),
@@ -264,12 +277,16 @@ def producer_observations(review, analysis):
                 audience_acceptance='UNKNOWN', platform_outcome='UNKNOWN')
 
 
-def opening_review(review, media, duration):
+def opening_review(review, media, duration, *, ending_start=None):
     """Check provenance and evidence limits of a supplied editorial observation."""
     if not isinstance(review, dict) or review.get('media_sha256') != media['sha256']:
         raise ValueError('Opening review must bind the exact MP4 hash')
     result = {}
-    for key, limit in dict(OPENING_GOAL_SECONDS, knowledge_progression=duration).items():
+    windows = {key: (0, min(limit, duration)) for key, limit in OPENING_GOAL_SECONDS.items()}
+    windows['knowledge_progression'] = (0, duration)
+    if ending_start is not None:
+        windows['ending'] = (ending_start, duration)
+    for key, (window_start, end) in windows.items():
         if key not in review:
             continue
         row = review[key]
@@ -279,16 +296,15 @@ def opening_review(review, media, duration):
         references = row.get('evidence', [])
         if not isinstance(references, list) or (not references and row['coverage'] != 'UNKNOWN'):
             raise ValueError(f'{key} requires timed evidence for observed coverage')
-        end = min(limit, duration)
         for ref in references:
             times = ref.get('time_range') if isinstance(ref, dict) else None
             if (not text_fields(ref, ('observation',)) or not isinstance(times, list) or len(times) != 2
                     or any(type(value) not in (float, int) or not math.isfinite(value) for value in times)
-                    or not 0 <= times[0] <= times[1] <= end
+                    or not window_start <= times[0] <= times[1] <= end
                     or times[0] == times[1] == end):
                 raise ValueError(f'{key} evidence falls outside its review window')
         if row['coverage'] in ('continuous_picture', 'continuous_av'):
-            covered = 0
+            covered = window_start
             for ref in sorted(references, key=lambda item: item['time_range']):
                 start, stop = ref['time_range']
                 if start > covered:
