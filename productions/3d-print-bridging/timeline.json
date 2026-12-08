@@ -1,0 +1,1071 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "printer",
+        "start_frame": 0,
+        "end_frame": 269,
+        "source_start_frame": 0,
+        "action_views": {
+          "printer": 0
+        }
+      },
+      {
+        "id": "backing",
+        "start_frame": 269,
+        "end_frame": 477,
+        "source_start_frame": 0,
+        "action_views": {
+          "backing": 0
+        }
+      },
+      {
+        "id": "strand",
+        "start_frame": 477,
+        "end_frame": 716,
+        "source_start_frame": 0,
+        "action_views": {
+          "strand": 0
+        }
+      },
+      {
+        "id": "deck",
+        "start_frame": 716,
+        "end_frame": 967,
+        "source_start_frame": 0,
+        "action_views": {
+          "deck": 0
+        }
+      },
+      {
+        "id": "sag",
+        "start_frame": 967,
+        "end_frame": 1224,
+        "source_start_frame": 0,
+        "action_views": {
+          "sag": 0
+        }
+      },
+      {
+        "id": "cool",
+        "start_frame": 1224,
+        "end_frame": 1599,
+        "source_start_frame": 0,
+        "action_views": {
+          "cool": 0
+        }
+      },
+      {
+        "id": "direction",
+        "start_frame": 1599,
+        "end_frame": 1928,
+        "source_start_frame": 0,
+        "action_views": {
+          "direction": 0
+        }
+      },
+      {
+        "id": "overhang",
+        "start_frame": 1928,
+        "end_frame": 2198,
+        "source_start_frame": 0,
+        "action_views": {
+          "overhang": 0
+        }
+      },
+      {
+        "id": "upright",
+        "start_frame": 2198,
+        "end_frame": 2449,
+        "source_start_frame": 0,
+        "action_views": {
+          "upright": 0
+        }
+      },
+      {
+        "id": "finish",
+        "start_frame": 2449,
+        "end_frame": 2775,
+        "source_start_frame": 0,
+        "action_views": {
+          "finish": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "printer",
+        "start_frame": 0,
+        "end_frame": 269,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "79c5173abd0d52be44ae0c75cdfdee615b46dc39c19f75e3293e04716b9662c4"
+        },
+        "start_state": "看见开放机架、喷嘴和同一洞口",
+        "end_state": "喷嘴越过需要封顶的孔",
+        "curve": "连续重建与教学比较",
+        "constraints": "各阶段只比较对应的可观察量，以同一动作源维持观察。"
+      },
+      {
+        "id": "backing",
+        "start_frame": 269,
+        "end_frame": 477,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "79c5173abd0d52be44ae0c75cdfdee615b46dc39c19f75e3293e04716b9662c4"
+        },
+        "start_state": "看清已成型的孔沿",
+        "end_state": "普通层由下方材料承托",
+        "curve": "连续重建与教学比较",
+        "constraints": "各阶段只比较对应的可观察量，以同一动作源维持观察。"
+      },
+      {
+        "id": "strand",
+        "start_frame": 477,
+        "end_frame": 716,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "79c5173abd0d52be44ae0c75cdfdee615b46dc39c19f75e3293e04716b9662c4"
+        },
+        "start_state": "一直跟着喷嘴末端",
+        "end_state": "一根丝先粘左侧，再接右侧",
+        "curve": "连续重建与教学比较",
+        "constraints": "各阶段只比较对应的可观察量，以同一动作源维持观察。"
+      },
+      {
+        "id": "deck",
+        "start_frame": 716,
+        "end_frame": 967,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "79c5173abd0d52be44ae0c75cdfdee615b46dc39c19f75e3293e04716b9662c4"
+        },
+        "start_state": "看每根丝补上哪一条缝",
+        "end_state": "多根走线排成第一层",
+        "curve": "连续重建与教学比较",
+        "constraints": "各阶段只比较对应的可观察量，以同一动作源维持观察。"
+      },
+      {
+        "id": "sag",
+        "start_frame": 967,
+        "end_frame": 1224,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "79c5173abd0d52be44ae0c75cdfdee615b46dc39c19f75e3293e04716b9662c4"
+        },
+        "start_state": "同时比较两组悬空丝中部",
+        "end_state": "跨距增大时更容易下垂",
+        "curve": "连续重建与教学比较",
+        "constraints": "各阶段只比较对应的可观察量，以同一动作源维持观察。"
+      },
+      {
+        "id": "cool",
+        "start_frame": 1224,
+        "end_frame": 1599,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "79c5173abd0d52be44ae0c75cdfdee615b46dc39c19f75e3293e04716b9662c4"
+        },
+        "start_state": "在喷嘴下沿观察刚挤出的丝",
+        "end_state": "冷却使新挤出材料更快定型",
+        "curve": "连续重建与教学比较",
+        "constraints": "各阶段只比较对应的可观察量，以同一动作源维持观察。"
+      },
+      {
+        "id": "direction",
+        "start_frame": 1599,
+        "end_frame": 1928,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "79c5173abd0d52be44ae0c75cdfdee615b46dc39c19f75e3293e04716b9662c4"
+        },
+        "start_state": "以两组孔口边框为参照",
+        "end_state": "换向使需要悬空的距离变短",
+        "curve": "连续重建与教学比较",
+        "constraints": "各阶段只比较对应的可观察量，以同一动作源维持观察。"
+      },
+      {
+        "id": "overhang",
+        "start_frame": 1928,
+        "end_frame": 2198,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "79c5173abd0d52be44ae0c75cdfdee615b46dc39c19f75e3293e04716b9662c4"
+        },
+        "start_state": "从侧面看逐层伸出的边缘",
+        "end_state": "斜面靠前一层部分承托",
+        "curve": "连续重建与教学比较",
+        "constraints": "各阶段只比较对应的可观察量，以同一动作源维持观察。"
+      },
+      {
+        "id": "upright",
+        "start_frame": 2198,
+        "end_frame": 2449,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "79c5173abd0d52be44ae0c75cdfdee615b46dc39c19f75e3293e04716b9662c4"
+        },
+        "start_state": "俯看每层绕行的边框",
+        "end_state": "改变摆放让喷嘴绕孔逐层铺线",
+        "curve": "连续重建与教学比较",
+        "constraints": "各阶段只比较对应的可观察量，以同一动作源维持观察。"
+      },
+      {
+        "id": "finish",
+        "start_frame": 2449,
+        "end_frame": 2775,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "79c5173abd0d52be44ae0c75cdfdee615b46dc39c19f75e3293e04716b9662c4"
+        },
+        "start_state": "最后看手机座洞口内部",
+        "end_state": "临时支撑退出并露出第一层顶",
+        "curve": "连续重建与教学比较",
+        "constraints": "各阶段只比较对应的可观察量，以同一动作源维持观察。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "这个手机座，正在被三D打印机打印出来。看洞口，喷嘴走到半空了，下面什么都没有。",
+        "start_frame": 5,
+        "deadline_frame": 261,
+        "knowledge_ids": [
+          "printer"
+        ],
+        "subtitles": [
+          {
+            "text": "这个手机座，",
+            "offset_samples": 0
+          },
+          {
+            "text": "正在被三D打印机打印出来。",
+            "offset_samples": 61909
+          },
+          {
+            "text": "看洞口，",
+            "offset_samples": 196044
+          },
+          {
+            "text": "喷嘴走到半空了，",
+            "offset_samples": 237316
+          },
+          {
+            "text": "下面什么都没有。",
+            "offset_samples": 319861
+          }
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "平时打印，热塑料挤出来就落在上一层。可打印到方孔的顶上，上一层突然没了。",
+        "start_frame": 274,
+        "deadline_frame": 469,
+        "knowledge_ids": [
+          "backing"
+        ],
+        "subtitles": [
+          {
+            "text": "平时打印，",
+            "offset_samples": 0
+          },
+          {
+            "text": "热塑料挤出来就落在上一层。",
+            "offset_samples": 42400
+          },
+          {
+            "text": "可打印到方孔的顶上，",
+            "offset_samples": 152640
+          },
+          {
+            "text": "上一层突然没了。",
+            "offset_samples": 237440
+          }
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "喷嘴先把丝搭在左边的孔沿上。往右走的时候，左端已经挂住，新挤出的丝跟着喷嘴拉过去。",
+        "start_frame": 482,
+        "deadline_frame": 708,
+        "knowledge_ids": [
+          "strand"
+        ],
+        "subtitles": [
+          {
+            "text": "喷嘴先把丝搭在左边的孔沿上。",
+            "offset_samples": 0
+          },
+          {
+            "text": "往右走的时候，",
+            "offset_samples": 121288
+          },
+          {
+            "text": "左端已经挂住，",
+            "offset_samples": 181932
+          },
+          {
+            "text": "新挤出的丝跟着喷嘴拉过去。",
+            "offset_samples": 242576
+          }
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "碰到右边孔沿，这根丝就有了两个落脚点。再横着排上几根，洞口就有了第一层顶。",
+        "start_frame": 721,
+        "deadline_frame": 959,
+        "knowledge_ids": [
+          "deck"
+        ],
+        "subtitles": [
+          {
+            "text": "碰到右边孔沿，",
+            "offset_samples": 0
+          },
+          {
+            "text": "这根丝就有了两个落脚点。",
+            "offset_samples": 70832
+          },
+          {
+            "text": "再横着排上几根，",
+            "offset_samples": 192259
+          },
+          {
+            "text": "洞口就有了第一层顶。",
+            "offset_samples": 273211
+          }
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "不过，刚挤出来的塑料很软。跨得越远，中间越容易往下垂，严重时还会断。",
+        "start_frame": 972,
+        "deadline_frame": 1216,
+        "knowledge_ids": [
+          "sag"
+        ],
+        "subtitles": [
+          {
+            "text": "不过，",
+            "offset_samples": 0
+          },
+          {
+            "text": "刚挤出来的塑料很软。",
+            "offset_samples": 33744
+          },
+          {
+            "text": "跨得越远，",
+            "offset_samples": 146223
+          },
+          {
+            "text": "中间越容易往下垂，",
+            "offset_samples": 202463
+          },
+          {
+            "text": "严重时还会断。",
+            "offset_samples": 303694
+          }
+        ]
+      },
+      {
+        "id": "line-06",
+        "text": "风扇就在喷嘴旁边吹，让丝尽快冷下来。切片软件也能少挤一点料，让喷嘴把丝拉得更细些。挤多少，还得看材料和机器。",
+        "start_frame": 1229,
+        "deadline_frame": 1591,
+        "knowledge_ids": [
+          "cool"
+        ],
+        "subtitles": [
+          {
+            "text": "风扇就在喷嘴旁边吹，",
+            "offset_samples": 0
+          },
+          {
+            "text": "让丝尽快冷下来。",
+            "offset_samples": 105956
+          },
+          {
+            "text": "切片软件也能少挤一点料，",
+            "offset_samples": 190720
+          },
+          {
+            "text": "让喷嘴把丝拉得更细些。",
+            "offset_samples": 317867
+          },
+          {
+            "text": "挤多少，",
+            "offset_samples": 434418
+          },
+          {
+            "text": "还得看材料和机器。",
+            "offset_samples": 476800
+          }
+        ]
+      },
+      {
+        "id": "line-07",
+        "text": "同一个长方孔，沿长边拉，要跨很远。换个方向，线还是从这边搭到那边，每根却短了一大截。",
+        "start_frame": 1604,
+        "deadline_frame": 1920,
+        "knowledge_ids": [
+          "direction"
+        ],
+        "subtitles": [
+          {
+            "text": "同一个长方孔，",
+            "offset_samples": 0
+          },
+          {
+            "text": "沿长边拉，",
+            "offset_samples": 83146
+          },
+          {
+            "text": "要跨很远。",
+            "offset_samples": 142536
+          },
+          {
+            "text": "换个方向，",
+            "offset_samples": 201926
+          },
+          {
+            "text": "线还是从这边搭到那边，",
+            "offset_samples": 261316
+          },
+          {
+            "text": "每根却短了一大截。",
+            "offset_samples": 391974
+          }
+        ]
+      },
+      {
+        "id": "line-08",
+        "text": "换成只搭在一边的斜面，办法就不同了。每一层往外探一点，底下还有一部分叠在前一层上。",
+        "start_frame": 1933,
+        "deadline_frame": 2190,
+        "knowledge_ids": [
+          "overhang"
+        ],
+        "subtitles": [
+          {
+            "text": "换成只搭在一边的斜面，",
+            "offset_samples": 0
+          },
+          {
+            "text": "办法就不同了。",
+            "offset_samples": 108351
+          },
+          {
+            "text": "每一层往外探一点，",
+            "offset_samples": 177302
+          },
+          {
+            "text": "底下还有一部分叠在前一层上。",
+            "offset_samples": 265953
+          }
+        ]
+      },
+      {
+        "id": "line-09",
+        "text": "所以遇到很难跨的洞口，先看看能不能把模型转个方向。孔朝上，喷嘴就能一圈一圈绕着孔走。",
+        "start_frame": 2203,
+        "deadline_frame": 2441,
+        "knowledge_ids": [
+          "upright"
+        ],
+        "subtitles": [
+          {
+            "text": "所以遇到很难跨的洞口，",
+            "offset_samples": 0
+          },
+          {
+            "text": "先看看能不能把模型转个方向。",
+            "offset_samples": 98014
+          },
+          {
+            "text": "孔朝上，",
+            "offset_samples": 222760
+          },
+          {
+            "text": "喷嘴就能一圈一圈绕着孔走。",
+            "offset_samples": 258401
+          }
+        ]
+      },
+      {
+        "id": "line-10",
+        "text": "再不行，就在底下临时垫点支撑，打印完拆掉。手里这个方孔，留下的那几根细纹，就是它刚跨过去时铺的第一层。",
+        "start_frame": 2454,
+        "deadline_frame": 2749,
+        "knowledge_ids": [
+          "finish"
+        ],
+        "subtitles": [
+          {
+            "text": "再不行，",
+            "offset_samples": 0
+          },
+          {
+            "text": "就在底下临时垫点支撑，",
+            "offset_samples": 36442
+          },
+          {
+            "text": "打印完拆掉。",
+            "offset_samples": 136659
+          },
+          {
+            "text": "手里这个方孔，",
+            "offset_samples": 191322
+          },
+          {
+            "text": "留下的那几根细纹，",
+            "offset_samples": 255096
+          },
+          {
+            "text": "就是它刚跨过去时铺的第一层。",
+            "offset_samples": 337092
+          }
+        ]
+      }
+    ],
+    "frame_count": 2775
+  },
+  "creative": {
+    "question": "喷嘴跑到半空，塑料怎么跨过去？",
+    "phenomenon": "喷嘴越过需要封顶的孔",
+    "decision": "CoreXY 的喷头是可持续跟随的观察对象。复用跟踪方法，验证新问题能否同时吸引制造领域观众和普通观众。",
+    "research": {
+      "path": "research.md",
+      "sha256": "9081a215bafa705c68ac57683af500185fe5331649b0aa9eca4c563c5611054e"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "6ff613d53be68ad76ce919bd1c7b820457b487511a078f535c9e025d16404a2c"
+    },
+    "discoveries": [
+      {
+        "id": "printer",
+        "discovery": "喷嘴越过需要封顶的孔",
+        "relevance": "看见开放机架、喷嘴和同一洞口",
+        "limitations": "定性教学，图形及尺度简化。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "9081a215bafa705c68ac57683af500185fe5331649b0aa9eca4c563c5611054e",
+            "source": "https://help.prusa3d.com/article/poor-bridging_1802",
+            "position": "研究资料对应段落"
+          }
+        ]
+      },
+      {
+        "id": "backing",
+        "discovery": "普通层由下方材料承托",
+        "relevance": "看清已成型的孔沿",
+        "limitations": "定性教学，图形及尺度简化。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "9081a215bafa705c68ac57683af500185fe5331649b0aa9eca4c563c5611054e",
+            "source": "https://help.prusa3d.com/article/poor-bridging_1802",
+            "position": "研究资料对应段落"
+          }
+        ]
+      },
+      {
+        "id": "strand",
+        "discovery": "一根丝先粘左侧，再接右侧",
+        "relevance": "一直跟着喷嘴末端",
+        "limitations": "定性教学，图形及尺度简化。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "9081a215bafa705c68ac57683af500185fe5331649b0aa9eca4c563c5611054e",
+            "source": "https://help.prusa3d.com/article/poor-bridging_1802",
+            "position": "研究资料对应段落"
+          }
+        ]
+      },
+      {
+        "id": "deck",
+        "discovery": "多根走线排成第一层",
+        "relevance": "看每根丝补上哪一条缝",
+        "limitations": "定性教学，图形及尺度简化。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "9081a215bafa705c68ac57683af500185fe5331649b0aa9eca4c563c5611054e",
+            "source": "https://help.prusa3d.com/article/poor-bridging_1802",
+            "position": "研究资料对应段落"
+          }
+        ]
+      },
+      {
+        "id": "sag",
+        "discovery": "跨距增大时更容易下垂",
+        "relevance": "同时比较两组悬空丝中部",
+        "limitations": "定性教学，图形及尺度简化。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "9081a215bafa705c68ac57683af500185fe5331649b0aa9eca4c563c5611054e",
+            "source": "https://help.prusa3d.com/article/poor-bridging_1802",
+            "position": "研究资料对应段落"
+          }
+        ]
+      },
+      {
+        "id": "cool",
+        "discovery": "冷却使新挤出材料更快定型",
+        "relevance": "在喷嘴下沿观察刚挤出的丝",
+        "limitations": "定性教学，图形及尺度简化。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "9081a215bafa705c68ac57683af500185fe5331649b0aa9eca4c563c5611054e",
+            "source": "https://help.prusa3d.com/article/poor-bridging_1802",
+            "position": "研究资料对应段落"
+          }
+        ]
+      },
+      {
+        "id": "direction",
+        "discovery": "换向使需要悬空的距离变短",
+        "relevance": "以两组孔口边框为参照",
+        "limitations": "定性教学，图形及尺度简化。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "9081a215bafa705c68ac57683af500185fe5331649b0aa9eca4c563c5611054e",
+            "source": "https://help.prusa3d.com/article/poor-bridging_1802",
+            "position": "研究资料对应段落"
+          }
+        ]
+      },
+      {
+        "id": "overhang",
+        "discovery": "斜面靠前一层部分承托",
+        "relevance": "从侧面看逐层伸出的边缘",
+        "limitations": "定性教学，图形及尺度简化。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "9081a215bafa705c68ac57683af500185fe5331649b0aa9eca4c563c5611054e",
+            "source": "https://help.prusa3d.com/article/poor-bridging_1802",
+            "position": "研究资料对应段落"
+          }
+        ]
+      },
+      {
+        "id": "upright",
+        "discovery": "改变摆放让喷嘴绕孔逐层铺线",
+        "relevance": "俯看每层绕行的边框",
+        "limitations": "定性教学，图形及尺度简化。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "9081a215bafa705c68ac57683af500185fe5331649b0aa9eca4c563c5611054e",
+            "source": "https://help.prusa3d.com/article/poor-bridging_1802",
+            "position": "研究资料对应段落"
+          }
+        ]
+      },
+      {
+        "id": "finish",
+        "discovery": "临时支撑退出并露出第一层顶",
+        "relevance": "最后看手机座洞口内部",
+        "limitations": "定性教学，图形及尺度简化。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "9081a215bafa705c68ac57683af500185fe5331649b0aa9eca4c563c5611054e",
+            "source": "https://help.prusa3d.com/article/poor-bridging_1802",
+            "position": "研究资料对应段落"
+          }
+        ]
+      }
+    ],
+    "topic_selection": {
+      "decision": {
+        "topic": "3d-print-bridging",
+        "primary_platform": "douyin",
+        "mode": "exploration",
+        "decided_at": "2026-12-08T11:37:42.822224+08:00",
+        "evidence_ids": [
+          "research",
+          "history",
+          "douyin"
+        ],
+        "stock_hypothesis": "喷嘴跑到半空，塑料怎么跨过去？",
+        "growth_hypothesis": "CoreXY 的喷头是可持续跟随的观察对象。复用跟踪方法，验证新问题能否同时吸引制造领域观众和普通观众。",
+        "verification": "按抖音作品真实龄期采24、72、168小时播放、分享、收藏、归因关注、千播归因关注和非粉触达。小红书单独观察。",
+        "uncertainty": "中文同题可核播放、独立观众理解和实发归因 UNKNOWN。",
+        "operating_goal": {
+          "stage": "稳定更新与阶段性传播突破",
+          "objective": "在日更1–2条中提高真实粉丝增长",
+          "core_audience_evidence": "CoreXY 的喷头是可持续跟随的观察对象。复用跟踪方法，验证新问题能否同时吸引制造领域观众和普通观众。",
+          "metric": "绝对归因关注、千播归因关注、账号净增及传播规模",
+          "reason": "利用能被普通观众看见和复述的具体因果扩大能产生关注的触达。",
+          "evidence_ids": [
+            "research",
+            "history",
+            "douyin"
+          ]
+        },
+        "compared": [
+          {
+            "topic": "3d-print-bridging",
+            "content": "追踪一根塑料丝的两个落点，再用切片路径改变自由跨距。",
+            "feasibility": "Prusa 原厂资料与独立论坛桥接问题。",
+            "disposition": "本集制作"
+          },
+          {
+            "topic": "washer-balance",
+            "content": "同重同速的两个滚筒对照偏载，回到降速重排和重新提速。",
+            "feasibility": "厂方可核前装机的偏载处理和衣物重排，通用力学验证运动结果。",
+            "disposition": "另集制作"
+          },
+          {
+            "topic": "fuel-nozzle-autostop",
+            "content": "从液面封住传感小孔追到气路和机械脱扣。",
+            "feasibility": "同型号旁路和复位未完整核对。",
+            "disposition": "继续研究"
+          }
+        ],
+        "portfolio": [
+          {
+            "topic": "3d-print-bridging",
+            "role": "exploration",
+            "stock_hypothesis": "喷嘴跑到半空，塑料怎么跨过去？",
+            "growth_hypothesis": "CoreXY 的喷头是可持续跟随的观察对象。复用跟踪方法，验证新问题能否同时吸引制造领域观众和普通观众。",
+            "mechanical_discovery": "追踪一根塑料丝的两个落点，再用切片路径改变自由跨距。",
+            "verification": "按抖音作品真实龄期采24、72、168小时播放、分享、收藏、归因关注、千播归因关注和非粉触达。小红书单独观察。"
+          },
+          {
+            "topic": "washer-balance",
+            "role": "adjacent",
+            "stock_hypothesis": "为什么一条湿浴巾会拖住脱水？",
+            "growth_hypothesis": "旋转拖把与皂液泵的历史绝对及相对归因提示可测试手边体验。观察生活经验能否产生分享并关注。",
+            "mechanical_discovery": "同重同速的两个滚筒对照偏载，回到降速重排和重新提速。",
+            "verification": "按抖音作品真实龄期采24、72、168小时播放、分享、收藏、归因关注、千播归因关注和非粉触达。小红书单独观察。"
+          },
+          {
+            "topic": "fuel-nozzle-autostop",
+            "role": "adjacent",
+            "stock_hypothesis": "加油枪的小孔怎样关掉主阀？",
+            "growth_hypothesis": "同场景的状态改变可能触发转述。",
+            "mechanical_discovery": "从液面封住传感小孔追到气路和机械脱扣。",
+            "verification": "按抖音作品真实龄期采24、72、168小时播放、分享、收藏、归因关注、千播归因关注和非粉触达。小红书单独观察。"
+          }
+        ],
+        "discovery": {
+          "candidate": {
+            "path": "discovery-receipt.json",
+            "sha256": "a5302fa5862aeaef47a1dbb0897e52a2708080dd05cc9d040d455b54676570c8"
+          },
+          "signals": {},
+          "origin": "original_exploration"
+        }
+      },
+      "account_evidence": {
+        "path": "account-evidence.json",
+        "sha256": "1a7704ab2f3afcdec4eeb1ff502b0c53d5be4a782300b9aa70d1d35c02a94038"
+      }
+    },
+    "selection_domain": {
+      "primary": "数码设备",
+      "basis": "看见开放机架、喷嘴和同一洞口",
+      "intended_audience": "对日常物品和技术背后的现象感兴趣的人"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "account-evidence.json",
+            "sha256": "1a7704ab2f3afcdec4eeb1ff502b0c53d5be4a782300b9aa70d1d35c02a94038"
+          },
+          "location": "decision.operating_goal",
+          "finding": "CoreXY 的喷头是可持续跟随的观察对象。复用跟踪方法，验证新问题能否同时吸引制造领域观众和普通观众。",
+          "implication": "CoreXY 的喷头是可持续跟随的观察对象。复用跟踪方法，验证新问题能否同时吸引制造领域观众和普通观众。"
+        }
+      ],
+      "uncertainty": "中文同题可核播放、独立观众理解和实发归因 UNKNOWN。",
+      "hypothesis": "CoreXY 的喷头是可持续跟随的观察对象。复用跟踪方法，验证新问题能否同时吸引制造领域观众和普通观众。",
+      "verification": "按抖音作品真实龄期采24、72、168小时播放、分享、收藏、归因关注、千播归因关注和非粉触达。小红书单独观察。",
+      "shot_ids": [
+        "printer",
+        "backing",
+        "strand",
+        "deck",
+        "sag",
+        "cool",
+        "direction",
+        "overhang",
+        "upright",
+        "finish"
+      ]
+    }
+  },
+  "pacing": {
+    "printer": {
+      "watch_task": "看见开放机架、喷嘴和同一洞口",
+      "camera_reason": "看见开放机架、喷嘴和同一洞口",
+      "mechanical_event": "喷嘴越过需要封顶的孔",
+      "exit_condition": "保留状态结果，再到下一观察。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "printer-proof",
+          "knowledge_id": "printer",
+          "discovery": "喷嘴越过需要封顶的孔",
+          "evidence": "research.md",
+          "frames": [
+            6,
+            116
+          ],
+          "visual": {
+            "target": "看见开放机架、喷嘴和同一洞口",
+            "action": "喷嘴越过需要封顶的孔",
+            "payoff": "喷嘴越过需要封顶的孔"
+          }
+        }
+      ]
+    },
+    "backing": {
+      "watch_task": "看清已成型的孔沿",
+      "camera_reason": "看清已成型的孔沿",
+      "mechanical_event": "普通层由下方材料承托",
+      "exit_condition": "保留状态结果，再到下一观察。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "backing-proof",
+          "knowledge_id": "backing",
+          "discovery": "普通层由下方材料承托",
+          "evidence": "research.md",
+          "frames": [
+            275,
+            385
+          ],
+          "visual": {
+            "target": "看清已成型的孔沿",
+            "action": "普通层由下方材料承托",
+            "payoff": "普通层由下方材料承托"
+          }
+        }
+      ]
+    },
+    "strand": {
+      "watch_task": "一直跟着喷嘴末端",
+      "camera_reason": "一直跟着喷嘴末端",
+      "mechanical_event": "一根丝先粘左侧，再接右侧",
+      "exit_condition": "保留状态结果，再到下一观察。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "strand-proof",
+          "knowledge_id": "strand",
+          "discovery": "一根丝先粘左侧，再接右侧",
+          "evidence": "research.md",
+          "frames": [
+            483,
+            593
+          ],
+          "visual": {
+            "target": "一直跟着喷嘴末端",
+            "action": "一根丝先粘左侧，再接右侧",
+            "payoff": "一根丝先粘左侧，再接右侧"
+          }
+        }
+      ]
+    },
+    "deck": {
+      "watch_task": "看每根丝补上哪一条缝",
+      "camera_reason": "看每根丝补上哪一条缝",
+      "mechanical_event": "多根走线排成第一层",
+      "exit_condition": "保留状态结果，再到下一观察。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "deck-proof",
+          "knowledge_id": "deck",
+          "discovery": "多根走线排成第一层",
+          "evidence": "research.md",
+          "frames": [
+            722,
+            832
+          ],
+          "visual": {
+            "target": "看每根丝补上哪一条缝",
+            "action": "多根走线排成第一层",
+            "payoff": "多根走线排成第一层"
+          }
+        }
+      ]
+    },
+    "sag": {
+      "watch_task": "同时比较两组悬空丝中部",
+      "camera_reason": "同时比较两组悬空丝中部",
+      "mechanical_event": "跨距增大时更容易下垂",
+      "exit_condition": "保留状态结果，再到下一观察。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "sag-proof",
+          "knowledge_id": "sag",
+          "discovery": "跨距增大时更容易下垂",
+          "evidence": "research.md",
+          "frames": [
+            973,
+            1083
+          ],
+          "visual": {
+            "target": "同时比较两组悬空丝中部",
+            "action": "跨距增大时更容易下垂",
+            "payoff": "跨距增大时更容易下垂"
+          }
+        }
+      ]
+    },
+    "cool": {
+      "watch_task": "在喷嘴下沿观察刚挤出的丝",
+      "camera_reason": "在喷嘴下沿观察刚挤出的丝",
+      "mechanical_event": "冷却使新挤出材料更快定型",
+      "exit_condition": "保留状态结果，再到下一观察。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "cool-proof",
+          "knowledge_id": "cool",
+          "discovery": "冷却使新挤出材料更快定型",
+          "evidence": "research.md",
+          "frames": [
+            1230,
+            1340
+          ],
+          "visual": {
+            "target": "在喷嘴下沿观察刚挤出的丝",
+            "action": "冷却使新挤出材料更快定型",
+            "payoff": "冷却使新挤出材料更快定型"
+          }
+        }
+      ]
+    },
+    "direction": {
+      "watch_task": "以两组孔口边框为参照",
+      "camera_reason": "以两组孔口边框为参照",
+      "mechanical_event": "换向使需要悬空的距离变短",
+      "exit_condition": "保留状态结果，再到下一观察。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "direction-proof",
+          "knowledge_id": "direction",
+          "discovery": "换向使需要悬空的距离变短",
+          "evidence": "research.md",
+          "frames": [
+            1605,
+            1715
+          ],
+          "visual": {
+            "target": "以两组孔口边框为参照",
+            "action": "换向使需要悬空的距离变短",
+            "payoff": "换向使需要悬空的距离变短"
+          }
+        }
+      ]
+    },
+    "overhang": {
+      "watch_task": "从侧面看逐层伸出的边缘",
+      "camera_reason": "从侧面看逐层伸出的边缘",
+      "mechanical_event": "斜面靠前一层部分承托",
+      "exit_condition": "保留状态结果，再到下一观察。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "overhang-proof",
+          "knowledge_id": "overhang",
+          "discovery": "斜面靠前一层部分承托",
+          "evidence": "research.md",
+          "frames": [
+            1934,
+            2044
+          ],
+          "visual": {
+            "target": "从侧面看逐层伸出的边缘",
+            "action": "斜面靠前一层部分承托",
+            "payoff": "斜面靠前一层部分承托"
+          }
+        }
+      ]
+    },
+    "upright": {
+      "watch_task": "俯看每层绕行的边框",
+      "camera_reason": "俯看每层绕行的边框",
+      "mechanical_event": "改变摆放让喷嘴绕孔逐层铺线",
+      "exit_condition": "保留状态结果，再到下一观察。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "upright-proof",
+          "knowledge_id": "upright",
+          "discovery": "改变摆放让喷嘴绕孔逐层铺线",
+          "evidence": "research.md",
+          "frames": [
+            2204,
+            2314
+          ],
+          "visual": {
+            "target": "俯看每层绕行的边框",
+            "action": "改变摆放让喷嘴绕孔逐层铺线",
+            "payoff": "改变摆放让喷嘴绕孔逐层铺线"
+          }
+        }
+      ]
+    },
+    "finish": {
+      "watch_task": "最后看手机座洞口内部",
+      "camera_reason": "最后看手机座洞口内部",
+      "mechanical_event": "临时支撑退出并露出第一层顶",
+      "exit_condition": "保留状态结果，再到下一观察。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "finish-proof",
+          "knowledge_id": "finish",
+          "discovery": "临时支撑退出并露出第一层顶",
+          "evidence": "research.md",
+          "frames": [
+            2455,
+            2565
+          ],
+          "visual": {
+            "target": "最后看手机座洞口内部",
+            "action": "临时支撑退出并露出第一层顶",
+            "payoff": "临时支撑退出并露出第一层顶"
+          }
+        }
+      ]
+    }
+  },
+  "sounds": []
+}

@@ -1,0 +1,199 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "c5d57a8a17bcc2c06043fad485346ada6dfe318297013cd59ba73fc59181dbc2"
+  },
+  "verifier_sha256": "d695a67a8f4f0ddfa50197822c7c6cf6ef2cf403f219f0f3c979966cf45929c8",
+  "claims": {
+    "suspension": {
+      "source": "https://openstax.org/books/college-physics-2e/pages/6-3-centripetal-force",
+      "quote": "衣物施在桶上的反作用方向径向向外",
+      "expectation": "同时看桶壁、色块和悬挂"
+    },
+    "comparison": {
+      "source": "https://openstax.org/books/college-physics-2e/pages/6-3-centripetal-force",
+      "quote": "两倍角速度对应四倍偏心力",
+      "expectation": "跟着左右两条力值标记"
+    },
+    "motion": {
+      "source": "https://openstax.org/books/college-physics-2e/pages/6-3-centripetal-force",
+      "quote": "暂停、门锁解除和均匀放置",
+      "expectation": "看停稳时的舷窗和负载"
+    },
+    "load_cycle": {
+      "source": "https://openstax.org/books/college-physics-2e/pages/6-3-centripetal-force",
+      "quote": "慢速翻滚段允许衣物脱离桶壁",
+      "expectation": "跟随衣物离开桶壁和再次贴壁"
+    }
+  },
+  "shots": {
+    "85f749459542c3047b14489f1c289f3d97cab8a167ee02ce9835c31ab5a26fc5": {
+      "kind": "core",
+      "relations": {
+        "load_cycle": {
+          "channels": [
+            "progress"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "progress": [
+                  0.92,
+                  1.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "09842e822b25402dcfd23560083c0e9dd9befcc1acbacc65e61d79ac5c836fd5": {
+      "kind": "core",
+      "relations": {
+        "load_cycle": {
+          "channels": [
+            "progress"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "progress": [
+                  0.92,
+                  1.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "d76778ecd584f3208e937a9fb1bafe630591da99922acfb5c14c68a53596ebb4": {
+      "kind": "core",
+      "relations": {
+        "suspension": {
+          "channels": [
+            "progress"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "progress": [
+                  0.92,
+                  1.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "9fba668eb6b0ef80b8a4b76a276aa93fff5d981962edf59453cba9639d0c6829": {
+      "kind": "core",
+      "relations": {
+        "comparison": {
+          "channels": [
+            "progress"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "progress": [
+                  0.92,
+                  1.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "6a0e3b82fb65eb93dd99fecf0cf1492f5dafa23d9664465c5f64a3f8e13768ca": {
+      "kind": "core",
+      "relations": {
+        "comparison": {
+          "channels": [
+            "progress"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "progress": [
+                  0.92,
+                  1.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "c5af6b9d95d766fbca465019db6922174d398ee9b581fa81a4120722ed20c6c1": {
+      "kind": "core",
+      "relations": {
+        "load_cycle": {
+          "channels": [
+            "progress"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "progress": [
+                  0.92,
+                  1.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "9294275b77551e5cb63246f0cc49d5f3360387258a799892e2df78156b32ece1": {
+      "kind": "core",
+      "relations": {
+        "motion": {
+          "channels": [
+            "progress"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "progress": [
+                  0.92,
+                  1.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "9f5c0387d4bab645640215ed1946b87358daff44e1c21104852267b811911ed2": {
+      "kind": "core",
+      "relations": {
+        "load_cycle": {
+          "channels": [
+            "progress"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "progress": [
+                  0.92,
+                  1.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  }
+}
