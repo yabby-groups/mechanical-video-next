@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-08T11:36:26.908423+08:00",
+  "signals": [],
+  "candidates": [
+    {
+      "id": "3d-print-bridging",
+      "origin": "original_exploration",
+      "signal_ids": [],
+      "audience": "熟悉生活场景、愿意找原理的观众",
+      "conversion": "追踪一根塑料丝的两个落点，再用切片路径改变自由跨距。",
+      "feasibility": "Prusa 原厂资料与独立论坛桥接问题。",
+      "disposition": "本集制作",
+      "topic": {
+        "id": "3d-print-bridging",
+        "name": "3D打印架桥",
+        "aliases": [
+          "喷嘴跑到半空，塑料怎么跨过去？"
+        ],
+        "status": "candidate",
+        "applications": [
+          "数码设备"
+        ],
+        "principles": [
+          "运动转换"
+        ],
+        "question": "喷嘴跑到半空，塑料怎么跨过去？",
+        "sources": [],
+        "audience": "普通原理科普受众",
+        "audience_evidence": "CoreXY 的喷头是可持续跟随的观察对象。复用跟踪方法，验证新问题能否同时吸引制造领域观众和普通观众。",
+        "first_discovery": "追踪一根塑料丝的两个落点，再用切片路径改变自由跨距。",
+        "depth": [
+          "追踪一根塑料丝的两个落点，再用切片路径改变自由跨距。",
+          "喷嘴跑到半空，塑料怎么跨过去？"
+        ],
+        "technical_evidence": "Prusa 原厂资料与独立论坛桥接问题。",
+        "production_risk": "教学几何及平台表现分开记录。",
+        "portfolio_role": "探索",
+        "similar": [],
+        "understanding_difficulty": "让首次观看者有整机参照。"
+      }
+    },
+    {
+      "id": "washer-balance",
+      "origin": "original_exploration",
+      "signal_ids": [],
+      "audience": "熟悉生活场景、愿意找原理的观众",
+      "conversion": "同重同速的两个滚筒对照偏载，回到降速重排和重新提速。",
+      "feasibility": "厂方可核前装机的偏载处理和衣物重排，通用力学验证运动结果。",
+      "disposition": "另集制作",
+      "topic": {
+        "id": "washer-balance",
+        "name": "滚筒洗衣机脱水动平衡",
+        "aliases": [
+          "为什么一条湿浴巾会拖住脱水？"
+        ],
+        "status": "candidate",
+        "applications": [
+          "家居生活"
+        ],
+        "principles": [
+          "运动转换"
+        ],
+        "question": "为什么一条湿浴巾会拖住脱水？",
+        "sources": [],
+        "audience": "普通原理科普受众",
+        "audience_evidence": "旋转拖把与皂液泵的历史绝对及相对归因提示可测试手边体验。观察生活经验能否产生分享并关注。",
+        "first_discovery": "同重同速的两个滚筒对照偏载，回到降速重排和重新提速。",
+        "depth": [
+          "同重同速的两个滚筒对照偏载，回到降速重排和重新提速。",
+          "为什么一条湿浴巾会拖住脱水？"
+        ],
+        "technical_evidence": "厂方可核前装机的偏载处理和衣物重排，通用力学验证运动结果。",
+        "production_risk": "教学几何及平台表现分开记录。",
+        "portfolio_role": "探索",
+        "similar": [],
+        "understanding_difficulty": "让首次观看者有整机参照。"
+      }
+    },
+    {
+      "id": "fuel-nozzle-autostop",
+      "origin": "original_exploration",
+      "signal_ids": [],
+      "audience": "熟悉生活场景、愿意找原理的观众",
+      "conversion": "从液面封住传感小孔追到气路和机械脱扣。",
+      "feasibility": "同型号旁路和复位未完整核对。",
+      "disposition": "继续研究",
+      "topic": {
+        "id": "fuel-nozzle-autostop",
+        "name": "加油枪自动跳枪",
+        "aliases": [
+          "加油枪的小孔怎样关掉主阀？"
+        ],
+        "status": "candidate",
+        "applications": [
+          "汽车交通"
+        ],
+        "principles": [
+          "运动转换"
+        ],
+        "question": "加油枪的小孔怎样关掉主阀？",
+        "sources": [],
+        "audience": "普通原理科普受众",
+        "audience_evidence": "同场景的状态改变可能触发转述。",
+        "first_discovery": "从液面封住传感小孔追到气路和机械脱扣。",
+        "depth": [
+          "从液面封住传感小孔追到气路和机械脱扣。",
+          "加油枪的小孔怎样关掉主阀？"
+        ],
+        "technical_evidence": "同型号旁路和复位未完整核对。",
+        "production_risk": "教学几何及平台表现分开记录。",
+        "portfolio_role": "探索",
+        "similar": [],
+        "understanding_difficulty": "让首次观看者有整机参照。"
+      }
+    }
+  ]
+}

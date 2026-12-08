@@ -1,0 +1,201 @@
+{
+  "title": "喷嘴跑到半空，塑料怎么跨过去？",
+  "output": "3d-print-bridging.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 4,
+  "shots": [
+    {
+      "id": "printer",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 269,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          8.816666666666666,
+          "开放式机架 · 手机座"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "backing",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 208,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          6.783333333333333,
+          "普通层 · 下面有已打印层"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "strand",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 239,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          7.816666666666666,
+          "第一根架桥丝 · 两端落脚"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "deck",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 251,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          8.216666666666667,
+          "走线并排 · 形成第一层顶"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "sag",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 257,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          8.416666666666666,
+          "同材料的定性比较 · 短跨与长跨"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "cool",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 375,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          12.35,
+          "风从机头两侧吹向走线"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "direction",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 329,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          10.816666666666666,
+          "同一个矩形孔 · 两个铺线方向"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "overhang",
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "frames": 270,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          8.85,
+          "过悬 · 新旧层只有一部分重叠"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "upright",
+      "scene": "scene.py",
+      "scene_shot": 8,
+      "frames": 251,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          8.216666666666667,
+          "通孔朝上 · 绕开孔的轮廓"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "finish",
+      "scene": "scene.py",
+      "scene_shot": 9,
+      "frames": 326,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          10.716666666666667,
+          "支撑移除 · 保留下表面走线"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

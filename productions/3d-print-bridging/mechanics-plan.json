@@ -1,0 +1,231 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "9081a215bafa705c68ac57683af500185fe5331649b0aa9eca4c563c5611054e"
+  },
+  "verifier_sha256": "35f7d12470f5f78c2c04bd77733993de6672f1c2e8aa1693a2e3dda661ce7584",
+  "claims": {
+    "motion": {
+      "source": "https://help.prusa3d.com/article/poor-bridging_1802",
+      "quote": "两个明确可见的落脚点",
+      "expectation": "一直跟着喷嘴末端"
+    },
+    "geometry": {
+      "source": "https://help.prusa3d.com/article/poor-bridging_1802",
+      "quote": "长方孔的两个方向共用相同矩形和落脚区域",
+      "expectation": "以两组孔口边框为参照"
+    }
+  },
+  "shots": {
+    "016cd85d1e8496079d66b0a990e17a8ff2821c6a1aa655f3cbdecdd7f5b85a65": {
+      "kind": "core",
+      "relations": {
+        "geometry": {
+          "channels": [
+            "progress"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "progress": [
+                  0.92,
+                  1.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "3042ba89f0746098546661f747f149d146d4fd53451591348f210cabe3e4e497": {
+      "kind": "core",
+      "relations": {
+        "geometry": {
+          "channels": [
+            "progress"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "progress": [
+                  0.92,
+                  1.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "5d914d6b88b1973852f667d24fcd4260de4d82d68a48fe7f0163468df0477e61": {
+      "kind": "core",
+      "relations": {
+        "motion": {
+          "channels": [
+            "progress"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "progress": [
+                  0.92,
+                  1.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "0286c66d857f290865d1a4125fb488c3007efcf6e53aab0d83ee941508bcb60d": {
+      "kind": "core",
+      "relations": {
+        "geometry": {
+          "channels": [
+            "progress"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "progress": [
+                  0.92,
+                  1.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "10bb551d0b20ab50226580e230361a758ddc4c00bc3003449d743345695820e1": {
+      "kind": "core",
+      "relations": {
+        "geometry": {
+          "channels": [
+            "progress"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "progress": [
+                  0.92,
+                  1.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "a8e587956e6f4edaea309a7e675659eb62cfd24718cf929fece361347bf7cd7a": {
+      "kind": "core",
+      "relations": {
+        "geometry": {
+          "channels": [
+            "progress"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "progress": [
+                  0.92,
+                  1.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "a5e94521da0712307a1df43f28cd6f198d75c398c510a945c0b55a54514e0746": {
+      "kind": "core",
+      "relations": {
+        "geometry": {
+          "channels": [
+            "progress"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "progress": [
+                  0.92,
+                  1.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "2ebd6c7db5eb5ca773d5ca1c27677fd1f6f51967effdfc9da60c3c6bc5ce2e21": {
+      "kind": "core",
+      "relations": {
+        "geometry": {
+          "channels": [
+            "progress"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "progress": [
+                  0.92,
+                  1.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "edf605b313ebabf0d919d3f609dd1ead44fcbcca509849600062bf48b5d52667": {
+      "kind": "core",
+      "relations": {
+        "geometry": {
+          "channels": [
+            "progress"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "progress": [
+                  0.92,
+                  1.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "65ae4220609c88036101961fbcf67dcd3f5479545aa6df72d4ad55829d402f93": {
+      "kind": "core",
+      "relations": {
+        "geometry": {
+          "channels": [
+            "progress"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "progress": [
+                  0.92,
+                  1.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  }
+}

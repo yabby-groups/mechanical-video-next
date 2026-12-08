@@ -1,0 +1,161 @@
+{
+  "media_sha256": "b248d10a016567e39faabb58d12d0e2b8bb47dfe0ebd931de78b838662863889",
+  "retention_2s": {
+    "coverage": "sampled_picture",
+    "conclusion": "机架横梁、喷头和青色演示件同框。长条已经跨过孔口的画面提供后续问题。",
+    "evidence": [
+      {
+        "time_range": [
+          0.98,
+          1.02
+        ],
+        "observation": "机架横梁、喷头和青色演示件同框。长条已经跨过孔口的画面提供后续问题。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "retention_5s": {
+    "coverage": "sampled_picture",
+    "conclusion": "青色屋顶逐根铺开，机头与孔沿相对位置清楚。前五秒主要给现象，首次接触解释在约16秒。",
+    "evidence": [
+      {
+        "time_range": [
+          4.45,
+          5.0
+        ],
+        "observation": "青色屋顶逐根铺开，机头与孔沿相对位置清楚。前五秒主要给现象，首次接触解释在约16秒。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "opening_context": {
+    "product_context": {
+      "time_range": [
+        1,
+        5
+      ],
+      "observation": "先认出横梁、喷头和在打印床上的工件。手机座具体用途靠文字。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "phenomenon": {
+      "time_range": [
+        1,
+        5
+      ],
+      "observation": "喷嘴前有未封顶的洞，至五秒能看到已跨过的并排轨迹。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "mechanism_location": {
+      "time_range": [
+        9,
+        22
+      ],
+      "observation": "整机切到同色孔沿和机头下方，能找回喷嘴。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "first_narration": {
+      "time_range": [
+        0.16,
+        8.8
+      ],
+      "observation": "实测语音槽及字幕显示第一段交代打印机和洞口。",
+      "coverage": "text_timeline",
+      "status": "OBSERVED"
+    },
+    "muted_phone": {
+      "time_range": [
+        36.8,
+        58.1
+      ],
+      "observation": "手机取帧下暖色下垂量和两种铺线方向可辨。",
+      "coverage": "phone_sampled_picture",
+      "status": "OBSERVED"
+    }
+  },
+  "knowledge_progression": {
+    "coverage": "sampled_picture",
+    "conclusion": "从完整产品进入一个反差，换观察条件后回到实际用途。",
+    "evidence": [
+      {
+        "time_range": [
+          17.8,
+          22.1
+        ],
+        "observation": "可见单丝从左孔沿长向右孔沿，末端靠着喷嘴。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          28.9,
+          29.1
+        ],
+        "observation": "相邻走线形成第一层顶。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          36.8,
+          37.1
+        ],
+        "observation": "长跨与短跨并排，长跨中部垂得更多，较初稿独立可见。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          45.9,
+          46.1
+        ],
+        "observation": "风罩和已拉出的丝同框。手机上风迹比喷嘴难读。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          57.9,
+          58.1
+        ],
+        "observation": "同一长方形开口被用两种方向铺线，每条横向距离不同。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          68.9,
+          77.1
+        ],
+        "observation": "侧面台阶部分重叠与向上通孔轮廓对应两种解决办法。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          88.9,
+          89.1
+        ],
+        "observation": "橙色支撑整体退到前侧，腔口和首层铺线仍可辨。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ],
+    "opportunities": [
+      {
+        "kind": "share",
+        "evidence": 4,
+        "reason": "该实际对照支持一句有适用条件、可向朋友展示的解释。"
+      }
+    ]
+  },
+  "coverage_gaps": {
+    "continuous_viewing": "已查看两版关键时刻和新版手机抽帧。连续原速观看 UNKNOWN。",
+    "perceptual_listening": "只核对实际音轨、语音槽、可见字幕及音频测量。主观实听 UNKNOWN。",
+    "audience_acceptance": "理解、分享和关注等待实际观众及发布数据。"
+  }
+}

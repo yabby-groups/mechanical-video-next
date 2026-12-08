@@ -1,0 +1,907 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "washer",
+        "start_frame": 0,
+        "end_frame": 202,
+        "source_start_frame": 0,
+        "action_views": {
+          "washer": 0
+        }
+      },
+      {
+        "id": "clock",
+        "start_frame": 202,
+        "end_frame": 501,
+        "source_start_frame": 0,
+        "action_views": {
+          "clock": 0
+        }
+      },
+      {
+        "id": "reaction",
+        "start_frame": 501,
+        "end_frame": 769,
+        "source_start_frame": 0,
+        "action_views": {
+          "reaction": 0
+        }
+      },
+      {
+        "id": "speed",
+        "start_frame": 769,
+        "end_frame": 1110,
+        "source_start_frame": 0,
+        "action_views": {
+          "speed": 0
+        }
+      },
+      {
+        "id": "spread",
+        "start_frame": 1110,
+        "end_frame": 1442,
+        "source_start_frame": 0,
+        "action_views": {
+          "spread": 0
+        }
+      },
+      {
+        "id": "retry",
+        "start_frame": 1442,
+        "end_frame": 1721,
+        "source_start_frame": 0,
+        "action_views": {
+          "retry": 0
+        }
+      },
+      {
+        "id": "practical",
+        "start_frame": 1721,
+        "end_frame": 2082,
+        "source_start_frame": 0,
+        "action_views": {
+          "practical": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 2082,
+        "end_frame": 2353,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "washer",
+        "start_frame": 0,
+        "end_frame": 202,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "66ad2396a794867b7f67c12095f7ddabace8a318be4d52cbf54ad45d40fff6ac"
+        },
+        "start_state": "从舷窗定位湿浴巾",
+        "end_state": "试转变慢并重新翻滚",
+        "curve": "连续重建与教学比较",
+        "constraints": "各阶段只比较对应的可观察量，以同一动作源维持观察。"
+      },
+      {
+        "id": "clock",
+        "start_frame": 202,
+        "end_frame": 501,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "66ad2396a794867b7f67c12095f7ddabace8a318be4d52cbf54ad45d40fff6ac"
+        },
+        "start_state": "从同一前视角观察浴巾",
+        "end_state": "偏心重团的方位随桶转动",
+        "curve": "连续重建与教学比较",
+        "constraints": "各阶段只比较对应的可观察量，以同一动作源维持观察。"
+      },
+      {
+        "id": "reaction",
+        "start_frame": 501,
+        "end_frame": 769,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "66ad2396a794867b7f67c12095f7ddabace8a318be4d52cbf54ad45d40fff6ac"
+        },
+        "start_state": "同时看桶壁、色块和悬挂",
+        "end_state": "旋转偏载沿径向作用在外桶",
+        "curve": "连续重建与教学比较",
+        "constraints": "各阶段只比较对应的可观察量，以同一动作源维持观察。"
+      },
+      {
+        "id": "speed",
+        "start_frame": 769,
+        "end_frame": 1110,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "66ad2396a794867b7f67c12095f7ddabace8a318be4d52cbf54ad45d40fff6ac"
+        },
+        "start_state": "跟着左右两条力值标记",
+        "end_state": "相同质量和半径下偏心力四倍",
+        "curve": "连续重建与教学比较",
+        "constraints": "各阶段只比较对应的可观察量，以同一动作源维持观察。"
+      },
+      {
+        "id": "spread",
+        "start_frame": 1110,
+        "end_frame": 1442,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "66ad2396a794867b7f67c12095f7ddabace8a318be4d52cbf54ad45d40fff6ac"
+        },
+        "start_state": "比较两桶合力",
+        "end_state": "相对方向的力可以互相抵消",
+        "curve": "连续重建与教学比较",
+        "constraints": "各阶段只比较对应的可观察量，以同一动作源维持观察。"
+      },
+      {
+        "id": "retry",
+        "start_frame": 1442,
+        "end_frame": 1721,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "66ad2396a794867b7f67c12095f7ddabace8a318be4d52cbf54ad45d40fff6ac"
+        },
+        "start_state": "跟随衣物离开桶壁和再次贴壁",
+        "end_state": "重排有机会减小偏载",
+        "curve": "连续重建与教学比较",
+        "constraints": "各阶段只比较对应的可观察量，以同一动作源维持观察。"
+      },
+      {
+        "id": "practical",
+        "start_frame": 1721,
+        "end_frame": 2082,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "66ad2396a794867b7f67c12095f7ddabace8a318be4d52cbf54ad45d40fff6ac"
+        },
+        "start_state": "看停稳时的舷窗和负载",
+        "end_state": "均匀放置后再开始",
+        "curve": "连续重建与教学比较",
+        "constraints": "各阶段只比较对应的可观察量，以同一动作源维持观察。"
+      },
+      {
+        "id": "return",
+        "start_frame": 2082,
+        "end_frame": 2353,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "66ad2396a794867b7f67c12095f7ddabace8a318be4d52cbf54ad45d40fff6ac"
+        },
+        "start_state": "透过舷窗看同一组衣物",
+        "end_state": "较均匀的负载一起随桶转动",
+        "curve": "连续重建与教学比较",
+        "constraints": "各阶段只比较对应的可观察量，以同一动作源维持观察。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "滚筒洗衣机快要脱水了，却又慢下来，把这条湿浴巾翻了个面。它为什么反复做这个动作？",
+        "start_frame": 5,
+        "deadline_frame": 194,
+        "knowledge_ids": [
+          "washer"
+        ],
+        "subtitles": [
+          {
+            "text": "滚筒洗衣机快要脱水了，",
+            "offset_samples": 0
+          },
+          {
+            "text": "却又慢下来，",
+            "offset_samples": 81312
+          },
+          {
+            "text": "把这条湿浴巾翻了个面。",
+            "offset_samples": 125664
+          },
+          {
+            "text": "它为什么反复做这个动作？",
+            "offset_samples": 206976
+          }
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "你可以把滚筒想成一个钟面。湿浴巾贴在一边，最重的那一块就跟着转，一会儿在十二点，一会儿又到了六点。",
+        "start_frame": 207,
+        "deadline_frame": 493,
+        "knowledge_ids": [
+          "clock"
+        ],
+        "subtitles": [
+          {
+            "text": "你可以把滚筒想成一个钟面。",
+            "offset_samples": 0
+          },
+          {
+            "text": "湿浴巾贴在一边，",
+            "offset_samples": 119349
+          },
+          {
+            "text": "最重的那一块就跟着转，",
+            "offset_samples": 192795
+          },
+          {
+            "text": "一会儿在十二点，",
+            "offset_samples": 293782
+          },
+          {
+            "text": "一会儿又到了六点。",
+            "offset_samples": 367228
+          }
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "滚筒拉着这团浴巾绕圈，浴巾也反过来拉滚筒。拉力跟着转，外桶和悬挂就会被一圈一圈地推来推去。",
+        "start_frame": 506,
+        "deadline_frame": 761,
+        "knowledge_ids": [
+          "reaction"
+        ],
+        "subtitles": [
+          {
+            "text": "滚筒拉着这团浴巾绕圈，",
+            "offset_samples": 0
+          },
+          {
+            "text": "浴巾也反过来拉滚筒。",
+            "offset_samples": 97914
+          },
+          {
+            "text": "拉力跟着转，",
+            "offset_samples": 186927
+          },
+          {
+            "text": "外桶和悬挂就会被一圈一圈地推来",
+            "offset_samples": 240335
+          },
+          {
+            "text": "推去。",
+            "offset_samples": 373854
+          }
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "还是这一团浴巾，转速翻倍，在半径相同的情况下，它造成的偏心力会变成四倍。所以刚开始只晃一点，一提速，动作就可能大很多。",
+        "start_frame": 774,
+        "deadline_frame": 1102,
+        "knowledge_ids": [
+          "speed"
+        ],
+        "subtitles": [
+          {
+            "text": "还是这一团浴巾，",
+            "offset_samples": 0
+          },
+          {
+            "text": "转速翻倍，",
+            "offset_samples": 70292
+          },
+          {
+            "text": "在半径相同的情况下，",
+            "offset_samples": 114224
+          },
+          {
+            "text": "它造成的偏心力会变成四倍。",
+            "offset_samples": 202088
+          },
+          {
+            "text": "所以刚开始只晃一点，",
+            "offset_samples": 316312
+          },
+          {
+            "text": "一提速，",
+            "offset_samples": 404176
+          },
+          {
+            "text": "动作就可能大很多。",
+            "offset_samples": 439322
+          }
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "如果相同的重量分散在不同方位，朝两边拉的力就能抵消一部分。你看，桶还是那么快，受力的样子却变了。",
+        "start_frame": 1115,
+        "deadline_frame": 1434,
+        "knowledge_ids": [
+          "spread"
+        ],
+        "subtitles": [
+          {
+            "text": "如果相同的重量分散在不同方位，",
+            "offset_samples": 0
+          },
+          {
+            "text": "朝两边拉的力就能抵消一部分。",
+            "offset_samples": 157200
+          },
+          {
+            "text": "你看，",
+            "offset_samples": 303920
+          },
+          {
+            "text": "桶还是那么快，",
+            "offset_samples": 335360
+          },
+          {
+            "text": "受力的样子却变了。",
+            "offset_samples": 408720
+          }
+        ]
+      },
+      {
+        "id": "line-06",
+        "text": "这也是为什么有的洗衣机会先停下来，再低速翻滚。衣物能掉下来重新分布，下一次提速时，最重的一团就可能散开。",
+        "start_frame": 1447,
+        "deadline_frame": 1713,
+        "knowledge_ids": [
+          "retry"
+        ],
+        "subtitles": [
+          {
+            "text": "这也是为什么有的洗衣机会先停下",
+            "offset_samples": 0
+          },
+          {
+            "text": "来，",
+            "offset_samples": 120738
+          },
+          {
+            "text": "再低速翻滚。",
+            "offset_samples": 136837
+          },
+          {
+            "text": "衣物能掉下来重新分布，",
+            "offset_samples": 185132
+          },
+          {
+            "text": "下一次提速时，",
+            "offset_samples": 273674
+          },
+          {
+            "text": "最重的一团就可能散开。",
+            "offset_samples": 330018
+          }
+        ]
+      },
+      {
+        "id": "line-07",
+        "text": "如果老是卡在这一步，先暂停，等门锁解除，再把缠成团的衣物抖开、分散放。遇到单件特别重的织物，按自家说明书的建议配几件相近的衣物。",
+        "start_frame": 1726,
+        "deadline_frame": 2074,
+        "knowledge_ids": [
+          "practical"
+        ],
+        "subtitles": [
+          {
+            "text": "如果老是卡在这一步，",
+            "offset_samples": 0
+          },
+          {
+            "text": "先暂停，",
+            "offset_samples": 85966
+          },
+          {
+            "text": "等门锁解除，",
+            "offset_samples": 120352
+          },
+          {
+            "text": "再把缠成团的衣物抖开、",
+            "offset_samples": 171932
+          },
+          {
+            "text": "分散放。",
+            "offset_samples": 266494
+          },
+          {
+            "text": "遇到单件特别重的织物，",
+            "offset_samples": 300881
+          },
+          {
+            "text": "按自家说明书的建议配几件相近的",
+            "offset_samples": 395443
+          },
+          {
+            "text": "衣物。",
+            "offset_samples": 524392
+          }
+        ]
+      },
+      {
+        "id": "line-08",
+        "text": "你听见机器慢下来、再努力一次的时候，滚筒里也许正在发生的，就是下一次提速前的这场重新排队。",
+        "start_frame": 2087,
+        "deadline_frame": 2327,
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "你听见机器慢下来、",
+            "offset_samples": 0
+          },
+          {
+            "text": "再努力一次的时候，",
+            "offset_samples": 75470
+          },
+          {
+            "text": "滚筒里也许正在发生的，",
+            "offset_samples": 150941
+          },
+          {
+            "text": "就是下一次提速前的这场重新排队。",
+            "offset_samples": 243182
+          }
+        ]
+      }
+    ],
+    "frame_count": 2353
+  },
+  "creative": {
+    "question": "为什么一条湿浴巾会拖住脱水？",
+    "phenomenon": "试转变慢并重新翻滚",
+    "decision": "旋转拖把与皂液泵的历史绝对及相对归因提示可测试手边体验。观察生活经验能否产生分享并关注。",
+    "research": {
+      "path": "research.md",
+      "sha256": "c5d57a8a17bcc2c06043fad485346ada6dfe318297013cd59ba73fc59181dbc2"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "cd7ab4144f22c672fd3e8762c1ef060a4c9211fba78cf2d32246d6d9b84a41ea"
+    },
+    "discoveries": [
+      {
+        "id": "washer",
+        "discovery": "试转变慢并重新翻滚",
+        "relevance": "从舷窗定位湿浴巾",
+        "limitations": "定性教学，图形及尺度简化。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "c5d57a8a17bcc2c06043fad485346ada6dfe318297013cd59ba73fc59181dbc2",
+            "source": "https://openstax.org/books/college-physics-2e/pages/6-3-centripetal-force",
+            "position": "研究资料对应段落"
+          }
+        ]
+      },
+      {
+        "id": "clock",
+        "discovery": "偏心重团的方位随桶转动",
+        "relevance": "从同一前视角观察浴巾",
+        "limitations": "定性教学，图形及尺度简化。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "c5d57a8a17bcc2c06043fad485346ada6dfe318297013cd59ba73fc59181dbc2",
+            "source": "https://openstax.org/books/college-physics-2e/pages/6-3-centripetal-force",
+            "position": "研究资料对应段落"
+          }
+        ]
+      },
+      {
+        "id": "reaction",
+        "discovery": "旋转偏载沿径向作用在外桶",
+        "relevance": "同时看桶壁、色块和悬挂",
+        "limitations": "定性教学，图形及尺度简化。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "c5d57a8a17bcc2c06043fad485346ada6dfe318297013cd59ba73fc59181dbc2",
+            "source": "https://openstax.org/books/college-physics-2e/pages/6-3-centripetal-force",
+            "position": "研究资料对应段落"
+          }
+        ]
+      },
+      {
+        "id": "speed",
+        "discovery": "相同质量和半径下偏心力四倍",
+        "relevance": "跟着左右两条力值标记",
+        "limitations": "定性教学，图形及尺度简化。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "c5d57a8a17bcc2c06043fad485346ada6dfe318297013cd59ba73fc59181dbc2",
+            "source": "https://openstax.org/books/college-physics-2e/pages/6-3-centripetal-force",
+            "position": "研究资料对应段落"
+          }
+        ]
+      },
+      {
+        "id": "spread",
+        "discovery": "相对方向的力可以互相抵消",
+        "relevance": "比较两桶合力",
+        "limitations": "定性教学，图形及尺度简化。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "c5d57a8a17bcc2c06043fad485346ada6dfe318297013cd59ba73fc59181dbc2",
+            "source": "https://openstax.org/books/college-physics-2e/pages/6-3-centripetal-force",
+            "position": "研究资料对应段落"
+          }
+        ]
+      },
+      {
+        "id": "retry",
+        "discovery": "重排有机会减小偏载",
+        "relevance": "跟随衣物离开桶壁和再次贴壁",
+        "limitations": "定性教学，图形及尺度简化。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "c5d57a8a17bcc2c06043fad485346ada6dfe318297013cd59ba73fc59181dbc2",
+            "source": "https://openstax.org/books/college-physics-2e/pages/6-3-centripetal-force",
+            "position": "研究资料对应段落"
+          }
+        ]
+      },
+      {
+        "id": "practical",
+        "discovery": "均匀放置后再开始",
+        "relevance": "看停稳时的舷窗和负载",
+        "limitations": "定性教学，图形及尺度简化。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "c5d57a8a17bcc2c06043fad485346ada6dfe318297013cd59ba73fc59181dbc2",
+            "source": "https://openstax.org/books/college-physics-2e/pages/6-3-centripetal-force",
+            "position": "研究资料对应段落"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "较均匀的负载一起随桶转动",
+        "relevance": "透过舷窗看同一组衣物",
+        "limitations": "定性教学，图形及尺度简化。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "c5d57a8a17bcc2c06043fad485346ada6dfe318297013cd59ba73fc59181dbc2",
+            "source": "https://openstax.org/books/college-physics-2e/pages/6-3-centripetal-force",
+            "position": "研究资料对应段落"
+          }
+        ]
+      }
+    ],
+    "topic_selection": {
+      "decision": {
+        "topic": "washer-balance",
+        "primary_platform": "douyin",
+        "mode": "exploration",
+        "decided_at": "2026-12-08T11:47:25.528639+08:00",
+        "evidence_ids": [
+          "research",
+          "history",
+          "douyin"
+        ],
+        "stock_hypothesis": "为什么一条湿浴巾会拖住脱水？",
+        "growth_hypothesis": "旋转拖把与皂液泵的历史绝对及相对归因提示可测试手边体验。观察生活经验能否产生分享并关注。",
+        "verification": "按抖音作品真实龄期采24、72、168小时播放、分享、收藏、归因关注、千播归因关注和非粉触达。小红书单独观察。",
+        "uncertainty": "中文同题可核播放、独立观众理解和实发归因 UNKNOWN。",
+        "operating_goal": {
+          "stage": "稳定更新与阶段性传播突破",
+          "objective": "在日更1–2条中提高真实粉丝增长",
+          "core_audience_evidence": "旋转拖把与皂液泵的历史绝对及相对归因提示可测试手边体验。观察生活经验能否产生分享并关注。",
+          "metric": "绝对归因关注、千播归因关注、账号净增及传播规模",
+          "reason": "利用能被普通观众看见和复述的具体因果扩大能产生关注的触达。",
+          "evidence_ids": [
+            "research",
+            "history",
+            "douyin"
+          ]
+        },
+        "compared": [
+          {
+            "topic": "washer-balance",
+            "content": "同重同速的两个滚筒对照偏载，回到降速重排和重新提速。",
+            "feasibility": "厂方可核前装机的偏载处理和衣物重排，通用力学验证运动结果。",
+            "disposition": "本集制作"
+          },
+          {
+            "topic": "3d-print-bridging",
+            "content": "追踪一根塑料丝的两个落点，再用切片路径改变自由跨距。",
+            "feasibility": "Prusa 原厂资料与独立论坛桥接问题。",
+            "disposition": "另集制作"
+          },
+          {
+            "topic": "fuel-nozzle-autostop",
+            "content": "从液面封住传感小孔追到气路和机械脱扣。",
+            "feasibility": "同型号旁路和复位未完整核对。",
+            "disposition": "继续研究"
+          }
+        ],
+        "portfolio": [
+          {
+            "topic": "washer-balance",
+            "role": "exploration",
+            "stock_hypothesis": "为什么一条湿浴巾会拖住脱水？",
+            "growth_hypothesis": "旋转拖把与皂液泵的历史绝对及相对归因提示可测试手边体验。观察生活经验能否产生分享并关注。",
+            "mechanical_discovery": "同重同速的两个滚筒对照偏载，回到降速重排和重新提速。",
+            "verification": "按抖音作品真实龄期采24、72、168小时播放、分享、收藏、归因关注、千播归因关注和非粉触达。小红书单独观察。"
+          },
+          {
+            "topic": "3d-print-bridging",
+            "role": "adjacent",
+            "stock_hypothesis": "喷嘴跑到半空，塑料怎么跨过去？",
+            "growth_hypothesis": "CoreXY 的喷头是可持续跟随的观察对象。复用跟踪方法，验证新问题能否同时吸引制造领域观众和普通观众。",
+            "mechanical_discovery": "追踪一根塑料丝的两个落点，再用切片路径改变自由跨距。",
+            "verification": "按抖音作品真实龄期采24、72、168小时播放、分享、收藏、归因关注、千播归因关注和非粉触达。小红书单独观察。"
+          },
+          {
+            "topic": "fuel-nozzle-autostop",
+            "role": "adjacent",
+            "stock_hypothesis": "加油枪的小孔怎样关掉主阀？",
+            "growth_hypothesis": "同场景的状态改变可能触发转述。",
+            "mechanical_discovery": "从液面封住传感小孔追到气路和机械脱扣。",
+            "verification": "按抖音作品真实龄期采24、72、168小时播放、分享、收藏、归因关注、千播归因关注和非粉触达。小红书单独观察。"
+          }
+        ],
+        "discovery": {
+          "candidate": {
+            "path": "discovery-receipt.json",
+            "sha256": "a5302fa5862aeaef47a1dbb0897e52a2708080dd05cc9d040d455b54676570c8"
+          },
+          "signals": {},
+          "origin": "original_exploration"
+        }
+      },
+      "account_evidence": {
+        "path": "account-evidence.json",
+        "sha256": "7098250a6d5897f5cf05caf3163989c23ef517d76862e3bc7d02942e48b50336"
+      }
+    },
+    "selection_domain": {
+      "primary": "家居生活",
+      "basis": "从舷窗定位湿浴巾",
+      "intended_audience": "对日常物品和技术背后的现象感兴趣的人"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "account-evidence.json",
+            "sha256": "7098250a6d5897f5cf05caf3163989c23ef517d76862e3bc7d02942e48b50336"
+          },
+          "location": "decision.operating_goal",
+          "finding": "旋转拖把与皂液泵的历史绝对及相对归因提示可测试手边体验。观察生活经验能否产生分享并关注。",
+          "implication": "旋转拖把与皂液泵的历史绝对及相对归因提示可测试手边体验。观察生活经验能否产生分享并关注。"
+        }
+      ],
+      "uncertainty": "中文同题可核播放、独立观众理解和实发归因 UNKNOWN。",
+      "hypothesis": "旋转拖把与皂液泵的历史绝对及相对归因提示可测试手边体验。观察生活经验能否产生分享并关注。",
+      "verification": "按抖音作品真实龄期采24、72、168小时播放、分享、收藏、归因关注、千播归因关注和非粉触达。小红书单独观察。",
+      "shot_ids": [
+        "washer",
+        "clock",
+        "reaction",
+        "speed",
+        "spread",
+        "retry",
+        "practical",
+        "return"
+      ]
+    }
+  },
+  "pacing": {
+    "washer": {
+      "watch_task": "从舷窗定位湿浴巾",
+      "camera_reason": "从舷窗定位湿浴巾",
+      "mechanical_event": "试转变慢并重新翻滚",
+      "exit_condition": "保留状态结果，再到下一观察。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "washer-proof",
+          "knowledge_id": "washer",
+          "discovery": "试转变慢并重新翻滚",
+          "evidence": "research.md",
+          "frames": [
+            6,
+            116
+          ],
+          "visual": {
+            "target": "从舷窗定位湿浴巾",
+            "action": "试转变慢并重新翻滚",
+            "payoff": "试转变慢并重新翻滚"
+          }
+        }
+      ]
+    },
+    "clock": {
+      "watch_task": "从同一前视角观察浴巾",
+      "camera_reason": "从同一前视角观察浴巾",
+      "mechanical_event": "偏心重团的方位随桶转动",
+      "exit_condition": "保留状态结果，再到下一观察。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "clock-proof",
+          "knowledge_id": "clock",
+          "discovery": "偏心重团的方位随桶转动",
+          "evidence": "research.md",
+          "frames": [
+            208,
+            318
+          ],
+          "visual": {
+            "target": "从同一前视角观察浴巾",
+            "action": "偏心重团的方位随桶转动",
+            "payoff": "偏心重团的方位随桶转动"
+          }
+        }
+      ]
+    },
+    "reaction": {
+      "watch_task": "同时看桶壁、色块和悬挂",
+      "camera_reason": "同时看桶壁、色块和悬挂",
+      "mechanical_event": "旋转偏载沿径向作用在外桶",
+      "exit_condition": "保留状态结果，再到下一观察。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "reaction-proof",
+          "knowledge_id": "reaction",
+          "discovery": "旋转偏载沿径向作用在外桶",
+          "evidence": "research.md",
+          "frames": [
+            507,
+            617
+          ],
+          "visual": {
+            "target": "同时看桶壁、色块和悬挂",
+            "action": "旋转偏载沿径向作用在外桶",
+            "payoff": "旋转偏载沿径向作用在外桶"
+          }
+        }
+      ]
+    },
+    "speed": {
+      "watch_task": "跟着左右两条力值标记",
+      "camera_reason": "跟着左右两条力值标记",
+      "mechanical_event": "相同质量和半径下偏心力四倍",
+      "exit_condition": "保留状态结果，再到下一观察。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "speed-proof",
+          "knowledge_id": "speed",
+          "discovery": "相同质量和半径下偏心力四倍",
+          "evidence": "research.md",
+          "frames": [
+            775,
+            885
+          ],
+          "visual": {
+            "target": "跟着左右两条力值标记",
+            "action": "相同质量和半径下偏心力四倍",
+            "payoff": "相同质量和半径下偏心力四倍"
+          }
+        }
+      ]
+    },
+    "spread": {
+      "watch_task": "比较两桶合力",
+      "camera_reason": "比较两桶合力",
+      "mechanical_event": "相对方向的力可以互相抵消",
+      "exit_condition": "保留状态结果，再到下一观察。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "spread-proof",
+          "knowledge_id": "spread",
+          "discovery": "相对方向的力可以互相抵消",
+          "evidence": "research.md",
+          "frames": [
+            1116,
+            1226
+          ],
+          "visual": {
+            "target": "比较两桶合力",
+            "action": "相对方向的力可以互相抵消",
+            "payoff": "相对方向的力可以互相抵消"
+          }
+        }
+      ]
+    },
+    "retry": {
+      "watch_task": "跟随衣物离开桶壁和再次贴壁",
+      "camera_reason": "跟随衣物离开桶壁和再次贴壁",
+      "mechanical_event": "重排有机会减小偏载",
+      "exit_condition": "保留状态结果，再到下一观察。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "retry-proof",
+          "knowledge_id": "retry",
+          "discovery": "重排有机会减小偏载",
+          "evidence": "research.md",
+          "frames": [
+            1448,
+            1558
+          ],
+          "visual": {
+            "target": "跟随衣物离开桶壁和再次贴壁",
+            "action": "重排有机会减小偏载",
+            "payoff": "重排有机会减小偏载"
+          }
+        }
+      ]
+    },
+    "practical": {
+      "watch_task": "看停稳时的舷窗和负载",
+      "camera_reason": "看停稳时的舷窗和负载",
+      "mechanical_event": "均匀放置后再开始",
+      "exit_condition": "保留状态结果，再到下一观察。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "practical-proof",
+          "knowledge_id": "practical",
+          "discovery": "均匀放置后再开始",
+          "evidence": "research.md",
+          "frames": [
+            1727,
+            1837
+          ],
+          "visual": {
+            "target": "看停稳时的舷窗和负载",
+            "action": "均匀放置后再开始",
+            "payoff": "均匀放置后再开始"
+          }
+        }
+      ]
+    },
+    "return": {
+      "watch_task": "透过舷窗看同一组衣物",
+      "camera_reason": "透过舷窗看同一组衣物",
+      "mechanical_event": "较均匀的负载一起随桶转动",
+      "exit_condition": "保留状态结果，再到下一观察。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "return-proof",
+          "knowledge_id": "return",
+          "discovery": "较均匀的负载一起随桶转动",
+          "evidence": "research.md",
+          "frames": [
+            2088,
+            2198
+          ],
+          "visual": {
+            "target": "透过舷窗看同一组衣物",
+            "action": "较均匀的负载一起随桶转动",
+            "payoff": "较均匀的负载一起随桶转动"
+          }
+        }
+      ]
+    }
+  },
+  "sounds": []
+}
