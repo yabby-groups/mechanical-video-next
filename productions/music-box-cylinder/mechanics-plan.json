@@ -125,6 +125,93 @@
           ]
         }
       }
+    },
+    "3b03dd7b6d98b66c730d944f12daaec61405113535c2b7c50b082bf008311e1a": {
+      "kind": "core",
+      "relations": {
+        "release": {
+          "channels": [
+            "rotation",
+            "pin_0",
+            "pin_1",
+            "pin_2",
+            "pin_3",
+            "pin_4",
+            "pin_5",
+            "pin_6",
+            "tooth_0",
+            "tooth_1",
+            "tooth_2",
+            "tooth_3",
+            "tooth_4"
+          ]
+        }
+      }
+    },
+    "b13497668a60caa66d5cbe944991c56d3d7b8f62e2b95cd240ffbf83273b27a8": {
+      "kind": "core",
+      "relations": {
+        "release": {
+          "channels": [
+            "rotation",
+            "pin_0",
+            "tooth_0",
+            "tooth_1",
+            "tooth_2",
+            "tooth_3",
+            "tooth_4"
+          ]
+        }
+      }
+    },
+    "c4718cf6ec4c91e00b07623ada1f651cb797ab12b4884accaf2c4971d8a6448d": {
+      "kind": "core",
+      "relations": {
+        "release": {
+          "channels": [
+            "rotation",
+            "pin_0",
+            "pin_1",
+            "tooth_0",
+            "tooth_1",
+            "tooth_2",
+            "tooth_3",
+            "tooth_4"
+          ]
+        }
+      }
+    },
+    "db08522849a1fff0ded475e83ab93fecfcfdcb97a8eedb98986a2db43cb8eb50": {
+      "kind": "core",
+      "relations": {
+        "release": {
+          "channels": [
+            "rotation",
+            "pin_0",
+            "pin_1",
+            "pin_2",
+            "pin_3",
+            "pin_4",
+            "pin_5",
+            "pin_6",
+            "tooth_0",
+            "tooth_1",
+            "tooth_2",
+            "tooth_3",
+            "tooth_4"
+          ]
+        }
+      }
+    },
+    "013b500ae57f85a1e10ece38cb72fc86af10d1a46678fde287dcf5676c76f6c3": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "fan_rotation"
+          ]
+        }
+      }
     }
   }
 }

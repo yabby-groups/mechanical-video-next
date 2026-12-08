@@ -90,6 +90,59 @@
           ]
         }
       }
+    },
+    "933bd24989ffe0355e0807c261b677b88806b42c05f97d41f8278aa12446c3ff": {
+      "kind": "core",
+      "relations": {
+        "road": {
+          "channels": [
+            "brightness",
+            "viewpoint"
+          ]
+        }
+      }
+    },
+    "cdacb7d51dbf0c4a3792d87e1a66ea498f970aec7cd61ce806cb1656a1e35c81": {
+      "kind": "core",
+      "relations": {
+        "array": {
+          "channels": [
+            "width"
+          ]
+        }
+      }
+    },
+    "744ab5bfd9f36f0c5d1a6d6a94701345259789c310cd617bc5fdc86840c336d3": {
+      "kind": "core",
+      "relations": {
+        "three_reflections": {
+          "channels": [
+            "return_length_fraction"
+          ]
+        }
+      }
+    },
+    "e604489fcee9851aa97584ca5d2e1239af1584d252367d61f166472a87592a10": {
+      "kind": "core",
+      "relations": {
+        "comparison": {
+          "channels": [
+            "mirror",
+            "return"
+          ]
+        }
+      }
+    },
+    "d57613facf55f8557833bb5fdf2a002a406f1a7a90f11ceb489937cb001e6794": {
+      "kind": "core",
+      "relations": {
+        "road": {
+          "channels": [
+            "brightness",
+            "viewpoint"
+          ]
+        }
+      }
     }
   }
 }
