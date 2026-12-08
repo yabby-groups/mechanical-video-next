@@ -37,7 +37,7 @@ def square_wave(draw, x0, x1, middle, periods, fraction, color):
             draw.line((left,high,left,low),fill=color,width=9)
 
 
-def panel(frame, trace_start, result_start):
+def panel(frame, trace_start, result_start, *, publication=False):
     image = Image.new('RGB', (WIDTH,HEIGHT), BACKGROUND)
     draw = ImageDraw.Draw(image)
     draw.rounded_rectangle((78,62,1842,932), radius=38, fill='#162f3c')
@@ -49,7 +49,7 @@ def panel(frame, trace_start, result_start):
         for i in range(round(118*progress(frame,15,135))):
             x = 148+i*13.57
             draw.line((x,653,x,758),fill=GOLD,width=4)
-        label(draw,148,800,'一秒窗口 · 密度示意',41,MUTED)
+        label(draw,148,800,'一秒窗口 · 振动密度' if publication else '一秒窗口 · 密度示意',41,MUTED)
     elif frame < result_start:
         label(draw,135,104,'用同一段时间数周期',55)
         left, right = 480, 1710
@@ -67,7 +67,7 @@ def panel(frame, trace_start, result_start):
             label(draw,790,786,'2 个周期',51,GOLD,anchor='mt')
             label(draw,1018,786,'→',55,WHITE,anchor='mt')
             label(draw,1285,786,'1 个周期',51,TEAL,anchor='mt')
-        label(draw,1735,104,'放慢示意',34,MUTED,anchor='rt')
+        label(draw,1735,104,'波形慢放' if publication else '放慢示意',34,MUTED,anchor='rt')
     else:
         label(draw,135,104,'连续减半 15 次',55)
         label(draw,145,286,'32,768 ÷ 2¹⁵',112,GOLD)
@@ -81,7 +81,7 @@ def panel(frame, trace_start, result_start):
     return image
 
 
-def render(path, frames, trace_start, result_start):
+def render(path, frames, trace_start, result_start, *, publication=False):
     path.parent.mkdir(parents=True,exist_ok=True)
     pending = path.with_suffix('.pending.mp4')
     command = ['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24',
@@ -89,7 +89,7 @@ def render(path, frames, trace_start, result_start):
                '-preset','fast','-crf','14','-pix_fmt','yuv420p','-movflags','+faststart',str(pending)]
     with subprocess.Popen(command,stdin=subprocess.PIPE) as encoder:
         for frame in range(frames):
-            encoder.stdin.write(panel(frame,trace_start,result_start).tobytes())
+            encoder.stdin.write(panel(frame,trace_start,result_start,publication=publication).tobytes())
         encoder.stdin.close()
         if encoder.wait():
             raise RuntimeError('Could not encode revised divider')
