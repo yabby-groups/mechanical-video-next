@@ -404,7 +404,7 @@
       "kind": "local",
       "title": "2026 年 12 月 6 日晚间双平台增长补采",
       "location": "../plans/operations-growth-review-20261206-followup.md",
-      "finding": "双平台已发游标卡尺。抖音首 7 小时 4,004 播、2 个归因关注。"
+      "finding": "双平台已发游标卡尺。首日数据用于提出后续创作假设，读数留在本地运营记录。"
     },
     "scissor_jack_research": {
       "kind": "local",
@@ -417,6 +417,18 @@
       "title": "热磁微型断路器选题与三维教学证据",
       "location": "../../productions/breaker/research.md",
       "finding": "ABB 数据表、单极拆解图和脱扣曲线支持外观与热磁功能，剖面接触及电弧为原理演示。"
+    },
+    "glass_drop_comparison": {
+      "kind": "local",
+      "title": "鲁珀特之泪外部作品实画与普通样本对照",
+      "location": "../../references/creative-cases.md#外部作品对照--玻璃的裂纹与洗衣机的震动",
+      "finding": "2026-12-08 核对 YouTube、B 站及抖音搜索，含两条实验原作的实画时码。发布时粉丝、中文平台同题转化与官方推荐 UNKNOWN。"
+    },
+    "glass_drop_stress": {
+      "kind": "url",
+      "title": "On the extraordinary strength of Prince Rupert’s drops",
+      "location": "https://doi.org/10.1063/1.4971339",
+      "finding": "论文摘要报告样本表层压应力为约 400–700 MPa，并解释头部的抗破裂表现。"
     }
   },
   "future": [
@@ -438,7 +450,8 @@
     "belt-tensioner",
     "selectric",
     "multi-filament",
-    "cassette-transport"
+    "cassette-transport",
+    "prince-ruperts-drop"
   ],
   "topics": [
     {
@@ -3158,6 +3171,40 @@
       "local_film": "output/rail-wheelset/火车过弯为什么能用同一根车轴-candidate.mp4",
       "local_film_on": "2026-12-08",
       "status_evidence": "正式入口生成 1080p 候选，有完整预演和机械运动核证。发布和独立视听验收待确认。"
+    },
+    {
+      "id": "prince-ruperts-drop",
+      "name": "鲁珀特之泪的裂纹",
+      "aliases": [
+        "鲁珀特之泪",
+        "玻璃泪滴"
+      ],
+      "status": "candidate",
+      "applications": [
+        "工业制造",
+        "办公文教"
+      ],
+      "principles": [
+        "材料成形"
+      ],
+      "question": "玻璃滴的粗头为什么能承压，细尾裂开却能让整滴碎掉？",
+      "sources": [
+        "glass_drop_comparison",
+        "glass_drop_stress"
+      ],
+      "audience": "对玻璃强度、破碎现象和日常材料好奇的观众",
+      "audience_evidence": "公开搜索可见对承载、原理和去尾的疑问。外部作品存在显著的传播规模差异。中文平台可比播放、同题官方推荐及本账号转化 UNKNOWN。",
+      "first_discovery": "同一滴玻璃的粗头和细尾保持位置参照，分别观察承压与从细尾开始的破碎。",
+      "depth": [
+        "玻璃快速冷却留下的内外残余应力",
+        "表层压应力怎样影响裂纹扩展",
+        "从尾端起裂后发生的全滴破碎"
+      ],
+      "technical_evidence": "使用论文与实验画面核对载荷和样本条件，原创示意保持裂纹起点和应力区独立可读。",
+      "production_risk": "区分硬度、抗破裂与断裂过程。延伸到平板钢化玻璃前补加载、应力和边缘条件证据。",
+      "portfolio_role": "材料科学探索",
+      "similar": [],
+      "understanding_difficulty": "先保留粗头与细尾两个参照，再把剖面应力的示意接到同一条裂纹。"
     }
   ]
 }
