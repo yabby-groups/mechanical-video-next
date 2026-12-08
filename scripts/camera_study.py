@@ -123,10 +123,11 @@ def render_data_clip(phase,version='C'):
              '-c:a','aac',silent],OUT/'silent.log')
     source=next(s for s in props['shots'] if s['id']=='slip')
     source.update(media=expose(raw,filehash(raw)),audio=expose(silent,filehash(silent)),
-                  information=data_information(phase) if version=='C' else [],
-                  scienceLabel='模型行程 · 非实测' if version=='C' else None)
+                  information=data_information(phase) if version=='C' else [])
+    source.pop('scienceLabel', None)
+    annotations = [model_travel_note(0, 373/30)] if version == 'C' else []
     props.update(title='轮缘与环带',fullframe_credit='',fullframe_caption='',shots=[source],cues=[],duration=373/30,
-                 text_layout_items=[])
+                 annotations=annotations,text_layout_items=[])
     path=OUT/f'{version}-data-{phase}.props.json'
     target=OUT/(f'{version}-preview-data-v2.mp4' if phase=='preview' else f'{version}-data-render.mp4')
     marker=target.with_suffix('.inputs.json')
@@ -216,6 +217,11 @@ def full_plan():
     writejson(OUT/'blueprint-compilation.json',result)
 
 
+def model_travel_note(start, end):
+    return dict(layer='auxiliary', text='模型行程 · 非实测', box=[1424, 288, 1856, 360],
+                start=start, end=end)
+
+
 def full_film(preview):
     """Use the same Remotion renderer and exact measured narration/cues as baseline."""
     from mechanical_video_next.remotion_build import render
@@ -224,10 +230,14 @@ def full_film(preview):
     # Native text/value components use the existing CJK font path and collision rules.
     # The earlier libass experiment is retained as failed evidence, never reused.
     media=OUT/('C-preview.mp4' if preview else 'C-native.mp4')
+    frame = 0
     for shot in props['shots']:
+        end = frame + round(shot['seconds'] * props['fps'])
         if shot['id']=='slip':
-            shot.update(media=expose(media,filehash(media)),information=data_information('preview' if preview else 'final'),
-                        scienceLabel='模型行程 · 非实测')
+            shot.update(media=expose(media,filehash(media)),information=data_information('preview' if preview else 'final'))
+            shot.pop('scienceLabel', None)
+            props.setdefault('annotations', []).append(model_travel_note(frame / props['fps'], end / props['fps']))
+        frame = end
     # Rebuild derived text receipts from current cues, rather than old copied labels.
     props['text_layout_items']=[item for item in props.get('text_layout_items',[]) if item.get('layer')!='subtitle']
     path=OUT/('animatic-v2.props.json' if preview else 'candidate.props.json')

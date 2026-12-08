@@ -1,0 +1,98 @@
+{
+  "before_sha256": "890e4451819d6c9bf538ac7231e2fe21fc3d60f3e558ede7d85fc083c98ec65d",
+  "after_sha256": "0d6ffcea9561d514d0024c63d7b079890c737210a0856d75f17c48c0ce3cd9a9",
+  "preview_sha256": "5c092a0413d8699a66d5966f835e26d33b7dcd2bc65e9fcef62bc2204bff31bc",
+  "frames": 2290,
+  "video_duration": "76.333333",
+  "aac_packets_sha256": "dfca58123f26b1b10217c7eb40fa0058fa0fa014903e6cf7cd5e75a32133a994",
+  "narration_sha256": "d7a5b3b7df046cc720043795c6eb23d692c8c30cc94612701a9f06bb5631351b",
+  "bgm_sha256": "5c2eb17207674638be801fb2e5b4afb7e0220592cf54419f038d69ff7228bfa1",
+  "pcm_sha256": "982fa58a3ba278d58af2c15f55913b66ebcef1c3bd75d7f6646f141df466ae3a",
+  "srt_sha256": "47ea072d2dfc8604cf3dbb96cb5c26577f65bf8b06849fd78c0b0482db977bce",
+  "mix_lufs": "-17.38",
+  "mix_true_peak": "-3.13",
+  "mechanical_status": "UNKNOWN",
+  "cut_points": [
+    {
+      "frames": [
+        355,
+        356
+      ],
+      "time_seconds": 11.866666666666667,
+      "shots": [
+        "listen",
+        "pluck"
+      ],
+      "shared_actions": [],
+      "decoded_source_status": "PASS",
+      "decoded_findings": [],
+      "visual_continuity": "UNKNOWN"
+    },
+    {
+      "frames": [
+        697,
+        698
+      ],
+      "time_seconds": 23.266666666666666,
+      "shots": [
+        "pluck",
+        "pitch"
+      ],
+      "shared_actions": [],
+      "decoded_source_status": "PASS",
+      "decoded_findings": [],
+      "visual_continuity": "UNKNOWN"
+    },
+    {
+      "frames": [
+        1064,
+        1065
+      ],
+      "time_seconds": 35.5,
+      "shots": [
+        "pitch",
+        "score"
+      ],
+      "shared_actions": [],
+      "decoded_source_status": "PASS",
+      "decoded_findings": [],
+      "visual_continuity": "UNKNOWN"
+    },
+    {
+      "frames": [
+        1589,
+        1590
+      ],
+      "time_seconds": 53.0,
+      "shots": [
+        "score",
+        "governor"
+      ],
+      "shared_actions": [],
+      "decoded_source_status": "PASS",
+      "decoded_findings": [],
+      "visual_continuity": "UNKNOWN"
+    },
+    {
+      "frames": [
+        1921,
+        1922
+      ],
+      "time_seconds": 64.06666666666666,
+      "shots": [
+        "governor",
+        "reprise"
+      ],
+      "shared_actions": [],
+      "decoded_source_status": "PASS",
+      "decoded_findings": [],
+      "visual_continuity": "UNKNOWN"
+    }
+  ],
+  "picture_sources_identical": 6,
+  "voice_segments_cached": 6,
+  "comparison_interval_seconds": [35.0, 53.6],
+  "phone_preview_samples_seconds": [36.5, 40.5, 45.5, 48.25],
+  "continuous_viewing": "UNKNOWN",
+  "subjective_listening": "UNKNOWN"
+}

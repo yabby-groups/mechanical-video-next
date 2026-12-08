@@ -2,7 +2,6 @@
 import hashlib
 import math
 from pathlib import Path
-import re
 import subprocess
 
 from .visual_narrative import located, nonempty
@@ -63,19 +62,6 @@ def validate_formal_duration(document, seconds, *, preview=False):
         raise ValueError(f'Formal film requires {messages[document[FORMAL_DURATION_FIELD]]}')
 PRESENTATION_STYLE = 'presentation_style'
 NATURAL_SCIENCE = 'natural_science'
-PRODUCTION_LABELS = frozenset({
-    '原理示意', '教学动画', '教学模型', '概念模型', '仅供演示',
-    '动画演示', '示意画面', '以下为演示', '3D 模型展示',
-    '教学演示', '教学级运动学', '模型示意', '数学模型',
-    '数据驱动动画', '物理仿真', '物理仿真回放', '教学装配',
-})
-CLASSROOM_OPENINGS = (
-    '下面我们来学习', '接下来进行原理演示', '这里使用一个教学模型',
-    '如动画所示', '这个示意图告诉我们', '现在我们介绍它的工作原理',
-)
-CREATIVE_OPENINGS = CLASSROOM_OPENINGS + (
-    '首先介绍', '接下来我们来看', '下面分析工作原理', '现在进入第二阶段', '综上所述',
-)
 AUDIENCE_DECISION = ('daily_context', 'opening_visual', 'viewer_takeaway', 'selection_rationale')
 CREATIVE_DECISION = AUDIENCE_DECISION + (
     'question', 'surprise', 'scientific_discovery', 'essential_3d', 'other_visuals',
@@ -84,31 +70,6 @@ CREATIVE_DECISION = AUDIENCE_DECISION + (
 CREATIVE_CHECKS = {
     'opening', 'visual_tasks', 'pace', 'everyday_connection', 'voice_and_sound', 'payoff',
 }
-
-
-def audience_caption(text):
-    """Remove standalone production tags while retaining concrete conditions."""
-    return ' · '.join(part for part in map(str.strip, re.split(r'[·｜|]', text))
-                      if part and part.strip(' ／/。') not in PRODUCTION_LABELS)
-
-
-def validate_audience_copy(row, *, creative=False):
-    openings = CREATIVE_OPENINGS if creative else CLASSROOM_OPENINGS
-    for line in row.get('narration', []):
-        if line.lstrip().startswith(openings):
-            raise ValueError(f'Rewrite classroom narration as a concrete scientific observation: {line}')
-    graphic = row.get('graphic', {})
-    science = row.get('science', {})
-    visible = [row.get(key) for key in ('title', 'subtitle', 'chapter', 'label', 'note', 'formula')]
-    visible += [graphic.get(key) for key in ('title', 'formula')]
-    visible += [value for item in graphic.get('items', []) for value in (item.get('label'), item.get('detail'))]
-    visible += list(row.get('subtitles', [])) + list(row.get('overlays', []))
-    visible += [item.get('text') for item in row.get('information', []) + row.get('annotations', [])]
-    visible += [mark.get('text') for mark in science.get('print_marks', [])]
-    for line in visible:
-        if isinstance(line, str) and any(part.strip(' ／/。') in PRODUCTION_LABELS
-                                        for part in re.split(r'[·｜|]', line)):
-            raise ValueError(f'Remove the standalone production label or explain the concrete limitation: {line}')
 
 
 DIMENSIONS = {'scientific_accuracy', 'mechanical_motion', 'visual_expression',

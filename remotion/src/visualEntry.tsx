@@ -1,6 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Composition, OffthreadVideo, Sequence, registerRoot, staticFile, useCurrentFrame} from 'remotion';
-import {TextOverlay, defaultTextStyle, TextStyle, Annotation, TextLayer, assertOverlayRegions, audienceCopy, openingTitle} from './TextOverlay';
+import {TextOverlay, defaultTextStyle, TextStyle, Annotation, TextLayer, assertOverlayRegions} from './TextOverlay';
 import {ShotInfo, ShotInformation, informationRegions, scienceBadge} from './ShotInformation';
 import {ChapterTransition, SplitScreen, VisualGraphic, VisualProps} from './VisualNarrative';
 import {EvidenceGraphic, type EvidenceGraphicSpec} from './EvidenceGraphic';
@@ -27,8 +27,8 @@ const Scene: React.FC<{shot: Shot; props: Props; start: number; last: boolean}> 
   const cues = p.cues.filter(c=>time>=c.start && time<c.end);
   if(cues.length>1) throw new Error('Overlapping subtitle cues');
   const legacy = p.presentation_style === 'legacy';
-  const title = openingTitle(p.title, frame+start, p.fps, legacy);
-  const auxiliary = shot.footage?.credit ?? (!scienceBadge(shot,legacy) ? (last && p.fullframe_credit) || audienceCopy(p.fullframe_caption,legacy) : undefined);
+  const title = legacy && p.title;
+  const auxiliary = shot.footage?.credit ?? (!scienceBadge(shot,legacy) ? (last && p.fullframe_credit) || (legacy && p.fullframe_caption) : undefined);
   const annotations = (p.annotations??[]).filter(a=>time>=a.start && time<a.end);
   const {graphic} = shot;
   const [x, y, w, h] = shot.crop ?? [0, 0, 1, 1];

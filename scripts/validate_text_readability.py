@@ -53,7 +53,7 @@ def main():
             label='', note='', seconds=1,media=f'cache/text-readability/{base.name}',kind='image',
             audio='cache/text-readability/audio.wav',accent='#ffffff')],
             cues=[dict(start=0,end=1,text=cue['text'])],duration=1,fps=30,width=1920,height=1080,
-            presentation='mechanism-fullframe',fullframe_caption='原理示意',
+            presentation='mechanism-fullframe',presentation_style='legacy',fullframe_caption='原理示意',
             annotations=[dict(layer='part', text='推块 / 送料 · 钉条 / 送料' if name=='chapter' else '驱动片 · 钉冠 · 钉脚 · 砧座',start=0,end=1)])
         props = prepare_text_props(props)
         (out/f'{name}.props.json').write_text(json.dumps(props,ensure_ascii=False))
