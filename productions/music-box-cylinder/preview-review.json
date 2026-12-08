@@ -1,0 +1,178 @@
+{
+  "media_sha256": "27a1daffd3b8503e8126621213a6577f3a4d84a2d40fc43d056a07699ebaa63b",
+  "retention_2s": {
+    "coverage": "sampled_picture",
+    "conclusion": "木盒、滚筒、钢梳清楚。旋律的实际首听感受 UNKNOWN。",
+    "evidence": [
+      {
+        "time_range": [
+          1,
+          1.04
+        ],
+        "observation": "木盒、滚筒、钢梳清楚。旋律的实际首听感受 UNKNOWN。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "retention_5s": {
+    "coverage": "sampled_picture",
+    "conclusion": "4.8 秒字幕点明八音盒，画面仍保留完整装置。",
+    "evidence": [
+      {
+        "time_range": [
+          4.8,
+          5
+        ],
+        "observation": "4.8 秒字幕点明八音盒，画面仍保留完整装置。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "opening_context": {
+    "product_context": {
+      "time_range": [
+        1,
+        4.8
+      ],
+      "observation": "木盒、钢梳和黄铜滚筒同框。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "mechanism_location": {
+      "time_range": [
+        11.83,
+        17.65
+      ],
+      "observation": "由同一木盒内的滚筒和钢梳切入一根齿尖与滚筒边缘。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "first_narration": {
+      "time_range": [
+        3.967,
+        11.072
+      ],
+      "observation": "字幕和语音槽提出旋律藏在哪里。",
+      "coverage": "text_timeline",
+      "status": "OBSERVED"
+    },
+    "muted_phone": {
+      "time_range": [
+        35.65,
+        52.9
+      ],
+      "observation": "35.65、44、51、52.9 秒的 384×216 取帧保留整块展开谱和读线。",
+      "coverage": "phone_sampled_picture",
+      "status": "OBSERVED"
+    },
+    "observation_time": "UNKNOWN",
+    "causal_order": "UNKNOWN",
+    "terminology": {
+      "time_range": [
+        3.967,
+        11.072
+      ],
+      "observation": "字幕使用八音盒和旋律定位对象与问题。",
+      "coverage": "text_timeline",
+      "status": "OBSERVED"
+    },
+    "phenomenon": {
+      "time_range": [
+        17.1,
+        17.65
+      ],
+      "observation": "17.10 秒凸点未到，17.43 秒露出，17.56 和 17.65 秒凸点与提亮的齿尖可辨。11.83→11.87 秒进入局部，23.23→23.27 秒返回整个钢梳。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    }
+  },
+  "knowledge_progression": {
+    "coverage": "sampled_picture",
+    "conclusion": "首次解释后增加独立问题，结尾回到开场的可见现象。",
+    "evidence": [
+      {
+        "time_range": [
+          17.1,
+          17.65
+        ],
+        "observation": "17.10 秒凸点未到，17.43 秒露出，17.56 和 17.65 秒凸点与提亮的齿尖可辨。11.83→11.87 秒进入局部，23.23→23.27 秒返回整个钢梳。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          35.45,
+          35.65
+        ],
+        "observation": "切入俯视后同框呈现滚筒、五根齿和整块展开谱。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          44,
+          52.9
+        ],
+        "observation": "移动横线穿过错开的点，同一排存在两点，共同呈现到达时序和并发。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          52.9,
+          53.2
+        ],
+        "observation": "从完整谱切到右侧风叶和齿轮，问题转向速度。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          65,
+          75
+        ],
+        "observation": "回到最初机位，字幕邀请寻找齿，75 秒没有字幕遮盖。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ],
+    "opportunities": [
+      {
+        "kind": "share",
+        "evidence": 2,
+        "reason": "可以展示整片展开谱，转述点的列决定音高，先后到达决定节奏。"
+      }
+    ]
+  },
+  "issues": [
+    {
+      "time_range": [
+        35.5,
+        53
+      ],
+      "finding": "旧版手机版的展开谱底部出界。",
+      "next_step": "抬高俯视机位并缩小谱板。",
+      "before_sha256": "aeb23090592ae8ce1ebb459460d3b894b2fbfbe130ca0d482f36ec6b2cdfc1fa",
+      "recheck": "新版 35.65、44、51、52.9 秒与手机取帧可见整个谱板和读线。",
+      "status": "FIXED"
+    },
+    {
+      "time_range": [
+        11.87,
+        23.27
+      ],
+      "finding": "此前的视角让凸点被齿尖遮挡，难看清谁先动。",
+      "next_step": "第二镜改为更侧的机位，让滚筒边缘和钢梳齿尖分离。",
+      "before_sha256": "90959929d3eb61c47c52e92ed24cc5a17bdc94494a38ec874c76581fdcfe53ed",
+      "recheck": "17.10 秒凸点未到，17.43 秒露出，17.56 和 17.65 秒凸点与提亮的齿尖可辨。11.83→11.87 秒进入局部，23.23→23.27 秒返回整个钢梳。",
+      "status": "FIXED"
+    }
+  ],
+  "coverage_gaps": {
+    "continuous_viewing": "关键时刻和相邻切点抽帧已查看。连续原速观看 UNKNOWN。",
+    "perceptual_listening": "实测时间轴与音轨可检查，主观实听 UNKNOWN。",
+    "audience_acceptance": "独立验收与实际观众反馈 UNKNOWN。"
+  }
+}
