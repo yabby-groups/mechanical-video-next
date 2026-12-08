@@ -395,6 +395,50 @@
       }
     }
   },
+  "migration": {
+    "topic": "suction-hook",
+    "local_film_on": "2026-12-09",
+    "candidate": {
+      "media": "output/suction-hook/suction-hook-candidate.mp4",
+      "sha256": "40f00f463905558f96f633c4ac4fc033532782f617d7f5d349379427763dca32",
+      "frames": 1391,
+      "fps": 30,
+      "resolution": [1920, 1080],
+      "seconds": 46.366667,
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "decoded_samples": 2225600,
+        "aac_packets_sha256": "c65ff64fb4552531418bfd3c61396cdf614f3fbd4f20c704efa61900ae0c9777",
+        "matches_revised_preview": true
+      },
+      "full_decode": "PASS",
+      "technical_status": "PASS",
+      "evaluated_motion_status": ["PASS", "PASS", "PASS", "PASS", "PASS", "PASS"],
+      "mechanical_status": "UNKNOWN"
+    },
+    "first_preview": {
+      "media": "output/suction-hook/suction-hook-first-preview-6.mp4",
+      "sha256": "8a1940e32733407aebfa9966ee270c4d5decd98256e8345f41b9172cbcac5cd5"
+    },
+    "revised_preview": {
+      "media": "output/suction-hook/suction-hook-preview-6.mp4",
+      "sha256": "39c8621191461d62677ecb5a39843980887cc9e7aab628b70c3e32164519b7d4"
+    },
+    "revised_preview_ending": {
+      "media": "work/suction-hook/episode/preview/ending-001041-39c8621191461d62.mp4",
+      "sha256": "2f540c7539cbe459d45ede72e45ee8e9b92f09603000850e6ae790185ccffa58",
+      "source_frames": [1041, 1391],
+      "last_narration_samples": [1673600, 1917440]
+    },
+    "encoded_picture_samples": {
+      "media": "docs/productions/evidence/ending-completeness-20261208/suction-hook-ending.webp",
+      "sha256": "0561cfba37674594b0264ae91bc3de123d22d9b3e380ef4fd8d4512a98e32ea6",
+      "seconds": [39.7, 41.0, 44.0, 46.3]
+    },
+    "platform_demand": "UNKNOWN"
+  },
   "continuous_original_speed_av": "UNKNOWN",
   "subjective_listening": "UNKNOWN",
   "independent_audience_acceptance": "UNKNOWN"
