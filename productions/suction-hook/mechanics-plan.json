@@ -1,0 +1,229 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "0b70351ee35a4ac60736bb9c6631cc65b86a0276d2732ac1a17203ebdac1e575"
+  },
+  "verifier_sha256": "6acd49d38bdc2a4ea4ecd370501988d7addc22bcaf01e8bb933344426d88507b",
+  "claims": {
+    "adhesion": {
+      "source": "https://www.ikea.com/us/en/p/tisken-hook-with-suction-cup-white-70381275/",
+      "quote": "片中演示把薄卡插到杯唇与玻璃之间",
+      "expectation": "同一玻璃参照中保持杯唇贴合、接触位置打开与最终移除。"
+    }
+  },
+  "shots": {
+    "0670e7605dc7c9de8a0103064f5c7e603d704320b9bfd2e249749e60145a59d2": {
+      "kind": "core",
+      "relations": {
+        "adhesion": {
+          "channels": [
+            "center_gap",
+            "edge_gap",
+            "resting_gap",
+            "flow"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "resting_gap": [
+                  0.007,
+                  0.009
+                ]
+              },
+              "hold_frames": 5
+            }
+          ]
+        }
+      }
+    },
+    "2c7f8b3b0285644f9c193b0f7eb6e302c5e1026721914b4ea6e4e274b97439e5": {
+      "kind": "core",
+      "relations": {
+        "adhesion": {
+          "channels": [
+            "center_gap",
+            "edge_gap",
+            "resting_gap",
+            "flow"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "center_gap": [
+                  0.35,
+                  0.43
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "center_gap": [
+                  0.116,
+                  0.121
+                ],
+                "resting_gap": [
+                  0.007,
+                  0.009
+                ]
+              },
+              "hold_frames": 5
+            }
+          ]
+        }
+      }
+    },
+    "4fbcd1ec1406a5b4f946944fd7e8ade716910ab5079d975d6592a38dc9b38acf": {
+      "kind": "core",
+      "relations": {
+        "adhesion": {
+          "channels": [
+            "center_gap",
+            "edge_gap",
+            "resting_gap",
+            "flow"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "center_gap": [
+                  0.116,
+                  0.121
+                ]
+              },
+              "hold_frames": 5
+            },
+            {
+              "ranges": {
+                "center_gap": [
+                  0.275,
+                  0.282
+                ],
+                "resting_gap": [
+                  0.007,
+                  0.009
+                ]
+              },
+              "hold_frames": 5
+            }
+          ]
+        }
+      }
+    },
+    "5e11561eefb91962f0e74b5c9daf2a26b0387d12ec2d54ff3189e0cb0ec58085": {
+      "kind": "core",
+      "relations": {
+        "adhesion": {
+          "channels": [
+            "center_gap",
+            "edge_gap",
+            "resting_gap",
+            "flow"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "center_gap": [
+                  0.275,
+                  0.282
+                ],
+                "resting_gap": [
+                  0.007,
+                  0.009
+                ]
+              },
+              "hold_frames": 5
+            }
+          ]
+        }
+      }
+    },
+    "8671ba31480d5963c447c2bfed75f8c072106281e18b319be85d6c13e270da0b": {
+      "kind": "core",
+      "relations": {
+        "adhesion": {
+          "channels": [
+            "center_gap",
+            "edge_gap",
+            "resting_gap",
+            "flow"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "edge_gap": [
+                  0.007,
+                  0.009
+                ],
+                "flow": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 5
+            },
+            {
+              "ranges": {
+                "edge_gap": [
+                  0.128,
+                  0.142
+                ],
+                "flow": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 12
+            },
+            {
+              "ranges": {
+                "edge_gap": [
+                  0.007,
+                  0.011
+                ],
+                "flow": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "a0e96cd4f0f3c9146ec0aa7f056febef45f638f309b02e9acc91fcaa4bbda8f3": {
+      "kind": "core",
+      "relations": {
+        "adhesion": {
+          "channels": [
+            "center_gap",
+            "edge_gap",
+            "resting_gap",
+            "flow"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "resting_gap": [
+                  0.007,
+                  0.009
+                ]
+              },
+              "hold_frames": 5
+            },
+            {
+              "ranges": {
+                "resting_gap": [
+                  0.918,
+                  0.931
+                ]
+              },
+              "hold_frames": 10
+            }
+          ]
+        }
+      }
+    }
+  }
+}

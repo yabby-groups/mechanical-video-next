@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "operations_as_of": "2026-12-06",
   "applications": [
     "工业制造",
@@ -441,6 +441,12 @@
       "title": "自行车尾部反光片的三面反射和返回范围",
       "location": "../../productions/bike-corner-reflector/research.md",
       "finding": "资料支持正交三面的回归反射和观察角的作用。用同灯换件及计算光路演示，实物亮度和范围为定性示意。"
+    },
+    "suction_hook_research": {
+      "kind": "local",
+      "title": "吸盘挂钩的压差、密封与插卡拆卸",
+      "location": "../../productions/suction-hook/research.md",
+      "finding": "原厂说明给出插卡拆卸方式，OpenStax 给出压强和静摩擦依据。结构、形变和进气路径采用定性示意。"
     }
   },
   "future": [
@@ -3278,6 +3284,36 @@
       "local_film": "output/bike-corner-reflector/bike-corner-reflector-candidate.mp4",
       "local_film_on": "2026-12-08",
       "status_evidence": "正式入口生成完整有声预演及 1080p 候选。连续原速观看、实听和独立验收待确认。"
+    },
+    {
+      "id": "suction-hook",
+      "name": "吸盘挂钩",
+      "aliases": [
+        "浴室吸盘挂钩",
+        "吸盘拆卸"
+      ],
+      "status": "completed",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "密封",
+        "摩擦耦合",
+        "力的转换"
+      ],
+      "question": "一张卡片怎么让吸盘松开？",
+      "sources": [
+        "suction_hook_research"
+      ],
+      "first_discovery": "吸盘杯心回弹，唇边仍贴在玻璃上，杯腔体积增大。",
+      "depth": [
+        "密封杯腔的压差如何产生",
+        "静摩擦如何托住手巾",
+        "卡片挑开杯唇，空气进入后手将挂钩取下"
+      ],
+      "local_film": "output/suction-hook/suction-hook-candidate.mp4",
+      "local_film_on": "2026-12-09",
+      "status_evidence": "正式入口生成完整有声预演、结尾有声尾段及 1080p 候选。连续原速观看、实听和独立验收待确认。"
     }
   ]
 }

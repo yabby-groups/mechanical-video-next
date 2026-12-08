@@ -1,0 +1,630 @@
+{
+  "plan": {
+    "frame_count": 1391,
+    "shots": [
+      {
+        "id": "towel",
+        "start_frame": 0,
+        "end_frame": 350,
+        "source_start_frame": 0,
+        "action_views": {
+          "towel": 0
+        }
+      },
+      {
+        "id": "press",
+        "start_frame": 350,
+        "end_frame": 575,
+        "source_start_frame": 0,
+        "action_views": {
+          "press": 0
+        }
+      },
+      {
+        "id": "rebound",
+        "start_frame": 575,
+        "end_frame": 825,
+        "source_start_frame": 0,
+        "action_views": {
+          "rebound": 0
+        }
+      },
+      {
+        "id": "pressure",
+        "start_frame": 825,
+        "end_frame": 1041,
+        "source_start_frame": 0,
+        "action_views": {
+          "pressure": 0
+        }
+      },
+      {
+        "id": "card",
+        "start_frame": 1041,
+        "end_frame": 1275,
+        "source_start_frame": 0,
+        "action_views": {
+          "card": 0
+        }
+      },
+      {
+        "id": "remove",
+        "start_frame": 1275,
+        "end_frame": 1391,
+        "source_start_frame": 0,
+        "action_views": {
+          "remove": 0
+        },
+        "silence_reason": "让手与杯从贴合走到明确分离，保留玻璃参照"
+      }
+    ],
+    "actions": [
+      {
+        "id": "towel",
+        "start_frame": 0,
+        "end_frame": 350,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "4ab17eb52b5e9071dfdb00e5e35acfd3647e9667939744e35f578b23c974dcb1"
+        },
+        "start_state": "同一玻璃上挂着手巾",
+        "end_state": "整只挂钩靠圆形吸盘贴在玻璃上",
+        "curve": "30 fps 连续几何姿态",
+        "constraints": "依据原厂外形与操作。截面、变形和压力仅作定性解释。"
+      },
+      {
+        "id": "press",
+        "start_frame": 350,
+        "end_frame": 575,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "4ab17eb52b5e9071dfdb00e5e35acfd3647e9667939744e35f578b23c974dcb1"
+        },
+        "start_state": "从侧面看杯腔缩小",
+        "end_state": "杯心靠近玻璃，杯口贴合",
+        "curve": "30 fps 连续几何姿态",
+        "constraints": "依据原厂外形与操作。截面、变形和压力仅作定性解释。"
+      },
+      {
+        "id": "rebound",
+        "start_frame": 575,
+        "end_frame": 825,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "4ab17eb52b5e9071dfdb00e5e35acfd3647e9667939744e35f578b23c974dcb1"
+        },
+        "start_state": "同时看杯心和唇边",
+        "end_state": "杯心回升而四周仍贴合，封闭空气体积增大",
+        "curve": "30 fps 连续几何姿态",
+        "constraints": "依据原厂外形与操作。截面、变形和压力仅作定性解释。"
+      },
+      {
+        "id": "pressure",
+        "start_frame": 825,
+        "end_frame": 1041,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "4ab17eb52b5e9071dfdb00e5e35acfd3647e9667939744e35f578b23c974dcb1"
+        },
+        "start_state": "对照杯腔内外的压力方向",
+        "end_state": "外侧压力较大，向玻璃压紧",
+        "curve": "30 fps 连续几何姿态",
+        "constraints": "依据原厂外形与操作。截面、变形和压力仅作定性解释。"
+      },
+      {
+        "id": "card",
+        "start_frame": 1041,
+        "end_frame": 1275,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "4ab17eb52b5e9071dfdb00e5e35acfd3647e9667939744e35f578b23c974dcb1"
+        },
+        "start_state": "沿橙色卡追到进气的杯唇",
+        "end_state": "卡端抬起杯唇，形成外界到腔内的路径",
+        "curve": "30 fps 连续几何姿态",
+        "constraints": "依据原厂外形与操作。截面、变形和压力仅作定性解释。"
+      },
+      {
+        "id": "remove",
+        "start_frame": 1275,
+        "end_frame": 1391,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "4ab17eb52b5e9071dfdb00e5e35acfd3647e9667939744e35f578b23c974dcb1"
+        },
+        "start_state": "看圆盖离开玻璃后的位置",
+        "end_state": "手接住已经松开的吸盘并与玻璃分离",
+        "curve": "30 fps 连续几何姿态",
+        "constraints": "依据原厂外形与操作。截面、变形和压力仅作定性解释。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "这个挂钩按在玻璃上，就能挂住手巾。往外拔还挺紧，一张卡片却能让它松开。差别在哪儿？",
+        "start_frame": 4,
+        "deadline_frame": 336,
+        "knowledge_ids": [
+          "towel"
+        ],
+        "subtitles": [
+          {
+            "text": "这个挂钩按在玻璃上，就能挂住手巾。",
+            "offset_samples": 0
+          },
+          {
+            "text": "往外拔还挺紧，",
+            "offset_samples": 200000
+          },
+          {
+            "text": "一张卡片却能让它松开。差别在哪儿？",
+            "offset_samples": 294400
+          }
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "把吸盘从侧面剖开。按下去时，软边被压平，里面一部分空气从边缘挤出去。",
+        "start_frame": 354,
+        "deadline_frame": 565,
+        "knowledge_ids": [
+          "press"
+        ],
+        "subtitles": [
+          {
+            "text": "把吸盘从侧面剖开。",
+            "offset_samples": 0
+          },
+          {
+            "text": "按下去时，软边被压平，",
+            "offset_samples": 86400
+          },
+          {
+            "text": "里面一部分空气从边缘挤出去。",
+            "offset_samples": 193600
+          }
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "一松手，吸盘中间想弹回来，边缘仍贴在玻璃上。里面的空气占了更大的地方，压强就降下来。",
+        "start_frame": 580,
+        "deadline_frame": 816,
+        "knowledge_ids": [
+          "rebound"
+        ],
+        "subtitles": [
+          {
+            "text": "一松手，吸盘中间想弹回来，",
+            "offset_samples": 0
+          },
+          {
+            "text": "边缘仍贴在玻璃上。",
+            "offset_samples": 104000
+          },
+          {
+            "text": "里面的空气占了更大的地方，压强就降下来。",
+            "offset_samples": 188800
+          }
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "外面的空气把吸盘压向玻璃。贴得越稳，接触面就越能靠摩擦抵住手巾往下拉的力。",
+        "start_frame": 830,
+        "deadline_frame": 1033,
+        "knowledge_ids": [
+          "pressure"
+        ],
+        "subtitles": [
+          {
+            "text": "外面的空气把吸盘压向玻璃。",
+            "offset_samples": 0
+          },
+          {
+            "text": "贴得越稳，接触面就越能",
+            "offset_samples": 126400
+          },
+          {
+            "text": "靠摩擦抵住手巾往下拉的力。",
+            "offset_samples": 204800
+          }
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "试试从边上插卡片。它只挑起一小段软边，给空气开了一条路。",
+        "start_frame": 1046,
+        "deadline_frame": 1204,
+        "knowledge_ids": [
+          "card"
+        ],
+        "subtitles": [
+          {
+            "text": "试试从边上插卡片。",
+            "offset_samples": 0
+          },
+          {
+            "text": "它只挑起一小段软边，给空气开了一条路。",
+            "offset_samples": 88000
+          }
+        ]
+      }
+    ]
+  },
+  "creative": {
+    "question": "一张卡片怎么让吸盘松开？",
+    "phenomenon": "同一玻璃上挂着手巾",
+    "decision": "手接住已经松开的吸盘并与玻璃分离",
+    "research": {
+      "path": "research.md",
+      "sha256": "0b70351ee35a4ac60736bb9c6631cc65b86a0276d2732ac1a17203ebdac1e575"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "de413c32e59f5f557f313165e198bdd11ff01a5aa7db2e9ce6f27cb38b41298a"
+    },
+    "discoveries": [
+      {
+        "id": "towel",
+        "discovery": "整只挂钩靠圆形吸盘贴在玻璃上",
+        "relevance": "同一玻璃上挂着手巾",
+        "limitations": "基于资料的定性动画。真实尺寸、压差及载荷 UNKNOWN。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0b70351ee35a4ac60736bb9c6631cc65b86a0276d2732ac1a17203ebdac1e575",
+            "source": "https://www.ikea.com/us/en/p/tisken-hook-with-suction-cup-white-70381275/",
+            "position": "产品与压差、选定的解释内容"
+          }
+        ]
+      },
+      {
+        "id": "press",
+        "discovery": "杯心靠近玻璃，杯口贴合",
+        "relevance": "从侧面看杯腔缩小",
+        "limitations": "基于资料的定性动画。真实尺寸、压差及载荷 UNKNOWN。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0b70351ee35a4ac60736bb9c6631cc65b86a0276d2732ac1a17203ebdac1e575",
+            "source": "https://www.ikea.com/us/en/p/tisken-hook-with-suction-cup-white-70381275/",
+            "position": "产品与压差、选定的解释内容"
+          }
+        ]
+      },
+      {
+        "id": "rebound",
+        "discovery": "杯心回升而四周仍贴合，封闭空气体积增大",
+        "relevance": "同时看杯心和唇边",
+        "limitations": "基于资料的定性动画。真实尺寸、压差及载荷 UNKNOWN。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0b70351ee35a4ac60736bb9c6631cc65b86a0276d2732ac1a17203ebdac1e575",
+            "source": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure",
+            "position": "产品与压差、选定的解释内容"
+          }
+        ]
+      },
+      {
+        "id": "pressure",
+        "discovery": "外侧压力较大，向玻璃压紧",
+        "relevance": "对照杯腔内外的压力方向",
+        "limitations": "基于资料的定性动画。真实尺寸、压差及载荷 UNKNOWN。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0b70351ee35a4ac60736bb9c6631cc65b86a0276d2732ac1a17203ebdac1e575",
+            "source": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+            "position": "产品与压差、选定的解释内容"
+          }
+        ]
+      },
+      {
+        "id": "card",
+        "discovery": "卡端抬起杯唇，形成外界到腔内的路径",
+        "relevance": "沿橙色卡追到进气的杯唇",
+        "limitations": "基于资料的定性动画。真实尺寸、压差及载荷 UNKNOWN。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0b70351ee35a4ac60736bb9c6631cc65b86a0276d2732ac1a17203ebdac1e575",
+            "source": "https://www.ikea.com/us/en/p/tisken-hook-with-suction-cup-white-70381275/",
+            "position": "产品与压差、选定的解释内容"
+          }
+        ]
+      },
+      {
+        "id": "remove",
+        "discovery": "手接住已经松开的吸盘并与玻璃分离",
+        "relevance": "看圆盖离开玻璃后的位置",
+        "limitations": "基于资料的定性动画。真实尺寸、压差及载荷 UNKNOWN。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "0b70351ee35a4ac60736bb9c6631cc65b86a0276d2732ac1a17203ebdac1e575",
+            "source": "https://www.ikea.com/us/en/p/tisken-hook-with-suction-cup-white-70381275/",
+            "position": "产品与压差、选定的解释内容"
+          }
+        ]
+      }
+    ],
+    "operations": {
+      "observations": [],
+      "uncertainty": "本题直接需求、平台同题查重、非粉分层与理解 UNKNOWN。",
+      "hypothesis": "观众看见薄卡打开杯唇后，能向朋友转述进气和吸盘松开的关系。",
+      "verification": "经授权发布后，在抖音比较 24、72、168 小时的同龄归因关注与分享，小红书分别记录。",
+      "shot_ids": [
+        "card",
+        "remove"
+      ]
+    },
+    "topic_selection": {
+      "decision": {
+        "topic": "suction-hook",
+        "mode": "exploration",
+        "decided_at": "2026-12-08T20:25:00+08:00",
+        "stock_hypothesis": "日用品与拆解受众可接上片头手巾的用途。",
+        "growth_hypothesis": "观众看见薄卡打开杯唇后，能向朋友转述进气和吸盘松开的关系。",
+        "verification": "经授权发布后，在抖音比较 24、72、168 小时的同龄归因关注与分享，小红书分别记录。",
+        "uncertainty": "本题直接需求、平台同题查重、非粉分层与理解 UNKNOWN。",
+        "compared": [
+          {
+            "topic": "suction-hook",
+            "content": "吸盘贴住玻璃与进气解除压差可以分别看到",
+            "feasibility": "原厂有同款用卡取下说明，外形和关键动作可重建。",
+            "disposition": "选入 12 月 9 日制作安排"
+          },
+          {
+            "topic": "fuel-nozzle-shutoff",
+            "content": "信号孔进液后自动切断油流",
+            "feasibility": "已找到操作手册，同型号内部流路实证不足。",
+            "disposition": "暂缓选题"
+          }
+        ]
+      }
+    }
+  },
+  "pacing": {
+    "towel": {
+      "watch_task": "同一玻璃上挂着手巾",
+      "camera_reason": "玻璃、杯轮廓与手巾同框",
+      "mechanical_event": "整只挂钩靠圆形吸盘贴在玻璃上",
+      "exit_condition": "整只挂钩靠圆形吸盘贴在玻璃上清晰可见",
+      "events": [
+        {
+          "id": "towel-use",
+          "kind": "output",
+          "frames": [
+            12,
+            93
+          ],
+          "opening": true,
+          "description": "同一玻璃上挂着手巾",
+          "action_id": "towel"
+        }
+      ],
+      "observation": [
+        {
+          "frames": [
+            12,
+            145
+          ],
+          "task": "同一玻璃上挂着手巾",
+          "evidence": "整只挂钩靠圆形吸盘贴在玻璃上"
+        }
+      ],
+      "increments": [
+        {
+          "id": "towel-observed",
+          "knowledge_id": "towel",
+          "discovery": "整只挂钩靠圆形吸盘贴在玻璃上",
+          "evidence": "research.md",
+          "frames": [
+            12,
+            145
+          ],
+          "visual": {
+            "target": "同一玻璃上挂着手巾",
+            "action": "整只挂钩靠圆形吸盘贴在玻璃上",
+            "payoff": "整只挂钩靠圆形吸盘贴在玻璃上",
+            "action_id": "towel"
+          }
+        }
+      ]
+    },
+    "press": {
+      "watch_task": "从侧面看杯腔缩小",
+      "camera_reason": "正侧剖面让杯腔厚度可比较",
+      "mechanical_event": "杯心靠近玻璃，杯口贴合",
+      "exit_condition": "杯心靠近玻璃，杯口贴合清晰可见",
+      "events": [],
+      "observation": [
+        {
+          "frames": [
+            402,
+            487
+          ],
+          "task": "从侧面看杯腔缩小",
+          "evidence": "杯心靠近玻璃，杯口贴合"
+        }
+      ],
+      "increments": [
+        {
+          "id": "press-observed",
+          "knowledge_id": "press",
+          "discovery": "杯心靠近玻璃，杯口贴合",
+          "evidence": "research.md",
+          "frames": [
+            402,
+            487
+          ],
+          "visual": {
+            "target": "从侧面看杯腔缩小",
+            "action": "杯心靠近玻璃，杯口贴合",
+            "payoff": "杯心靠近玻璃，杯口贴合",
+            "action_id": "press"
+          }
+        }
+      ]
+    },
+    "rebound": {
+      "watch_task": "同时看杯心和唇边",
+      "camera_reason": "和压下镜头共享侧面参照",
+      "mechanical_event": "杯心回升而四周仍贴合，封闭空气体积增大",
+      "exit_condition": "杯心回升而四周仍贴合，封闭空气体积增大清晰可见",
+      "events": [],
+      "observation": [
+        {
+          "frames": [
+            630,
+            712
+          ],
+          "task": "同时看杯心和唇边",
+          "evidence": "杯心回升而四周仍贴合，封闭空气体积增大"
+        }
+      ],
+      "increments": [
+        {
+          "id": "rebound-observed",
+          "knowledge_id": "rebound",
+          "discovery": "杯心回升而四周仍贴合，封闭空气体积增大",
+          "evidence": "research.md",
+          "frames": [
+            630,
+            712
+          ],
+          "visual": {
+            "target": "同时看杯心和唇边",
+            "action": "杯心回升而四周仍贴合，封闭空气体积增大",
+            "payoff": "杯心回升而四周仍贴合，封闭空气体积增大",
+            "action_id": "rebound"
+          }
+        }
+      ]
+    },
+    "pressure": {
+      "watch_task": "对照杯腔内外的压力方向",
+      "camera_reason": "剖视中同时辨认两侧箭头",
+      "mechanical_event": "外侧压力较大，向玻璃压紧",
+      "exit_condition": "外侧压力较大，向玻璃压紧清晰可见",
+      "events": [],
+      "observation": [
+        {
+          "frames": [
+            925,
+            1020
+          ],
+          "task": "对照杯腔内外的压力方向",
+          "evidence": "外侧压力较大，向玻璃压紧"
+        }
+      ],
+      "increments": [
+        {
+          "id": "pressure-observed",
+          "knowledge_id": "pressure",
+          "discovery": "外侧压力较大，向玻璃压紧",
+          "evidence": "research.md",
+          "frames": [
+            925,
+            1020
+          ],
+          "visual": {
+            "target": "对照杯腔内外的压力方向",
+            "action": "外侧压力较大，向玻璃压紧",
+            "payoff": "外侧压力较大，向玻璃压紧",
+            "action_id": "pressure"
+          }
+        }
+      ]
+    },
+    "card": {
+      "watch_task": "沿橙色卡追到进气的杯唇",
+      "camera_reason": "放大杯唇上沿与玻璃的缝",
+      "mechanical_event": "卡端抬起杯唇，形成外界到腔内的路径",
+      "exit_condition": "卡端抬起杯唇，形成外界到腔内的路径清晰可见",
+      "events": [
+        {
+          "id": "air-path-answer",
+          "kind": "answer",
+          "frames": [
+            1191,
+            1219
+          ],
+          "description": "卡端抬起杯唇，形成外界到腔内的路径"
+        }
+      ],
+      "observation": [
+        {
+          "frames": [
+            1176,
+            1238
+          ],
+          "task": "沿橙色卡追到进气的杯唇",
+          "evidence": "卡端抬起杯唇，形成外界到腔内的路径"
+        }
+      ],
+      "increments": [
+        {
+          "id": "card-observed",
+          "knowledge_id": "card",
+          "discovery": "卡端抬起杯唇，形成外界到腔内的路径",
+          "evidence": "research.md",
+          "frames": [
+            1176,
+            1238
+          ],
+          "visual": {
+            "target": "沿橙色卡追到进气的杯唇",
+            "action": "卡端抬起杯唇，形成外界到腔内的路径",
+            "payoff": "卡端抬起杯唇，形成外界到腔内的路径",
+            "action_id": "card"
+          }
+        }
+      ]
+    },
+    "remove": {
+      "watch_task": "看圆盖离开玻璃后的位置",
+      "camera_reason": "同镜看两者间距由薄到明显",
+      "mechanical_event": "手接住已经松开的吸盘并与玻璃分离",
+      "exit_condition": "手接住已经松开的吸盘并与玻璃分离清晰可见",
+      "events": [],
+      "observation": [
+        {
+          "frames": [
+            1328,
+            1390
+          ],
+          "task": "看圆盖离开玻璃后的位置",
+          "evidence": "手接住已经松开的吸盘并与玻璃分离"
+        }
+      ],
+      "increments": [
+        {
+          "id": "remove-observed",
+          "knowledge_id": "remove",
+          "discovery": "手接住已经松开的吸盘并与玻璃分离",
+          "evidence": "research.md",
+          "frames": [
+            1328,
+            1390
+          ],
+          "visual": {
+            "target": "看圆盖离开玻璃后的位置",
+            "action": "手接住已经松开的吸盘并与玻璃分离",
+            "payoff": "手接住已经松开的吸盘并与玻璃分离",
+            "action_id": "remove"
+          }
+        }
+      ]
+    }
+  },
+  "sounds": []
+}

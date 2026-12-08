@@ -1,0 +1,229 @@
+{
+  "media_sha256": "39c8621191461d62677ecb5a39843980887cc9e7aab628b70c3e32164519b7d4",
+  "retention_2s": {
+    "coverage": "sampled_picture",
+    "conclusion": "玻璃、挂钩和毛巾同框，先建立挂钩的用途。",
+    "evidence": [
+      {
+        "time_range": [
+          1,
+          1.2
+        ],
+        "observation": "圆盖、挂钩和浅色毛巾分得开。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "retention_5s": {
+    "coverage": "sampled_picture",
+    "conclusion": "卡片与吸盘上沿构成可辨认的操作关系。",
+    "evidence": [
+      {
+        "time_range": [
+          3.8,
+          4.8
+        ],
+        "observation": "橙色薄卡靠近米白圆盖。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "opening_context": {
+    "product_context": {
+      "time_range": [
+        1,
+        2
+      ],
+      "observation": "玻璃上的圆盖挂钩旁有毛巾，挂载用途可辨。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "phenomenon": {
+      "time_range": [
+        3.8,
+        5
+      ],
+      "observation": "薄卡靠近圆盖上沿，画面给出准备从边缘操作的参照。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "mechanism_location": {
+      "time_range": [
+        12,
+        12.2
+      ],
+      "observation": "侧剖保留圆盖、玻璃与青色杯唇，可对应回整件。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "first_narration": {
+      "time_range": [
+        0.2,
+        7.9
+      ],
+      "observation": "旁白与可见字幕用薄卡怎样松开同一只挂钩建立问题。",
+      "coverage": "text_timeline",
+      "status": "OBSERVED"
+    },
+    "muted_phone": {
+      "time_range": [
+        31.2,
+        31.3
+      ],
+      "observation": "手机宽度样帧上，两组相反方向的箭头与杯腔位置可辨。",
+      "coverage": "phone_sampled_picture",
+      "status": "OBSERVED"
+    }
+  },
+  "knowledge_progression": {
+    "coverage": "sampled_picture",
+    "conclusion": "同一个吸盘经历贴壁、回弹、进气、完整取下。",
+    "evidence": [
+      {
+        "time_range": [
+          12,
+          12.2
+        ],
+        "observation": "侧剖可定位吸盘杯腔。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          21,
+          21.1
+        ],
+        "observation": "向玻璃压近的杯心与留下的杯唇同框。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          28,
+          28.2
+        ],
+        "observation": "侧剖可见回弹后杯腔。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          31.2,
+          31.3
+        ],
+        "observation": "两组箭头依附各自区域，方向相反。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          39.7,
+          41.2
+        ],
+        "observation": "卡尖到上沿，随后出现杯唇缝隙和进气示意线。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          44,
+          46.3
+        ],
+        "observation": "手承接圆盖，末段能辨认整个吸盘与玻璃之间的间距。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "ending": {
+    "coverage": "sampled_picture",
+    "conclusion": "字幕让位后先看见掀唇进气，再看到挂钩完全离壁。结尾声画体验 UNKNOWN。",
+    "evidence": [
+      {
+        "time_range": [
+          37.5,
+          37.6
+        ],
+        "observation": "橙卡从上方朝杯唇靠近。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          39.7,
+          39.8
+        ],
+        "observation": "橙卡到达上沿。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          41,
+          41.2
+        ],
+        "observation": "青色线跨过唇边缝隙，标出空气进杯腔。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          42.7,
+          42.8
+        ],
+        "observation": "切回完整外形，可将局部操作放回玻璃上的挂钩。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          44,
+          44.1
+        ],
+        "observation": "手托住圆盖。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          45.2,
+          46.3
+        ],
+        "observation": "吸盘完整离壁，间隙和玻璃上的阴影将两者分开。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "issues": [
+    {
+      "time_range": [
+        11.66,
+        32
+      ],
+      "finding": "初版剖面透过前景玻璃观察，杯心与壁面的相对位置难辨。",
+      "next_step": "切开相机侧的玻璃，用侧向机位和杯唇色差区分杯腔。",
+      "status": "FIXED",
+      "before_sha256": "8a1940e32733407aebfa9966ee270c4d5decd98256e8345f41b9172cbcac5cd5",
+      "recheck": "12.0、21.0、28.0 秒及 31.2 秒手机取帧可定位杯腔、压贴、回弹与压力示意。"
+    },
+    {
+      "time_range": [
+        42.5,
+        46.3
+      ],
+      "finding": "初版取下的离壁距离与背景重合，结果难辨。",
+      "next_step": "只调整尾镜机位，让手、圆盖与玻璃形成可见的侧向关系。",
+      "status": "FIXED",
+      "before_sha256": "8a1940e32733407aebfa9966ee270c4d5decd98256e8345f41b9172cbcac5cd5",
+      "recheck": "44.0 秒手承接，45.2–46.3 秒整件与玻璃分离。"
+    }
+  ],
+  "coverage_gaps": {
+    "continuous_viewing": "已查看修订预演的全片分段取样及手机版。连续原速观看 UNKNOWN。",
+    "perceptual_listening": "只核对编码音轨及对白实测时间，主观听审、配乐与情绪的共同收束 UNKNOWN。",
+    "audience_acceptance": "独立审核和真实观众理解 UNKNOWN。"
+  }
+}
