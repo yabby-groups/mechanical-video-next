@@ -1,0 +1,226 @@
+{
+  "media_sha256": "223fb22c6c01b1347b5291287bff85a70b42a225b391ed63612c4858c10f28f5",
+  "retention_2s": {
+    "coverage": "sampled_picture",
+    "conclusion": "约 2 秒已出现面板状态变化。",
+    "evidence": [
+      {
+        "time_range": [
+          0.65,
+          1.97
+        ],
+        "observation": "产品名、成排拨杆和红绿指示同框。",
+        "coverage": "phone_sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "retention_5s": {
+    "coverage": "sampled_picture",
+    "conclusion": "拨杆停在跳闸后位置，字幕将同一物品的快慢反差说完整。",
+    "evidence": [
+      {
+        "time_range": [
+          0.65,
+          5.0
+        ],
+        "observation": "配电箱一排拨杆中只有中间一只翻下，指示标志从红变绿。",
+        "coverage": "phone_sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "opening_context": {
+    "product_context": {
+      "time_range": [
+        0.65,
+        5.0
+      ],
+      "observation": "配电箱一排拨杆中只有中间一只翻下，指示标志从红变绿。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "first_narration": "UNKNOWN",
+    "phenomenon": {
+      "time_range": [
+        0.65,
+        5.0
+      ],
+      "observation": "配电箱一排拨杆中只有中间一只翻下，指示标志从红变绿。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "mechanism_location": {
+      "time_range": [
+        7.85,
+        14.1
+      ],
+      "observation": "保留带拨杆的阶梯壳边，先见分离的银色触点，再见动触点落到固定触点。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "terminology": {
+      "time_range": [
+        20.5,
+        29.9
+      ],
+      "observation": "双金属片脱离其余机构单独出现，底端和受热前虚线固定，顶端左移。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "muted_phone": {
+      "time_range": [
+        35,
+        36.9
+      ],
+      "observation": "右边的金属片自由端从接近金色脱扣杆转为贴住杆，银色触点打开。",
+      "coverage": "phone_sampled_picture",
+      "status": "OBSERVED"
+    },
+    "observation_time": "UNKNOWN",
+    "causal_order": "UNKNOWN",
+    "interaction": "UNKNOWN"
+  },
+  "knowledge_progression": {
+    "coverage": "sampled_picture",
+    "conclusion": "从配电箱进触点，热和磁各自交付分闸，再跟分离的触点到灭弧栅。",
+    "evidence": [
+      {
+        "time_range": [
+          0.65,
+          5.0
+        ],
+        "observation": "配电箱一排拨杆中只有中间一只翻下，指示标志从红变绿。",
+        "coverage": "phone_sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          7.85,
+          14.1
+        ],
+        "observation": "保留带拨杆的阶梯壳边，先见分离的银色触点，再见动触点落到固定触点。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          20.5,
+          29.9
+        ],
+        "observation": "双金属片脱离其余机构单独出现，底端和受热前虚线固定，顶端左移。",
+        "coverage": "phone_sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          35,
+          36.9
+        ],
+        "observation": "右边的金属片自由端从接近金色脱扣杆转为贴住杆，银色触点打开。",
+        "coverage": "phone_sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          41.5,
+          46.2
+        ],
+        "observation": "用相同机位观察左侧铁芯位移，同一对触点张开，右侧薄片仍直。",
+        "coverage": "phone_sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          50.9,
+          58.8
+        ],
+        "observation": "触点间出现亮弧，弧光进入栅片后分为板间数段，最后消退。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          69,
+          73.8
+        ],
+        "observation": "回到完整壳体，拨杆与绿色指示窗保持在开断状态。",
+        "coverage": "phone_sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "issues": [
+    {
+      "time_range": [
+        7.85,
+        10.15
+      ],
+      "finding": "首版提问末段仍停在面板。",
+      "next_step": "约 7.9 秒切剖面，让第一句旁白跨镜。",
+      "recheck": "手机 7.70 与 7.96 秒的相邻样本可定位壳边和拨杆，随后出现触点闭合。",
+      "before_sha256": "cfaf18e623c262734e5bd4cba7eb701c9a25404839d54041d10d6f08834a32e6",
+      "status": "FIXED"
+    },
+    {
+      "time_range": [
+        20.5,
+        30.0
+      ],
+      "finding": "首版用宽剖视画双金属片，热弯与下一段构图很接近。",
+      "next_step": "隔离双层薄片，加受热前的位置虚线。",
+      "recheck": "手机 20.5、25.4、29.9 秒，固定参照附近出现越来越大的顶部横移。",
+      "before_sha256": "cfaf18e623c262734e5bd4cba7eb701c9a25404839d54041d10d6f08834a32e6",
+      "status": "FIXED"
+    },
+    {
+      "time_range": [
+        50.9,
+        58.8
+      ],
+      "finding": "首版触点开断较晚，板间短弧早于相应解说消失。",
+      "next_step": "提早分离，从触点开始按语义安排弧光与栅片。",
+      "recheck": "新版约 50.9 秒可见初生弧，56.5 秒可见分段，58.55 秒已回到无弧状态。",
+      "before_sha256": "cfaf18e623c262734e5bd4cba7eb701c9a25404839d54041d10d6f08834a32e6",
+      "status": "FIXED"
+    },
+    {
+      "time_range": [
+        11.0,
+        46.3
+      ],
+      "finding": "次版弹簧在触点打开时反而被拉长。",
+      "next_step": "将运动端移到触点摇臂的短曲柄，让弹簧拉动曲柄时自身缩短。",
+      "recheck": "13.8 秒闭合时弹簧拉长，36.9 与 46.2 秒分离后弹簧收缩；Blender 求值检查挂点和开闭端长度。",
+      "before_sha256": "b34f75dbfda0b4723f9bff92c01805ee52523de45e92fd950b8b17f7c8d3992a",
+      "status": "FIXED"
+    },
+    {
+      "time_range": [
+        69.0,
+        73.8
+      ],
+      "finding": "首版完整外壳露出弹簧轮廓。",
+      "next_step": "从外观镜移除内部渲染可见性。",
+      "recheck": "旧版 71 秒可见弹簧与销轴，修订版尾帧保有干净的外壳侧面和绿色状态。",
+      "before_sha256": "cfaf18e623c262734e5bd4cba7eb701c9a25404839d54041d10d6f08834a32e6",
+      "status": "FIXED"
+    },
+    {
+      "time_range": [
+        8.06,
+        60.75
+      ],
+      "finding": "部分画面角标带「教学示意」与「教学剖面」字样。",
+      "next_step": "保留部件名称、脱扣名称和电弧慢放提示，去掉教学字样。",
+      "recheck": "抽查 14、21.5、34、45.7、55.8 秒的实际预演，五处角标均已更新。",
+      "before_sha256": "0d72940367f350aa2e84705be67e82dcd3208bcdc9594e5f274ff776174a0b0a",
+      "status": "FIXED"
+    }
+  ],
+  "coverage_gaps": {
+    "continuous_viewing": "全长顺序抽帧和切点前后样本，未获得原速连续视听的感知证据。",
+    "perceptual_listening": "正式语音身份、AAC 解码、字幕及拟音落点按实际输出复核，主观声线和混音待听审。",
+    "independent_review": "独立观众理解及发布后的真实转化尚待确认。"
+  }
+}
