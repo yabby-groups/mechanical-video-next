@@ -36,7 +36,6 @@ def prepare(task, script, env_file=None):
     from .directed_narration import measure_production
     from .voice_engines import ENGINE, Synthesizer, load_profile
     from .workflow import load, require_visual_story_review
-    from .production_contract import NATURAL_SCIENCE, PRESENTATION_STYLE, validate_audience_copy, creative_first
     data=load(task)
     script=Path(script)
     content=json.loads(script.read_text())
@@ -56,8 +55,6 @@ def prepare(task, script, env_file=None):
             music_plan = director_audio.plan_direction(music_document)
             direction = shared / 'audio_intent.json'
             writejson(direction, music_plan)
-        for segment in plan['narration']:
-            validate_audience_copy({'narration': [segment['text']]}, creative=True)
         result = measure_production(plan, shared / 'narration.wav', beats=content.get('voice_beats'),
                                     direction=content.get('voice_direction'))
         result['task_id'] = data['id']
@@ -69,9 +66,6 @@ def prepare(task, script, env_file=None):
     chapters=content.get('chapters',[])
     if not chapters or len({c['id'] for c in chapters}) != len(chapters):
         raise ValueError('Unique original script chapters required')
-    if data.get(PRESENTATION_STYLE) == NATURAL_SCIENCE:
-        for chapter in chapters:
-            validate_audience_copy(chapter, creative=creative_first(data))
     profile = load_profile()
     rows, cursor = [], 0
     with Synthesizer() as service:

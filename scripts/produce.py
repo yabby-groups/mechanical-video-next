@@ -443,15 +443,8 @@ def compose_with_voice(cfg, quality, media, metrics, service):
     from mechanical_video_next.visual_narrative import VERSION, version
     from mechanical_video_next import joint_timeline as joint
     from mechanical_video_next import director_audio
-    from mechanical_video_next.production_contract import (
-        NATURAL_SCIENCE, PRESENTATION_STYLE, audience_caption, validate_audience_copy,
-    )
-    natural = cfg.get(PRESENTATION_STYLE, NATURAL_SCIENCE) == NATURAL_SCIENCE
-    if cfg.get(PRESENTATION_STYLE) == NATURAL_SCIENCE:
-        validate_audience_copy(cfg)
-        for row in cfg['storyboard']:
-            validate_audience_copy(row)
-            validate_audience_copy(cfg['shots'][row['shot']])
+    from mechanical_video_next.production_contract import NATURAL_SCIENCE, PRESENTATION_STYLE
+    natural = cfg.get(PRESENTATION_STYLE) != 'legacy'
     visual = version(cfg) == VERSION
     shared = joint.enabled(cfg)
     music = director_audio.enabled(cfg)
@@ -561,15 +554,11 @@ def compose_with_voice(cfg, quality, media, metrics, service):
         if cfg['presentation'] != 'mechanism-fullframe':
             raise ValueError('Unsupported presentation')
         props['presentation']=cfg['presentation']
-    for field in ('fullframe_caption','fullframe_credit'):
+    for field in ('fullframe_caption', 'fullframe_credit') if not natural else ('fullframe_credit',):
         if field in cfg:
             if not isinstance(cfg[field],str):
                 raise ValueError(f'{field} must be a string')
-            value = cfg[field]
-            if natural and field == 'fullframe_caption':
-                value = audience_caption(value)
-            if value or not natural:
-                props[field] = value
+            props[field] = cfg[field]
     from mechanical_video_next.text_layout import prepare_text_props
     from mechanical_video_next.style_lock import verify_lock
     lock = verify_lock(ROOT / 'assets/style-reference/style-lock.json', shared_only=True)

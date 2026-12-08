@@ -342,9 +342,7 @@ def compose(phase, core_only=False):
         row.pop('graphic',None)
         row['media']=expose(OUT/directory/(sid+'.mp4'), filehash(OUT/directory/(sid+'.mp4')))
         row['information']=[]
-        row['scienceLabel']=None
-        if sid in ['radii','equal_length','nominal_comparison','force']:
-            row['scienceLabel']='隐去上层轮盘'
+        row.pop('scienceLabel', None)
         checks=read(Path(read(OUT/directory/(sid+'.render.json'))['checks']['path']))
         row['screenAnchors']=checks.get('screen_anchors')
         secs=row['seconds']
@@ -354,7 +352,6 @@ def compose(phase, core_only=False):
             row['information']=[note('先看不滑的情况：两色标记同行',secs)]
         elif sid=='nominal_comparison':
             basis=ref(REPAIR/'repair_geometry_motion.v1.py','radii(s), same source length as rendered mesh')
-            row['scienceLabel']='简化条件 · 隐去轮盘'
             row['information']=[dict(type='value',prefix='所需转速比 ',digits=2,unit='',
                 time=[0,secs],box=[80,812,940,910],basis=basis,
                 samples=[[i/40,gen.radii(250*.73*i/40)[0]/gen.radii(250*.73*i/40)[1]] for i in range(41)]),
@@ -377,6 +374,15 @@ def compose(phase, core_only=False):
         planned={s['shot_id']:s for s in read(blueprint_path)['shots']}
         for row in props['shots']:
             if row['id'] in CHANGED:row['information']=planned[row['id']]['information']
+    limits = {'radii': '隐去上层轮盘', 'equal_length': '隐去上层轮盘', 'force': '隐去上层轮盘',
+              'nominal_comparison': '简化条件 · 隐去轮盘'}
+    frame = 0
+    for row in props['shots']:
+        end = frame + round(row['seconds'] * props['fps'])
+        if row['id'] in limits and row['id'] in (CORE if core_only else CHANGED):
+            props.setdefault('annotations', []).append(dict(layer='auxiliary', text=limits[row['id']],
+                box=[1424, 288, 1856, 360], start=frame / props['fps'], end=end / props['fps']))
+        frame = end
     props['title']='修正带 · 两卷如何配合'
     props['fullframe_credit']='结构依据：US8746316B2 图1–4C · 尺寸与运动为简化取值'
     label='core-preview' if core_only else phase

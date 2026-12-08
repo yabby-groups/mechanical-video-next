@@ -15,6 +15,29 @@ from scripts.common import ROOT, writejson
 
 
 class VoiceDirectorTests(unittest.TestCase):
+    def test_subtitle_position_keeps_cues_whole_at_cuts(self):
+        source = self.root / 'source.mp4'
+        source.touch()
+        audio = self.root / 'voice.wav'
+        audio.touch()
+        public = self.root / 'public'
+        public.mkdir()
+        edit = {'title': '八音盒', 'shots': [{'id': 'score', 'source_start_frame': 0},
+                                            {'id': 'gears', 'source_start_frame': 30}],
+                'subtitle_center_y': {'score': 0.561}}
+        measured = {'narration_audio': joint.binding(audio), 'speech': [
+            {'start_sample': 0, 'end_sample': 24000, 'subtitle': '展开谱'},
+            {'start_sample': 38400, 'end_sample': 57600, 'subtitle': '跨镜继续'},
+            {'start_sample': 57600, 'end_sample': 96000, 'subtitle': '齿轮转动'},
+        ]}
+        props, _ = episode.edit_props(edit, [source, source], [], public, 'test',
+                                      measured=measured, counts=[30, 30])
+        self.assertEqual(props['cues'], [
+            {'start': 0, 'end': .5, 'text': '展开谱', 'center_y': 0.561},
+            {'start': .8, 'end': 1.2, 'text': '跨镜继续'},
+            {'start': 1.2, 'end': 2, 'text': '齿轮转动'},
+        ])
+
     def test_ffmpeg_picture_composition_keeps_frames_and_timed_text(self):
         picture, audio, output = (self.root / name for name in ('source.mp4', 'voice.wav', 'cut.mp4'))
         subprocess.run([

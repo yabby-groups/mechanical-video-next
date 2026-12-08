@@ -99,10 +99,14 @@ class TextLayoutTests(unittest.TestCase):
         for route in ('2d', '2.5d', '3d'):
             result = prepare_text_props({**props, 'route': route})
             auxiliary = [i for i in result['text_layout_items'] if i['layer'] == 'auxiliary']
-            self.assertEqual([(i['start'], i['end']) for i in auxiliary], [(0, 3), (3, 6)])
+            self.assertEqual([(i['start'], i['end']) for i in auxiliary], [(3, 6)])
             self.assertEqual(result['cues'], props['cues'])
             self.assertEqual(result['text_style']['font_family'], resolved_font_family())
-            self.assertEqual(next(i for i in result['text_layout_items'] if i['layer']=='chapter')['end'], 3)
+            self.assertFalse(any(i['layer'] == 'chapter' for i in result['text_layout_items']))
+        legacy = prepare_text_props({**props, 'presentation_style': 'legacy'})
+        self.assertEqual([i['text'] for i in legacy['text_layout_items'] if i['layer'] == 'auxiliary'],
+                         ['尺寸按比例简化', '资料来源已记录'])
+        self.assertEqual(next(i for i in legacy['text_layout_items'] if i['layer'] == 'chapter')['end'], 6)
         self.assertEqual(props, original)
 
     def test_prepare_rejects_crowding_and_unmeasured_text(self):
@@ -113,9 +117,11 @@ class TextLayoutTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'overlapping text'):
             prepare_text_props(props)
         with self.assertRaisesRegex(ValueError, 'single line'):
-            prepare_text_props({**props, 'annotations': [], 'title': '机械原理'*20})
+            prepare_text_props({**props, 'annotations': [
+                {'layer': 'chapter', 'text': '机械原理'*20, 'start': 0, 'end': 3}]})
         with self.assertRaisesRegex(ValueError, 'critical mechanism'):
-            prepare_text_props({**props, 'annotations': []}, critical_boxes=[[70, 40, 100, 100]])
+            prepare_text_props({**props, 'presentation_style': 'legacy', 'annotations': []},
+                               critical_boxes=[[70, 40, 100, 100]])
         with self.assertRaisesRegex(ValueError, 'composition duration'):
             prepare_text_props({**props, 'annotations': [], 'cues': [{'start': 1, 'end': 7, 'text': '推块'}]})
 

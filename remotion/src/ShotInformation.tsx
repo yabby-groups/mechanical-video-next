@@ -1,6 +1,6 @@
 import React from 'react';
 import {Img, OffthreadVideo, staticFile} from 'remotion';
-import {TextLayer, TextOverlay, TextStyle, audienceCopy} from './TextOverlay';
+import {TextLayer, TextOverlay, TextStyle} from './TextOverlay';
 
 type Point = [number, number];
 type Box = [number, number, number, number];
@@ -23,7 +23,7 @@ const position = (shot:ShotInfo, anchor:string, frame:number, fps:number) => {
   return samples[Math.min(track.frame_count-1,Math.floor((frame+(shot.mediaStartFrame??0))*track.fps/fps))];
 };
 const badgeBox:Box=[1424,288,1856,360];
-export const scienceBadge = (shot:ShotInfo, legacy:boolean) => audienceCopy(shot.scienceLabel,legacy);
+export const scienceBadge = (shot:ShotInfo, legacy:boolean) => legacy ? shot.scienceLabel : undefined;
 
 export const informationRegions=(shot:ShotInfo,frame:number,fps:number,legacy=false) => [
   ...(scienceBadge(shot,legacy)?[{layer:'auxiliary' as const,box:badgeBox}]:[]),

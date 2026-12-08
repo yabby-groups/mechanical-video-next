@@ -2250,8 +2250,7 @@ def put_handoff(task, role, name, payload, dependencies=None):
             artifact(task, dep)
             deps[dep] = data['handoffs'][dep]['sha256']
         v2 = protocol_version(data) == 2
-        from .production_contract import (NATURAL_SCIENCE, PRESENTATION_STYLE, validate_audience_copy,
-                                          creative_first, science_story, validate_audience_decision)
+        from .production_contract import creative_first, science_story, validate_audience_decision
         story = science_story(data)
         history = data.get('creative_history', [])
         if competition and name in {'creative-blueprint', 'asset-plan', 'cad-model'}:
@@ -2270,9 +2269,6 @@ def put_handoff(task, role, name, payload, dependencies=None):
                 payload, bgm=director_audio.default_bgm(data)))
         if name == 'animatic-manifest' and role == 'Editor' and not story:
             raise ValueError('Editor animatic ownership requires the science-story contract')
-        if name == 'creative-blueprint' and data.get(PRESENTATION_STYLE) == NATURAL_SCIENCE:
-            for shot in payload.get('shots', []):
-                validate_audience_copy(shot, creative=creative_first(data))
         from .production_contract import (enabled as science_contract, discovery, selected_story,
                                           version as contract_version, validate_research as validate_science)
         if science_contract(data):

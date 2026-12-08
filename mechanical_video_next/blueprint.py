@@ -136,9 +136,6 @@ def validate(data, *, source_root=Path('.')):
             required -= {'narration', 'subtitles'}
         if not isinstance(s, dict) or not required <= s.keys():
             raise ValueError('Shot missing executable fields')
-        from .production_contract import NATURAL_SCIENCE, PRESENTATION_STYLE, validate_audience_copy, creative_first
-        if data.get(PRESENTATION_STYLE) == NATURAL_SCIENCE:
-            validate_audience_copy(s, creative=creative_first(data))
         if any(not isinstance(s[k], str) or not s[k].strip() for k in
                ('shot_id', 'knowledge_goal', 'mechanical_action', 'asset', 'template')):
             raise ValueError('Shot identifiers and decisions must be nonempty strings')
