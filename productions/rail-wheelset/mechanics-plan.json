@@ -1,0 +1,219 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "681fea151b76489a1266459e22303578f869754c42f704f0a8b5a498134b65f6"
+  },
+  "verifier_sha256": "e06de7b381c86560b5209e14d7fb7882c75b535d23a730d5d6055ecbb08c9d5b",
+  "claims": {
+    "rolling": {
+      "source": "https://www.youtube.com/watch?v=XzgryPhtc1Y",
+      "quote": "向曲线外方偏移后，外轮靠轮缘侧的接触半径增大，内轮接触半径减小。",
+      "expectation": "轮、轴共转。两个滚动圆沿不同长度轨道运行。紧弯下可用横移量不足。"
+    }
+  },
+  "shots": {
+    "e35382af06c5edfaf04822389497267a4366e30283fb2e9b3b4ee2bd8aacdfa6": {
+      "kind": "core",
+      "relations": {
+        "rolling": {
+          "channels": [
+            "shift",
+            "outer",
+            "inner",
+            "turn",
+            "theta"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "outer": [
+                  0.665,
+                  0.703
+                ],
+                "inner": [
+                  0.497,
+                  0.535
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "8a29a164e48cfdca3dd1335c1d360ce511f61a1bdf008166e3366a013069905b": {
+      "kind": "core",
+      "relations": {
+        "rolling": {
+          "channels": [
+            "shift",
+            "outer",
+            "inner",
+            "turn",
+            "theta"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "outer": [
+                  0.5999,
+                  0.6001
+                ],
+                "inner": [
+                  0.5999,
+                  0.6001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "2c540d185a8fb22d2824d99b89032589583afc04010c016045b2da5261fdbfd9": {
+      "kind": "core",
+      "relations": {
+        "rolling": {
+          "channels": [
+            "shift",
+            "outer",
+            "inner",
+            "turn",
+            "theta"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "outer": [
+                  0.5999,
+                  0.6001
+                ],
+                "inner": [
+                  0.5999,
+                  0.6001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "d9ae3a13fbf01ec72ebddde6b7202281f3039322bd3f1f72a30b6f0b25b3581c": {
+      "kind": "core",
+      "relations": {
+        "rolling": {
+          "channels": [
+            "shift",
+            "outer",
+            "inner",
+            "turn",
+            "theta"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "outer": [
+                  0.665,
+                  0.703
+                ],
+                "inner": [
+                  0.497,
+                  0.535
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "7adc75a559a40f409600a2bbfe168e6dd5a5a8b06ef7c42b5380eb418e9b8d2e": {
+      "kind": "core",
+      "relations": {
+        "rolling": {
+          "channels": [
+            "shift",
+            "outer",
+            "inner",
+            "turn",
+            "theta"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "outer": [
+                  0.665,
+                  0.703
+                ],
+                "inner": [
+                  0.497,
+                  0.535
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "81d63a62c509f0bac593be41ba6ca0fb97b0aa0ba3b8d382512112523d2aed52": {
+      "kind": "core",
+      "relations": {
+        "rolling": {
+          "channels": [
+            "shift",
+            "outer",
+            "inner",
+            "turn",
+            "theta"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "outer": [
+                  0.665,
+                  0.703
+                ],
+                "inner": [
+                  0.497,
+                  0.535
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "e728cf6f44a65e83eeace0638d694fc2e7d987b536f0958175686fd13cba86fd": {
+      "kind": "core",
+      "relations": {
+        "rolling": {
+          "channels": [
+            "shift",
+            "outer",
+            "inner",
+            "turn",
+            "theta"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "outer": [
+                  0.665,
+                  0.703
+                ],
+                "inner": [
+                  0.497,
+                  0.535
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  }
+}

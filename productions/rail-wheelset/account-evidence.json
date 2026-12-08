@@ -1,0 +1,94 @@
+{
+  "version": 3,
+  "observed_at": "2026-12-08T10:27:38.758687+08:00",
+  "sources": {
+    "research": {
+      "path": "research.md",
+      "sha256": "681fea151b76489a1266459e22303578f869754c42f704f0a8b5a498134b65f6"
+    }
+  },
+  "observations": [],
+  "accounts": {},
+  "decision": {
+    "topic": "rail-wheelset",
+    "primary_platform": "douyin",
+    "mode": "exploration",
+    "decided_at": "2026-12-08T10:27:38.758687+08:00",
+    "stock_hypothesis": "沿真实交通使用场景延续由动作找结构的兴趣。",
+    "growth_hypothesis": "同轴同转角与内外轮步长反差可能扩大非粉丝触达，条件清晰的三维实验可能带来分享和关注。",
+    "verification": "按作品 ID 采约 24、72、168 小时的播放、非粉丝触达、分享、主页访问、绝对归因关注和千播关注。观察万播、5 万播、10 万播及相应关注。",
+    "uncertainty": "中文同题播放、独立观众理解和增长效果 UNKNOWN。",
+    "discovery": {
+      "candidate": {
+        "path": "discovery-receipt.json",
+        "sha256": "73507fedab585c060fe8b98a5eb16a2ad3ac7f29545a9e3589e8737625072ea4"
+      },
+      "signals": {
+        "signal-88206f5a04a3e1571e873bfe": {
+          "path": "discovery-receipt.json",
+          "sha256": "73507fedab585c060fe8b98a5eb16a2ad3ac7f29545a9e3589e8737625072ea4"
+        }
+      },
+      "origin": "peer_work"
+    },
+    "evidence_ids": [
+      "research"
+    ],
+    "operating_goal": {
+      "stage": "提高关注增长",
+      "objective": "扩大能产生关注的触达",
+      "core_audience_evidence": "公开视频的留言具体指出以往没有注意到共轴轮对的转弯差速。",
+      "metric": "播放、绝对归因关注、千播归因关注与账号净增",
+      "reason": "验证同轴反差的触达、分享与关注价值。",
+      "evidence_ids": [
+        "research"
+      ]
+    },
+    "compared": [
+      {
+        "topic": "rail-wheelset",
+        "content": "两轮标记同步，外轨更长，再见横移后两个不同滚动圆。",
+        "feasibility": "原理和轮轨接触有公开视频与技术资料。",
+        "disposition": "本轮制作"
+      },
+      {
+        "topic": "washer-balance",
+        "content": "同转速看偏载与均布。重新分布和避开共振是两个角度。",
+        "feasibility": "需核实际同型的偏载检测和提速逻辑。",
+        "disposition": "保留"
+      },
+      {
+        "topic": "fuel-nozzle-autostop",
+        "content": "沿同一个孔比较吸空气和被液面淹没，再切到机械脱扣。",
+        "feasibility": "先核实际型号的旁路和复位机构。",
+        "disposition": "保留"
+      }
+    ],
+    "portfolio": [
+      {
+        "topic": "rail-wheelset",
+        "role": "exploration",
+        "stock_hypothesis": "从熟悉场景进入",
+        "growth_hypothesis": "锁在同一根轴上的两只车轮怎样走不同距离？",
+        "mechanical_discovery": "两轮标记同步，外轨更长，再见横移后两个不同滚动圆。",
+        "verification": "按作品 ID 采约 24、72、168 小时的播放、非粉丝触达、分享、主页访问、绝对归因关注和千播关注。观察万播、5 万播、10 万播及相应关注。"
+      },
+      {
+        "topic": "washer-balance",
+        "role": "adjacent",
+        "stock_hypothesis": "从熟悉场景进入",
+        "growth_hypothesis": "一条吸水的浴巾为什么会让洗衣机迟迟不提速？",
+        "mechanical_discovery": "同转速看偏载与均布。重新分布和避开共振是两个角度。",
+        "verification": "按作品 ID 采约 24、72、168 小时的播放、非粉丝触达、分享、主页访问、绝对归因关注和千播关注。观察万播、5 万播、10 万播及相应关注。"
+      },
+      {
+        "topic": "fuel-nozzle-autostop",
+        "role": "adjacent",
+        "stock_hypothesis": "从熟悉场景进入",
+        "growth_hypothesis": "油面碰到枪嘴上的小孔，怎么关掉手里的扳机？",
+        "mechanical_discovery": "沿同一个孔比较吸空气和被液面淹没，再切到机械脱扣。",
+        "verification": "按作品 ID 采约 24、72、168 小时的播放、非粉丝触达、分享、主页访问、绝对归因关注和千播关注。观察万播、5 万播、10 万播及相应关注。"
+      }
+    ]
+  }
+}
