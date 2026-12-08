@@ -34,4 +34,10 @@ Research、Treatment 和 Blueprint 在开场构思中写入最终要观察的发
 
 测试运行 675 项，667 项通过，8 项跳过。针对性测试覆盖有声尾片导出、源片哈希、连续观察缺口与兼容已有回执。全量测试进程使用 30 GiB 工作目录上限，以容纳既有共享缓存。
 
+## 全新题材验证
+
+《一张卡片怎么让吸盘松开？》经 `produce --next-topic` 查看选题和历史后选定，原创三维场景参考 IKEA TISKEN 的插卡拆卸说明，压差与摩擦用定性示意。开场提出「直接拔很紧，为什么一张卡片能让它松开」，末段先表现卡片挑开杯唇和空气进入，再用手取下完整挂钩。前一晚完成研究和预演，计入上海时间 12 月 9 日的新片。补写排期后首次正式导出因 Treatment 哈希过期被拦下，同步联合时间轴的绑定后重试成功。 [研究](../../productions/suction-hook/research.md) · [Treatment](../../productions/suction-hook/treatment.md)
+
+全片初次预演暴露出玻璃遮挡侧剖、尾镜看不清离壁两处问题。局部调整后用同一正式预演导出 34.70–46.37 秒的有声尾段。正式编码的 39.7 秒可见插卡抬起上沿，41.0 秒可见唇边开口与进气示意，44.0 秒手已握住圆盖，46.3 秒能看到圆盖与玻璃之间的缝隙。末句 39.95 秒结束，余下动作交付取下的结果。正式 1080p 候选共 1,391 帧、46.37 秒，完整解码通过，AAC 与修订预演的音频包哈希相同。六镜的程序化运动评估均通过，整体机械呈现回执为 UNKNOWN。 [1080p 候选](../../output/suction-hook/suction-hook-candidate.mp4) · [有声尾段](../../work/suction-hook/episode/preview/ending-001041-39c8621191461d62.mp4) · [正常出点前的编码取帧](evidence/ending-completeness-20261208/suction-hook-ending.webp) · [预演复查](../../productions/suction-hook/preview-review.json) · [编码核验](evidence/ending-completeness-20261208/verification.json)
+
 连续原速视听、主观听审、独立视频审核和观众完成感在本轮均为 **UNKNOWN**。实际画面抽查、整段解码、音轨分析与观察材料保存在相应的核验记录。

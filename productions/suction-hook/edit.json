@@ -1,0 +1,90 @@
+{
+  "title": "一张卡片怎么让吸盘松开？",
+  "output": "suction-hook.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 5,
+  "ending_start_frame": 1041,
+  "shots": [
+    {
+      "id": "towel",
+      "frames": 350,
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "press",
+      "frames": 225,
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "rebound",
+      "frames": 250,
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "pressure",
+      "frames": 216,
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "card",
+      "frames": 234,
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "remove",
+      "frames": 116,
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}
