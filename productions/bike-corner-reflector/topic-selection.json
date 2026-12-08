@@ -1,0 +1,62 @@
+{
+  "decision": {
+    "topic": "bike-corner-reflector",
+    "mode": "exploration",
+    "decided_at": "2026-12-08T15:15:39+08:00",
+    "primary_platform": "douyin",
+    "stock_hypothesis": "骑行用品的实际用途接续自行车铃与飞轮的设计观察。",
+    "growth_hypothesis": "通勤与夜骑观众可能转述灯旁能看见同一块红片的原因。",
+    "verification": "经授权发布后比较抖音 24、72、168 小时的分享、收藏、非粉触达、绝对及千播归因关注和真实评论，小红书单独记录。",
+    "uncertainty": "正式入口的前次账号决定需复审，本集独立探索。题材直接需求、实际观众理解与转化 UNKNOWN。",
+    "compared": [
+      {
+        "topic": "bike-corner-reflector",
+        "content": "同一盏灯下的镜面反射与回归反射，连到正交三面和旅途站位。",
+        "feasibility": "采用有资料约束的原创教学模型，按动作与回程条件核验。",
+        "disposition": "本集选题。"
+      },
+      {
+        "topic": "music-box-cylinder",
+        "content": "旋律在耳边响过之后，看见凸点分列及其脱离钢齿的时点。",
+        "feasibility": "画面与原理有公开资料，需独立的运动和声音安排。",
+        "disposition": "另一集验证不同创意路径。"
+      },
+      {
+        "topic": "rear-derailleur",
+        "content": "换片后的链长变化适合骑行者，重点是链条容量和现实调校。",
+        "feasibility": "同件档位及链长配置缺实物对照。",
+        "disposition": "暂缓，反光题有可画出的同灯异光路。"
+      },
+      {
+        "topic": "point-reyes-light",
+        "content": "已有灯与观察者的亮暗故事，闪烁由旋转透镜头的窄束扫描产生。",
+        "feasibility": "已有同题 1080p 候选。",
+        "disposition": "查重对照，反光片改的是回程方向与观察角。"
+      },
+      {
+        "topic": "bike-freewheel",
+        "content": "同属通勤经验，核心是空回和棘轮，画面随轮与驱动状态变化。",
+        "feasibility": "已有本地成片。",
+        "disposition": "查重对照，尾片的光学条件是新知识。"
+      }
+    ],
+    "portfolio": [
+      {
+        "topic": "bike-corner-reflector",
+        "role": "exploration",
+        "stock_hypothesis": "骑行用品的实际用途接续自行车铃与飞轮的设计观察。",
+        "growth_hypothesis": "通勤与夜骑观众可能转述灯旁能看见同一块红片的原因。",
+        "mechanical_discovery": "同一盏灯下的镜面反射与回归反射，连到正交三面和旅途站位。",
+        "verification": "经授权发布后比较抖音 24、72、168 小时的分享、收藏、非粉触达、绝对及千播归因关注和真实评论，小红书单独记录。"
+      },
+      {
+        "topic": "music-box-cylinder",
+        "role": "adjacent",
+        "stock_hypothesis": "日常小机构延续现有观众的观察兴趣。",
+        "growth_hypothesis": "音乐与手作观众可能因为能跟着点阵再听原旋律而转述或收藏。",
+        "mechanical_discovery": "旋律在耳边响过之后，看见凸点分列及其脱离钢齿的时点。",
+        "verification": "经授权发布后比较抖音 24、72、168 小时的分享、收藏、非粉触达、绝对及千播归因关注和真实评论，小红书单独记录。"
+      }
+    ]
+  }
+}

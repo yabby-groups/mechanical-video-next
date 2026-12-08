@@ -7,7 +7,7 @@
 2026 年 12 月 8 日核对公开页面。YouTube 观看与 B 站播放为各自平台累计数，订阅和粉丝为当天页面值。发布时的粉丝数、作者通常的传播规模、分享、涨粉、连续原速观看和听审均为 UNKNOWN。观察区间以下方时码为准。不同龄期、分发、受众和内容任务都可能影响累计值。
 
 - **玻璃快实验。** Vincent Tjeng 的 18 秒短片在 2015 年 12 月 5 日发布，约 24 万观看，当前 48 订阅，34 条评论。约 00:00.5 可见标称 25,000 fps 的固定近景，00:08 的 100,000 fps 画面可见尾端下落，00:17 剩扩散的碎片。Chris VanDerschaaf 的同题约 14 秒短片有 787 观看，当前约 5.97 万订阅，页面显示约四年前发布。约 00:04 能看到钳子和玻璃，文字逐步显现，约 00:12 并列标称 875,000 与 56,000 fps 的画面。标称帧率更高的作品累积观看更少，传播差异的成因 UNKNOWN。这两条可以比较怎样让观众在破碎时继续定位细尾、粗头和彩色或明暗参照。 [Vincent Tjeng](https://www.youtube.com/watch?v=AZXPiTEg6bE) · [Chris VanDerschaaf](https://www.youtube.com/watch?v=0dMf-JQt0Vc)
-- **同现象的长片与问题需求。** Smarter Every Day 同题解说原页约 1,517 万观看、13 年前发布，B 站老大南约 39.2 万播放、1,790 弹幕、当前约 64.6 万粉丝，发布于 2021 年 1 月 24 日。播放器未获得可靠原画，画面与音频 UNKNOWN。抖音搜索可见「原理」「能承受多大的重量」「烧掉尾巴就没弱点了」等提示。同题作品卡互动数字和真实播放口径未核实，同题官方推荐 UNKNOWN。现有 12 月 7 日灵感记录中的设备原理和机械知识属于邻域线索。 [Smarter Every Day](https://www.youtube.com/watch?v=xe-f4gokRBs) · [B 站原页](https://www.bilibili.com/video/BV1Xz4y1S7V2/) · [抖音搜索](https://www.douyin.com/search/%E9%B2%81%E7%8F%80%E7%89%B9%E4%B9%8B%E6%B3%AA?type=video)
+- **同现象的长片与问题需求。** Smarter Every Day 同题解说原页约 1,517 万观看、13 年前发布。播放器 02:25 的实画可见暗背景下的碎片带，护目镜和手仍在同框，保留了判断破裂尺度和位置的参照。该帧显示音乐署名，实听 UNKNOWN。B 站老大南约 39.2 万播放、1,790 弹幕、当前约 64.6 万粉丝，发布于 2021 年 1 月 24 日，画面和听审 UNKNOWN。抖音搜索可见「原理」「能承受多大的重量」「烧掉尾巴就没弱点了」等提示。同题作品卡互动数字和真实播放口径未核实，同题官方推荐 UNKNOWN。现有 12 月 7 日灵感记录中的设备原理和机械知识属于邻域线索。 [Smarter Every Day](https://www.youtube.com/watch?v=xe-f4gokRBs) · [B 站原页](https://www.bilibili.com/video/BV1Xz4y1S7V2/) · [抖音搜索](https://www.douyin.com/search/%E9%B2%81%E7%8F%80%E7%89%B9%E4%B9%8B%E6%B3%AA?type=video)
 - **家电的两种解释任务。** GE 的洗衣机短片约 44 万观看，01:31 把偏载说明叠在真实舷窗上，02:16 转进一步排查。Whirlpool 的 W Service 原页约 1.6 万观看、当前约 5.05 万订阅，页面显示约一年前发布。00:50 的讲解者和机身同框，字幕讲运输螺栓，01:50 的画面仍见讲解者和机身，页面章节进入底座安装。GE 用舷窗给偏载定位，Whirlpool 把相似症状放在多原因的检查流程里。Josh Cobb 的维修角度约 49 万观看，The Efficient Engineer 的振动与共振课约 183 万观看，两条实画 UNKNOWN。传播差异的成因 UNKNOWN。 [GE 原片](https://www.youtube.com/watch?v=pNIdzEzjM1U) · [Whirlpool 原片](https://www.youtube.com/watch?v=U6xN-QnBKlY) · [维修角度](https://www.youtube.com/watch?v=Th6wp8qmxbg) · [工程课](https://www.youtube.com/watch?v=vLaFAKnaRJU)
 
 短时破裂和重复偏载有一个共同的画面问题。变化快时，观众需要能定位它从何处开始、经过哪里。玻璃可让同一条裂纹从细尾追到粗头，原创图解释表层残余压应力怎样影响裂纹扩展。论文摘要所报的约 400–700 MPa 是其泪滴样本的表层压应力。硬度、头部耐载和整滴破裂是各自的现象，延伸到平板钢化玻璃要另查几何、应力和边缘证据。洗衣机已用真实候选试验同一浴巾在机位变化时的辨识度。两处均需用自己的作品检验表达和传播。 [材料论文](https://doi.org/10.1063/1.4971339) · [材料探索题](../docs/topics/register.json) · [洗衣机机位试验](../docs/productions/stable-breakout-20261208.md#开场机位试验)
@@ -24,6 +24,12 @@
 ## 机械硬盘
 
 用户的创作构想将机械结构、气隙中的空气动力学、磁性记录、磁阻器件和数字信息连成一条理解路径。可分别看盘片提供的运动、磁头飞行高度、写入磁化与读取信号，注意信息转化时观察尺度的变化。项目已存 Branch Education 的气隙专题原作和历史观看记录，本轮从原页实际视频定位取画面。00:08 的盘片运动转到 00:46 的气隙，01:20 的局部把磁区颜色与二进制位摆在一起，02:30 的盘面轨道接到 03:05–03:45 的贴地赛车和地图，以速度和距离改变观众理解尺度。04:02 后为赞助部分。磁阻读出与电子学的系统讲解来自用户创作构想，原作这次取样没有获得对应证据。原速连续观看和听审待核。 [原作](https://www.youtube.com/watch?v=ZZTC_dXcC2o) · [历史实际播放区间](../docs/productions/system-repair-20261123.md#后续动态复验) · [本项目磁道定位稿](../productions/hard-drive/narration-neil.txt)
+
+## 八音盒 · 从手中机芯到可观察的振动
+
+2026 年 12 月 8 日，engineerguy《How A Wind Up Music Box Works》原页约 208 万累计观看，约 156 万当前订阅，页面显示约十年前发布。约 00:10 由手持机芯交代实际大小，00:50 用伸出桌缘的钢片让振动范围可见，01:17 并列展示有配重和无配重的梳齿。01:44 回到实物，标出滚筒和钢梳。约 03:16 的三维图保留这两部分的位置开始看传动，05:00 给每级和调速器标出相对于发条端的转数。05:52 回到讲解者手上，字幕讲家庭听音乐的场景。本轮按上述播放时点实际取画。原速连续观看、听审、发布时订阅数、分享和归因关注均为 UNKNOWN。 [原作](https://www.youtube.com/watch?v=COty6_oDEkk)
+
+原作把实物里难看清的振动扩大，再用实物辨认齿的作用。本项目保留这层可见的因果，用同一张事件表驱动凸点、展开谱与原创音符。后段再完整播放片头旋律，让观众用已经认识的结构回看同一个现象。用实物参照解释调速原理，片中短镜仅给定性传动和风叶阻力。 [本项目 Treatment](../productions/music-box-cylinder/treatment.md) · [预演复查](../productions/music-box-cylinder/preview-review.json)
 
 ## 普通打印机
 

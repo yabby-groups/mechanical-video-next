@@ -1,0 +1,95 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "52cdeb389524dbf24789923472e915c3ccf8f73f505e302488c24b71e17e9e2e"
+  },
+  "claims": {
+    "road": {
+      "quote": "亮度取决于光源和观察位置之间的角分离",
+      "source": "https://www.rp-photonics.com/retroreflectors.html",
+      "expectation": "定位后座下红色尾片并比较亮暗"
+    },
+    "comparison": {
+      "quote": "平面镜中入射角等于反射角",
+      "source": "https://openstax.org/books/university-physics-volume-3/pages/1-2-the-law-of-reflection",
+      "expectation": "固定入射光线后观察两种出射方向"
+    },
+    "array": {
+      "quote": "角立方结构包含三个两两垂直的反射面",
+      "source": "https://www.rp-photonics.com/retroreflectors.html",
+      "expectation": "把红片阵列的空间位置接到单元"
+    },
+    "three_reflections": {
+      "quote": "对正交平面各反射一次，各反射翻转对应的方向分量",
+      "source": "https://www.rp-photonics.com/retroreflectors.html",
+      "expectation": "跟着光碰三个不同颜色的面"
+    }
+  },
+  "verifier_sha256": "70cb13e4f4bb4daf95ddca874ab0cd33208cde31c83ffcc69325dcc242c3a3f9",
+  "shots": {
+    "df106fb001773d2d6656540eef7760e5207f9cea64a33ee1acedc8b9b47088bc": {
+      "kind": "core",
+      "relations": {
+        "road": {
+          "channels": [
+            "brightness",
+            "viewpoint"
+          ]
+        }
+      }
+    },
+    "8f30d74837e3ee984efe0d98d365822f3f0f15a5056fd296652776e65a8932d9": {
+      "kind": "core",
+      "relations": {
+        "comparison": {
+          "channels": [
+            "mirror",
+            "return"
+          ]
+        }
+      }
+    },
+    "5c8b063dd3b78416b9c667592c240b482efb1b4ee3ca3f8aa98e1c4fe43709d5": {
+      "kind": "core",
+      "relations": {
+        "array": {
+          "channels": [
+            "width"
+          ]
+        }
+      }
+    },
+    "cdd4e57bca800d5e44b45e8b328fdf9535b5c515afd4381200a1bdf12e775c16": {
+      "kind": "core",
+      "relations": {
+        "comparison": {
+          "channels": [
+            "mirror",
+            "return"
+          ]
+        }
+      }
+    },
+    "e196001bae3dfe2d6b1d97be793a1c58c512ce129dfa15b011c9260583544b35": {
+      "kind": "core",
+      "relations": {
+        "road": {
+          "channels": [
+            "brightness",
+            "viewpoint"
+          ]
+        }
+      }
+    },
+    "c035c1a00adab940537cc2d2a5ee873bf968e02746bb38f34e5c99bcd53d6725": {
+      "kind": "core",
+      "relations": {
+        "three_reflections": {
+          "channels": [
+            "return_length_fraction"
+          ]
+        }
+      }
+    }
+  }
+}
