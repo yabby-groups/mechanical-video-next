@@ -23,6 +23,6 @@ video-shotcraft 的 `PullBackIsolation` 在运动段使用 cubic ease-out，随�
 - 讲旋转怎样变成直线移动时，可在旋转件上加随件运动的标记，在固定件上放刻线，在滑动件上放指针。先用同一个机位看见输入和输出，再换近景追踪接触。活动扳手用滚轮标记和一齿距刻线展示这组关系。
 - 如果接触点在手机画面里太小，用同一段机构动作比较全景和跟拍近景，保持旁白、机械轨迹和时间一致。摆头削皮器近景能看到刃口、果皮和轴点。需要交代手柄路径时用全景。
 - 发现跨切点丢失时先用同一零件的轮廓或方位做视觉对位。场景里有需要同时清楚的相邻零件时，保持它们可辨，转场只在观察完成后发生。
-- 等条件对照用现有 Remotion `angular_comparison`。声明共同带长与两种半径，让两个角位移同时开始，以相同时间归一化。在画面标明原理示意，回到原生装配验证实际要讲的关系。FFmpeg 对照时保持同一时间轴并保留可用于单独查看的两版。
+- 等条件对照用现有 Remotion `angular_comparison`。交代共同带长与两种半径，让两个角位移同时开始，以相同时间归一化。在制作记录注明图解的适用条件，回到原生装配验证实际要讲的关系。FFmpeg 对照时保持同一时间轴并保留可用于单独查看的两版。
 
 镜头时间曲线来自 Vincentwei1021/video-shotcraft 的 `demos/camera/tension-camera-moves/PullBackIsolation.tsx`，提交 `075b548c2405a07b77129eb448b0b504fc60dea3`。本项目修改了方向、起止尺度、媒介和节拍，并翻译了相机曲线至 Python。 [上游源码](https://github.com/Vincentwei1021/video-shotcraft/blob/075b548c2405a07b77129eb448b0b504fc60dea3/demos/camera/tension-camera-moves/PullBackIsolation.tsx) · [Apache-2.0](LICENSE-video-shotcraft.txt)
