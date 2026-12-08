@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-08T10:27:38.486763+08:00",
+  "signals": [
+    {
+      "key": "sabin-train-wheel-shape",
+      "platform": "youtube",
+      "type": "peer_work",
+      "original": "The interesting engineering behind the SHAPE of Train wheels!",
+      "observed_at": "2026-12-08T02:19:55.866Z",
+      "url": "https://www.youtube.com/watch?v=XzgryPhtc1Y",
+      "credibility": "public_work_page",
+      "scope": "全长取样 13 帧。原页约 3197 万观看、696 万订阅，评论具体提到过弯差速。中文平台转化 UNKNOWN。",
+      "metrics": {
+        "views_display": "3197万",
+        "subscribers_display": "696万",
+        "comments": 5507
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "rail-wheelset",
+      "origin": "peer_work",
+      "signal_ids": [
+        "signal-88206f5a04a3e1571e873bfe"
+      ],
+      "audience": "熟悉这个物品和场景的普通观众",
+      "conversion": "两轮标记同步，外轨更长，再见横移后两个不同滚动圆。",
+      "feasibility": "原理和轮轨接触有公开视频与技术资料。",
+      "disposition": "本轮制作",
+      "topic": {
+        "id": "rail-wheelset",
+        "name": "铁路轮对过弯",
+        "aliases": [
+          "火车车轮过弯",
+          "铁路车轮踏面",
+          "火车共轴车轮"
+        ],
+        "status": "candidate",
+        "applications": [
+          "汽车交通"
+        ],
+        "principles": [
+          "运动转换",
+          "导向限位"
+        ],
+        "question": "锁在同一根轴上的两只车轮怎样走不同距离？",
+        "sources": [],
+        "audience": "熟悉这个物品和场景的普通观众",
+        "audience_evidence": "全长取样 13 帧。原页约 3197 万观看、696 万订阅，评论具体提到过弯差速。中文平台转化 UNKNOWN。",
+        "first_discovery": "两轮标记同步，外轨更长，再见横移后两个不同滚动圆。",
+        "depth": [
+          "两轮标记同步，外轨更长，再见横移后两个不同滚动圆。",
+          "锁在同一根轴上的两只车轮怎样走不同距离？"
+        ],
+        "technical_evidence": "原理和轮轨接触有公开视频与技术资料。",
+        "production_risk": "区分教学几何和制造实测。",
+        "portfolio_role": "探索",
+        "similar": [
+          {
+            "topic": "open-differential",
+            "overlap": "转弯内外轮路径不同",
+            "new_value": "轮对转角相同，滚动半径不同，和汽车输出轴可差速的机制相区别"
+          }
+        ],
+        "understanding_difficulty": "用生活化场景建立参照。"
+      }
+    },
+    {
+      "id": "washer-balance",
+      "origin": "original_exploration",
+      "signal_ids": [],
+      "audience": "熟悉这个物品和场景的普通观众",
+      "conversion": "同转速看偏载与均布。重新分布和避开共振是两个角度。",
+      "feasibility": "需核实际同型的偏载检测和提速逻辑。",
+      "disposition": "保留",
+      "topic": {
+        "id": "washer-balance",
+        "name": "滚筒洗衣机脱水动平衡",
+        "aliases": [
+          "洗衣机脱水振动",
+          "滚筒脱水偏载"
+        ],
+        "status": "candidate",
+        "applications": [
+          "家居生活"
+        ],
+        "principles": [
+          "阻尼",
+          "精密控制"
+        ],
+        "question": "一条吸水的浴巾为什么会让洗衣机迟迟不提速？",
+        "sources": [],
+        "audience": "熟悉这个物品和场景的普通观众",
+        "audience_evidence": "直接需求 UNKNOWN。",
+        "first_discovery": "同转速看偏载与均布。重新分布和避开共振是两个角度。",
+        "depth": [
+          "同转速看偏载与均布。重新分布和避开共振是两个角度。",
+          "一条吸水的浴巾为什么会让洗衣机迟迟不提速？"
+        ],
+        "technical_evidence": "需核实际同型的偏载检测和提速逻辑。",
+        "production_risk": "区分教学几何和制造实测。",
+        "portfolio_role": "探索",
+        "similar": [],
+        "understanding_difficulty": "用生活化场景建立参照。"
+      }
+    },
+    {
+      "id": "fuel-nozzle-autostop",
+      "origin": "original_exploration",
+      "signal_ids": [],
+      "audience": "熟悉这个物品和场景的普通观众",
+      "conversion": "沿同一个孔比较吸空气和被液面淹没，再切到机械脱扣。",
+      "feasibility": "先核实际型号的旁路和复位机构。",
+      "disposition": "保留",
+      "topic": {
+        "id": "fuel-nozzle-autostop",
+        "name": "加油枪自动跳枪",
+        "aliases": [
+          "加油枪自动停止",
+          "加油枪自封"
+        ],
+        "status": "candidate",
+        "applications": [
+          "汽车交通"
+        ],
+        "principles": [
+          "流体机械",
+          "锁止"
+        ],
+        "question": "油面碰到枪嘴上的小孔，怎么关掉手里的扳机？",
+        "sources": [],
+        "audience": "熟悉这个物品和场景的普通观众",
+        "audience_evidence": "直接需求 UNKNOWN。",
+        "first_discovery": "沿同一个孔比较吸空气和被液面淹没，再切到机械脱扣。",
+        "depth": [
+          "沿同一个孔比较吸空气和被液面淹没，再切到机械脱扣。",
+          "油面碰到枪嘴上的小孔，怎么关掉手里的扳机？"
+        ],
+        "technical_evidence": "先核实际型号的旁路和复位机构。",
+        "production_risk": "区分教学几何和制造实测。",
+        "portfolio_role": "探索",
+        "similar": [],
+        "understanding_difficulty": "用生活化场景建立参照。"
+      }
+    }
+  ]
+}

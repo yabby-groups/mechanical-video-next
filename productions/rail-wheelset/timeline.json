@@ -1,0 +1,791 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "train",
+        "start_frame": 0,
+        "end_frame": 144,
+        "source_start_frame": 0,
+        "action_views": {
+          "train": 0
+        }
+      },
+      {
+        "id": "flat",
+        "start_frame": 144,
+        "end_frame": 593,
+        "source_start_frame": 0,
+        "action_views": {
+          "flat": 0
+        }
+      },
+      {
+        "id": "profile",
+        "start_frame": 593,
+        "end_frame": 868,
+        "source_start_frame": 0,
+        "action_views": {
+          "profile": 0
+        }
+      },
+      {
+        "id": "shift",
+        "start_frame": 868,
+        "end_frame": 1151,
+        "source_start_frame": 0,
+        "action_views": {
+          "shift": 0
+        }
+      },
+      {
+        "id": "distance",
+        "start_frame": 1151,
+        "end_frame": 1414,
+        "source_start_frame": 0,
+        "action_views": {
+          "distance": 0
+        }
+      },
+      {
+        "id": "tight",
+        "start_frame": 1414,
+        "end_frame": 1689,
+        "source_start_frame": 0,
+        "action_views": {
+          "tight": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 1689,
+        "end_frame": 2082,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "train",
+        "start_frame": 0,
+        "end_frame": 144,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "3af4674128970e0f28755c957252b2ad5ad4d8c47d72404b0f91644050203326"
+        },
+        "start_state": "沿弯轨行驶的客车和车底",
+        "end_state": "外轨与内轨绕同一弯心，真实场景下先看见整车。",
+        "curve": "动作按同一运动参数连续推进，保留结果。",
+        "constraints": "轮和轴刚接。转角、路径和滚动半径对应教学几何。"
+      },
+      {
+        "id": "flat",
+        "start_frame": 144,
+        "end_frame": 593,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "3af4674128970e0f28755c957252b2ad5ad4d8c47d72404b0f91644050203326"
+        },
+        "start_state": "平踏面轮对与暖冷两条钢轨",
+        "end_state": "标记同步转动，外轨的弧长大于内轨。",
+        "curve": "动作按同一运动参数连续推进，保留结果。",
+        "constraints": "轮和轴刚接。转角、路径和滚动半径对应教学几何。"
+      },
+      {
+        "id": "profile",
+        "start_frame": 593,
+        "end_frame": 868,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "3af4674128970e0f28755c957252b2ad5ad4d8c47d72404b0f91644050203326"
+        },
+        "start_state": "车轮踏面上的两个色环",
+        "end_state": "两个色环随同一轮转动，靠轮缘的滚动圆更大。",
+        "curve": "动作按同一运动参数连续推进，保留结果。",
+        "constraints": "轮和轴刚接。转角、路径和滚动半径对应教学几何。"
+      },
+      {
+        "id": "shift",
+        "start_frame": 868,
+        "end_frame": 1151,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "3af4674128970e0f28755c957252b2ad5ad4d8c47d72404b0f91644050203326"
+        },
+        "start_state": "同轴双轮、轨面色带和轮缘",
+        "end_state": "轮对向外轨偏移，在两边轨道上的踏面位置相反地变化。",
+        "curve": "动作按同一运动参数连续推进，保留结果。",
+        "constraints": "轮和轴刚接。转角、路径和滚动半径对应教学几何。"
+      },
+      {
+        "id": "distance",
+        "start_frame": 1151,
+        "end_frame": 1414,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "3af4674128970e0f28755c957252b2ad5ad4d8c47d72404b0f91644050203326"
+        },
+        "start_state": "两段由左向右增长的色带",
+        "end_state": "同一转角下，较大的滚动半径展开得更长。",
+        "curve": "动作按同一运动参数连续推进，保留结果。",
+        "constraints": "轮和轴刚接。转角、路径和滚动半径对应教学几何。"
+      },
+      {
+        "id": "tight",
+        "start_frame": 1414,
+        "end_frame": 1689,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "3af4674128970e0f28755c957252b2ad5ad4d8c47d72404b0f91644050203326"
+        },
+        "start_state": "紧弯、两轨及轮缘",
+        "end_state": "画出更急的弯，说明可用横移范围的限制。",
+        "curve": "动作按同一运动参数连续推进，保留结果。",
+        "constraints": "轮和轴刚接。转角、路径和滚动半径对应教学几何。"
+      },
+      {
+        "id": "return",
+        "start_frame": 1689,
+        "end_frame": 2082,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "3af4674128970e0f28755c957252b2ad5ad4d8c47d72404b0f91644050203326"
+        },
+        "start_state": "轮对沿彩色轨道通过弯道",
+        "end_state": "两轮相同转角，接触位置朝不同的滚动圆移动。",
+        "curve": "动作按同一运动参数连续推进，保留结果。",
+        "constraints": "轮和轴刚接。转角、路径和滚动半径对应教学几何。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "part-1",
+        "text": "火车过弯，外侧车轮明明要多跑一截。可掀开车底你会发现，两只轮子竟然锁在同一根轴上。",
+        "start_frame": 4,
+        "deadline_frame": 256,
+        "knowledge_ids": [
+          "train"
+        ],
+        "subtitles": [
+          {
+            "text": "火车过弯，",
+            "offset_samples": 0
+          },
+          {
+            "text": "外侧车轮明明要多跑一截。",
+            "offset_samples": 48234
+          },
+          {
+            "text": "可掀开车底你会发现，",
+            "offset_samples": 163996
+          },
+          {
+            "text": "两只轮子竟然锁在同一根轴上。",
+            "offset_samples": 260464
+          }
+        ]
+      },
+      {
+        "id": "part-2",
+        "text": "假如轮面是平的，两边转一圈走得一样远。偏偏外轨更长，只好有一边在钢轨上蹭。火车怎么解这道题？",
+        "start_frame": 292,
+        "deadline_frame": 586,
+        "knowledge_ids": [
+          "flat"
+        ],
+        "subtitles": [
+          {
+            "text": "假如轮面是平的，",
+            "offset_samples": 0
+          },
+          {
+            "text": "两边转一圈走得一样远。",
+            "offset_samples": 80473
+          },
+          {
+            "text": "偏偏外轨更长，",
+            "offset_samples": 191123
+          },
+          {
+            "text": "只好有一边在钢轨上蹭。",
+            "offset_samples": 261537
+          },
+          {
+            "text": "火车怎么解这道题？",
+            "offset_samples": 372188
+          }
+        ]
+      },
+      {
+        "id": "part-3",
+        "text": "把轮面放大。靠轮缘这边，半径大一点；往外缘走，半径小一点。两条不同大小的圆，就藏在同一个轮子上。",
+        "start_frame": 597,
+        "deadline_frame": 861,
+        "knowledge_ids": [
+          "profile"
+        ],
+        "subtitles": [
+          {
+            "text": "把轮面放大。",
+            "offset_samples": 0
+          },
+          {
+            "text": "靠轮缘这边，",
+            "offset_samples": 51953
+          },
+          {
+            "text": "半径大一点；往外缘走，",
+            "offset_samples": 103906
+          },
+          {
+            "text": "半径小一点。",
+            "offset_samples": 199153
+          },
+          {
+            "text": "两条不同大小的圆，",
+            "offset_samples": 251106
+          },
+          {
+            "text": "就藏在同一个轮子上。",
+            "offset_samples": 329036
+          }
+        ]
+      },
+      {
+        "id": "part-4",
+        "text": "整根轴稍稍向弯道外侧挪。盯着两处亮点：外轨接近轮缘，压在大圆上；内轨离轮缘远，压在小圆上。",
+        "start_frame": 872,
+        "deadline_frame": 1144,
+        "knowledge_ids": [
+          "shift"
+        ],
+        "subtitles": [
+          {
+            "text": "整根轴稍稍向弯道外侧挪。",
+            "offset_samples": 0
+          },
+          {
+            "text": "盯着两处亮点：外轨接近轮缘，",
+            "offset_samples": 114176
+          },
+          {
+            "text": "压在大圆上；内轨离轮缘远，",
+            "offset_samples": 247381
+          },
+          {
+            "text": "压在小圆上。",
+            "offset_samples": 371072
+          }
+        ]
+      },
+      {
+        "id": "part-5",
+        "text": "轴还是只转同样的角度。把两处滚过的距离摊开，大圆多走的这一截，正好可以用来补外轨更长的路。",
+        "start_frame": 1155,
+        "deadline_frame": 1407,
+        "knowledge_ids": [
+          "distance"
+        ],
+        "subtitles": [
+          {
+            "text": "轴还是只转同样的角度。",
+            "offset_samples": 0
+          },
+          {
+            "text": "把两处滚过的距离摊开，",
+            "offset_samples": 96683
+          },
+          {
+            "text": "大圆多走的这一截，",
+            "offset_samples": 193365
+          },
+          {
+            "text": "正好可以用来补外轨更长的路。",
+            "offset_samples": 272469
+          }
+        ]
+      },
+      {
+        "id": "part-6",
+        "text": "弯越急，需要的半径差越大。轮面宽度有限，到了急弯，轮缘还会参与导向，两边也可能发生滑动。",
+        "start_frame": 1418,
+        "deadline_frame": 1682,
+        "knowledge_ids": [
+          "tight"
+        ],
+        "subtitles": [
+          {
+            "text": "弯越急，",
+            "offset_samples": 0
+          },
+          {
+            "text": "需要的半径差越大。",
+            "offset_samples": 37702
+          },
+          {
+            "text": "轮面宽度有限，",
+            "offset_samples": 122531
+          },
+          {
+            "text": "到了急弯，",
+            "offset_samples": 188509
+          },
+          {
+            "text": "轮缘还会参与导向，",
+            "offset_samples": 235636
+          },
+          {
+            "text": "两边也可能发生滑动。",
+            "offset_samples": 320465
+          }
+        ]
+      },
+      {
+        "id": "part-7",
+        "text": "再看一次车底。火车过弯藏着两件同时发生的事：两个车轮转得一样快，接触钢轨的那两圈，却可以走得不一样远。",
+        "start_frame": 1693,
+        "deadline_frame": 2057,
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "再看一次车底。",
+            "offset_samples": 0
+          },
+          {
+            "text": "火车过弯藏着两件同时发生的事：",
+            "offset_samples": 78997
+          },
+          {
+            "text": "两个车轮转得一样快，",
+            "offset_samples": 248276
+          },
+          {
+            "text": "接触钢轨的那两圈，",
+            "offset_samples": 361129
+          },
+          {
+            "text": "却可以走得不一样远。",
+            "offset_samples": 462697
+          }
+        ]
+      }
+    ],
+    "frame_count": 2082
+  },
+  "creative": {
+    "question": "火车过弯，两个车轮为什么能走不同的距离？",
+    "phenomenon": "一对铁路车轮固定在同一根轴上，弯道两侧路径却不等长。",
+    "decision": "通过共同的转角、不同的滚动半径和色带对照，解释轮对利用几何通过弯道。",
+    "research": {
+      "path": "research.md",
+      "sha256": "681fea151b76489a1266459e22303578f869754c42f704f0a8b5a498134b65f6"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "f6f4462853ef3439908f2caf6bab0fac15edca9f29fc2a6ce111aef136a7f81f"
+    },
+    "discoveries": [
+      {
+        "id": "train",
+        "discovery": "外轨与内轨绕同一弯心，真实场景下先看见整车。",
+        "relevance": "沿弯轨行驶的客车和车底",
+        "limitations": "通用教学几何，宽度、锥度和曲率均为定性放大。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "681fea151b76489a1266459e22303578f869754c42f704f0a8b5a498134b65f6",
+            "source": "https://www.youtube.com/watch?v=XzgryPhtc1Y",
+            "position": "研究与推导。参考 02:44–03:38"
+          }
+        ]
+      },
+      {
+        "id": "flat",
+        "discovery": "标记同步转动，外轨的弧长大于内轨。",
+        "relevance": "平踏面轮对与暖冷两条钢轨",
+        "limitations": "通用教学几何，宽度、锥度和曲率均为定性放大。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "681fea151b76489a1266459e22303578f869754c42f704f0a8b5a498134b65f6",
+            "source": "https://www.youtube.com/watch?v=XzgryPhtc1Y",
+            "position": "研究与推导。参考 02:44–03:38"
+          }
+        ]
+      },
+      {
+        "id": "profile",
+        "discovery": "两个色环随同一轮转动，靠轮缘的滚动圆更大。",
+        "relevance": "车轮踏面上的两个色环",
+        "limitations": "通用教学几何，宽度、锥度和曲率均为定性放大。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "681fea151b76489a1266459e22303578f869754c42f704f0a8b5a498134b65f6",
+            "source": "https://www.youtube.com/watch?v=XzgryPhtc1Y",
+            "position": "研究与推导。参考 02:44–03:38"
+          }
+        ]
+      },
+      {
+        "id": "shift",
+        "discovery": "轮对向外轨偏移，在两边轨道上的踏面位置相反地变化。",
+        "relevance": "同轴双轮、轨面色带和轮缘",
+        "limitations": "通用教学几何，宽度、锥度和曲率均为定性放大。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "681fea151b76489a1266459e22303578f869754c42f704f0a8b5a498134b65f6",
+            "source": "https://www.youtube.com/watch?v=XzgryPhtc1Y",
+            "position": "研究与推导。参考 02:44–03:38"
+          }
+        ]
+      },
+      {
+        "id": "distance",
+        "discovery": "同一转角下，较大的滚动半径展开得更长。",
+        "relevance": "两段由左向右增长的色带",
+        "limitations": "通用教学几何，宽度、锥度和曲率均为定性放大。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "681fea151b76489a1266459e22303578f869754c42f704f0a8b5a498134b65f6",
+            "source": "https://www.youtube.com/watch?v=XzgryPhtc1Y",
+            "position": "研究与推导。参考 02:44–03:38"
+          }
+        ]
+      },
+      {
+        "id": "tight",
+        "discovery": "画出更急的弯，说明可用横移范围的限制。",
+        "relevance": "紧弯、两轨及轮缘",
+        "limitations": "通用教学几何，宽度、锥度和曲率均为定性放大。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "681fea151b76489a1266459e22303578f869754c42f704f0a8b5a498134b65f6",
+            "source": "https://www.youtube.com/watch?v=XzgryPhtc1Y",
+            "position": "研究与推导。参考 02:44–03:38"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "两轮相同转角，接触位置朝不同的滚动圆移动。",
+        "relevance": "轮对沿彩色轨道通过弯道",
+        "limitations": "通用教学几何，宽度、锥度和曲率均为定性放大。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "681fea151b76489a1266459e22303578f869754c42f704f0a8b5a498134b65f6",
+            "source": "https://www.youtube.com/watch?v=XzgryPhtc1Y",
+            "position": "研究与推导。参考 02:44–03:38"
+          }
+        ]
+      }
+    ],
+    "topic_selection": {
+      "decision": {
+        "topic": "rail-wheelset",
+        "primary_platform": "douyin",
+        "mode": "exploration",
+        "decided_at": "2026-12-08T10:27:38.758687+08:00",
+        "stock_hypothesis": "沿真实交通使用场景延续由动作找结构的兴趣。",
+        "growth_hypothesis": "同轴同转角与内外轮步长反差可能扩大非粉丝触达，条件清晰的三维实验可能带来分享和关注。",
+        "verification": "按作品 ID 采约 24、72、168 小时的播放、非粉丝触达、分享、主页访问、绝对归因关注和千播关注。观察万播、5 万播、10 万播及相应关注。",
+        "uncertainty": "中文同题播放、独立观众理解和增长效果 UNKNOWN。",
+        "discovery": {
+          "candidate": {
+            "path": "discovery-receipt.json",
+            "sha256": "73507fedab585c060fe8b98a5eb16a2ad3ac7f29545a9e3589e8737625072ea4"
+          },
+          "signals": {
+            "signal-88206f5a04a3e1571e873bfe": {
+              "path": "discovery-receipt.json",
+              "sha256": "73507fedab585c060fe8b98a5eb16a2ad3ac7f29545a9e3589e8737625072ea4"
+            }
+          },
+          "origin": "peer_work"
+        },
+        "evidence_ids": [
+          "research"
+        ],
+        "operating_goal": {
+          "stage": "提高关注增长",
+          "objective": "扩大能产生关注的触达",
+          "core_audience_evidence": "公开视频的留言具体指出以往没有注意到共轴轮对的转弯差速。",
+          "metric": "播放、绝对归因关注、千播归因关注与账号净增",
+          "reason": "验证同轴反差的触达、分享与关注价值。",
+          "evidence_ids": [
+            "research"
+          ]
+        },
+        "compared": [
+          {
+            "topic": "rail-wheelset",
+            "content": "两轮标记同步，外轨更长，再见横移后两个不同滚动圆。",
+            "feasibility": "原理和轮轨接触有公开视频与技术资料。",
+            "disposition": "本轮制作"
+          },
+          {
+            "topic": "washer-balance",
+            "content": "同转速看偏载与均布。重新分布和避开共振是两个角度。",
+            "feasibility": "需核实际同型的偏载检测和提速逻辑。",
+            "disposition": "保留"
+          },
+          {
+            "topic": "fuel-nozzle-autostop",
+            "content": "沿同一个孔比较吸空气和被液面淹没，再切到机械脱扣。",
+            "feasibility": "先核实际型号的旁路和复位机构。",
+            "disposition": "保留"
+          }
+        ],
+        "portfolio": [
+          {
+            "topic": "rail-wheelset",
+            "role": "exploration",
+            "stock_hypothesis": "从熟悉场景进入",
+            "growth_hypothesis": "锁在同一根轴上的两只车轮怎样走不同距离？",
+            "mechanical_discovery": "两轮标记同步，外轨更长，再见横移后两个不同滚动圆。",
+            "verification": "按作品 ID 采约 24、72、168 小时的播放、非粉丝触达、分享、主页访问、绝对归因关注和千播关注。观察万播、5 万播、10 万播及相应关注。"
+          },
+          {
+            "topic": "washer-balance",
+            "role": "adjacent",
+            "stock_hypothesis": "从熟悉场景进入",
+            "growth_hypothesis": "一条吸水的浴巾为什么会让洗衣机迟迟不提速？",
+            "mechanical_discovery": "同转速看偏载与均布。重新分布和避开共振是两个角度。",
+            "verification": "按作品 ID 采约 24、72、168 小时的播放、非粉丝触达、分享、主页访问、绝对归因关注和千播关注。观察万播、5 万播、10 万播及相应关注。"
+          },
+          {
+            "topic": "fuel-nozzle-autostop",
+            "role": "adjacent",
+            "stock_hypothesis": "从熟悉场景进入",
+            "growth_hypothesis": "油面碰到枪嘴上的小孔，怎么关掉手里的扳机？",
+            "mechanical_discovery": "沿同一个孔比较吸空气和被液面淹没，再切到机械脱扣。",
+            "verification": "按作品 ID 采约 24、72、168 小时的播放、非粉丝触达、分享、主页访问、绝对归因关注和千播关注。观察万播、5 万播、10 万播及相应关注。"
+          }
+        ]
+      },
+      "account_evidence": {
+        "path": "account-evidence.json",
+        "sha256": "35dcedd4c8c932c5413193fc0a627f9cd886f069a5e9aa2ba9f17e58c586a750"
+      }
+    },
+    "selection_domain": {
+      "primary": "汽车交通",
+      "basis": "铁路交通中的轮轨关系",
+      "intended_audience": "乘坐过轨道交通、好奇火车怎样转弯的观众"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "account-evidence.json",
+            "sha256": "35dcedd4c8c932c5413193fc0a627f9cd886f069a5e9aa2ba9f17e58c586a750"
+          },
+          "location": "decision.operating_goal",
+          "finding": "公开原作的观众指出此前没有想过共轴轮对的转弯差速。",
+          "implication": "把具体的同轴反差和两条完整运动证据放在同一条内容里。"
+        }
+      ],
+      "uncertainty": "中文同题播放、独立观众理解和增长效果 UNKNOWN。",
+      "hypothesis": "同轴同转角与内外轮步长反差可能扩大非粉丝触达，条件清晰的三维实验可能带来分享和关注。",
+      "verification": "按作品 ID 采约 24、72、168 小时的播放、非粉丝触达、分享、主页访问、绝对归因关注和千播关注。观察万播、5 万播、10 万播及相应关注。",
+      "shot_ids": [
+        "train",
+        "flat",
+        "distance",
+        "return"
+      ]
+    }
+  },
+  "pacing": {
+    "train": {
+      "watch_task": "沿弯轨行驶的客车和车底",
+      "camera_reason": "沿弯轨行驶的客车和车底",
+      "mechanical_event": "外轨与内轨绕同一弯心，真实场景下先看见整车。",
+      "exit_condition": "保留终态可读后切换。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "train-proof",
+          "knowledge_id": "train",
+          "discovery": "外轨与内轨绕同一弯心，真实场景下先看见整车。",
+          "evidence": "research.md",
+          "frames": [
+            10,
+            141
+          ],
+          "visual": {
+            "target": "沿弯轨行驶的客车和车底",
+            "action": "外轨与内轨绕同一弯心，真实场景下先看见整车。",
+            "payoff": "外轨与内轨绕同一弯心，真实场景下先看见整车。"
+          }
+        }
+      ]
+    },
+    "flat": {
+      "watch_task": "平踏面轮对与暖冷两条钢轨",
+      "camera_reason": "平踏面轮对与暖冷两条钢轨",
+      "mechanical_event": "标记同步转动，外轨的弧长大于内轨。",
+      "exit_condition": "保留终态可读后切换。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "flat-proof",
+          "knowledge_id": "flat",
+          "discovery": "标记同步转动，外轨的弧长大于内轨。",
+          "evidence": "research.md",
+          "frames": [
+            154,
+            590
+          ],
+          "visual": {
+            "target": "平踏面轮对与暖冷两条钢轨",
+            "action": "标记同步转动，外轨的弧长大于内轨。",
+            "payoff": "标记同步转动，外轨的弧长大于内轨。"
+          }
+        }
+      ]
+    },
+    "profile": {
+      "watch_task": "车轮踏面上的两个色环",
+      "camera_reason": "车轮踏面上的两个色环",
+      "mechanical_event": "两个色环随同一轮转动，靠轮缘的滚动圆更大。",
+      "exit_condition": "保留终态可读后切换。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "profile-proof",
+          "knowledge_id": "profile",
+          "discovery": "两个色环随同一轮转动，靠轮缘的滚动圆更大。",
+          "evidence": "research.md",
+          "frames": [
+            603,
+            865
+          ],
+          "visual": {
+            "target": "车轮踏面上的两个色环",
+            "action": "两个色环随同一轮转动，靠轮缘的滚动圆更大。",
+            "payoff": "两个色环随同一轮转动，靠轮缘的滚动圆更大。"
+          }
+        }
+      ]
+    },
+    "shift": {
+      "watch_task": "同轴双轮、轨面色带和轮缘",
+      "camera_reason": "同轴双轮、轨面色带和轮缘",
+      "mechanical_event": "轮对向外轨偏移，在两边轨道上的踏面位置相反地变化。",
+      "exit_condition": "保留终态可读后切换。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "shift-proof",
+          "knowledge_id": "shift",
+          "discovery": "轮对向外轨偏移，在两边轨道上的踏面位置相反地变化。",
+          "evidence": "research.md",
+          "frames": [
+            878,
+            1148
+          ],
+          "visual": {
+            "target": "同轴双轮、轨面色带和轮缘",
+            "action": "轮对向外轨偏移，在两边轨道上的踏面位置相反地变化。",
+            "payoff": "轮对向外轨偏移，在两边轨道上的踏面位置相反地变化。"
+          }
+        }
+      ]
+    },
+    "distance": {
+      "watch_task": "两段由左向右增长的色带",
+      "camera_reason": "两段由左向右增长的色带",
+      "mechanical_event": "同一转角下，较大的滚动半径展开得更长。",
+      "exit_condition": "保留终态可读后切换。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "distance-proof",
+          "knowledge_id": "distance",
+          "discovery": "同一转角下，较大的滚动半径展开得更长。",
+          "evidence": "research.md",
+          "frames": [
+            1161,
+            1411
+          ],
+          "visual": {
+            "target": "两段由左向右增长的色带",
+            "action": "同一转角下，较大的滚动半径展开得更长。",
+            "payoff": "同一转角下，较大的滚动半径展开得更长。"
+          }
+        }
+      ]
+    },
+    "tight": {
+      "watch_task": "紧弯、两轨及轮缘",
+      "camera_reason": "紧弯、两轨及轮缘",
+      "mechanical_event": "画出更急的弯，说明可用横移范围的限制。",
+      "exit_condition": "保留终态可读后切换。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "tight-proof",
+          "knowledge_id": "tight",
+          "discovery": "画出更急的弯，说明可用横移范围的限制。",
+          "evidence": "research.md",
+          "frames": [
+            1424,
+            1686
+          ],
+          "visual": {
+            "target": "紧弯、两轨及轮缘",
+            "action": "画出更急的弯，说明可用横移范围的限制。",
+            "payoff": "画出更急的弯，说明可用横移范围的限制。"
+          }
+        }
+      ]
+    },
+    "return": {
+      "watch_task": "轮对沿彩色轨道通过弯道",
+      "camera_reason": "轮对沿彩色轨道通过弯道",
+      "mechanical_event": "两轮相同转角，接触位置朝不同的滚动圆移动。",
+      "exit_condition": "保留终态可读后切换。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "return-proof",
+          "knowledge_id": "return",
+          "discovery": "两轮相同转角，接触位置朝不同的滚动圆移动。",
+          "evidence": "research.md",
+          "frames": [
+            1699,
+            2079
+          ],
+          "visual": {
+            "target": "轮对沿彩色轨道通过弯道",
+            "action": "两轮相同转角，接触位置朝不同的滚动圆移动。",
+            "payoff": "两轮相同转角，接触位置朝不同的滚动圆移动。"
+          }
+        }
+      ]
+    }
+  },
+  "sounds": []
+}
