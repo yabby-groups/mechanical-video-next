@@ -8,6 +8,7 @@
 | 运镜及核心证据窗口 | 从 Blender 基础镜头的模型、驱动和约束出发。`camera` 描述视角，`director.presentation` 传入 `camera_path`、`camera_framing`、`anchors`、`observation_window` 等既有参数。用 render checks 检查锚点与约束，在实际画面核对遮挡。 |
 | 选择 3D、二维图解、分层动画或补充实拍 | 机械动作保留三维可见证据。单集使用 `graphic` 编排 Remotion 图解，或用 `picture` 复用按哈希绑定的分层动画。旧账本的 `render_engine`、`mechanical_role`、`matching` 和 `license` 继续记录镜头方案，`motion_comparison` 编译现有 Remotion `angular_comparison`。 |
 | 剪辑、声音和停留 | `timeline.shots` 使用 30 fps 半开帧区间和 `source_start_frame`，`director.edits` 记录切换理由。跨镜保持共同动作时钟，J/L-cut 对照实测 CosyVoice；声音使用已有 `sound_events`，所有机械参与者用同一运动时钟。 |
+| 观众需要读的文字 | 在既有画面文字字段填写有知识、叙事或艺术作用的内容，按实际观察区间出现。用动稿核对文字是否重复画面或旁白。模型适用范围、简化和核证依据记录于 Treatment、时间轴或机械计划，可能引起实质误解的边界在画面或旁白中简要交代。 |
 | 全片的结果及末帧 | 用 Treatment 确定最终要看见或听见的结果。在 Blueprint 用现有画面、动作、旁白和声音区间放置结果、必要的观察时长、声音余响与末帧。回看有声动稿，核对配乐与动作的落点，并用片头问题检验出点。 |
 | 动稿到修订 | 静态 Animatic 适合排查顺序、时长和文字占位。动作、运镜和声画在低清移动工作片上检查；将发现写入现有 `preview-qa` 的对应时间段和镜头，正式版看实际导出文件并走独立 QA。 |
 
