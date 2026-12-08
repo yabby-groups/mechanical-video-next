@@ -411,6 +411,12 @@
       "title": "剪式千斤顶实物和受控几何对照",
       "location": "../../productions/scissor-jack/research.md",
       "finding": "BIG RED 2 吨实物照片支持安装外形，原理演示用理想菱形机构说明导程、位移和功。"
+    },
+    "breaker_research": {
+      "kind": "local",
+      "title": "热磁微型断路器选题与三维教学证据",
+      "location": "../../productions/breaker/research.md",
+      "finding": "ABB 数据表、单极拆解图和脱扣曲线支持外观与热磁功能，剖面接触及电弧为原理演示。"
     }
   },
   "future": [
@@ -430,7 +436,6 @@
     "watch-escapement",
     "dual-pinion-eps",
     "belt-tensioner",
-    "breaker",
     "selectric",
     "multi-filament",
     "cassette-transport"
@@ -2462,7 +2467,7 @@
         "微型断路器",
         "空气开关脱扣"
       ],
-      "status": "candidate",
+      "status": "completed",
       "applications": [
         "工程建筑",
         "工业制造"
@@ -2474,11 +2479,12 @@
       ],
       "question": "为什么慢慢过载和瞬间大电流都能拉下同一个脱扣点？",
       "sources": [
+        "breaker_research",
         "eaton_breaker",
-        "ops"
+        "ops_20261206_followup"
       ],
       "audience": "日常见过配电箱、想看懂跳闸机械过程的观众",
-      "audience_evidence": "直接需求 UNKNOWN。历史流体和锁止有不同场景的频道反馈。",
+      "audience_evidence": "抖音公开相关搜索和作品重复出现快跳、延迟跳闸问题。搜索量和同题播放量 UNKNOWN。",
       "first_discovery": "明确区分两个输入示意，两个执行件都触发同一脱扣杆，触点快速打开。",
       "depth": [
         "双金属片延时",
@@ -2486,7 +2492,7 @@
         "同一锁扣与弹簧",
         "额定值、保护条件和局部动作范围"
       ],
-      "technical_evidence": "Eaton 热磁脱扣资料入口，需对应实际断路器版本、机械触点动作与厂商参数。",
+      "technical_evidence": "ABB S201-C16 数据表及 S200 系列一极拆解图支持外形与两路脱扣。内部动作采用定性教学结构。",
       "production_risk": "只用断电样品、资料和动画取得内部动作证据。热变形示意需和电流条件配套。",
       "portfolio_role": "跨机械与电气探索",
       "similar": [
@@ -2496,7 +2502,10 @@
           "new_value": "双感知路径共用脱扣，触点有快速分闸需求"
         }
       ],
-      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+      "understanding_difficulty": "从面板进入剖面，保留同一对触点比较左右输入。手机抽帧已复查，连续视听待确认。",
+      "status_evidence": "73.93 秒 1080p 候选，编码与教学机构求值通过，等待主理人审片。",
+      "local_film": "output/breaker/空气开关为什么有时快跳有时慢跳.mp4",
+      "local_film_on": "2026-12-07"
     },
     {
       "id": "selectric",
