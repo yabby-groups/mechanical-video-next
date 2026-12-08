@@ -1,0 +1,106 @@
+{
+  "version": 3,
+  "observed_at": "2026-12-08T11:37:42.822224+08:00",
+  "sources": {
+    "research": {
+      "path": "research.md",
+      "sha256": "9081a215bafa705c68ac57683af500185fe5331649b0aa9eca4c563c5611054e"
+    },
+    "history": {
+      "path": "../../docs/plans/operations-growth-review-20261208.md",
+      "sha256": "657034cef5e3e37ca3852adff5b34a0d12cca28ef203787a05253167973e172e"
+    },
+    "douyin": {
+      "path": "../../docs/plans/evidence/operations-20261208/douyin-series-observations.json",
+      "sha256": "7a988640a1824e4650ef5815b4a08ac4f6264d2bc0d4c813540ff0f6ba3a3d04"
+    }
+  },
+  "observations": [
+    {
+      "path": "../../docs/plans/evidence/operations-20261208/douyin-series-observations.json",
+      "sha256": "7a988640a1824e4650ef5815b4a08ac4f6264d2bc0d4c813540ff0f6ba3a3d04"
+    }
+  ],
+  "accounts": {},
+  "decision": {
+    "topic": "3d-print-bridging",
+    "primary_platform": "douyin",
+    "mode": "exploration",
+    "decided_at": "2026-12-08T11:37:42.822224+08:00",
+    "evidence_ids": [
+      "research",
+      "history",
+      "douyin"
+    ],
+    "stock_hypothesis": "喷嘴跑到半空，塑料怎么跨过去？",
+    "growth_hypothesis": "CoreXY 的喷头是可持续跟随的观察对象。复用跟踪方法，验证新问题能否同时吸引制造领域观众和普通观众。",
+    "verification": "按抖音作品真实龄期采24、72、168小时播放、分享、收藏、归因关注、千播归因关注和非粉触达。小红书单独观察。",
+    "uncertainty": "中文同题可核播放、独立观众理解和实发归因 UNKNOWN。",
+    "operating_goal": {
+      "stage": "稳定更新与阶段性传播突破",
+      "objective": "在日更1–2条中提高真实粉丝增长",
+      "core_audience_evidence": "CoreXY 的喷头是可持续跟随的观察对象。复用跟踪方法，验证新问题能否同时吸引制造领域观众和普通观众。",
+      "metric": "绝对归因关注、千播归因关注、账号净增及传播规模",
+      "reason": "利用能被普通观众看见和复述的具体因果扩大能产生关注的触达。",
+      "evidence_ids": [
+        "research",
+        "history",
+        "douyin"
+      ]
+    },
+    "compared": [
+      {
+        "topic": "3d-print-bridging",
+        "content": "追踪一根塑料丝的两个落点，再用切片路径改变自由跨距。",
+        "feasibility": "Prusa 原厂资料与独立论坛桥接问题。",
+        "disposition": "本集制作"
+      },
+      {
+        "topic": "washer-balance",
+        "content": "同重同速的两个滚筒对照偏载，回到降速重排和重新提速。",
+        "feasibility": "厂方可核前装机的偏载处理和衣物重排，通用力学验证运动结果。",
+        "disposition": "另集制作"
+      },
+      {
+        "topic": "fuel-nozzle-autostop",
+        "content": "从液面封住传感小孔追到气路和机械脱扣。",
+        "feasibility": "同型号旁路和复位未完整核对。",
+        "disposition": "继续研究"
+      }
+    ],
+    "portfolio": [
+      {
+        "topic": "3d-print-bridging",
+        "role": "exploration",
+        "stock_hypothesis": "喷嘴跑到半空，塑料怎么跨过去？",
+        "growth_hypothesis": "CoreXY 的喷头是可持续跟随的观察对象。复用跟踪方法，验证新问题能否同时吸引制造领域观众和普通观众。",
+        "mechanical_discovery": "追踪一根塑料丝的两个落点，再用切片路径改变自由跨距。",
+        "verification": "按抖音作品真实龄期采24、72、168小时播放、分享、收藏、归因关注、千播归因关注和非粉触达。小红书单独观察。"
+      },
+      {
+        "topic": "washer-balance",
+        "role": "adjacent",
+        "stock_hypothesis": "为什么一条湿浴巾会拖住脱水？",
+        "growth_hypothesis": "旋转拖把与皂液泵的历史绝对及相对归因提示可测试手边体验。观察生活经验能否产生分享并关注。",
+        "mechanical_discovery": "同重同速的两个滚筒对照偏载，回到降速重排和重新提速。",
+        "verification": "按抖音作品真实龄期采24、72、168小时播放、分享、收藏、归因关注、千播归因关注和非粉触达。小红书单独观察。"
+      },
+      {
+        "topic": "fuel-nozzle-autostop",
+        "role": "adjacent",
+        "stock_hypothesis": "加油枪的小孔怎样关掉主阀？",
+        "growth_hypothesis": "同场景的状态改变可能触发转述。",
+        "mechanical_discovery": "从液面封住传感小孔追到气路和机械脱扣。",
+        "verification": "按抖音作品真实龄期采24、72、168小时播放、分享、收藏、归因关注、千播归因关注和非粉触达。小红书单独观察。"
+      }
+    ],
+    "discovery": {
+      "candidate": {
+        "path": "discovery-receipt.json",
+        "sha256": "a5302fa5862aeaef47a1dbb0897e52a2708080dd05cc9d040d455b54676570c8"
+      },
+      "signals": {},
+      "origin": "original_exploration"
+    }
+  }
+}

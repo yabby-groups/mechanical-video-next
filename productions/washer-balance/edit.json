@@ -1,0 +1,171 @@
+{
+  "title": "为什么一条湿浴巾会拖住脱水？",
+  "output": "washer-balance.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 4,
+  "shots": [
+    {
+      "id": "washer",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 202,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../3d-print-bridging/scene.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          6.583333333333333,
+          "滚筒洗衣机 · 脱水前的重排"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "clock",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 299,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../3d-print-bridging/scene.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          9.816666666666666,
+          "沿钟面观察湿浴巾"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "reaction",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 268,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../3d-print-bridging/scene.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          8.783333333333333,
+          "外桶悬挂 · 受力方向示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "speed",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 341,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../3d-print-bridging/scene.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          11.216666666666667,
+          "同一偏心质量 · 一倍与两倍转速"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "spread",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 332,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../3d-print-bridging/scene.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          10.916666666666666,
+          "同转速、同总质量 · 集中与分散"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "retry",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 279,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../3d-print-bridging/scene.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          9.15,
+          "降速翻滚 · 再试脱水"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "practical",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 361,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../3d-print-bridging/scene.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          11.883333333333333,
+          "暂停并等门锁解除"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "frames": 271,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../3d-print-bridging/scene.py"
+      ],
+      "labels": [
+        [
+          0.18,
+          8.883333333333333,
+          "重新提速 · 教学演示"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

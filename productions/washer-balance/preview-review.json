@@ -1,0 +1,161 @@
+{
+  "media_sha256": "c72a2d7cb527aa26d662f76edad56f0be13b93f5d7b3c3cc3a48e1ff86c890c1",
+  "retention_2s": {
+    "coverage": "sampled_picture",
+    "conclusion": "从舷窗、程序盘、桶孔辨认滚筒洗衣机。黄色衣物在开场机位的右边一度被挡住。",
+    "evidence": [
+      {
+        "time_range": [
+          0.98,
+          1.02
+        ],
+        "observation": "从舷窗、程序盘、桶孔辨认滚筒洗衣机。黄色衣物在开场机位的右边一度被挡住。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "retention_5s": {
+    "coverage": "sampled_picture",
+    "conclusion": "看到浴巾回到桶底附近，问题是为什么程序放慢。运动速度的实际理解需要看片。",
+    "evidence": [
+      {
+        "time_range": [
+          4.45,
+          5.0
+        ],
+        "observation": "看到浴巾回到桶底附近，问题是为什么程序放慢。运动速度的实际理解需要看片。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "opening_context": {
+    "product_context": {
+      "time_range": [
+        1,
+        5
+      ],
+      "observation": "白色机体、程序盘和舷窗建立脱水语境。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "phenomenon": {
+      "time_range": [
+        1,
+        5
+      ],
+      "observation": "舷窗右缘短暂可见黄浴巾，后续回到下方。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "mechanism_location": {
+      "time_range": [
+        10,
+        20
+      ],
+      "observation": "钟面刻度绕同一个桶口。切到剖面仍能跟到黄色浴巾。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "first_narration": {
+      "time_range": [
+        0.16,
+        6.45
+      ],
+      "observation": "实测语音槽及字幕建立脱水前减速的问题。",
+      "coverage": "text_timeline",
+      "status": "OBSERVED"
+    },
+    "muted_phone": {
+      "time_range": [
+        30.9,
+        42.1
+      ],
+      "observation": "两桶和色条在手机取帧可辨，能比较一格与四格、集中与分散。",
+      "coverage": "phone_sampled_picture",
+      "status": "OBSERVED"
+    }
+  },
+  "knowledge_progression": {
+    "coverage": "sampled_picture",
+    "conclusion": "从完整产品进入一个反差，换观察条件后回到实际用途。",
+    "evidence": [
+      {
+        "time_range": [
+          9.9,
+          10.1
+        ],
+        "observation": "钟面刻度提供方向，重块贴在桶内壁。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          19.9,
+          24.1
+        ],
+        "observation": "悬挂剪裁露出弹簧和两根接到桶体的减振器，橙色标记沿浴巾方向。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          30.9,
+          31.1
+        ],
+        "observation": "同款两桶下方的力条相差约三格。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          41.9,
+          42.1
+        ],
+        "observation": "相同总重量的一组色块均布，力条接近零。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          53.9,
+          54.1
+        ],
+        "observation": "回到舷窗，重排后的衣物分布已改变，实际落下次序感知仍待看。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          58.9,
+          66.1
+        ],
+        "observation": "舱门向外打开，桶停住。动作本身可见，面板门锁状态靠字幕交代。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          72.9,
+          78.1
+        ],
+        "observation": "关舱门后各位置的色块随桶转动，片头的脱水任务有了可见结果。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ],
+    "opportunities": [
+      {
+        "kind": "share",
+        "evidence": 3,
+        "reason": "该实际对照支持一句有适用条件、可向朋友展示的解释。"
+      }
+    ]
+  },
+  "coverage_gaps": {
+    "continuous_viewing": "已查看两版关键时刻和新版手机抽帧。连续原速观看 UNKNOWN。",
+    "perceptual_listening": "只核对实际音轨、语音槽、可见字幕及音频测量。主观实听 UNKNOWN。",
+    "audience_acceptance": "理解、分享和关注等待实际观众及发布数据。"
+  }
+}
