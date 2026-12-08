@@ -462,16 +462,18 @@ def review(args):
                            if not row.get('observed_at') or channel_day(row['observed_at']) <=
                            (args.as_of or date.max)]
         if args.as_of:
-            experience = dict(experience, analysis=content_experience.analyze(experience_rows),
-                              experiments=[row for row in experience['experiments']
+            experience = dict(experience, experiments=[row for row in experience['experiments']
                                            if channel_day(row['recorded_at']) <= args.as_of])
+        experience = dict(experience, analysis=content_experience.analyze(experience_rows))
         result['content_experience'] = content_experience.editorial_digest(experience, topics=known_topics)
     outcomes = topic_discovery.outcomes([*records, *experience_rows], productions)
     result['discovery'] = dict(
         capture=capture, mobile=mobile, signals=signals, research=research, errors=discovery_errors,
         productions=productions, outcomes=outcomes, source_cohorts=topic_discovery.compare_outcomes(outcomes),
-        producer_next='Review current signals, check actual works and audience questions, then import '
-                      'creative conversions and record the comparative decision in account evidence.',
+        producer_next='Follow current signals into actual works, audience questions and independent research. '
+                      'Compare distinct audience questions and visual discoveries, including topics beyond the register. '
+                      'Use measured reach and attributed follows together and keep exploratory ideas in the comparison. '
+                      'Import creative conversions and record the comparative decision in account evidence.',
     )
     if args.next_topic:
         matches = name_matches(args.next_topic, names_for(topics))

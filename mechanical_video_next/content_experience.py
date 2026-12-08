@@ -4,6 +4,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, timezone
 import json
 from pathlib import Path
+from statistics import median
 from tempfile import NamedTemporaryFile
 
 from scripts.common import digest
@@ -17,7 +18,10 @@ METRICS = ('views', 'bounce_2s', 'retention_5s', 'completion_rate', 'average_wat
            'attributed_followers', 'follows_per_thousand_views', 'saves', 'duration_seconds')
 OUTCOMES = {'hypothesis', 'supported', 'mixed', 'unsuccessful', 'withdrawn'}
 RANKINGS = {'high_views': 'views', 'high_follows': 'attributed_followers',
+            'high_follow_efficiency': 'follows_per_thousand_views',
             'high_saves': 'saves', 'low_views': 'views'}
+REACH_MILESTONES = (2000, 10000, 50000, 100000)
+GROWTH_METRICS = ('views', 'attributed_followers', 'follows_per_thousand_views')
 
 
 def read(path):
@@ -82,8 +86,20 @@ def summarize(rows):
         cases = ordered[:5]
         rankings[label] = {'observed_posts': len(ordered), 'rows': [report_row(row) for row in cases],
                            'observed_characteristics': case_characteristics(cases)}
+    measured_reach = [row for row in rows if row.get('views') is not None]
     return dict(
         posts=len(rows), metrics=feedback.observed_metrics(rows, METRICS), rankings=rankings,
+        reach_milestones={
+            str(threshold): dict(
+                measured_posts=len(measured_reach),
+                **growth_at_reach(measured_reach, threshold),
+            )
+            for threshold in REACH_MILESTONES
+        },
+        contrasts={
+            'reach_and_follows': contrast_cases(rows, 'attributed_followers'),
+            'reach_and_retention_5s': contrast_cases(rows, 'retention_5s'),
+        },
         by_publication_month=groups(rows, lambda row: (row.get('published_at') or '')[:7]),
         by_publication_week=groups(rows, lambda row: publication_week(row.get('published_at'))),
         by_content=groups(rows, lambda row: (row.get('selection_domain') or {}).get('primary')
@@ -91,6 +107,30 @@ def summarize(rows):
         by_strategy=groups(rows, lambda row: row.get('creative_strategy')),
         by_duration_seconds=groups(rows, lambda row: duration_group(row.get('duration_seconds'))),
     )
+
+
+def growth_at_reach(rows, threshold):
+    # The account's original 2,000-play reference is strictly greater than 2,000.
+    reached = [row for row in rows
+               if row['views'] > threshold or (threshold != 2000 and row['views'] == threshold)]
+    known_follows = [row['attributed_followers'] for row in reached
+                     if row.get('attributed_followers') is not None]
+    return dict(posts=len(reached), attributed_followers_known_posts=len(known_follows),
+                attributed_followers_sum=sum(known_follows) if known_follows else None)
+
+
+def contrast_cases(rows, metric):
+    """Use paired medians to surface observed counterexamples for editorial review."""
+    paired = [row for row in rows if row.get('views') is not None and row.get(metric) is not None]
+    if not paired:
+        return dict(measured_posts=0, higher_reach=[], higher_metric=[])
+    view_median = median(row['views'] for row in paired)
+    metric_median = median(row[metric] for row in paired)
+    higher_reach = [row for row in paired if row['views'] > view_median and row[metric] < metric_median]
+    higher_metric = [row for row in paired if row['views'] < view_median and row[metric] > metric_median]
+    return dict(measured_posts=len(paired), view_median=view_median, metric_median=metric_median,
+                higher_reach=[report_row(row) for row in sorted(higher_reach, key=lambda r: -r['views'])[:3]],
+                higher_metric=[report_row(row) for row in sorted(higher_metric, key=lambda r: -r[metric])[:3]])
 
 
 def publication_week(published):
@@ -130,7 +170,7 @@ def reconcile_export_ids(rows):
     def publication_key(row):
         published, title = row.get('published_at'), row.get('title')
         if published and title:
-            return row['account_id'], datetime.fromisoformat(published).timestamp(), title.strip()
+            return row['platform'], row['account_id'], datetime.fromisoformat(published).timestamp(), title.strip()
         return None
 
     for row in rows:
@@ -149,12 +189,12 @@ def supplement_descriptions(rows):
               'creative_strategy', 'upload_version', 'production_task')
     values = defaultdict(lambda: defaultdict(dict))
     for row in rows:
-        key = row['account_id'], row['video_id']
+        key = row['platform'], row['account_id'], row['video_id']
         for field in fields:
             if (value := row.get(field)) not in (None, '', 'UNKNOWN', []):
                 values[key][field][digest(value)] = value
     for row in rows:
-        key = row['account_id'], row['video_id']
+        key = row['platform'], row['account_id'], row['video_id']
         additions = {field: next(iter(observed.values()))
                      for field, observed in values[key].items()
                      if len(observed) == 1 and row.get(field) in (None, '', 'UNKNOWN', [])}
@@ -164,15 +204,15 @@ def supplement_descriptions(rows):
 def analyze(rows):
     accounts = defaultdict(list)
     for row in supplement_descriptions(list(reconcile_export_ids(rows))):
-        accounts[(row['account_id'], row.get('format') or 'UNKNOWN')].append(row)
+        accounts[(row['platform'], row['account_id'], row.get('format') or 'UNKNOWN')].append(row)
     results = []
-    for (account, form), members in sorted(accounts.items()):
+    for (platform, account, form), members in sorted(accounts.items()):
         windows = feedback.observation_windows(members)
         latest = rows_at_latest(members)
         timed = [row for row in latest if row.get('observed_at')]
         unknown_age = [row for row in latest if not row.get('observed_at')]
         results.append(dict(
-            account=account, format=form, snapshots=len(members),
+            platform=platform, account=account, format=form, snapshots=len(members),
             latest_cumulative_varied_age=summarize(timed),
             cumulative_observation_time_unknown=summarize(unknown_age),
             same_age_hours={str(hour): summarize([row for key, row in windows.items() if key[-1] == hour])
@@ -209,13 +249,16 @@ def editorial_digest(data, *, topics=()):
     for row in data['analysis']:
         if row['format'] not in {'video', 'UNKNOWN'}:
             continue
-        baseline = row.get('mechanical_series', {})
-        baseline = baseline if baseline.get('posts') else row['latest_cumulative_varied_age']
+        baseline = row['latest_cumulative_varied_age']
+        mechanical = row.get('mechanical_series', {})
         untimed = row['cumulative_observation_time_unknown']
         summary = baseline if baseline['posts'] else untimed
         cases.append({
-            'account': row['account'], 'format': row['format'],
+            'platform': row.get('platform', 'UNKNOWN'), 'account': row['account'], 'format': row['format'],
             'ranking_scope': 'cumulative_varied_age' if baseline['posts'] else 'collection_time_unknown',
+            'reach_milestones': summary.get('reach_milestones', {}),
+            'mechanical_series_reach_milestones': mechanical.get('reach_milestones', {}),
+            'contrasts': summary.get('contrasts', {}),
             'cases': {label: [brief_case(entry, RANKINGS[label]) for entry in ranking['rows'][:2]]
                       for label, ranking in summary['rankings'].items()},
             'case_characteristics': {label: ranking['observed_characteristics']['labels']
@@ -226,15 +269,24 @@ def editorial_digest(data, *, topics=()):
                             for week in sorted(set(window['by_publication_week']) - {'UNKNOWN'})[-3:]}
                 for hour, window in row['same_age_hours'].items()
             },
+            'recent_same_age_growth': {
+                str(hour): {week: {metric: window['by_publication_week'][week]['metrics'][metric]
+                                   for metric in GROWTH_METRICS}
+                            for week in sorted(set(window['by_publication_week']) - {'UNKNOWN'})[-3:]}
+                for hour, window in row['same_age_hours'].items()
+            },
         })
     return {
         'version': 1,
         'built_at': data['updated_at'],
         'evidence_policy': '同龄组用于描述相关性。累计榜单与未知龄期样本用于发掘案例。创作假设由实际发布数据复验。',
         'coverage': [
-            {'account': row['account'], 'format': row['format'], 'snapshots': row['snapshots'],
+            {'platform': row.get('platform', 'UNKNOWN'), 'account': row['account'],
+             'format': row['format'], 'snapshots': row['snapshots'],
              'age_windows': {str(hour): {'posts': window['posts'], 'views': window['metrics']['views'],
-                                        'follows_per_thousand_views': window['metrics']['follows_per_thousand_views']}
+                                        'attributed_followers': window['metrics']['attributed_followers'],
+                                        'follows_per_thousand_views': window['metrics']['follows_per_thousand_views'],
+                                        'reach_milestones': window.get('reach_milestones', {})}
                              for hour, window in row['same_age_hours'].items()},
              'unknown_collection_time_posts': row['cumulative_observation_time_unknown']['posts']}
             for row in data['analysis'] if row['format'] == 'video'
