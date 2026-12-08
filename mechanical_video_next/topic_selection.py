@@ -471,8 +471,10 @@ def review(args):
         capture=capture, mobile=mobile, signals=signals, research=research, errors=discovery_errors,
         productions=productions, outcomes=outcomes, source_cohorts=topic_discovery.compare_outcomes(outcomes),
         producer_next='Follow current signals into actual works, audience questions and independent research. '
+                      'Compare high-reach works with ordinary examples across creators and fields. '
                       'Compare distinct audience questions and visual discoveries, including topics beyond the register. '
-                      'Use measured reach and attributed follows together and keep exploratory ideas in the comparison. '
+                      'Use account reach and attributed follows to study trends and test hypotheses. '
+                      'Keep exploratory ideas in the comparison and mark evidence gaps UNKNOWN. '
                       'Import creative conversions and record the comparative decision in account evidence.',
     )
     if args.next_topic:
