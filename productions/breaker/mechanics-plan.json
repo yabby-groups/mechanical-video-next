@@ -316,6 +316,244 @@
           ]
         }
       }
+    },
+    "1ff54ce7b2b07cd1953bd58549b18f635e061d3dc7b830f963969f4a0f96f74e": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "arm",
+            "gap",
+            "bend",
+            "plunger",
+            "latch",
+            "arc",
+            "spring"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gap": [
+                  0.77,
+                  0.91
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "gap": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "7ca8a248aa90a5a02e60439180a96e7602c8f7669af1fefe01f1aaceb8a0e2da": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "arm",
+            "gap",
+            "bend",
+            "plunger",
+            "latch",
+            "arc",
+            "spring"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "bend": [
+                  -0.001,
+                  0.001
+                ],
+                "gap": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0.2,
+                  0.24
+                ],
+                "gap": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "912028107c2fe57788f77d9608142f87c7e17d7e6697769fa67296a5977a7181": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "arm",
+            "gap",
+            "bend",
+            "plunger",
+            "latch",
+            "arc",
+            "spring"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gap": [
+                  0,
+                  0.001
+                ],
+                "plunger": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0.37,
+                  0.39
+                ],
+                "latch": [
+                  0.35,
+                  0.39
+                ],
+                "gap": [
+                  0.77,
+                  0.91
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "588653e91a7c9a9d62716b381e9df55b4879178905a75c33a9f030bca96b87c9": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "arm",
+            "gap",
+            "bend",
+            "plunger",
+            "latch",
+            "arc",
+            "spring"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "plunger": [
+                  -0.001,
+                  0.001
+                ],
+                "gap": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "plunger": [
+                  0.2,
+                  0.27
+                ],
+                "bend": [
+                  -0.001,
+                  0.001
+                ],
+                "gap": [
+                  0.77,
+                  0.91
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "231b641e3695499c3e38e4555b4336042d315daff1932bac0ecc20a1616b8319": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "arm",
+            "gap",
+            "bend",
+            "plunger",
+            "latch",
+            "arc",
+            "spring"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "arc": [
+                  0,
+                  0
+                ],
+                "gap": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "arc": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "arc": [
+                  2,
+                  2
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "arc": [
+                  0,
+                  0
+                ],
+                "gap": [
+                  0.77,
+                  0.91
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
     }
   },
   "presentation": {
