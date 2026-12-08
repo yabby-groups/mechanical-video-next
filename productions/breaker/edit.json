@@ -1,0 +1,161 @@
+{
+  "title": "空气开关跳闸，为什么有时快，有时慢？",
+  "output": "空气开关为什么有时快跳有时慢跳.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 4,
+  "shots": [
+    {
+      "id": "opening",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 237,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.16,
+          4.0,
+          "空气开关"
+        ]
+      ]
+    },
+    {
+      "id": "latch",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 366,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.16,
+          12.02,
+          "教学剖面 · 动静触点"
+        ]
+      ]
+    },
+    {
+      "id": "bimetal",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 316,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.16,
+          4.7,
+          "教学示意 · 双金属片"
+        ],
+        [
+          4.7,
+          10.353333333333333,
+          "虚线 · 受热前的位置"
+        ]
+      ]
+    },
+    {
+      "id": "thermal",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 310,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.16,
+          10.153333333333334,
+          "教学示意 · 过载 · 热脱扣"
+        ]
+      ]
+    },
+    {
+      "id": "magnet",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 281,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.16,
+          9.186666666666667,
+          "教学示意 · 足够大的短路电流 · 电磁脱扣"
+        ]
+      ]
+    },
+    {
+      "id": "arc",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 318,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.16,
+          10.42,
+          "教学示意 · 电弧过程放慢示意"
+        ]
+      ]
+    },
+    {
+      "id": "result",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 390,
+      "scene_inputs": [
+        "visual-clock.json",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.16,
+          6.6,
+          "微型断路器 · 过载与短路保护"
+        ],
+        [
+          8.6,
+          12.82,
+          "漏电保护 · 看器件是否具备该功能"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,866 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "opening",
+        "start_frame": 0,
+        "end_frame": 237,
+        "source_start_frame": 0,
+        "action_views": {
+          "opening": 0
+        }
+      },
+      {
+        "id": "latch",
+        "start_frame": 237,
+        "end_frame": 603,
+        "source_start_frame": 0,
+        "action_views": {
+          "latch": 0
+        }
+      },
+      {
+        "id": "bimetal",
+        "start_frame": 603,
+        "end_frame": 919,
+        "source_start_frame": 0,
+        "action_views": {
+          "bimetal": 0
+        }
+      },
+      {
+        "id": "thermal",
+        "start_frame": 919,
+        "end_frame": 1229,
+        "source_start_frame": 0,
+        "action_views": {
+          "thermal": 0
+        }
+      },
+      {
+        "id": "magnet",
+        "start_frame": 1229,
+        "end_frame": 1510,
+        "source_start_frame": 0,
+        "action_views": {
+          "magnet": 0
+        }
+      },
+      {
+        "id": "arc",
+        "start_frame": 1510,
+        "end_frame": 1828,
+        "source_start_frame": 0,
+        "action_views": {
+          "arc": 0
+        }
+      },
+      {
+        "id": "result",
+        "start_frame": 1828,
+        "end_frame": 2218,
+        "source_start_frame": 0,
+        "action_views": {
+          "result": 0
+        }
+      }
+    ],
+    "narration": [
+      {
+        "id": "part-1",
+        "text": "家里的空气开关，有时啪一下就跳，有时要等一会儿。明明是同一个开关，里面谁在等，谁又抢先动了？",
+        "start_frame": 4,
+        "deadline_frame": 298,
+        "knowledge_ids": [
+          "opening"
+        ],
+        "subtitles": [
+          {
+            "text": "家里的空气开关，",
+            "offset_samples": 0
+          },
+          {
+            "text": "有时啪一下就跳，",
+            "offset_samples": 80560
+          },
+          {
+            "text": "有时要等一会儿。",
+            "offset_samples": 161119
+          },
+          {
+            "text": "明明是同一个开关，",
+            "offset_samples": 241679
+          },
+          {
+            "text": "里面谁在等，",
+            "offset_samples": 332309
+          },
+          {
+            "text": "谁又抢先动了？",
+            "offset_samples": 392728
+          }
+        ]
+      },
+      {
+        "id": "part-2",
+        "text": "先看它合上时。手柄让两片触点贴住，并把弹簧留在蓄力的位置。松开这处锁扣，弹簧就能一下子拉开触点。",
+        "start_frame": 307,
+        "deadline_frame": 597,
+        "knowledge_ids": [
+          "latch"
+        ],
+        "subtitles": [
+          {
+            "text": "先看它合上时。",
+            "offset_samples": 0
+          },
+          {
+            "text": "手柄让两片触点贴住，",
+            "offset_samples": 66550
+          },
+          {
+            "text": "并把弹簧留在蓄力的位置。",
+            "offset_samples": 161622
+          },
+          {
+            "text": "松开这处锁扣，",
+            "offset_samples": 275708
+          },
+          {
+            "text": "弹簧就能一下子拉开触点。",
+            "offset_samples": 342258
+          }
+        ]
+      },
+      {
+        "id": "part-3",
+        "text": "同一路上的电流，会给这条双金属片加热。贴在一起的两层金属，受热后伸长的程度不同，整条薄片于是弯了起来。",
+        "start_frame": 606,
+        "deadline_frame": 913,
+        "knowledge_ids": [
+          "bimetal"
+        ],
+        "subtitles": [
+          {
+            "text": "同一路上的电流，",
+            "offset_samples": 0
+          },
+          {
+            "text": "会给这条双金属片加热。",
+            "offset_samples": 75896
+          },
+          {
+            "text": "贴在一起的两层金属，",
+            "offset_samples": 180254
+          },
+          {
+            "text": "受热后伸长的程度不同，",
+            "offset_samples": 275125
+          },
+          {
+            "text": "整条薄片于是弯了起来。",
+            "offset_samples": 379482
+          }
+        ]
+      },
+      {
+        "id": "part-4",
+        "text": "弯到足够远，薄片才带动脱扣机构。热量要一点点积起来，也一直在往外散，所以持续过载可能要等一段时间才跳。",
+        "start_frame": 922,
+        "deadline_frame": 1223,
+        "knowledge_ids": [
+          "thermal"
+        ],
+        "subtitles": [
+          {
+            "text": "弯到足够远，",
+            "offset_samples": 0
+          },
+          {
+            "text": "薄片才带动脱扣机构。",
+            "offset_samples": 55793
+          },
+          {
+            "text": "热量要一点点积起来，",
+            "offset_samples": 148781
+          },
+          {
+            "text": "也一直在往外散，",
+            "offset_samples": 241769
+          },
+          {
+            "text": "所以持续过载可能要等一段时间才",
+            "offset_samples": 316160
+          },
+          {
+            "text": "跳。",
+            "offset_samples": 455642
+          }
+        ]
+      },
+      {
+        "id": "part-5",
+        "text": "遇到足够大的短路电流，另一条路抢先动作。线圈的磁力带动铁芯，弹簧释放，还是把刚才那一对触点拉开。",
+        "start_frame": 1232,
+        "deadline_frame": 1504,
+        "knowledge_ids": [
+          "magnet"
+        ],
+        "subtitles": [
+          {
+            "text": "遇到足够大的短路电流，",
+            "offset_samples": 0
+          },
+          {
+            "text": "另一条路抢先动作。",
+            "offset_samples": 98224
+          },
+          {
+            "text": "线圈的磁力带动铁芯，",
+            "offset_samples": 178588
+          },
+          {
+            "text": "弹簧释放，",
+            "offset_samples": 267882
+          },
+          {
+            "text": "还是把刚才那一对触点拉开。",
+            "offset_samples": 312530
+          }
+        ]
+      },
+      {
+        "id": "part-6",
+        "text": "可触点已经离开，电流还能短暂穿过空气，形成电弧。断路器把弧引进这排金属片，把长弧分成一串短弧，帮助它熄灭。",
+        "start_frame": 1513,
+        "deadline_frame": 1822,
+        "knowledge_ids": [
+          "arc"
+        ],
+        "subtitles": [
+          {
+            "text": "可触点已经离开，",
+            "offset_samples": 0
+          },
+          {
+            "text": "电流还能短暂穿过空气，",
+            "offset_samples": 73502
+          },
+          {
+            "text": "形成电弧。",
+            "offset_samples": 174568
+          },
+          {
+            "text": "断路器把弧引进这排金属片，",
+            "offset_samples": 220507
+          },
+          {
+            "text": "把长弧分成一串短弧，",
+            "offset_samples": 339948
+          },
+          {
+            "text": "帮助它熄灭。",
+            "offset_samples": 431825
+          }
+        ]
+      },
+      {
+        "id": "part-7",
+        "text": "所以一声咔哒，可能来自慢慢积起来的热，也可能来自突然增强的磁力。跳闸快慢能给你线索。要保护漏电，还得看有没有专门的漏电保护功能。",
+        "start_frame": 1831,
+        "deadline_frame": 2195,
+        "knowledge_ids": [
+          "result"
+        ],
+        "subtitles": [
+          {
+            "text": "所以一声咔哒，",
+            "offset_samples": 0
+          },
+          {
+            "text": "可能来自慢慢积起来的热，",
+            "offset_samples": 62997
+          },
+          {
+            "text": "也可能来自突然增强的磁力。",
+            "offset_samples": 170992
+          },
+          {
+            "text": "跳闸快慢能给你线索。",
+            "offset_samples": 287986
+          },
+          {
+            "text": "要保护漏电，",
+            "offset_samples": 377982
+          },
+          {
+            "text": "还得看有没有专门的漏电保护功能。",
+            "offset_samples": 431979
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "opening",
+        "start_frame": 0,
+        "end_frame": 237,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a69f436a3af59ccdfafe65537072df85952fc77541dd46d7758608b9bd3d10ae"
+        },
+        "start_state": "配电箱中间的断路器",
+        "end_state": "手柄跳下，指示窗从红变绿。",
+        "curve": "同一轴和位置参照下移动，动作过程用易观察的时长演示。",
+        "constraints": "各触点与支点保持装配，机制示意范围见研究。"
+      },
+      {
+        "id": "latch",
+        "start_frame": 237,
+        "end_frame": 603,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a69f436a3af59ccdfafe65537072df85952fc77541dd46d7758608b9bd3d10ae"
+        },
+        "start_state": "手柄、弹簧和银色触点",
+        "end_state": "触点闭合，弹簧与锁扣保持在机构中。",
+        "curve": "同一轴和位置参照下移动，动作过程用易观察的时长演示。",
+        "constraints": "各触点与支点保持装配，机制示意范围见研究。"
+      },
+      {
+        "id": "bimetal",
+        "start_frame": 603,
+        "end_frame": 919,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a69f436a3af59ccdfafe65537072df85952fc77541dd46d7758608b9bd3d10ae"
+        },
+        "start_state": "双色薄片的固定和自由端",
+        "end_state": "两层保持贴合，自由端逐步向金色拨杆侧移动。",
+        "curve": "同一轴和位置参照下移动，动作过程用易观察的时长演示。",
+        "constraints": "各触点与支点保持装配，机制示意范围见研究。"
+      },
+      {
+        "id": "thermal",
+        "start_frame": 919,
+        "end_frame": 1229,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a69f436a3af59ccdfafe65537072df85952fc77541dd46d7758608b9bd3d10ae"
+        },
+        "start_state": "双金属片、金色脱扣杆和触点",
+        "end_state": "自由端靠近并拨动脱扣杆，触点快速分开。",
+        "curve": "同一轴和位置参照下移动，动作过程用易观察的时长演示。",
+        "constraints": "各触点与支点保持装配，机制示意范围见研究。"
+      },
+      {
+        "id": "magnet",
+        "start_frame": 1229,
+        "end_frame": 1510,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a69f436a3af59ccdfafe65537072df85952fc77541dd46d7758608b9bd3d10ae"
+        },
+        "start_state": "铜线圈、银色铁芯和同一对触点",
+        "end_state": "铁芯推另一侧，动触点沿相同方向分开。",
+        "curve": "同一轴和位置参照下移动，动作过程用易观察的时长演示。",
+        "constraints": "各触点与支点保持装配，机制示意范围见研究。"
+      },
+      {
+        "id": "arc",
+        "start_frame": 1510,
+        "end_frame": 1828,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a69f436a3af59ccdfafe65537072df85952fc77541dd46d7758608b9bd3d10ae"
+        },
+        "start_state": "接触间隙和灭弧栅片",
+        "end_state": "间隙中的亮弧被引向栅片，板间短弧熄灭。",
+        "curve": "同一轴和位置参照下移动，动作过程用易观察的时长演示。",
+        "constraints": "各触点与支点保持装配，机制示意范围见研究。"
+      },
+      {
+        "id": "result",
+        "start_frame": 1828,
+        "end_frame": 2218,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a69f436a3af59ccdfafe65537072df85952fc77541dd46d7758608b9bd3d10ae"
+        },
+        "start_state": "已断开的完整断路器",
+        "end_state": "回到面板，看到拨杆和断开指示；过流与漏电保护作用各有范围。",
+        "curve": "同一轴和位置参照下移动，动作过程用易观察的时长演示。",
+        "constraints": "各触点与支点保持装配，机制示意范围见研究。"
+      }
+    ],
+    "frame_count": 2218
+  },
+  "creative": {
+    "question": "空气开关跳闸，为什么有时快，有时慢？",
+    "phenomenon": "同一只空气开关可以很快跳闸，也可以过一会儿才跳。",
+    "decision": "沿慢速热弯与快速磁动作，观察共用触点和跳闸之后的电弧。",
+    "research": {
+      "path": "research.md",
+      "sha256": "366780a253069f81988ed8a6a410732bab0c59439d86b132369eda06d102e40b"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "94677c998cb7de9eb71d485ab77ed2997e9b22143db934d8573725d0b954e12f"
+    },
+    "discoveries": [
+      {
+        "id": "opening",
+        "discovery": "手柄跳下，指示窗从红变绿。",
+        "relevance": "配电箱中间的断路器",
+        "limitations": "外观取产品资料，内部位置、行程和时间为定性教学。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "366780a253069f81988ed8a6a410732bab0c59439d86b132369eda06d102e40b",
+            "source": "https://docs.rs-online.com/00aa/A700000010600812.pdf",
+            "position": "第 1 页产品图"
+          }
+        ]
+      },
+      {
+        "id": "latch",
+        "discovery": "触点闭合，弹簧与锁扣保持在机构中。",
+        "relevance": "手柄、弹簧和银色触点",
+        "limitations": "外观取产品资料，内部位置、行程和时间为定性教学。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "366780a253069f81988ed8a6a410732bab0c59439d86b132369eda06d102e40b",
+            "source": "https://docs.rs-online.com/00aa/A700000010600812.pdf",
+            "position": "第 1 页及研究中的通用机构"
+          }
+        ]
+      },
+      {
+        "id": "bimetal",
+        "discovery": "两层保持贴合，自由端逐步向金色拨杆侧移动。",
+        "relevance": "双色薄片的固定和自由端",
+        "limitations": "外观取产品资料，内部位置、行程和时间为定性教学。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "366780a253069f81988ed8a6a410732bab0c59439d86b132369eda06d102e40b",
+            "source": "https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A3912",
+            "position": "印刷页 4，热双金属片"
+          }
+        ]
+      },
+      {
+        "id": "thermal",
+        "discovery": "自由端靠近并拨动脱扣杆，触点快速分开。",
+        "relevance": "双金属片、金色脱扣杆和触点",
+        "limitations": "外观取产品资料，内部位置、行程和时间为定性教学。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "366780a253069f81988ed8a6a410732bab0c59439d86b132369eda06d102e40b",
+            "source": "https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A3912",
+            "position": "印刷页 4 和 6，过载延时"
+          }
+        ]
+      },
+      {
+        "id": "magnet",
+        "discovery": "铁芯推另一侧，动触点沿相同方向分开。",
+        "relevance": "铜线圈、银色铁芯和同一对触点",
+        "limitations": "外观取产品资料，内部位置、行程和时间为定性教学。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "366780a253069f81988ed8a6a410732bab0c59439d86b132369eda06d102e40b",
+            "source": "https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A3912",
+            "position": "印刷页 4 和 6，电磁脱扣"
+          }
+        ]
+      },
+      {
+        "id": "arc",
+        "discovery": "间隙中的亮弧被引向栅片，板间短弧熄灭。",
+        "relevance": "接触间隙和灭弧栅片",
+        "limitations": "外观取产品资料，内部位置、行程和时间为定性教学。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "366780a253069f81988ed8a6a410732bab0c59439d86b132369eda06d102e40b",
+            "source": "https://www.researchgate.net/publication/258261081_Low-voltage_circuit_breaker_arcs-simulation_and_measurements",
+            "position": "低压断路器起弧、移弧与分裂"
+          }
+        ]
+      },
+      {
+        "id": "result",
+        "discovery": "回到面板，看到拨杆和断开指示；过流与漏电保护作用各有范围。",
+        "relevance": "已断开的完整断路器",
+        "limitations": "外观取产品资料，内部位置、行程和时间为定性教学。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "366780a253069f81988ed8a6a410732bab0c59439d86b132369eda06d102e40b",
+            "source": "https://docs.rs-online.com/00aa/A700000010600812.pdf",
+            "position": "第 1–2 页功能和额定数据"
+          }
+        ]
+      }
+    ],
+    "topic_selection": {
+      "decision": {
+        "topic": "breaker",
+        "primary_platform": "douyin",
+        "mode": "exploration",
+        "decided_at": "2026-12-07T13:13:06.706086+08:00",
+        "stock_hypothesis": "延续从家庭实际操作追查锁止的观看习惯。",
+        "growth_hypothesis": "把两种跳闸时间差变成左右两条可见路径，借家庭用电拓展非粉丝触达和转粉。",
+        "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。",
+        "uncertainty": "搜索量、同题实际播放与合格分层证据 UNKNOWN，选题属于探索。",
+        "evidence_ids": [
+          "ops",
+          "external",
+          "current_douyin",
+          "current_xhs"
+        ],
+        "operating_goal": {
+          "stage": "恢复关注增长",
+          "objective": "增加作品归因关注",
+          "core_audience_evidence": "用同龄皂液泵和旋转拖把作为家庭操作参照。",
+          "metric": "归因关注与千播归因关注",
+          "reason": "扩大能转化的触达。",
+          "evidence_ids": [
+            "ops",
+            "current_douyin"
+          ]
+        },
+        "compared": [
+          {
+            "topic": "breaker",
+            "content": "熟悉的跳闸动作，热与磁汇到同一触点，开断后再追电弧。",
+            "feasibility": "ABB同型号额定数据及通用原理已查，局部教学重建。",
+            "disposition": "本轮制作"
+          },
+          {
+            "topic": "brushless-motor-commutation",
+            "content": "从电动工具进入定子换相和转子位置。",
+            "feasibility": "缺同款驱动与霍尔接线证据。",
+            "disposition": "保留"
+          },
+          {
+            "topic": "aircraft-wing-ground-icing",
+            "content": "季节性问题，薄霜引出附着流变化。",
+            "feasibility": "同型地面操作和流体比较需要更多证据。",
+            "disposition": "保留"
+          }
+        ],
+        "portfolio": [
+          {
+            "topic": "breaker",
+            "role": "exploration",
+            "stock_hypothesis": "延续从家庭实际操作追查锁止的观看习惯。",
+            "growth_hypothesis": "把两种跳闸时间差变成左右两条可见路径，借家庭用电拓展非粉丝触达和转粉。",
+            "mechanical_discovery": "熟悉的跳闸动作，热与磁汇到同一触点，开断后再追电弧。",
+            "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。"
+          },
+          {
+            "topic": "brushless-motor-commutation",
+            "role": "exploration",
+            "stock_hypothesis": "延续从家庭实际操作追查锁止的观看习惯。",
+            "growth_hypothesis": "把两种跳闸时间差变成左右两条可见路径，借家庭用电拓展非粉丝触达和转粉。",
+            "mechanical_discovery": "从电动工具进入定子换相和转子位置。",
+            "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。"
+          },
+          {
+            "topic": "aircraft-wing-ground-icing",
+            "role": "exploration",
+            "stock_hypothesis": "延续从家庭实际操作追查锁止的观看习惯。",
+            "growth_hypothesis": "把两种跳闸时间差变成左右两条可见路径，借家庭用电拓展非粉丝触达和转粉。",
+            "mechanical_discovery": "季节性问题，薄霜引出附着流变化。",
+            "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。"
+          }
+        ],
+        "supporting_observations": [
+          {
+            "platform": "xiaohongshu",
+            "finding": "同一日历周账号观看3092，账号诊断涨粉35。",
+            "evidence_ids": [
+              "current_xhs"
+            ]
+          }
+        ]
+      },
+      "account_evidence": {
+        "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/operations/topic-discovery/breaker-account-evidence.json",
+        "sha256": "05116972825240bd76c0137833a1f14aae77a6221cc9d08435f5477ad2fbb448"
+      }
+    },
+    "selection_domain": {
+      "primary": "工程建筑",
+      "basis": "家庭配电与电气保护",
+      "intended_audience": "见过配电箱或遇过跳闸的普通观众"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/operations/topic-discovery/breaker-account-evidence.json",
+            "sha256": "05116972825240bd76c0137833a1f14aae77a6221cc9d08435f5477ad2fbb448"
+          },
+          "location": "decision.operating_goal",
+          "finding": "历史熟悉操作作品的关注效率有正反例，公开搜索反复出现快和慢的具体问题。",
+          "implication": "先让面板状态变化建立语境，再以共用触点对照两条路径。"
+        }
+      ],
+      "uncertainty": "搜索量、同题实际播放与合格分层证据 UNKNOWN，选题属于探索。",
+      "hypothesis": "把两种跳闸时间差变成左右两条可见路径，借家庭用电拓展非粉丝触达和转粉。",
+      "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。",
+      "shot_ids": [
+        "opening",
+        "thermal",
+        "magnet",
+        "result"
+      ]
+    }
+  },
+  "pacing": {
+    "opening": {
+      "watch_task": "配电箱中间的断路器",
+      "camera_reason": "配电箱中间的断路器",
+      "mechanical_event": "手柄跳下，指示窗从红变绿。",
+      "exit_condition": "保持结果可辨后切换。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "opening-discovery",
+          "knowledge_id": "opening",
+          "discovery": "手柄跳下，指示窗从红变绿。",
+          "evidence": "https://docs.rs-online.com/00aa/A700000010600812.pdf 第 1 页产品图",
+          "frames": [
+            51,
+            233
+          ],
+          "visual": {
+            "target": "配电箱中间的断路器",
+            "action": "手柄跳下，指示窗从红变绿。",
+            "payoff": "手柄跳下，指示窗从红变绿。"
+          }
+        }
+      ]
+    },
+    "latch": {
+      "watch_task": "手柄、弹簧和银色触点",
+      "camera_reason": "手柄、弹簧和银色触点",
+      "mechanical_event": "触点闭合，弹簧与锁扣保持在机构中。",
+      "exit_condition": "保持结果可辨后切换。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "latch-discovery",
+          "knowledge_id": "latch",
+          "discovery": "触点闭合，弹簧与锁扣保持在机构中。",
+          "evidence": "https://docs.rs-online.com/00aa/A700000010600812.pdf 第 1 页及研究中的通用机构",
+          "frames": [
+            411,
+            599
+          ],
+          "visual": {
+            "target": "手柄、弹簧和银色触点",
+            "action": "触点闭合，弹簧与锁扣保持在机构中。",
+            "payoff": "触点闭合，弹簧与锁扣保持在机构中。"
+          }
+        }
+      ]
+    },
+    "bimetal": {
+      "watch_task": "双色薄片的固定和自由端",
+      "camera_reason": "双色薄片的固定和自由端",
+      "mechanical_event": "两层保持贴合，自由端逐步向金色拨杆侧移动。",
+      "exit_condition": "保持结果可辨后切换。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "bimetal-discovery",
+          "knowledge_id": "bimetal",
+          "discovery": "两层保持贴合，自由端逐步向金色拨杆侧移动。",
+          "evidence": "https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A3912 印刷页 4，热双金属片",
+          "frames": [
+            717,
+            915
+          ],
+          "visual": {
+            "target": "双色薄片的固定和自由端",
+            "action": "两层保持贴合，自由端逐步向金色拨杆侧移动。",
+            "payoff": "两层保持贴合，自由端逐步向金色拨杆侧移动。"
+          }
+        }
+      ]
+    },
+    "thermal": {
+      "watch_task": "双金属片、金色脱扣杆和触点",
+      "camera_reason": "双金属片、金色脱扣杆和触点",
+      "mechanical_event": "自由端靠近并拨动脱扣杆，触点快速分开。",
+      "exit_condition": "保持结果可辨后切换。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "thermal-discovery",
+          "knowledge_id": "thermal",
+          "discovery": "自由端靠近并拨动脱扣杆，触点快速分开。",
+          "evidence": "https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A3912 印刷页 4 和 6，过载延时",
+          "frames": [
+            931,
+            1225
+          ],
+          "visual": {
+            "target": "双金属片、金色脱扣杆和触点",
+            "action": "自由端靠近并拨动脱扣杆，触点快速分开。",
+            "payoff": "自由端靠近并拨动脱扣杆，触点快速分开。"
+          }
+        }
+      ]
+    },
+    "magnet": {
+      "watch_task": "铜线圈、银色铁芯和同一对触点",
+      "camera_reason": "铜线圈、银色铁芯和同一对触点",
+      "mechanical_event": "铁芯推另一侧，动触点沿相同方向分开。",
+      "exit_condition": "保持结果可辨后切换。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "magnet-discovery",
+          "knowledge_id": "magnet",
+          "discovery": "铁芯推另一侧，动触点沿相同方向分开。",
+          "evidence": "https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A3912 印刷页 4 和 6，电磁脱扣",
+          "frames": [
+            1377,
+            1506
+          ],
+          "visual": {
+            "target": "铜线圈、银色铁芯和同一对触点",
+            "action": "铁芯推另一侧，动触点沿相同方向分开。",
+            "payoff": "铁芯推另一侧，动触点沿相同方向分开。"
+          }
+        }
+      ]
+    },
+    "arc": {
+      "watch_task": "接触间隙和灭弧栅片",
+      "camera_reason": "接触间隙和灭弧栅片",
+      "mechanical_event": "间隙中的亮弧被引向栅片，板间短弧熄灭。",
+      "exit_condition": "保持结果可辨后切换。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "arc-discovery",
+          "knowledge_id": "arc",
+          "discovery": "间隙中的亮弧被引向栅片，板间短弧熄灭。",
+          "evidence": "https://www.researchgate.net/publication/258261081_Low-voltage_circuit_breaker_arcs-simulation_and_measurements 低压断路器起弧、移弧与分裂",
+          "frames": [
+            1521,
+            1824
+          ],
+          "visual": {
+            "target": "接触间隙和灭弧栅片",
+            "action": "间隙中的亮弧被引向栅片，板间短弧熄灭。",
+            "payoff": "间隙中的亮弧被引向栅片，板间短弧熄灭。"
+          }
+        }
+      ]
+    },
+    "result": {
+      "watch_task": "已断开的完整断路器",
+      "camera_reason": "已断开的完整断路器",
+      "mechanical_event": "回到面板，看到拨杆和断开指示；过流与漏电保护作用各有范围。",
+      "exit_condition": "保持结果可辨后切换。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "result-discovery",
+          "knowledge_id": "result",
+          "discovery": "回到面板，看到拨杆和断开指示；过流与漏电保护作用各有范围。",
+          "evidence": "https://docs.rs-online.com/00aa/A700000010600812.pdf 第 1–2 页功能和额定数据",
+          "frames": [
+            1836,
+            2214
+          ],
+          "visual": {
+            "target": "已断开的完整断路器",
+            "action": "回到面板，看到拨杆和断开指示；过流与漏电保护作用各有范围。",
+            "payoff": "回到面板，看到拨杆和断开指示；过流与漏电保护作用各有范围。"
+          }
+        }
+      ]
+    }
+  },
+  "sounds": [
+    {
+      "action_id": "opening",
+      "kind": "latch",
+      "event": "触点跳开",
+      "start_frame": 54,
+      "end_frame": 57,
+      "witness": {
+        "channel": "review.mechanism.trip",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "action_id": "thermal",
+      "kind": "latch",
+      "event": "触点跳开",
+      "start_frame": 1099,
+      "end_frame": 1102,
+      "witness": {
+        "channel": "review.mechanism.trip",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "action_id": "magnet",
+      "kind": "latch",
+      "event": "触点跳开",
+      "start_frame": 1380,
+      "end_frame": 1383,
+      "witness": {
+        "channel": "review.mechanism.trip",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    }
+  ]
+}

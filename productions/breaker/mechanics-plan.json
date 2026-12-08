@@ -1,0 +1,341 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "366780a253069f81988ed8a6a410732bab0c59439d86b132369eda06d102e40b"
+  },
+  "verifier_sha256": "baeb14dac6f8fecc060c7fcc7d40830ccc629f7385f8d8f431a6a07befb129ce",
+  "claims": {
+    "mechanism": {
+      "source": "https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A3912",
+      "quote": "原厂文字确认同时有延时热脱扣和短路电磁脱扣。",
+      "expectation": "已闭合触点保持接触。热片、铁芯各有固定方向，分闸后的共用触点打开，弧光与栅片关系只作示意。"
+    }
+  },
+  "shots": {
+    "417ff436562c51517b3e0d7eee590c09f1ce6211b609528f3f735f7d7aa7c3da": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "arm",
+            "gap",
+            "bend",
+            "plunger",
+            "latch",
+            "arc",
+            "spring"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gap": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "gap": [
+                  0.77,
+                  0.91
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "3f4529c63ddc9c417fb87b09ba9130799d20c1ba6300f485c880ede3b249459c": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "arm",
+            "gap",
+            "bend",
+            "plunger",
+            "latch",
+            "arc",
+            "spring"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gap": [
+                  0.77,
+                  0.91
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "gap": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "9ca23d14cf00946ed7f186f18eb8f82b9cb6e76c3c4d35d4d35783bb40cd459b": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "arm",
+            "gap",
+            "bend",
+            "plunger",
+            "latch",
+            "arc",
+            "spring"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "bend": [
+                  -0.001,
+                  0.001
+                ],
+                "gap": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0.2,
+                  0.24
+                ],
+                "gap": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "65446fc0117a3021fe94dd6c4e769f71d2458d2b0d926aedf1e84380b0d6086b": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "arm",
+            "gap",
+            "bend",
+            "plunger",
+            "latch",
+            "arc",
+            "spring"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gap": [
+                  0,
+                  0.001
+                ],
+                "plunger": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "bend": [
+                  0.37,
+                  0.39
+                ],
+                "latch": [
+                  0.35,
+                  0.39
+                ],
+                "gap": [
+                  0.77,
+                  0.91
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "8e6864fd19d06e6ab935bbe192763dbd679d14ffc8ae4ca5af1f905e72bae436": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "arm",
+            "gap",
+            "bend",
+            "plunger",
+            "latch",
+            "arc",
+            "spring"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "plunger": [
+                  -0.001,
+                  0.001
+                ],
+                "gap": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "plunger": [
+                  0.2,
+                  0.27
+                ],
+                "bend": [
+                  -0.001,
+                  0.001
+                ],
+                "gap": [
+                  0.77,
+                  0.91
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "a3606a5b6659efb9963f607246f2bca05e9111572b9c3ff9af541a5c53217a3b": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "arm",
+            "gap",
+            "bend",
+            "plunger",
+            "latch",
+            "arc",
+            "spring"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "arc": [
+                  0,
+                  0
+                ],
+                "gap": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "arc": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "arc": [
+                  2,
+                  2
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "arc": [
+                  0,
+                  0
+                ],
+                "gap": [
+                  0.77,
+                  0.91
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "97824ce72bbbf45a4b5cd24c8bcc4247368d70840ff68946130ea958a567fcf5": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "arm",
+            "gap",
+            "bend",
+            "plunger",
+            "latch",
+            "arc",
+            "spring"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "gap": [
+                  0.77,
+                  0.91
+                ],
+                "arc": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  },
+  "presentation": {
+    "8dfd8eef9735ce7c30d68e69343ae92a883113e58e4a7691c353731c9471a33d": {
+      "0": "00:00.65 与 00:01.93 核对同一中间拨杆翻转与红绿指示窗；邻件作为静止参照。",
+      "1": "00:07.96 和 00:13.80 核对同一壳边内的两片触点由分开转为相接；弹簧随曲柄拉长。",
+      "2": "00:20.50、00:25.40、00:29.90 核对两层薄片和固定虚线，底端固定且顶部左移。",
+      "3": "00:35.00 与 00:36.90 核对右侧薄片带动金色杆，触点开断，弹簧缩短。",
+      "4": "00:41.50 与 00:46.20 核对线圈内部铁芯轴向伸出，右侧片保持直线，与热脱扣的触点位置一致。",
+      "5": "00:50.90、00:53.50、00:56.50、00:58.55 分别核对触点间弧光、板间分裂及熄弧。速度和位置均为示意。",
+      "6": "01:13.80 回到完整外壳、下拨手柄和绿色开断指示。"
+    },
+    "9c2d5a2a3a2d5195ecc91fd68e877cac50620a065c4324784364b0eb268c578f": {
+      "0": "00:00.65 与 00:01.93 核对同一中间拨杆翻转与红绿指示窗；邻件作为静止参照。",
+      "1": "00:07.96 和 00:13.80 核对同一壳边内的两片触点由分开转为相接；弹簧随曲柄拉长。 修订版另复查 14 秒的新角标及画面。",
+      "2": "00:20.50、00:25.40、00:29.90 核对两层薄片和固定虚线，底端固定且顶部左移。 修订版另复查 21.5 秒的新角标及画面。",
+      "3": "00:35.00 与 00:36.90 核对右侧薄片带动金色杆，触点开断，弹簧缩短。 修订版另复查 34 秒的新角标及画面。",
+      "4": "00:41.50 与 00:46.20 核对线圈内部铁芯轴向伸出，右侧片保持直线，与热脱扣的触点位置一致。 修订版另复查 45.7 秒的新角标及画面。",
+      "5": "00:50.90、00:53.50、00:56.50、00:58.55 分别核对触点间弧光、板间分裂及熄弧。速度和位置均为示意。 修订版另复查 55.8 秒的新角标及画面。",
+      "6": "01:13.80 回到完整外壳、下拨手柄和绿色开断指示。"
+    }
+  }
+}
