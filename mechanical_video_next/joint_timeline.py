@@ -123,9 +123,6 @@ def validate(plan, blueprint_shots=None, *, source_root=ROOT):
                 or any(frame != origin + shot.get('source_start_frame', 0)
                        + max(0, action_intervals[key][0] - start) for key, frame in expected.items())):
             raise ValueError('Action clock discontinuity at shot ' + shot['id'])
-        if (not any(s['start_frame'] < stop and s['deadline_frame'] > start for s in speech)
-                and not (isinstance(shot.get('silence_reason'), str) and shot['silence_reason'].strip())):
-            raise ValueError('A silent shot requires a concrete visual purpose: ' + shot['id'])
     return plan
 
 
