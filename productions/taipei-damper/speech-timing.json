@@ -1,0 +1,123 @@
+{
+  "line-01": {
+    "direction": {
+      "segment_id": "line-01",
+      "text": "台北一零一快到楼顶的地方，吊着一颗六百六十公吨的钢球。一阵风吹在楼外，要让楼少晃一点，为什么还要允许这么重的球在里面晃？",
+      "speaking_rate": 1.0,
+      "emotion": "curious",
+      "delivery_style": "先呈现场景，在发现异常的两个短语之间轻轻停一下",
+      "emotion_intensity": 0.2,
+      "emphasis_words": []
+    },
+    "samples": 568320
+  },
+  "line-02": {
+    "direction": {
+      "segment_id": "line-02",
+      "text": "先把球藏起来。风过去了，高楼顶部还在左右摆。这是把楼缩成一根有弹性的柱子以后，放大了的摆动示意。",
+      "speaking_rate": 1.0,
+      "emotion": "explanatory",
+      "delivery_style": "把比较的两处各说完整，让名词和方向清晰",
+      "emotion_intensity": 0.2,
+      "emphasis_words": []
+    },
+    "samples": 510720
+  },
+  "line-03": {
+    "direction": {
+      "segment_id": "line-03",
+      "text": "现在让右边的楼带一颗球，两座模型楼都挨同样一下。仔细看开始那一刻，右楼顶部先动，球还留在靠近原来的位置。",
+      "speaking_rate": 1.0,
+      "emotion": "explanatory",
+      "delivery_style": "把比较的两处各说完整，让名词和方向清晰",
+      "emotion_intensity": 0.2,
+      "emphasis_words": []
+    },
+    "samples": 529920
+  },
+  "line-04": {
+    "direction": {
+      "segment_id": "line-04",
+      "text": "球被吊索拉着，慢慢跟上。楼顶和球的位置开始错开，于是楼的摆动能带动球，球也反过来通过吊索拉楼。",
+      "speaking_rate": 1.0,
+      "emotion": "explanatory",
+      "delivery_style": "把比较的两处各说完整，让名词和方向清晰",
+      "emotion_intensity": 0.2,
+      "emphasis_words": []
+    },
+    "samples": 406756
+  },
+  "line-05": {
+    "direction": {
+      "segment_id": "line-05",
+      "text": "为什么要调谐？试想推秋千。推得合拍，力才会一回回起作用。设计人员把球的摆动节奏，调到接近大楼要控制的那种摆动。",
+      "speaking_rate": 1.0,
+      "emotion": "explanatory",
+      "delivery_style": "把比较的两处各说完整，让名词和方向清晰",
+      "emotion_intensity": 0.2,
+      "emphasis_words": []
+    },
+    "samples": 483840
+  },
+  "line-06": {
+    "direction": {
+      "segment_id": "line-06",
+      "text": "再把视线放到球的下方。球和楼有了相对位移，成组的油压阻尼器就伸缩。内部液体流动，把一部分运动能量变成热。",
+      "speaking_rate": 1.0,
+      "emotion": "explanatory",
+      "delivery_style": "把比较的两处各说完整，让名词和方向清晰",
+      "emotion_intensity": 0.2,
+      "emphasis_words": [],
+      "take": "creative-2"
+    },
+    "samples": 497280
+  },
+  "line-07": {
+    "direction": {
+      "segment_id": "line-07",
+      "text": "回到两座模型楼。这次留意的是楼顶的位置。右边有一部分能量交给了球，又在阻尼器里耗掉，摆幅更快收下去。",
+      "speaking_rate": 1.0,
+      "emotion": "explanatory",
+      "delivery_style": "把比较的两处各说完整，让名词和方向清晰",
+      "emotion_intensity": 0.2,
+      "emphasis_words": []
+    },
+    "samples": 412800
+  },
+  "line-08": {
+    "direction": {
+      "segment_id": "line-08",
+      "text": "台北一零一把这套装置露在参观层。你看到的金色钢球直径约五点五米，下面围着八支主油压阻尼器。",
+      "speaking_rate": 1.0,
+      "emotion": "explanatory",
+      "delivery_style": "把比较的两处各说完整，让名词和方向清晰",
+      "emotion_intensity": 0.2,
+      "emphasis_words": []
+    },
+    "samples": 460760
+  },
+  "line-09": {
+    "direction": {
+      "segment_id": "line-09",
+      "text": "球旁还有限位装置。碰到很大的摆动，球也得留在给它腾出的空间里。那一圈空间，也是设计的一部分。",
+      "speaking_rate": 1.0,
+      "emotion": "explanatory",
+      "delivery_style": "把比较的两处各说完整，让名词和方向清晰",
+      "emotion_intensity": 0.2,
+      "emphasis_words": []
+    },
+    "samples": 424320
+  },
+  "line-10": {
+    "direction": {
+      "segment_id": "line-10",
+      "text": "再退到街上。风一阵阵过，楼和球都可以动。楼里多了一个能接过摆动、再把能量慢慢耗掉的地方。",
+      "speaking_rate": 1.0,
+      "emotion": "explanatory",
+      "delivery_style": "速度略松，最后一句说完整后自然落下",
+      "emotion_intensity": 0.2,
+      "emphasis_words": []
+    },
+    "samples": 427302
+  }
+}

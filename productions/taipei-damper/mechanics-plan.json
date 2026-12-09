@@ -1,0 +1,130 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "44f637c649e30a9a88c4511ae8d21ec916f521db4fe3965b7dcdacd05935788b"
+  },
+  "claims": {
+    "response": {
+      "source": "https://www.taipei-101.com.tw/en/observatory/feature/damper",
+      "quote": "两个楼体初始速度相同，球初始速度为零",
+      "expectation": "两个楼体初始速度相同，球初始速度为零"
+    },
+    "cylinders": {
+      "source": "https://www.taipei-101.com.tw/en/observatory/feature/damper",
+      "quote": "球下有八支主油压黏滞阻尼器，另有摆动限位",
+      "expectation": "球下有八支主油压黏滞阻尼器，另有摆动限位"
+    }
+  },
+  "shots": {
+    "40e5b07542ca46dd8035e119e7c45d80ba63d4ecfb64de60ff2700bb00572d56": {
+      "kind": "display",
+      "basis": "在街景中找到层层外挑的塔楼"
+    },
+    "2992a9c390b8498b74402d8fc2e8608fef0b882bc847d0a3546eb41442042d71": {
+      "kind": "display",
+      "basis": "外力过后，单独的楼仍然摆"
+    },
+    "e7322cb20eb86cdae6217aa0b98bd14c6ba56f96dafd7f2d2c0a405fae9f15bb": {
+      "kind": "core",
+      "relations": {
+        "response": {
+          "channels": [
+            "left",
+            "right",
+            "mass"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "left": [
+                  -0.01,
+                  0.01
+                ],
+                "right": [
+                  -0.01,
+                  0.01
+                ],
+                "mass": [
+                  -0.01,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "8cf3dbb5b9adba29b84ef094c38ba175580e7820b2c0c99ef066d788cfc03ae6": {
+      "kind": "core",
+      "relations": {
+        "response": {
+          "channels": [
+            "left",
+            "right",
+            "mass"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "aafc44e545d276de083c06ec9711c0c0d06437de2e06d0f0ec0e18d4398c7167": {
+      "kind": "display",
+      "basis": "同方向的推力反复在近似的摆动位置出现"
+    },
+    "1652845662f7805b58178027790e5f39184984747f4d41e49f7d98d4f8d6b047": {
+      "kind": "core",
+      "relations": {
+        "cylinders": {
+          "channels": [
+            "first",
+            "opposite"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "16f3092b8a9e7a1600146f7167795e73948d5a190fccb565f62fd64239e50876": {
+      "kind": "core",
+      "relations": {
+        "response": {
+          "channels": [
+            "left",
+            "right",
+            "mass"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "9a07fd9f93edaf829986dba41fab8d2c0f535aa2a87e004326fd9f04ec0c0fcf": {
+      "kind": "core",
+      "relations": {
+        "cylinders": {
+          "channels": [
+            "first",
+            "opposite"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "1b61b440a345731b2a337d90db163797d5d444dfa0149e529f79769d1f01528c": {
+      "kind": "core",
+      "relations": {
+        "cylinders": {
+          "channels": [
+            "first",
+            "opposite"
+          ],
+          "source_events": []
+        }
+      }
+    },
+    "f2a887683eab169e668295d531ac9ac519b1be92b57541eb299ce1a25f4d8f21": {
+      "kind": "display",
+      "basis": "从装置回到整座塔楼和街道"
+    }
+  },
+  "verifier_sha256": "264de7c229602d5633ae11de67ae5e5f11507929ec8aefab9f1f89077d187388"
+}

@@ -1,0 +1,185 @@
+{
+  "title": "微波炉转了这么久，为什么加热还不均匀？",
+  "output": "microwave-turntable.mp4",
+  "composition": "ffmpeg",
+  "formal_duration_version": 3,
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 5,
+  "ending_start_frame": 2819,
+  "shots": [
+    {
+      "id": "oven",
+      "frames": 237,
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ]
+    },
+    {
+      "id": "still",
+      "frames": 301,
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          9.973333333333333,
+          "固定盘 · 强区示意"
+        ]
+      ]
+    },
+    {
+      "id": "reflect",
+      "frames": 301,
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          9.973333333333333,
+          "炉腔反射示意"
+        ]
+      ]
+    },
+    {
+      "id": "waves",
+      "frames": 320,
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          10.606666666666666,
+          "上两行是分量 · 下行为合成"
+        ]
+      ]
+    },
+    {
+      "id": "field",
+      "frames": 358,
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          11.873333333333333,
+          "炉腔强区示意"
+        ]
+      ]
+    },
+    {
+      "id": "orbit",
+      "frames": 325,
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          10.773333333333333,
+          "盘边标记 · 路过不同强区"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "center",
+      "frames": 337,
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          11.173333333333332,
+          "青色中心 · 橙色盘边"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "slice",
+      "frames": 331,
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          10.973333333333333,
+          "食物截面 · 温度示意"
+        ]
+      ]
+    },
+    {
+      "id": "stirrer",
+      "frames": 309,
+      "scene": "scene.py",
+      "scene_shot": 8,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          10.24,
+          "搅拌器与转盘 · 通用示意"
+        ]
+      ]
+    },
+    {
+      "id": "serve",
+      "frames": 370,
+      "scene": "scene.py",
+      "scene_shot": 9,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ]
+    }
+  ]
+}

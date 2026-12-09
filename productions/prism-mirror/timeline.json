@@ -1,0 +1,974 @@
+{
+  "plan": {
+    "frame_count": 2799,
+    "shots": [
+      {
+        "id": "road",
+        "start_frame": 0,
+        "end_frame": 269,
+        "source_start_frame": 0
+      },
+      {
+        "id": "section",
+        "start_frame": 269,
+        "end_frame": 519,
+        "source_start_frame": 0
+      },
+      {
+        "id": "bright",
+        "start_frame": 519,
+        "end_frame": 774,
+        "source_start_frame": 0
+      },
+      {
+        "id": "surface",
+        "start_frame": 774,
+        "end_frame": 1082,
+        "source_start_frame": 0
+      },
+      {
+        "id": "angle",
+        "start_frame": 1082,
+        "end_frame": 1313,
+        "source_start_frame": 0
+      },
+      {
+        "id": "switch",
+        "start_frame": 1313,
+        "end_frame": 1579,
+        "source_start_frame": 0,
+        "action_views": {
+          "switch": 0
+        }
+      },
+      {
+        "id": "night",
+        "start_frame": 1579,
+        "end_frame": 1857,
+        "source_start_frame": 0,
+        "action_views": {
+          "night": 0
+        }
+      },
+      {
+        "id": "room",
+        "start_frame": 1857,
+        "end_frame": 2125,
+        "source_start_frame": 0
+      },
+      {
+        "id": "auto",
+        "start_frame": 2125,
+        "end_frame": 2414,
+        "source_start_frame": 0
+      },
+      {
+        "id": "drive",
+        "start_frame": 2414,
+        "end_frame": 2799,
+        "source_start_frame": 0
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "夜里开车，后面一对大灯晃得人睁不开眼。手往后视镜下一拨，车还在原来的位置，灯却暗下来了。",
+        "start_frame": 5,
+        "deadline_frame": 264,
+        "knowledge_ids": [
+          "road"
+        ],
+        "subtitles": [
+          {
+            "text": "夜里开车，",
+            "offset_samples": 0
+          },
+          {
+            "text": "后面一对大灯晃得人睁不开眼。",
+            "offset_samples": 47409
+          },
+          {
+            "text": "手往后视镜下一拨，",
+            "offset_samples": 177785
+          },
+          {
+            "text": "车还在原来的位置，",
+            "offset_samples": 256800
+          },
+          {
+            "text": "灯却暗下来了。",
+            "offset_samples": 335815
+          }
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "这么小一个拨片，能把镜子里的光调暗吗？把同一面镜子从侧边切开，会看到一块薄薄的楔形玻璃。",
+        "start_frame": 272,
+        "deadline_frame": 514,
+        "knowledge_ids": [
+          "section"
+        ],
+        "subtitles": [
+          {
+            "text": "这么小一个拨片，",
+            "offset_samples": 0
+          },
+          {
+            "text": "能把镜子里的光调暗吗？",
+            "offset_samples": 67751
+          },
+          {
+            "text": "把同一面镜子从侧边切开，",
+            "offset_samples": 169377
+          },
+          {
+            "text": "会看到一块薄薄的楔形玻璃。",
+            "offset_samples": 267240
+          }
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "先看白天的位置。车灯的光穿进玻璃，被背后的反射层送回眼睛。这一路的光很强，所以路和车都看得清。",
+        "start_frame": 522,
+        "deadline_frame": 769,
+        "knowledge_ids": [
+          "bright"
+        ],
+        "subtitles": [
+          {
+            "text": "先看白天的位置。",
+            "offset_samples": 0
+          },
+          {
+            "text": "车灯的光穿进玻璃，",
+            "offset_samples": 72737
+          },
+          {
+            "text": "被背后的反射层送回眼睛。",
+            "offset_samples": 142011
+          },
+          {
+            "text": "这一路的光很强，",
+            "offset_samples": 242458
+          },
+          {
+            "text": "所以路和车都看得清。",
+            "offset_samples": 304804
+          }
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "其实还有一束光。光刚碰到玻璃前表面，就有一小部分直接反弹。白天这束光掠过眼睛，你通常留意不到它。",
+        "start_frame": 777,
+        "deadline_frame": 1077,
+        "knowledge_ids": [
+          "surface"
+        ],
+        "subtitles": [
+          {
+            "text": "其实还有一束光。",
+            "offset_samples": 0
+          },
+          {
+            "text": "光刚碰到玻璃前表面，",
+            "offset_samples": 86801
+          },
+          {
+            "text": "就有一小部分直接反弹。",
+            "offset_samples": 177735
+          },
+          {
+            "text": "白天这束光掠过眼睛，",
+            "offset_samples": 289336
+          },
+          {
+            "text": "你通常留意不到它。",
+            "offset_samples": 380270
+          }
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "把玻璃两面延长看看。它们有个小夹角。同一束入射光在这里分成两路，就像两面朝向不同的镜子。",
+        "start_frame": 1085,
+        "deadline_frame": 1308,
+        "knowledge_ids": [
+          "angle"
+        ],
+        "subtitles": [
+          {
+            "text": "把玻璃两面延长看看。",
+            "offset_samples": 0
+          },
+          {
+            "text": "它们有个小夹角。",
+            "offset_samples": 83967
+          },
+          {
+            "text": "同一束入射光在这里分成两路，",
+            "offset_samples": 154500
+          },
+          {
+            "text": "就像两面朝向不同的镜子。",
+            "offset_samples": 255260
+          }
+        ]
+      },
+      {
+        "id": "line-06",
+        "text": "现在拨一下。拨片借着支点，让镜体转过一个小角度。留意两条路怎么换班，原来那条亮的越过了眼睛。",
+        "start_frame": 1316,
+        "deadline_frame": 1574,
+        "knowledge_ids": [
+          "switch"
+        ],
+        "subtitles": [
+          {
+            "text": "现在拨一下。",
+            "offset_samples": 0
+          },
+          {
+            "text": "拨片借着支点，",
+            "offset_samples": 62634
+          },
+          {
+            "text": "让镜体转过一个小角度。",
+            "offset_samples": 121583
+          },
+          {
+            "text": "留意两条路怎么换班，",
+            "offset_samples": 221059
+          },
+          {
+            "text": "原来那条亮的越过了眼睛。",
+            "offset_samples": 302115
+          }
+        ]
+      },
+      {
+        "id": "line-07",
+        "text": "弱光这时刚好进眼。光仍来自同一对车灯，像也仍在后方。只是这回，我们用的是玻璃前面那一点反光。",
+        "start_frame": 1582,
+        "deadline_frame": 1852,
+        "knowledge_ids": [
+          "night"
+        ],
+        "subtitles": [
+          {
+            "text": "弱光这时刚好进眼。",
+            "offset_samples": 0
+          },
+          {
+            "text": "光仍来自同一对车灯，",
+            "offset_samples": 88718
+          },
+          {
+            "text": "像也仍在后方。",
+            "offset_samples": 173578
+          },
+          {
+            "text": "只是这回，",
+            "offset_samples": 246867
+          },
+          {
+            "text": "我们用的是玻璃前面那一点反光。",
+            "offset_samples": 293155
+          }
+        ]
+      },
+      {
+        "id": "line-08",
+        "text": "天黑以后，屋里还亮着，窗玻璃里就可能浮出自己的倒影。玻璃前表面的这点反光，一直都在那里。",
+        "start_frame": 1860,
+        "deadline_frame": 2120,
+        "knowledge_ids": [
+          "room"
+        ],
+        "subtitles": [
+          {
+            "text": "天黑以后，",
+            "offset_samples": 0
+          },
+          {
+            "text": "屋里还亮着，",
+            "offset_samples": 47631
+          },
+          {
+            "text": "窗玻璃里就可能浮出自己的倒影。",
+            "offset_samples": 103200
+          },
+          {
+            "text": "玻璃前表面的这点反光，",
+            "offset_samples": 242123
+          },
+          {
+            "text": "一直都在那里。",
+            "offset_samples": 337385
+          }
+        ]
+      },
+      {
+        "id": "line-09",
+        "text": "自动防眩镜做了另一种选择。后方来光太亮时，电路可以让一层电致变色材料变暗，直接压低反射回来的亮度。",
+        "start_frame": 2128,
+        "deadline_frame": 2409,
+        "knowledge_ids": [
+          "auto"
+        ],
+        "subtitles": [
+          {
+            "text": "自动防眩镜做了另一种选择。",
+            "offset_samples": 0
+          },
+          {
+            "text": "后方来光太亮时，",
+            "offset_samples": 123291
+          },
+          {
+            "text": "电路可以让一层电致变色材料变暗，",
+            "offset_samples": 194880
+          },
+          {
+            "text": "直接压低反射回来的亮度。",
+            "offset_samples": 330103
+          }
+        ]
+      },
+      {
+        "id": "line-10",
+        "text": "再回到这条夜路。拨片落到位，亮光从眼前移开，暗一些的那对车灯留在镜中。前路和后车，这下可以一起看见了。",
+        "start_frame": 2417,
+        "deadline_frame": 2761,
+        "knowledge_ids": [
+          "drive"
+        ],
+        "subtitles": [
+          {
+            "text": "再回到这条夜路。",
+            "offset_samples": 0
+          },
+          {
+            "text": "拨片落到位，",
+            "offset_samples": 93204
+          },
+          {
+            "text": "亮光从眼前移开，",
+            "offset_samples": 155340
+          },
+          {
+            "text": "暗一些的那对车灯留在镜中。",
+            "offset_samples": 235229
+          },
+          {
+            "text": "前路和后车，",
+            "offset_samples": 372815
+          },
+          {
+            "text": "这下可以一起看见了。",
+            "offset_samples": 434951
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "switch",
+        "start_frame": 1313,
+        "end_frame": 1579,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "4a2f371e83b5f34529c3c25deb13e253accb5007909bf85683b389d051f20030"
+        },
+        "start_state": "沿两面的方向延长，能看见它们的夹角",
+        "end_state": "固定灯源和眼位，亮光移开，弱光进眼",
+        "curve": "30 fps 连续场景",
+        "constraints": "模型范围见 research.md。"
+      },
+      {
+        "id": "night",
+        "start_frame": 1579,
+        "end_frame": 1857,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "4a2f371e83b5f34529c3c25deb13e253accb5007909bf85683b389d051f20030"
+        },
+        "start_state": "固定灯源和眼位，亮光移开，弱光进眼",
+        "end_state": "眼位保留青色弱回光",
+        "curve": "30 fps 连续场景",
+        "constraints": "模型范围见 research.md。"
+      }
+    ]
+  },
+  "pacing": {
+    "road": {
+      "watch_task": "同一对车灯的亮度变化",
+      "camera_reason": "追踪同一对车灯和同一个眼位，从驾驶席切到侧剖。",
+      "mechanical_event": "同一对车灯的亮度变化",
+      "exit_condition": "同一对车灯的亮度变化",
+      "observation": [
+        {
+          "frames": [
+            51,
+            267
+          ],
+          "task": "同一对车灯的亮度变化",
+          "evidence": "同一对车灯的亮度变化"
+        }
+      ],
+      "increments": [
+        {
+          "id": "road-increment",
+          "knowledge_id": "road",
+          "discovery": "同一对车灯的亮度变化",
+          "evidence": "research.md",
+          "frames": [
+            51,
+            267
+          ],
+          "visual": {
+            "target": "同一对车灯的亮度变化",
+            "action": "同一对车灯的亮度变化",
+            "payoff": "同一对车灯的亮度变化"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "road-answer",
+          "kind": "answer",
+          "frames": [
+            51,
+            55
+          ],
+          "description": "同一对车灯的亮度变化",
+          "opening": true
+        }
+      ]
+    },
+    "section": {
+      "watch_task": "侧剖有一薄一厚的玻璃截面",
+      "camera_reason": "追踪同一对车灯和同一个眼位，从驾驶席切到侧剖。",
+      "mechanical_event": "侧剖有一薄一厚的玻璃截面",
+      "exit_condition": "侧剖有一薄一厚的玻璃截面",
+      "observation": [
+        {
+          "frames": [
+            339,
+            517
+          ],
+          "task": "侧剖有一薄一厚的玻璃截面",
+          "evidence": "侧剖有一薄一厚的玻璃截面"
+        }
+      ],
+      "increments": [
+        {
+          "id": "section-increment",
+          "knowledge_id": "section",
+          "discovery": "侧剖有一薄一厚的玻璃截面",
+          "evidence": "research.md",
+          "frames": [
+            339,
+            517
+          ],
+          "visual": {
+            "target": "侧剖有一薄一厚的玻璃截面",
+            "action": "侧剖有一薄一厚的玻璃截面",
+            "payoff": "侧剖有一薄一厚的玻璃截面"
+          }
+        }
+      ],
+      "events": []
+    },
+    "bright": {
+      "watch_task": "镀层回光落在眼位",
+      "camera_reason": "追踪同一对车灯和同一个眼位，从驾驶席切到侧剖。",
+      "mechanical_event": "镀层回光落在眼位",
+      "exit_condition": "镀层回光落在眼位",
+      "observation": [
+        {
+          "frames": [
+            590,
+            772
+          ],
+          "task": "镀层回光落在眼位",
+          "evidence": "镀层回光落在眼位"
+        }
+      ],
+      "increments": [
+        {
+          "id": "bright-increment",
+          "knowledge_id": "bright",
+          "discovery": "镀层回光落在眼位",
+          "evidence": "research.md",
+          "frames": [
+            590,
+            772
+          ],
+          "visual": {
+            "target": "镀层回光落在眼位",
+            "action": "镀层回光落在眼位",
+            "payoff": "镀层回光落在眼位"
+          }
+        }
+      ],
+      "events": []
+    },
+    "surface": {
+      "watch_task": "较弱的光从玻璃前表面返回",
+      "camera_reason": "追踪同一对车灯和同一个眼位，从驾驶席切到侧剖。",
+      "mechanical_event": "较弱的光从玻璃前表面返回",
+      "exit_condition": "较弱的光从玻璃前表面返回",
+      "observation": [
+        {
+          "frames": [
+            860,
+            1080
+          ],
+          "task": "较弱的光从玻璃前表面返回",
+          "evidence": "较弱的光从玻璃前表面返回"
+        }
+      ],
+      "increments": [
+        {
+          "id": "surface-increment",
+          "knowledge_id": "surface",
+          "discovery": "较弱的光从玻璃前表面返回",
+          "evidence": "research.md",
+          "frames": [
+            860,
+            1080
+          ],
+          "visual": {
+            "target": "较弱的光从玻璃前表面返回",
+            "action": "较弱的光从玻璃前表面返回",
+            "payoff": "较弱的光从玻璃前表面返回"
+          }
+        }
+      ],
+      "events": []
+    },
+    "angle": {
+      "watch_task": "沿两面的方向延长，能看见它们的夹角",
+      "camera_reason": "追踪同一对车灯和同一个眼位，从驾驶席切到侧剖。",
+      "mechanical_event": "沿两面的方向延长，能看见它们的夹角",
+      "exit_condition": "沿两面的方向延长，能看见它们的夹角",
+      "observation": [
+        {
+          "frames": [
+            1147,
+            1311
+          ],
+          "task": "沿两面的方向延长，能看见它们的夹角",
+          "evidence": "沿两面的方向延长，能看见它们的夹角"
+        }
+      ],
+      "increments": [
+        {
+          "id": "angle-increment",
+          "knowledge_id": "angle",
+          "discovery": "沿两面的方向延长，能看见它们的夹角",
+          "evidence": "research.md",
+          "frames": [
+            1147,
+            1311
+          ],
+          "visual": {
+            "target": "沿两面的方向延长，能看见它们的夹角",
+            "action": "沿两面的方向延长，能看见它们的夹角",
+            "payoff": "沿两面的方向延长，能看见它们的夹角"
+          }
+        }
+      ],
+      "events": []
+    },
+    "switch": {
+      "watch_task": "固定灯源和眼位，亮光移开，弱光进眼",
+      "camera_reason": "追踪同一对车灯和同一个眼位，从驾驶席切到侧剖。",
+      "mechanical_event": "固定灯源和眼位，亮光移开，弱光进眼",
+      "exit_condition": "固定灯源和眼位，亮光移开，弱光进眼",
+      "observation": [
+        {
+          "frames": [
+            1387,
+            1577
+          ],
+          "task": "固定灯源和眼位，亮光移开，弱光进眼",
+          "evidence": "固定灯源和眼位，亮光移开，弱光进眼"
+        }
+      ],
+      "increments": [
+        {
+          "id": "switch-increment",
+          "knowledge_id": "switch",
+          "discovery": "固定灯源和眼位，亮光移开，弱光进眼",
+          "evidence": "research.md",
+          "frames": [
+            1387,
+            1577
+          ],
+          "visual": {
+            "target": "固定灯源和眼位，亮光移开，弱光进眼",
+            "action": "固定灯源和眼位，亮光移开，弱光进眼",
+            "payoff": "固定灯源和眼位，亮光移开，弱光进眼",
+            "action_id": "switch"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "switch-answer",
+          "kind": "answer",
+          "frames": [
+            1387,
+            1391
+          ],
+          "description": "固定灯源和眼位，亮光移开，弱光进眼",
+          "opening": false
+        }
+      ]
+    },
+    "night": {
+      "watch_task": "眼位保留青色弱回光",
+      "camera_reason": "追踪同一对车灯和同一个眼位，从驾驶席切到侧剖。",
+      "mechanical_event": "眼位保留青色弱回光",
+      "exit_condition": "眼位保留青色弱回光",
+      "observation": [
+        {
+          "frames": [
+            1657,
+            1855
+          ],
+          "task": "眼位保留青色弱回光",
+          "evidence": "眼位保留青色弱回光"
+        }
+      ],
+      "increments": [
+        {
+          "id": "night-increment",
+          "knowledge_id": "night",
+          "discovery": "眼位保留青色弱回光",
+          "evidence": "research.md",
+          "frames": [
+            1657,
+            1855
+          ],
+          "visual": {
+            "target": "眼位保留青色弱回光",
+            "action": "眼位保留青色弱回光",
+            "payoff": "眼位保留青色弱回光",
+            "action_id": "night"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "night-answer",
+          "kind": "answer",
+          "frames": [
+            1657,
+            1661
+          ],
+          "description": "眼位保留青色弱回光",
+          "opening": false
+        }
+      ]
+    },
+    "room": {
+      "watch_task": "从日常窗玻璃上看到前表面反射",
+      "camera_reason": "追踪同一对车灯和同一个眼位，从驾驶席切到侧剖。",
+      "mechanical_event": "从日常窗玻璃上看到前表面反射",
+      "exit_condition": "从日常窗玻璃上看到前表面反射",
+      "observation": [
+        {
+          "frames": [
+            1932,
+            2123
+          ],
+          "task": "从日常窗玻璃上看到前表面反射",
+          "evidence": "从日常窗玻璃上看到前表面反射"
+        }
+      ],
+      "increments": [
+        {
+          "id": "room-increment",
+          "knowledge_id": "room",
+          "discovery": "从日常窗玻璃上看到前表面反射",
+          "evidence": "research.md",
+          "frames": [
+            1932,
+            2123
+          ],
+          "visual": {
+            "target": "从日常窗玻璃上看到前表面反射",
+            "action": "从日常窗玻璃上看到前表面反射",
+            "payoff": "从日常窗玻璃上看到前表面反射"
+          }
+        }
+      ],
+      "events": []
+    },
+    "auto": {
+      "watch_task": "自动防眩镜镜面渐变",
+      "camera_reason": "追踪同一对车灯和同一个眼位，从驾驶席切到侧剖。",
+      "mechanical_event": "自动防眩镜镜面渐变",
+      "exit_condition": "自动防眩镜镜面渐变",
+      "observation": [
+        {
+          "frames": [
+            2206,
+            2412
+          ],
+          "task": "自动防眩镜镜面渐变",
+          "evidence": "自动防眩镜镜面渐变"
+        }
+      ],
+      "increments": [
+        {
+          "id": "auto-increment",
+          "knowledge_id": "auto",
+          "discovery": "自动防眩镜镜面渐变",
+          "evidence": "research.md",
+          "frames": [
+            2206,
+            2412
+          ],
+          "visual": {
+            "target": "自动防眩镜镜面渐变",
+            "action": "自动防眩镜镜面渐变",
+            "payoff": "自动防眩镜镜面渐变"
+          }
+        }
+      ],
+      "events": []
+    },
+    "drive": {
+      "watch_task": "镜中较暗的车灯与前路同时可见",
+      "camera_reason": "追踪同一对车灯和同一个眼位，从驾驶席切到侧剖。",
+      "mechanical_event": "镜中较暗的车灯与前路同时可见",
+      "exit_condition": "镜中较暗的车灯与前路同时可见",
+      "observation": [
+        {
+          "frames": [
+            2522,
+            2797
+          ],
+          "task": "镜中较暗的车灯与前路同时可见",
+          "evidence": "镜中较暗的车灯与前路同时可见"
+        }
+      ],
+      "increments": [
+        {
+          "id": "drive-increment",
+          "knowledge_id": "drive",
+          "discovery": "镜中较暗的车灯与前路同时可见",
+          "evidence": "research.md",
+          "frames": [
+            2522,
+            2797
+          ],
+          "visual": {
+            "target": "镜中较暗的车灯与前路同时可见",
+            "action": "镜中较暗的车灯与前路同时可见",
+            "payoff": "镜中较暗的车灯与前路同时可见"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "drive-answer",
+          "kind": "answer",
+          "frames": [
+            2522,
+            2526
+          ],
+          "description": "镜中较暗的车灯与前路同时可见",
+          "opening": false
+        }
+      ]
+    }
+  },
+  "creative": {
+    "question": "拨一下后视镜，为什么同一对车灯会暗下来？",
+    "phenomenon": "镜中车灯变暗后仍然看得见。",
+    "decision": "追踪同一对车灯和同一个眼位，从驾驶席切到侧剖。",
+    "selection_domain": {
+      "primary": "车内后视镜与几何光学",
+      "basis": "追踪同一对车灯和同一个眼位，从驾驶席切到侧剖。",
+      "intended_audience": "认识物件并好奇于异常现象的观众"
+    },
+    "alternatives": [
+      {
+        "approach": "从名词和定义讲起",
+        "decision": "从实际现象进入因果"
+      }
+    ],
+    "research": {
+      "path": "research.md",
+      "sha256": "896728a6108ec15a36f9ec4b22e7921a7987ca2b3ed8c030f8a43862eec0689d"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "b4d0da470cc9b6ba158664b87371f36932f99f30e875351398c733e21190a135"
+    },
+    "discoveries": [
+      {
+        "id": "road",
+        "discovery": "同一对车灯的亮度变化",
+        "relevance": "同一对车灯的亮度变化",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "896728a6108ec15a36f9ec4b22e7921a7987ca2b3ed8c030f8a43862eec0689d",
+            "source": "https://en.wikipedia.org/wiki/Rear-view_mirror#Anti-glare",
+            "position": "同一对车灯的亮度变化"
+          }
+        ]
+      },
+      {
+        "id": "section",
+        "discovery": "侧剖有一薄一厚的玻璃截面",
+        "relevance": "侧剖有一薄一厚的玻璃截面",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "896728a6108ec15a36f9ec4b22e7921a7987ca2b3ed8c030f8a43862eec0689d",
+            "source": "https://en.wikipedia.org/wiki/Rear-view_mirror#Anti-glare",
+            "position": "侧剖有一薄一厚的玻璃截面"
+          }
+        ]
+      },
+      {
+        "id": "bright",
+        "discovery": "镀层回光落在眼位",
+        "relevance": "镀层回光落在眼位",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "896728a6108ec15a36f9ec4b22e7921a7987ca2b3ed8c030f8a43862eec0689d",
+            "source": "https://en.wikipedia.org/wiki/Rear-view_mirror#Anti-glare",
+            "position": "镀层回光落在眼位"
+          }
+        ]
+      },
+      {
+        "id": "surface",
+        "discovery": "较弱的光从玻璃前表面返回",
+        "relevance": "较弱的光从玻璃前表面返回",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "896728a6108ec15a36f9ec4b22e7921a7987ca2b3ed8c030f8a43862eec0689d",
+            "source": "https://en.wikipedia.org/wiki/Rear-view_mirror#Anti-glare",
+            "position": "较弱的光从玻璃前表面返回"
+          }
+        ]
+      },
+      {
+        "id": "angle",
+        "discovery": "沿两面的方向延长，能看见它们的夹角",
+        "relevance": "沿两面的方向延长，能看见它们的夹角",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "896728a6108ec15a36f9ec4b22e7921a7987ca2b3ed8c030f8a43862eec0689d",
+            "source": "https://en.wikipedia.org/wiki/Rear-view_mirror#Anti-glare",
+            "position": "沿两面的方向延长，能看见它们的夹角"
+          }
+        ]
+      },
+      {
+        "id": "switch",
+        "discovery": "固定灯源和眼位，亮光移开，弱光进眼",
+        "relevance": "固定灯源和眼位，亮光移开，弱光进眼",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "896728a6108ec15a36f9ec4b22e7921a7987ca2b3ed8c030f8a43862eec0689d",
+            "source": "https://en.wikipedia.org/wiki/Rear-view_mirror#Anti-glare",
+            "position": "固定灯源和眼位，亮光移开，弱光进眼"
+          }
+        ]
+      },
+      {
+        "id": "night",
+        "discovery": "眼位保留青色弱回光",
+        "relevance": "眼位保留青色弱回光",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "896728a6108ec15a36f9ec4b22e7921a7987ca2b3ed8c030f8a43862eec0689d",
+            "source": "https://en.wikipedia.org/wiki/Rear-view_mirror#Anti-glare",
+            "position": "眼位保留青色弱回光"
+          }
+        ]
+      },
+      {
+        "id": "room",
+        "discovery": "从日常窗玻璃上看到前表面反射",
+        "relevance": "从日常窗玻璃上看到前表面反射",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "896728a6108ec15a36f9ec4b22e7921a7987ca2b3ed8c030f8a43862eec0689d",
+            "source": "https://en.wikipedia.org/wiki/Rear-view_mirror#Anti-glare",
+            "position": "从日常窗玻璃上看到前表面反射"
+          }
+        ]
+      },
+      {
+        "id": "auto",
+        "discovery": "自动防眩镜镜面渐变",
+        "relevance": "自动防眩镜镜面渐变",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "896728a6108ec15a36f9ec4b22e7921a7987ca2b3ed8c030f8a43862eec0689d",
+            "source": "https://en.wikipedia.org/wiki/Rear-view_mirror#Anti-glare",
+            "position": "自动防眩镜镜面渐变"
+          }
+        ]
+      },
+      {
+        "id": "drive",
+        "discovery": "镜中较暗的车灯与前路同时可见",
+        "relevance": "镜中较暗的车灯与前路同时可见",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "896728a6108ec15a36f9ec4b22e7921a7987ca2b3ed8c030f8a43862eec0689d",
+            "source": "https://en.wikipedia.org/wiki/Rear-view_mirror#Anti-glare",
+            "position": "镜中较暗的车灯与前路同时可见"
+          }
+        ]
+      }
+    ],
+    "operations": {
+      "observations": [],
+      "uncertainty": "真实观众理解与归因关注 UNKNOWN。",
+      "hypothesis": "可追踪的对照能让观众把现象和解释连起来。",
+      "verification": "发布后看 24、72、168 小时同龄归因关注、分享和收藏。",
+      "shot_ids": [
+        "road",
+        "switch",
+        "night",
+        "drive"
+      ]
+    }
+  },
+  "sounds": []
+}
