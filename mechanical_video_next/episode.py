@@ -9,7 +9,7 @@ from uuid import uuid4
 import wave
 
 from mechanical_video_next import joint_timeline as joint
-from mechanical_video_next import creative_selection, episode_evidence, pacing, video_review, visual_diagnosis
+from mechanical_video_next import episode_evidence, pacing, video_review, visual_diagnosis
 from mechanical_video_next.audio_acceptance import decode_aac, verified_cosyvoice_sentence
 from mechanical_video_next.blender_runtime import BlenderFailure, blender_executable, run_blender
 from mechanical_video_next.director_audio import aac_hash, mux_picture
@@ -24,7 +24,7 @@ from .asset_import import asset_dependencies, prepare as prepare_asset, shot_rec
 from scripts.common import ROOT, digest, filehash, probe, run, writejson
 from scripts import narration as speech_audio
 from scripts.narration import srt_time
-from .voice_engines import ENGINE, PROFILE, Synthesizer, load_profile
+from .voice_engines import ENGINE, Synthesizer, load_profile
 
 FPS = 30
 MECHANICS_SCRIPT = ROOT / 'blender/episode_mechanics.py'
@@ -169,8 +169,6 @@ def load_joint_edit(episode, edit):
         document['pacing'] = pacing.place_treatment(plan, document['pacing'], story, facts)
     if design := document.get('pacing'):
         pacing.validate(plan, design)
-    if 'creative' in document:
-        creative_selection.episode_direction(document, episode=episode)
     if any('clicks' in cut or 'subtitle_breaks' in cut for cut in cuts):
         raise ValueError('Joint edits place subtitles and mechanical sound on the timeline')
     for cue in document.get('sounds', ()):
@@ -1001,9 +999,8 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
                                                        for y in positions.values())):
             raise ValueError('FFmpeg subtitle_center_y requires shot IDs mapped to fractions of frame height')
     document, cuts = load_joint_edit(episode, edit) if 'timeline' in edit else (None, edit['shots'])
-    modern = document is not None and 'creative' in document
     ending_start = edit.get('ending_start_frame')
-    if ending_start is not None and (not modern or type(ending_start) is not int
+    if ending_start is not None and (document is None or type(ending_start) is not int
                                      or not 0 <= ending_start < document['plan']['frame_count']):
         raise ValueError('ending_start_frame must locate the final observation on the joint timeline')
     visual_pipeline = select_visual_pipeline(episode, edit, joint_edit=document is not None)
@@ -1034,7 +1031,7 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
         raise ValueError('An episode needs original 3D shots for its mechanical content')
     if preview_shots is not None and not 1 <= preview_shots <= len(edit['shots']):
         raise ValueError('preview_shots must select a nonempty prefix of the episode')
-    duration_policy = {} if allow_short or modern else {FORMAL_DURATION_FIELD: FORMAL_DURATION_VERSION}
+    duration_policy = {} if allow_short or document is not None else {FORMAL_DURATION_FIELD: FORMAL_DURATION_VERSION}
 
     def render_into(work, preview_shots):
         assembly = work / 'preview' if preview_shots is not None else work
@@ -1091,88 +1088,18 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
         asset_results = {name: prepare_asset(episode / name) for name in asset_records}
         if asset_records:
             writejson(work / 'visual-assets.json', asset_results)
-        if not modern or (preview_shots is not None and preview_shots < len(cuts)):
-            return render_into(work, preview_shots)
-
-        # Source edits invalidate the whole-preview receipt while unchanged shot and voice caches survive.
-        plan = episode_evidence.load(episode)
-        paths = {episode / 'mechanics_review.py', ROOT / edit['bgm'], PROFILE, V7_CATALOG}
-        if 'voice_direction' in edit:
-            paths.add(episode / edit['voice_direction'])
-        for shot in cuts:
-            if 'mechanics' in shot:
-                paths.add(episode / shot['mechanics']['evidence'])
-        profile = load_profile()
-        with Synthesizer() as service:
-            _, _, voice_identity = service.engine_identity(ENGINE, profile['engines'][ENGINE], profile['processing'])
-        identity = digest({
-            'voice': voice_identity,
-            'episode_composition': filehash(__file__),
-            **({'visual_quality': visual_quality} if visual_quality else {}),
-            **({'visual_assets': {name: filehash(Path(result['path']) / 'complete.json')
-                                  for name, result in asset_results.items()}} if asset_results else {}),
-            'edit': edit, 'timeline': {key: value for key, value in document.items()
-                                      if key not in ('creative', 'pacing')},
-            **({'discovery_direction': [document['creative']['discoveries'], document['pacing']]}
-               if 'discoveries' in document['creative'] else {}),
-            'mechanics': plan.get('shots'),
-            'claims': plan.get('claims'),
-            'shots': [episode_evidence.shot_signature(episode, shot, index, '')
-                      for index, shot in enumerate(cuts)],
-            'inputs': {str(path): filehash(path) for path in paths if path.is_file()},
-        })
-        preview_root = work / 'preview'
-        receipt = preview_root / 'audience-analysis.json'
-        analysis = json.loads(receipt.read_text()) if receipt.is_file() else {}
-        try:
-            preview = joint.bound(analysis['media']) if analysis.get('inputs') == identity else None
-            if preview is not None:
-                joint.bound(analysis['phone_preview']['playback'])
-                if ending_start is not None:
-                    joint.bound(analysis['ending']['playback'])
-                for witness in analysis.get('discovery_windows', ()):
-                    joint.bound(witness['playback'])
-        except (KeyError, TypeError, ValueError):
-            preview = None
-        if preview is None:
-            preview = render_into(work, len(cuts))
-            if visual_pipeline == 3 or 'discoveries' in document['creative']:
-                cuts_review = json.loads(preview.with_suffix('.mechanics.json').read_text())
-                analysis = pacing.producer_preview(preview, preview_root,
-                                                   cut_points=cuts_review.get('cut_points'),
-                                                   direction=cuts_review.get('editing', {}).get('direction'),
-                                                   ending_start_frame=ending_start)
-            else:
-                analysis = pacing.producer_preview(preview, preview_root, ending_start_frame=ending_start)
-            analysis['inputs'] = identity
-            writejson(receipt, analysis)
-        elif 'opening_context' not in analysis:
-            analysis.update(pacing.opening_analysis(preview))
-            writejson(receipt, analysis)
-        if preview_shots is not None:
-            return preview
-        review_file = preview_root / 'audience-review.json'
-        if not review_file.is_file():
-            print(f'Producer preview ready. Inspect {preview} and its phone copy in {preview_root}. '
-                  f'Use the decoded picture, subtitles and measured narration to record timed '
-                  f'observations, repairs and coverage gaps in {review_file}')
-            return preview
-        raw = json.loads(review_file.read_text())
-        if raw.get('media_sha256') != analysis['media']['sha256']:
-            print(f'Producer preview updated. Review the current MP4 and update {review_file}')
-            return preview
-        review = pacing.producer_observations(raw, analysis)
-        if any(issue['status'] == 'OPEN' for issue in review['issues']):
-            print(f'Producer preview has open issues in {review_file}')
-            return preview
-        if review['unobserved']:
-            print('Producer observation coverage incomplete: ' + ', '.join(review['unobserved']))
-        output = render_into(work, None)
-        writejson(output.with_suffix('.audience.json'),
-                  dict(review, final_media=joint.binding(output), creative=document['creative']))
+        output = render_into(work, preview_shots)
+        if document is not None and preview_shots == len(cuts):
+            report = json.loads(output.with_suffix('.mechanics.json').read_text())
+            analysis = pacing.producer_preview(
+                output, work / 'preview', cut_points=report.get('cut_points'),
+                direction=report.get('editing', {}).get('direction'),
+                ending_start_frame=ending_start,
+            )
+            writejson(work / 'preview/audience-analysis.json', analysis)
         return output
 
-    if work_dir is None and modern:
+    if work_dir is None and document is not None:
         work_dir = ROOT / 'work' / episode.name / 'episode'
     if work_dir is None:
         with TemporaryDirectory(prefix='mvn-episode-') as temporary:
