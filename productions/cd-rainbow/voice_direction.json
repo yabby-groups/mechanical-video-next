@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "script_feedback": [],
+  "segments": [
+    {
+      "segment_id": "line-01",
+      "text": "把一张旧音乐光盘对着窗光转一转，盘面会闪过一道彩虹。旁边的镜子一转，也会反光，就只有一片白。为什么只有光盘把颜色排出来了？",
+      "story_purpose": "彩带在圆盘上移动，镜面反出白光",
+      "emotion": "curious",
+      "emotion_intensity": 0.3,
+      "delivery_style": "像在窗边给朋友演示，口语自然。最后一句轻轻问出来。",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "一片白",
+        "为什么"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 14033,
+      "scene_id": "window",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "line-02",
+      "text": "沿着亮面往里放大。看着像一圈圈的纹路，其实是一条从内向外绕开的螺旋。相邻两圈只隔大约一点六微米，差不多是头发丝宽度的几十分之一。",
+      "story_purpose": "看似同心圆的轨迹实际连成螺旋",
+      "emotion": "curious",
+      "emotion_intensity": 0.22,
+      "delivery_style": "顺着视线拉近。报出微米时适度留白。",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "一条",
+        "一点六微米"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 16166,
+      "scene_id": "spiral",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "line-03",
+      "text": "窗光里的各种颜色，本来是一起照过来的。从相邻轨迹散出去的光，有的方向上波峰刚好碰到波峰，反光就特别亮。蓝光波长短，红光波长长，它们变亮的方向不同。",
+      "story_purpose": "不同波长在不同方向增强",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.16,
+      "delivery_style": "让听众跟住重合的波峰。说蓝光和红光时有自然对比。",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "波峰",
+        "方向不同"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 16133,
+      "scene_id": "interference",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "line-04",
+      "text": "所以盘一转，颜色就从银面上滑过去。把光盘当成一片光栅，甚至能把光源拆开看。换一盏灯，亮带的分布也可能变掉。刚才在窗边看见的，并不是盘里的歌。",
+      "story_purpose": "换光源可能改变反射亮带",
+      "emotion": "curious",
+      "emotion_intensity": 0.25,
+      "delivery_style": "先说桌上的光，再轻轻转向光盘里的音乐。",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "换一盏灯",
+        "歌"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 14333,
+      "scene_id": "spectrum",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "line-05",
+      "text": "歌藏在另一种变化里。刚才看的，是螺旋一圈和下一圈之间的距离。现在沿着一小段轨迹向前走，会遇到一个个长短不同的小凹坑，还有它们之间平坦的地方。",
+      "story_purpose": "一条轨道由长短不同的坑和平面相间组成",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.23,
+      "delivery_style": "沿着线观察，最后落在坑和平面上。",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "沿着",
+        "平坦"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 14600,
+      "scene_id": "along",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "line-06",
+      "text": "托盘合上，盘被夹在转轴上。下面的读头把近红外激光聚焦到记录层。盘一直转，读头一点点往外移。动画把读光画成红色，这束近红外光本身看不见。",
+      "story_purpose": "盘片入位后夹到中心转轴",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.15,
+      "delivery_style": "语气安静，跟随托盘和光头，轻读最后的说明。",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "记录层",
+        "往外移"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 14766,
+      "scene_id": "load",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "line-07",
+      "text": "光斑跨过一个坑的边缘时，一部分光从坑里回来，一部分从平面回来。因为来回的路程不同，它们能互相抵消一部分。光斑扫过这些高低起伏，读头收到的反光便一强一弱。",
+      "story_purpose": "边缘附近的两部分回光可部分相消",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.2,
+      "delivery_style": "将两束回光分别说清楚，再落到反光变化。",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "来回",
+        "一强一弱"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 17066,
+      "scene_id": "return",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "line-08",
+      "text": "把光斑下面的起伏摊成一条路。每到坑和平面的交界，信号就有一次跳变。两次跳变隔了多久，电路就能从中读回数字。坑有多长，比它像什么更重要。",
+      "story_purpose": "相邻跳变的距离不同",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.24,
+      "delivery_style": "把两次跳变当作两下节拍，最后一句简洁。",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "隔了多久",
+        "坑有多长"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 14466,
+      "scene_id": "timing",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true,
+      "take": "cd-1"
+    },
+    {
+      "segment_id": "line-09",
+      "text": "还有一个小麻烦。同样转一圈，外圈走过的路比内圈长。普通音乐光盘读到外侧时会转慢一些，让刻纹从读头底下经过的速度大致保持不变。",
+      "story_purpose": "外圈的角速度下降，线速度近似保持",
+      "emotion": "curious",
+      "emotion_intensity": 0.22,
+      "delivery_style": "先交代同样一圈，再讲为什么外圈需要慢下来。",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "外圈",
+        "转慢"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 15233,
+      "scene_id": "speed",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "line-10",
+      "text": "数字还原成一连串声音样本，扬声器就跟着振动。刚才的彩虹让我们看见轨道之间的距离。现在，想象这张盘里只录了一小段旋律。听。",
+      "story_purpose": "数字样本被还原为声音，振膜随之运动",
+      "emotion": "reflective",
+      "emotion_intensity": 0.25,
+      "delivery_style": "像把旧光盘递给观众，平静落句，最后一句自然让位给音乐。",
+      "speaking_rate": 1.0,
+      "emphasis_words": [
+        "一小段旋律",
+        "听"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 13566,
+      "scene_id": "samples",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    }
+  ]
+}

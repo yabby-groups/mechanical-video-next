@@ -1,0 +1,284 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "a533b4e9f9366ba544f42cea6babf9ac38362f3022ecefade0438dc7062e6377"
+  },
+  "claims": {
+    "disc_transport": {
+      "source": "https://www.repairfaq.org/sam/cdfaq.htm",
+      "quote": "托盘推动盘片入位，转轴与夹盘定心，物镜在盘面下方并沿径向移动。",
+      "expectation": "托盘推动盘片入位，转轴与夹盘定心，物镜在盘面下方并沿径向移动。"
+    },
+    "optical_readout": {
+      "source": "https://www.repairfaq.org/sam/cdfaq.htm",
+      "quote": "电路根据跳变的间隔恢复通道数据，再经解调、纠错等还原声音样本。",
+      "expectation": "电路根据跳变的间隔恢复通道数据，再经解调、纠错等还原声音样本。"
+    },
+    "linear_readout": {
+      "source": "https://www.repairfaq.org/sam/cdfaq.htm",
+      "quote": "音乐 CD 以近恒定线速度扫轨，外圈读出时角速度下降。",
+      "expectation": "音乐 CD 以近恒定线速度扫轨，外圈读出时角速度下降。"
+    },
+    "loudspeaker": {
+      "source": "https://www.repairfaq.org/sam/cdfaq.htm",
+      "quote": "扬声器锥盆表现位移及七音片段的起音包络，以慢动作便于看见。",
+      "expectation": "扬声器锥盆表现位移及七音片段的起音包络，以慢动作便于看见。"
+    }
+  },
+  "shots": {
+    "7c60f66de3aecfe41eaafa18624d61d4e97ece83fe56753bbc75af601addf494": {
+      "kind": "display",
+      "basis": "同时看光盘和镜面的反光。彩带在圆盘上移动，镜面反出白光。"
+    },
+    "8b0de189591fcab7548f180491246f4f9ad11d2087299e36e44f2e65e02a01ac": {
+      "kind": "display",
+      "basis": "沿着同一条轨迹走到相邻一圈。看似同心圆的轨迹实际连成螺旋。"
+    },
+    "e1bb1daeef204f640d6e6bf8f376f969a4d647a17cd8cd60dec69f00b1b22dc4": {
+      "kind": "display",
+      "basis": "分别追踪蓝色和红色波峰。不同波长在不同方向增强。"
+    },
+    "26aca7bab98d31e10e8c54bcb49417e6044fefe96122937c05cd278b643dd8df": {
+      "kind": "display",
+      "basis": "比较同一张白卡上两组色带的分布。换光源可能改变反射亮带。"
+    },
+    "8c9981e1b7f8118456f9b7570573bf3b8400a126824c9a85c3c3da969d3e5c56": {
+      "kind": "display",
+      "basis": "视线顺轨道走，辨认中央轨迹的高低。一条轨道由长短不同的坑和平面相间组成。"
+    },
+    "51d5933ea1096bbf959768f612bb5db93a70e9fae34fa4d719a7c4ec37024ab7": {
+      "kind": "core",
+      "relations": {
+        "disc_transport": {
+          "channels": [
+            "tray_offset",
+            "clamp_offset",
+            "pickup_radius"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "tray_offset": [
+                  -2.78,
+                  -2.76
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "tray_offset": [
+                  -0.001,
+                  0.001
+                ],
+                "clamp_offset": [
+                  0.065,
+                  0.069
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "7ba1c4e731ead0dabaf7a6bdeec87e5245c7ae7d74d9e65ffbb2f174e2183e12": {
+      "kind": "core",
+      "relations": {
+        "disc_transport": {
+          "channels": [
+            "pickup_radius",
+            "angle"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "pickup_radius": [
+                  0.499,
+                  0.502
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "pickup_radius": [
+                  1.14,
+                  1.17
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "201493aa6ccbabeb85453b7e5f954f16e56d91be47d9569688b315cb6771c9f5": {
+      "kind": "core",
+      "relations": {
+        "optical_readout": {
+          "channels": [
+            "scan",
+            "light",
+            "split"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "light": [
+                  0.97,
+                  1
+                ],
+                "split": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "light": [
+                  0.15,
+                  0.48
+                ],
+                "split": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "df6daeaaddabab7eb829107a26bd36b2e9e5afcccbb33b2c5b3f01a2e3b5e07c": {
+      "kind": "core",
+      "relations": {
+        "optical_readout": {
+          "channels": [
+            "scan",
+            "spot_height"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "spot_height": [
+                  0.041,
+                  0.043
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "spot_height": [
+                  -0.071,
+                  -0.069
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "spot_height": [
+                  0.041,
+                  0.043
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "a3073797220be9a49896aacc4ecfc72c35f4e1c092188b9dc8e96af0d95faad2": {
+      "kind": "core",
+      "relations": {
+        "linear_readout": {
+          "channels": [
+            "radius",
+            "angular",
+            "linear"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "radius": [
+                  0.509,
+                  0.511
+                ],
+                "angular": [
+                  3.15,
+                  3.16
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "radius": [
+                  1.119,
+                  1.121
+                ],
+                "angular": [
+                  1.43,
+                  1.45
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "0dc61fe689417e28c4b12b357ef90814455f3f00956cc548aa36595c514038e3": {
+      "kind": "core",
+      "relations": {
+        "loudspeaker": {
+          "channels": [
+            "displacement"
+          ],
+          "events": []
+        }
+      }
+    },
+    "0ffd5bd574293dc304ea3adc314c20255402abc8bd0162e55288b0f2ea9b362e": {
+      "kind": "core",
+      "relations": {
+        "loudspeaker": {
+          "channels": [
+            "displacement",
+            "playing"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "playing": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "playing": [
+                  1,
+                  1
+                ],
+                "displacement": [
+                  -0.09,
+                  0.09
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  "verifier_sha256": "e55ac36d8e04043c827bfb3c2d7dd33575af26b2275dcd42870e7a9af45ce946"
+}

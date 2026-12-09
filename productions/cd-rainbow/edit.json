@@ -1,0 +1,158 @@
+{
+  "title": "光盘上的彩虹，和里面的歌有什么关系？",
+  "output": "cd-rainbow.mp4",
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 5,
+  "ending_start_frame": 4416,
+  "shots": [
+    {
+      "id": "window",
+      "frames": 430,
+      "scene": "scene_refinements.py",
+      "scene_shot": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py",
+        "scene.py"
+      ]
+    },
+    {
+      "id": "spiral",
+      "frames": 491,
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ]
+    },
+    {
+      "id": "interference",
+      "frames": 490,
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ]
+    },
+    {
+      "id": "spectrum",
+      "frames": 436,
+      "scene": "scene_refinements.py",
+      "scene_shot": 3,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py",
+        "scene.py"
+      ]
+    },
+    {
+      "id": "along",
+      "frames": 444,
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ]
+    },
+    {
+      "id": "load",
+      "frames": 181,
+      "scene": "scene_load.py",
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "pickup",
+      "frames": 268,
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "return",
+      "frames": 518,
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "timing",
+      "frames": 440,
+      "scene": "scene.py",
+      "scene_shot": 8,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "speed",
+      "frames": 463,
+      "scene": "scene.py",
+      "scene_shot": 9,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "samples",
+      "frames": 422,
+      "scene": "scene_refinements.py",
+      "scene_shot": 10,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "coda",
+      "frames": 155,
+      "scene": "scene_refinements.py",
+      "scene_shot": 11,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}
