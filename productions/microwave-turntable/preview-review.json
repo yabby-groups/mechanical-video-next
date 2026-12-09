@@ -1,0 +1,223 @@
+{
+  "media_sha256": "e330a3df9fe1281fe7666b7f41625f46d26462495d7475cf86530cfe2217740d",
+  "retention_2s": {
+    "coverage": "sampled_picture",
+    "conclusion": "微波炉、开门、盘里冒气的位置进入同一张画面。",
+    "evidence": [
+      {
+        "time_range": [
+          0.6,
+          1.1
+        ],
+        "observation": "开门的炉、玻璃盘和炉前操作关系可见。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          1.2,
+          1.9
+        ],
+        "observation": "蒸汽集中在盘里相邻几块食物。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "retention_5s": {
+    "coverage": "sampled_picture",
+    "conclusion": "开门取出同一盘，蒸汽的分布和食物色差提供冷热问题的画面线索。",
+    "evidence": [
+      {
+        "time_range": [
+          0.8,
+          1.3
+        ],
+        "observation": "盘上能看到暖色与灰色食物。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          4.1,
+          4.4
+        ],
+        "observation": "蒸汽留在暖色食物一侧。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "opening_context": {
+    "product_context": {
+      "time_range": [
+        0.5,
+        2
+      ],
+      "observation": "炉门、炉腔、控制面板与玻璃盘足以定位物品。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "first_narration": {
+      "time_range": [
+        0.5,
+        7.8
+      ],
+      "observation": "文案把同一盘一边热一边凉和转盘放在同一个问题内。",
+      "coverage": "text_timeline",
+      "status": "OBSERVED"
+    },
+    "mechanism_location": {
+      "time_range": [
+        20.7,
+        27.9
+      ],
+      "observation": "炉壁剖面和盘同框，可以定位被观察的腔内空间。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "phenomenon": {
+      "time_range": [
+        0.8,
+        6.4
+      ],
+      "observation": "从开门到滑出，盘上热、凉位置随盘一起平移。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "muted_phone": {
+      "time_range": [
+        4.3,
+        68
+      ],
+      "observation": "炉腔、三行波形与两条绕轴轨迹仍可分辨。",
+      "coverage": "phone_sampled_picture",
+      "status": "OBSERVED"
+    }
+  },
+  "knowledge_progression": {
+    "coverage": "sampled_picture",
+    "conclusion": "沿同一盘先看固定强区，再比较食物如何经过强区，最后看到截面和桌上饭盘。",
+    "evidence": [
+      {
+        "time_range": [
+          13.7,
+          14.3
+        ],
+        "observation": "静盘上不同食物与强区对应。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          24.7,
+          25.3
+        ],
+        "observation": "原炉腔切开，折线路径与反射壁同框。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          33.7,
+          34.3
+        ],
+        "observation": "波腹、波节线可跨三行比较固定横坐标。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          58.5,
+          59.2
+        ],
+        "observation": "暖色标记沿大圆进入下一处强区。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          67.5,
+          68.3
+        ],
+        "observation": "青色内圈与橙色外圈同时可辨。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          78.6,
+          79.4
+        ],
+        "observation": "不同颜色的食品截面交代内部温差示意。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          89.8,
+          90.3
+        ],
+        "observation": "炉腔顶的搅拌器和底部转盘能分别定位。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "ending": {
+    "coverage": "sampled_picture",
+    "conclusion": "端上同一盘，用食物受热先后收回生活问题。",
+    "evidence": [
+      {
+        "time_range": [
+          101.5,
+          104
+        ],
+        "observation": "圆盘上保留双色食物块、局部蒸汽和勺。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "issues": [
+    {
+      "time_range": [
+        0.8,
+        7.1
+      ],
+      "finding": "初版开门状态下食物仍绕轴旋转。",
+      "next_step": "开门镜改为停稳后平移，蒸汽随盘。",
+      "status": "FIXED",
+      "before_sha256": "05bb6708fc2550a4d1513e6346a522e3abfe4de9e12eb3030859207c74e4dea6",
+      "recheck": ".8、4.1、6.4 秒同一组食物角位置保持，盘与蒸汽同向滑出。"
+    },
+    {
+      "time_range": [
+        31,
+        38.6
+      ],
+      "finding": "初版难以根据旁白定位波节和波腹的横坐标。",
+      "next_step": "用青色和金黄色参考线贯穿三行。",
+      "status": "FIXED",
+      "before_sha256": "05bb6708fc2550a4d1513e6346a522e3abfe4de9e12eb3030859207c74e4dea6",
+      "recheck": "34 秒原尺寸及手机缩版均可定位两条参考线。"
+    },
+    {
+      "time_range": [
+        53.6,
+        72.6
+      ],
+      "finding": "初版盘上的两种轨迹在手机尺寸下都偏浅。",
+      "next_step": "加粗边缘和近轴的不同颜色路径。",
+      "status": "FIXED",
+      "before_sha256": "05bb6708fc2550a4d1513e6346a522e3abfe4de9e12eb3030859207c74e4dea6",
+      "recheck": "58 秒可定位橙色盘边轨迹，68 秒同时可定位蓝色近轴轨迹。"
+    }
+  ],
+  "coverage_gaps": {
+    "continuous_viewing": "已按时码检查实际全片、片尾和手机取样。连续原速观看 UNKNOWN。",
+    "perceptual_listening": "已核对 CosyVoice 3.0 与混音轨的来源和字幕时间轴。主观听审、情绪及配乐衔接 UNKNOWN。",
+    "audience_acceptance": "真实观众理解、分享与关注 UNKNOWN。"
+  },
+  "user_participation": "本轮使用用户此前提供的参考视频。三集题材、内容、修订及渲染由本会话执行，未请求追加创作指示。"
+}

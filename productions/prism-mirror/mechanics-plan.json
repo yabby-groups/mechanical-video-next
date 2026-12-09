@@ -1,0 +1,115 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "896728a6108ec15a36f9ec4b22e7921a7987ca2b3ed8c030f8a43862eec0689d"
+  },
+  "claims": {
+    "optics": {
+      "source": "https://en.wikipedia.org/wiki/Rear-view_mirror#Anti-glare",
+      "quote": "白天对准镀层反射，夜间对准玻璃前表面的较弱反射",
+      "expectation": "白天对准镀层反射，夜间对准玻璃前表面的较弱反射"
+    }
+  },
+  "shots": {
+    "be135f02e75254a38683ce292ae4df7bad442cbebb33b31531141ffbdb8ab417": {
+      "kind": "display",
+      "basis": "同一对车灯的亮度变化"
+    },
+    "a5d61437468335ea58607d58aefec56e413eae7df5e30504bce7889ef06f428e": {
+      "kind": "display",
+      "basis": "侧剖有一薄一厚的玻璃截面"
+    },
+    "2165b663dcf76c67190fe5fd73c9c2f0506e138968cb23b6788c1cb650aff332": {
+      "kind": "display",
+      "basis": "镀层回光落在眼位"
+    },
+    "51f0ab771d0a8676710ef37288c8772de84c0d50ee901ab9c394da847ab2cb05": {
+      "kind": "display",
+      "basis": "较弱的光从玻璃前表面返回"
+    },
+    "19250b7afee7d2184c3e05083462e8ddaf7d0a8e95e3b635408ad62c2750b19e": {
+      "kind": "display",
+      "basis": "沿两面的方向延长，能看见它们的夹角"
+    },
+    "747910e5fca65d14f2cc816a5c82d35dbcb5a6804f62d6c8ebfa4837d433dae1": {
+      "kind": "core",
+      "relations": {
+        "optics": {
+          "channels": [
+            "pitch",
+            "front",
+            "back"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "pitch": [
+                  -0.01,
+                  0.01
+                ],
+                "back": [
+                  0,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "front": [
+                  0,
+                  0.01
+                ],
+                "back": [
+                  0.35,
+                  2.5
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "7f14a796fd77fe3531b83c6dba4d6c1ed7b7194be8fbc30221f1f71b929cd7cf": {
+      "kind": "core",
+      "relations": {
+        "optics": {
+          "channels": [
+            "pitch",
+            "front",
+            "back"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "front": [
+                  0,
+                  0.01
+                ],
+                "back": [
+                  0.35,
+                  2.5
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "46379f4a5fe483473cb14605bdaa4a2d0c3f431fd770bd948fea2c00b8e3a9ce": {
+      "kind": "display",
+      "basis": "从日常窗玻璃上看到前表面反射"
+    },
+    "9d2075b7f37471dd04ed0db09dd36c6fdd280792ed8175ed8777cf2f3587f10d": {
+      "kind": "display",
+      "basis": "自动防眩镜镜面渐变"
+    },
+    "03083863cbb6ee5c143dab1985bf2476007e7a2267c2997c679b998d67c9fa49": {
+      "kind": "display",
+      "basis": "镜中较暗的车灯与前路同时可见"
+    }
+  },
+  "verifier_sha256": "a59c354568f95837c4fbdab3cc03d6d07e0a6de357877eeca8f229b417c18fd9"
+}
