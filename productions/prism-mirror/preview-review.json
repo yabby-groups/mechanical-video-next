@@ -1,0 +1,203 @@
+{
+  "media_sha256": "4f708dcab902ca017c82853f84b32451e9edfdc7c5a6b9ca28b1f8ccdc9505a5",
+  "retention_2s": {
+    "coverage": "sampled_picture",
+    "conclusion": "车内轮廓、横向镜壳和双车灯先建立夜间驾驶。",
+    "evidence": [
+      {
+        "time_range": [
+          0,
+          0.9
+        ],
+        "observation": "驾驶舱、中央车镜、背后双灯可见。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          0.9,
+          2
+        ],
+        "observation": "低照度场景留下两处很亮的反光。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "retention_5s": {
+    "coverage": "sampled_picture",
+    "conclusion": "手在 5 秒前抵达镜下拨片，灯光的结果接在同一镜头内。",
+    "evidence": [
+      {
+        "time_range": [
+          3.9,
+          4.5
+        ],
+        "observation": "手和拨片在镜下相接。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          4.8,
+          4.96
+        ],
+        "observation": "仍亮的车灯和手拨动作留在原机位。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "opening_context": {
+    "product_context": {
+      "time_range": [
+        0,
+        2
+      ],
+      "observation": "顶棚、支座、镜壳与双灯建立车内视角。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "first_narration": {
+      "time_range": [
+        0.7,
+        8.9
+      ],
+      "observation": "文案先讲夜间遇到后车闪亮双灯，再给出手拨和转暗。",
+      "coverage": "text_timeline",
+      "status": "OBSERVED"
+    },
+    "mechanism_location": {
+      "time_range": [
+        11.3,
+        17.2
+      ],
+      "observation": "楔形玻璃、背面镜层和镜下拨片处于同一剖面。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "phenomenon": {
+      "time_range": [
+        4.2,
+        5.6
+      ],
+      "observation": "原构图中两盏灯在手拨后变暗。",
+      "coverage": "sampled_picture",
+      "status": "OBSERVED"
+    },
+    "muted_phone": {
+      "time_range": [
+        0.8,
+        5.5
+      ],
+      "observation": "镜壳、拨片、车型轮廓和字幕可辨，车灯变化位置相同。",
+      "coverage": "phone_sampled_picture",
+      "status": "OBSERVED"
+    }
+  },
+  "knowledge_progression": {
+    "coverage": "sampled_picture",
+    "conclusion": "由车内结果转向楔形剖面，再用固定眼位解释两束光，再回到日常玻璃反光与实际驾驶。",
+    "evidence": [
+      {
+        "time_range": [
+          14.7,
+          15.3
+        ],
+        "observation": "前表面与背镀层形成楔形。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          32.5,
+          33.5
+        ],
+        "observation": "标注对应两路颜色，暖光触眼位。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          46,
+          52.6
+        ],
+        "observation": "同一青色眼位由亮路命中改为弱路命中。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          68.7,
+          69.4
+        ],
+        "observation": "窗玻璃反出人物轮廓。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          73.8,
+          74.5
+        ],
+        "observation": "同一车内构图展示电致变色镜外观。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "ending": {
+    "coverage": "sampled_picture",
+    "conclusion": "回到开场道路与镜中车辆，保留可辨的弱反光，完成驾驶问题。",
+    "evidence": [
+      {
+        "time_range": [
+          82.5,
+          84.1
+        ],
+        "observation": "镜下手开始靠近拨片，车灯仍亮。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      },
+      {
+        "time_range": [
+          90.5,
+          92.8
+        ],
+        "observation": "弱反光保留车辆轮廓和道路语境。",
+        "coverage": "sampled_picture",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "issues": [
+    {
+      "time_range": [
+        3.9,
+        5.6
+      ],
+      "finding": "初版镜中变化缺少手与拨片接触作为原因。",
+      "next_step": "在原机位加入手到拨片的动作，在拨片越过档位后改变灯亮度。",
+      "status": "FIXED",
+      "before_sha256": "8ae4fa28be26c568ea235c1eb0dfc91957107f701b7bf93c02895d714d12c925",
+      "recheck": "4.2 秒手抵达，5.5 秒变暗。"
+    },
+    {
+      "time_range": [
+        46,
+        52.6
+      ],
+      "finding": "初版回光切换时眼位难以持续定位。",
+      "next_step": "保持眼位和入射端固定，使用两路色差显示切换差异。",
+      "status": "FIXED",
+      "before_sha256": "8ae4fa28be26c568ea235c1eb0dfc91957107f701b7bf93c02895d714d12c925",
+      "recheck": "46、51 秒在手机画面上均可见固定眼位，命中路由由琥珀色切为青色。"
+    }
+  ],
+  "coverage_gaps": {
+    "continuous_viewing": "已按时码检查实际全片、片尾和手机取样。连续原速观看 UNKNOWN。",
+    "perceptual_listening": "已核对 CosyVoice 3.0 与混音轨的来源和字幕时间轴。主观听审、情绪及配乐衔接 UNKNOWN。",
+    "audience_acceptance": "真实观众理解、分享与关注 UNKNOWN。"
+  },
+  "user_participation": "本轮使用用户此前提供的参考视频。三集题材、内容、修订及渲染由本会话执行，未请求追加创作指示。"
+}

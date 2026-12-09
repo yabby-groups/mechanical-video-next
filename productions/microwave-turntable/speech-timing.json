@@ -1,0 +1,123 @@
+{
+  "line-01": {
+    "direction": {
+      "segment_id": "line-01",
+      "text": "同一盘饭从微波炉里端出来，这边冒热气，那边还凉。为什么转盘都转了一圈，热还是会挑地方？",
+      "speaking_rate": 1.0,
+      "emotion": "curious",
+      "delivery_style": "先呈现场景，在发现异常的两个短语之间轻轻停一下",
+      "emotion_intensity": 0.2,
+      "emphasis_words": []
+    },
+    "samples": 359040
+  },
+  "line-02": {
+    "direction": {
+      "segment_id": "line-02",
+      "text": "换成排得整整齐齐的几块食物。先让它们停在原地。假如几处先热起来，这些位置可能跟炉腔里的电场分布有关。",
+      "speaking_rate": 1.0,
+      "emotion": "explanatory",
+      "delivery_style": "把比较的两处各说完整，让名词和方向清晰",
+      "emotion_intensity": 0.2,
+      "emphasis_words": []
+    },
+    "samples": 464640
+  },
+  "line-03": {
+    "direction": {
+      "segment_id": "line-03",
+      "text": "磁控管把微波送进金属炉腔。波撞上炉壁会反射，来回经过同一片空间。我们先把复杂的场，缩成两列迎面走的波。",
+      "speaking_rate": 1.0,
+      "emotion": "explanatory",
+      "delivery_style": "把比较的两处各说完整，让名词和方向清晰",
+      "emotion_intensity": 0.2,
+      "emphasis_words": []
+    },
+    "samples": 464640
+  },
+  "line-04": {
+    "direction": {
+      "segment_id": "line-04",
+      "text": "看黄线，两个波峰一起到，两个波谷也一起到。再看青线，一边往上，另一边就往下。最强和最弱的位置都留在了原地。",
+      "speaking_rate": 1.0,
+      "emotion": "explanatory",
+      "delivery_style": "把比较的两处各说完整，让名词和方向清晰",
+      "emotion_intensity": 0.2,
+      "emphasis_words": []
+    },
+    "samples": 495360
+  },
+  "line-05": {
+    "direction": {
+      "segment_id": "line-05",
+      "text": "真实炉腔里，波从许多方向反射。放进食物以后，食物也会改变电场分布。动画用这几片强区，表示可能出现的热斑。",
+      "speaking_rate": 1.0,
+      "emotion": "explanatory",
+      "delivery_style": "把比较的两处各说完整，让名词和方向清晰",
+      "emotion_intensity": 0.2,
+      "emphasis_words": [],
+      "take": "creative-1"
+    },
+    "samples": 556800
+  },
+  "line-06": {
+    "direction": {
+      "segment_id": "line-06",
+      "text": "现在让盘子转起来。碗边这一块，会经过强区，也会离开强区。原先站在同一个地方的食物，开始轮流碰到不同的场区。",
+      "speaking_rate": 1.0,
+      "emotion": "explanatory",
+      "delivery_style": "把比较的两处各说完整，让名词和方向清晰",
+      "emotion_intensity": 0.2,
+      "emphasis_words": []
+    },
+    "samples": 503040
+  },
+  "line-07": {
+    "direction": {
+      "segment_id": "line-07",
+      "text": "追着正中心那块看，它几乎没走。靠近中心的食物，也只能绕一个很小的圈。同样转一周，每块食物经过的路线其实不同。",
+      "speaking_rate": 1.0,
+      "emotion": "explanatory",
+      "delivery_style": "把比较的两处各说完整，让名词和方向清晰",
+      "emotion_intensity": 0.2,
+      "emphasis_words": []
+    },
+    "samples": 522240
+  },
+  "line-08": {
+    "direction": {
+      "segment_id": "line-08",
+      "text": "再切开一小块。食物内部吸收的能量也有深浅差别。加热停下来，较热的地方仍会通过热传导，把一部分热量送向较凉的地方。",
+      "speaking_rate": 1.0,
+      "emotion": "explanatory",
+      "delivery_style": "把比较的两处各说完整，让名词和方向清晰",
+      "emotion_intensity": 0.2,
+      "emphasis_words": []
+    },
+    "samples": 512640
+  },
+  "line-09": {
+    "direction": {
+      "segment_id": "line-09",
+      "text": "有些炉子用搅拌器，改变炉里的场分布。转盘则用另一条路，让食物在场里走。两种办法都在减少同一处长期吃到的偏差。",
+      "speaking_rate": 1.0,
+      "emotion": "explanatory",
+      "delivery_style": "把比较的两处各说完整，让名词和方向清晰",
+      "emotion_intensity": 0.2,
+      "emphasis_words": []
+    },
+    "samples": 478080
+  },
+  "line-10": {
+    "direction": {
+      "segment_id": "line-10",
+      "text": "最后回到这盘饭。转盘能帮一把，搅一搅和按说明静置，也能让温度更均匀。刚才那圈旋转，只是热量旅行的一段。",
+      "speaking_rate": 1.0,
+      "emotion": "explanatory",
+      "delivery_style": "速度略松，最后一句说完整后自然落下",
+      "emotion_intensity": 0.2,
+      "emphasis_words": []
+    },
+    "samples": 522240
+  }
+}
