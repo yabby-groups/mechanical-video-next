@@ -1,0 +1,1046 @@
+{
+  "plan": {
+    "frame_count": 3092,
+    "shots": [
+      {
+        "id": "city",
+        "start_frame": 0,
+        "end_frame": 368,
+        "source_start_frame": 0
+      },
+      {
+        "id": "bare",
+        "start_frame": 368,
+        "end_frame": 698,
+        "source_start_frame": 0
+      },
+      {
+        "id": "push",
+        "start_frame": 698,
+        "end_frame": 1040,
+        "source_start_frame": 0,
+        "action_views": {
+          "push": 0
+        }
+      },
+      {
+        "id": "coupled",
+        "start_frame": 1040,
+        "end_frame": 1305,
+        "source_start_frame": 0,
+        "action_views": {
+          "coupled": 0
+        }
+      },
+      {
+        "id": "swing",
+        "start_frame": 1305,
+        "end_frame": 1618,
+        "source_start_frame": 0
+      },
+      {
+        "id": "oil",
+        "start_frame": 1618,
+        "end_frame": 1939,
+        "source_start_frame": 0,
+        "action_views": {
+          "oil": 0
+        }
+      },
+      {
+        "id": "decay",
+        "start_frame": 1939,
+        "end_frame": 2207,
+        "source_start_frame": 0,
+        "action_views": {
+          "decay": 0
+        }
+      },
+      {
+        "id": "sphere",
+        "start_frame": 2207,
+        "end_frame": 2505,
+        "source_start_frame": 0,
+        "action_views": {
+          "sphere": 0
+        }
+      },
+      {
+        "id": "limit",
+        "start_frame": 2505,
+        "end_frame": 2781,
+        "source_start_frame": 0,
+        "action_views": {
+          "limit": 0
+        }
+      },
+      {
+        "id": "street",
+        "start_frame": 2781,
+        "end_frame": 3092,
+        "source_start_frame": 0
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "台北一零一快到楼顶的地方，吊着一颗六百六十公吨的钢球。一阵风吹在楼外，要让楼少晃一点，为什么还要允许这么重的球在里面晃？",
+        "start_frame": 5,
+        "deadline_frame": 363,
+        "knowledge_ids": [
+          "city"
+        ],
+        "subtitles": [
+          {
+            "text": "台北一零一快到楼顶的地方，",
+            "offset_samples": 0
+          },
+          {
+            "text": "吊着一颗六百六十公吨的钢球。",
+            "offset_samples": 117007
+          },
+          {
+            "text": "一阵风吹在楼外，",
+            "offset_samples": 254908
+          },
+          {
+            "text": "要让楼少晃一点，",
+            "offset_samples": 330127
+          },
+          {
+            "text": "为什么还要允许这么重的球在里面晃？",
+            "offset_samples": 405346
+          }
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "先把球藏起来。风过去了，高楼顶部还在左右摆。这是把楼缩成一根有弹性的柱子以后，放大了的摆动示意。",
+        "start_frame": 371,
+        "deadline_frame": 693,
+        "knowledge_ids": [
+          "bare"
+        ],
+        "subtitles": [
+          {
+            "text": "先把球藏起来。",
+            "offset_samples": 0
+          },
+          {
+            "text": "风过去了，",
+            "offset_samples": 84380
+          },
+          {
+            "text": "高楼顶部还在左右摆。",
+            "offset_samples": 137672
+          },
+          {
+            "text": "这是把楼缩成一根有弹性的柱子以后，",
+            "offset_samples": 248698
+          },
+          {
+            "text": "放大了的摆动示意。",
+            "offset_samples": 408576
+          }
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "现在让右边的楼带一颗球，两座模型楼都挨同样一下。仔细看开始那一刻，右楼顶部先动，球还留在靠近原来的位置。",
+        "start_frame": 701,
+        "deadline_frame": 1035,
+        "knowledge_ids": [
+          "push"
+        ],
+        "subtitles": [
+          {
+            "text": "现在让右边的楼带一颗球，",
+            "offset_samples": 0
+          },
+          {
+            "text": "两座模型楼都挨同样一下。",
+            "offset_samples": 114816
+          },
+          {
+            "text": "仔细看开始那一刻，",
+            "offset_samples": 242880
+          },
+          {
+            "text": "右楼顶部先动，",
+            "offset_samples": 331200
+          },
+          {
+            "text": "球还留在靠近原来的位置。",
+            "offset_samples": 401856
+          }
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "球被吊索拉着，慢慢跟上。楼顶和球的位置开始错开，于是楼的摆动能带动球，球也反过来通过吊索拉楼。",
+        "start_frame": 1043,
+        "deadline_frame": 1300,
+        "knowledge_ids": [
+          "coupled"
+        ],
+        "subtitles": [
+          {
+            "text": "球被吊索拉着，",
+            "offset_samples": 0
+          },
+          {
+            "text": "慢慢跟上。",
+            "offset_samples": 59165
+          },
+          {
+            "text": "楼顶和球的位置开始错开，",
+            "offset_samples": 114631
+          },
+          {
+            "text": "于是楼的摆动能带动球，",
+            "offset_samples": 210774
+          },
+          {
+            "text": "球也反过来通过吊索拉楼。",
+            "offset_samples": 299520
+          }
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "为什么要调谐？试想推秋千。推得合拍，力才会一回回起作用。设计人员把球的摆动节奏，调到接近大楼要控制的那种摆动。",
+        "start_frame": 1308,
+        "deadline_frame": 1613,
+        "knowledge_ids": [
+          "swing"
+        ],
+        "subtitles": [
+          {
+            "text": "为什么要调谐？",
+            "offset_samples": 0
+          },
+          {
+            "text": "试想推秋千。",
+            "offset_samples": 68604
+          },
+          {
+            "text": "推得合拍，",
+            "offset_samples": 129987
+          },
+          {
+            "text": "力才会一回回起作用。",
+            "offset_samples": 173316
+          },
+          {
+            "text": "设计人员把球的摆动节奏，",
+            "offset_samples": 263584
+          },
+          {
+            "text": "调到接近大楼要控制的那种摆动。",
+            "offset_samples": 357464
+          }
+        ]
+      },
+      {
+        "id": "line-06",
+        "text": "再把视线放到球的下方。球和楼有了相对位移，成组的油压阻尼器就伸缩。内部液体流动，把一部分运动能量变成热。",
+        "start_frame": 1621,
+        "deadline_frame": 1934,
+        "knowledge_ids": [
+          "oil"
+        ],
+        "subtitles": [
+          {
+            "text": "再把视线放到球的下方。",
+            "offset_samples": 0
+          },
+          {
+            "text": "球和楼有了相对位移，",
+            "offset_samples": 109159
+          },
+          {
+            "text": "成组的油压阻尼器就伸缩。",
+            "offset_samples": 198103
+          },
+          {
+            "text": "内部液体流动，",
+            "offset_samples": 315348
+          },
+          {
+            "text": "把一部分运动能量变成热。",
+            "offset_samples": 380035
+          }
+        ]
+      },
+      {
+        "id": "line-07",
+        "text": "回到两座模型楼。这次留意的是楼顶的位置。右边有一部分能量交给了球，又在阻尼器里耗掉，摆幅更快收下去。",
+        "start_frame": 1942,
+        "deadline_frame": 2202,
+        "knowledge_ids": [
+          "decay"
+        ],
+        "subtitles": [
+          {
+            "text": "回到两座模型楼。",
+            "offset_samples": 0
+          },
+          {
+            "text": "这次留意的是楼顶的位置。",
+            "offset_samples": 72847
+          },
+          {
+            "text": "右边有一部分能量交给了球，",
+            "offset_samples": 173445
+          },
+          {
+            "text": "又在阻尼器里耗掉，",
+            "offset_samples": 270575
+          },
+          {
+            "text": "摆幅更快收下去。",
+            "offset_samples": 339953
+          }
+        ]
+      },
+      {
+        "id": "line-08",
+        "text": "台北一零一把这套装置露在参观层。你看到的金色钢球直径约五点五米，下面围着八支主油压阻尼器。",
+        "start_frame": 2210,
+        "deadline_frame": 2500,
+        "knowledge_ids": [
+          "sphere"
+        ],
+        "subtitles": [
+          {
+            "text": "台北一零一把这套装置露在参观层。",
+            "offset_samples": 0
+          },
+          {
+            "text": "你看到的金色钢球直径约五点五米，",
+            "offset_samples": 167138
+          },
+          {
+            "text": "下面围着八支主油压阻尼器。",
+            "offset_samples": 320725
+          }
+        ]
+      },
+      {
+        "id": "line-09",
+        "text": "球旁还有限位装置。碰到很大的摆动，球也得留在给它腾出的空间里。那一圈空间，也是设计的一部分。",
+        "start_frame": 2508,
+        "deadline_frame": 2776,
+        "knowledge_ids": [
+          "limit"
+        ],
+        "subtitles": [
+          {
+            "text": "球旁还有限位装置。",
+            "offset_samples": 0
+          },
+          {
+            "text": "碰到很大的摆动，",
+            "offset_samples": 87922
+          },
+          {
+            "text": "球也得留在给它腾出的空间里。",
+            "offset_samples": 156731
+          },
+          {
+            "text": "那一圈空间，",
+            "offset_samples": 282880
+          },
+          {
+            "text": "也是设计的一部分。",
+            "offset_samples": 336398
+          }
+        ]
+      },
+      {
+        "id": "line-10",
+        "text": "再退到街上。风一阵阵过，楼和球都可以动。楼里多了一个能接过摆动、再把能量慢慢耗掉的地方。",
+        "start_frame": 2784,
+        "deadline_frame": 3054,
+        "knowledge_ids": [
+          "street"
+        ],
+        "subtitles": [
+          {
+            "text": "再退到街上。",
+            "offset_samples": 0
+          },
+          {
+            "text": "风一阵阵过，",
+            "offset_samples": 69182
+          },
+          {
+            "text": "楼和球都可以动。",
+            "offset_samples": 126156
+          },
+          {
+            "text": "楼里多了一个能接过摆动、再把能量慢慢耗掉的地方。",
+            "offset_samples": 211616
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "push",
+        "start_frame": 698,
+        "end_frame": 1040,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a693491199b7df0850b2b41551a2f330d8a7cc6fadeea90b2ee2a1d51a34edab"
+        },
+        "start_state": "外力过后，单独的楼仍然摆",
+        "end_state": "两座楼先动，右边的球滞后",
+        "curve": "30 fps 连续场景",
+        "constraints": "模型范围见 research.md。"
+      },
+      {
+        "id": "coupled",
+        "start_frame": 1040,
+        "end_frame": 1305,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a693491199b7df0850b2b41551a2f330d8a7cc6fadeea90b2ee2a1d51a34edab"
+        },
+        "start_state": "两座楼先动，右边的球滞后",
+        "end_state": "球与楼顶出现相对位移",
+        "curve": "30 fps 连续场景",
+        "constraints": "模型范围见 research.md。"
+      },
+      {
+        "id": "oil",
+        "start_frame": 1618,
+        "end_frame": 1939,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a693491199b7df0850b2b41551a2f330d8a7cc6fadeea90b2ee2a1d51a34edab"
+        },
+        "start_state": "同方向的推力反复在近似的摆动位置出现",
+        "end_state": "楼与钢球相对位移带动液压杆伸缩",
+        "curve": "30 fps 连续场景",
+        "constraints": "模型范围见 research.md。"
+      },
+      {
+        "id": "decay",
+        "start_frame": 1939,
+        "end_frame": 2207,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a693491199b7df0850b2b41551a2f330d8a7cc6fadeea90b2ee2a1d51a34edab"
+        },
+        "start_state": "楼与钢球相对位移带动液压杆伸缩",
+        "end_state": "右侧楼顶的摆幅随时间更快收小",
+        "curve": "30 fps 连续场景",
+        "constraints": "模型范围见 research.md。"
+      },
+      {
+        "id": "sphere",
+        "start_frame": 2207,
+        "end_frame": 2505,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a693491199b7df0850b2b41551a2f330d8a7cc6fadeea90b2ee2a1d51a34edab"
+        },
+        "start_state": "右侧楼顶的摆幅随时间更快收小",
+        "end_state": "把金色钢球放回参观层和阻尼器的尺度里",
+        "curve": "30 fps 连续场景",
+        "constraints": "模型范围见 research.md。"
+      },
+      {
+        "id": "limit",
+        "start_frame": 2505,
+        "end_frame": 2781,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a693491199b7df0850b2b41551a2f330d8a7cc6fadeea90b2ee2a1d51a34edab"
+        },
+        "start_state": "把金色钢球放回参观层和阻尼器的尺度里",
+        "end_state": "球下移动件与限位装置之间有可见余量",
+        "curve": "30 fps 连续场景",
+        "constraints": "模型范围见 research.md。"
+      }
+    ]
+  },
+  "pacing": {
+    "city": {
+      "watch_task": "在街景中找到层层外挑的塔楼",
+      "camera_reason": "相同输入给两座模型，观察刚开始的相对位移，再看阻尼如何耗能。",
+      "mechanical_event": "在街景中找到层层外挑的塔楼",
+      "exit_condition": "在街景中找到层层外挑的塔楼",
+      "observation": [
+        {
+          "frames": [
+            70,
+            366
+          ],
+          "task": "在街景中找到层层外挑的塔楼",
+          "evidence": "在街景中找到层层外挑的塔楼"
+        }
+      ],
+      "increments": [
+        {
+          "id": "city-increment",
+          "knowledge_id": "city",
+          "discovery": "在街景中找到层层外挑的塔楼",
+          "evidence": "research.md",
+          "frames": [
+            70,
+            366
+          ],
+          "visual": {
+            "target": "在街景中找到层层外挑的塔楼",
+            "action": "在街景中找到层层外挑的塔楼",
+            "payoff": "在街景中找到层层外挑的塔楼"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "city-answer",
+          "kind": "answer",
+          "frames": [
+            70,
+            74
+          ],
+          "description": "在街景中找到层层外挑的塔楼",
+          "opening": true
+        }
+      ]
+    },
+    "bare": {
+      "watch_task": "外力过后，单独的楼仍然摆",
+      "camera_reason": "相同输入给两座模型，观察刚开始的相对位移，再看阻尼如何耗能。",
+      "mechanical_event": "外力过后，单独的楼仍然摆",
+      "exit_condition": "外力过后，单独的楼仍然摆",
+      "observation": [
+        {
+          "frames": [
+            460,
+            696
+          ],
+          "task": "外力过后，单独的楼仍然摆",
+          "evidence": "外力过后，单独的楼仍然摆"
+        }
+      ],
+      "increments": [
+        {
+          "id": "bare-increment",
+          "knowledge_id": "bare",
+          "discovery": "外力过后，单独的楼仍然摆",
+          "evidence": "research.md",
+          "frames": [
+            460,
+            696
+          ],
+          "visual": {
+            "target": "外力过后，单独的楼仍然摆",
+            "action": "外力过后，单独的楼仍然摆",
+            "payoff": "外力过后，单独的楼仍然摆"
+          }
+        }
+      ],
+      "events": []
+    },
+    "push": {
+      "watch_task": "两座楼先动，右边的球滞后",
+      "camera_reason": "相同输入给两座模型，观察刚开始的相对位移，再看阻尼如何耗能。",
+      "mechanical_event": "两座楼先动，右边的球滞后",
+      "exit_condition": "两座楼先动，右边的球滞后",
+      "observation": [
+        {
+          "frames": [
+            794,
+            1038
+          ],
+          "task": "两座楼先动，右边的球滞后",
+          "evidence": "两座楼先动，右边的球滞后"
+        }
+      ],
+      "increments": [
+        {
+          "id": "push-increment",
+          "knowledge_id": "push",
+          "discovery": "两座楼先动，右边的球滞后",
+          "evidence": "research.md",
+          "frames": [
+            794,
+            1038
+          ],
+          "visual": {
+            "target": "两座楼先动，右边的球滞后",
+            "action": "两座楼先动，右边的球滞后",
+            "payoff": "两座楼先动，右边的球滞后",
+            "action_id": "push"
+          }
+        }
+      ],
+      "events": []
+    },
+    "coupled": {
+      "watch_task": "球与楼顶出现相对位移",
+      "camera_reason": "相同输入给两座模型，观察刚开始的相对位移，再看阻尼如何耗能。",
+      "mechanical_event": "球与楼顶出现相对位移",
+      "exit_condition": "球与楼顶出现相对位移",
+      "observation": [
+        {
+          "frames": [
+            1114,
+            1303
+          ],
+          "task": "球与楼顶出现相对位移",
+          "evidence": "球与楼顶出现相对位移"
+        }
+      ],
+      "increments": [
+        {
+          "id": "coupled-increment",
+          "knowledge_id": "coupled",
+          "discovery": "球与楼顶出现相对位移",
+          "evidence": "research.md",
+          "frames": [
+            1114,
+            1303
+          ],
+          "visual": {
+            "target": "球与楼顶出现相对位移",
+            "action": "球与楼顶出现相对位移",
+            "payoff": "球与楼顶出现相对位移",
+            "action_id": "coupled"
+          }
+        }
+      ],
+      "events": []
+    },
+    "swing": {
+      "watch_task": "同方向的推力反复在近似的摆动位置出现",
+      "camera_reason": "相同输入给两座模型，观察刚开始的相对位移，再看阻尼如何耗能。",
+      "mechanical_event": "同方向的推力反复在近似的摆动位置出现",
+      "exit_condition": "同方向的推力反复在近似的摆动位置出现",
+      "observation": [
+        {
+          "frames": [
+            1393,
+            1616
+          ],
+          "task": "同方向的推力反复在近似的摆动位置出现",
+          "evidence": "同方向的推力反复在近似的摆动位置出现"
+        }
+      ],
+      "increments": [
+        {
+          "id": "swing-increment",
+          "knowledge_id": "swing",
+          "discovery": "同方向的推力反复在近似的摆动位置出现",
+          "evidence": "research.md",
+          "frames": [
+            1393,
+            1616
+          ],
+          "visual": {
+            "target": "同方向的推力反复在近似的摆动位置出现",
+            "action": "同方向的推力反复在近似的摆动位置出现",
+            "payoff": "同方向的推力反复在近似的摆动位置出现"
+          }
+        }
+      ],
+      "events": []
+    },
+    "oil": {
+      "watch_task": "楼与钢球相对位移带动液压杆伸缩",
+      "camera_reason": "相同输入给两座模型，观察刚开始的相对位移，再看阻尼如何耗能。",
+      "mechanical_event": "楼与钢球相对位移带动液压杆伸缩",
+      "exit_condition": "楼与钢球相对位移带动液压杆伸缩",
+      "observation": [
+        {
+          "frames": [
+            1708,
+            1937
+          ],
+          "task": "楼与钢球相对位移带动液压杆伸缩",
+          "evidence": "楼与钢球相对位移带动液压杆伸缩"
+        }
+      ],
+      "increments": [
+        {
+          "id": "oil-increment",
+          "knowledge_id": "oil",
+          "discovery": "楼与钢球相对位移带动液压杆伸缩",
+          "evidence": "research.md",
+          "frames": [
+            1708,
+            1937
+          ],
+          "visual": {
+            "target": "楼与钢球相对位移带动液压杆伸缩",
+            "action": "楼与钢球相对位移带动液压杆伸缩",
+            "payoff": "楼与钢球相对位移带动液压杆伸缩",
+            "action_id": "oil"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "oil-answer",
+          "kind": "answer",
+          "frames": [
+            1708,
+            1712
+          ],
+          "description": "楼与钢球相对位移带动液压杆伸缩",
+          "opening": false
+        }
+      ]
+    },
+    "decay": {
+      "watch_task": "右侧楼顶的摆幅随时间更快收小",
+      "camera_reason": "相同输入给两座模型，观察刚开始的相对位移，再看阻尼如何耗能。",
+      "mechanical_event": "右侧楼顶的摆幅随时间更快收小",
+      "exit_condition": "右侧楼顶的摆幅随时间更快收小",
+      "observation": [
+        {
+          "frames": [
+            2014,
+            2205
+          ],
+          "task": "右侧楼顶的摆幅随时间更快收小",
+          "evidence": "右侧楼顶的摆幅随时间更快收小"
+        }
+      ],
+      "increments": [
+        {
+          "id": "decay-increment",
+          "knowledge_id": "decay",
+          "discovery": "右侧楼顶的摆幅随时间更快收小",
+          "evidence": "research.md",
+          "frames": [
+            2014,
+            2205
+          ],
+          "visual": {
+            "target": "右侧楼顶的摆幅随时间更快收小",
+            "action": "右侧楼顶的摆幅随时间更快收小",
+            "payoff": "右侧楼顶的摆幅随时间更快收小",
+            "action_id": "decay"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "decay-answer",
+          "kind": "answer",
+          "frames": [
+            2014,
+            2018
+          ],
+          "description": "右侧楼顶的摆幅随时间更快收小",
+          "opening": false
+        }
+      ]
+    },
+    "sphere": {
+      "watch_task": "把金色钢球放回参观层和阻尼器的尺度里",
+      "camera_reason": "相同输入给两座模型，观察刚开始的相对位移，再看阻尼如何耗能。",
+      "mechanical_event": "把金色钢球放回参观层和阻尼器的尺度里",
+      "exit_condition": "把金色钢球放回参观层和阻尼器的尺度里",
+      "observation": [
+        {
+          "frames": [
+            2290,
+            2503
+          ],
+          "task": "把金色钢球放回参观层和阻尼器的尺度里",
+          "evidence": "把金色钢球放回参观层和阻尼器的尺度里"
+        }
+      ],
+      "increments": [
+        {
+          "id": "sphere-increment",
+          "knowledge_id": "sphere",
+          "discovery": "把金色钢球放回参观层和阻尼器的尺度里",
+          "evidence": "research.md",
+          "frames": [
+            2290,
+            2503
+          ],
+          "visual": {
+            "target": "把金色钢球放回参观层和阻尼器的尺度里",
+            "action": "把金色钢球放回参观层和阻尼器的尺度里",
+            "payoff": "把金色钢球放回参观层和阻尼器的尺度里",
+            "action_id": "sphere"
+          }
+        }
+      ],
+      "events": []
+    },
+    "limit": {
+      "watch_task": "球下移动件与限位装置之间有可见余量",
+      "camera_reason": "相同输入给两座模型，观察刚开始的相对位移，再看阻尼如何耗能。",
+      "mechanical_event": "球下移动件与限位装置之间有可见余量",
+      "exit_condition": "球下移动件与限位装置之间有可见余量",
+      "observation": [
+        {
+          "frames": [
+            2582,
+            2779
+          ],
+          "task": "球下移动件与限位装置之间有可见余量",
+          "evidence": "球下移动件与限位装置之间有可见余量"
+        }
+      ],
+      "increments": [
+        {
+          "id": "limit-increment",
+          "knowledge_id": "limit",
+          "discovery": "球下移动件与限位装置之间有可见余量",
+          "evidence": "research.md",
+          "frames": [
+            2582,
+            2779
+          ],
+          "visual": {
+            "target": "球下移动件与限位装置之间有可见余量",
+            "action": "球下移动件与限位装置之间有可见余量",
+            "payoff": "球下移动件与限位装置之间有可见余量",
+            "action_id": "limit"
+          }
+        }
+      ],
+      "events": []
+    },
+    "street": {
+      "watch_task": "从装置回到整座塔楼和街道",
+      "camera_reason": "相同输入给两座模型，观察刚开始的相对位移，再看阻尼如何耗能。",
+      "mechanical_event": "从装置回到整座塔楼和街道",
+      "exit_condition": "从装置回到整座塔楼和街道",
+      "observation": [
+        {
+          "frames": [
+            2868,
+            3090
+          ],
+          "task": "从装置回到整座塔楼和街道",
+          "evidence": "从装置回到整座塔楼和街道"
+        }
+      ],
+      "increments": [
+        {
+          "id": "street-increment",
+          "knowledge_id": "street",
+          "discovery": "从装置回到整座塔楼和街道",
+          "evidence": "research.md",
+          "frames": [
+            2868,
+            3090
+          ],
+          "visual": {
+            "target": "从装置回到整座塔楼和街道",
+            "action": "从装置回到整座塔楼和街道",
+            "payoff": "从装置回到整座塔楼和街道"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "street-answer",
+          "kind": "answer",
+          "frames": [
+            2868,
+            2872
+          ],
+          "description": "从装置回到整座塔楼和街道",
+          "opening": false
+        }
+      ]
+    }
+  },
+  "creative": {
+    "question": "台北一零一为什么要吊一颗会晃的钢球？",
+    "phenomenon": "钢球会动，带球的楼却能减少摆动。",
+    "decision": "相同输入给两座模型，观察刚开始的相对位移，再看阻尼如何耗能。",
+    "selection_domain": {
+      "primary": "超高层建筑与振动",
+      "basis": "相同输入给两座模型，观察刚开始的相对位移，再看阻尼如何耗能。",
+      "intended_audience": "认识物件并好奇于异常现象的观众"
+    },
+    "alternatives": [
+      {
+        "approach": "从名词和定义讲起",
+        "decision": "从实际现象进入因果"
+      }
+    ],
+    "research": {
+      "path": "research.md",
+      "sha256": "44f637c649e30a9a88c4511ae8d21ec916f521db4fe3965b7dcdacd05935788b"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "db6b0315d9e3bb0365f3b960c9c84cddfac25b545a6e1a8af7a777ef7d1c8831"
+    },
+    "discoveries": [
+      {
+        "id": "city",
+        "discovery": "在街景中找到层层外挑的塔楼",
+        "relevance": "在街景中找到层层外挑的塔楼",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "44f637c649e30a9a88c4511ae8d21ec916f521db4fe3965b7dcdacd05935788b",
+            "source": "https://www.taipei-101.com.tw/en/observatory/feature/damper",
+            "position": "在街景中找到层层外挑的塔楼"
+          }
+        ]
+      },
+      {
+        "id": "bare",
+        "discovery": "外力过后，单独的楼仍然摆",
+        "relevance": "外力过后，单独的楼仍然摆",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "44f637c649e30a9a88c4511ae8d21ec916f521db4fe3965b7dcdacd05935788b",
+            "source": "https://www.taipei-101.com.tw/en/observatory/feature/damper",
+            "position": "外力过后，单独的楼仍然摆"
+          }
+        ]
+      },
+      {
+        "id": "push",
+        "discovery": "两座楼先动，右边的球滞后",
+        "relevance": "两座楼先动，右边的球滞后",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "44f637c649e30a9a88c4511ae8d21ec916f521db4fe3965b7dcdacd05935788b",
+            "source": "https://www.taipei-101.com.tw/en/observatory/feature/damper",
+            "position": "两座楼先动，右边的球滞后"
+          }
+        ]
+      },
+      {
+        "id": "coupled",
+        "discovery": "球与楼顶出现相对位移",
+        "relevance": "球与楼顶出现相对位移",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "44f637c649e30a9a88c4511ae8d21ec916f521db4fe3965b7dcdacd05935788b",
+            "source": "https://www.taipei-101.com.tw/en/observatory/feature/damper",
+            "position": "球与楼顶出现相对位移"
+          }
+        ]
+      },
+      {
+        "id": "swing",
+        "discovery": "同方向的推力反复在近似的摆动位置出现",
+        "relevance": "同方向的推力反复在近似的摆动位置出现",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "44f637c649e30a9a88c4511ae8d21ec916f521db4fe3965b7dcdacd05935788b",
+            "source": "https://www.taipei-101.com.tw/en/observatory/feature/damper",
+            "position": "同方向的推力反复在近似的摆动位置出现"
+          }
+        ]
+      },
+      {
+        "id": "oil",
+        "discovery": "楼与钢球相对位移带动液压杆伸缩",
+        "relevance": "楼与钢球相对位移带动液压杆伸缩",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "44f637c649e30a9a88c4511ae8d21ec916f521db4fe3965b7dcdacd05935788b",
+            "source": "https://www.taipei-101.com.tw/en/observatory/feature/damper",
+            "position": "楼与钢球相对位移带动液压杆伸缩"
+          }
+        ]
+      },
+      {
+        "id": "decay",
+        "discovery": "右侧楼顶的摆幅随时间更快收小",
+        "relevance": "右侧楼顶的摆幅随时间更快收小",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "44f637c649e30a9a88c4511ae8d21ec916f521db4fe3965b7dcdacd05935788b",
+            "source": "https://www.taipei-101.com.tw/en/observatory/feature/damper",
+            "position": "右侧楼顶的摆幅随时间更快收小"
+          }
+        ]
+      },
+      {
+        "id": "sphere",
+        "discovery": "把金色钢球放回参观层和阻尼器的尺度里",
+        "relevance": "把金色钢球放回参观层和阻尼器的尺度里",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "44f637c649e30a9a88c4511ae8d21ec916f521db4fe3965b7dcdacd05935788b",
+            "source": "https://www.taipei-101.com.tw/en/observatory/feature/damper",
+            "position": "把金色钢球放回参观层和阻尼器的尺度里"
+          }
+        ]
+      },
+      {
+        "id": "limit",
+        "discovery": "球下移动件与限位装置之间有可见余量",
+        "relevance": "球下移动件与限位装置之间有可见余量",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "44f637c649e30a9a88c4511ae8d21ec916f521db4fe3965b7dcdacd05935788b",
+            "source": "https://www.taipei-101.com.tw/en/observatory/feature/damper",
+            "position": "球下移动件与限位装置之间有可见余量"
+          }
+        ]
+      },
+      {
+        "id": "street",
+        "discovery": "从装置回到整座塔楼和街道",
+        "relevance": "从装置回到整座塔楼和街道",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "44f637c649e30a9a88c4511ae8d21ec916f521db4fe3965b7dcdacd05935788b",
+            "source": "https://www.taipei-101.com.tw/en/observatory/feature/damper",
+            "position": "从装置回到整座塔楼和街道"
+          }
+        ]
+      }
+    ],
+    "operations": {
+      "observations": [],
+      "uncertainty": "真实观众理解与归因关注 UNKNOWN。",
+      "hypothesis": "可追踪的对照能让观众把现象和解释连起来。",
+      "verification": "发布后看 24、72、168 小时同龄归因关注、分享和收藏。",
+      "shot_ids": [
+        "city",
+        "oil",
+        "decay",
+        "street"
+      ]
+    }
+  },
+  "sounds": []
+}
