@@ -1,0 +1,1266 @@
+{
+  "plan": {
+    "frame_count": 4738,
+    "shots": [
+      {
+        "id": "window",
+        "start_frame": 0,
+        "end_frame": 430,
+        "source_start_frame": 0
+      },
+      {
+        "id": "spiral",
+        "start_frame": 430,
+        "end_frame": 921,
+        "source_start_frame": 0
+      },
+      {
+        "id": "interference",
+        "start_frame": 921,
+        "end_frame": 1411,
+        "source_start_frame": 0
+      },
+      {
+        "id": "spectrum",
+        "start_frame": 1411,
+        "end_frame": 1847,
+        "source_start_frame": 0
+      },
+      {
+        "id": "along",
+        "start_frame": 1847,
+        "end_frame": 2291,
+        "source_start_frame": 0
+      },
+      {
+        "id": "load",
+        "start_frame": 2291,
+        "end_frame": 2472,
+        "source_start_frame": 0,
+        "action_views": {
+          "load": 0
+        }
+      },
+      {
+        "id": "pickup",
+        "start_frame": 2472,
+        "end_frame": 2740,
+        "source_start_frame": 0,
+        "action_views": {
+          "pickup": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 2740,
+        "end_frame": 3258,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      },
+      {
+        "id": "timing",
+        "start_frame": 3258,
+        "end_frame": 3698,
+        "source_start_frame": 0,
+        "action_views": {
+          "timing": 0
+        }
+      },
+      {
+        "id": "speed",
+        "start_frame": 3698,
+        "end_frame": 4161,
+        "source_start_frame": 0,
+        "action_views": {
+          "speed": 0
+        }
+      },
+      {
+        "id": "samples",
+        "start_frame": 4161,
+        "end_frame": 4583,
+        "source_start_frame": 0,
+        "action_views": {
+          "samples": 0
+        }
+      },
+      {
+        "id": "coda",
+        "start_frame": 4583,
+        "end_frame": 4738,
+        "source_start_frame": 0,
+        "action_views": {
+          "coda": 0
+        },
+        "silence_reason": "旁白结束后，留空间听七音乐句与尾音。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "把一张旧音乐光盘对着窗光转一转，盘面会闪过一道彩虹。旁边的镜子一转，也会反光，就只有一片白。为什么只有光盘把颜色排出来了？",
+        "start_frame": 6,
+        "deadline_frame": 427,
+        "knowledge_ids": [
+          "window"
+        ],
+        "subtitles": [
+          {
+            "text": "把一张旧音乐光盘对着窗光转一转，",
+            "offset_samples": 0
+          },
+          {
+            "text": "盘面会闪过一道彩虹。",
+            "offset_samples": 157036
+          },
+          {
+            "text": "旁边的镜子一转，",
+            "offset_samples": 273921
+          },
+          {
+            "text": "也会反光，",
+            "offset_samples": 359577
+          },
+          {
+            "text": "就只有一片白。",
+            "offset_samples": 418465
+          },
+          {
+            "text": "为什么只有光盘把颜色排出来了？",
+            "offset_samples": 508583
+          }
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "沿着亮面往里放大。看着像一圈圈的纹路，其实是一条从内向外绕开的螺旋。相邻两圈只隔大约一点六微米，差不多是头发丝宽度的几十分之一。",
+        "start_frame": 433,
+        "deadline_frame": 918,
+        "knowledge_ids": [
+          "spiral"
+        ],
+        "subtitles": [
+          {
+            "text": "沿着亮面往里放大。",
+            "offset_samples": 0
+          },
+          {
+            "text": "看着像一圈圈的纹路，",
+            "offset_samples": 122082
+          },
+          {
+            "text": "其实是一条从内向外绕开的螺旋。",
+            "offset_samples": 239119
+          },
+          {
+            "text": "相邻两圈只隔大约一点六微米，",
+            "offset_samples": 421737
+          },
+          {
+            "text": "差不多是头发丝宽度的几十分之一。",
+            "offset_samples": 579132
+          }
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "窗光里的各种颜色，本来是一起照过来的。从相邻轨迹散出去的光，有的方向上波峰刚好碰到波峰，反光就特别亮。蓝光波长短，红光波长长，它们变亮的方向不同。",
+        "start_frame": 924,
+        "deadline_frame": 1408,
+        "knowledge_ids": [
+          "interference"
+        ],
+        "subtitles": [
+          {
+            "text": "窗光里的各种颜色，",
+            "offset_samples": 0
+          },
+          {
+            "text": "本来是一起照过来的。",
+            "offset_samples": 90507
+          },
+          {
+            "text": "从相邻轨迹散出去的光，",
+            "offset_samples": 202359
+          },
+          {
+            "text": "有的方向上波峰刚好碰到波峰，",
+            "offset_samples": 309943
+          },
+          {
+            "text": "反光就特别亮。",
+            "offset_samples": 443141
+          },
+          {
+            "text": "蓝光波长短，",
+            "offset_samples": 529378
+          },
+          {
+            "text": "红光波长长，",
+            "offset_samples": 594270
+          },
+          {
+            "text": "它们变亮的方向不同。",
+            "offset_samples": 659161
+          }
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "所以盘一转，颜色就从银面上滑过去。把光盘当成一片光栅，甚至能把光源拆开看。换一盏灯，亮带的分布也可能变掉。刚才在窗边看见的，并不是盘里的歌。",
+        "start_frame": 1414,
+        "deadline_frame": 1844,
+        "knowledge_ids": [
+          "spectrum"
+        ],
+        "subtitles": [
+          {
+            "text": "所以盘一转，",
+            "offset_samples": 0
+          },
+          {
+            "text": "颜色就从银面上滑过去。",
+            "offset_samples": 58578
+          },
+          {
+            "text": "把光盘当成一片光栅，",
+            "offset_samples": 167256
+          },
+          {
+            "text": "甚至能把光源拆开看。",
+            "offset_samples": 256665
+          },
+          {
+            "text": "换一盏灯，",
+            "offset_samples": 357635
+          },
+          {
+            "text": "亮带的分布也可能变掉。",
+            "offset_samples": 408506
+          },
+          {
+            "text": "刚才在窗边看见的，",
+            "offset_samples": 517184
+          },
+          {
+            "text": "并不是盘里的歌。",
+            "offset_samples": 598885
+          }
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "歌藏在另一种变化里。刚才看的，是螺旋一圈和下一圈之间的距离。现在沿着一小段轨迹向前走，会遇到一个个长短不同的小凹坑，还有它们之间平坦的地方。",
+        "start_frame": 1850,
+        "deadline_frame": 2288,
+        "knowledge_ids": [
+          "along"
+        ],
+        "subtitles": [
+          {
+            "text": "歌藏在另一种变化里。",
+            "offset_samples": 0
+          },
+          {
+            "text": "刚才看的，",
+            "offset_samples": 108563
+          },
+          {
+            "text": "是螺旋一圈和下一圈之间的距离。",
+            "offset_samples": 163259
+          },
+          {
+            "text": "现在沿着一小段轨迹向前走，",
+            "offset_samples": 313259
+          },
+          {
+            "text": "会遇到一个个长短不同的小凹坑，",
+            "offset_samples": 434253
+          },
+          {
+            "text": "还有它们之间平坦的地方。",
+            "offset_samples": 571822
+          }
+        ]
+      },
+      {
+        "id": "line-06",
+        "text": "托盘合上，盘被夹在转轴上。下面的读头把近红外激光聚焦到记录层。盘一直转，读头一点点往外移。动画把读光画成红色，这束近红外光本身看不见。",
+        "start_frame": 2294,
+        "deadline_frame": 2737,
+        "knowledge_ids": [
+          "load",
+          "pickup"
+        ],
+        "subtitles": [
+          {
+            "text": "托盘合上，",
+            "offset_samples": 0
+          },
+          {
+            "text": "盘被夹在转轴上。",
+            "offset_samples": 55233
+          },
+          {
+            "text": "下面的读头把近红外激光聚焦到记录层。",
+            "offset_samples": 148125
+          },
+          {
+            "text": "盘一直转，",
+            "offset_samples": 324703
+          },
+          {
+            "text": "读头一点点往外移。",
+            "offset_samples": 379937
+          },
+          {
+            "text": "动画把读光画成红色，",
+            "offset_samples": 481197
+          },
+          {
+            "text": "这束近红外光本身看不见。",
+            "offset_samples": 578273
+          }
+        ]
+      },
+      {
+        "id": "line-07",
+        "text": "光斑跨过一个坑的边缘时，一部分光从坑里回来，一部分从平面回来。因为来回的路程不同，它们能互相抵消一部分。光斑扫过这些高低起伏，读头收到的反光便一强一弱。",
+        "start_frame": 2743,
+        "deadline_frame": 3255,
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "光斑跨过一个坑的边缘时，",
+            "offset_samples": 0
+          },
+          {
+            "text": "一部分光从坑里回来，",
+            "offset_samples": 121021
+          },
+          {
+            "text": "一部分从平面回来。",
+            "offset_samples": 224244
+          },
+          {
+            "text": "因为来回的路程不同，",
+            "offset_samples": 331917
+          },
+          {
+            "text": "它们能互相抵消一部分。",
+            "offset_samples": 435141
+          },
+          {
+            "text": "光斑扫过这些高低起伏，",
+            "offset_samples": 560611
+          },
+          {
+            "text": "读头收到的反光便一强一弱。",
+            "offset_samples": 672733
+          }
+        ]
+      },
+      {
+        "id": "line-08",
+        "text": "把光斑下面的起伏摊成一条路。每到坑和平面的交界，信号就有一次跳变。两次跳变隔了多久，电路就能从中读回数字。坑有多长，比它像什么更重要。",
+        "start_frame": 3261,
+        "deadline_frame": 3695,
+        "knowledge_ids": [
+          "timing"
+        ],
+        "subtitles": [
+          {
+            "text": "把光斑下面的起伏摊成一条路。",
+            "offset_samples": 0
+          },
+          {
+            "text": "每到坑和平面的交界，",
+            "offset_samples": 140374
+          },
+          {
+            "text": "信号就有一次跳变。",
+            "offset_samples": 235599
+          },
+          {
+            "text": "两次跳变隔了多久，",
+            "offset_samples": 334928
+          },
+          {
+            "text": "电路就能从中读回数字。",
+            "offset_samples": 421944
+          },
+          {
+            "text": "坑有多长，",
+            "offset_samples": 537691
+          },
+          {
+            "text": "比它像什么更重要。",
+            "offset_samples": 591871
+          }
+        ]
+      },
+      {
+        "id": "line-09",
+        "text": "还有一个小麻烦。同样转一圈，外圈走过的路比内圈长。普通音乐光盘读到外侧时会转慢一些，让刻纹从读头底下经过的速度大致保持不变。",
+        "start_frame": 3701,
+        "deadline_frame": 4158,
+        "knowledge_ids": [
+          "speed"
+        ],
+        "subtitles": [
+          {
+            "text": "还有一个小麻烦。",
+            "offset_samples": 0
+          },
+          {
+            "text": "同样转一圈，",
+            "offset_samples": 108419
+          },
+          {
+            "text": "外圈走过的路比内圈长。",
+            "offset_samples": 182653
+          },
+          {
+            "text": "普通音乐光盘读到外侧时会转慢一些，",
+            "offset_samples": 320375
+          },
+          {
+            "text": "让刻纹从读头底下经过的速度大致保持不变。",
+            "offset_samples": 502050
+          }
+        ]
+      },
+      {
+        "id": "line-10",
+        "text": "数字还原成一连串声音样本，扬声器就跟着振动。刚才的彩虹让我们看见轨道之间的距离。现在，想象这张盘里只录了一小段旋律。听。",
+        "start_frame": 4164,
+        "deadline_frame": 4571,
+        "knowledge_ids": [
+          "samples"
+        ],
+        "subtitles": [
+          {
+            "text": "数字还原成一连串声音样本，",
+            "offset_samples": 0
+          },
+          {
+            "text": "扬声器就跟着振动。",
+            "offset_samples": 124957
+          },
+          {
+            "text": "刚才的彩虹让我们看见轨道之间的距离。",
+            "offset_samples": 228518
+          },
+          {
+            "text": "现在，",
+            "offset_samples": 409107
+          },
+          {
+            "text": "想象这张盘里只录了一小段旋律。",
+            "offset_samples": 448477
+          },
+          {
+            "text": "听。",
+            "offset_samples": 603390
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "load",
+        "start_frame": 2291,
+        "end_frame": 2472,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene_load.py",
+          "sha256": "40e6ed5fd863123730d2e4cde46b7d0b7693ff9792047760234baf05501f608b"
+        },
+        "start_state": "跟着托盘把盘送进机身",
+        "end_state": "盘片入位后夹到中心转轴",
+        "curve": "30 fps 连续姿态",
+        "constraints": "通用播放器或定性放大。光线、信号和声音为教学表达。"
+      },
+      {
+        "id": "pickup",
+        "start_frame": 2472,
+        "end_frame": 2740,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "67bbe2840206554a471b0eb7d04975f8f43e9accc4ed24d3e36caddc8276c070"
+        },
+        "start_state": "在盘面下方定位物镜和径向导轨",
+        "end_state": "盘在物镜上方旋转，物镜沿径向向外",
+        "curve": "30 fps 连续姿态",
+        "constraints": "通用播放器或定性放大。光线、信号和声音为教学表达。"
+      },
+      {
+        "id": "return",
+        "start_frame": 2740,
+        "end_frame": 3258,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "67bbe2840206554a471b0eb7d04975f8f43e9accc4ed24d3e36caddc8276c070"
+        },
+        "start_state": "看坑边出现两条回光时反光指示变短",
+        "end_state": "边缘附近的两部分回光可部分相消",
+        "curve": "30 fps 连续姿态",
+        "constraints": "通用播放器或定性放大。光线、信号和声音为教学表达。"
+      },
+      {
+        "id": "timing",
+        "start_frame": 3258,
+        "end_frame": 3698,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "67bbe2840206554a471b0eb7d04975f8f43e9accc4ed24d3e36caddc8276c070"
+        },
+        "start_state": "跟着光斑观察阶梯在何处跳变",
+        "end_state": "相邻跳变的距离不同",
+        "curve": "30 fps 连续姿态",
+        "constraints": "通用播放器或定性放大。光线、信号和声音为教学表达。"
+      },
+      {
+        "id": "speed",
+        "start_frame": 3698,
+        "end_frame": 4161,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "67bbe2840206554a471b0eb7d04975f8f43e9accc4ed24d3e36caddc8276c070"
+        },
+        "start_state": "看同一转盘在两个读出位置的转速",
+        "end_state": "外圈的角速度下降，线速度近似保持",
+        "curve": "30 fps 连续姿态",
+        "constraints": "通用播放器或定性放大。光线、信号和声音为教学表达。"
+      },
+      {
+        "id": "samples",
+        "start_frame": 4161,
+        "end_frame": 4583,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene_refinements.py",
+          "sha256": "d08a6d5b5d19ffdadd9151b2b190e5e6522798443ef3dbb1099810405ed0065e"
+        },
+        "start_state": "看声音样本的点和扬声器振膜",
+        "end_state": "数字样本被还原为声音，振膜随之运动",
+        "curve": "30 fps 连续姿态",
+        "constraints": "通用播放器或定性放大。光线、信号和声音为教学表达。"
+      },
+      {
+        "id": "coda",
+        "start_frame": 4583,
+        "end_frame": 4738,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene_refinements.py",
+          "sha256": "d08a6d5b5d19ffdadd9151b2b190e5e6522798443ef3dbb1099810405ed0065e"
+        },
+        "start_state": "跟着锥盆起伏听完整七音旋律",
+        "end_state": "最后一音衰减，圆盘留在光里",
+        "curve": "30 fps 连续姿态",
+        "constraints": "通用播放器或定性放大。光线、信号和声音为教学表达。"
+      }
+    ]
+  },
+  "pacing": {
+    "window": {
+      "watch_task": "同时看光盘和镜面的反光",
+      "camera_reason": "同一木桌、窗口和倾角",
+      "mechanical_event": "彩带在圆盘上移动，镜面反出白光",
+      "exit_condition": "彩带在圆盘上移动，镜面反出白光",
+      "events": [
+        {
+          "id": "window-reveal",
+          "kind": "answer",
+          "frames": [
+            150,
+            158
+          ],
+          "description": "彩带在圆盘上移动，镜面反出白光",
+          "opening": true
+        }
+      ],
+      "observation": [
+        {
+          "frames": [
+            150,
+            428
+          ],
+          "task": "同时看光盘和镜面的反光",
+          "evidence": "彩带在圆盘上移动，镜面反出白光"
+        }
+      ],
+      "increments": [
+        {
+          "id": "window-discovery",
+          "knowledge_id": "window",
+          "discovery": "彩带在圆盘上移动，镜面反出白光",
+          "evidence": "research.md",
+          "frames": [
+            150,
+            428
+          ],
+          "visual": {
+            "target": "同时看光盘和镜面的反光",
+            "action": "彩带在圆盘上移动，镜面反出白光",
+            "payoff": "彩带在圆盘上移动，镜面反出白光"
+          }
+        }
+      ]
+    },
+    "spiral": {
+      "watch_task": "沿着同一条轨迹走到相邻一圈",
+      "camera_reason": "先俯看盘心再推向局部",
+      "mechanical_event": "看似同心圆的轨迹实际连成螺旋",
+      "exit_condition": "看似同心圆的轨迹实际连成螺旋",
+      "events": [],
+      "observation": [
+        {
+          "frames": [
+            601,
+            919
+          ],
+          "task": "沿着同一条轨迹走到相邻一圈",
+          "evidence": "看似同心圆的轨迹实际连成螺旋"
+        }
+      ],
+      "increments": [
+        {
+          "id": "spiral-discovery",
+          "knowledge_id": "spiral",
+          "discovery": "看似同心圆的轨迹实际连成螺旋",
+          "evidence": "research.md",
+          "frames": [
+            601,
+            919
+          ],
+          "visual": {
+            "target": "沿着同一条轨迹走到相邻一圈",
+            "action": "看似同心圆的轨迹实际连成螺旋",
+            "payoff": "看似同心圆的轨迹实际连成螺旋"
+          }
+        }
+      ]
+    },
+    "interference": {
+      "watch_task": "分别追踪蓝色和红色波峰",
+      "camera_reason": "俯视分离两个增强方向",
+      "mechanical_event": "不同波长在不同方向增强",
+      "exit_condition": "不同波长在不同方向增强",
+      "events": [
+        {
+          "id": "interference-reveal",
+          "kind": "answer",
+          "frames": [
+            1092,
+            1100
+          ],
+          "description": "不同波长在不同方向增强",
+          "opening": false
+        }
+      ],
+      "observation": [
+        {
+          "frames": [
+            1092,
+            1409
+          ],
+          "task": "分别追踪蓝色和红色波峰",
+          "evidence": "不同波长在不同方向增强"
+        }
+      ],
+      "increments": [
+        {
+          "id": "interference-discovery",
+          "knowledge_id": "interference",
+          "discovery": "不同波长在不同方向增强",
+          "evidence": "research.md",
+          "frames": [
+            1092,
+            1409
+          ],
+          "visual": {
+            "target": "分别追踪蓝色和红色波峰",
+            "action": "不同波长在不同方向增强",
+            "payoff": "不同波长在不同方向增强"
+          }
+        }
+      ]
+    },
+    "spectrum": {
+      "watch_task": "比较同一张白卡上两组色带的分布",
+      "camera_reason": "保留灯、圆盘和卡的位置",
+      "mechanical_event": "换光源可能改变反射亮带",
+      "exit_condition": "换光源可能改变反射亮带",
+      "events": [],
+      "observation": [
+        {
+          "frames": [
+            1563,
+            1845
+          ],
+          "task": "比较同一张白卡上两组色带的分布",
+          "evidence": "换光源可能改变反射亮带"
+        }
+      ],
+      "increments": [
+        {
+          "id": "spectrum-discovery",
+          "knowledge_id": "spectrum",
+          "discovery": "换光源可能改变反射亮带",
+          "evidence": "research.md",
+          "frames": [
+            1563,
+            1845
+          ],
+          "visual": {
+            "target": "比较同一张白卡上两组色带的分布",
+            "action": "换光源可能改变反射亮带",
+            "payoff": "换光源可能改变反射亮带"
+          }
+        }
+      ]
+    },
+    "along": {
+      "watch_task": "视线顺轨道走，辨认中央轨迹的高低",
+      "camera_reason": "与跨轨镜头换观察方向，俯角逐步降低",
+      "mechanical_event": "一条轨道由长短不同的坑和平面相间组成",
+      "exit_condition": "一条轨道由长短不同的坑和平面相间组成",
+      "events": [],
+      "observation": [
+        {
+          "frames": [
+            2002,
+            2289
+          ],
+          "task": "视线顺轨道走，辨认中央轨迹的高低",
+          "evidence": "一条轨道由长短不同的坑和平面相间组成"
+        }
+      ],
+      "increments": [
+        {
+          "id": "along-discovery",
+          "knowledge_id": "along",
+          "discovery": "一条轨道由长短不同的坑和平面相间组成",
+          "evidence": "research.md",
+          "frames": [
+            2002,
+            2289
+          ],
+          "visual": {
+            "target": "视线顺轨道走，辨认中央轨迹的高低",
+            "action": "一条轨道由长短不同的坑和平面相间组成",
+            "payoff": "一条轨道由长短不同的坑和平面相间组成"
+          }
+        }
+      ]
+    },
+    "load": {
+      "watch_task": "跟着托盘把盘送进机身",
+      "camera_reason": "从可辨认的整机转入夹盘",
+      "mechanical_event": "盘片入位后夹到中心转轴",
+      "exit_condition": "盘片入位后夹到中心转轴",
+      "events": [],
+      "observation": [
+        {
+          "frames": [
+            2354,
+            2470
+          ],
+          "task": "跟着托盘把盘送进机身",
+          "evidence": "盘片入位后夹到中心转轴"
+        }
+      ],
+      "increments": [
+        {
+          "id": "load-discovery",
+          "knowledge_id": "load",
+          "discovery": "盘片入位后夹到中心转轴",
+          "evidence": "research.md",
+          "frames": [
+            2354,
+            2470
+          ],
+          "visual": {
+            "target": "跟着托盘把盘送进机身",
+            "action": "盘片入位后夹到中心转轴",
+            "payoff": "盘片入位后夹到中心转轴",
+            "action_id": "load"
+          }
+        }
+      ]
+    },
+    "pickup": {
+      "watch_task": "在盘面下方定位物镜和径向导轨",
+      "camera_reason": "低位保留盘和机架的空间关系",
+      "mechanical_event": "盘在物镜上方旋转，物镜沿径向向外",
+      "exit_condition": "盘在物镜上方旋转，物镜沿径向向外",
+      "events": [],
+      "observation": [
+        {
+          "frames": [
+            2565,
+            2738
+          ],
+          "task": "在盘面下方定位物镜和径向导轨",
+          "evidence": "盘在物镜上方旋转，物镜沿径向向外"
+        }
+      ],
+      "increments": [
+        {
+          "id": "pickup-discovery",
+          "knowledge_id": "pickup",
+          "discovery": "盘在物镜上方旋转，物镜沿径向向外",
+          "evidence": "research.md",
+          "frames": [
+            2565,
+            2738
+          ],
+          "visual": {
+            "target": "在盘面下方定位物镜和径向导轨",
+            "action": "盘在物镜上方旋转，物镜沿径向向外",
+            "payoff": "盘在物镜上方旋转，物镜沿径向向外",
+            "action_id": "pickup"
+          }
+        }
+      ]
+    },
+    "return": {
+      "watch_task": "看坑边出现两条回光时反光指示变短",
+      "camera_reason": "在选中轨迹一侧看清坑边与物镜",
+      "mechanical_event": "边缘附近的两部分回光可部分相消",
+      "exit_condition": "边缘附近的两部分回光可部分相消",
+      "events": [
+        {
+          "id": "return-reveal",
+          "kind": "answer",
+          "frames": [
+            2921,
+            2929
+          ],
+          "description": "边缘附近的两部分回光可部分相消",
+          "opening": false
+        }
+      ],
+      "observation": [
+        {
+          "frames": [
+            2921,
+            3256
+          ],
+          "task": "看坑边出现两条回光时反光指示变短",
+          "evidence": "边缘附近的两部分回光可部分相消"
+        }
+      ],
+      "increments": [
+        {
+          "id": "return-discovery",
+          "knowledge_id": "return",
+          "discovery": "边缘附近的两部分回光可部分相消",
+          "evidence": "research.md",
+          "frames": [
+            2921,
+            3256
+          ],
+          "visual": {
+            "target": "看坑边出现两条回光时反光指示变短",
+            "action": "边缘附近的两部分回光可部分相消",
+            "payoff": "边缘附近的两部分回光可部分相消",
+            "action_id": "return"
+          }
+        }
+      ]
+    },
+    "timing": {
+      "watch_task": "跟着光斑观察阶梯在何处跳变",
+      "camera_reason": "同一个横坐标呈现边界、光斑和阶梯",
+      "mechanical_event": "相邻跳变的距离不同",
+      "exit_condition": "相邻跳变的距离不同",
+      "events": [],
+      "observation": [
+        {
+          "frames": [
+            3412,
+            3696
+          ],
+          "task": "跟着光斑观察阶梯在何处跳变",
+          "evidence": "相邻跳变的距离不同"
+        }
+      ],
+      "increments": [
+        {
+          "id": "timing-discovery",
+          "knowledge_id": "timing",
+          "discovery": "相邻跳变的距离不同",
+          "evidence": "research.md",
+          "frames": [
+            3412,
+            3696
+          ],
+          "visual": {
+            "target": "跟着光斑观察阶梯在何处跳变",
+            "action": "相邻跳变的距离不同",
+            "payoff": "相邻跳变的距离不同",
+            "action_id": "timing"
+          }
+        }
+      ]
+    },
+    "speed": {
+      "watch_task": "看同一转盘在两个读出位置的转速",
+      "camera_reason": "锁住中心和内外半径作为参照",
+      "mechanical_event": "外圈的角速度下降，线速度近似保持",
+      "exit_condition": "外圈的角速度下降，线速度近似保持",
+      "events": [],
+      "observation": [
+        {
+          "frames": [
+            3860,
+            4159
+          ],
+          "task": "看同一转盘在两个读出位置的转速",
+          "evidence": "外圈的角速度下降，线速度近似保持"
+        }
+      ],
+      "increments": [
+        {
+          "id": "speed-discovery",
+          "knowledge_id": "speed",
+          "discovery": "外圈的角速度下降，线速度近似保持",
+          "evidence": "research.md",
+          "frames": [
+            3860,
+            4159
+          ],
+          "visual": {
+            "target": "看同一转盘在两个读出位置的转速",
+            "action": "外圈的角速度下降，线速度近似保持",
+            "payoff": "外圈的角速度下降，线速度近似保持",
+            "action_id": "speed"
+          }
+        }
+      ]
+    },
+    "samples": {
+      "watch_task": "看声音样本的点和扬声器振膜",
+      "camera_reason": "盘和扬声器在同一窗光色调内",
+      "mechanical_event": "数字样本被还原为声音，振膜随之运动",
+      "exit_condition": "数字样本被还原为声音，振膜随之运动",
+      "events": [],
+      "observation": [
+        {
+          "frames": [
+            4308,
+            4581
+          ],
+          "task": "看声音样本的点和扬声器振膜",
+          "evidence": "数字样本被还原为声音，振膜随之运动"
+        }
+      ],
+      "increments": [
+        {
+          "id": "samples-discovery",
+          "knowledge_id": "samples",
+          "discovery": "数字样本被还原为声音，振膜随之运动",
+          "evidence": "research.md",
+          "frames": [
+            4308,
+            4581
+          ],
+          "visual": {
+            "target": "看声音样本的点和扬声器振膜",
+            "action": "数字样本被还原为声音，振膜随之运动",
+            "payoff": "数字样本被还原为声音，振膜随之运动",
+            "action_id": "samples"
+          }
+        }
+      ]
+    },
+    "coda": {
+      "watch_task": "跟着锥盆起伏听完整七音旋律",
+      "camera_reason": "回到圆盘的虹彩，把空间留给乐句",
+      "mechanical_event": "最后一音衰减，圆盘留在光里",
+      "exit_condition": "最后一音衰减，圆盘留在光里",
+      "events": [
+        {
+          "id": "coda-reveal",
+          "kind": "answer",
+          "frames": [
+            4637,
+            4645
+          ],
+          "description": "最后一音衰减，圆盘留在光里",
+          "opening": false
+        }
+      ],
+      "observation": [
+        {
+          "frames": [
+            4637,
+            4736
+          ],
+          "task": "跟着锥盆起伏听完整七音旋律",
+          "evidence": "最后一音衰减，圆盘留在光里"
+        }
+      ],
+      "increments": [
+        {
+          "id": "coda-discovery",
+          "knowledge_id": "coda",
+          "discovery": "最后一音衰减，圆盘留在光里",
+          "evidence": "research.md",
+          "frames": [
+            4637,
+            4736
+          ],
+          "visual": {
+            "target": "跟着锥盆起伏听完整七音旋律",
+            "action": "最后一音衰减，圆盘留在光里",
+            "payoff": "最后一音衰减，圆盘留在光里",
+            "action_id": "coda"
+          }
+        }
+      ]
+    }
+  },
+  "creative": {
+    "question": "光盘上的彩虹，和里面的歌有什么关系？",
+    "phenomenon": "彩带在圆盘上移动，镜面反出白光",
+    "decision": "在同一片光盘上切换跨轨和沿轨两个方向，再用真实可听的原创旋律收束。",
+    "selection_domain": {
+      "primary": "光学、机械读出与数字声音",
+      "basis": "用同一张压制音乐 CD 连续比较三种尺度",
+      "intended_audience": "对旧光盘和彩虹好奇的观众，也包括未用过 CD 机的人"
+    },
+    "alternatives": [
+      {
+        "approach": "从光盘发明史起讲",
+        "decision": "把篇幅留给桌面实验和读出的可观察因果"
+      }
+    ],
+    "research": {
+      "path": "research.md",
+      "sha256": "a533b4e9f9366ba544f42cea6babf9ac38362f3022ecefade0438dc7062e6377"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "f74e82fd1630868cebc91fae32d801f91b751223d87ee3f06b71368b8c9fb575"
+    },
+    "discoveries": [
+      {
+        "id": "window",
+        "discovery": "彩带在圆盘上移动，镜面反出白光",
+        "relevance": "同时看光盘和镜面的反光",
+        "limitations": "通用原理与定性再现。单一型号的实测数据 UNKNOWN。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "a533b4e9f9366ba544f42cea6babf9ac38362f3022ecefade0438dc7062e6377",
+            "source": "https://www.exploratorium.edu/explore/science/activity/reflecting-rainbows",
+            "position": "同时看光盘和镜面的反光"
+          }
+        ]
+      },
+      {
+        "id": "spiral",
+        "discovery": "看似同心圆的轨迹实际连成螺旋",
+        "relevance": "沿着同一条轨迹走到相邻一圈",
+        "limitations": "通用原理与定性再现。单一型号的实测数据 UNKNOWN。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "a533b4e9f9366ba544f42cea6babf9ac38362f3022ecefade0438dc7062e6377",
+            "source": "https://www.exploratorium.edu/explore/science/activity/reflecting-rainbows",
+            "position": "沿着同一条轨迹走到相邻一圈"
+          }
+        ]
+      },
+      {
+        "id": "interference",
+        "discovery": "不同波长在不同方向增强",
+        "relevance": "分别追踪蓝色和红色波峰",
+        "limitations": "通用原理与定性再现。单一型号的实测数据 UNKNOWN。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "a533b4e9f9366ba544f42cea6babf9ac38362f3022ecefade0438dc7062e6377",
+            "source": "https://www.exploratorium.edu/explore/science/activity/reflecting-rainbows",
+            "position": "分别追踪蓝色和红色波峰"
+          }
+        ]
+      },
+      {
+        "id": "spectrum",
+        "discovery": "换光源可能改变反射亮带",
+        "relevance": "比较同一张白卡上两组色带的分布",
+        "limitations": "通用原理与定性再现。单一型号的实测数据 UNKNOWN。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "a533b4e9f9366ba544f42cea6babf9ac38362f3022ecefade0438dc7062e6377",
+            "source": "https://www.exploratorium.edu/explore/science/activity/reflecting-rainbows",
+            "position": "比较同一张白卡上两组色带的分布"
+          }
+        ]
+      },
+      {
+        "id": "along",
+        "discovery": "一条轨道由长短不同的坑和平面相间组成",
+        "relevance": "视线顺轨道走，辨认中央轨迹的高低",
+        "limitations": "通用原理与定性再现。单一型号的实测数据 UNKNOWN。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "a533b4e9f9366ba544f42cea6babf9ac38362f3022ecefade0438dc7062e6377",
+            "source": "https://www.repairfaq.org/sam/cdfaq.htm",
+            "position": "视线顺轨道走，辨认中央轨迹的高低"
+          }
+        ]
+      },
+      {
+        "id": "load",
+        "discovery": "盘片入位后夹到中心转轴",
+        "relevance": "跟着托盘把盘送进机身",
+        "limitations": "通用原理与定性再现。单一型号的实测数据 UNKNOWN。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "a533b4e9f9366ba544f42cea6babf9ac38362f3022ecefade0438dc7062e6377",
+            "source": "https://www.repairfaq.org/sam/cdfaq.htm",
+            "position": "跟着托盘把盘送进机身"
+          }
+        ]
+      },
+      {
+        "id": "pickup",
+        "discovery": "盘在物镜上方旋转，物镜沿径向向外",
+        "relevance": "在盘面下方定位物镜和径向导轨",
+        "limitations": "通用原理与定性再现。单一型号的实测数据 UNKNOWN。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "a533b4e9f9366ba544f42cea6babf9ac38362f3022ecefade0438dc7062e6377",
+            "source": "https://www.repairfaq.org/sam/cdfaq.htm",
+            "position": "在盘面下方定位物镜和径向导轨"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "边缘附近的两部分回光可部分相消",
+        "relevance": "看坑边出现两条回光时反光指示变短",
+        "limitations": "通用原理与定性再现。单一型号的实测数据 UNKNOWN。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "a533b4e9f9366ba544f42cea6babf9ac38362f3022ecefade0438dc7062e6377",
+            "source": "https://www.repairfaq.org/sam/cdfaq.htm",
+            "position": "看坑边出现两条回光时反光指示变短"
+          }
+        ]
+      },
+      {
+        "id": "timing",
+        "discovery": "相邻跳变的距离不同",
+        "relevance": "跟着光斑观察阶梯在何处跳变",
+        "limitations": "通用原理与定性再现。单一型号的实测数据 UNKNOWN。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "a533b4e9f9366ba544f42cea6babf9ac38362f3022ecefade0438dc7062e6377",
+            "source": "https://www.repairfaq.org/sam/cdfaq.htm",
+            "position": "跟着光斑观察阶梯在何处跳变"
+          }
+        ]
+      },
+      {
+        "id": "speed",
+        "discovery": "外圈的角速度下降，线速度近似保持",
+        "relevance": "看同一转盘在两个读出位置的转速",
+        "limitations": "通用原理与定性再现。单一型号的实测数据 UNKNOWN。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "a533b4e9f9366ba544f42cea6babf9ac38362f3022ecefade0438dc7062e6377",
+            "source": "https://www.repairfaq.org/sam/cdfaq.htm",
+            "position": "看同一转盘在两个读出位置的转速"
+          }
+        ]
+      },
+      {
+        "id": "samples",
+        "discovery": "数字样本被还原为声音，振膜随之运动",
+        "relevance": "看声音样本的点和扬声器振膜",
+        "limitations": "通用原理与定性再现。单一型号的实测数据 UNKNOWN。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "a533b4e9f9366ba544f42cea6babf9ac38362f3022ecefade0438dc7062e6377",
+            "source": "https://www.repairfaq.org/sam/cdfaq.htm",
+            "position": "看声音样本的点和扬声器振膜"
+          }
+        ]
+      },
+      {
+        "id": "coda",
+        "discovery": "最后一音衰减，圆盘留在光里",
+        "relevance": "跟着锥盆起伏听完整七音旋律",
+        "limitations": "通用原理与定性再现。单一型号的实测数据 UNKNOWN。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "a533b4e9f9366ba544f42cea6babf9ac38362f3022ecefade0438dc7062e6377",
+            "source": "https://www.repairfaq.org/sam/cdfaq.htm",
+            "position": "跟着锥盆起伏听完整七音旋律"
+          }
+        ]
+      }
+    ],
+    "operations": {
+      "observations": [],
+      "uncertainty": "同题冷启动分层和归因关注 UNKNOWN。参考内容的高播放与涨粉关系 UNKNOWN。",
+      "hypothesis": "同一个圆盘上有两种轨迹尺度，能引起观众把解释转述给有共同记忆的人。",
+      "verification": "发布后比较抖音 24、72、168 小时归因关注与千播关注，同时记录分享、账号净增与触达。小红书分别记录。",
+      "shot_ids": [
+        "window",
+        "along",
+        "timing",
+        "coda"
+      ]
+    }
+  },
+  "sounds": [
+    {
+      "id": "seven-notes",
+      "action_id": "coda",
+      "start_frame": 4591,
+      "end_frame": 4724,
+      "kind": "vibration",
+      "event": "扬声器开始播放本集七音旋律",
+      "sample": {
+        "path": "productions/cd-rainbow/coda.wav",
+        "sha256": "8ce99dbf3dec6436159f6f7df25a283d0ba7324971f3c32dfe2d47d69b4267b2"
+      },
+      "witness": {
+        "channel": "review.loudspeaker.playing",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    }
+  ]
+}

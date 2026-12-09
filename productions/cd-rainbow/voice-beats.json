@@ -1,0 +1,14 @@
+{
+  "beats": [
+    {"emotion":"curious","emotion_intensity":0.3,"delivery_style":"像在窗边给朋友演示，口语自然。最后一句轻轻问出来。","emphasis_words":["一片白","为什么"]},
+    {"emotion":"curious","emotion_intensity":0.22,"delivery_style":"顺着视线拉近。报出微米时适度留白。","emphasis_words":["一条","一点六微米"]},
+    {"emotion":"explanatory","emotion_intensity":0.16,"delivery_style":"让听众跟住重合的波峰。说蓝光和红光时有自然对比。","emphasis_words":["波峰","方向不同"]},
+    {"emotion":"curious","emotion_intensity":0.25,"delivery_style":"先说桌上的光，再轻轻转向光盘里的音乐。","emphasis_words":["换一盏灯","歌"]},
+    {"emotion":"explanatory","emotion_intensity":0.23,"delivery_style":"沿着线观察，最后落在坑和平面上。","emphasis_words":["沿着","平坦"]},
+    {"emotion":"explanatory","emotion_intensity":0.15,"delivery_style":"语气安静，跟随托盘和光头，轻读最后的说明。","emphasis_words":["记录层","往外移"]},
+    {"emotion":"explanatory","emotion_intensity":0.2,"delivery_style":"将两束回光分别说清楚，再落到反光变化。","emphasis_words":["来回","一强一弱"]},
+    {"emotion":"explanatory","emotion_intensity":0.24,"delivery_style":"把两次跳变当作两下节拍，最后一句简洁。","emphasis_words":["隔了多久","坑有多长"]},
+    {"emotion":"curious","emotion_intensity":0.22,"delivery_style":"先交代同样一圈，再讲为什么外圈需要慢下来。","emphasis_words":["外圈","转慢"]},
+    {"emotion":"reflective","emotion_intensity":0.25,"delivery_style":"像把旧光盘递给观众，平静落句，最后一句自然让位给音乐。","emphasis_words":["一小段旋律","听"]}
+  ]
+}
