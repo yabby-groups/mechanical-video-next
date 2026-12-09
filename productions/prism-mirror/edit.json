@@ -1,0 +1,178 @@
+{
+  "title": "拨一下后视镜，为什么同一对车灯会暗下来？",
+  "output": "prism-mirror.mp4",
+  "composition": "ffmpeg",
+  "formal_duration_version": 3,
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 5,
+  "ending_start_frame": 2414,
+  "shots": [
+    {
+      "id": "road",
+      "frames": 269,
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ]
+    },
+    {
+      "id": "section",
+      "frames": 250,
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          8.273333333333333,
+          "楔形玻璃 · 放大示意"
+        ]
+      ]
+    },
+    {
+      "id": "bright",
+      "frames": 255,
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          8.44,
+          "日间挡 · 镀层回光"
+        ]
+      ]
+    },
+    {
+      "id": "surface",
+      "frames": 308,
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          10.206666666666667,
+          "琥珀色为镀层回光 · 青色为前表面回光"
+        ]
+      ]
+    },
+    {
+      "id": "angle",
+      "frames": 231,
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          7.640000000000001,
+          "两面有夹角"
+        ]
+      ]
+    },
+    {
+      "id": "switch",
+      "frames": 266,
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          8.806666666666667,
+          "固定眼位 · 切换到夜间挡"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "night",
+      "frames": 278,
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          9.206666666666667,
+          "夜间挡 · 前表面回光"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "room",
+      "frames": 268,
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ]
+    },
+    {
+      "id": "auto",
+      "frames": 289,
+      "scene": "scene.py",
+      "scene_shot": 8,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          9.573333333333332,
+          "电致变色 · 外观示意"
+        ]
+      ]
+    },
+    {
+      "id": "drive",
+      "frames": 385,
+      "scene": "scene.py",
+      "scene_shot": 9,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1002 @@
+{
+  "plan": {
+    "frame_count": 3189,
+    "shots": [
+      {
+        "id": "oven",
+        "start_frame": 0,
+        "end_frame": 237,
+        "source_start_frame": 0
+      },
+      {
+        "id": "still",
+        "start_frame": 237,
+        "end_frame": 538,
+        "source_start_frame": 0
+      },
+      {
+        "id": "reflect",
+        "start_frame": 538,
+        "end_frame": 839,
+        "source_start_frame": 0
+      },
+      {
+        "id": "waves",
+        "start_frame": 839,
+        "end_frame": 1159,
+        "source_start_frame": 0
+      },
+      {
+        "id": "field",
+        "start_frame": 1159,
+        "end_frame": 1517,
+        "source_start_frame": 0
+      },
+      {
+        "id": "orbit",
+        "start_frame": 1517,
+        "end_frame": 1842,
+        "source_start_frame": 0,
+        "action_views": {
+          "orbit": 0
+        }
+      },
+      {
+        "id": "center",
+        "start_frame": 1842,
+        "end_frame": 2179,
+        "source_start_frame": 0,
+        "action_views": {
+          "center": 0
+        }
+      },
+      {
+        "id": "slice",
+        "start_frame": 2179,
+        "end_frame": 2510,
+        "source_start_frame": 0
+      },
+      {
+        "id": "stirrer",
+        "start_frame": 2510,
+        "end_frame": 2819,
+        "source_start_frame": 0
+      },
+      {
+        "id": "serve",
+        "start_frame": 2819,
+        "end_frame": 3189,
+        "source_start_frame": 0
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "同一盘饭从微波炉里端出来，这边冒热气，那边还凉。为什么转盘都转了一圈，热还是会挑地方？",
+        "start_frame": 5,
+        "deadline_frame": 232,
+        "knowledge_ids": [
+          "oven"
+        ],
+        "subtitles": [
+          {
+            "text": "同一盘饭从微波炉里端出来，",
+            "offset_samples": 0
+          },
+          {
+            "text": "这边冒热气，",
+            "offset_samples": 98560
+          },
+          {
+            "text": "那边还凉。",
+            "offset_samples": 147840
+          },
+          {
+            "text": "为什么转盘都转了一圈，",
+            "offset_samples": 200640
+          },
+          {
+            "text": "热还是会挑地方？",
+            "offset_samples": 285120
+          }
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "换成排得整整齐齐的几块食物。先让它们停在原地。假如几处先热起来，这些位置可能跟炉腔里的电场分布有关。",
+        "start_frame": 240,
+        "deadline_frame": 533,
+        "knowledge_ids": [
+          "still"
+        ],
+        "subtitles": [
+          {
+            "text": "换成排得整整齐齐的几块食物。",
+            "offset_samples": 0
+          },
+          {
+            "text": "先让它们停在原地。",
+            "offset_samples": 131052
+          },
+          {
+            "text": "假如几处先热起来，",
+            "offset_samples": 222392
+          },
+          {
+            "text": "这些位置可能跟炉腔里的电场分布有关。",
+            "offset_samples": 301817
+          }
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "磁控管把微波送进金属炉腔。波撞上炉壁会反射，来回经过同一片空间。我们先把复杂的场，缩成两列迎面走的波。",
+        "start_frame": 541,
+        "deadline_frame": 834,
+        "knowledge_ids": [
+          "reflect"
+        ],
+        "subtitles": [
+          {
+            "text": "磁控管把微波送进金属炉腔。",
+            "offset_samples": 0
+          },
+          {
+            "text": "波撞上炉壁会反射，",
+            "offset_samples": 119040
+          },
+          {
+            "text": "来回经过同一片空间。",
+            "offset_samples": 195840
+          },
+          {
+            "text": "我们先把复杂的场，",
+            "offset_samples": 291840
+          },
+          {
+            "text": "缩成两列迎面走的波。",
+            "offset_samples": 368640
+          }
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "看黄线，两个波峰一起到，两个波谷也一起到。再看青线，一边往上，另一边就往下。最强和最弱的位置都留在了原地。",
+        "start_frame": 842,
+        "deadline_frame": 1154,
+        "knowledge_ids": [
+          "waves"
+        ],
+        "subtitles": [
+          {
+            "text": "看黄线，",
+            "offset_samples": 0
+          },
+          {
+            "text": "两个波峰一起到，",
+            "offset_samples": 38400
+          },
+          {
+            "text": "两个波谷也一起到。",
+            "offset_samples": 107520
+          },
+          {
+            "text": "再看青线，",
+            "offset_samples": 195840
+          },
+          {
+            "text": "一边往上，",
+            "offset_samples": 241920
+          },
+          {
+            "text": "另一边就往下。",
+            "offset_samples": 288000
+          },
+          {
+            "text": "最强和最弱的位置都留在了原地。",
+            "offset_samples": 360960
+          }
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "真实炉腔里，波从许多方向反射。放进食物以后，食物也会改变电场分布。动画用这几片强区，表示可能出现的热斑。",
+        "start_frame": 1162,
+        "deadline_frame": 1512,
+        "knowledge_ids": [
+          "field"
+        ],
+        "subtitles": [
+          {
+            "text": "真实炉腔里，",
+            "offset_samples": 0
+          },
+          {
+            "text": "波从许多方向反射。",
+            "offset_samples": 62362
+          },
+          {
+            "text": "放进食物以后，",
+            "offset_samples": 164813
+          },
+          {
+            "text": "食物也会改变电场分布。",
+            "offset_samples": 236083
+          },
+          {
+            "text": "动画用这几片强区，",
+            "offset_samples": 356352
+          },
+          {
+            "text": "表示可能出现的热斑。",
+            "offset_samples": 445440
+          }
+        ]
+      },
+      {
+        "id": "line-06",
+        "text": "现在让盘子转起来。碗边这一块，会经过强区，也会离开强区。原先站在同一个地方的食物，开始轮流碰到不同的场区。",
+        "start_frame": 1520,
+        "deadline_frame": 1837,
+        "knowledge_ids": [
+          "orbit"
+        ],
+        "subtitles": [
+          {
+            "text": "现在让盘子转起来。",
+            "offset_samples": 0
+          },
+          {
+            "text": "碗边这一块，",
+            "offset_samples": 91102
+          },
+          {
+            "text": "会经过强区，",
+            "offset_samples": 146555
+          },
+          {
+            "text": "也会离开强区。",
+            "offset_samples": 202008
+          },
+          {
+            "text": "原先站在同一个地方的食物，",
+            "offset_samples": 277266
+          },
+          {
+            "text": "开始轮流碰到不同的场区。",
+            "offset_samples": 388173
+          }
+        ]
+      },
+      {
+        "id": "line-07",
+        "text": "追着正中心那块看，它几乎没走。靠近中心的食物，也只能绕一个很小的圈。同样转一周，每块食物经过的路线其实不同。",
+        "start_frame": 1845,
+        "deadline_frame": 2174,
+        "knowledge_ids": [
+          "center"
+        ],
+        "subtitles": [
+          {
+            "text": "追着正中心那块看，",
+            "offset_samples": 0
+          },
+          {
+            "text": "它几乎没走。",
+            "offset_samples": 80967
+          },
+          {
+            "text": "靠近中心的食物，",
+            "offset_samples": 149790
+          },
+          {
+            "text": "也只能绕一个很小的圈。",
+            "offset_samples": 222660
+          },
+          {
+            "text": "同样转一周，",
+            "offset_samples": 331967
+          },
+          {
+            "text": "每块食物经过的路线其实不同。",
+            "offset_samples": 388644
+          }
+        ]
+      },
+      {
+        "id": "line-08",
+        "text": "再切开一小块。食物内部吸收的能量也有深浅差别。加热停下来，较热的地方仍会通过热传导，把一部分热量送向较凉的地方。",
+        "start_frame": 2182,
+        "deadline_frame": 2505,
+        "knowledge_ids": [
+          "slice"
+        ],
+        "subtitles": [
+          {
+            "text": "再切开一小块。",
+            "offset_samples": 0
+          },
+          {
+            "text": "食物内部吸收的能量也有深浅差别。",
+            "offset_samples": 74352
+          },
+          {
+            "text": "加热停下来，",
+            "offset_samples": 219144
+          },
+          {
+            "text": "较热的地方仍会通过热传导，",
+            "offset_samples": 273930
+          },
+          {
+            "text": "把一部分热量送向较凉的地方。",
+            "offset_samples": 383502
+          }
+        ]
+      },
+      {
+        "id": "line-09",
+        "text": "有些炉子用搅拌器，改变炉里的场分布。转盘则用另一条路，让食物在场里走。两种办法都在减少同一处长期吃到的偏差。",
+        "start_frame": 2513,
+        "deadline_frame": 2814,
+        "knowledge_ids": [
+          "stirrer"
+        ],
+        "subtitles": [
+          {
+            "text": "有些炉子用搅拌器，",
+            "offset_samples": 0
+          },
+          {
+            "text": "改变炉里的场分布。",
+            "offset_samples": 75288
+          },
+          {
+            "text": "转盘则用另一条路，",
+            "offset_samples": 161870
+          },
+          {
+            "text": "让食物在场里走。",
+            "offset_samples": 237158
+          },
+          {
+            "text": "两种办法都在减少同一处长期吃到的偏差。",
+            "offset_samples": 316210
+          }
+        ]
+      },
+      {
+        "id": "line-10",
+        "text": "最后回到这盘饭。转盘能帮一把，搅一搅和按说明静置，也能让温度更均匀。刚才那圈旋转，只是热量旅行的一段。",
+        "start_frame": 2822,
+        "deadline_frame": 3151,
+        "knowledge_ids": [
+          "serve"
+        ],
+        "subtitles": [
+          {
+            "text": "最后回到这盘饭。",
+            "offset_samples": 0
+          },
+          {
+            "text": "转盘能帮一把，",
+            "offset_samples": 89163
+          },
+          {
+            "text": "搅一搅和按说明静置，",
+            "offset_samples": 157097
+          },
+          {
+            "text": "也能让温度更均匀。",
+            "offset_samples": 250505
+          },
+          {
+            "text": "刚才那圈旋转，",
+            "offset_samples": 348160
+          },
+          {
+            "text": "只是热量旅行的一段。",
+            "offset_samples": 416094
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "orbit",
+        "start_frame": 1517,
+        "end_frame": 1842,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "1be95d79d63b35a1257085cad8ea98fc8e423a75053a4dbb42acbf985314822c"
+        },
+        "start_state": "回到同一圆盘和固定通道",
+        "end_state": "标记的盘边食物轮流进入和离开强区",
+        "curve": "30 fps 连续场景",
+        "constraints": "模型范围见 research.md。"
+      },
+      {
+        "id": "center",
+        "start_frame": 1842,
+        "end_frame": 2179,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "1be95d79d63b35a1257085cad8ea98fc8e423a75053a4dbb42acbf985314822c"
+        },
+        "start_state": "标记的盘边食物轮流进入和离开强区",
+        "end_state": "同一转盘上，中心位置几乎不动",
+        "curve": "30 fps 连续场景",
+        "constraints": "模型范围见 research.md。"
+      }
+    ]
+  },
+  "pacing": {
+    "oven": {
+      "watch_task": "同一盘的局部蒸汽",
+      "camera_reason": "始终追踪同一盘，从腔体强区转到两个食物位置的不同轨迹。",
+      "mechanical_event": "同一盘的局部蒸汽",
+      "exit_condition": "同一盘的局部蒸汽",
+      "observation": [
+        {
+          "frames": [
+            45,
+            235
+          ],
+          "task": "同一盘的局部蒸汽",
+          "evidence": "同一盘的局部蒸汽"
+        }
+      ],
+      "increments": [
+        {
+          "id": "oven-increment",
+          "knowledge_id": "oven",
+          "discovery": "同一盘的局部蒸汽",
+          "evidence": "research.md",
+          "frames": [
+            45,
+            235
+          ],
+          "visual": {
+            "target": "同一盘的局部蒸汽",
+            "action": "同一盘的局部蒸汽",
+            "payoff": "同一盘的局部蒸汽"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "oven-answer",
+          "kind": "answer",
+          "frames": [
+            45,
+            49
+          ],
+          "description": "同一盘的局部蒸汽",
+          "opening": true
+        }
+      ]
+    },
+    "still": {
+      "watch_task": "盘不转时位置固定，图中橙色强区和食物位置可对应",
+      "camera_reason": "始终追踪同一盘，从腔体强区转到两个食物位置的不同轨迹。",
+      "mechanical_event": "盘不转时位置固定，图中橙色强区和食物位置可对应",
+      "exit_condition": "盘不转时位置固定，图中橙色强区和食物位置可对应",
+      "observation": [
+        {
+          "frames": [
+            321,
+            536
+          ],
+          "task": "盘不转时位置固定，图中橙色强区和食物位置可对应",
+          "evidence": "盘不转时位置固定，图中橙色强区和食物位置可对应"
+        }
+      ],
+      "increments": [
+        {
+          "id": "still-increment",
+          "knowledge_id": "still",
+          "discovery": "盘不转时位置固定，图中橙色强区和食物位置可对应",
+          "evidence": "research.md",
+          "frames": [
+            321,
+            536
+          ],
+          "visual": {
+            "target": "盘不转时位置固定，图中橙色强区和食物位置可对应",
+            "action": "盘不转时位置固定，图中橙色强区和食物位置可对应",
+            "payoff": "盘不转时位置固定，图中橙色强区和食物位置可对应"
+          }
+        }
+      ],
+      "events": []
+    },
+    "reflect": {
+      "watch_task": "代表性折线路径在金属炉壁反射",
+      "camera_reason": "始终追踪同一盘，从腔体强区转到两个食物位置的不同轨迹。",
+      "mechanical_event": "代表性折线路径在金属炉壁反射",
+      "exit_condition": "代表性折线路径在金属炉壁反射",
+      "observation": [
+        {
+          "frames": [
+            622,
+            837
+          ],
+          "task": "代表性折线路径在金属炉壁反射",
+          "evidence": "代表性折线路径在金属炉壁反射"
+        }
+      ],
+      "increments": [
+        {
+          "id": "reflect-increment",
+          "knowledge_id": "reflect",
+          "discovery": "代表性折线路径在金属炉壁反射",
+          "evidence": "research.md",
+          "frames": [
+            622,
+            837
+          ],
+          "visual": {
+            "target": "代表性折线路径在金属炉壁反射",
+            "action": "代表性折线路径在金属炉壁反射",
+            "payoff": "代表性折线路径在金属炉壁反射"
+          }
+        }
+      ],
+      "events": []
+    },
+    "waves": {
+      "watch_task": "反向传播的两个波分量相加，深浅变化留在固定位置",
+      "camera_reason": "始终追踪同一盘，从腔体强区转到两个食物位置的不同轨迹。",
+      "mechanical_event": "反向传播的两个波分量相加，深浅变化留在固定位置",
+      "exit_condition": "反向传播的两个波分量相加，深浅变化留在固定位置",
+      "observation": [
+        {
+          "frames": [
+            929,
+            1157
+          ],
+          "task": "反向传播的两个波分量相加，深浅变化留在固定位置",
+          "evidence": "反向传播的两个波分量相加，深浅变化留在固定位置"
+        }
+      ],
+      "increments": [
+        {
+          "id": "waves-increment",
+          "knowledge_id": "waves",
+          "discovery": "反向传播的两个波分量相加，深浅变化留在固定位置",
+          "evidence": "research.md",
+          "frames": [
+            929,
+            1157
+          ],
+          "visual": {
+            "target": "反向传播的两个波分量相加，深浅变化留在固定位置",
+            "action": "反向传播的两个波分量相加，深浅变化留在固定位置",
+            "payoff": "反向传播的两个波分量相加，深浅变化留在固定位置"
+          }
+        }
+      ],
+      "events": []
+    },
+    "field": {
+      "watch_task": "回到同一圆盘和固定通道",
+      "camera_reason": "始终追踪同一盘，从腔体强区转到两个食物位置的不同轨迹。",
+      "mechanical_event": "回到同一圆盘和固定通道",
+      "exit_condition": "回到同一圆盘和固定通道",
+      "observation": [
+        {
+          "frames": [
+            1259,
+            1515
+          ],
+          "task": "回到同一圆盘和固定通道",
+          "evidence": "回到同一圆盘和固定通道"
+        }
+      ],
+      "increments": [
+        {
+          "id": "field-increment",
+          "knowledge_id": "field",
+          "discovery": "回到同一圆盘和固定通道",
+          "evidence": "research.md",
+          "frames": [
+            1259,
+            1515
+          ],
+          "visual": {
+            "target": "回到同一圆盘和固定通道",
+            "action": "回到同一圆盘和固定通道",
+            "payoff": "回到同一圆盘和固定通道"
+          }
+        }
+      ],
+      "events": []
+    },
+    "orbit": {
+      "watch_task": "标记的盘边食物轮流进入和离开强区",
+      "camera_reason": "始终追踪同一盘，从腔体强区转到两个食物位置的不同轨迹。",
+      "mechanical_event": "标记的盘边食物轮流进入和离开强区",
+      "exit_condition": "标记的盘边食物轮流进入和离开强区",
+      "observation": [
+        {
+          "frames": [
+            1608,
+            1840
+          ],
+          "task": "标记的盘边食物轮流进入和离开强区",
+          "evidence": "标记的盘边食物轮流进入和离开强区"
+        }
+      ],
+      "increments": [
+        {
+          "id": "orbit-increment",
+          "knowledge_id": "orbit",
+          "discovery": "标记的盘边食物轮流进入和离开强区",
+          "evidence": "research.md",
+          "frames": [
+            1608,
+            1840
+          ],
+          "visual": {
+            "target": "标记的盘边食物轮流进入和离开强区",
+            "action": "标记的盘边食物轮流进入和离开强区",
+            "payoff": "标记的盘边食物轮流进入和离开强区",
+            "action_id": "orbit"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "orbit-answer",
+          "kind": "answer",
+          "frames": [
+            1608,
+            1612
+          ],
+          "description": "标记的盘边食物轮流进入和离开强区",
+          "opening": false
+        }
+      ]
+    },
+    "center": {
+      "watch_task": "同一转盘上，中心位置几乎不动",
+      "camera_reason": "始终追踪同一盘，从腔体强区转到两个食物位置的不同轨迹。",
+      "mechanical_event": "同一转盘上，中心位置几乎不动",
+      "exit_condition": "同一转盘上，中心位置几乎不动",
+      "observation": [
+        {
+          "frames": [
+            1936,
+            2177
+          ],
+          "task": "同一转盘上，中心位置几乎不动",
+          "evidence": "同一转盘上，中心位置几乎不动"
+        }
+      ],
+      "increments": [
+        {
+          "id": "center-increment",
+          "knowledge_id": "center",
+          "discovery": "同一转盘上，中心位置几乎不动",
+          "evidence": "research.md",
+          "frames": [
+            1936,
+            2177
+          ],
+          "visual": {
+            "target": "同一转盘上，中心位置几乎不动",
+            "action": "同一转盘上，中心位置几乎不动",
+            "payoff": "同一转盘上，中心位置几乎不动",
+            "action_id": "center"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "center-answer",
+          "kind": "answer",
+          "frames": [
+            1936,
+            1940
+          ],
+          "description": "同一转盘上，中心位置几乎不动",
+          "opening": false
+        }
+      ]
+    },
+    "slice": {
+      "watch_task": "剖开食物后看到内部受热深浅",
+      "camera_reason": "始终追踪同一盘，从腔体强区转到两个食物位置的不同轨迹。",
+      "mechanical_event": "剖开食物后看到内部受热深浅",
+      "exit_condition": "剖开食物后看到内部受热深浅",
+      "observation": [
+        {
+          "frames": [
+            2272,
+            2508
+          ],
+          "task": "剖开食物后看到内部受热深浅",
+          "evidence": "剖开食物后看到内部受热深浅"
+        }
+      ],
+      "increments": [
+        {
+          "id": "slice-increment",
+          "knowledge_id": "slice",
+          "discovery": "剖开食物后看到内部受热深浅",
+          "evidence": "research.md",
+          "frames": [
+            2272,
+            2508
+          ],
+          "visual": {
+            "target": "剖开食物后看到内部受热深浅",
+            "action": "剖开食物后看到内部受热深浅",
+            "payoff": "剖开食物后看到内部受热深浅"
+          }
+        }
+      ],
+      "events": []
+    },
+    "stirrer": {
+      "watch_task": "上方模式搅拌器与下方转盘用不同运动",
+      "camera_reason": "始终追踪同一盘，从腔体强区转到两个食物位置的不同轨迹。",
+      "mechanical_event": "上方模式搅拌器与下方转盘用不同运动",
+      "exit_condition": "上方模式搅拌器与下方转盘用不同运动",
+      "observation": [
+        {
+          "frames": [
+            2597,
+            2817
+          ],
+          "task": "上方模式搅拌器与下方转盘用不同运动",
+          "evidence": "上方模式搅拌器与下方转盘用不同运动"
+        }
+      ],
+      "increments": [
+        {
+          "id": "stirrer-increment",
+          "knowledge_id": "stirrer",
+          "discovery": "上方模式搅拌器与下方转盘用不同运动",
+          "evidence": "research.md",
+          "frames": [
+            2597,
+            2817
+          ],
+          "visual": {
+            "target": "上方模式搅拌器与下方转盘用不同运动",
+            "action": "上方模式搅拌器与下方转盘用不同运动",
+            "payoff": "上方模式搅拌器与下方转盘用不同运动"
+          }
+        }
+      ],
+      "events": []
+    },
+    "serve": {
+      "watch_task": "镜头回到桌上的一盘饭",
+      "camera_reason": "始终追踪同一盘，从腔体强区转到两个食物位置的不同轨迹。",
+      "mechanical_event": "镜头回到桌上的一盘饭",
+      "exit_condition": "镜头回到桌上的一盘饭",
+      "observation": [
+        {
+          "frames": [
+            2923,
+            3187
+          ],
+          "task": "镜头回到桌上的一盘饭",
+          "evidence": "镜头回到桌上的一盘饭"
+        }
+      ],
+      "increments": [
+        {
+          "id": "serve-increment",
+          "knowledge_id": "serve",
+          "discovery": "镜头回到桌上的一盘饭",
+          "evidence": "research.md",
+          "frames": [
+            2923,
+            3187
+          ],
+          "visual": {
+            "target": "镜头回到桌上的一盘饭",
+            "action": "镜头回到桌上的一盘饭",
+            "payoff": "镜头回到桌上的一盘饭"
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "serve-answer",
+          "kind": "answer",
+          "frames": [
+            2923,
+            2927
+          ],
+          "description": "镜头回到桌上的一盘饭",
+          "opening": false
+        }
+      ]
+    }
+  },
+  "creative": {
+    "question": "微波炉转了这么久，为什么加热还不均匀？",
+    "phenomenon": "同一盘食物的不同位置受热不同。",
+    "decision": "始终追踪同一盘，从腔体强区转到两个食物位置的不同轨迹。",
+    "selection_domain": {
+      "primary": "电磁波、食物与转盘机构",
+      "basis": "始终追踪同一盘，从腔体强区转到两个食物位置的不同轨迹。",
+      "intended_audience": "认识物件并好奇于异常现象的观众"
+    },
+    "alternatives": [
+      {
+        "approach": "从名词和定义讲起",
+        "decision": "从实际现象进入因果"
+      }
+    ],
+    "research": {
+      "path": "research.md",
+      "sha256": "171192a0b562f0a0aba179c05d1e226c503553b3e3552a629a30423d9ffb6408"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "2fe5cc5e56df5e6e204cdf2bcb071f38c785dd683ceab90e6fab14a6536a0472"
+    },
+    "discoveries": [
+      {
+        "id": "oven",
+        "discovery": "同一盘的局部蒸汽",
+        "relevance": "同一盘的局部蒸汽",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "171192a0b562f0a0aba179c05d1e226c503553b3e3552a629a30423d9ffb6408",
+            "source": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+            "position": "同一盘的局部蒸汽"
+          }
+        ]
+      },
+      {
+        "id": "still",
+        "discovery": "盘不转时位置固定，图中橙色强区和食物位置可对应",
+        "relevance": "盘不转时位置固定，图中橙色强区和食物位置可对应",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "171192a0b562f0a0aba179c05d1e226c503553b3e3552a629a30423d9ffb6408",
+            "source": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+            "position": "盘不转时位置固定，图中橙色强区和食物位置可对应"
+          }
+        ]
+      },
+      {
+        "id": "reflect",
+        "discovery": "代表性折线路径在金属炉壁反射",
+        "relevance": "代表性折线路径在金属炉壁反射",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "171192a0b562f0a0aba179c05d1e226c503553b3e3552a629a30423d9ffb6408",
+            "source": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+            "position": "代表性折线路径在金属炉壁反射"
+          }
+        ]
+      },
+      {
+        "id": "waves",
+        "discovery": "反向传播的两个波分量相加，深浅变化留在固定位置",
+        "relevance": "反向传播的两个波分量相加，深浅变化留在固定位置",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "171192a0b562f0a0aba179c05d1e226c503553b3e3552a629a30423d9ffb6408",
+            "source": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+            "position": "反向传播的两个波分量相加，深浅变化留在固定位置"
+          }
+        ]
+      },
+      {
+        "id": "field",
+        "discovery": "回到同一圆盘和固定通道",
+        "relevance": "回到同一圆盘和固定通道",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "171192a0b562f0a0aba179c05d1e226c503553b3e3552a629a30423d9ffb6408",
+            "source": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+            "position": "回到同一圆盘和固定通道"
+          }
+        ]
+      },
+      {
+        "id": "orbit",
+        "discovery": "标记的盘边食物轮流进入和离开强区",
+        "relevance": "标记的盘边食物轮流进入和离开强区",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "171192a0b562f0a0aba179c05d1e226c503553b3e3552a629a30423d9ffb6408",
+            "source": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+            "position": "标记的盘边食物轮流进入和离开强区"
+          }
+        ]
+      },
+      {
+        "id": "center",
+        "discovery": "同一转盘上，中心位置几乎不动",
+        "relevance": "同一转盘上，中心位置几乎不动",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "171192a0b562f0a0aba179c05d1e226c503553b3e3552a629a30423d9ffb6408",
+            "source": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+            "position": "同一转盘上，中心位置几乎不动"
+          }
+        ]
+      },
+      {
+        "id": "slice",
+        "discovery": "剖开食物后看到内部受热深浅",
+        "relevance": "剖开食物后看到内部受热深浅",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "171192a0b562f0a0aba179c05d1e226c503553b3e3552a629a30423d9ffb6408",
+            "source": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+            "position": "剖开食物后看到内部受热深浅"
+          }
+        ]
+      },
+      {
+        "id": "stirrer",
+        "discovery": "上方模式搅拌器与下方转盘用不同运动",
+        "relevance": "上方模式搅拌器与下方转盘用不同运动",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "171192a0b562f0a0aba179c05d1e226c503553b3e3552a629a30423d9ffb6408",
+            "source": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+            "position": "上方模式搅拌器与下方转盘用不同运动"
+          }
+        ]
+      },
+      {
+        "id": "serve",
+        "discovery": "镜头回到桌上的一盘饭",
+        "relevance": "镜头回到桌上的一盘饭",
+        "limitations": "片中动画为原理或外观复建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "171192a0b562f0a0aba179c05d1e226c503553b3e3552a629a30423d9ffb6408",
+            "source": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+            "position": "镜头回到桌上的一盘饭"
+          }
+        ]
+      }
+    ],
+    "operations": {
+      "observations": [],
+      "uncertainty": "真实观众理解与归因关注 UNKNOWN。",
+      "hypothesis": "可追踪的对照能让观众把现象和解释连起来。",
+      "verification": "发布后看 24、72、168 小时同龄归因关注、分享和收藏。",
+      "shot_ids": [
+        "oven",
+        "orbit",
+        "center",
+        "serve"
+      ]
+    }
+  },
+  "sounds": []
+}

@@ -1,0 +1,112 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "171192a0b562f0a0aba179c05d1e226c503553b3e3552a629a30423d9ffb6408"
+  },
+  "claims": {
+    "orbit": {
+      "source": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+      "quote": "为边缘食物和近中心食物分别画出实际绕轴路径",
+      "expectation": "为边缘食物和近中心食物分别画出实际绕轴路径"
+    }
+  },
+  "shots": {
+    "54b0fc7b74fe6f0012259ec18e701fdacab8771c2aee3d33e26b6fd13c7dbcb5": {
+      "kind": "display",
+      "basis": "同一盘的局部蒸汽"
+    },
+    "50747adfb11fc0dcdd38287946e32eb5c838b08ad5d5cc017d505a74bad3a663": {
+      "kind": "display",
+      "basis": "盘不转时位置固定，图中橙色强区和食物位置可对应"
+    },
+    "6b3f74200dacb9f1eb79ce13e672e61f94720fe7bf35a8e2bd968bd76a24386c": {
+      "kind": "display",
+      "basis": "代表性折线路径在金属炉壁反射"
+    },
+    "d2213daf36ecaae835e2da6164c122c6c01965369f5c1370010d2a64d0e4c0c9": {
+      "kind": "display",
+      "basis": "反向传播的两个波分量相加，深浅变化留在固定位置"
+    },
+    "eeaf0b520cb5e51bd997cb2b25a4a80f46ea7237337c9e824aca7bbdef7c2877": {
+      "kind": "display",
+      "basis": "回到同一圆盘和固定通道"
+    },
+    "33ac2aaa72b4a1bc83ec24ba9e1c68bb82456ab5f453de762ee4e165f2667184": {
+      "kind": "core",
+      "relations": {
+        "orbit": {
+          "channels": [
+            "angle",
+            "center",
+            "edge"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "angle": [
+                  0,
+                  0.04
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "angle": [
+                  6.15,
+                  6.29
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "49546d30805e12dda5cc4b7542a060eedc870f1afcc2a771e9b81632dddd69b7": {
+      "kind": "core",
+      "relations": {
+        "orbit": {
+          "channels": [
+            "angle",
+            "center",
+            "edge"
+          ],
+          "source_events": [
+            {
+              "ranges": {
+                "angle": [
+                  0,
+                  0.04
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "angle": [
+                  6.15,
+                  6.29
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "6e4835648b9ad072279b47183c46f4833996a54fb4930c2047a1c34ecfc4fe57": {
+      "kind": "display",
+      "basis": "剖开食物后看到内部受热深浅"
+    },
+    "094781f41124bfba75225bf7da94b8f8a466202aff6c447e5ba3c08ce1e752b8": {
+      "kind": "display",
+      "basis": "上方模式搅拌器与下方转盘用不同运动"
+    },
+    "1772957ef458ea2392459a844ba681803eda3ca3fa74fb98888fd4e6f0e789ac": {
+      "kind": "display",
+      "basis": "镜头回到桌上的一盘饭"
+    }
+  },
+  "verifier_sha256": "7aca82a1e366fc129dbe2a7004778a4a29a52be5813d7d374255e05e7970d33d"
+}

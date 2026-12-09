@@ -1,0 +1,204 @@
+{
+  "title": "台北一零一为什么要吊一颗会晃的钢球？",
+  "output": "taipei-damper.mp4",
+  "composition": "ffmpeg",
+  "formal_duration_version": 3,
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 5,
+  "ending_start_frame": 2505,
+  "shots": [
+    {
+      "id": "city",
+      "frames": 368,
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          12.206666666666667,
+          "台北 101"
+        ]
+      ]
+    },
+    {
+      "id": "bare",
+      "frames": 330,
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          10.94,
+          "简化楼体 · 位移放大"
+        ]
+      ]
+    },
+    {
+      "id": "push",
+      "frames": 342,
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          11.34,
+          "相同初始推动 · 教学模型"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "coupled",
+      "frames": 265,
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          8.773333333333333,
+          "相同初始推动 · 教学模型"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "swing",
+      "frames": 313,
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          10.373333333333333,
+          "秋千 · 节奏参照"
+        ]
+      ]
+    },
+    {
+      "id": "oil",
+      "frames": 321,
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          10.639999999999999,
+          "主油压阻尼器"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "decay",
+      "frames": 268,
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          8.873333333333333,
+          "相同初始推动 · 位移放大"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "sphere",
+      "frames": 298,
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          9.873333333333333,
+          "钢球直径约 5.5 米"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "limit",
+      "frames": 276,
+      "scene": "scene.py",
+      "scene_shot": 8,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.05,
+          9.139999999999999,
+          "限位装置 · 连接示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "street",
+      "frames": 311,
+      "scene": "scene.py",
+      "scene_shot": 9,
+      "scene_inputs": [
+        "../creative_study_stage.py",
+        "../music-box-cylinder/stage.py",
+        "../../blender/cinematic.py"
+      ]
+    }
+  ]
+}
