@@ -1,8 +1,6 @@
 """Formal runtime applies to full edits and preserves historical tasks."""
 
 import json
-from contextlib import redirect_stdout
-from io import StringIO
 from pathlib import Path
 import subprocess
 from tempfile import TemporaryDirectory
@@ -108,30 +106,21 @@ class FormalDurationTests(unittest.TestCase):
     def test_default_episode_short_runtime_follows_authored_timeline(self):
         clip = self.root / 'film.mp4'
         clip.write_bytes(b'fixture')
-        # This mock assembly represents a single-shot shared visual episode.
-        clip.with_suffix('.mechanics.json').write_text(json.dumps({'cut_points': []}))
-        source = joint_timeline.binding(clip)
         (self.root / 'edit.json').write_text(json.dumps(
             {'output': clip.name, 'bgm': 'missing-in-fixture.flac', 'timeline': 'edit-timeline.json', 'shots': [{}]}))
         plan = dict(frame_count=60, shots=[dict(start_frame=0, end_frame=60)])
-        document = dict(creative={}, plan=plan)
-        preview = self.root / 'preview'
-        preview.mkdir()
-        (preview / 'audience-review.json').write_text(json.dumps({'media_sha256': source['sha256']}))
-        analysis = dict(media=source, picture_duration=2)
+        document = dict(plan=plan)
         with (patch.object(episode, 'load_joint_edit', return_value=(document, [{}])),
-              patch.object(episode.Synthesizer, 'engine_identity', return_value=(None, None, {})),
               patch.object(episode, 'measure_joint_narration', return_value={'speech': []}),
               patch.object(episode.episode_evidence, 'coverage', return_value=(None, None)),
               patch.object(episode, 'picture_sources'),
               patch.object(episode, 'assemble', return_value=clip) as assemble,
-              patch.object(pacing, 'producer_preview', return_value=analysis),
-              redirect_stdout(StringIO()) as messages):
+              patch.object(pacing, 'producer_preview') as preview):
             self.assertEqual(episode.produce(self.root, work_dir=self.root), clip)
-        self.assertEqual(assemble.call_count, 2)
+        preview.assert_not_called()
+        self.assertEqual(assemble.call_count, 1)
         self.assertIsNone(assemble.call_args.kwargs['preview_shots'])
         self.assertEqual(assemble.call_args.kwargs['duration_policy'], {})
-        self.assertNotIn('60 seconds', messages.getvalue())
 
     def test_encoded_short_formal_media_passes_existing_quality_checks(self):
         from scripts.produce import validate_video
