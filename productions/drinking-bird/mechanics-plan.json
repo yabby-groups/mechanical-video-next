@@ -1,0 +1,334 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "5904cf28302c040289380646510ba222239f6cc14846d6aaa68c9494457be2e8"
+  },
+  "verifier_sha256": "dee0382c40de1074f81c6d28c8c879d7b07ce3560e33aaf3d0473ddb5fa41dac",
+  "shots": {
+    "ab595fbb0285faa44696c3e62761da97310696f84536718b8198f6a75ecb47bf": {
+      "kind": "core",
+      "relations": {
+        "bird_cycle": {
+          "channels": [
+            "mouth_clearance",
+            "tube_span",
+            "belly_depth",
+            "contact"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "mouth_clearance": [
+                  -0.35,
+                  -0.1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "contact": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "92f7487dd128f7d0c23f53117e2e8be9ed21ac5136af70b7d28bdcdd50534598": {
+      "kind": "core",
+      "relations": {
+        "bird_cycle": {
+          "channels": [
+            "mouth_clearance",
+            "tube_span",
+            "belly_depth",
+            "contact"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "mouth_clearance": [
+                  -0.35,
+                  -0.2
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "c1e5597091655767d6858fe05411881d9846d2ee2073ea88886d548ffcf06a89": {
+      "kind": "core",
+      "relations": {
+        "bird_cycle": {
+          "channels": [
+            "mouth_clearance",
+            "tube_span",
+            "belly_depth",
+            "contact"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "contact": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "faddaa08ca946b3c2d0d0ae10c50c164f68cdda3abc481e35bf5c2d690ee7fb9": {
+      "kind": "core",
+      "relations": {
+        "bird_cycle": {
+          "channels": [
+            "mouth_clearance",
+            "tube_span",
+            "belly_depth",
+            "contact"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "mouth_clearance": [
+                  -0.35,
+                  -0.2
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "1474be2288d675095c6f0e494a2195a9bb3c7ef104abdc1db1a4f37d4d134a67": {
+      "kind": "auxiliary",
+      "basis": "毛毡与水蒸发微距图示"
+    },
+    "38a57a7801d4b1daa9249c193f2fa80ca080fca14fe5eeffa026ac1eaa3a3d5f": {
+      "kind": "core",
+      "relations": {
+        "bird_cycle": {
+          "channels": [
+            "mouth_clearance",
+            "tube_span",
+            "belly_depth",
+            "contact"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "tube_span": [
+                  0.003,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "tube_span": [
+                  0.5,
+                  1.0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "a4ae0f0699981ba65669fe32b916a767f3b54471c0d660482963d4695e35e325": {
+      "kind": "core",
+      "relations": {
+        "bird_cycle": {
+          "channels": [
+            "mouth_clearance",
+            "tube_span",
+            "belly_depth",
+            "contact"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "tube_span": [
+                  0.65,
+                  1.0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "tube_span": [
+                  1.6,
+                  2.0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "81d6e81fe79b53cdfbe7fb0bb6c1aa2fb565624e10f7c0a0aa7d3f1339d51ee2": {
+      "kind": "core",
+      "relations": {
+        "bird_cycle": {
+          "channels": [
+            "mouth_clearance",
+            "tube_span",
+            "belly_depth",
+            "contact"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "mouth_clearance": [
+                  -0.3,
+                  -0.1
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "4d174abe2d9e05f2461120a30308bb45c041dc170b11118d167c6427c49bd979": {
+      "kind": "core",
+      "relations": {
+        "bird_cycle": {
+          "channels": [
+            "mouth_clearance",
+            "tube_span",
+            "belly_depth",
+            "contact"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "mouth_clearance": [
+                  -0.04,
+                  -0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "mouth_clearance": [
+                  0.05,
+                  0.17
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "ba632c1765dd0b1f08b77bfc7d78ee4f0758baf2758f74e0afd8779392cef4b9": {
+      "kind": "core",
+      "relations": {
+        "bird_cycle": {
+          "channels": [
+            "mouth_clearance",
+            "tube_span",
+            "belly_depth",
+            "contact"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "mouth_clearance": [
+                  0.04,
+                  0.18
+                ],
+                "contact": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "mouth_clearance": [
+                  -0.31,
+                  -0.18
+                ],
+                "tube_span": [
+                  0.002,
+                  0.02
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "a34ee144b0ec5bcd9c22c31c14f517660d1a5ef0645b1c16e20d0915a301ad35": {
+      "kind": "auxiliary",
+      "basis": "干湿空气的定性对照"
+    },
+    "383386ee359051a8574550879a39ae5b573eb64a16277cb6d58a1b2d691bead5": {
+      "kind": "auxiliary",
+      "basis": "蒸发冷却联系与泛型冷却塔外景"
+    },
+    "e539069a9f32a1cf02b02dec434c2d2e707f4dfb4edc3c64673276f23ed03bc5": {
+      "kind": "core",
+      "relations": {
+        "bird_cycle": {
+          "channels": [
+            "mouth_clearance",
+            "tube_span",
+            "belly_depth",
+            "contact"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "contact": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "tube_span": [
+                  0.002,
+                  0.02
+                ],
+                "mouth_clearance": [
+                  -0.34,
+                  -0.18
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  },
+  "claims": {
+    "bird_cycle": {
+      "source": "https://en.wikipedia.org/wiki/Drinking_bird",
+      "quote": "鸟向前倾后，管下口露出腹部液面，气体通路打开，液体随后回流。",
+      "expectation": "鸟向前倾后，管下口露出腹部液面，气体通路打开，液体随后回流。"
+    }
+  }
+}

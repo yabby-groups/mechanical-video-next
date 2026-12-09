@@ -1,0 +1,172 @@
+{
+  "title": "给这只鸟一杯水，它为什么总在鞠躬？",
+  "output": "drinking-bird.mp4",
+  "composition": "ffmpeg",
+  "visual_pipeline": 1,
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "shots": [
+    {
+      "id": "dusk",
+      "frames": 102,
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "belly",
+      "frames": 135,
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "cup",
+      "frames": 129,
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "section",
+      "frames": 144,
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "evaporation",
+      "frames": 231,
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ]
+    },
+    {
+      "id": "pressure",
+      "frames": 297,
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "climb",
+      "frames": 234,
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "swing",
+      "frames": 234,
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "mouth",
+      "frames": 162,
+      "scene": "scene.py",
+      "scene_shot": 8,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "return",
+      "frames": 314,
+      "scene": "scene.py",
+      "scene_shot": 9,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "air",
+      "frames": 289,
+      "scene": "scene.py",
+      "scene_shot": 10,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ]
+    },
+    {
+      "id": "tower",
+      "frames": 297,
+      "scene": "scene.py",
+      "scene_shot": 11,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ]
+    },
+    {
+      "id": "epilogue",
+      "frames": 562,
+      "scene": "epilogue.py",
+      "scene_shot": 12,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

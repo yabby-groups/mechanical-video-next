@@ -1,0 +1,402 @@
+{
+  "plan": {
+    "frame_count": 3130,
+    "shots": [
+      {
+        "id": "dusk",
+        "start_frame": 0,
+        "end_frame": 102,
+        "source_start_frame": 0
+      },
+      {
+        "id": "belly",
+        "start_frame": 102,
+        "end_frame": 237,
+        "source_start_frame": 0
+      },
+      {
+        "id": "cup",
+        "start_frame": 237,
+        "end_frame": 366,
+        "source_start_frame": 0
+      },
+      {
+        "id": "section",
+        "start_frame": 366,
+        "end_frame": 510,
+        "source_start_frame": 0
+      },
+      {
+        "id": "evaporation",
+        "start_frame": 510,
+        "end_frame": 741,
+        "source_start_frame": 0
+      },
+      {
+        "id": "pressure",
+        "start_frame": 741,
+        "end_frame": 1038,
+        "source_start_frame": 0
+      },
+      {
+        "id": "climb",
+        "start_frame": 1038,
+        "end_frame": 1272,
+        "source_start_frame": 0
+      },
+      {
+        "id": "swing",
+        "start_frame": 1272,
+        "end_frame": 1506,
+        "source_start_frame": 0
+      },
+      {
+        "id": "mouth",
+        "start_frame": 1506,
+        "end_frame": 1668,
+        "source_start_frame": 0
+      },
+      {
+        "id": "return",
+        "start_frame": 1668,
+        "end_frame": 1982,
+        "source_start_frame": 0
+      },
+      {
+        "id": "air",
+        "start_frame": 1982,
+        "end_frame": 2271,
+        "source_start_frame": 0
+      },
+      {
+        "id": "tower",
+        "start_frame": 2271,
+        "end_frame": 2568,
+        "source_start_frame": 0
+      },
+      {
+        "id": "epilogue",
+        "start_frame": 2568,
+        "end_frame": 3130,
+        "source_start_frame": 0
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "给这只鸟一杯水，它就会不停地鞠躬。奇怪的是，杯里的水根本没进它的肚子。",
+        "start_frame": 6,
+        "deadline_frame": 215,
+        "knowledge_ids": [
+          "line-01"
+        ],
+        "subtitles": [
+          {
+            "text": "给这只鸟一杯水，",
+            "offset_samples": 0
+          },
+          {
+            "text": "它就会不停地鞠躬。",
+            "offset_samples": 72684
+          },
+          {
+            "text": "奇怪的是，",
+            "offset_samples": 161170
+          },
+          {
+            "text": "杯里的水根本没进它的肚子。",
+            "offset_samples": 210153
+          }
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "动手之前，我们先分清两种液体。嘴边湿的是杯里的水。肚子里那团有颜色的液体，封在玻璃里面。",
+        "start_frame": 221,
+        "deadline_frame": 451,
+        "knowledge_ids": [
+          "line-02"
+        ],
+        "subtitles": [
+          {
+            "text": "动手之前，",
+            "offset_samples": 0
+          },
+          {
+            "text": "我们先分清两种液体。",
+            "offset_samples": 42675
+          },
+          {
+            "text": "嘴边湿的是杯里的水。",
+            "offset_samples": 126648
+          },
+          {
+            "text": "肚子里那团有颜色的液体，",
+            "offset_samples": 210620
+          },
+          {
+            "text": "封在玻璃里面。",
+            "offset_samples": 301476
+          }
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "湿鸟头就像刚洗完的手。水一蒸发，就从头上带走热量。空气越干，通常蒸发得越快。",
+        "start_frame": 457,
+        "deadline_frame": 707,
+        "knowledge_ids": [
+          "line-03"
+        ],
+        "subtitles": [
+          {
+            "text": "湿鸟头就像刚洗完的手。",
+            "offset_samples": 0
+          },
+          {
+            "text": "水一蒸发，",
+            "offset_samples": 111082
+          },
+          {
+            "text": "就从头上带走热量。",
+            "offset_samples": 163257
+          },
+          {
+            "text": "空气越干，",
+            "offset_samples": 257509
+          },
+          {
+            "text": "通常蒸发得越快。",
+            "offset_samples": 309684
+          }
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "接下来，凉一点的鸟头里，有一部分蒸气凝成液体。上面的压强降下来，下面较暖的蒸气就把彩色液体往上推。",
+        "start_frame": 716,
+        "deadline_frame": 993,
+        "knowledge_ids": [
+          "line-04"
+        ],
+        "subtitles": [
+          {
+            "text": "接下来，",
+            "offset_samples": 0
+          },
+          {
+            "text": "凉一点的鸟头里，",
+            "offset_samples": 40086
+          },
+          {
+            "text": "有一部分蒸气凝成液体。",
+            "offset_samples": 111008
+          },
+          {
+            "text": "上面的压强降下来，",
+            "offset_samples": 212766
+          },
+          {
+            "text": "下面较暖的蒸气就把彩色液体往上推。",
+            "offset_samples": 291397
+          }
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "那根细管和吸管很像。区别在于，你喝水时靠嘴降低压强，这只鸟靠降温。液体越往上，鸟就越容易向前倒。",
+        "start_frame": 999,
+        "deadline_frame": 1314,
+        "knowledge_ids": [
+          "line-05"
+        ],
+        "subtitles": [
+          {
+            "text": "那根细管和吸管很像。",
+            "offset_samples": 0
+          },
+          {
+            "text": "区别在于，",
+            "offset_samples": 104715
+          },
+          {
+            "text": "你喝水时靠嘴降低压强，",
+            "offset_samples": 157931
+          },
+          {
+            "text": "这只鸟靠降温。",
+            "offset_samples": 262646
+          },
+          {
+            "text": "液体越往上，",
+            "offset_samples": 341611
+          },
+          {
+            "text": "鸟就越容易向前倒。",
+            "offset_samples": 403410
+          }
+        ]
+      },
+      {
+        "id": "line-06",
+        "text": "倒下去以后，才发生最妙的一步。细管跟着身体转，下口就从液体里露了出来。气体钻进管子，两边的压强重新接近。",
+        "start_frame": 1320,
+        "deadline_frame": 1706,
+        "knowledge_ids": [
+          "line-06"
+        ],
+        "subtitles": [
+          {
+            "text": "倒下去以后，",
+            "offset_samples": 0
+          },
+          {
+            "text": "才发生最妙的一步。",
+            "offset_samples": 71097
+          },
+          {
+            "text": "细管跟着身体转，",
+            "offset_samples": 181691
+          },
+          {
+            "text": "下口就从液体里露了出来。",
+            "offset_samples": 272537
+          },
+          {
+            "text": "气体钻进管子，",
+            "offset_samples": 412756
+          },
+          {
+            "text": "两边的压强重新接近。",
+            "offset_samples": 493727
+          }
+        ]
+      },
+      {
+        "id": "line-07",
+        "text": "彩色液体顺着细管流回肚子，鸟又站直了。就在低头的那一刻，鸟嘴也沾上了下一轮要用的水。",
+        "start_frame": 1715,
+        "deadline_frame": 2005,
+        "knowledge_ids": [
+          "line-07"
+        ],
+        "subtitles": [
+          {
+            "text": "彩色液体顺着细管流回肚子，",
+            "offset_samples": 0
+          },
+          {
+            "text": "鸟又站直了。",
+            "offset_samples": 134085
+          },
+          {
+            "text": "就在低头的那一刻，",
+            "offset_samples": 211515
+          },
+          {
+            "text": "鸟嘴也沾上了下一轮要用的水。",
+            "offset_samples": 307830
+          }
+        ]
+      },
+      {
+        "id": "line-08",
+        "text": "所以，要让它慢下来，连鸟都不用碰。只要周围空气够潮，鸟头上的水就蒸发得慢，冷却也弱。",
+        "start_frame": 2011,
+        "deadline_frame": 2309,
+        "knowledge_ids": [
+          "line-08"
+        ],
+        "subtitles": [
+          {
+            "text": "所以，",
+            "offset_samples": 0
+          },
+          {
+            "text": "要让它慢下来，",
+            "offset_samples": 38836
+          },
+          {
+            "text": "连鸟都不用碰。",
+            "offset_samples": 114659
+          },
+          {
+            "text": "只要周围空气够潮，",
+            "offset_samples": 199729
+          },
+          {
+            "text": "鸟头上的水就蒸发得慢，",
+            "offset_samples": 294046
+          },
+          {
+            "text": "冷却也弱。",
+            "offset_samples": 406856
+          }
+        ]
+      },
+      {
+        "id": "line-09",
+        "text": "发电厂也借蒸发把热量带走，所以有些冷却塔顶上会飘出白雾。看得见的白雾，是水蒸气遇冷形成的小水滴。",
+        "start_frame": 2315,
+        "deadline_frame": 2610,
+        "knowledge_ids": [
+          "line-09"
+        ],
+        "subtitles": [
+          {
+            "text": "发电厂也借蒸发把热量带走，",
+            "offset_samples": 0
+          },
+          {
+            "text": "所以有些冷却塔顶上会飘出白雾。",
+            "offset_samples": 121394
+          },
+          {
+            "text": "看得见的白雾，",
+            "offset_samples": 268436
+          },
+          {
+            "text": "是水蒸气遇冷形成的小水滴。",
+            "offset_samples": 338537
+          }
+        ]
+      },
+      {
+        "id": "line-10",
+        "text": "冷却塔用蒸发散热。这只鸟却把同样的降温，变成了一次鞠躬。再看它最后喝这一口，真正从杯里取走的，只是下一轮用来蒸发的水。",
+        "start_frame": 2619,
+        "deadline_frame": 3010,
+        "knowledge_ids": [
+          "line-10"
+        ],
+        "subtitles": [
+          {
+            "text": "冷却塔用蒸发散热。",
+            "offset_samples": 0
+          },
+          {
+            "text": "这只鸟却把同样的降温，",
+            "offset_samples": 100683
+          },
+          {
+            "text": "变成了一次鞠躬。",
+            "offset_samples": 210357
+          },
+          {
+            "text": "再看它最后喝这一口，",
+            "offset_samples": 302050
+          },
+          {
+            "text": "真正从杯里取走的，",
+            "offset_samples": 402734
+          },
+          {
+            "text": "只是下一轮用来蒸发的水。",
+            "offset_samples": 494428
+          }
+        ]
+      }
+    ],
+    "actions": []
+  }
+}
