@@ -1,0 +1,51 @@
+[
+  {
+    "platform": "douyin",
+    "account_id": "君哥拆机器",
+    "video_id": "7702807987345214754",
+    "published_at": "2026-10-31T20:29:12+08:00",
+    "duration_seconds": 107.143,
+    "format": "video",
+    "content_family": "机械系列",
+    "topic_id": "corexy",
+    "topic": "Voron CoreXY XY 传动",
+    "title": "只转一台电机，喷头竟然斜着走？",
+    "source_url": "https://creator.douyin.com/creator-micro/work-management/work-detail/7702807987345214754",
+    "observed_at": "2026-11-01T12:56:44.530Z",
+    "views": 9138,
+    "attributed_followers": 14,
+    "likes": 125,
+    "comments": 14,
+    "shares": 13,
+    "saves": 77,
+    "completion_rate": 0.026,
+    "bounce_2s": 0.2871,
+    "observation_basis": "运营仓库 07_运营/douyin-posts.json，MECH_EP03，11 月 1 日晚 followup_snapshot"
+  },
+  {
+    "platform": "douyin",
+    "account_id": "君哥拆机器",
+    "video_id": "7702807987345214754",
+    "published_at": "2026-10-31T20:29:12+08:00",
+    "duration_seconds": 107.143,
+    "format": "video",
+    "content_family": "机械系列",
+    "topic_id": "corexy",
+    "topic": "Voron CoreXY XY 传动",
+    "title": "只转一台电机，喷头竟然斜着走？",
+    "source_url": "https://creator.douyin.com/creator-micro/work-management/work-detail/7702807987345214754",
+    "observed_at": "2026-11-03T12:59:15.625Z",
+    "views": null,
+    "attributed_followers": 24,
+    "likes": 263,
+    "comments": 24,
+    "shares": 31,
+    "saves": 150,
+    "completion_rate": 0.0254,
+    "bounce_2s": 0.291,
+    "unmapped_fields": {
+      "播放量显示": "1.8万"
+    },
+    "observation_basis": "运营仓库 07_运营/douyin-posts.json，MECH_EP03，11 月 3 日 review_snapshot"
+  }
+]
