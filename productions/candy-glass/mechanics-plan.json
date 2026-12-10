@@ -1,0 +1,226 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "6127cc6f3fce4d9e55f065518cc27e5f2584cf500c13a56e420f7ba5e6461b0e"
+  },
+  "verifier_sha256": "67f451f00aadf491909cb2399724792ecfa003b42a6c90630b5817dc0875962e",
+  "claims": {
+    "tap": {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214042/",
+      "quote": "探针敲破红串表面的薄片，白串上的糖粒仍可见。",
+      "expectation": "探针敲破红串表面的薄片，白串上的糖粒仍可见。"
+    },
+    "dip": {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214042/",
+      "quote": "山楂没入糖浆时滚动，提起后带走一层糖浆。",
+      "expectation": "山楂没入糖浆时滚动，提起后带走一层糖浆。"
+    },
+    "frost": {
+      "source": "https://annex.exploratorium.edu/cooking/candy/sugar.html",
+      "quote": "小晶粒从糖衣中长出来。",
+      "expectation": "小晶粒从糖衣中长出来。"
+    },
+    "uptake": {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214042/",
+      "quote": "右侧糖壳吸收空气中的水。",
+      "expectation": "右侧糖壳吸收空气中的水。"
+    },
+    "response": {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214042/",
+      "quote": "碎片掉落，潮湿糖壳拉丝。",
+      "expectation": "碎片掉落，潮湿糖壳拉丝。"
+    }
+  },
+  "shots": {
+    "b1352639a8c9482cf4a36fd7fc9bf450e4a8220a2db1d8bdd810d0f4b2f7e9af": {
+      "kind": "core",
+      "relations": {
+        "tap": {
+          "channels": [
+            "release",
+            "gap"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "release": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "release": [
+                  1,
+                  1
+                ],
+                "gap": [
+                  0.58,
+                  0.76
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "61ab10ccbb55e0f65f7dd42ec6e70bfe7d3dfa4caaa6962a91601090df06603d": {
+      "kind": "core",
+      "relations": {
+        "dip": {
+          "channels": [
+            "gap",
+            "coating"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "gap": [
+                  -0.4,
+                  -0.16
+                ],
+                "coating": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "gap": [
+                  0.68,
+                  1.1
+                ],
+                "coating": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "0109b2d7f592c50bd652184e48cdc8fab17d13ffd6b88e69108409a306b6e46d": {
+      "kind": "auxiliary",
+      "basis": "分子和光路的教学示意或食物近景。"
+    },
+    "abca6279567c6037377ad227ee2e3e0f012501a63e34756f4fc8207f957061a3": {
+      "kind": "core",
+      "relations": {
+        "frost": {
+          "channels": [
+            "crystals"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "crystals": [
+                  0,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "crystals": [
+                  0.98,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "7d9184b31ce2c765a807050153d4509d6724cc3811ad3cdd61458c8ff2313223": {
+      "kind": "auxiliary",
+      "basis": "分子和光路的教学示意或食物近景。"
+    },
+    "43994e383584eda0e2d6ec3c70a995eadcb22e97d1d47182f7ff16f39445d865": {
+      "kind": "core",
+      "relations": {
+        "uptake": {
+          "channels": [
+            "airborne"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "airborne": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "airborne": [
+                  3,
+                  22
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "airborne": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "a4c4cd1d9bbeffeac1988dd22bfc91bf5024f73862c309ad385d5129319bbd1c": {
+      "kind": "core",
+      "relations": {
+        "response": {
+          "channels": [
+            "gap",
+            "strand"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "gap": [
+                  0,
+                  0.02
+                ],
+                "strand": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "strand": [
+                  0.46,
+                  0.63
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "a4d079d64b70d36123d559552efcca192549076a8d378ffa390eb15ce2ad59eb": {
+      "kind": "auxiliary",
+      "basis": "分子和光路的教学示意或食物近景。"
+    }
+  }
+}
