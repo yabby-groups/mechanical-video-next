@@ -1,0 +1,534 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-10T12:43:31.684033+08:00",
+  "signals": [
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "巴萨2:1曼城",
+      "original": "巴萨2:1曼城",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=%E5%B7%B4%E8%90%A82%3A1%E6%9B%BC%E5%9F%8E&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 1,
+        "index_display": "1182.3万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "第十六届中国航展",
+      "original": "第十六届中国航展",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 2,
+        "index_display": "1157.4万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "我国持续推进高水平对外开放",
+      "original": "我国持续推进高水平对外开放",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=%E6%88%91%E5%9B%BD%E6%8C%81%E7%BB%AD%E6%8E%A8%E8%BF%9B%E9%AB%98%E6%B0%B4%E5%B9%B3%E5%AF%B9%E5%A4%96%E5%BC%80%E6%94%BE&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 3,
+        "index_display": "1143.7万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "拜仁3:5不敌布拉格斯拉维亚",
+      "original": "拜仁3:5不敌布拉格斯拉维亚",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=%E6%8B%9C%E4%BB%813%3A5%E4%B8%8D%E6%95%8C%E5%B8%83%E6%8B%89%E6%A0%BC%E6%96%AF%E6%8B%89%E7%BB%B4%E4%BA%9A&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 4,
+        "index_display": "1101.2万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "苹果糖成新晋热门甜品",
+      "original": "苹果糖成新晋热门甜品",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=%E8%8B%B9%E6%9E%9C%E7%B3%96%E6%88%90%E6%96%B0%E6%99%8B%E7%83%AD%E9%97%A8%E7%94%9C%E5%93%81&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 5,
+        "index_display": "1039.0万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "WTT香港总决赛今日开赛",
+      "original": "WTT香港总决赛今日开赛",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=WTT%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E4%BB%8A%E6%97%A5%E5%BC%80%E8%B5%9B&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 6,
+        "index_display": "1030.3万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "单县鸡汤羊油饼烟火气十足",
+      "original": "单县鸡汤羊油饼烟火气十足",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=%E5%8D%95%E5%8E%BF%E9%B8%A1%E6%B1%A4%E7%BE%8A%E6%B2%B9%E9%A5%BC%E7%83%9F%E7%81%AB%E6%B0%94%E5%8D%81%E8%B6%B3&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 7,
+        "index_display": "918.7万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "杨瀚森有望13日对阵老鹰复出",
+      "original": "杨瀚森有望13日对阵老鹰复出",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=%E6%9D%A8%E7%80%9A%E6%A3%AE%E6%9C%89%E6%9C%9B13%E6%97%A5%E5%AF%B9%E9%98%B5%E8%80%81%E9%B9%B0%E5%A4%8D%E5%87%BA&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 8,
+        "index_display": "917.5万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "热爱生活的人永远闪闪发光",
+      "original": "热爱生活的人永远闪闪发光",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=%E7%83%AD%E7%88%B1%E7%94%9F%E6%B4%BB%E7%9A%84%E4%BA%BA%E6%B0%B8%E8%BF%9C%E9%97%AA%E9%97%AA%E5%8F%91%E5%85%89&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 9,
+        "index_display": "916.6万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "郭朴巴黎赛场复刻星爷名场面",
+      "original": "郭朴巴黎赛场复刻星爷名场面",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=%E9%83%AD%E6%9C%B4%E5%B7%B4%E9%BB%8E%E8%B5%9B%E5%9C%BA%E5%A4%8D%E5%88%BB%E6%98%9F%E7%88%B7%E5%90%8D%E5%9C%BA%E9%9D%A2&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 10,
+        "index_display": "914.1万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "国防部称台湾问题不容外人置喙",
+      "original": "国防部称台湾问题不容外人置喙",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=%E5%9B%BD%E9%98%B2%E9%83%A8%E7%A7%B0%E5%8F%B0%E6%B9%BE%E9%97%AE%E9%A2%98%E4%B8%8D%E5%AE%B9%E5%A4%96%E4%BA%BA%E7%BD%AE%E5%96%99&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 1,
+        "index_display": "876.5万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "TE VIT对阵JDG GEN",
+      "original": "TE VIT对阵JDG GEN",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=TE%20VIT%E5%AF%B9%E9%98%B5JDG%20GEN&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 2,
+        "index_display": "868.8万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "胡军带儿子康康观看珠海航展",
+      "original": "胡军带儿子康康观看珠海航展",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=%E8%83%A1%E5%86%9B%E5%B8%A6%E5%84%BF%E5%AD%90%E5%BA%B7%E5%BA%B7%E8%A7%82%E7%9C%8B%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 3,
+        "index_display": "828.4万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "云顶S19全屏毒素烈娜塔怎么玩",
+      "original": "云顶S19全屏毒素烈娜塔怎么玩",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=%E4%BA%91%E9%A1%B6S19%E5%85%A8%E5%B1%8F%E6%AF%92%E7%B4%A0%E7%83%88%E5%A8%9C%E5%A1%94%E6%80%8E%E4%B9%88%E7%8E%A9&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 4,
+        "index_display": "826.7万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "国防部驳斥日方狡辩抵赖侵略历史",
+      "original": "国防部驳斥日方狡辩抵赖侵略历史",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=%E5%9B%BD%E9%98%B2%E9%83%A8%E9%A9%B3%E6%96%A5%E6%97%A5%E6%96%B9%E7%8B%A1%E8%BE%A9%E6%8A%B5%E8%B5%96%E4%BE%B5%E7%95%A5%E5%8E%86%E5%8F%B2&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 5,
+        "index_display": "781.1万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "台胞参观珠海航展感慨不断",
+      "original": "台胞参观珠海航展感慨不断",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=%E5%8F%B0%E8%83%9E%E5%8F%82%E8%A7%82%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E6%84%9F%E6%85%A8%E4%B8%8D%E6%96%AD&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 6,
+        "index_display": "779.4万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "U20亚洲杯抽签结果揭晓",
+      "original": "U20亚洲杯抽签结果揭晓",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=U20%E4%BA%9A%E6%B4%B2%E6%9D%AF%E6%8A%BD%E7%AD%BE%E7%BB%93%E6%9E%9C%E6%8F%AD%E6%99%93&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 7,
+        "index_display": "777.9万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "梁杰财之死有哪些问题值得追问",
+      "original": "梁杰财之死有哪些问题值得追问",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=%E6%A2%81%E6%9D%B0%E8%B4%A2%E4%B9%8B%E6%AD%BB%E6%9C%89%E5%93%AA%E4%BA%9B%E9%97%AE%E9%A2%98%E5%80%BC%E5%BE%97%E8%BF%BD%E9%97%AE&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 8,
+        "index_display": "775.8万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "考研准考证打印注意事项",
+      "original": "考研准考证打印注意事项",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=%E8%80%83%E7%A0%94%E5%87%86%E8%80%83%E8%AF%81%E6%89%93%E5%8D%B0%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 9,
+        "index_display": "775.0万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "三问中国厨师梁杰财之死",
+      "original": "三问中国厨师梁杰财之死",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot?topic_name=%E4%B8%89%E9%97%AE%E4%B8%AD%E5%9B%BD%E5%8E%A8%E5%B8%88%E6%A2%81%E6%9D%B0%E8%B4%A2%E4%B9%8B%E6%AD%BB&source=creator",
+      "observed_at": "2026-12-10T04:36:44.020Z",
+      "expires_at": "2026-12-11T04:36:44.020Z",
+      "metrics": {
+        "rank": 10,
+        "index_display": "774.4万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "key": "7698744634050186505",
+      "platform": "douyin",
+      "type": "peer_work",
+      "original": "糖葫芦一进屋，为什么就化了？",
+      "url": "https://www.douyin.com/video/7698744634050186505",
+      "scope": "旧同题科普，2026-10-20 21:41。",
+      "observed_at": "2026-12-10T12:43:31.684033+08:00",
+      "credibility": "visible_work_page",
+      "metrics": {
+        "likes": 34,
+        "followers_at_capture": 345,
+        "followers_at_publication": "UNKNOWN",
+        "views": "UNKNOWN"
+      }
+    },
+    {
+      "key": "BV1gPCqz7EKc",
+      "platform": "bilibili",
+      "type": "peer_work",
+      "original": "一口糖葫芦，为什么先听见“咔嚓”？",
+      "url": "https://www.bilibili.com/video/BV1gPCqz7EKc/",
+      "scope": "B 站作品页，2026-12-09 19:00。",
+      "observed_at": "2026-12-10T12:43:31.684033+08:00",
+      "credibility": "visible_work_page",
+      "metrics": {
+        "views": 191,
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "key": "BV18oyfz5EGu",
+      "platform": "bilibili",
+      "type": "peer_work",
+      "original": "诡秘 我就吃一串冰糖葫芦",
+      "url": "https://www.bilibili.com/video/BV18oyfz5EGu/",
+      "scope": "B 站作品页，2026-11-24 16:14，播放保留展示精度。",
+      "observed_at": "2026-12-10T12:43:31.684033+08:00",
+      "credibility": "visible_work_page",
+      "metrics": {
+        "views_display": "6.8万",
+        "danmaku": 122,
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "key": "糖葫芦返潮",
+      "platform": "douyin",
+      "type": "search",
+      "original": "糖葫芦返潮",
+      "url": "https://www.douyin.com/search/%E7%B3%96%E8%91%AB%E8%8A%A6%E8%BF%94%E6%BD%AE",
+      "scope": "网页搜索可见商户反复谈发黏、塌糖，另有消费者询问预制糖衣；计数不可当作播放。",
+      "observed_at": "2026-12-10T12:43:31.684033+08:00",
+      "credibility": "visible_work_page",
+      "metrics": {
+        "search_volume": "UNKNOWN"
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "candy-glass",
+      "origin": "douyin_demand",
+      "signal_ids": [
+        "signal-4caec5a70d8cca3415201411",
+        "signal-adaada0ebd0c9bf203ffb2fa",
+        "signal-997e57978277bbb922d6417b",
+        "signal-41f7c41d7a6fee7748ab7395",
+        "signal-13fc2eb18db89fc33d70eb0d"
+      ],
+      "audience": "容易注意到日常细节、想知道原因的普通观众",
+      "conversion": "先摆出透明硬壳和白色糖霜，追踪同一种蔗糖形成两种结构，再看水分怎样让硬壳发黏。",
+      "feasibility": "硬糖综述及蔗糖结晶实验支持结构和吸湿机理。画面用教学模型。",
+      "disposition": "本轮制作",
+      "topic": {
+        "id": "candy-glass",
+        "name": "糖葫芦与糖雪球的糖衣",
+        "aliases": [],
+        "status": "researching",
+        "applications": [
+          "家居生活"
+        ],
+        "principles": [
+          "材料成形"
+        ],
+        "question": "同样用白糖，为什么一层像玻璃，一层像雪？",
+        "sources": [],
+        "audience": "容易注意到日常细节、想知道原因的普通观众",
+        "audience_evidence": "观察范围见本批次原始信号。",
+        "first_discovery": "先摆出透明硬壳和白色糖霜，追踪同一种蔗糖形成两种结构，再看水分怎样让硬壳发黏。",
+        "depth": [
+          "同样用白糖，为什么一层像玻璃，一层像雪？",
+          "先摆出透明硬壳和白色糖霜，追踪同一种蔗糖形成两种结构，再看水分怎样让硬壳发黏。"
+        ],
+        "technical_evidence": "硬糖综述及蔗糖结晶实验支持结构和吸湿机理。画面用教学模型。",
+        "production_risk": "硬糖综述及蔗糖结晶实验支持结构和吸湿机理。画面用教学模型。",
+        "portfolio_role": "探索",
+        "similar": [
+          {
+            "topic": "light-in-water",
+            "overlap": "熟悉现象与可见状态变化",
+            "new_value": "新材料或新用途，核心因果独立"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wingtip-condensation",
+      "origin": "douyin_demand",
+      "signal_ids": [
+        "signal-ddcc48f6e149c7f320946625"
+      ],
+      "audience": "容易注意到日常细节、想知道原因的普通观众",
+      "conversion": "从一条白线追到空气的局部降压与水滴。",
+      "feasibility": "航展为相邻热度；需区分翼尖凝结、喷烟和尾迹并核实实拍工况。",
+      "disposition": "保留研究",
+      "topic": {
+        "id": "wingtip-condensation",
+        "name": "机翼尖偶尔出现的白线",
+        "aliases": [],
+        "status": "researching",
+        "applications": [
+          "汽车交通"
+        ],
+        "principles": [
+          "流体机械"
+        ],
+        "question": "为什么机翼尖的白线有时突然消失？",
+        "sources": [],
+        "audience": "容易注意到日常细节、想知道原因的普通观众",
+        "audience_evidence": "观察范围见本批次原始信号。",
+        "first_discovery": "从一条白线追到空气的局部降压与水滴。",
+        "depth": [
+          "为什么机翼尖的白线有时突然消失？",
+          "从一条白线追到空气的局部降压与水滴。"
+        ],
+        "technical_evidence": "航展为相邻热度；需区分翼尖凝结、喷烟和尾迹并核实实拍工况。",
+        "production_risk": "航展为相邻热度；需区分翼尖凝结、喷烟和尾迹并核实实拍工况。",
+        "portfolio_role": "探索",
+        "similar": [
+          {
+            "topic": "light-in-water",
+            "overlap": "熟悉现象与可见状态变化",
+            "new_value": "新材料或新用途，核心因果独立"
+          }
+        ]
+      }
+    },
+    {
+      "id": "capillary-rise",
+      "origin": "original_exploration",
+      "signal_ids": [],
+      "audience": "容易注意到日常细节、想知道原因的普通观众",
+      "conversion": "相同水槽中的粗细透明管对照。",
+      "feasibility": "静态模型可核，灯芯连续供水需要独立的动态来源。",
+      "disposition": "保留探索",
+      "topic": {
+        "id": "capillary-rise",
+        "name": "细管里的毛细上升",
+        "aliases": [],
+        "status": "researching",
+        "applications": [
+          "家居生活"
+        ],
+        "principles": [
+          "流体机械"
+        ],
+        "question": "为什么水在细管里待得更高？",
+        "sources": [],
+        "audience": "容易注意到日常细节、想知道原因的普通观众",
+        "audience_evidence": "观察范围见本批次原始信号。",
+        "first_discovery": "相同水槽中的粗细透明管对照。",
+        "depth": [
+          "为什么水在细管里待得更高？",
+          "相同水槽中的粗细透明管对照。"
+        ],
+        "technical_evidence": "静态模型可核，灯芯连续供水需要独立的动态来源。",
+        "production_risk": "静态模型可核，灯芯连续供水需要独立的动态来源。",
+        "portfolio_role": "探索",
+        "similar": [
+          {
+            "topic": "light-in-water",
+            "overlap": "熟悉现象与可见状态变化",
+            "new_value": "新材料或新用途，核心因果独立"
+          }
+        ]
+      }
+    }
+  ]
+}

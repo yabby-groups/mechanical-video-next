@@ -1,0 +1,115 @@
+{
+  "version": 3,
+  "observed_at": "2026-12-10T12:43:31.684033+08:00",
+  "sources": {
+    "operations": {
+      "path": "../../docs/plans/operations-growth-review-20261208.md",
+      "sha256": "657034cef5e3e37ca3852adff5b34a0d12cca28ef203787a05253167973e172e"
+    },
+    "market": {
+      "path": "discovery-receipt.json",
+      "sha256": "f010c988c58406485d90500ef3339ed855b0f21a7e7d924632b4763e5c37a9b7"
+    }
+  },
+  "observations": [],
+  "accounts": {},
+  "decision": {
+    "topic": "candy-glass",
+    "primary_platform": "douyin",
+    "mode": "exploration",
+    "decided_at": "2026-12-10T12:43:31.684033+08:00",
+    "stock_hypothesis": "熟悉的加工结果足以承接对材料结构和设计取舍的兴趣。",
+    "growth_hypothesis": "透明壳和白色糖霜共用一种主要原料，成对物件与同室温发黏可被连起来转述。",
+    "verification": "在抖音同作品的约 24、72、168 小时观察播放、非粉触达、留存、分享、收藏和归因关注。",
+    "uncertainty": "同题近期低粉高传播未核实，发布时粉丝、实验转化及独立理解 UNKNOWN。",
+    "discovery": {
+      "candidate": {
+        "path": "discovery-receipt.json",
+        "sha256": "f010c988c58406485d90500ef3339ed855b0f21a7e7d924632b4763e5c37a9b7"
+      },
+      "origin": "douyin_demand",
+      "signals": {
+        "signal-4caec5a70d8cca3415201411": {
+          "path": "discovery-receipt.json",
+          "sha256": "f010c988c58406485d90500ef3339ed855b0f21a7e7d924632b4763e5c37a9b7"
+        },
+        "signal-adaada0ebd0c9bf203ffb2fa": {
+          "path": "discovery-receipt.json",
+          "sha256": "f010c988c58406485d90500ef3339ed855b0f21a7e7d924632b4763e5c37a9b7"
+        },
+        "signal-997e57978277bbb922d6417b": {
+          "path": "discovery-receipt.json",
+          "sha256": "f010c988c58406485d90500ef3339ed855b0f21a7e7d924632b4763e5c37a9b7"
+        },
+        "signal-41f7c41d7a6fee7748ab7395": {
+          "path": "discovery-receipt.json",
+          "sha256": "f010c988c58406485d90500ef3339ed855b0f21a7e7d924632b4763e5c37a9b7"
+        },
+        "signal-13fc2eb18db89fc33d70eb0d": {
+          "path": "discovery-receipt.json",
+          "sha256": "f010c988c58406485d90500ef3339ed855b0f21a7e7d924632b4763e5c37a9b7"
+        }
+      }
+    },
+    "evidence_ids": [
+      "operations",
+      "market"
+    ],
+    "operating_goal": {
+      "stage": "增加归因关注",
+      "objective": "扩大能产生关注和分享的触达",
+      "core_audience_evidence": "卡尺触达高于同龄拖把，拖把归因关注更高。CoreXY 有同龄观看及关注的量级。",
+      "metric": "播放、分享、收藏、归因关注与千播归因关注",
+      "reason": "保留成对物件的可转述发现，再用已遇到的糖衣发黏让看完有用途。",
+      "evidence_ids": [
+        "operations"
+      ]
+    },
+    "compared": [
+      {
+        "topic": "candy-glass",
+        "content": "先摆出透明硬壳和白色糖霜，追踪同一种蔗糖形成两种结构，再看水分怎样让硬壳发黏。",
+        "feasibility": "硬糖综述及蔗糖结晶实验支持结构和吸湿机理。画面用教学模型。",
+        "disposition": "本轮制作"
+      },
+      {
+        "topic": "wingtip-condensation",
+        "content": "从一条白线追到空气的局部降压与水滴。",
+        "feasibility": "航展为相邻热度；需区分翼尖凝结、喷烟和尾迹并核实实拍工况。",
+        "disposition": "保留研究"
+      },
+      {
+        "topic": "capillary-rise",
+        "content": "相同水槽中的粗细透明管对照。",
+        "feasibility": "静态模型可核，灯芯连续供水需要独立的动态来源。",
+        "disposition": "保留探索"
+      }
+    ],
+    "portfolio": [
+      {
+        "topic": "candy-glass",
+        "role": "adjacent",
+        "stock_hypothesis": "用生活或工程中能辨认的现象进入",
+        "growth_hypothesis": "同样用白糖，为什么一层像玻璃，一层像雪？",
+        "mechanical_discovery": "先摆出透明硬壳和白色糖霜，追踪同一种蔗糖形成两种结构，再看水分怎样让硬壳发黏。",
+        "verification": "在抖音同作品的约 24、72、168 小时观察播放、非粉触达、留存、分享、收藏和归因关注。"
+      },
+      {
+        "topic": "wingtip-condensation",
+        "role": "exploration",
+        "stock_hypothesis": "用生活或工程中能辨认的现象进入",
+        "growth_hypothesis": "为什么机翼尖的白线有时突然消失？",
+        "mechanical_discovery": "从一条白线追到空气的局部降压与水滴。",
+        "verification": "在抖音同作品的约 24、72、168 小时观察播放、非粉触达、留存、分享、收藏和归因关注。"
+      },
+      {
+        "topic": "capillary-rise",
+        "role": "exploration",
+        "stock_hypothesis": "用生活或工程中能辨认的现象进入",
+        "growth_hypothesis": "为什么水在细管里待得更高？",
+        "mechanical_discovery": "相同水槽中的粗细透明管对照。",
+        "verification": "在抖音同作品的约 24、72、168 小时观察播放、非粉触达、留存、分享、收藏和归因关注。"
+      }
+    ]
+  }
+}
