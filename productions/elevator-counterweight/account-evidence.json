@@ -1,0 +1,125 @@
+{
+  "version": 3,
+  "observed_at": "2026-12-10T06:00:54.450671+00:00",
+  "sources": {
+    "operations": {
+      "path": "../../docs/plans/operations-growth-review-20261208.md",
+      "sha256": "657034cef5e3e37ca3852adff5b34a0d12cca28ef203787a05253167973e172e"
+    },
+    "market": {
+      "path": "discovery-receipt.json",
+      "sha256": "0d64cfd3d9afe793cd739eec73e4d671a52e52b6940bbf4d8a474419888c2ed9"
+    }
+  },
+  "observations": [
+    {
+      "path": "../../docs/plans/evidence/operations-20261206-followup/douyin-matched-observations.json",
+      "sha256": "b423d219f5695f0ccdbedfd1c58f60bd9f2190652987a967c97f33706b746c10"
+    }
+  ],
+  "accounts": {},
+  "decision": {
+    "topic": "elevator-counterweight",
+    "primary_platform": "douyin",
+    "mode": "exploration",
+    "decided_at": "2026-12-10T06:00:54.450671+00:00",
+    "evidence_ids": [
+      "operations",
+      "market"
+    ],
+    "stock_hypothesis": "喜欢 CoreXY 隐藏走线和卡尺里的同参照比较的观众，能沿同一根绳看出反向同程，再看相同井道中的重量对照。",
+    "growth_hypothesis": "电梯本身容易代入。看到轿厢与对重反向同程之后，观众有一句可以转述的发现。",
+    "verification": "绑定实际发布 ID。约 24、72、168 小时比较同龄播放、分享、归因关注、千播关注、主页访问和可见回访，按周看净增。",
+    "uncertainty": "抖音样片播放和首发粉丝 UNKNOWN。归因关注、回访和爆款潜力等待真实发布验证。",
+    "operating_goal": {
+      "stage": "增加归因关注",
+      "objective": "扩大能积累目标观众的触达",
+      "core_audience_evidence": "同龄卡尺触达较高，拖把归因关注更多。CoreXY 兼有触达与关注。",
+      "metric": "播放、归因关注、千播归因关注、可见主页访问和回访",
+      "reason": "大厅到井道的空间揭示扩大入口，蓝标沿绳路的发现延续账号既有作品的观看体验。",
+      "evidence_ids": [
+        "operations"
+      ]
+    },
+    "compared": [
+      {
+        "topic": "elevator-counterweight",
+        "content": "大厅剖到井道，跟蓝标过曳引轮，在同一井道复演空厢与载人上楼。",
+        "feasibility": "原厂和行业资料支撑摩擦与对重。原创 1∶1 教学模型可观察连续反向和相同参照。",
+        "disposition": "本轮制作"
+      },
+      {
+        "topic": "elevator-door-vane",
+        "content": "门前回看两套门叶，追门刀与滚轮首次接触、开门与脱离。",
+        "feasibility": "已开展抖音门刀检索。具体门机版本的接触、脱离与联锁需要同机来源。",
+        "disposition": "保留独立题线"
+      },
+      {
+        "topic": "candy-pulling-aeration",
+        "content": "把苹果糖热度转成制造问题。跟一段糖团拉伸折回，研究裹入空气后怎样改变外观。",
+        "feasibility": "已开实拍原页。具体拉臂轨迹和含气对颜色的适用条件需进一步核证。",
+        "disposition": "保留独立题线"
+      }
+    ],
+    "portfolio": [
+      {
+        "topic": "elevator-counterweight",
+        "role": "core",
+        "stock_hypothesis": "喜欢 CoreXY 隐藏走线和卡尺里的同参照比较的观众，能沿同一根绳看出反向同程，再看相同井道中的重量对照。",
+        "growth_hypothesis": "电梯上楼时，井道里有什么正在往下走？",
+        "mechanical_discovery": "大厅剖到井道，跟蓝标过曳引轮，在同一井道复演空厢与载人上楼。",
+        "verification": "绑定实际发布 ID。约 24、72、168 小时比较同龄播放、分享、归因关注、千播关注、主页访问和可见回访，按周看净增。"
+      },
+      {
+        "topic": "elevator-door-vane",
+        "role": "adjacent",
+        "stock_hypothesis": "常乘电梯、好奇门在不同楼层如何同步的人",
+        "growth_hypothesis": "轿厢到站后，怎样让楼层外侧那扇门一起开？",
+        "mechanical_discovery": "门前回看两套门叶，追门刀与滚轮首次接触、开门与脱离。",
+        "verification": "绑定实际发布 ID。约 24、72、168 小时比较同龄播放、分享、归因关注、千播关注、主页访问和可见回访，按周看净增。"
+      },
+      {
+        "topic": "candy-pulling-aeration",
+        "role": "exploration",
+        "stock_hypothesis": "看加工过程、想知道同一种材料为何变样的人",
+        "growth_hypothesis": "同一块糖反复拉过以后，为什么发白？",
+        "mechanical_discovery": "把苹果糖热度转成制造问题。跟一段糖团拉伸折回，研究裹入空气后怎样改变外观。",
+        "verification": "绑定实际发布 ID。约 24、72、168 小时比较同龄播放、分享、归因关注、千播关注、主页访问和可见回访，按周看净增。"
+      }
+    ],
+    "supporting_observations": [
+      {
+        "platform": "bilibili",
+        "finding": "拉链作品原页复查约 11.3 万播放，可用小部件的移动路径组织故事。",
+        "evidence_ids": [
+          "market"
+        ]
+      }
+    ],
+    "discovery": {
+      "candidate": {
+        "path": "discovery-receipt.json",
+        "sha256": "0d64cfd3d9afe793cd739eec73e4d671a52e52b6940bbf4d8a474419888c2ed9"
+      },
+      "origin": "douyin_demand",
+      "signals": {
+        "signal-2d2155fa954aaf9aa1cfb086": {
+          "path": "signal-receipt.json",
+          "sha256": "98d91ed0a3be4b1b56d40fa6d6128317825f3beed5fef8ddf80f3d8bf18650ed"
+        },
+        "signal-d2ee5e1686709e6ca806d0eb": {
+          "path": "signal-receipt.json",
+          "sha256": "98d91ed0a3be4b1b56d40fa6d6128317825f3beed5fef8ddf80f3d8bf18650ed"
+        },
+        "signal-5f1ff3120fa58bb1d8c1fb69": {
+          "path": "signal-receipt.json",
+          "sha256": "98d91ed0a3be4b1b56d40fa6d6128317825f3beed5fef8ddf80f3d8bf18650ed"
+        },
+        "signal-3a80215f2cbde750b06d4996": {
+          "path": "signal-receipt.json",
+          "sha256": "98d91ed0a3be4b1b56d40fa6d6128317825f3beed5fef8ddf80f3d8bf18650ed"
+        }
+      }
+    }
+  }
+}
