@@ -1,0 +1,826 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "pair",
+        "start_frame": 0,
+        "end_frame": 253,
+        "source_start_frame": 0,
+        "action_views": {
+          "pair": 0
+        }
+      },
+      {
+        "id": "dip",
+        "start_frame": 253,
+        "end_frame": 648,
+        "source_start_frame": 0,
+        "action_views": {
+          "dip": 0
+        }
+      },
+      {
+        "id": "glass",
+        "start_frame": 648,
+        "end_frame": 917,
+        "source_start_frame": 0
+      },
+      {
+        "id": "frost",
+        "start_frame": 917,
+        "end_frame": 1217,
+        "source_start_frame": 0,
+        "action_views": {
+          "frost": 0
+        }
+      },
+      {
+        "id": "lattice",
+        "start_frame": 1217,
+        "end_frame": 1388,
+        "source_start_frame": 0
+      },
+      {
+        "id": "humidity",
+        "start_frame": 1388,
+        "end_frame": 1803,
+        "source_start_frame": 0,
+        "action_views": {
+          "humidity": 0
+        }
+      },
+      {
+        "id": "response",
+        "start_frame": 1803,
+        "end_frame": 2161,
+        "source_start_frame": 0,
+        "action_views": {
+          "response": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 2161,
+        "end_frame": 2640,
+        "source_start_frame": 0
+      }
+    ],
+    "actions": [
+      {
+        "id": "pair",
+        "start_frame": 0,
+        "end_frame": 253,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "06385ab7b0b1340621f6f00873976b312bcf56b832c489943adc5dc9138aa898"
+        },
+        "start_state": "透明糖衣和白色糖衣",
+        "end_state": "探针敲破红串表面的薄片，白串上的糖粒仍可见。",
+        "curve": "镜头时间上连续观察变化。",
+        "constraints": "探针和分子运动为教学模型。相对湿度、颗粒尺度和吸湿时间仅作示意。"
+      },
+      {
+        "id": "dip",
+        "start_frame": 253,
+        "end_frame": 648,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "06385ab7b0b1340621f6f00873976b312bcf56b832c489943adc5dc9138aa898"
+        },
+        "start_state": "薄层从锅中升起",
+        "end_state": "山楂没入糖浆时滚动，提起后带走一层糖浆。",
+        "curve": "镜头时间上连续观察变化。",
+        "constraints": "探针和分子运动为教学模型。相对湿度、颗粒尺度和吸湿时间仅作示意。"
+      },
+      {
+        "id": "frost",
+        "start_frame": 917,
+        "end_frame": 1217,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "06385ab7b0b1340621f6f00873976b312bcf56b832c489943adc5dc9138aa898"
+        },
+        "start_state": "翻拌时糖衣变白",
+        "end_state": "小晶粒从糖衣中长出来。",
+        "curve": "镜头时间上连续观察变化。",
+        "constraints": "探针和分子运动为教学模型。相对湿度、颗粒尺度和吸湿时间仅作示意。"
+      },
+      {
+        "id": "humidity",
+        "start_frame": 1388,
+        "end_frame": 1803,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "06385ab7b0b1340621f6f00873976b312bcf56b832c489943adc5dc9138aa898"
+        },
+        "start_state": "同温下两种空气湿度",
+        "end_state": "右侧糖壳吸收空气中的水。",
+        "curve": "镜头时间上连续观察变化。",
+        "constraints": "探针和分子运动为教学模型。相对湿度、颗粒尺度和吸湿时间仅作示意。"
+      },
+      {
+        "id": "response",
+        "start_frame": 1803,
+        "end_frame": 2161,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "06385ab7b0b1340621f6f00873976b312bcf56b832c489943adc5dc9138aa898"
+        },
+        "start_state": "相同探针的两次接触",
+        "end_state": "碎片掉落，潮湿糖壳拉丝。",
+        "curve": "镜头时间上连续观察变化。",
+        "constraints": "探针和分子运动为教学模型。相对湿度、颗粒尺度和吸湿时间仅作示意。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "part-1",
+        "text": "敲一下糖葫芦，糖壳像玻璃一样裂开。旁边这串糖雪球，裹的也是白糖，却像落了一层雪。",
+        "start_frame": 10,
+        "deadline_frame": 248,
+        "knowledge_ids": [
+          "pair"
+        ],
+        "subtitles": [
+          {
+            "text": "敲一下糖葫芦，糖壳像玻璃一样裂开。",
+            "offset_samples": 0
+          },
+          {
+            "text": "旁边这串糖雪球，裹的也是白糖，",
+            "offset_samples": 159120
+          },
+          {
+            "text": "却像落了一层雪。",
+            "offset_samples": 299520
+          }
+        ]
+      },
+      {
+        "id": "part-2",
+        "text": "两串山楂，共用的原料是蔗糖。熬糖葫芦的糖浆，要先蒸掉大部分水。山楂滚过糖浆，带起薄薄一层，离开锅就开始冷却。",
+        "start_frame": 255,
+        "deadline_frame": 643,
+        "knowledge_ids": [
+          "dip"
+        ],
+        "subtitles": [
+          {
+            "text": "两串山楂，共用的原料是蔗糖。",
+            "offset_samples": 0
+          },
+          {
+            "text": "熬糖葫芦的糖浆，要先蒸掉大部分水。",
+            "offset_samples": 159101
+          },
+          {
+            "text": "山楂滚过糖浆，带起薄薄一层，",
+            "offset_samples": 352295
+          },
+          {
+            "text": "离开锅就开始冷却。",
+            "offset_samples": 511397
+          }
+        ]
+      },
+      {
+        "id": "part-3",
+        "text": "降温时，糖分子来不及排成晶体，流动就慢下来了。这层透明的硬壳，在材料学上也叫糖玻璃。",
+        "start_frame": 650,
+        "deadline_frame": 912,
+        "knowledge_ids": [
+          "glass"
+        ],
+        "subtitles": [
+          {
+            "text": "降温时，糖分子来不及排成晶体，",
+            "offset_samples": 0
+          },
+          {
+            "text": "流动就慢下来了。这层透明的硬壳，",
+            "offset_samples": 147429
+          },
+          {
+            "text": "在材料学上也叫糖玻璃。",
+            "offset_samples": 304686
+          }
+        ]
+      },
+      {
+        "id": "part-4",
+        "text": "做糖雪球，反而要让糖结晶。糖浆还留着更多水，边冷却边翻拌。一颗颗小晶体长出来，在山楂上铺了一层。光经过许多晶粒和缝隙，被散到各个方向，糖衣就白了。",
+        "start_frame": 919,
+        "deadline_frame": 1383,
+        "knowledge_ids": [
+          "frost",
+          "lattice"
+        ],
+        "subtitles": [
+          {
+            "text": "做糖雪球，反而要让糖结晶。",
+            "offset_samples": 0
+          },
+          {
+            "text": "糖浆还留着更多水，边冷却边翻拌。",
+            "offset_samples": 130833
+          },
+          {
+            "text": "一颗颗小晶体长出来，",
+            "offset_samples": 291858
+          },
+          {
+            "text": "在山楂上铺了一层。",
+            "offset_samples": 392498
+          },
+          {
+            "text": "光经过许多晶粒和缝隙，",
+            "offset_samples": 483075
+          },
+          {
+            "text": "被散到各个方向，糖衣就白了。",
+            "offset_samples": 593779
+          }
+        ]
+      },
+      {
+        "id": "part-5",
+        "text": "可这层像玻璃的糖壳，有时还没咬就先粘手。把两串糖葫芦放在一样暖的地方，只让右边的空气更潮。过一阵，右边的糖壳更容易从空气里吸水。",
+        "start_frame": 1390,
+        "deadline_frame": 1798,
+        "knowledge_ids": [
+          "humidity"
+        ],
+        "subtitles": [
+          {
+            "text": "可这层像玻璃的糖壳，",
+            "offset_samples": 0
+          },
+          {
+            "text": "有时还没咬就先粘手。",
+            "offset_samples": 100768
+          },
+          {
+            "text": "把两串糖葫芦放在一样暖的地方，",
+            "offset_samples": 201536
+          },
+          {
+            "text": "只让右边的空气更潮。过一阵，",
+            "offset_samples": 352687
+          },
+          {
+            "text": "右边的糖壳更容易从空气里吸水。",
+            "offset_samples": 493762
+          }
+        ]
+      },
+      {
+        "id": "part-6",
+        "text": "水进了糖壳，糖分子就容易移动了。原来一敲就碎的表面，现在碰一下，能拉起一点糖丝。想让糖壳脆得久一点，温度和湿度都得看。",
+        "start_frame": 1805,
+        "deadline_frame": 2156,
+        "knowledge_ids": [
+          "response"
+        ],
+        "subtitles": [
+          {
+            "text": "水进了糖壳，糖分子就容易移动了。",
+            "offset_samples": 0
+          },
+          {
+            "text": "原来一敲就碎的表面，现在碰一下，",
+            "offset_samples": 150476
+          },
+          {
+            "text": "能拉起一点糖丝。想让糖壳脆得久一点，",
+            "offset_samples": 300952
+          },
+          {
+            "text": "温度和湿度都得看。",
+            "offset_samples": 470237
+          }
+        ]
+      },
+      {
+        "id": "part-7",
+        "text": "再看这两串山楂。玻璃一样的薄壳，和雪一样的小晶粒，都能从同样的白糖做出来。下次听见那一声脆响，你就知道，糖曾经怎样冷下来，又在怎样的空气里待过。",
+        "start_frame": 2163,
+        "deadline_frame": 2611,
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "再看这两串山楂。玻璃一样的薄壳，",
+            "offset_samples": 0
+          },
+          {
+            "text": "和雪一样的小晶粒，",
+            "offset_samples": 157515
+          },
+          {
+            "text": "都能从同样的白糖做出来。",
+            "offset_samples": 246117
+          },
+          {
+            "text": "下次听见那一声脆响，你就知道，",
+            "offset_samples": 364254
+          },
+          {
+            "text": "糖曾经怎样冷下来，",
+            "offset_samples": 511924
+          },
+          {
+            "text": "又在怎样的空气里待过。",
+            "offset_samples": 600526
+          }
+        ]
+      }
+    ],
+    "frame_count": 2640
+  },
+  "creative": {
+    "question": "同样是白糖，怎么一串像玻璃，一串像雪？",
+    "phenomenon": "同样用白糖的两串山楂，糖衣质地和颜色不同。",
+    "decision": "在脆响和白粒之外，用同温湿度对照解释生活里常见的糖衣发黏。",
+    "research": {
+      "path": "research.md",
+      "sha256": "6127cc6f3fce4d9e55f065518cc27e5f2584cf500c13a56e420f7ba5e6461b0e"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "5d8670724d00fbc6d2c1bd59a7cf67a582fef0994814c7602d5a4a44787c198e"
+    },
+    "discoveries": [
+      {
+        "id": "pair",
+        "discovery": "探针敲破红串表面的薄片，白串上的糖粒仍可见。",
+        "relevance": "透明糖衣和白色糖衣",
+        "limitations": "探针和分子运动为教学模型。相对湿度、颗粒尺度和吸湿时间仅作示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "6127cc6f3fce4d9e55f065518cc27e5f2584cf500c13a56e420f7ba5e6461b0e",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214042/",
+            "position": "糖衣研究与模型说明"
+          }
+        ]
+      },
+      {
+        "id": "dip",
+        "discovery": "山楂没入糖浆时滚动，提起后带走一层糖浆。",
+        "relevance": "薄层从锅中升起",
+        "limitations": "探针和分子运动为教学模型。相对湿度、颗粒尺度和吸湿时间仅作示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "6127cc6f3fce4d9e55f065518cc27e5f2584cf500c13a56e420f7ba5e6461b0e",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214042/",
+            "position": "糖衣研究与模型说明"
+          }
+        ]
+      },
+      {
+        "id": "glass",
+        "discovery": "运动减弱，分子仍然没有规则排列。",
+        "relevance": "冷却中的无序糖分子",
+        "limitations": "探针和分子运动为教学模型。相对湿度、颗粒尺度和吸湿时间仅作示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "6127cc6f3fce4d9e55f065518cc27e5f2584cf500c13a56e420f7ba5e6461b0e",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214042/",
+            "position": "糖衣研究与模型说明"
+          }
+        ]
+      },
+      {
+        "id": "frost",
+        "discovery": "小晶粒从糖衣中长出来。",
+        "relevance": "翻拌时糖衣变白",
+        "limitations": "探针和分子运动为教学模型。相对湿度、颗粒尺度和吸湿时间仅作示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "6127cc6f3fce4d9e55f065518cc27e5f2584cf500c13a56e420f7ba5e6461b0e",
+            "source": "https://annex.exploratorium.edu/cooking/candy/sugar.html",
+            "position": "糖衣研究与模型说明"
+          }
+        ]
+      },
+      {
+        "id": "lattice",
+        "discovery": "晶粒和空隙使光散向不同方向。",
+        "relevance": "晶粒和改变方向的光",
+        "limitations": "探针和分子运动为教学模型。相对湿度、颗粒尺度和吸湿时间仅作示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "6127cc6f3fce4d9e55f065518cc27e5f2584cf500c13a56e420f7ba5e6461b0e",
+            "source": "https://nsidc.org/learn/parts-cryosphere/snow/science-snow",
+            "position": "糖衣研究与模型说明"
+          }
+        ]
+      },
+      {
+        "id": "humidity",
+        "discovery": "右侧糖壳吸收空气中的水。",
+        "relevance": "同温下两种空气湿度",
+        "limitations": "探针和分子运动为教学模型。相对湿度、颗粒尺度和吸湿时间仅作示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "6127cc6f3fce4d9e55f065518cc27e5f2584cf500c13a56e420f7ba5e6461b0e",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214042/",
+            "position": "糖衣研究与模型说明"
+          }
+        ]
+      },
+      {
+        "id": "response",
+        "discovery": "碎片掉落，潮湿糖壳拉丝。",
+        "relevance": "相同探针的两次接触",
+        "limitations": "探针和分子运动为教学模型。相对湿度、颗粒尺度和吸湿时间仅作示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "6127cc6f3fce4d9e55f065518cc27e5f2584cf500c13a56e420f7ba5e6461b0e",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214042/",
+            "position": "糖衣研究与模型说明"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "两种糖衣回到同一画面。",
+        "relevance": "两串山楂的近景",
+        "limitations": "探针和分子运动为教学模型。相对湿度、颗粒尺度和吸湿时间仅作示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "6127cc6f3fce4d9e55f065518cc27e5f2584cf500c13a56e420f7ba5e6461b0e",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214042/",
+            "position": "糖衣研究与模型说明"
+          }
+        ]
+      }
+    ],
+    "topic_selection": {
+      "decision": {
+        "topic": "candy-glass",
+        "primary_platform": "douyin",
+        "mode": "exploration",
+        "decided_at": "2026-12-10T12:43:31.684033+08:00",
+        "stock_hypothesis": "熟悉的加工结果足以承接对材料结构和设计取舍的兴趣。",
+        "growth_hypothesis": "透明壳和白色糖霜共用一种主要原料，成对物件与同室温发黏可被连起来转述。",
+        "verification": "在抖音同作品的约 24、72、168 小时观察播放、非粉触达、留存、分享、收藏和归因关注。",
+        "uncertainty": "同题近期低粉高传播未核实，发布时粉丝、实验转化及独立理解 UNKNOWN。",
+        "discovery": {
+          "candidate": {
+            "path": "discovery-receipt.json",
+            "sha256": "f010c988c58406485d90500ef3339ed855b0f21a7e7d924632b4763e5c37a9b7"
+          },
+          "origin": "douyin_demand",
+          "signals": {
+            "signal-4caec5a70d8cca3415201411": {
+              "path": "discovery-receipt.json",
+              "sha256": "f010c988c58406485d90500ef3339ed855b0f21a7e7d924632b4763e5c37a9b7"
+            },
+            "signal-adaada0ebd0c9bf203ffb2fa": {
+              "path": "discovery-receipt.json",
+              "sha256": "f010c988c58406485d90500ef3339ed855b0f21a7e7d924632b4763e5c37a9b7"
+            },
+            "signal-997e57978277bbb922d6417b": {
+              "path": "discovery-receipt.json",
+              "sha256": "f010c988c58406485d90500ef3339ed855b0f21a7e7d924632b4763e5c37a9b7"
+            },
+            "signal-41f7c41d7a6fee7748ab7395": {
+              "path": "discovery-receipt.json",
+              "sha256": "f010c988c58406485d90500ef3339ed855b0f21a7e7d924632b4763e5c37a9b7"
+            },
+            "signal-13fc2eb18db89fc33d70eb0d": {
+              "path": "discovery-receipt.json",
+              "sha256": "f010c988c58406485d90500ef3339ed855b0f21a7e7d924632b4763e5c37a9b7"
+            }
+          }
+        },
+        "evidence_ids": [
+          "operations",
+          "market"
+        ],
+        "operating_goal": {
+          "stage": "增加归因关注",
+          "objective": "扩大能产生关注和分享的触达",
+          "core_audience_evidence": "卡尺触达高于同龄拖把，拖把归因关注更高。CoreXY 有同龄观看及关注的量级。",
+          "metric": "播放、分享、收藏、归因关注与千播归因关注",
+          "reason": "保留成对物件的可转述发现，再用已遇到的糖衣发黏让看完有用途。",
+          "evidence_ids": [
+            "operations"
+          ]
+        },
+        "compared": [
+          {
+            "topic": "candy-glass",
+            "content": "先摆出透明硬壳和白色糖霜，追踪同一种蔗糖形成两种结构，再看水分怎样让硬壳发黏。",
+            "feasibility": "硬糖综述及蔗糖结晶实验支持结构和吸湿机理。画面用教学模型。",
+            "disposition": "本轮制作"
+          },
+          {
+            "topic": "wingtip-condensation",
+            "content": "从一条白线追到空气的局部降压与水滴。",
+            "feasibility": "航展为相邻热度；需区分翼尖凝结、喷烟和尾迹并核实实拍工况。",
+            "disposition": "保留研究"
+          },
+          {
+            "topic": "capillary-rise",
+            "content": "相同水槽中的粗细透明管对照。",
+            "feasibility": "静态模型可核，灯芯连续供水需要独立的动态来源。",
+            "disposition": "保留探索"
+          }
+        ],
+        "portfolio": [
+          {
+            "topic": "candy-glass",
+            "role": "adjacent",
+            "stock_hypothesis": "用生活或工程中能辨认的现象进入",
+            "growth_hypothesis": "同样用白糖，为什么一层像玻璃，一层像雪？",
+            "mechanical_discovery": "先摆出透明硬壳和白色糖霜，追踪同一种蔗糖形成两种结构，再看水分怎样让硬壳发黏。",
+            "verification": "在抖音同作品的约 24、72、168 小时观察播放、非粉触达、留存、分享、收藏和归因关注。"
+          },
+          {
+            "topic": "wingtip-condensation",
+            "role": "exploration",
+            "stock_hypothesis": "用生活或工程中能辨认的现象进入",
+            "growth_hypothesis": "为什么机翼尖的白线有时突然消失？",
+            "mechanical_discovery": "从一条白线追到空气的局部降压与水滴。",
+            "verification": "在抖音同作品的约 24、72、168 小时观察播放、非粉触达、留存、分享、收藏和归因关注。"
+          },
+          {
+            "topic": "capillary-rise",
+            "role": "exploration",
+            "stock_hypothesis": "用生活或工程中能辨认的现象进入",
+            "growth_hypothesis": "为什么水在细管里待得更高？",
+            "mechanical_discovery": "相同水槽中的粗细透明管对照。",
+            "verification": "在抖音同作品的约 24、72、168 小时观察播放、非粉触达、留存、分享、收藏和归因关注。"
+          }
+        ]
+      },
+      "account_evidence": {
+        "path": "account-evidence.json",
+        "sha256": "c61e52e6d470b84da113ceab5be8431b321f77be2f7a70153305263e57a21063"
+      }
+    },
+    "selection_domain": {
+      "primary": "家居生活",
+      "basis": "常见零食连接材料科学",
+      "intended_audience": "吃过冰糖葫芦或对做糖衣感兴趣的观众"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "account-evidence.json",
+            "sha256": "c61e52e6d470b84da113ceab5be8431b321f77be2f7a70153305263e57a21063"
+          },
+          "location": "decision.operating_goal",
+          "finding": "卡尺触达高于同龄拖把，拖把归因关注更高。CoreXY 有同龄观看及关注的量级。",
+          "implication": "用同样的探针给出冷却结构和存放湿度都能改变糖衣的可转述发现。"
+        }
+      ],
+      "uncertainty": "同题近期低粉高传播未核实，发布时粉丝、实验转化及独立理解 UNKNOWN。",
+      "hypothesis": "透明壳和白色糖霜共用一种主要原料，成对物件与同室温发黏可被连起来转述。",
+      "verification": "在抖音同作品的约 24、72、168 小时观察播放、非粉触达、留存、分享、收藏和归因关注。",
+      "shot_ids": [
+        "pair",
+        "response",
+        "return"
+      ]
+    }
+  },
+  "pacing": {
+    "pair": {
+      "watch_task": "透明糖衣和白色糖衣",
+      "camera_reason": "保留食物、工具与可见结果之间的空间关系。",
+      "mechanical_event": "探针敲破红串表面的薄片，白串上的糖粒仍可见。",
+      "exit_condition": "留时间观察状态变化。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "pair-discovery",
+          "knowledge_id": "pair",
+          "discovery": "探针敲破红串表面的薄片，白串上的糖粒仍可见。",
+          "evidence": "research.md",
+          "frames": [
+            6,
+            250
+          ],
+          "visual": {
+            "target": "透明糖衣和白色糖衣",
+            "action": "探针敲破红串表面的薄片，白串上的糖粒仍可见。",
+            "payoff": "探针敲破红串表面的薄片，白串上的糖粒仍可见。"
+          }
+        }
+      ]
+    },
+    "dip": {
+      "watch_task": "薄层从锅中升起",
+      "camera_reason": "保留食物、工具与可见结果之间的空间关系。",
+      "mechanical_event": "山楂没入糖浆时滚动，提起后带走一层糖浆。",
+      "exit_condition": "留时间观察状态变化。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "dip-discovery",
+          "knowledge_id": "dip",
+          "discovery": "山楂没入糖浆时滚动，提起后带走一层糖浆。",
+          "evidence": "research.md",
+          "frames": [
+            259,
+            645
+          ],
+          "visual": {
+            "target": "薄层从锅中升起",
+            "action": "山楂没入糖浆时滚动，提起后带走一层糖浆。",
+            "payoff": "山楂没入糖浆时滚动，提起后带走一层糖浆。"
+          }
+        }
+      ]
+    },
+    "glass": {
+      "watch_task": "冷却中的无序糖分子",
+      "camera_reason": "保留食物、工具与可见结果之间的空间关系。",
+      "mechanical_event": "运动减弱，分子仍然没有规则排列。",
+      "exit_condition": "留时间观察状态变化。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "glass-discovery",
+          "knowledge_id": "glass",
+          "discovery": "运动减弱，分子仍然没有规则排列。",
+          "evidence": "research.md",
+          "frames": [
+            654,
+            914
+          ],
+          "visual": {
+            "target": "冷却中的无序糖分子",
+            "action": "运动减弱，分子仍然没有规则排列。",
+            "payoff": "运动减弱，分子仍然没有规则排列。"
+          }
+        }
+      ]
+    },
+    "frost": {
+      "watch_task": "翻拌时糖衣变白",
+      "camera_reason": "保留食物、工具与可见结果之间的空间关系。",
+      "mechanical_event": "小晶粒从糖衣中长出来。",
+      "exit_condition": "留时间观察状态变化。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "frost-discovery",
+          "knowledge_id": "frost",
+          "discovery": "小晶粒从糖衣中长出来。",
+          "evidence": "research.md",
+          "frames": [
+            923,
+            1214
+          ],
+          "visual": {
+            "target": "翻拌时糖衣变白",
+            "action": "小晶粒从糖衣中长出来。",
+            "payoff": "小晶粒从糖衣中长出来。"
+          }
+        }
+      ]
+    },
+    "lattice": {
+      "watch_task": "晶粒和改变方向的光",
+      "camera_reason": "保留食物、工具与可见结果之间的空间关系。",
+      "mechanical_event": "晶粒和空隙使光散向不同方向。",
+      "exit_condition": "留时间观察状态变化。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "lattice-discovery",
+          "knowledge_id": "lattice",
+          "discovery": "晶粒和空隙使光散向不同方向。",
+          "evidence": "research.md",
+          "frames": [
+            1223,
+            1385
+          ],
+          "visual": {
+            "target": "晶粒和改变方向的光",
+            "action": "晶粒和空隙使光散向不同方向。",
+            "payoff": "晶粒和空隙使光散向不同方向。"
+          }
+        }
+      ]
+    },
+    "humidity": {
+      "watch_task": "同温下两种空气湿度",
+      "camera_reason": "保留食物、工具与可见结果之间的空间关系。",
+      "mechanical_event": "右侧糖壳吸收空气中的水。",
+      "exit_condition": "留时间观察状态变化。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "humidity-discovery",
+          "knowledge_id": "humidity",
+          "discovery": "右侧糖壳吸收空气中的水。",
+          "evidence": "research.md",
+          "frames": [
+            1394,
+            1800
+          ],
+          "visual": {
+            "target": "同温下两种空气湿度",
+            "action": "右侧糖壳吸收空气中的水。",
+            "payoff": "右侧糖壳吸收空气中的水。"
+          }
+        }
+      ]
+    },
+    "response": {
+      "watch_task": "相同探针的两次接触",
+      "camera_reason": "保留食物、工具与可见结果之间的空间关系。",
+      "mechanical_event": "碎片掉落，潮湿糖壳拉丝。",
+      "exit_condition": "留时间观察状态变化。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "response-discovery",
+          "knowledge_id": "response",
+          "discovery": "碎片掉落，潮湿糖壳拉丝。",
+          "evidence": "research.md",
+          "frames": [
+            1809,
+            2158
+          ],
+          "visual": {
+            "target": "相同探针的两次接触",
+            "action": "碎片掉落，潮湿糖壳拉丝。",
+            "payoff": "碎片掉落，潮湿糖壳拉丝。"
+          }
+        }
+      ]
+    },
+    "return": {
+      "watch_task": "两串山楂的近景",
+      "camera_reason": "保留食物、工具与可见结果之间的空间关系。",
+      "mechanical_event": "两种糖衣回到同一画面。",
+      "exit_condition": "留时间观察状态变化。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "return-discovery",
+          "knowledge_id": "return",
+          "discovery": "两种糖衣回到同一画面。",
+          "evidence": "research.md",
+          "frames": [
+            2167,
+            2637
+          ],
+          "visual": {
+            "target": "两串山楂的近景",
+            "action": "两种糖衣回到同一画面。",
+            "payoff": "两种糖衣回到同一画面。"
+          }
+        }
+      ]
+    }
+  },
+  "sounds": [
+    {
+      "kind": "release",
+      "action_id": "pair",
+      "start_frame": 31,
+      "end_frame": 38,
+      "event": "探针触到薄糖壳并碎裂",
+      "witness": {
+        "channel": "review.tap.release",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    }
+  ]
+}

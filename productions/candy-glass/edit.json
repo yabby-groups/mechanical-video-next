@@ -1,0 +1,127 @@
+{
+  "title": "同样是白糖，怎么一串像玻璃，一串像雪？",
+  "output": "同样是白糖，一串像玻璃一串像雪.mp4",
+  "visual_pipeline": 1,
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 4,
+  "shots": [
+    {
+      "id": "pair",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 253,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "dip",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 395,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "glass",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 269,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          2.5,
+          8.966666666666667,
+          "糖玻璃  ·  无定形"
+        ]
+      ]
+    },
+    {
+      "id": "frost",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 300,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "lattice",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 171,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "labels": [
+        [
+          0.2,
+          5.7,
+          "晶粒与空隙  ·  光向不同方向散射"
+        ]
+      ]
+    },
+    {
+      "id": "humidity",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 415,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          1.9,
+          13.833333333333334,
+          "相同温度  ·  左侧较干，右侧较潮"
+        ]
+      ]
+    },
+    {
+      "id": "response",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 358,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          9.904666666666666,
+          11.933333333333334,
+          "碎片                         糖丝"
+        ]
+      ]
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "frames": 479,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ]
+    }
+  ]
+}
