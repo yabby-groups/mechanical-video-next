@@ -113,7 +113,7 @@ def smooth(value):
     return fraction*fraction*(3-2*fraction)
 
 
-def render(build):
+def render(build, *, samples=5):
     parser = argparse.ArgumentParser()
     parser.add_argument("--timing", type=Path, required=True)
     parser.add_argument("--directory", type=Path, required=True)
@@ -129,7 +129,7 @@ def render(build):
     folder = args.directory / f"shot-{args.shot}"
     folder.mkdir(parents=True, exist_ok=True)
     scene.render.resolution_percentage = 42 if args.preview else 100
-    scene.eevee.taa_render_samples = 3 if args.preview else 5
+    scene.eevee.taa_render_samples = 3 if args.preview else samples
     for frame in range(0, count, 5 if args.preview else 1):
         path = folder / f"{frame:05d}.jpg"
         if not path.exists():
