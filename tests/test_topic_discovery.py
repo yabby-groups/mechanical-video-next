@@ -84,10 +84,14 @@ class TopicDiscoveryTest(unittest.TestCase):
         revision_path = self.import_rows(self.now, candidates=[candidate])
         self.assertEqual(revision_path, self.import_rows(self.now, candidates=[candidate]))
         later = self.now + timedelta(hours=1)
-        self.import_rows(later, signals=[self.signal(observed_at=later)])
+        updated = self.signal(observed_at=later)
+        updated['metrics']['works'] = 25
+        self.import_rows(later, signals=[updated])
         signals, research, revisions, errors = discovery.review(self.store, as_of=later)
         key = discovery.signal_id(first)
         self.assertEqual((signals[key]['freshness'], signals[key]['observations']), ('CURRENT', 2))
+        self.assertEqual(signals[key]['history'][0]['metrics']['works'], 15)
+        self.assertEqual(signals[key]['history'][0]['scope'], first['scope'])
         provenance = discovery.provenance(research['recent-signal'], revisions)
         self.assertEqual(Path(provenance['signals'][key]['path']), base.resolve())
         discovery.validate_provenance('recent-signal', provenance, root=self.root, decided_at=later.isoformat())
@@ -97,6 +101,40 @@ class TopicDiscoveryTest(unittest.TestCase):
         future, _, _, errors = discovery.review(self.store, as_of=later+timedelta(days=2))
         self.assertEqual(future[key]['freshness'], 'EXPIRED')
         self.assertEqual(len(errors), 1)
+
+    def test_portable_discovery_binding_records_completed_production(self):
+        signal = self.signal()
+        topic = 'recent-signal'
+        batch = self.import_rows(self.now, signals=[signal],
+                                 candidates=[self.research(topic, dict(id=topic), signal)])
+        _, research, revisions, _ = discovery.review(self.store, as_of=self.now)
+        canonical = discovery.provenance(research[topic], revisions)
+        episode = self.root/'episode'
+        episode.mkdir()
+        copy = episode/'discovery.json'
+        shutil.copyfile(batch, copy)
+        source = dict(path=copy.name, sha256=joint.binding(copy)['sha256'])
+        portable = dict(candidate=source, origin=canonical['origin'],
+                        signals={discovery.signal_id(signal): source})
+        self.assertTrue(discovery.same_provenance(portable, canonical))
+        account = episode/'account.json'
+        writejson(account, {})
+        selection = dict(account_evidence=dict(path=account.name, sha256=joint.binding(account)['sha256']),
+                         decision=dict(topic=topic, discovery=portable, decided_at=self.now.isoformat()))
+        timeline = episode/'timeline.json'
+        writejson(timeline, dict(creative=dict(topic_selection=selection)))
+        media = episode/'candidate.mp4'
+        media.write_bytes(b'media identity')
+        receipt = episode/'completed.json'
+        writejson(receipt, dict(version=1, recorded_at=self.now.isoformat(), productions=[
+            dict(topic=topic, format='video', timeline=joint.binding(timeline), media=joint.binding(media))]))
+        discovery.import_batch(receipt, self.store)
+        self.assertEqual(discovery.production_links(self.store, as_of=self.now)[topic]['origin'],
+                         canonical['origin'])
+        copy.write_text('{}')
+        changed = dict(portable, candidate=joint.binding(copy))
+        self.assertFalse(discovery.same_provenance(changed, canonical))
+        self.assertEqual(discovery.production_links(self.store, as_of=self.now), {})
 
     def test_actual_review_merges_candidates_and_deduplicates_history(self):
         row = self.signal()
@@ -135,3 +173,8 @@ class TopicDiscoveryTest(unittest.TestCase):
         rows = discovery.outcomes([snap], {'built': {'origin': 'douyin_mobile'}})
         self.assertEqual([(r['target_age_hours'], r['origin'], r['attributed_followers']) for r in rows],
                          [(24, 'douyin_mobile', 3)])
+        self.assertIsNone(rows[0]['shares'])
+        rows[0]['shares'] = 4
+        cohort = discovery.compare_outcomes(rows)[0]
+        self.assertEqual(cohort['metrics']['shares']['n'], 1)
+        self.assertEqual(cohort['metrics']['likes']['n'], 0)

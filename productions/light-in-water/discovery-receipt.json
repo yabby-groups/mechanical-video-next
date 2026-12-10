@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-10T11:45:41.919714+08:00",
+  "signals": [
+    {
+      "key": "light-in-water-reference",
+      "platform": "web",
+      "type": "research_reference",
+      "original": "Total Internal Reflection",
+      "observed_at": "2026-12-10T11:45:41.919714+08:00",
+      "url": "https://www.physicsclassroom.com/class/refrn/Lesson-3/Total-Internal-Reflection",
+      "credibility": "technical_education",
+      "scope": "OpenStax、Physics Classroom 和 FOA 分别支撑全反射、水柱与光纤。",
+      "metrics": {
+        "audience_demand": "UNKNOWN"
+      }
+    },
+    {
+      "key": "capillary-rise-reference",
+      "platform": "web",
+      "type": "research_reference",
+      "original": "Cohesion and Adhesion in Liquids",
+      "observed_at": "2026-12-10T11:45:41.919714+08:00",
+      "url": "https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action",
+      "credibility": "technical_education",
+      "scope": "OpenStax 支撑润湿、弯月面和静态液柱高度。灯芯的动态输运需要另查材料与蒸发条件。",
+      "metrics": {
+        "audience_demand": "UNKNOWN"
+      }
+    },
+    {
+      "key": "eddy-current-braking-reference",
+      "platform": "web",
+      "type": "research_reference",
+      "original": "Eddy Currents",
+      "observed_at": "2026-12-10T11:45:41.919714+08:00",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/13-5-eddy-currents",
+      "credibility": "technical_education",
+      "scope": "OpenStax 有对照演示和制动例子，真实样品的可视化需要核实。",
+      "metrics": {
+        "audience_demand": "UNKNOWN"
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "light-in-water",
+      "origin": "original_exploration",
+      "signal_ids": [
+        "signal-02f712182829f9170a717a1b"
+      ],
+      "audience": "对日常现象和工程原理好奇的普通观众",
+      "conversion": "先比较光点两种去向，再沿水空气界面追光，进入玻璃后比较缓弯和急弯。",
+      "feasibility": "OpenStax、Physics Classroom 和 FOA 分别支撑全反射、水柱与光纤。",
+      "disposition": "本轮制作",
+      "topic": {
+        "id": "light-in-water",
+        "name": "水流导光与光纤",
+        "aliases": [],
+        "status": "researching",
+        "applications": [
+          "数码设备"
+        ],
+        "principles": [
+          "导向限位"
+        ],
+        "question": "把弯水柱关掉，同一个光源会照到哪里？",
+        "sources": [],
+        "audience": "对日常现象和工程原理好奇的普通观众",
+        "audience_evidence": "中文平台发布龄期可比需求 UNKNOWN。",
+        "first_discovery": "先比较光点两种去向，再沿水空气界面追光，进入玻璃后比较缓弯和急弯。",
+        "depth": [
+          "把弯水柱关掉，同一个光源会照到哪里？",
+          "先比较光点两种去向，再沿水空气界面追光，进入玻璃后比较缓弯和急弯。"
+        ],
+        "technical_evidence": "OpenStax、Physics Classroom 和 FOA 分别支撑全反射、水柱与光纤。",
+        "production_risk": "OpenStax、Physics Classroom 和 FOA 分别支撑全反射、水柱与光纤。",
+        "portfolio_role": "探索",
+        "similar": [
+          {
+            "topic": "bike-corner-reflector",
+            "overlap": "反射改变去向",
+            "new_value": "水空气界面临界角、连续导光、玻璃芯和包层及急弯限制"
+          }
+        ]
+      }
+    },
+    {
+      "id": "capillary-rise",
+      "origin": "original_exploration",
+      "signal_ids": [
+        "signal-2d3d25b5b23a56c7630ccf46"
+      ],
+      "audience": "对日常现象和工程原理好奇的普通观众",
+      "conversion": "用粗细两支透明管等深入水，比较稳定液面，再沿一根灯芯的孔隙追踪液体。",
+      "feasibility": "OpenStax 支撑润湿、弯月面和静态液柱高度。灯芯的动态输运需要另查材料与蒸发条件。",
+      "disposition": "保留后续核实",
+      "topic": {
+        "id": "capillary-rise",
+        "name": "毛细上升与灯芯",
+        "aliases": [],
+        "status": "researching",
+        "applications": [
+          "家居生活"
+        ],
+        "principles": [
+          "导向限位"
+        ],
+        "question": "为什么同一杯水能在更细的玻璃管里爬得更高？",
+        "sources": [],
+        "audience": "对日常现象和工程原理好奇的普通观众",
+        "audience_evidence": "中文平台发布龄期可比需求 UNKNOWN。",
+        "first_discovery": "用粗细两支透明管等深入水，比较稳定液面，再沿一根灯芯的孔隙追踪液体。",
+        "depth": [
+          "为什么同一杯水能在更细的玻璃管里爬得更高？",
+          "用粗细两支透明管等深入水，比较稳定液面，再沿一根灯芯的孔隙追踪液体。"
+        ],
+        "technical_evidence": "OpenStax 支撑润湿、弯月面和静态液柱高度。灯芯的动态输运需要另查材料与蒸发条件。",
+        "production_risk": "OpenStax 支撑润湿、弯月面和静态液柱高度。灯芯的动态输运需要另查材料与蒸发条件。",
+        "portfolio_role": "探索",
+        "similar": []
+      }
+    },
+    {
+      "id": "eddy-current-braking",
+      "origin": "original_exploration",
+      "signal_ids": [
+        "signal-d6804563bf41e13e8913cf55"
+      ],
+      "audience": "对日常现象和工程原理好奇的普通观众",
+      "conversion": "实心与开槽的板等高释放。先看速度，再追踪开槽改变的电流回路。",
+      "feasibility": "OpenStax 有对照演示和制动例子，真实样品的可视化需要核实。",
+      "disposition": "保留后续核实",
+      "topic": {
+        "id": "eddy-current-braking",
+        "name": "涡流制动与开槽金属板",
+        "aliases": [],
+        "status": "researching",
+        "applications": [
+          "精密仪器"
+        ],
+        "principles": [
+          "阻尼"
+        ],
+        "question": "同样经过磁铁，为什么开槽的金属摆荡得更久？",
+        "sources": [],
+        "audience": "对日常现象和工程原理好奇的普通观众",
+        "audience_evidence": "中文平台发布龄期可比需求 UNKNOWN。",
+        "first_discovery": "实心与开槽的板等高释放。先看速度，再追踪开槽改变的电流回路。",
+        "depth": [
+          "同样经过磁铁，为什么开槽的金属摆荡得更久？",
+          "实心与开槽的板等高释放。先看速度，再追踪开槽改变的电流回路。"
+        ],
+        "technical_evidence": "OpenStax 有对照演示和制动例子，真实样品的可视化需要核实。",
+        "production_risk": "OpenStax 有对照演示和制动例子，真实样品的可视化需要核实。",
+        "portfolio_role": "探索",
+        "similar": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "version": 3,
+  "observed_at": "2026-12-10T11:45:41.990353+08:00",
+  "sources": {
+    "operations": {
+      "path": "../../docs/plans/operations-growth-review-20261208.md",
+      "sha256": "657034cef5e3e37ca3852adff5b34a0d12cca28ef203787a05253167973e172e"
+    },
+    "research": {
+      "path": "research.md",
+      "sha256": "8f048834da0eac75e2d2b5c739bdc1bb5d7418e7719289e91fb283732fee13f6"
+    }
+  },
+  "observations": [],
+  "accounts": {},
+  "decision": {
+    "topic": "light-in-water",
+    "primary_platform": "douyin",
+    "mode": "exploration",
+    "decided_at": "2026-12-10T11:45:41.990353+08:00",
+    "stock_hypothesis": "沿日常实验追踪因果，承接观众对隐藏结构和真实现象的兴趣。",
+    "growth_hypothesis": "两个光点的实验证据便于转述，急弯对照给观众一个看完和收藏的理由。",
+    "verification": "在抖音同作品的约 24、72、168 小时观察播放、非粉触达、留存、分享、收藏和归因关注。",
+    "uncertainty": "中文同题需求、独立观众理解和发布后传播 UNKNOWN。",
+    "discovery": {
+      "candidate": {
+        "path": "discovery-receipt.json",
+        "sha256": "a6da2b7b6e156b4e0e5f759fe1e729fa68dbe72f9e9f5f1278adb511adb7fd98"
+      },
+      "origin": "original_exploration",
+      "signals": {
+        "signal-02f712182829f9170a717a1b": {
+          "path": "discovery-receipt.json",
+          "sha256": "a6da2b7b6e156b4e0e5f759fe1e729fa68dbe72f9e9f5f1278adb511adb7fd98"
+        }
+      }
+    },
+    "evidence_ids": [
+      "operations",
+      "research"
+    ],
+    "operating_goal": {
+      "stage": "增加归因关注",
+      "objective": "扩大能产生关注和分享的触达",
+      "core_audience_evidence": "卡尺触达高于同龄拖把，拖把归因关注更高。CoreXY 有同龄观看及关注的量级。",
+      "metric": "播放、分享、收藏、归因关注与千播归因关注",
+      "reason": "用可转述的具体发现同时检验触达和转化。",
+      "evidence_ids": [
+        "operations"
+      ]
+    },
+    "compared": [
+      {
+        "topic": "light-in-water",
+        "content": "先比较光点两种去向，再沿水空气界面追光，进入玻璃后比较缓弯和急弯。",
+        "feasibility": "OpenStax、Physics Classroom 和 FOA 分别支撑全反射、水柱与光纤。",
+        "disposition": "本轮制作"
+      },
+      {
+        "topic": "capillary-rise",
+        "content": "用粗细两支透明管等深入水，比较稳定液面，再沿一根灯芯的孔隙追踪液体。",
+        "feasibility": "OpenStax 支撑润湿、弯月面和静态液柱高度。灯芯的动态输运需要另查材料与蒸发条件。",
+        "disposition": "保留后续核实"
+      },
+      {
+        "topic": "eddy-current-braking",
+        "content": "实心与开槽的板等高释放。先看速度，再追踪开槽改变的电流回路。",
+        "feasibility": "OpenStax 有对照演示和制动例子，真实样品的可视化需要核实。",
+        "disposition": "保留后续核实"
+      }
+    ],
+    "portfolio": [
+      {
+        "topic": "light-in-water",
+        "role": "exploration",
+        "stock_hypothesis": "从熟悉现象进入",
+        "growth_hypothesis": "把弯水柱关掉，同一个光源会照到哪里？",
+        "mechanical_discovery": "先比较光点两种去向，再沿水空气界面追光，进入玻璃后比较缓弯和急弯。",
+        "verification": "在抖音同作品的约 24、72、168 小时观察播放、非粉触达、留存、分享、收藏和归因关注。"
+      },
+      {
+        "topic": "capillary-rise",
+        "role": "exploration",
+        "stock_hypothesis": "从熟悉现象进入",
+        "growth_hypothesis": "为什么同一杯水能在更细的玻璃管里爬得更高？",
+        "mechanical_discovery": "用粗细两支透明管等深入水，比较稳定液面，再沿一根灯芯的孔隙追踪液体。",
+        "verification": "在抖音同作品的约 24、72、168 小时观察播放、非粉触达、留存、分享、收藏和归因关注。"
+      },
+      {
+        "topic": "eddy-current-braking",
+        "role": "exploration",
+        "stock_hypothesis": "从熟悉现象进入",
+        "growth_hypothesis": "同样经过磁铁，为什么开槽的金属摆荡得更久？",
+        "mechanical_discovery": "实心与开槽的板等高释放。先看速度，再追踪开槽改变的电流回路。",
+        "verification": "在抖音同作品的约 24、72、168 小时观察播放、非粉触达、留存、分享、收藏和归因关注。"
+      }
+    ]
+  }
+}
