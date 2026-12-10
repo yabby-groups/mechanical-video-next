@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "script_feedback": [],
+  "segments": [
+    {
+      "segment_id": "line-01",
+      "text": "这滴玻璃，锤子敲粗头，它能撑住。可一掰细尾，连没被碰到的粗头也会炸碎。它叫鲁珀特之泪。",
+      "story_purpose": "有点不敢相信，粗头和细尾读出落差",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.24,
+      "delivery_style": "有点不敢相信，粗头和细尾读出落差",
+      "speaking_rate": 1.04,
+      "emphasis_words": [
+        "细尾"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 9233,
+      "scene_id": "hammer",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "line-02",
+      "text": "我们把画面放慢。最先断的是尾尖，接着破碎一路冲进粗头。要看懂这条裂纹，得回到玻璃落水的那一刻。",
+      "story_purpose": "把语气收近，好像在指给人看",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.24,
+      "delivery_style": "把语气收近，好像在指给人看",
+      "speaking_rate": 1.04,
+      "emphasis_words": [
+        "尾尖"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 9266,
+      "scene_id": "slow",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "line-03",
+      "text": "玻璃滴进冷水，外面先变硬，里面还很热。等里面也凉下来，它还想继续收缩。可外层的形状已经定下来了。",
+      "story_purpose": "从实物动作说起，逐步放慢",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.24,
+      "delivery_style": "从实物动作说起，逐步放慢",
+      "speaking_rate": 1.04,
+      "emphasis_words": [
+        "外面先"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 9433,
+      "scene_id": "fall",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "line-04",
+      "text": "结果，里面被拉紧，表面被压紧。玻璃看着一动不动，里面和外面却一直在互相较劲。",
+      "story_purpose": "清楚分开内外两个方向，最后放松",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.24,
+      "delivery_style": "清楚分开内外两个方向，最后放松",
+      "speaking_rate": 1.04,
+      "emphasis_words": [
+        "拉紧",
+        "压紧"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 8066,
+      "scene_id": "stress",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "line-05",
+      "text": "想象两块玻璃上都有一道小裂口。左边往两侧拉，裂口容易张开。右边往中间压，裂口就更难张开。粗头表面那层压力，就在帮它顶住裂纹。",
+      "story_purpose": "像带观众做并排观察，两次动作读得分明",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.24,
+      "delivery_style": "像带观众做并排观察，两次动作读得分明",
+      "speaking_rate": 1.04,
+      "emphasis_words": [
+        "拉",
+        "压"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 12733,
+      "scene_id": "compare",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "line-06",
+      "text": "细尾一旦折断，新的断面把里面受拉的地方露了出来。裂纹进了这一层，就能一路分叉，把玻璃冷下来时存进去的能量一下子放出来。",
+      "story_purpose": "随裂纹往里走，短促有力地说完最后一段",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.24,
+      "delivery_style": "随裂纹往里走，短促有力地说完最后一段",
+      "speaking_rate": 1.04,
+      "emphasis_words": [
+        "分叉"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 10433,
+      "scene_id": "fork",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "line-07",
+      "text": "门窗上的钢化玻璃，也借用了同样的办法。玻璃先加热，再用两面的风迅速冷却。平板也就有了受压的表面，和受拉的里面。",
+      "story_purpose": "转到身边熟悉的东西，清楚读出两面的风",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.24,
+      "delivery_style": "转到身边熟悉的东西，清楚读出两面的风",
+      "speaking_rate": 1.04,
+      "emphasis_words": [
+        "两面"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 10466,
+      "scene_id": "quench",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "line-08",
+      "text": "这就给车间出了道顺序题。比如浴室玻璃门要留个把手孔，师傅会先开孔，再送去钢化。等钢化完了再钻，钻头就可能让整张玻璃碎掉。",
+      "story_purpose": "说给第一次了解的人听，先和再稍微加重",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.24,
+      "delivery_style": "说给第一次了解的人听，先和再稍微加重",
+      "speaking_rate": 1.04,
+      "emphasis_words": [
+        "先开孔",
+        "再送去钢化"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 9366,
+      "scene_id": "drill",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "line-09",
+      "text": "所以你看到把手穿过那扇门时，那个孔留下的，其实是玻璃变强以前的一道工序。",
+      "story_purpose": "带着恍然大悟的语气收尾",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.24,
+      "delivery_style": "带着恍然大悟的语气收尾",
+      "speaking_rate": 1.04,
+      "emphasis_words": [
+        "以前"
+      ],
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 6933,
+      "scene_id": "door",
+      "voice_id": "junge-mandarin-v1",
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "13e0cc6a4154370604b19431392d65248dff0ac83dc87069c993352fbe7dc029"
+  },
+  "verifier_sha256": "5158b73a5b212f109e3d0f6663a1c8755ad9c5adc91855ab992b6081b6a222ff",
+  "shots": {
+    "c836627f474c5af9a8c6dfd5abb199441014771c136fa83c85b4d634e9e15c19": {
+      "kind": "core",
+      "relations": {
+        "impact": {
+          "channels": [
+            "gap",
+            "intact"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "gap": [
+                  0.4,
+                  0.57
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "gap": [
+                  -0.009,
+                  0.02
+                ],
+                "intact": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "a24a17f47b4446dcf0b65cb3d85cacd497d656154477ae8f0164bc9565228303": {
+      "kind": "core",
+      "relations": {
+        "trail": {
+          "channels": [
+            "remain",
+            "tail",
+            "jaw"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "remain": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "tail": [
+                  -0.2,
+                  2.4
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "remain": [
+                  0,
+                  0
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "9cfc6e34a28168ff0a285621bb3f50c98cf04133897a401f7857912692da5abc": {
+      "kind": "core",
+      "relations": {
+        "trail": {
+          "channels": [
+            "remain",
+            "tail",
+            "jaw"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "remain": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "tail": [
+                  -0.2,
+                  2.4
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "remain": [
+                  0,
+                  0
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "0a775c181b934dd8ec85231c07e26206829d666257e1bb07be8fc593c76ca298": {
+      "kind": "auxiliary",
+      "basis": "原创玻璃滴入水示意，给出受快速冷却的环境。"
+    },
+    "8710ec71e122f872508b5c8886f6357f0a3a787c431c40c03ed81bba1de17cb8": {
+      "kind": "auxiliary",
+      "basis": "内外冷却不同步的定性剖面。"
+    },
+    "bcf63891274a3673d0b26bf8d3fa09c5f35779804dfd140699f77d9ae1f55922": {
+      "kind": "auxiliary",
+      "basis": "冷却完成后的应力分布定性示意。"
+    },
+    "6e5136f41b2f81b1e1a1dd68d400d509c4fc6692f2791c28beb2905c3c49d86c": {
+      "kind": "core",
+      "relations": {
+        "contrast": {
+          "channels": [
+            "opening",
+            "closing"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "opening": [
+                  0.035,
+                  0.045
+                ],
+                "closing": [
+                  0.035,
+                  0.045
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "opening": [
+                  0.25,
+                  0.28
+                ],
+                "closing": [
+                  0,
+                  0.008
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "0384a31a9fa518840e333f6978eefecb1c0bb7286aa6e46c210608ed2e0f4a39": {
+      "kind": "core",
+      "relations": {
+        "branching": {
+          "channels": [
+            "main",
+            "branches"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "main": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "main": [
+                  5,
+                  10
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "main": [
+                  14,
+                  14
+                ],
+                "branches": [
+                  5,
+                  5
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "827a226cf9cdc82f9233ef1f7c5b9a7277dd2b4b301156407e7aba671370582d": {
+      "kind": "auxiliary",
+      "basis": "玻璃板放在两排吹风喷嘴之间，箭头示意双面冷却。"
+    },
+    "e58edeaa62562024ee395fd363b47b068ba9caf125975d07e3b7eedeed3fd9ce": {
+      "kind": "auxiliary",
+      "basis": "平板玻璃残余应力定性截面。"
+    },
+    "8b40e2492a1bd0280fb5276722731bfe2dd915eb6a1b194325e2caaea22bfa5c": {
+      "kind": "core",
+      "relations": {
+        "drilling": {
+          "channels": [
+            "gap",
+            "solid",
+            "bored"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "solid": [
+                  1,
+                  1
+                ],
+                "bored": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "solid": [
+                  0,
+                  0
+                ],
+                "bored": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "a67d72fbeed045b7178111771e703c60da399c7cc55f34249503125a55c90a1e": {
+      "kind": "core",
+      "relations": {
+        "drilling": {
+          "channels": [
+            "gap",
+            "solid",
+            "bored"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "solid": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "solid": [
+                  0,
+                  0
+                ],
+                "bored": [
+                  0,
+                  0
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "df0286e7da16b5fc97c44b180fbfda65fc2839ff09feaff4ca11dcab0bc6da1c": {
+      "kind": "auxiliary",
+      "basis": "原创浴室门和穿孔把手，连接开孔工序与玻璃成品。"
+    }
+  },
+  "claims": {
+    "impact": {
+      "source": "https://doi.org/10.1063/1.4971339",
+      "quote": "玻璃滴的头部能抵抗小锤敲击。",
+      "expectation": "玻璃滴的头部能抵抗小锤敲击。"
+    },
+    "trail": {
+      "source": "https://doi.org/10.1080/01418639408240284",
+      "quote": "尾端断面使裂纹进入受拉区，裂纹传播并分叉。",
+      "expectation": "尾端断面使裂纹进入受拉区，裂纹传播并分叉。"
+    },
+    "contrast": {
+      "source": "https://doi.org/10.1063/1.4971339",
+      "quote": "粗头表层的残余压应力抑制冲击裂纹。",
+      "expectation": "粗头表层的残余压应力抑制冲击裂纹。"
+    },
+    "branching": {
+      "source": "https://doi.org/10.1080/01418639408240284",
+      "quote": "尾端断面使裂纹进入受拉区，裂纹传播并分叉。",
+      "expectation": "尾端断面使裂纹进入受拉区，裂纹传播并分叉。"
+    },
+    "drilling": {
+      "source": "https://www.onedayglass.com/custom-orders/custom-glass-processing/hole-drilling/",
+      "quote": "钻孔及其他外形加工在钢化前完成。",
+      "expectation": "钻孔及其他外形加工在钢化前完成。"
+    }
+  }
+}
