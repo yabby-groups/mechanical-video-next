@@ -1,0 +1,506 @@
+{
+  "plan": {
+    "frame_count": 2673,
+    "shots": [
+      {
+        "id": "hammer",
+        "start_frame": 0,
+        "end_frame": 116,
+        "source_start_frame": 0,
+        "action_views": {
+          "hammer-event": 0
+        }
+      },
+      {
+        "id": "snap",
+        "start_frame": 116,
+        "end_frame": 284,
+        "source_start_frame": 0,
+        "action_views": {
+          "snap-event": 0
+        }
+      },
+      {
+        "id": "slow",
+        "start_frame": 284,
+        "end_frame": 483,
+        "source_start_frame": 0
+      },
+      {
+        "id": "fall",
+        "start_frame": 483,
+        "end_frame": 634,
+        "source_start_frame": 0
+      },
+      {
+        "id": "cool",
+        "start_frame": 634,
+        "end_frame": 862,
+        "source_start_frame": 0
+      },
+      {
+        "id": "stress",
+        "start_frame": 862,
+        "end_frame": 1111,
+        "source_start_frame": 0
+      },
+      {
+        "id": "compare",
+        "start_frame": 1111,
+        "end_frame": 1497,
+        "source_start_frame": 0
+      },
+      {
+        "id": "fork",
+        "start_frame": 1497,
+        "end_frame": 1819,
+        "source_start_frame": 0
+      },
+      {
+        "id": "quench",
+        "start_frame": 1819,
+        "end_frame": 2015,
+        "source_start_frame": 0
+      },
+      {
+        "id": "layers",
+        "start_frame": 2015,
+        "end_frame": 2140,
+        "source_start_frame": 0
+      },
+      {
+        "id": "drill",
+        "start_frame": 2140,
+        "end_frame": 2341,
+        "source_start_frame": 0
+      },
+      {
+        "id": "wrong",
+        "start_frame": 2341,
+        "end_frame": 2431,
+        "source_start_frame": 0,
+        "action_views": {
+          "wrong-event": 0
+        }
+      },
+      {
+        "id": "door",
+        "start_frame": 2431,
+        "end_frame": 2673,
+        "source_start_frame": 0
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "这滴玻璃，锤子敲粗头，它能撑住。可一掰细尾，连没被碰到的粗头也会炸碎。它叫鲁珀特之泪。",
+        "start_frame": 6,
+        "deadline_frame": 283,
+        "knowledge_ids": [
+          "line-01"
+        ],
+        "subtitles": [
+          {
+            "text": "这滴玻璃，",
+            "offset_samples": 0
+          },
+          {
+            "text": "锤子敲粗头，",
+            "offset_samples": 51063
+          },
+          {
+            "text": "它能撑住。",
+            "offset_samples": 110637
+          },
+          {
+            "text": "可一掰细尾，",
+            "offset_samples": 168935
+          },
+          {
+            "text": "连没被碰到的粗头也会炸碎。",
+            "offset_samples": 228509
+          },
+          {
+            "text": "它叫鲁珀特之泪。",
+            "offset_samples": 354891
+          }
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "我们把画面放慢。最先断的是尾尖，接着破碎一路冲进粗头。要看懂这条裂纹，得回到玻璃落水的那一刻。",
+        "start_frame": 289,
+        "deadline_frame": 567,
+        "knowledge_ids": [
+          "line-02"
+        ],
+        "subtitles": [
+          {
+            "text": "我们把画面放慢。",
+            "offset_samples": 0
+          },
+          {
+            "text": "最先断的是尾尖，",
+            "offset_samples": 79566
+          },
+          {
+            "text": "接着破碎一路冲进粗头。",
+            "offset_samples": 152265
+          },
+          {
+            "text": "要看懂这条裂纹，",
+            "offset_samples": 256064
+          },
+          {
+            "text": "得回到玻璃落水的那一刻。",
+            "offset_samples": 328763
+          }
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "玻璃滴进冷水，外面先变硬，里面还很热。等里面也凉下来，它还想继续收缩。可外层的形状已经定下来了。",
+        "start_frame": 577,
+        "deadline_frame": 860,
+        "knowledge_ids": [
+          "line-03"
+        ],
+        "subtitles": [
+          {
+            "text": "玻璃滴进冷水，",
+            "offset_samples": 0
+          },
+          {
+            "text": "外面先变硬，",
+            "offset_samples": 63423
+          },
+          {
+            "text": "里面还很热。",
+            "offset_samples": 118918
+          },
+          {
+            "text": "等里面也凉下来，",
+            "offset_samples": 181151
+          },
+          {
+            "text": "它还想继续收缩。",
+            "offset_samples": 252502
+          },
+          {
+            "text": "可外层的形状已经定下来了。",
+            "offset_samples": 330591
+          }
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "结果，里面被拉紧，表面被压紧。玻璃看着一动不动，里面和外面却一直在互相较劲。",
+        "start_frame": 866,
+        "deadline_frame": 1108,
+        "knowledge_ids": [
+          "line-04"
+        ],
+        "subtitles": [
+          {
+            "text": "结果，",
+            "offset_samples": 0
+          },
+          {
+            "text": "里面被拉紧，",
+            "offset_samples": 34251
+          },
+          {
+            "text": "表面被压紧。",
+            "offset_samples": 94191
+          },
+          {
+            "text": "玻璃看着一动不动，",
+            "offset_samples": 161410
+          },
+          {
+            "text": "里面和外面却一直在互相较劲。",
+            "offset_samples": 247039
+          }
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "想象两块玻璃上都有一道小裂口。左边往两侧拉，裂口容易张开。右边往中间压，裂口就更难张开。粗头表面那层压力，就在帮它顶住裂纹。",
+        "start_frame": 1114,
+        "deadline_frame": 1496,
+        "knowledge_ids": [
+          "line-05"
+        ],
+        "subtitles": [
+          {
+            "text": "想象两块玻璃上都有一道小裂口。",
+            "offset_samples": 0
+          },
+          {
+            "text": "左边往两侧拉，",
+            "offset_samples": 141205
+          },
+          {
+            "text": "裂口容易张开。",
+            "offset_samples": 208246
+          },
+          {
+            "text": "右边往中间压，",
+            "offset_samples": 282410
+          },
+          {
+            "text": "裂口就更难张开。",
+            "offset_samples": 349451
+          },
+          {
+            "text": "粗头表面那层压力，",
+            "offset_samples": 431995
+          },
+          {
+            "text": "就在帮它顶住裂纹。",
+            "offset_samples": 515796
+          }
+        ]
+      },
+      {
+        "id": "line-06",
+        "text": "细尾一旦折断，新的断面把里面受拉的地方露了出来。裂纹进了这一层，就能一路分叉，把玻璃冷下来时存进去的能量一下子放出来。",
+        "start_frame": 1502,
+        "deadline_frame": 1815,
+        "knowledge_ids": [
+          "line-06"
+        ],
+        "subtitles": [
+          {
+            "text": "细尾一旦折断，",
+            "offset_samples": 0
+          },
+          {
+            "text": "新的断面把里面受拉的地方露了出来。",
+            "offset_samples": 60435
+          },
+          {
+            "text": "裂纹进了这一层，",
+            "offset_samples": 202834
+          },
+          {
+            "text": "就能一路分叉，",
+            "offset_samples": 270823
+          },
+          {
+            "text": "把玻璃冷下来时存进去的能量一下子放出来。",
+            "offset_samples": 331258
+          }
+        ]
+      },
+      {
+        "id": "line-07",
+        "text": "门窗上的钢化玻璃，也借用了同样的办法。玻璃先加热，再用两面的风迅速冷却。平板也就有了受压的表面，和受拉的里面。",
+        "start_frame": 1825,
+        "deadline_frame": 2139,
+        "knowledge_ids": [
+          "line-07"
+        ],
+        "subtitles": [
+          {
+            "text": "门窗上的钢化玻璃，",
+            "offset_samples": 0
+          },
+          {
+            "text": "也借用了同样的办法。",
+            "offset_samples": 78401
+          },
+          {
+            "text": "玻璃先加热，",
+            "offset_samples": 171307
+          },
+          {
+            "text": "再用两面的风迅速冷却。",
+            "offset_samples": 226188
+          },
+          {
+            "text": "平板也就有了受压的表面，",
+            "offset_samples": 326933
+          },
+          {
+            "text": "和受拉的里面。",
+            "offset_samples": 428855
+          }
+        ]
+      },
+      {
+        "id": "line-08",
+        "text": "这就给车间出了道顺序题。比如浴室玻璃门要留个把手孔，师傅会先开孔，再送去钢化。等钢化完了再钻，钻头就可能让整张玻璃碎掉。",
+        "start_frame": 2145,
+        "deadline_frame": 2426,
+        "knowledge_ids": [
+          "line-08"
+        ],
+        "subtitles": [
+          {
+            "text": "这就给车间出了道顺序题。",
+            "offset_samples": 0
+          },
+          {
+            "text": "比如浴室玻璃门要留个把手孔，",
+            "offset_samples": 90070
+          },
+          {
+            "text": "师傅会先开孔，",
+            "offset_samples": 187619
+          },
+          {
+            "text": "再送去钢化。",
+            "offset_samples": 239645
+          },
+          {
+            "text": "等钢化完了再钻，",
+            "offset_samples": 290695
+          },
+          {
+            "text": "钻头就可能让整张玻璃碎掉。",
+            "offset_samples": 349225
+          }
+        ]
+      },
+      {
+        "id": "line-09",
+        "text": "所以你看到把手穿过那扇门时，那个孔留下的，其实是玻璃变强以前的一道工序。",
+        "start_frame": 2436,
+        "deadline_frame": 2644,
+        "knowledge_ids": [
+          "line-09"
+        ],
+        "subtitles": [
+          {
+            "text": "所以你看到把手穿过那扇门时，",
+            "offset_samples": 0
+          },
+          {
+            "text": "那个孔留下的，",
+            "offset_samples": 123747
+          },
+          {
+            "text": "其实是玻璃变强以前的一道工序。",
+            "offset_samples": 189745
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "hammer-event",
+        "start_frame": 0,
+        "end_frame": 116,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "55c262b3757b67bc21fd312dca024ea8c9317e0b2bfc0c490577009d035e163f"
+        },
+        "start_state": "玻璃完整",
+        "end_state": "锤面落在粗头",
+        "curve": "连续画面",
+        "constraints": "音效对应已测量的动作帧"
+      },
+      {
+        "id": "snap-event",
+        "start_frame": 116,
+        "end_frame": 284,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "55c262b3757b67bc21fd312dca024ea8c9317e0b2bfc0c490577009d035e163f"
+        },
+        "start_state": "玻璃完整",
+        "end_state": "尾尖断开，碎裂冲进粗头",
+        "curve": "连续画面",
+        "constraints": "音效对应已测量的动作帧"
+      },
+      {
+        "id": "wrong-event",
+        "start_frame": 2341,
+        "end_frame": 2431,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "55c262b3757b67bc21fd312dca024ea8c9317e0b2bfc0c490577009d035e163f"
+        },
+        "start_state": "玻璃完整",
+        "end_state": "裂开的钢化玻璃板进入碎落",
+        "curve": "连续画面",
+        "constraints": "音效对应已测量的动作帧"
+      }
+    ]
+  },
+  "sounds": [
+    {
+      "id": "hammer-event-sound",
+      "action_id": "hammer-event",
+      "start_frame": 47,
+      "end_frame": 59,
+      "kind": "impact",
+      "event": "锤面落在粗头",
+      "sample": {
+        "path": "productions/prince-ruperts-drop/foley/hammer.wav",
+        "sha256": "d01661b2d2cb36567e2699787aca03b83d6a695627872b69fcf1b7564134c07e"
+      },
+      "witness": {
+        "channel": "review.impact.gap",
+        "previous_range": [
+          0.002,
+          0.004
+        ],
+        "range": [
+          -0.001,
+          0.001
+        ]
+      }
+    },
+    {
+      "id": "snap-event-sound",
+      "action_id": "snap-event",
+      "start_frame": 192,
+      "end_frame": 210,
+      "kind": "release",
+      "event": "尾尖断开，碎裂冲进粗头",
+      "sample": {
+        "path": "productions/prince-ruperts-drop/foley/snap.wav",
+        "sha256": "6fca79706b0f7487363e31c94e99f012d768527ace6c719237962eee0f2ea020"
+      },
+      "witness": {
+        "channel": "review.trail.remain",
+        "previous_range": [
+          1,
+          1
+        ],
+        "range": [
+          0.94,
+          0.96
+        ]
+      }
+    },
+    {
+      "id": "wrong-event-sound",
+      "action_id": "wrong-event",
+      "start_frame": 2396,
+      "end_frame": 2419,
+      "kind": "release",
+      "event": "裂开的钢化玻璃板进入碎落",
+      "sample": {
+        "path": "productions/prince-ruperts-drop/foley/pane.wav",
+        "sha256": "d97ee85f923f38a2c4c758af1a512d936b11f13bc5bdf7b3b34975c6a8987e07"
+      },
+      "witness": {
+        "channel": "review.drilling.solid",
+        "previous_range": [
+          1,
+          1
+        ],
+        "range": [
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

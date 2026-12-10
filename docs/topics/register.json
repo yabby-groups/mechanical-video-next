@@ -468,8 +468,7 @@
     "belt-tensioner",
     "selectric",
     "multi-filament",
-    "cassette-transport",
-    "prince-ruperts-drop"
+    "cassette-transport"
   ],
   "topics": [
     {
@@ -3197,7 +3196,7 @@
         "鲁珀特之泪",
         "玻璃泪滴"
       ],
-      "status": "candidate",
+      "status": "completed",
       "applications": [
         "工业制造",
         "办公文教"
@@ -3222,7 +3221,10 @@
       "production_risk": "区分硬度、抗破裂与断裂过程。延伸到平板钢化玻璃前补加载、应力和边缘条件证据。",
       "portfolio_role": "材料科学探索",
       "similar": [],
-      "understanding_difficulty": "先保留粗头与细尾两个参照，再把剖面应力的示意接到同一条裂纹。"
+      "understanding_difficulty": "先保留粗头与细尾两个参照，再把剖面应力的示意接到同一条裂纹。",
+      "local_film": "output/prince-ruperts-drop/prince-ruperts-drop-quality-candidate.mp4",
+      "local_film_on": "2026-12-10",
+      "status_evidence": "画质优化版为 89.1 秒 1080p 有声影片。全长音画解码通过，16 个同时间点对照复查，AAC 音轨与原版一致。连续原速视听与发布待确认。"
     },
     {
       "id": "music-box-cylinder",
