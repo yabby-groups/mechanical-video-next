@@ -1,0 +1,260 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "d1bb0989b5b9ccf42a9294113f7334b1f6bb62f24ce747cd8b2b31a1cd89c80e"
+  },
+  "verifier_sha256": "f461604941de06de62e946eccda434b50b5dd59124e8dee0a4cb868e6b03243f",
+  "claims": {
+    "opposed": {
+      "source": "https://www.kone.com/en/glossary/",
+      "quote": "大厅剖开后，轿厢和对重沿同一参照等量反向运动。",
+      "expectation": "大厅剖开后，轿厢和对重沿同一参照等量反向运动。"
+    },
+    "traction": {
+      "source": "https://www.nidec.com/en/products/medium-large-motors/solution/solution/elevator/",
+      "quote": "蓝标随绳经过曳引轮上半圈，从另一侧离开。",
+      "expectation": "蓝标随绳经过曳引轮上半圈，从另一侧离开。"
+    },
+    "empty": {
+      "source": "https://www.elevator.tr/en/glossary/counterweight/",
+      "quote": "相同的上行行程中，增加载荷会改变轿厢与对重的重量关系。",
+      "expectation": "相同的上行行程中，增加载荷会改变轿厢与对重的重量关系。"
+    },
+    "loaded": {
+      "source": "https://www.elevator.tr/en/glossary/counterweight/",
+      "quote": "相同的上行行程中，增加载荷会改变轿厢与对重的重量关系。",
+      "expectation": "相同的上行行程中，增加载荷会改变轿厢与对重的重量关系。"
+    },
+    "lever": {
+      "source": "https://openstax.org/books/university-physics-volume-1/pages/8-1-potential-energy-of-a-system",
+      "quote": "等臂跷跷板把两端重量差表现为转动倾向。",
+      "expectation": "等臂跷跷板把两端重量差表现为转动倾向。"
+    },
+    "arrival": {
+      "source": "https://www.kone.com/en/glossary/",
+      "quote": "轿厢先与第三层齐平，随后门才开启。",
+      "expectation": "轿厢先与第三层齐平，随后门才开启。"
+    }
+  },
+  "shots": {
+    "99e5e0752a198912ef988b0d923a2c5fac8164f94b4bd58151f78090a8ded6a5": {
+      "kind": "core",
+      "relations": {
+        "opposed": {
+          "channels": [
+            "travel"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "travel": [
+                  0,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "travel": [
+                  0.91,
+                  0.95
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "4fa872defe91ae8118c58269516efb1a3775ed6fc25fbc75d454749bf15c798c": {
+      "kind": "core",
+      "relations": {
+        "opposed": {
+          "channels": [
+            "travel"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "travel": [
+                  0.92,
+                  0.95
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "travel": [
+                  4.05,
+                  4.07
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "8b711f8a8f2dc9d3c66f179e343a3dbd98ab9d347381295448a1bd0f7876d407": {
+      "kind": "core",
+      "relations": {
+        "traction": {
+          "channels": [
+            "lane"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "lane": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "lane": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "lane": [
+                  2,
+                  2
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "ca2c421e236c8d37f4719ed3eaf08b0375f7aa6aa371a50bcfa11580f9eea5c4": {
+      "kind": "core",
+      "relations": {
+        "empty": {
+          "channels": [
+            "travel"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "travel": [
+                  0,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "travel": [
+                  4.05,
+                  4.07
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "6ee401ed50b0a0326d54f300fec726ee1f78c3de3bcac64339f1041197a94de4": {
+      "kind": "core",
+      "relations": {
+        "loaded": {
+          "channels": [
+            "travel"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "travel": [
+                  0,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "travel": [
+                  4.05,
+                  4.07
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "5472460b551818f96e5a02da346c7daeaa75c475f963408c1267516d7ae435fa": {
+      "kind": "core",
+      "relations": {
+        "lever": {
+          "channels": [
+            "tilt"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "tilt": [
+                  -1.25,
+                  -1.2
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "tilt": [
+                  0.93,
+                  0.95
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "d72c45e13a02511f9b87b8b74ed03a2b4ee5ea3ecdce6401703c0d4d267413b4": {
+      "kind": "core",
+      "relations": {
+        "arrival": {
+          "channels": [
+            "opening"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "opening": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "opening": [
+                  0.68,
+                  0.7
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  }
+}
