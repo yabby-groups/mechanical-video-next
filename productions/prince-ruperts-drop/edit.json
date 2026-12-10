@@ -1,0 +1,167 @@
+{
+  "title": "为什么锤不碎的玻璃，一掰尾巴就炸？",
+  "output": "prince-ruperts-drop-quality.mp4",
+  "composition": "ffmpeg",
+  "visual_pipeline": 1,
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "ending_start_frame": 2436,
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "shots": [
+    {
+      "id": "hammer",
+      "frames": 116,
+      "scene": "retakes.py",
+      "scene_shot": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "snap",
+      "frames": 168,
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "slow",
+      "frames": 199,
+      "scene": "slow_motion.py",
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "fall",
+      "frames": 151,
+      "scene": "retakes.py",
+      "scene_shot": 3,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py",
+        "scene.py"
+      ]
+    },
+    {
+      "id": "cool",
+      "frames": 228,
+      "scene": "retakes.py",
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py",
+        "scene.py"
+      ]
+    },
+    {
+      "id": "stress",
+      "frames": 249,
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ]
+    },
+    {
+      "id": "compare",
+      "frames": 386,
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "fork",
+      "frames": 322,
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "quench",
+      "frames": 196,
+      "scene": "scene.py",
+      "scene_shot": 8,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ]
+    },
+    {
+      "id": "layers",
+      "frames": 125,
+      "scene": "scene.py",
+      "scene_shot": 9,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ]
+    },
+    {
+      "id": "drill",
+      "frames": 201,
+      "scene": "scene.py",
+      "scene_shot": 10,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "wrong",
+      "frames": 90,
+      "scene": "scene.py",
+      "scene_shot": 11,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "door",
+      "frames": 242,
+      "scene": "scene.py",
+      "scene_shot": 12,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../music-box-cylinder/stage.py"
+      ]
+    }
+  ]
+}
