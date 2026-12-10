@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-10T06:00:26.597691+00:00",
+  "signals": [
+    {
+      "platform": "douyin",
+      "type": "public_work",
+      "key": "7596619395809239131",
+      "url": "https://www.douyin.com/video/7596619395809239131",
+      "original": "升降电梯原理 #电梯 #原理 #科普 #抖音精选 #机械原理 - 抖音",
+      "scope": "公开原页标题与标签",
+      "observed_at": "2026-12-10T05:46:57.435Z",
+      "credibility": "public_work_page",
+      "metrics": {
+        "views": "UNKNOWN",
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "platform": "douyin",
+      "type": "public_work",
+      "key": "7715730168672800043",
+      "url": "https://www.douyin.com/video/7715730168672800043",
+      "original": "一个轮子，拉起一吨重的轿厢 电梯机房里那个轿车轮胎大小的钢轮，拉起一吨多重的轿厢，全程不卷一圈钢丝绳 曳引靠摩擦，不靠卷绕，钢丝绳只是搭在轮上 对重公式：对重 = 轿厢自重 + 0.45 倍额定载重，电机只拉两边重量的差值，最大约 550 公斤 欧拉公式 T₁/T₂ ≤ e^(f·α)，包角和绳槽把摩擦放大，钢绳才不打滑 绳槽磨平、油污进槽会削弱曳引能力，所以它是年检必查项 #电梯 #曳引机 - 抖音",
+      "scope": "原页正文明确提到摩擦、包角和对重",
+      "observed_at": "2026-12-10T05:46:57.435Z",
+      "credibility": "public_work_page",
+      "metrics": {
+        "views": "UNKNOWN",
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "platform": "douyin",
+      "type": "public_work",
+      "key": "7675655992830463275",
+      "url": "https://www.douyin.com/video/7675655992830463275",
+      "original": "电梯的原理解析，带你一次性看懂电梯如何运送乘客安全上下楼的工作原理!#涨知识 #科普 #科普新锐扶持计划 - 抖音",
+      "scope": "公开原页标题与标签",
+      "observed_at": "2026-12-10T05:46:57.435Z",
+      "credibility": "public_work_page",
+      "metrics": {
+        "views": "UNKNOWN",
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "platform": "douyin",
+      "type": "public_work",
+      "key": "7457848983226961204",
+      "url": "https://www.douyin.com/video/7457848983226961204",
+      "original": "#拉糖机 转着转着就顺了 - 抖音",
+      "scope": "原页话题和作者资料",
+      "observed_at": "2026-12-10T05:46:57.435Z",
+      "credibility": "public_work_page",
+      "metrics": {
+        "views": "UNKNOWN",
+        "followers_at_publication": "UNKNOWN",
+        "followers": 1983
+      }
+    },
+    {
+      "platform": "bilibili",
+      "type": "public_work",
+      "key": "BV1Nz42187Yd",
+      "url": "https://www.bilibili.com/video/BV1Nz42187Yd/",
+      "original": "你知道拉链是怎么合上的吗，它的原理是什么呢？_哔哩哔哩_bilibili",
+      "scope": "B站原页累计显示值。粉丝及普通对照取 11 月 11 日存档",
+      "observed_at": "2026-12-10T05:46:57.435Z",
+      "credibility": "public_work_page",
+      "metrics": {
+        "views": "UNKNOWN",
+        "followers_at_publication": "UNKNOWN",
+        "views_display": "11.3万"
+      }
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "苹果糖成新晋热门甜品",
+      "original": "苹果糖成新晋热门甜品",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "scope": "抖音创作中心网页实时榜",
+      "credibility": "official_visible_ui",
+      "observed_at": "2026-12-10T05:46:57.435Z",
+      "metrics": {
+        "rank": 5,
+        "index_display": "1039.0万",
+        "views": "UNKNOWN"
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "elevator-counterweight",
+      "origin": "douyin_demand",
+      "signal_ids": [
+        "signal-2d2155fa954aaf9aa1cfb086",
+        "signal-d2ee5e1686709e6ca806d0eb",
+        "signal-5f1ff3120fa58bb1d8c1fb69",
+        "signal-3a80215f2cbde750b06d4996"
+      ],
+      "audience": "日常乘梯人群、喜欢沿着隐藏部件追原因的观众",
+      "conversion": "大厅剖到井道，跟蓝标过曳引轮，在同一井道复演空厢与载人上楼。",
+      "feasibility": "原厂和行业资料支撑摩擦与对重。原创 1∶1 教学模型可观察连续反向和相同参照。",
+      "disposition": "本轮制作",
+      "topic": {
+        "id": "elevator-counterweight",
+        "name": "曳引电梯的对重",
+        "aliases": [],
+        "status": "researching",
+        "applications": [
+          "工程建筑"
+        ],
+        "principles": [
+          "传动"
+        ],
+        "question": "电梯上楼时，井道里有什么正在往下走？",
+        "sources": [],
+        "audience": "日常乘梯人群、喜欢沿着隐藏部件追原因的观众",
+        "audience_evidence": "见真实作品原页及本轮运营研究。",
+        "first_discovery": "大厅剖到井道，跟蓝标过曳引轮，在同一井道复演空厢与载人上楼。",
+        "depth": [
+          "电梯上楼时，井道里有什么正在往下走？",
+          "大厅剖到井道，跟蓝标过曳引轮，在同一井道复演空厢与载人上楼。"
+        ],
+        "technical_evidence": "原厂和行业资料支撑摩擦与对重。原创 1∶1 教学模型可观察连续反向和相同参照。",
+        "production_risk": "原厂和行业资料支撑摩擦与对重。原创 1∶1 教学模型可观察连续反向和相同参照。",
+        "portfolio_role": "核心"
+      }
+    },
+    {
+      "id": "elevator-door-vane",
+      "origin": "douyin_demand",
+      "signal_ids": [
+        "signal-5f1ff3120fa58bb1d8c1fb69"
+      ],
+      "audience": "常乘电梯、好奇门在不同楼层如何同步的人",
+      "conversion": "门前回看两套门叶，追门刀与滚轮首次接触、开门与脱离。",
+      "feasibility": "已开展抖音门刀检索。具体门机版本的接触、脱离与联锁需要同机来源。",
+      "disposition": "保留独立题线",
+      "topic": {
+        "id": "elevator-door-vane",
+        "name": "电梯门刀带动层门",
+        "aliases": [],
+        "status": "researching",
+        "applications": [
+          "工程建筑"
+        ],
+        "principles": [
+          "传动"
+        ],
+        "question": "轿厢到站后，怎样让楼层外侧那扇门一起开？",
+        "sources": [],
+        "audience": "常乘电梯、好奇门在不同楼层如何同步的人",
+        "audience_evidence": "见真实作品原页及本轮运营研究。",
+        "first_discovery": "门前回看两套门叶，追门刀与滚轮首次接触、开门与脱离。",
+        "depth": [
+          "轿厢到站后，怎样让楼层外侧那扇门一起开？",
+          "门前回看两套门叶，追门刀与滚轮首次接触、开门与脱离。"
+        ],
+        "technical_evidence": "已开展抖音门刀检索。具体门机版本的接触、脱离与联锁需要同机来源。",
+        "production_risk": "已开展抖音门刀检索。具体门机版本的接触、脱离与联锁需要同机来源。",
+        "portfolio_role": "相邻"
+      }
+    },
+    {
+      "id": "candy-pulling-aeration",
+      "origin": "douyin_demand",
+      "signal_ids": [
+        "signal-8910176208baea0787e07303",
+        "signal-4caec5a70d8cca3415201411"
+      ],
+      "audience": "看加工过程、想知道同一种材料为何变样的人",
+      "conversion": "把苹果糖热度转成制造问题。跟一段糖团拉伸折回，研究裹入空气后怎样改变外观。",
+      "feasibility": "已开实拍原页。具体拉臂轨迹和含气对颜色的适用条件需进一步核证。",
+      "disposition": "保留独立题线",
+      "topic": {
+        "id": "candy-pulling-aeration",
+        "name": "拉糖机怎样把糖拉白",
+        "aliases": [],
+        "status": "researching",
+        "applications": [
+          "家居生活"
+        ],
+        "principles": [
+          "材料成形"
+        ],
+        "question": "同一块糖反复拉过以后，为什么发白？",
+        "sources": [],
+        "audience": "看加工过程、想知道同一种材料为何变样的人",
+        "audience_evidence": "见真实作品原页及本轮运营研究。",
+        "first_discovery": "把苹果糖热度转成制造问题。跟一段糖团拉伸折回，研究裹入空气后怎样改变外观。",
+        "depth": [
+          "同一块糖反复拉过以后，为什么发白？",
+          "把苹果糖热度转成制造问题。跟一段糖团拉伸折回，研究裹入空气后怎样改变外观。"
+        ],
+        "technical_evidence": "已开实拍原页。具体拉臂轨迹和含气对颜色的适用条件需进一步核证。",
+        "production_risk": "已开实拍原页。具体拉臂轨迹和含气对颜色的适用条件需进一步核证。",
+        "portfolio_role": "探索"
+      }
+    }
+  ]
+}
