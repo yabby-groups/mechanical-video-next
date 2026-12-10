@@ -5,7 +5,7 @@
   },
   "verifier_sha256": "dee0382c40de1074f81c6d28c8c879d7b07ce3560e33aaf3d0473ddb5fa41dac",
   "shots": {
-    "ab595fbb0285faa44696c3e62761da97310696f84536718b8198f6a75ecb47bf": {
+    "1c81d741d23a62fa57002108848a1c9b6d9c60680a156fb3b9451a9be2418438": {
       "kind": "core",
       "relations": {
         "bird_cycle": {
@@ -38,7 +38,7 @@
         }
       }
     },
-    "92f7487dd128f7d0c23f53117e2e8be9ed21ac5136af70b7d28bdcdd50534598": {
+    "0c04a97261f73ca96e238334f1b731121000bb6ec0c76eb487cb93cb8a26e157": {
       "kind": "core",
       "relations": {
         "bird_cycle": {
@@ -62,7 +62,7 @@
         }
       }
     },
-    "c1e5597091655767d6858fe05411881d9846d2ee2073ea88886d548ffcf06a89": {
+    "4aea63590570397f7cef7de0014f1ae67f032739701dcb916a7e2503467cc65c": {
       "kind": "core",
       "relations": {
         "bird_cycle": {
@@ -86,7 +86,7 @@
         }
       }
     },
-    "faddaa08ca946b3c2d0d0ae10c50c164f68cdda3abc481e35bf5c2d690ee7fb9": {
+    "daf02c5566fba780777646660aff709721e6c294724252948d6b9df474a29e2d": {
       "kind": "core",
       "relations": {
         "bird_cycle": {
@@ -110,11 +110,11 @@
         }
       }
     },
-    "1474be2288d675095c6f0e494a2195a9bb3c7ef104abdc1db1a4f37d4d134a67": {
+    "a7c8ec98fd776772b3e4726b38c2f1aa5f476a0db7f9520651eb15919c9b1f01": {
       "kind": "auxiliary",
       "basis": "毛毡与水蒸发微距图示"
     },
-    "38a57a7801d4b1daa9249c193f2fa80ca080fca14fe5eeffa026ac1eaa3a3d5f": {
+    "166039d8eba960ca5ddc2a91a74827a0a266e645e6d8dd2a51bdb95262f47ecb": {
       "kind": "core",
       "relations": {
         "bird_cycle": {
@@ -147,7 +147,7 @@
         }
       }
     },
-    "a4ae0f0699981ba65669fe32b916a767f3b54471c0d660482963d4695e35e325": {
+    "eadff26825cbf2d4b9d0a95025483ee31b0a60e25d77c0a12e2b1c056e4eae57": {
       "kind": "core",
       "relations": {
         "bird_cycle": {
@@ -180,7 +180,7 @@
         }
       }
     },
-    "81d6e81fe79b53cdfbe7fb0bb6c1aa2fb565624e10f7c0a0aa7d3f1339d51ee2": {
+    "e9e28088bb1616f6985dec3831acfaf50d20e31fe525da7d63c6014fa7033fa3": {
       "kind": "core",
       "relations": {
         "bird_cycle": {
@@ -204,7 +204,7 @@
         }
       }
     },
-    "4d174abe2d9e05f2461120a30308bb45c041dc170b11118d167c6427c49bd979": {
+    "7283bdd0618d2ea506b0d441739d11f7a9acf2ec8948f683230136fed647c185": {
       "kind": "core",
       "relations": {
         "bird_cycle": {
@@ -237,7 +237,7 @@
         }
       }
     },
-    "ba632c1765dd0b1f08b77bfc7d78ee4f0758baf2758f74e0afd8779392cef4b9": {
+    "c1aaaaac1af67253d5bde6ea0ad1814c08f95b6a741354c7b170f4f4cf219473": {
       "kind": "core",
       "relations": {
         "bird_cycle": {
@@ -278,15 +278,15 @@
         }
       }
     },
-    "a34ee144b0ec5bcd9c22c31c14f517660d1a5ef0645b1c16e20d0915a301ad35": {
+    "66fc1ee83c70cd123629a3bf670f553284d9c891fc13310a20501c459d6024d6": {
       "kind": "auxiliary",
       "basis": "干湿空气的定性对照"
     },
-    "383386ee359051a8574550879a39ae5b573eb64a16277cb6d58a1b2d691bead5": {
+    "61b62608644077715a1cab1be95695f8dc490dc1ff5b7dbaecd2a285717e209a": {
       "kind": "auxiliary",
       "basis": "蒸发冷却联系与泛型冷却塔外景"
     },
-    "e539069a9f32a1cf02b02dec434c2d2e707f4dfb4edc3c64673276f23ed03bc5": {
+    "4d1ea05e44ed64b16c6572478e2ab5de0e1dd906de070ec7195f9a21875b8fb4": {
       "kind": "core",
       "relations": {
         "bird_cycle": {

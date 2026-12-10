@@ -8,7 +8,7 @@ from scene import aim, build as build_tabletop, render
 
 def build(index, count):
     scene, pose = build_tabletop(index, count)
-    aim(scene.camera, (3.5, -10, 3.7), (.32, 0, 2.12), 6.65)
+    aim(scene.camera, (3.5, -10, 3.7), (.32, 0, 1.86), 7.42)
     return scene, pose
 
 

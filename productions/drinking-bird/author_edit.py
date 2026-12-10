@@ -85,7 +85,7 @@ def main():
     write("timeline.json", dict(plan=plan))
     write("voice_direction.json", plan_direction(plan, directions, load_profile(),"cosyvoice3",
                                                   source_root=HERE))
-    write("edit.json", dict(title="给这只鸟一杯水，它为什么总在鞠躬？", output="drinking-bird.mp4",
+    write("edit.json", dict(title="给这只鸟一杯水，它为什么总在鞠躬？", output="drinking-bird-visual-upgrade.mp4",
                             composition="ffmpeg",visual_pipeline=1,timeline="timeline.json",
                             voice_direction="voice_direction.json",
                             bgm="assets/audio/bgm/君哥拆机器-V7.wav",shots=cuts))
