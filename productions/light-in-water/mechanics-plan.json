@@ -1,0 +1,263 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "8f048834da0eac75e2d2b5c739bdc1bb5d7418e7719289e91fb283732fee13f6"
+  },
+  "verifier_sha256": "bfdb72998f29380e3ed06c405c3002d43a19028780b05b7183d3aa170d7cb11c",
+  "claims": {
+    "lab": {
+      "source": "https://www.physicsclassroom.com/class/refrn/Lesson-3/Total-Internal-Reflection",
+      "quote": "同一光源在有水和无水状态下照亮不同的接收位置",
+      "expectation": "同一光源在有水和无水状态下照亮不同的接收位置"
+    },
+    "interface": {
+      "source": "https://openstax.org/books/college-physics-2e/pages/25-4-total-internal-reflection",
+      "quote": "折射光贴近界面之后，在入射角超过临界角时消失",
+      "expectation": "折射光贴近界面之后，在入射角超过临界角时消失"
+    },
+    "path": {
+      "source": "https://www.physicsclassroom.com/class/refrn/Lesson-3/Total-Internal-Reflection",
+      "quote": "代表光线在连续水空气界面两次反射",
+      "expectation": "代表光线在连续水空气界面两次反射"
+    },
+    "bend": {
+      "source": "https://www.thefoa.org/tech/ref/basic/fiber.html",
+      "quote": "代表光线在缓弯仍满足全反射条件，在急弯进入包层",
+      "expectation": "代表光线在缓弯仍满足全反射条件，在急弯进入包层"
+    }
+  },
+  "shots": {
+    "d8165edb1819f8cda8f50308a038e14c166d29d1d26c534f7c4e272bed3704a4": {
+      "kind": "core",
+      "relations": {
+        "lab": {
+          "channels": [
+            "water",
+            "card",
+            "tray"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "water": [
+                  0.998,
+                  1
+                ],
+                "card": [
+                  0,
+                  0
+                ],
+                "tray": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "water": [
+                  0,
+                  0.002
+                ],
+                "card": [
+                  1,
+                  1
+                ],
+                "tray": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "93a36a68fd80ef19e45053f7e64f0a9a98ff5ec708a37ae663cbca01d747722a": {
+      "kind": "core",
+      "relations": {
+        "interface": {
+          "channels": [
+            "incidence",
+            "transmitted"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "transmitted": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "602e1979b0366b9cd62147ab27ce8016387849b12cd9526d477de5724b53c227": {
+      "kind": "core",
+      "relations": {
+        "interface": {
+          "channels": [
+            "incidence",
+            "transmitted"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "transmitted": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "transmitted": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "ba25de69b78f7ba81b0c99b9bb9227309b6cbccd30c726baab10f9d6d6b7389d": {
+      "kind": "core",
+      "relations": {
+        "path": {
+          "channels": [
+            "ray0",
+            "ray1",
+            "ray2"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "ray0": [
+                  0,
+                  0.002
+                ],
+                "ray1": [
+                  0,
+                  0.002
+                ],
+                "ray2": [
+                  0,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "ray0": [
+                  0.998,
+                  1
+                ],
+                "ray1": [
+                  0.998,
+                  1
+                ],
+                "ray2": [
+                  0.998,
+                  1
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "57ef27a25d3ee98fd4b2100c1f2503a646907549c5cc5d74a5f5dbff643ffcf6": {
+      "kind": "auxiliary",
+      "basis": "静态剥层示意。不存在配合件和机械运动。"
+    },
+    "61a855346629686037e73687cecbd9a329ba92b7a47587f5c44910427bf06d95": {
+      "kind": "core",
+      "relations": {
+        "bend": {
+          "channels": [
+            "gentle",
+            "tight",
+            "escaped"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "gentle": [
+                  82.9,
+                  83.1
+                ],
+                "tight": [
+                  73.9,
+                  74.2
+                ],
+                "escaped": [
+                  0.998,
+                  1
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "dd46f3a681d5eb083e5561a7069b43be1e789c6b5b4f81e76b918f72479382fb": {
+      "kind": "core",
+      "relations": {
+        "lab": {
+          "channels": [
+            "water",
+            "card",
+            "tray"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "water": [
+                  0,
+                  0.002
+                ],
+                "card": [
+                  1,
+                  1
+                ],
+                "tray": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "water": [
+                  0.998,
+                  1
+                ],
+                "card": [
+                  0,
+                  0
+                ],
+                "tray": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -499,8 +499,8 @@ def review(args):
         cutoff = datetime.fromisoformat(evidence['observed_at'])
         research_refs = decision.get('discovery')
         chosen = linked.get(decision['topic'])
-        provenance_current = chosen is None or (
-            research_refs == topic_discovery.provenance(chosen, revisions))
+        provenance_current = chosen is None or topic_discovery.same_provenance(
+            research_refs, topic_discovery.provenance(chosen, revisions))
         current = bool(
             not unavailable_media
             and provenance_current

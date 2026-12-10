@@ -180,8 +180,7 @@ def review(store, *, as_of):
         signals[key] = dict(latest, freshness=('EXPIRED' if expires and timestamp(expires) <= as_of
                                                else 'CURRENT' if expires else 'NO_EXPIRY_RECORDED'),
                             observations=len(history), first_observed_at=history[0]['observed_at'],
-                            history=[dict(observed_at=row['observed_at'], batch=row['batch'])
-                                     for row in history[:-1]])
+                            history=history[:-1])
         versions[key] = revisions
     return signals, research, versions, errors
 
@@ -212,11 +211,23 @@ def validate_provenance(topic_id, ref, *, root, decided_at):
             raise ValueError('Bound discovery batch does not contain the referenced signal')
 
 
+def same_provenance(left, right):
+    """Compare verified batches even when an episode retains a portable copy."""
+    return bool(left and left['origin'] == right['origin']
+                and left['candidate']['sha256'] == right['candidate']['sha256']
+                and {key: ref['sha256'] for key, ref in left['signals'].items()}
+                == {key: ref['sha256'] for key, ref in right['signals'].items()})
+
+
+OUTCOME_METRICS = ('views', 'likes', 'comments', 'saves', 'shares',
+                   'attributed_followers', 'follows_per_thousand_views')
+
+
 def outcomes(records, research):
     """Use explicit publication topic IDs and the existing real observation windows."""
-    metrics = ('views', 'attributed_followers', 'follows_per_thousand_views', 'nonfan_view_share',
-               'bounce_2s', 'retention_5s', 'average_watch_seconds', 'completion_rate', 'saves',
-               'comments', 'search_share', 'recommendation_share', 'duration_seconds')
+    metrics = (*OUTCOME_METRICS, 'nonfan_view_share', 'bounce_2s', 'retention_5s',
+               'average_watch_seconds', 'completion_rate', 'search_share',
+               'recommendation_share', 'duration_seconds')
     rows = [row for row in records if row.get('topic_id') in research]
     return [
         dict(platform=platform, video_id=video, account_id=account, format=row.get('format'),
@@ -237,7 +248,7 @@ def compare_outcomes(rows):
     return [
         dict(platform=platform, account_id=account, format=form, target_age_hours=hour,
              duration_group=duration, origin=origin, posts=len(members),
-             metrics=feedback.observed_metrics(members, ('attributed_followers', 'follows_per_thousand_views')))
+             metrics=feedback.observed_metrics(members, OUTCOME_METRICS))
         for (platform, account, form, hour, duration, origin), members in sorted(cohorts.items())
     ]
 
@@ -256,12 +267,17 @@ def production_links(store, *, as_of):
             if path.stem != digest(batch) or recorded > as_of:
                 continue
             for row in batch['productions']:
-                document = json.loads(Path(row['timeline']['path']).read_text())
-                decision = document['creative']['topic_selection']['decision']
+                timeline = Path(row['timeline']['path'])
+                document = json.loads(timeline.read_text())
+                selection = document['creative']['topic_selection']
+                decision = selection['decision']
                 discovery = decision['discovery']
                 if decision['topic'] != row['topic']:
                     raise ValueError('Production topic differs from the bound timeline')
-                validate_provenance(row['topic'], discovery, root=ROOT, decided_at=decision['decided_at'])
+                source = selection.get('account_evidence')
+                evidence_root = joint.bound(source, root=timeline.parent).parent if source else ROOT
+                validate_provenance(row['topic'], discovery, root=evidence_root,
+                                    decided_at=decision['decided_at'])
                 old = results.get(row['topic'])
                 if old is None or recorded >= timestamp(old['recorded_at']):
                     results[row['topic']] = dict(row, origin=discovery['origin'], recorded_at=batch['recorded_at'])

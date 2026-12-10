@@ -76,4 +76,8 @@ Producer 用 `--discovery-input <batch.json>` 导入观察和候选转化。一�
 
 定稿时可在候选的 `publication` 记录经 Producer 核对的 `title`、`body`、`tags`、`match_reason` 和 `mobile_signal_ids`。指定题查询会复查已记录话题的观察时间，返回仍有效的匹配。发布时按实际 App 可选项复核标签，保留经授权实际使用的话题。
 
-完成视频后用批次的 `productions` 记录 `topic`、`format` 及带哈希的 `timeline`、`media`。入口把已完成的本地题从待做候选移到历史，保留已使用的源头。发布后给真实快照绑定本集 `topic_id` 和平台作品 ID。知道实际发布话题时，在 JSON 快照带 `publication_topics` 字符串列表，继续使用 `import-operations`。 `discovery.outcomes` 返回约 24、72、168 小时实测匹配，`source_cohorts` 按平台、账号、形式和片长档汇总。结合实际龄期、发布时间和适用样本比较不同来源的归因关注，缺少足够可比样本就累计。
+从榜单、搜索、案例或评论发现疑问时保留 `scope` 和 `metrics` 原口径。复查 `history` 中各次榜单或作品观测，同一来源、口径与范围内才讨论升降。单次名次、模糊匹配、当下粉丝数与历史发布时粉丝数有各自的证据范围。把本轮最有意思又可在画面理解的发现带到 `treatment.md`，查普通同题内容是否已解决同一问题，再用实际画面判断本集兑现到哪里。
+
+单集可保留用于决定的原始批次，并在 `decision.discovery` 中相对 `account-evidence.json` 绑定文件。入口将相同内容哈希的单集副本与导入副本识别为同一证据。重新观察或转换候选时追加批次，保留已有决定所绑定的字节。
+
+完成视频后用批次的 `productions` 记录 `topic`、`format` 及带哈希的 `timeline`、`media`。入口把已完成的本地题从待做候选移到历史，保留已使用的源头。发布后给真实快照绑定本集 `topic_id` 和平台作品 ID。知道实际发布话题时，在 JSON 快照带 `publication_topics` 字符串列表，继续使用 `import-operations`。 `discovery.outcomes` 返回约 24、72、168 小时实测匹配。`source_cohorts` 按平台、账号、形式和片长档提供播放、赞、评、藏、分享及归因关注的实测覆盖数与中位数。结合实际龄期、发布时间和适用样本比较，缺少足够可比样本就累计。
