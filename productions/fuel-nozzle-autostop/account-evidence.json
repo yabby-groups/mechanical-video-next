@@ -1,0 +1,124 @@
+{
+  "version": 3,
+  "observed_at": "2026-12-10T07:41:19.147612+00:00",
+  "sources": {
+    "operations": {
+      "path": "../../output/operations/20261210-next-episode/dy-account.json",
+      "sha256": "c627ee67214c2dd3a4c868c3ea0c3b0fe9cc1087863471c403f3a0dff37576ce"
+    },
+    "market": {
+      "path": "discovery-receipt.json",
+      "sha256": "c2325ea55fa7bec487194054256223c42c6d40655e3ffe38d8c8eff5e314a613"
+    }
+  },
+  "observations": [],
+  "accounts": {},
+  "decision": {
+    "topic": "fuel-nozzle-autostop",
+    "primary_platform": "douyin",
+    "mode": "exploration",
+    "decided_at": "2026-12-10T07:41:19.147612+00:00",
+    "evidence_ids": [
+      "operations",
+      "market"
+    ],
+    "stock_hypothesis": "喜欢游标卡尺同参照比较和 CoreXY 隐藏路径的观众，能沿同一根气道看到停油。",
+    "growth_hypothesis": "相同跳停声可以来自油箱液面上升或枪嘴附近的局部回溅，方便观众用亲身经历转述两种情况。",
+    "verification": "绑定真实作品 ID 和首发时间，按 24、72、168 小时同龄比较播放、分享、归因关注、千播归因关注，检查评论具体复述和每周净增。",
+    "uncertainty": "当日搜索给出真实疑问，需求量、外部作品推荐、发布时粉丝和分享动机未知。自身作品增长等待实际观察。",
+    "operating_goal": {
+      "stage": "增加归因关注",
+      "objective": "扩大可转化的目标观众触达",
+      "core_audience_evidence": "抖音 12 月 3–9 日 2.16 万播放、净增 22。卡尺贡献 6888 播。题材触达和转粉需按同龄跟踪。",
+      "metric": "同龄播放、分享、归因关注与千播归因关注",
+      "reason": "同一个孔两次被油遮住，分别来自正常液面和局部回溅。",
+      "evidence_ids": [
+        "operations"
+      ]
+    },
+    "compared": [
+      {
+        "topic": "fuel-nozzle-autostop",
+        "content": "同一个孔两次被油遮住，分别来自正常液面和局部回溅。",
+        "feasibility": "原厂技术通报支持感知气路及主阀关闭，三维定性剖面复演两种触发。",
+        "disposition": "本轮制作"
+      },
+      {
+        "topic": "elevator-door-vane",
+        "content": "两扇门在一层才接上",
+        "feasibility": "机械联锁需同机资料",
+        "disposition": "保留后续探索"
+      },
+      {
+        "topic": "candy-pulling-aeration",
+        "content": "同一团糖反复拉后渐渐发白",
+        "feasibility": "仍需核对含气程度和散射条件",
+        "disposition": "保留后续探索"
+      }
+    ],
+    "portfolio": [
+      {
+        "topic": "fuel-nozzle-autostop",
+        "role": "core",
+        "stock_hypothesis": "喜欢游标卡尺同参照比较和 CoreXY 隐藏路径的观众，能沿同一根气道看到停油。",
+        "growth_hypothesis": "相同跳停声可以来自油箱液面上升或枪嘴附近的局部回溅，方便观众用亲身经历转述两种情况。",
+        "mechanical_discovery": "同一个孔两次被油遮住，分别来自正常液面和局部回溅。",
+        "verification": "绑定真实作品 ID 和首发时间，按 24、72、168 小时同龄比较播放、分享、归因关注、千播归因关注，检查评论具体复述和每周净增。"
+      },
+      {
+        "topic": "elevator-door-vane",
+        "role": "adjacent",
+        "stock_hypothesis": "两扇门在一层才接上",
+        "growth_hypothesis": "两扇门在一层才接上",
+        "mechanical_discovery": "两扇门在一层才接上",
+        "verification": "绑定真实作品 ID 和首发时间，按 24、72、168 小时同龄比较播放、分享、归因关注、千播归因关注，检查评论具体复述和每周净增。"
+      },
+      {
+        "topic": "candy-pulling-aeration",
+        "role": "exploration",
+        "stock_hypothesis": "同一团糖反复拉后渐渐发白",
+        "growth_hypothesis": "同一团糖反复拉后渐渐发白",
+        "mechanical_discovery": "同一团糖反复拉后渐渐发白",
+        "verification": "绑定真实作品 ID 和首发时间，按 24、72、168 小时同龄比较播放、分享、归因关注、千播归因关注，检查评论具体复述和每周净增。"
+      }
+    ],
+    "supporting_observations": [
+      {
+        "platform": "bilibili",
+        "finding": "同题原页同时观察到 4.1 万播及近期 18 播，传播差异等待同龄比较。",
+        "evidence_ids": [
+          "market"
+        ]
+      }
+    ],
+    "discovery": {
+      "candidate": {
+        "path": "discovery-receipt.json",
+        "sha256": "c2325ea55fa7bec487194054256223c42c6d40655e3ffe38d8c8eff5e314a613"
+      },
+      "origin": "douyin_demand",
+      "signals": {
+        "signal-391773b27dfdac8e667a66a0": {
+          "path": "discovery-receipt.json",
+          "sha256": "c2325ea55fa7bec487194054256223c42c6d40655e3ffe38d8c8eff5e314a613"
+        },
+        "signal-f08b7f5575ce331d0d32d889": {
+          "path": "discovery-receipt.json",
+          "sha256": "c2325ea55fa7bec487194054256223c42c6d40655e3ffe38d8c8eff5e314a613"
+        },
+        "signal-f867630b2d226b5d7bf7211b": {
+          "path": "discovery-receipt.json",
+          "sha256": "c2325ea55fa7bec487194054256223c42c6d40655e3ffe38d8c8eff5e314a613"
+        },
+        "signal-21f93abdb0020ec0f20ab3a3": {
+          "path": "discovery-receipt.json",
+          "sha256": "c2325ea55fa7bec487194054256223c42c6d40655e3ffe38d8c8eff5e314a613"
+        },
+        "signal-f3c29b6fa5d9c7d21610abd7": {
+          "path": "discovery-receipt.json",
+          "sha256": "c2325ea55fa7bec487194054256223c42c6d40655e3ffe38d8c8eff5e314a613"
+        }
+      }
+    }
+  }
+}
