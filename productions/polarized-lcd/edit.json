@@ -1,0 +1,85 @@
+{
+  "title": "偏光墨镜一转，屏幕上的字去哪了？",
+  "output": "偏光墨镜一转，屏幕上的字去哪了.mp4",
+  "visual_pipeline": 1,
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 4,
+  "ending_start_frame": 2172,
+  "shots": [
+    {
+      "id": "bench",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 349,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "field",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 475,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "layers",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 397,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "projection",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 526,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "water",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 425,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 421,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

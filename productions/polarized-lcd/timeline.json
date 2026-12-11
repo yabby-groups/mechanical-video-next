@@ -1,0 +1,688 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "bench",
+        "start_frame": 0,
+        "end_frame": 349,
+        "source_start_frame": 0,
+        "action_views": {
+          "bench": 0
+        }
+      },
+      {
+        "id": "field",
+        "start_frame": 349,
+        "end_frame": 824,
+        "source_start_frame": 0,
+        "action_views": {
+          "field": 0
+        }
+      },
+      {
+        "id": "layers",
+        "start_frame": 824,
+        "end_frame": 1221,
+        "source_start_frame": 0,
+        "action_views": {
+          "layers": 0
+        }
+      },
+      {
+        "id": "projection",
+        "start_frame": 1221,
+        "end_frame": 1747,
+        "source_start_frame": 0,
+        "action_views": {
+          "projection": 0
+        }
+      },
+      {
+        "id": "water",
+        "start_frame": 1747,
+        "end_frame": 2172,
+        "source_start_frame": 0,
+        "action_views": {
+          "water": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 2172,
+        "end_frame": 2593,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "bench",
+        "start_frame": 0,
+        "end_frame": 349,
+        "source_start_frame": 0,
+        "action_views": {
+          "bench": 0
+        },
+        "source": {
+          "path": "scene.py",
+          "sha256": "3a985c842e4139c1079c00716f72b87d60bbe46e1e77e0eefdce90eaa14fa3cc"
+        },
+        "start_state": "仪表读数与转动的墨镜",
+        "end_state": "只转镜片，读数先暗后亮。",
+        "curve": "动画按镜头时钟连续推进，保留结果。",
+        "constraints": "理想线偏振及教学示意。画面中的仪表和水面反光为原创重建。"
+      },
+      {
+        "id": "field",
+        "start_frame": 349,
+        "end_frame": 824,
+        "source_start_frame": 0,
+        "action_views": {
+          "field": 0
+        },
+        "source": {
+          "path": "scene.py",
+          "sha256": "3a985c842e4139c1079c00716f72b87d60bbe46e1e77e0eefdce90eaa14fa3cc"
+        },
+        "start_state": "白色传播轴和蓝色局部电场",
+        "end_state": "蓝箭头横向来回，白箭头指向传播方向。",
+        "curve": "动画按镜头时钟连续推进，保留结果。",
+        "constraints": "理想线偏振及教学示意。画面中的仪表和水面反光为原创重建。"
+      },
+      {
+        "id": "layers",
+        "start_frame": 824,
+        "end_frame": 1221,
+        "source_start_frame": 0,
+        "action_views": {
+          "layers": 0
+        },
+        "source": {
+          "path": "scene.py",
+          "sha256": "3a985c842e4139c1079c00716f72b87d60bbe46e1e77e0eefdce90eaa14fa3cc"
+        },
+        "start_state": "LCD 与镜片的两个方向",
+        "end_state": "拆开屏幕后，从前偏光片追到镜片。",
+        "curve": "动画按镜头时钟连续推进，保留结果。",
+        "constraints": "理想线偏振及教学示意。画面中的仪表和水面反光为原创重建。"
+      },
+      {
+        "id": "projection",
+        "start_frame": 1221,
+        "end_frame": 1747,
+        "source_start_frame": 0,
+        "action_views": {
+          "projection": 0
+        },
+        "source": {
+          "path": "scene.py",
+          "sha256": "3a985c842e4139c1079c00716f72b87d60bbe46e1e77e0eefdce90eaa14fa3cc"
+        },
+        "start_state": "电场、投影垂线和亮度",
+        "end_state": "转动透光轴，金色投影缩短并归零。",
+        "curve": "动画按镜头时钟连续推进，保留结果。",
+        "constraints": "理想线偏振及教学示意。画面中的仪表和水面反光为原创重建。"
+      },
+      {
+        "id": "water",
+        "start_frame": 1747,
+        "end_frame": 2172,
+        "source_start_frame": 0,
+        "action_views": {
+          "water": 0
+        },
+        "source": {
+          "path": "scene.py",
+          "sha256": "3a985c842e4139c1079c00716f72b87d60bbe46e1e77e0eefdce90eaa14fa3cc"
+        },
+        "start_state": "反光压着水下石头",
+        "end_state": "减弱反光后可以辨认同一片水底。",
+        "curve": "动画按镜头时钟连续推进，保留结果。",
+        "constraints": "理想线偏振及教学示意。画面中的仪表和水面反光为原创重建。"
+      },
+      {
+        "id": "return",
+        "start_frame": 2172,
+        "end_frame": 2593,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        },
+        "source": {
+          "path": "scene.py",
+          "sha256": "3a985c842e4139c1079c00716f72b87d60bbe46e1e77e0eefdce90eaa14fa3cc"
+        },
+        "start_state": "从抬镜见暗到读数清楚",
+        "end_state": "镜片回转，原读数恢复。",
+        "curve": "动画按镜头时钟连续推进，保留结果。",
+        "constraints": "理想线偏振及教学示意。画面中的仪表和水面反光为原创重建。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "part-1",
+        "text": "偏光墨镜竖着看，这块液晶屏亮着。镜片一转，屏幕像被关掉了。再转回来，字还在。这一道明暗，是谁动的手？",
+        "start_frame": 3,
+        "deadline_frame": 343,
+        "knowledge_ids": [
+          "bench"
+        ],
+        "subtitles": [
+          {
+            "text": "偏光墨镜竖着看，这块液晶屏亮着。",
+            "offset_samples": 0
+          },
+          {
+            "text": "镜片一转，屏幕像被关掉了。再转回来，",
+            "offset_samples": 172604
+          },
+          {
+            "text": "字还在。这一道明暗，是谁动的手？",
+            "offset_samples": 366782
+          }
+        ]
+      },
+      {
+        "id": "part-2",
+        "text": "屏幕发出的光，看着和灯光差不多。拆开来看，光里有个振动的电场。画出其中一列，光往前走，这根蓝箭头却在横着来回。偏振说的，就是这个来回的方向。",
+        "start_frame": 353,
+        "deadline_frame": 818,
+        "knowledge_ids": [
+          "field"
+        ],
+        "subtitles": [
+          {
+            "text": "屏幕发出的光，看着和灯光差不多。",
+            "offset_samples": 0
+          },
+          {
+            "text": "拆开来看，光里有个振动的电场。",
+            "offset_samples": 169058
+          },
+          {
+            "text": "画出其中一列，光往前走，",
+            "offset_samples": 327550
+          },
+          {
+            "text": "这根蓝箭头却在横着来回。偏振说的，",
+            "offset_samples": 454344
+          },
+          {
+            "text": "就是这个来回的方向。",
+            "offset_samples": 633969
+          }
+        ]
+      },
+      {
+        "id": "part-3",
+        "text": "这块液晶屏的最外面，有层偏光片。透过它的光，电场沿着同一个方向振动。把这个方向标在屏幕上，拿墨镜来比。镜片也有自己的透光方向。",
+        "start_frame": 828,
+        "deadline_frame": 1215,
+        "knowledge_ids": [
+          "layers"
+        ],
+        "subtitles": [
+          {
+            "text": "这块液晶屏的最外面，有层偏光片。",
+            "offset_samples": 0
+          },
+          {
+            "text": "透过它的光，电场沿着同一个方向振动。",
+            "offset_samples": 156282
+          },
+          {
+            "text": "把这个方向标在屏幕上，拿墨镜来比。",
+            "offset_samples": 332099
+          },
+          {
+            "text": "镜片也有自己的透光方向。",
+            "offset_samples": 498149
+          }
+        ]
+      },
+      {
+        "id": "part-4",
+        "text": "两个方向对齐，镜片放过去的光最多。斜过来，沿着镜片方向只剩下一截。转到直角，连这一截也没了。就像一根铅笔，侧着看很长，正对着笔尖看，只剩一个点。",
+        "start_frame": 1225,
+        "deadline_frame": 1741,
+        "knowledge_ids": [
+          "projection"
+        ],
+        "subtitles": [
+          {
+            "text": "两个方向对齐，镜片放过去的光最多。",
+            "offset_samples": 0
+          },
+          {
+            "text": "斜过来，沿着镜片方向只剩下一截。",
+            "offset_samples": 194027
+          },
+          {
+            "text": "转到直角，连这一截也没了。就像一根铅笔，",
+            "offset_samples": 376640
+          },
+          {
+            "text": "侧着看很长，正对着笔尖看，只剩一个点。",
+            "offset_samples": 604907
+          }
+        ]
+      },
+      {
+        "id": "part-5",
+        "text": "戴着偏光镜到水边，试着找水下的石头。有些角度，水面反上来一层刺眼的亮光，里面横着振动的成分特别多。镜片让竖的方向通过，就能把这层反光压下去一些。",
+        "start_frame": 1751,
+        "deadline_frame": 2166,
+        "knowledge_ids": [
+          "water"
+        ],
+        "subtitles": [
+          {
+            "text": "戴着偏光镜到水边，试着找水下的石头。",
+            "offset_samples": 0
+          },
+          {
+            "text": "有些角度，水面反上来一层刺眼的亮光，",
+            "offset_samples": 164981
+          },
+          {
+            "text": "里面横着振动的成分特别多。",
+            "offset_samples": 329962
+          },
+          {
+            "text": "镜片让竖的方向通过，",
+            "offset_samples": 449115
+          },
+          {
+            "text": "就能把这层反光压下去一些。",
+            "offset_samples": 540771
+          }
+        ]
+      },
+      {
+        "id": "part-6",
+        "text": "一个方向，在水边帮你看得更清楚，到了屏幕前，却可能把字藏起来。下次碰见这块突然暗下来的屏幕，先把眼镜转一转。那一行字，可能一直亮着。",
+        "start_frame": 2176,
+        "deadline_frame": 2571,
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "一个方向，在水边帮你看得更清楚，",
+            "offset_samples": 0
+          },
+          {
+            "text": "到了屏幕前，却可能把字藏起来。",
+            "offset_samples": 152204
+          },
+          {
+            "text": "下次碰见这块突然暗下来的屏幕，",
+            "offset_samples": 294895
+          },
+          {
+            "text": "先把眼镜转一转。那一行字，可能一直亮着。",
+            "offset_samples": 437585
+          }
+        ]
+      }
+    ],
+    "frame_count": 2593
+  },
+  "creative": {
+    "question": "偏光墨镜一转，屏幕上的字去哪了？",
+    "phenomenon": "同一块液晶屏在墨镜转动时变暗。",
+    "decision": "先让同一个仪表变暗并恢复，追出两条轴，再回到眼镜在水边和仪表前的用途。",
+    "research": {
+      "path": "research.md",
+      "sha256": "db78d25076710e49428845b84cd3baf9cedd79071d01c74cf3d72d9b390a0a13"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "174e277dbfbd022fcdedac35da50f149ca7f4121260d51ef52e91ec35c0702b2"
+    },
+    "discoveries": [
+      {
+        "id": "bench",
+        "discovery": "只转镜片，读数先暗后亮。",
+        "relevance": "仪表读数与转动的墨镜",
+        "limitations": "理想线偏振及教学示意。画面中的仪表和水面反光为原创重建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "db78d25076710e49428845b84cd3baf9cedd79071d01c74cf3d72d9b390a0a13",
+            "source": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+            "position": "技术研究和教学简化"
+          }
+        ]
+      },
+      {
+        "id": "field",
+        "discovery": "蓝箭头横向来回，白箭头指向传播方向。",
+        "relevance": "白色传播轴和蓝色局部电场",
+        "limitations": "理想线偏振及教学示意。画面中的仪表和水面反光为原创重建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "db78d25076710e49428845b84cd3baf9cedd79071d01c74cf3d72d9b390a0a13",
+            "source": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+            "position": "技术研究和教学简化"
+          }
+        ]
+      },
+      {
+        "id": "layers",
+        "discovery": "拆开屏幕后，从前偏光片追到镜片。",
+        "relevance": "LCD 与镜片的两个方向",
+        "limitations": "理想线偏振及教学示意。画面中的仪表和水面反光为原创重建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "db78d25076710e49428845b84cd3baf9cedd79071d01c74cf3d72d9b390a0a13",
+            "source": "https://www.explainthatstuff.com/lcdtv.html",
+            "position": "技术研究和教学简化"
+          }
+        ]
+      },
+      {
+        "id": "projection",
+        "discovery": "转动透光轴，金色投影缩短并归零。",
+        "relevance": "电场、投影垂线和亮度",
+        "limitations": "理想线偏振及教学示意。画面中的仪表和水面反光为原创重建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "db78d25076710e49428845b84cd3baf9cedd79071d01c74cf3d72d9b390a0a13",
+            "source": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+            "position": "技术研究和教学简化"
+          }
+        ]
+      },
+      {
+        "id": "water",
+        "discovery": "减弱反光后可以辨认同一片水底。",
+        "relevance": "反光压着水下石头",
+        "limitations": "理想线偏振及教学示意。画面中的仪表和水面反光为原创重建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "db78d25076710e49428845b84cd3baf9cedd79071d01c74cf3d72d9b390a0a13",
+            "source": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+            "position": "技术研究和教学简化"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "镜片回转，原读数恢复。",
+        "relevance": "从抬镜见暗到读数清楚",
+        "limitations": "理想线偏振及教学示意。画面中的仪表和水面反光为原创重建。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "db78d25076710e49428845b84cd3baf9cedd79071d01c74cf3d72d9b390a0a13",
+            "source": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+            "position": "技术研究和教学简化"
+          }
+        ]
+      }
+    ],
+    "topic_selection": {
+      "decision": {
+        "topic": "polarized-lcd",
+        "primary_platform": "douyin",
+        "mode": "exploration",
+        "decided_at": "2026-12-11T13:13:44.830759+08:00",
+        "evidence_ids": [
+          "operations",
+          "research"
+        ],
+        "stock_hypothesis": "喜欢跟着共同参照看清隐藏变化的观众可能愿意再看同类作品。",
+        "growth_hypothesis": "转墨镜让同一屏幕变暗，也解释为什么偏光片能削弱水面眩光。",
+        "verification": "实际首发后约24、72、168小时比较同龄归因关注、千播归因关注、分享和主页访问，按完整周看净增。",
+        "uncertainty": "B站同题播放和当前粉丝已观察，投稿时基数、抖音同题需求、实际播放和关注转化 UNKNOWN。",
+        "operating_goal": {
+          "stage": "增加归因关注",
+          "objective": "扩大能回来看同类原理发现的观众",
+          "core_audience_evidence": "CoreXY 约24.5小时 9138播、14归因关注，卡尺约21.3小时 5357播、3归因关注，洗衣机约22.4小时 6377播、1归因关注。",
+          "metric": "抖音归因关注、千播归因关注、分享和同龄播放",
+          "reason": "用镜片转动前后的亮度变化引出同一轴向在遮眩光时的用处。",
+          "evidence_ids": [
+            "operations"
+          ]
+        },
+        "compared": [
+          {
+            "topic": "polarized-lcd",
+            "content": "转墨镜让同一屏幕变暗，也解释为什么偏光片能削弱水面眩光。",
+            "feasibility": "出射轴、透光轴及亮度能在同一动画内追踪。",
+            "disposition": "本轮制作"
+          },
+          {
+            "topic": "synchronizer",
+            "content": "先摩擦追平转速再进挡。",
+            "feasibility": "可追两个旋转量，需要增加同型号锁止、回程证据。",
+            "disposition": "保留研究"
+          },
+          {
+            "topic": "lockstitch",
+            "content": "从布料下面追两根线的扣接。",
+            "feasibility": "跨视角识别线环有吸引力，需补同机针梭时序。",
+            "disposition": "保留研究"
+          }
+        ],
+        "portfolio": [
+          {
+            "topic": "polarized-lcd",
+            "role": "exploration",
+            "stock_hypothesis": "喜欢跟着共同参照看清隐藏变化的观众可能愿意再看同类作品。",
+            "growth_hypothesis": "转墨镜让同一屏幕变暗，也解释为什么偏光片能削弱水面眩光。",
+            "mechanical_discovery": "出射轴、透光轴及亮度能在同一动画内追踪。",
+            "verification": "实际首发后约24、72、168小时比较同龄归因关注、千播归因关注、分享和主页访问，按完整周看净增。"
+          },
+          {
+            "topic": "synchronizer",
+            "role": "core",
+            "stock_hypothesis": "喜欢跟着共同参照看清隐藏变化的观众可能愿意再看同类作品。",
+            "growth_hypothesis": "先摩擦追平转速再进挡。",
+            "mechanical_discovery": "可追两个旋转量，需要增加同型号锁止、回程证据。",
+            "verification": "实际首发后约24、72、168小时比较同龄归因关注、千播归因关注、分享和主页访问，按完整周看净增。"
+          },
+          {
+            "topic": "lockstitch",
+            "role": "adjacent",
+            "stock_hypothesis": "喜欢跟着共同参照看清隐藏变化的观众可能愿意再看同类作品。",
+            "growth_hypothesis": "从布料下面追两根线的扣接。",
+            "mechanical_discovery": "跨视角识别线环有吸引力，需补同机针梭时序。",
+            "verification": "实际首发后约24、72、168小时比较同龄归因关注、千播归因关注、分享和主页访问，按完整周看净增。"
+          }
+        ]
+      },
+      "account_evidence": {
+        "path": "account-evidence.json",
+        "sha256": "a6e31f138fc513dcf725b720b9bfeb7a5cd9b742640d57987c0807e4e3515709"
+      }
+    },
+    "selection_domain": {
+      "primary": "数码设备",
+      "basis": "按常见透射 LCD 仪表追偏振光。",
+      "intended_audience": "戴墨镜时遇过手机或仪表变暗的观众"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "account-evidence.json",
+            "sha256": "a6e31f138fc513dcf725b720b9bfeb7a5cd9b742640d57987c0807e4e3515709"
+          },
+          "location": "decision.operating_goal",
+          "finding": "CoreXY 约24.5小时 9138播、14归因关注，卡尺约21.3小时 5357播、3归因关注，洗衣机约22.4小时 6377播、1归因关注。",
+          "implication": "把可自行观察的转镜现象和水面用途放在同一副眼镜上。"
+        }
+      ],
+      "uncertainty": "B站同题播放和当前粉丝已观察，投稿时基数、抖音同题需求、实际播放和关注转化 UNKNOWN。",
+      "hypothesis": "转墨镜让同一屏幕变暗，也解释为什么偏光片能削弱水面眩光。",
+      "verification": "实际首发后约24、72、168小时比较同龄归因关注、千播归因关注、分享和主页访问，按完整周看净增。",
+      "shot_ids": [
+        "bench",
+        "projection",
+        "water",
+        "return"
+      ]
+    }
+  },
+  "pacing": {
+    "bench": {
+      "watch_task": "仪表读数与转动的墨镜",
+      "camera_reason": "保持正在比较的方向与读数在同一观察范围。",
+      "mechanical_event": "只转镜片，读数先暗后亮。",
+      "exit_condition": "保留变化后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "bench-proof",
+          "knowledge_id": "bench",
+          "discovery": "只转镜片，读数先暗后亮。",
+          "evidence": "research.md",
+          "frames": [
+            8,
+            346
+          ],
+          "visual": {
+            "target": "仪表读数与转动的墨镜",
+            "action": "只转镜片，读数先暗后亮。",
+            "payoff": "只转镜片，读数先暗后亮。"
+          }
+        }
+      ]
+    },
+    "field": {
+      "watch_task": "白色传播轴和蓝色局部电场",
+      "camera_reason": "保持正在比较的方向与读数在同一观察范围。",
+      "mechanical_event": "蓝箭头横向来回，白箭头指向传播方向。",
+      "exit_condition": "保留变化后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "field-proof",
+          "knowledge_id": "field",
+          "discovery": "蓝箭头横向来回，白箭头指向传播方向。",
+          "evidence": "research.md",
+          "frames": [
+            357,
+            821
+          ],
+          "visual": {
+            "target": "白色传播轴和蓝色局部电场",
+            "action": "蓝箭头横向来回，白箭头指向传播方向。",
+            "payoff": "蓝箭头横向来回，白箭头指向传播方向。"
+          }
+        }
+      ]
+    },
+    "layers": {
+      "watch_task": "LCD 与镜片的两个方向",
+      "camera_reason": "保持正在比较的方向与读数在同一观察范围。",
+      "mechanical_event": "拆开屏幕后，从前偏光片追到镜片。",
+      "exit_condition": "保留变化后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "layers-proof",
+          "knowledge_id": "layers",
+          "discovery": "拆开屏幕后，从前偏光片追到镜片。",
+          "evidence": "research.md",
+          "frames": [
+            832,
+            1218
+          ],
+          "visual": {
+            "target": "LCD 与镜片的两个方向",
+            "action": "拆开屏幕后，从前偏光片追到镜片。",
+            "payoff": "拆开屏幕后，从前偏光片追到镜片。"
+          }
+        }
+      ]
+    },
+    "projection": {
+      "watch_task": "电场、投影垂线和亮度",
+      "camera_reason": "保持正在比较的方向与读数在同一观察范围。",
+      "mechanical_event": "转动透光轴，金色投影缩短并归零。",
+      "exit_condition": "保留变化后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "projection-proof",
+          "knowledge_id": "projection",
+          "discovery": "转动透光轴，金色投影缩短并归零。",
+          "evidence": "research.md",
+          "frames": [
+            1229,
+            1744
+          ],
+          "visual": {
+            "target": "电场、投影垂线和亮度",
+            "action": "转动透光轴，金色投影缩短并归零。",
+            "payoff": "转动透光轴，金色投影缩短并归零。"
+          }
+        }
+      ]
+    },
+    "water": {
+      "watch_task": "反光压着水下石头",
+      "camera_reason": "保持正在比较的方向与读数在同一观察范围。",
+      "mechanical_event": "减弱反光后可以辨认同一片水底。",
+      "exit_condition": "保留变化后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "water-proof",
+          "knowledge_id": "water",
+          "discovery": "减弱反光后可以辨认同一片水底。",
+          "evidence": "research.md",
+          "frames": [
+            1755,
+            2169
+          ],
+          "visual": {
+            "target": "反光压着水下石头",
+            "action": "减弱反光后可以辨认同一片水底。",
+            "payoff": "减弱反光后可以辨认同一片水底。"
+          }
+        }
+      ]
+    },
+    "return": {
+      "watch_task": "从抬镜见暗到读数清楚",
+      "camera_reason": "保持正在比较的方向与读数在同一观察范围。",
+      "mechanical_event": "镜片回转，原读数恢复。",
+      "exit_condition": "保留变化后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "return-proof",
+          "knowledge_id": "return",
+          "discovery": "镜片回转，原读数恢复。",
+          "evidence": "research.md",
+          "frames": [
+            2180,
+            2590
+          ],
+          "visual": {
+            "target": "从抬镜见暗到读数清楚",
+            "action": "镜片回转，原读数恢复。",
+            "payoff": "镜片回转，原读数恢复。"
+          }
+        }
+      ]
+    }
+  },
+  "sounds": []
+}

@@ -1,0 +1,247 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "db78d25076710e49428845b84cd3baf9cedd79071d01c74cf3d72d9b390a0a13"
+  },
+  "verifier_sha256": "3533b731ffbaa564d99e63d5727bf9734cd4b18afc37bb2cf0e0f0fa85d3de1b",
+  "claims": {
+    "instrument": {
+      "source": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+      "quote": "平行最大，垂直理想为零",
+      "expectation": "平行最大，垂直理想为零"
+    },
+    "field": {
+      "source": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+      "quote": "蓝色波形画电场值的空间分布，光传播轴单独画出",
+      "expectation": "蓝色波形画电场值的空间分布，光传播轴单独画出"
+    },
+    "layers": {
+      "source": "https://www.explainthatstuff.com/lcdtv.html",
+      "quote": "将背光、后偏光片、液晶层和前偏光片按顺序画出",
+      "expectation": "将背光、后偏光片、液晶层和前偏光片按顺序画出"
+    },
+    "projection": {
+      "source": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+      "quote": "分析器后电场振幅是沿透光轴的投影",
+      "expectation": "分析器后电场振幅是沿透光轴的投影"
+    },
+    "water": {
+      "source": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+      "quote": "竖直透光轴抑制其中的水平分量",
+      "expectation": "竖直透光轴抑制其中的水平分量"
+    }
+  },
+  "shots": {
+    "07c5faec2c18c602873ac4cbfda68f9e4fabb04481f1f43e210f6978641ae108": {
+      "kind": "core",
+      "relations": {
+        "instrument": {
+          "channels": [
+            "relative_light"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "relative_light": [
+                  0.999,
+                  1.001
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "relative_light": [
+                  0,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "relative_light": [
+                  0.999,
+                  1.001
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "c370d3815191aef9f245392c89570665bc7e0910d77edd05c49f5586407b5872": {
+      "kind": "core",
+      "relations": {
+        "field": {
+          "channels": [
+            "field_z"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "field_z": [
+                  -1.201,
+                  -0.9
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "field_z": [
+                  0.9,
+                  1.201
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "baa603213bbcda70a7a8ffb30b58bf46ca4fc9f746292526d33bdf8be5aaef9f": {
+      "kind": "core",
+      "relations": {
+        "layers": {
+          "channels": [
+            "layer_span"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "layer_span": [
+                  0.629,
+                  0.632
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "layer_span": [
+                  1.438,
+                  1.442
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "943a33ac53aa265f36eeb589c6457e5e1531f533cc76b677c9414517ff2781a4": {
+      "kind": "core",
+      "relations": {
+        "projection": {
+          "channels": [
+            "projected",
+            "relative_light"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "projected": [
+                  1.597,
+                  1.602
+                ],
+                "relative_light": [
+                  0.998,
+                  1.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "projected": [
+                  1.11,
+                  1.15
+                ],
+                "relative_light": [
+                  0.48,
+                  0.52
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "projected": [
+                  0,
+                  0.023
+                ],
+                "relative_light": [
+                  0,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "3e0c47b4143ea464ae221c1395fc460a81e152630ff7c78e7d406820adf0eeb7": {
+      "kind": "core",
+      "relations": {
+        "water": {
+          "channels": [
+            "glare"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "glare": [
+                  3.9,
+                  3.94
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "glare": [
+                  0.119,
+                  0.121
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "447465b2782ba7d65f233547bc154b9dca9f5263e295fe079a27e4e8b0dc0d30": {
+      "kind": "core",
+      "relations": {
+        "instrument": {
+          "channels": [
+            "relative_light"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "relative_light": [
+                  0,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "relative_light": [
+                  0.999,
+                  1.001
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    }
+  }
+}
