@@ -95,10 +95,14 @@ class JointTimelineTests(unittest.TestCase):
                 for index, name in enumerate(('wide', 'close', 'quiet'))]
         edit = {'output': 'film.mp4', 'timeline': 'timeline.json', 'shots': cuts}
         (self.root / 'edit.json').write_text(json.dumps(edit))
+        output = self.root / 'film.mp4'
+        output.with_suffix('.mechanics.json').write_text(json.dumps({'cut_points': [6, 23]}))
         with patch.object(voice_engines.Synthesizer, 'synthesize',
                           side_effect=lambda row, profile, engine: self.synthesize(row['text'])), \
-                patch.object(episode, 'picture_sources') as pictures, patch.object(episode, 'assemble') as assembly:
-            episode.produce(self.root, work_dir=self.root, preview_shots=3)
+                patch.object(episode, 'picture_sources') as pictures, \
+                patch.object(episode, 'assemble', return_value=output) as assembly, \
+                patch.object(episode.pacing, 'producer_preview', return_value={}):
+            self.assertEqual(episode.produce(self.root, work_dir=self.root, preview_shots=3), output)
         self.assertEqual(pictures.call_args.kwargs['counts'], [6, 17, 7])
         self.assertEqual(pictures.call_args.kwargs['shots'][1]['source_start_frame'], 6)
         cues = joint.cues(assembly.call_args.kwargs['measured'])
