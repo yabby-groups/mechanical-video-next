@@ -1,0 +1,116 @@
+{
+  "original_sha256": "d5867e9fc69a44d2d230ac3af20385d03aca6c4e3a1362b1dd41866594088651",
+  "new_sha256": "6b277788a2d9cc85e7e7c0467dde9df15433ba7c6d81518ba55a3bd011fdb1f6",
+  "frames": 2015,
+  "source_intervals": [
+    {
+      "logical_id": "trap",
+      "start_frame": 0,
+      "end_frame": 287,
+      "picture_sha256": "83dcf495ea4ceb7749146bd6f359c06fd10ffe156df4574feb907f2b04731294"
+    },
+    {
+      "logical_id": "release",
+      "start_frame": 287,
+      "end_frame": 650,
+      "picture_sha256": "6379a905d12979edcfed14a99ed8ef105e0ab76f9a6b9038491b2c5bad7aaa1f"
+    },
+    {
+      "logical_id": "diamond",
+      "start_frame": 650,
+      "end_frame": 1001,
+      "picture_sha256": "c4ebaccb9219bcc5d9b819dabdf2b256c39e2ec1894f4d4bcbce19fcfa8ee62c"
+    },
+    {
+      "logical_id": "tube",
+      "start_frame": 1001,
+      "end_frame": 1275,
+      "picture_sha256": "007ee0519eb28d5c457a6c5b738a43b8ca7ce9da329344290145786cc0be4bd0"
+    },
+    {
+      "logical_id": "thread",
+      "start_frame": 1275,
+      "end_frame": 1552,
+      "picture_sha256": "a5ca7c330ed4294e297923189904b79501ec9c5b925f5b176fb158e73bce4b63"
+    },
+    {
+      "logical_id": "pull",
+      "start_frame": 1552,
+      "end_frame": 1875,
+      "picture_sha256": "af64374f0734b01afa7836b3f17837b55972596b64e6078f6a57d670f7ad8ec5"
+    },
+    {
+      "logical_id": "hold",
+      "start_frame": 1875,
+      "end_frame": 2167,
+      "picture_sha256": "57d76d5a18a76e0e0b3470ca7d90aa828d86f9dd813cc7389ee62449540df686"
+    }
+  ],
+  "speech": [
+    {
+      "id": "part-1",
+      "start_sample": 14400,
+      "end_sample": 432582,
+      "audio": {
+        "path": ".voice-data/cache/cosyvoice3/sentences/87c9004b6e6be885fbb760bfb2229cb3c917e2f3fc5c603de5513dc3b01cb05c/speech.wav",
+        "sha256": "1ad3f72d6e0faab2684e72809fd5ef169f1549c5e4d86b1da08c291d34c6ff52"
+      }
+    },
+    {
+      "id": "part-2",
+      "start_sample": 464000,
+      "end_sample": 1008796,
+      "audio": {
+        "path": ".voice-data/cache/cosyvoice3/sentences/0af77c9fa2f146a79653d5bd21786e5ffd10f8b0ad089ac2258dc9480c237e57/speech.wav",
+        "sha256": "4455c897f8998a387ce9d353f1c1bfef02773d9274f5cd6574025ca3cded9632"
+      }
+    },
+    {
+      "id": "part-3",
+      "start_sample": 1044800,
+      "end_sample": 1568000,
+      "audio": {
+        "path": ".voice-data/cache/cosyvoice3/sentences/27e3232857e3e0e0274f65afb1f504972d72464aa4920055456bce1d697b442e/speech.wav",
+        "sha256": "cf34231477868a899bccae2ef539ed83746cf24c8c0b8cbb09d9f57c239d1173"
+      }
+    },
+    {
+      "id": "part-4",
+      "start_sample": 1606400,
+      "end_sample": 2015360,
+      "audio": {
+        "path": ".voice-data/cache/cosyvoice3/sentences/ffdcd49dd55f157ceab38272d2e2487543944c038e89d2b73ec3be6a378e5a43/speech.wav",
+        "sha256": "d96ee47a33a85dbb1653c074285f3024a18b1e1e22bebd3146ad12da267cbe53"
+      }
+    },
+    {
+      "id": "part-5",
+      "start_sample": 2044800,
+      "end_sample": 2456254,
+      "audio": {
+        "path": ".voice-data/cache/cosyvoice3/sentences/7a9dae01fdd78e7563af58de36c5315a8f38ed166836aa9cde8f2575e9280a63/speech.wav",
+        "sha256": "4ce63a698780caab769065acf8f86bee765657c5f6d476e9bbf5a074ab7bf11e"
+      }
+    },
+    {
+      "id": "part-6",
+      "start_sample": 2488000,
+      "end_sample": 2822356,
+      "audio": {
+        "path": ".voice-data/cache/cosyvoice3/sentences/4a63482f28be04c6f2392e0424ed34c01f56dd5d8d8e0c9e520086714393965a/speech.wav",
+        "sha256": "19ff640bcbeb5417ceefa3ba126e2074117a53de52fdd315a9f9bf14672eb822"
+      }
+    },
+    {
+      "id": "part-7",
+      "start_sample": 3006400,
+      "end_sample": 3186880,
+      "audio": {
+        "path": ".voice-data/cache/cosyvoice3/sentences/729dd2ef7a309a2057006721867123ceaff13fa4661778f46a0a7369db4a5f4d/speech.wav",
+        "sha256": "8fe97363fad43ea7f0ed91e0b649071b51e59d528d8ef2138fe4a4e755c25cd0"
+      }
+    }
+  ],
+  "switch_frame": 1958,
+  "return_source_frame": 128
+}
