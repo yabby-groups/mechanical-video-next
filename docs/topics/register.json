@@ -30,7 +30,8 @@
     "热交换",
     "密封",
     "机械信号",
-    "UNKNOWN"
+    "UNKNOWN",
+    "光学"
   ],
   "sources": {
     "history": {
@@ -453,6 +454,12 @@
       "title": "编织牵引网套",
       "location": "../../productions/braided-cable-grip/research.md",
       "finding": "核实网套用途和原创建模范围。"
+    },
+    "polarized_lcd_research": {
+      "kind": "local",
+      "title": "偏光镜与液晶屏",
+      "location": "../../productions/polarized-lcd/research.md",
+      "finding": "公开使用需求、出射偏振和反射眩光。"
     }
   },
   "future": [
@@ -3345,6 +3352,28 @@
       ],
       "status_evidence": "正式入口生成 72.233 秒 1080p 候选及全程有声预演。全片解码和抽帧核查完成，连续视听及独立验收待确认。证据见 docs/productions/braided-cable-grip-20261211.md。",
       "local_film": "output/braided-cable-grip/一个越拉越紧的指套，怎么帮电工拉电缆-candidate.mp4",
+      "local_film_on": "2026-12-11"
+    },
+    {
+      "id": "polarized-lcd",
+      "name": "偏光镜与液晶屏",
+      "aliases": [
+        "镜片一转，屏幕上的字去哪了"
+      ],
+      "status": "completed",
+      "applications": [
+        "数码设备",
+        "家居生活"
+      ],
+      "principles": [
+        "光学"
+      ],
+      "question": "偏光墨镜一转，为什么有些屏幕上的字变暗？",
+      "sources": [
+        "polarized_lcd_research"
+      ],
+      "status_evidence": "正式入口生成 1080p 有声候选及同版全程预演。全片解码和六镜抽帧核查完成，连续视听及独立验收为 UNKNOWN。见 docs/productions/polarized-lcd-20261211.md。",
+      "local_film": "output/polarized-lcd/偏光墨镜一转，屏幕上的字去哪了-candidate.mp4",
       "local_film_on": "2026-12-11"
     }
   ]
