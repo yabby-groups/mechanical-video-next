@@ -1,0 +1,100 @@
+{
+  "title": "关掉这股水，光会照到哪里？",
+  "output": "关掉这股水，光会照到哪里-画质优化.mp4",
+  "visual_pipeline": 3,
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline-quality.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 4,
+  "shots": [
+    {
+      "id": "lab",
+      "scene": "scene_quality.py",
+      "scene_shot": 0,
+      "frames": 383,
+      "scene_inputs": [
+        "optics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "interface",
+      "scene": "scene_quality.py",
+      "scene_shot": 1,
+      "frames": 344,
+      "scene_inputs": [
+        "optics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "critical",
+      "scene": "scene_quality.py",
+      "scene_shot": 2,
+      "frames": 352,
+      "scene_inputs": [
+        "optics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "path",
+      "scene": "scene_quality.py",
+      "scene_shot": 3,
+      "frames": 302,
+      "scene_inputs": [
+        "optics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "fiber",
+      "scene": "scene_quality.py",
+      "scene_shot": 4,
+      "frames": 463,
+      "scene_inputs": [
+        "optics.py",
+        "../../blender/cinematic.py"
+      ]
+    },
+    {
+      "id": "bend",
+      "scene": "scene_quality.py",
+      "scene_shot": 5,
+      "frames": 292,
+      "scene_inputs": [
+        "optics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "return",
+      "scene": "scene_quality.py",
+      "scene_shot": 6,
+      "frames": 393,
+      "scene_inputs": [
+        "optics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

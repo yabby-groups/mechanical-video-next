@@ -258,6 +258,238 @@
           ]
         }
       }
+    },
+    "6f64659a1cfcf186d08ce048508430ee0a4eb522aa25f855074cc30ebaf281a0": {
+      "kind": "core",
+      "relations": {
+        "lab": {
+          "channels": [
+            "water",
+            "card",
+            "tray"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "water": [
+                  0.998,
+                  1
+                ],
+                "card": [
+                  0,
+                  0
+                ],
+                "tray": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "water": [
+                  0,
+                  0.002
+                ],
+                "card": [
+                  1,
+                  1
+                ],
+                "tray": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "3bef4121b1440f8817ac9ca9d9e6db1d40ef3eb14d229d37c135ba2d4b49e718": {
+      "kind": "core",
+      "relations": {
+        "interface": {
+          "channels": [
+            "incidence",
+            "transmitted"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "transmitted": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "2ee15c018fdaf49ccfab7fa9e655c5f2d671c3e329c873a73fda61ffab48abc5": {
+      "kind": "core",
+      "relations": {
+        "interface": {
+          "channels": [
+            "incidence",
+            "transmitted"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "transmitted": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "transmitted": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "b634f82d1e0a9429d845a0a4a7d26d3d902938b39d9f81f41f408ffee8a9dabc": {
+      "kind": "core",
+      "relations": {
+        "path": {
+          "channels": [
+            "ray0",
+            "ray1",
+            "ray2"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "ray0": [
+                  0,
+                  0.002
+                ],
+                "ray1": [
+                  0,
+                  0.002
+                ],
+                "ray2": [
+                  0,
+                  0.002
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "ray0": [
+                  0.998,
+                  1
+                ],
+                "ray1": [
+                  0.998,
+                  1
+                ],
+                "ray2": [
+                  0.998,
+                  1
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "7607f9af08ca4126988756e19e5c36449e64816a8982806cefa7f267c0416be1": {
+      "kind": "auxiliary",
+      "basis": "静态剥层示意。不存在配合件和机械运动。"
+    },
+    "43ca08173136ec91866e2bc9d5831939b44eb69090a062ad720c3717ad993dc2": {
+      "kind": "core",
+      "relations": {
+        "bend": {
+          "channels": [
+            "gentle",
+            "tight",
+            "escaped"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "gentle": [
+                  82.9,
+                  83.1
+                ],
+                "tight": [
+                  73.9,
+                  74.2
+                ],
+                "escaped": [
+                  0.998,
+                  1
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "35cd4a272ae44d2cffcc8f0b64b13b795b88873493c8cc20aba2263e79e4711a": {
+      "kind": "core",
+      "relations": {
+        "lab": {
+          "channels": [
+            "water",
+            "card",
+            "tray"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "water": [
+                  0,
+                  0.002
+                ],
+                "card": [
+                  1,
+                  1
+                ],
+                "tray": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "water": [
+                  0.998,
+                  1
+                ],
+                "card": [
+                  0,
+                  0
+                ],
+                "tray": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
     }
   }
 }
