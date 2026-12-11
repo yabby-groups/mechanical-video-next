@@ -1,0 +1,425 @@
+{
+  "plan": {
+    "frame_count": 2569,
+    "shots": [
+      {
+        "id": "opening",
+        "start_frame": 0,
+        "end_frame": 310,
+        "source_start_frame": 0,
+        "action_views": {
+          "opening-break": 0
+        }
+      },
+      {
+        "id": "wheel",
+        "start_frame": 310,
+        "end_frame": 640,
+        "source_start_frame": 0
+      },
+      {
+        "id": "score",
+        "start_frame": 640,
+        "end_frame": 934,
+        "source_start_frame": 0
+      },
+      {
+        "id": "loads",
+        "start_frame": 934,
+        "end_frame": 1279,
+        "source_start_frame": 0
+      },
+      {
+        "id": "bend",
+        "start_frame": 1279,
+        "end_frame": 1611,
+        "source_start_frame": 0
+      },
+      {
+        "id": "fracture",
+        "start_frame": 1611,
+        "end_frame": 1902,
+        "source_start_frame": 0
+      },
+      {
+        "id": "replay",
+        "start_frame": 1902,
+        "end_frame": 2208,
+        "source_start_frame": 0
+      },
+      {
+        "id": "ending",
+        "start_frame": 2208,
+        "end_frame": 2569,
+        "source_start_frame": 0
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "玻璃刀只划了一下，这块玻璃就沿着那条线断成两片。可是刀轮走过以后，整块玻璃明明还连在一起。",
+        "start_frame": 7,
+        "deadline_frame": 305,
+        "knowledge_ids": [
+          "opening"
+        ],
+        "subtitles": [
+          {
+            "text": "玻璃刀只划了一下，",
+            "offset_samples": 0
+          },
+          {
+            "text": "这块玻璃就沿着那条线断成两片。",
+            "offset_samples": 93529
+          },
+          {
+            "text": "可是刀轮走过以后，",
+            "offset_samples": 262416
+          },
+          {
+            "text": "整块玻璃明明还连在一起。",
+            "offset_samples": 354576
+          }
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "把刀头翻过来看。贴着玻璃的是一枚很小的硬质刀轮。刀轮绕着轴转动，窄窄的轮缘把压力集中在一小块地方。",
+        "start_frame": 315,
+        "deadline_frame": 638,
+        "knowledge_ids": [
+          "wheel"
+        ],
+        "subtitles": [
+          {
+            "text": "把刀头翻过来看。",
+            "offset_samples": 0
+          },
+          {
+            "text": "贴着玻璃的是一枚很小的硬质刀轮。",
+            "offset_samples": 90466
+          },
+          {
+            "text": "刀轮绕着轴转动，",
+            "offset_samples": 285120
+          },
+          {
+            "text": "窄窄的轮缘把压力集中在一小块地方。",
+            "offset_samples": 374400
+          }
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "跟着刀轮往前看。轮缘压过表面，划痕下面留下了一条很浅的裂纹。这里把它放大了，底下还有大半块玻璃是连着的。",
+        "start_frame": 645,
+        "deadline_frame": 932,
+        "knowledge_ids": [
+          "score"
+        ],
+        "subtitles": [
+          {
+            "text": "跟着刀轮往前看。",
+            "offset_samples": 0
+          },
+          {
+            "text": "轮缘压过表面，",
+            "offset_samples": 74880
+          },
+          {
+            "text": "划痕下面留下了一条很浅的裂纹。",
+            "offset_samples": 154560
+          },
+          {
+            "text": "这里把它放大了，",
+            "offset_samples": 284160
+          },
+          {
+            "text": "底下还有大半块玻璃是连着的。",
+            "offset_samples": 350400
+          }
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "同一条裂纹，从两边往里压，裂口贴得更紧。从两边向外拉，裂口就会张开，裂纹尖端附近的玻璃也更容易继续断裂。",
+        "start_frame": 939,
+        "deadline_frame": 1274,
+        "knowledge_ids": [
+          "loads"
+        ],
+        "subtitles": [
+          {
+            "text": "同一条裂纹，",
+            "offset_samples": 0
+          },
+          {
+            "text": "从两边往里压，",
+            "offset_samples": 62569
+          },
+          {
+            "text": "裂口贴得更紧。",
+            "offset_samples": 134077
+          },
+          {
+            "text": "从两边向外拉，",
+            "offset_samples": 212289
+          },
+          {
+            "text": "裂口就会张开，",
+            "offset_samples": 300480
+          },
+          {
+            "text": "裂纹尖端附近的玻璃也更容易继续断裂。",
+            "offset_samples": 386880
+          }
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "回到刚才那块玻璃。让划线的一面朝上弯成外弧，上表面就会被拉长。这个时候，划线下面的裂口会先张开。",
+        "start_frame": 1284,
+        "deadline_frame": 1609,
+        "knowledge_ids": [
+          "bend"
+        ],
+        "subtitles": [
+          {
+            "text": "回到刚才那块玻璃。",
+            "offset_samples": 0
+          },
+          {
+            "text": "让划线的一面朝上弯成外弧，",
+            "offset_samples": 100492
+          },
+          {
+            "text": "上表面就会被拉长。",
+            "offset_samples": 231364
+          },
+          {
+            "text": "这个时候，",
+            "offset_samples": 350400
+          },
+          {
+            "text": "划线下面的裂口会先张开。",
+            "offset_samples": 387944
+          }
+        ]
+      },
+      {
+        "id": "line-06",
+        "text": "裂纹沿着原来的划线向深处扩展。等它穿过玻璃的厚度，剩下相连的部分断开，两片玻璃才真正分离。",
+        "start_frame": 1616,
+        "deadline_frame": 1897,
+        "knowledge_ids": [
+          "fracture"
+        ],
+        "subtitles": [
+          {
+            "text": "裂纹沿着原来的划线向深处扩展。",
+            "offset_samples": 0
+          },
+          {
+            "text": "等它穿过玻璃的厚度，",
+            "offset_samples": 167664
+          },
+          {
+            "text": "剩下相连的部分断开，",
+            "offset_samples": 259824
+          },
+          {
+            "text": "两片玻璃才真正分离。",
+            "offset_samples": 341582
+          }
+        ]
+      },
+      {
+        "id": "line-07",
+        "text": "再看一遍这两个动作。刀轮先在表面留下一条起裂线，弯曲再让裂纹贯穿整块玻璃。我们看到的齐边，就是裂纹走过的地方。",
+        "start_frame": 1907,
+        "deadline_frame": 2206,
+        "knowledge_ids": [
+          "replay"
+        ],
+        "subtitles": [
+          {
+            "text": "再看一遍这两个动作。",
+            "offset_samples": 0
+          },
+          {
+            "text": "刀轮先在表面留下一条起裂线，",
+            "offset_samples": 89515
+          },
+          {
+            "text": "弯曲再让裂纹贯穿整块玻璃。",
+            "offset_samples": 203790
+          },
+          {
+            "text": "我们看到的齐边，",
+            "offset_samples": 316160
+          },
+          {
+            "text": "就是裂纹走过的地方。",
+            "offset_samples": 384725
+          }
+        ]
+      },
+      {
+        "id": "line-08",
+        "text": "这讲的是普通可划切的平板玻璃。玻璃的种类、厚度和刀轮都会影响划线的效果。下次看见那条细印，可以想想它底下那条看不见的裂纹。",
+        "start_frame": 2213,
+        "deadline_frame": 2541,
+        "knowledge_ids": [
+          "ending"
+        ],
+        "subtitles": [
+          {
+            "text": "这讲的是普通可划切的平板玻璃。",
+            "offset_samples": 0
+          },
+          {
+            "text": "玻璃的种类、厚度和刀轮都会影响划线的效果。",
+            "offset_samples": 129837
+          },
+          {
+            "text": "下次看见那条细印，",
+            "offset_samples": 306182
+          },
+          {
+            "text": "可以想想它底下那条看不见的裂纹。",
+            "offset_samples": 399024
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "opening-break",
+        "start_frame": 0,
+        "end_frame": 171,
+        "source_start_frame": 0,
+        "source": {
+          "path": "opening.py",
+          "sha256": "fc880059f07745fe370692e68b0a47cb2193ece1154eb18381f6e114668e8d6b"
+        },
+        "start_state": "玻璃刀开始滚划",
+        "end_state": "两片玻璃分离",
+        "curve": "向下弯曲后左右分离",
+        "constraints": "刀轮先滚过板面，裂纹贯穿后分片。"
+      }
+    ]
+  },
+  "sounds": [
+    {
+      "id": "opening-snap",
+      "action_id": "opening-break",
+      "start_frame": 146,
+      "end_frame": 151,
+      "kind": "release",
+      "event": "玻璃断开",
+      "sample": {
+        "path": "productions/glass-wheel-scoring/foley-snap.wav",
+        "sha256": "43f73bd94ad46cf50261311807a21bb928843253fd571e3fe1b5fc8f6c722d7d"
+      },
+      "witness": {
+        "channel": "review.fracture.released",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "creative": {
+    "question": "玻璃刀只划一道线，玻璃为什么会沿线断开？",
+    "phenomenon": "玻璃板经浅划后仍相连，弯曲时沿划线断开。",
+    "decision": "把工具的滚划和裂纹的贯穿放在两个正交方向上观察。",
+    "research": {
+      "path": "research.md",
+      "sha256": "a291b749545bf52f4c95df4942f8d0f3cc6c2af3bbb52fbeb4284834387235ce"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "20645479bc121af546b5083ed7028af73927b3b59afc53203478e729572aa87d"
+    },
+    "topic_selection": {
+      "account_evidence": {
+        "path": "account-evidence.json",
+        "sha256": "a1660761cb09412fd1f9815ac1046f34b9126115d13ae4da9a2fe5d80d6e2810"
+      },
+      "decision": {
+        "topic": "glass-wheel-scoring",
+        "primary_platform": "douyin",
+        "mode": "exploration",
+        "decided_at": "2026-12-10T14:49:09.478154+00:00",
+        "evidence_ids": [
+          "operations"
+        ],
+        "stock_hypothesis": "喜欢卡尺的可见参照、玻璃滴的裂纹现象的观众会跟着同一条线观察两个动作。",
+        "growth_hypothesis": "完整动作让观众复述轮缘留下浅裂纹、受拉后裂纹贯穿。",
+        "verification": "抖音首发后按约 24、72 小时同形式作品比较归因关注、每千播放归因关注及分享。",
+        "uncertainty": "同题需求、外部同龄传播及本账号转化未知。",
+        "operating_goal": {
+          "stage": "增加归因关注",
+          "objective": "提高能转化的观众触达",
+          "core_audience_evidence": "抖音 12 月 3–9 日 21,598 播、净增 22。洗衣机与拖把同龄显示播放规模和归因关注表现不同。",
+          "metric": "同龄归因关注、千播归因关注和分享",
+          "reason": "选择可完整看清的两步因果",
+          "evidence_ids": [
+            "operations"
+          ]
+        },
+        "compared": [
+          {
+            "topic": "glass-wheel-scoring",
+            "content": "看清刀轮走过后板仍相连，受弯后裂纹逐渐穿过厚度。",
+            "feasibility": "厂商划切资料与原位论文支持定性三维剖面。",
+            "disposition": "本轮制作"
+          },
+          {
+            "topic": "elevator-door-vane",
+            "content": "轿厢与层门接合。",
+            "feasibility": "同型号联锁的接触过程待补。",
+            "disposition": "后续探索"
+          },
+          {
+            "topic": "candy-pulling-aeration",
+            "content": "半透明糖团反复折叠逐渐变白。",
+            "feasibility": "气泡尺寸和散射证据待补。",
+            "disposition": "后续探索"
+          }
+        ],
+        "portfolio": [
+          {
+            "topic": "glass-wheel-scoring",
+            "role": "core",
+            "stock_hypothesis": "喜欢卡尺的可见参照、玻璃滴的裂纹现象的观众会跟着同一条线观察两个动作。",
+            "growth_hypothesis": "完整动作让观众复述轮缘留下浅裂纹、受拉后裂纹贯穿。",
+            "mechanical_discovery": "看清刀轮走过后板仍相连，受弯后裂纹逐渐穿过厚度。",
+            "verification": "抖音首发后按约 24、72 小时同形式作品比较归因关注、每千播放归因关注及分享。"
+          },
+          {
+            "topic": "elevator-door-vane",
+            "role": "adjacent",
+            "stock_hypothesis": "轿厢与层门接合。",
+            "growth_hypothesis": "待查单题需求",
+            "mechanical_discovery": "轿厢与层门接合。",
+            "verification": "抖音首发后按约 24、72 小时同形式作品比较归因关注、每千播放归因关注及分享。"
+          },
+          {
+            "topic": "candy-pulling-aeration",
+            "role": "exploration",
+            "stock_hypothesis": "半透明糖团反复折叠逐渐变白。",
+            "growth_hypothesis": "待查单题需求",
+            "mechanical_discovery": "半透明糖团反复折叠逐渐变白。",
+            "verification": "抖音首发后按约 24、72 小时同形式作品比较归因关注、每千播放归因关注及分享。"
+          }
+        ]
+      }
+    }
+  }
+}

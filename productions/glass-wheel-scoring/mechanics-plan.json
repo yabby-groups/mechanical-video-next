@@ -1,0 +1,429 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "a291b749545bf52f4c95df4942f8d0f3cc6c2af3bbb52fbeb4284834387235ce"
+  },
+  "verifier_sha256": "50425f3fbad5daeb732cebed35be58db2286b5dc725516cc3c85a4a08b6ceb08",
+  "shots": {
+    "a1e6a259abc18a85f07739aed7602c4c7e0f8d9e2453ad011907629ec406cd30": {
+      "kind": "core",
+      "relations": {
+        "score": {
+          "channels": [
+            "contact",
+            "roll_error",
+            "extent",
+            "visible"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "contact": [
+                  -0.0001,
+                  0.005
+                ],
+                "roll_error": [
+                  -0.0001,
+                  0.0001
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "contact": [
+                  -0.0001,
+                  0.005
+                ],
+                "extent": [
+                  1.1,
+                  3.5
+                ],
+                "visible": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "extent": [
+                  4.46,
+                  4.49
+                ],
+                "visible": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        },
+        "fracture": {
+          "channels": [
+            "deep_gap",
+            "released",
+            "opening"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "deep_gap": [
+                  0,
+                  1e-05
+                ],
+                "released": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "opening": [
+                  0.015,
+                  0.3
+                ],
+                "deep_gap": [
+                  0,
+                  1e-05
+                ],
+                "released": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "deep_gap": [
+                  0.02,
+                  1.0
+                ],
+                "released": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "deep_gap": [
+                  0,
+                  1e-05
+                ],
+                "released": [
+                  0,
+                  0
+                ],
+                "opening": [
+                  0,
+                  0.0001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "e2a0aaf79d290044371a7099d45c649670e6a6ae3c075a468c6e6ffe50a461a2": {
+      "kind": "auxiliary",
+      "basis": "原厂刀头图示支持轮缘和轴的相对位置，镜头单独观察刀轮自由转动。"
+    },
+    "9930d3b65712cc96d023a43549d0fdc3d9f6c23c878cba477f9902ab60876992": {
+      "kind": "core",
+      "relations": {
+        "score": {
+          "channels": [
+            "contact",
+            "roll_error",
+            "extent",
+            "visible"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "contact": [
+                  -0.0001,
+                  0.005
+                ],
+                "roll_error": [
+                  -0.0001,
+                  0.0001
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "contact": [
+                  -0.0001,
+                  0.005
+                ],
+                "extent": [
+                  1.1,
+                  3.5
+                ],
+                "visible": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "extent": [
+                  4.46,
+                  4.49
+                ],
+                "visible": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "a15ea05c2a8fdc923ccb621155137d459cadb44c1543b69a889c15662d43ca72": {
+      "kind": "core",
+      "relations": {
+        "loading": {
+          "channels": [
+            "compression",
+            "tension"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "compression": [
+                  0.035,
+                  0.037
+                ],
+                "tension": [
+                  0.035,
+                  0.037
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "compression": [
+                  0.007,
+                  0.009
+                ],
+                "tension": [
+                  0.29,
+                  0.3
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "9a243d086db85a2929a73abe56a78d8be043bb9e725553f169df80738af71528": {
+      "kind": "core",
+      "relations": {
+        "fracture": {
+          "channels": [
+            "opening",
+            "deep_gap",
+            "outer_bend"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "opening": [
+                  0,
+                  0.0001
+                ],
+                "deep_gap": [
+                  0,
+                  1e-05
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "opening": [
+                  0.06,
+                  0.1
+                ],
+                "outer_bend": [
+                  0.64,
+                  0.67
+                ],
+                "deep_gap": [
+                  0,
+                  1e-05
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "38f33e8f432b87adbac33ff3165b3bb5467f9d438a4f18e77d4ef3f2288833f7": {
+      "kind": "core",
+      "relations": {
+        "fracture": {
+          "channels": [
+            "open_nodes",
+            "deep_gap"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "open_nodes": [
+                  4,
+                  5
+                ],
+                "deep_gap": [
+                  0,
+                  1e-05
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "open_nodes": [
+                  21,
+                  23
+                ],
+                "deep_gap": [
+                  0,
+                  1e-05
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "open_nodes": [
+                  23,
+                  23
+                ],
+                "deep_gap": [
+                  0.03,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "031da092aaa808bae7e12003fbadeb88a8031f8b720ffe106fbbabf5dcdfa50c": {
+      "kind": "core",
+      "relations": {
+        "score": {
+          "channels": [
+            "contact",
+            "roll_error",
+            "extent",
+            "visible"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "contact": [
+                  -0.0001,
+                  0.005
+                ],
+                "roll_error": [
+                  -0.0001,
+                  0.0001
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "contact": [
+                  -0.0001,
+                  0.005
+                ],
+                "extent": [
+                  1.1,
+                  3.5
+                ],
+                "visible": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        },
+        "fracture": {
+          "channels": [
+            "deep_gap",
+            "released",
+            "opening"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "deep_gap": [
+                  0,
+                  1e-05
+                ],
+                "released": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "opening": [
+                  0.015,
+                  0.3
+                ],
+                "deep_gap": [
+                  0,
+                  1e-05
+                ],
+                "released": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "deep_gap": [
+                  0.02,
+                  1.0
+                ],
+                "released": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "a38b0ab1a23c337dcbcaafe12667b53486092caf99f0ae64e62516c01c3df9d1": {
+      "kind": "auxiliary",
+      "basis": "回看普通可划切玻璃的分离端面和弯曲前的完整划线。"
+    }
+  },
+  "claims": {
+    "score": {
+      "source": "https://doi.org/10.1111/ijag.12272",
+      "quote": "对 LCD 玻璃基材的原位研究直接拍到轮下中位裂纹起裂，以及刀轮通过后裂纹继续扩展。",
+      "expectation": "对 LCD 玻璃基材的原位研究直接拍到轮下中位裂纹起裂，以及刀轮通过后裂纹继续扩展。"
+    },
+    "fracture": {
+      "source": "https://www.bullseyeglass.com/glass-cutting-basics/",
+      "quote": "裂纹贯穿原先相连的剩余厚度后，两片可以分离。",
+      "expectation": "裂纹贯穿原先相连的剩余厚度后，两片可以分离。"
+    },
+    "loading": {
+      "source": "https://doi.org/10.1111/ijag.12272",
+      "quote": "向内压与向外拉的并排图用同样初始截面表示裂口闭合和张开。",
+      "expectation": "向内压与向外拉的并排图用同样初始截面表示裂口闭合和张开。"
+    }
+  }
+}
