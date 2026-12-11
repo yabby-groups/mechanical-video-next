@@ -1,0 +1,81 @@
+{
+  "version": 3,
+  "observed_at": "2026-12-10T14:49:09.478154+00:00",
+  "accounts": {},
+  "observations": [],
+  "sources": {
+    "operations": {
+      "path": "../../docs/plans/operations-growth-review-20261210.md",
+      "sha256": "5c29dee166cb8f7ca8421d669adfab35b777d7353bc24635b2c59e84e7c44a5e"
+    }
+  },
+  "decision": {
+    "topic": "glass-wheel-scoring",
+    "primary_platform": "douyin",
+    "mode": "exploration",
+    "decided_at": "2026-12-10T14:49:09.478154+00:00",
+    "evidence_ids": [
+      "operations"
+    ],
+    "stock_hypothesis": "喜欢卡尺的可见参照、玻璃滴的裂纹现象的观众会跟着同一条线观察两个动作。",
+    "growth_hypothesis": "完整动作让观众复述轮缘留下浅裂纹、受拉后裂纹贯穿。",
+    "verification": "抖音首发后按约 24、72 小时同形式作品比较归因关注、每千播放归因关注及分享。",
+    "uncertainty": "同题需求、外部同龄传播及本账号转化未知。",
+    "operating_goal": {
+      "stage": "增加归因关注",
+      "objective": "提高能转化的观众触达",
+      "core_audience_evidence": "抖音 12 月 3–9 日 21,598 播、净增 22。洗衣机与拖把同龄显示播放规模和归因关注表现不同。",
+      "metric": "同龄归因关注、千播归因关注和分享",
+      "reason": "选择可完整看清的两步因果",
+      "evidence_ids": [
+        "operations"
+      ]
+    },
+    "compared": [
+      {
+        "topic": "glass-wheel-scoring",
+        "content": "看清刀轮走过后板仍相连，受弯后裂纹逐渐穿过厚度。",
+        "feasibility": "厂商划切资料与原位论文支持定性三维剖面。",
+        "disposition": "本轮制作"
+      },
+      {
+        "topic": "elevator-door-vane",
+        "content": "轿厢与层门接合。",
+        "feasibility": "同型号联锁的接触过程待补。",
+        "disposition": "后续探索"
+      },
+      {
+        "topic": "candy-pulling-aeration",
+        "content": "半透明糖团反复折叠逐渐变白。",
+        "feasibility": "气泡尺寸和散射证据待补。",
+        "disposition": "后续探索"
+      }
+    ],
+    "portfolio": [
+      {
+        "topic": "glass-wheel-scoring",
+        "role": "core",
+        "stock_hypothesis": "喜欢卡尺的可见参照、玻璃滴的裂纹现象的观众会跟着同一条线观察两个动作。",
+        "growth_hypothesis": "完整动作让观众复述轮缘留下浅裂纹、受拉后裂纹贯穿。",
+        "mechanical_discovery": "看清刀轮走过后板仍相连，受弯后裂纹逐渐穿过厚度。",
+        "verification": "抖音首发后按约 24、72 小时同形式作品比较归因关注、每千播放归因关注及分享。"
+      },
+      {
+        "topic": "elevator-door-vane",
+        "role": "adjacent",
+        "stock_hypothesis": "轿厢与层门接合。",
+        "growth_hypothesis": "待查单题需求",
+        "mechanical_discovery": "轿厢与层门接合。",
+        "verification": "抖音首发后按约 24、72 小时同形式作品比较归因关注、每千播放归因关注及分享。"
+      },
+      {
+        "topic": "candy-pulling-aeration",
+        "role": "exploration",
+        "stock_hypothesis": "半透明糖团反复折叠逐渐变白。",
+        "growth_hypothesis": "待查单题需求",
+        "mechanical_discovery": "半透明糖团反复折叠逐渐变白。",
+        "verification": "抖音首发后按约 24、72 小时同形式作品比较归因关注、每千播放归因关注及分享。"
+      }
+    ]
+  }
+}

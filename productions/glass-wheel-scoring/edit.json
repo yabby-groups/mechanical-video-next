@@ -1,0 +1,109 @@
+{
+  "title": "玻璃刀只划一道线，玻璃为什么会沿线断开？",
+  "output": "玻璃刀划切.mp4",
+  "composition": "ffmpeg",
+  "visual_pipeline": 1,
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "ending_start_frame": 2213,
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "shots": [
+    {
+      "id": "opening",
+      "frames": 310,
+      "scene": "opening.py",
+      "scene_shot": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "wheel",
+      "frames": 330,
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ]
+    },
+    {
+      "id": "score",
+      "frames": 294,
+      "scene": "section_views.py",
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "loads",
+      "frames": 345,
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "bend",
+      "frames": 332,
+      "scene": "section_views.py",
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "fracture",
+      "frames": 291,
+      "scene": "section_views.py",
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "replay",
+      "frames": 306,
+      "scene": "opening.py",
+      "scene_shot": 6,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "ending",
+      "frames": 361,
+      "scene": "ending.py",
+      "scene_shot": 7,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "opening.py",
+        "scene.py"
+      ]
+    }
+  ]
+}
