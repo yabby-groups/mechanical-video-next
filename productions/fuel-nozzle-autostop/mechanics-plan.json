@@ -1,0 +1,351 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "4a0d12edaf94643a5df31011dbd44a1a0c5a76d6444b9df615673af7d6081901"
+  },
+  "verifier_sha256": "f1c4c373e7babc22ad92940b40af42529fef312d3c4c76c5948f43c787c0467e",
+  "claims": {
+    "early": {
+      "source": "https://www.husky.com/wp-content/uploads/2020/07/pressure-act-int-nozzle.pdf",
+      "quote": "油箱主体液面很低时，枪嘴仍然突然停油。",
+      "expectation": "油箱主体液面很低时，枪嘴仍然突然停油。"
+    },
+    "air_entry": {
+      "source": "https://www.husky.com/wp-content/uploads/2020/07/pressure-act-int-nozzle.pdf",
+      "quote": "同一管端，大口出油，小孔补气。",
+      "expectation": "同一管端，大口出油，小孔补气。"
+    },
+    "venturi": {
+      "source": "https://www.husky.com/wp-content/uploads/2020/07/pressure-act-int-nozzle.pdf",
+      "quote": "流动的油为感知气路产生低压，小孔持续补气。",
+      "expectation": "流动的油为感知气路产生低压，小孔持续补气。"
+    },
+    "trip": {
+      "source": "https://www.husky.com/wp-content/uploads/2020/07/pressure-act-int-nozzle.pdf",
+      "quote": "先遮住小孔，随后膜片移向低压侧，最后解锁支点。",
+      "expectation": "先遮住小孔，随后膜片移向低压侧，最后解锁支点。"
+    },
+    "poppet": {
+      "source": "https://www.husky.com/wp-content/uploads/2020/07/pressure-act-int-nozzle.pdf",
+      "quote": "脱扣后弹簧关闭主阀，直至阀芯落座。",
+      "expectation": "脱扣后弹簧关闭主阀，直至阀芯落座。"
+    },
+    "rebound": {
+      "source": "https://www.husky.com/wp-content/uploads/2020/07/pressure-act-int-nozzle.pdf",
+      "quote": "油箱主体液面仍低，管内回溅触及小孔并触发停油。",
+      "expectation": "油箱主体液面仍低，管内回溅触及小孔并触发停油。"
+    },
+    "comparison": {
+      "source": "https://www.husky.com/wp-content/uploads/2020/07/pressure-act-int-nozzle.pdf",
+      "quote": "两种液面条件遮住同一高度的孔，出现相同的停油动作。",
+      "expectation": "两种液面条件遮住同一高度的孔，出现相同的停油动作。"
+    }
+  },
+  "shots": {
+    "f8f026821df6f35a15c5cb4ab7a54a9072c26f86130d400df7deda67e5228901": {
+      "kind": "core",
+      "relations": {
+        "early": {
+          "channels": [
+            "closure",
+            "fuel_level",
+            "stream",
+            "trip_sound"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "fuel_level": [
+                  -2.911,
+                  -2.909
+                ],
+                "stream": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "fuel_level": [
+                  -2.911,
+                  -2.909
+                ],
+                "closure": [
+                  0.99,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "56b66f69fffff8161223fc9329c988efb415cabdb53304272bd5e6c5dd656ffd": {
+      "kind": "core",
+      "relations": {
+        "air_entry": {
+          "channels": [
+            "air_motion",
+            "blocked"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "blocked": [
+                  0,
+                  0
+                ],
+                "air_motion": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "5134d1fab9deaf069558920e148a87c84c5dd7f4a49eca2a1bbc364905b9c68b": {
+      "kind": "core",
+      "relations": {
+        "venturi": {
+          "channels": [
+            "air_motion",
+            "blocked",
+            "diaphragm"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "blocked": [
+                  0,
+                  0
+                ],
+                "air_motion": [
+                  1,
+                  1
+                ],
+                "diaphragm": [
+                  -2e-05,
+                  2e-05
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "55adafedfac5b8b3f2bdf0bdc7c90e692df84b6aa4f7d0711a88dc1f4c68ca0e": {
+      "kind": "core",
+      "relations": {
+        "trip": {
+          "channels": [
+            "blocked",
+            "diaphragm",
+            "slide"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "blocked": [
+                  0,
+                  0
+                ],
+                "slide": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "blocked": [
+                  1,
+                  1
+                ],
+                "diaphragm": [
+                  -2e-05,
+                  2e-05
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "blocked": [
+                  1,
+                  1
+                ],
+                "diaphragm": [
+                  0.16,
+                  0.18
+                ],
+                "slide": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "slide": [
+                  0.99,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "59a9771db8b541dc4f8d7b50313753f165292872c111cb35c94e419a1fa62785": {
+      "kind": "core",
+      "relations": {
+        "poppet": {
+          "channels": [
+            "gap",
+            "slide",
+            "trip_sound"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "slide": [
+                  1,
+                  1
+                ],
+                "gap": [
+                  0.23,
+                  0.232
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "gap": [
+                  0.001,
+                  0.21
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "gap": [
+                  -2e-05,
+                  2e-05
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "7b83e8e69dad1bc88b14a94d0af5da51cdbfa38492e498f91510cbf625408dc4": {
+      "kind": "core",
+      "relations": {
+        "rebound": {
+          "channels": [
+            "blocked",
+            "closure",
+            "fuel_level",
+            "liquid_at_port",
+            "stream",
+            "trip_sound"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "blocked": [
+                  0,
+                  0
+                ],
+                "fuel_level": [
+                  -2.911,
+                  -2.909
+                ],
+                "stream": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "blocked": [
+                  1,
+                  1
+                ],
+                "liquid_at_port": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "stream": [
+                  0,
+                  0
+                ],
+                "closure": [
+                  0.99,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "b1e364eb9228a8ae361617fe79e6313f2918480a4ea5cf2a9df55e017b1c1455": {
+      "kind": "core",
+      "relations": {
+        "comparison": {
+          "channels": [
+            "closure",
+            "stream",
+            "trip_sound"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "stream": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "closure": [
+                  0.99,
+                  1
+                ],
+                "stream": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  }
+}

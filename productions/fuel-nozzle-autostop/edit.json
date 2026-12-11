@@ -1,0 +1,145 @@
+{
+  "title": "油量表还没到满格，加油枪怎么就停了？",
+  "output": "油量表还没到满格，加油枪怎么就停了.mp4",
+  "visual_pipeline": 1,
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 4,
+  "shots": [
+    {
+      "id": "forecourt",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 166,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "aperture",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 254,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          3.1,
+          8.466666666666667,
+          "枪嘴上的感知孔"
+        ]
+      ]
+    },
+    {
+      "id": "suction",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 318,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          1.6,
+          10.6,
+          "橙色 · 油流    蓝色 · 补气"
+        ]
+      ]
+    },
+    {
+      "id": "occlusion",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 317,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          3.4,
+          10.566666666666666,
+          "教学剖视 · 动作放慢"
+        ]
+      ]
+    },
+    {
+      "id": "valve",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 283,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.0,
+          9.433333333333334,
+          "主阀与阀座"
+        ]
+      ]
+    },
+    {
+      "id": "splash",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 316,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          2.4,
+          10.533333333333333,
+          "低液面 · 管内回溅"
+        ]
+      ]
+    },
+    {
+      "id": "pair",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 338,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.0,
+          11.266666666666667,
+          "左 · 液面涨到枪嘴    右 · 管内回溅"
+        ]
+      ]
+    }
+  ]
+}
