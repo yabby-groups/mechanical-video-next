@@ -1,0 +1,110 @@
+{
+  "title": "一个越拉越紧的指套，怎么帮电工拉电缆？",
+  "output": "一个越拉越紧的指套，怎么帮电工拉电缆.mp4",
+  "visual_pipeline": 1,
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 4,
+  "shots": [
+    {
+      "id": "trap",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 287,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "release",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 363,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "diamond",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 351,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "tube",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 274,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "thread",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 277,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          3.3,
+          9.233333333333333,
+          "电缆牵引网套"
+        ]
+      ]
+    },
+    {
+      "id": "pull",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 323,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "hold",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 292,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

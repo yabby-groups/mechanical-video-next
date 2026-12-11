@@ -1,0 +1,27 @@
+{
+  "original": "output/candy-glass/同样是白糖，一串像玻璃一串像雪-candidate.mp4",
+  "frames": 1388,
+  "shots": [
+    {
+      "id": "pair",
+      "sha256": "f4324760e2515c34ea4c51bb98e530cfdbd36143cece333cff1fb609ff05272e"
+    },
+    {
+      "id": "dip",
+      "sha256": "a373082025e561a72ad92c938bd1d3900e808a6bdea952443d89133296e31887"
+    },
+    {
+      "id": "glass",
+      "sha256": "32e959b4b9d437631bf32a2bd4d4d7784f7d5b0660882a67935c231b73963519"
+    },
+    {
+      "id": "frost",
+      "sha256": "35730699541e5bb3174706867869bbbceff98ab59182ca6ad6441f7bdfcb9c4b"
+    },
+    {
+      "id": "lattice",
+      "sha256": "85ef95b0c99268fb9a8499c1b69eef21765fce5db17e787b0bfaea3ed71f98c5"
+    }
+  ],
+  "original_sha256": "d045a6993f177510116ffe6f05d51f401ecdf19a74cd76f9be2246e2048b0a20"
+}
