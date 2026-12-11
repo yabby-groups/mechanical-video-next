@@ -1,0 +1,473 @@
+{
+  "evidence": {
+    "path": "concept.md",
+    "sha256": "0e6cfd6721c97a5e66ffbae2bb8224a8e2465a2675f1f3e3c21ed9cf8a09ca93"
+  },
+  "verifier_sha256": "0adc88482f3e4a56e44385495ddbfd3d2da0f23ff541b8663db2481247325630",
+  "claims": {
+    "mechanism": {
+      "source": "本集原创概念及独立 Blender 关系验证器",
+      "quote": "轴向锁销离开齿圈后才开始回卷。",
+      "expectation": "检查布带长向边净距、卷簧长度及端点、全锁状态下轴静止与关键姿态时序。"
+    }
+  },
+  "shots": {
+    "60f2f6fc764a6e249a311b561180e39237f24b36ca1039598b1bda83d14ff6bd": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "free_cm",
+            "wound_cm",
+            "radius_cm",
+            "axle_angle",
+            "released",
+            "core_clearance_cm",
+            "roller1_clearance_cm",
+            "roller2_clearance_cm",
+            "spring_present",
+            "spring_length_cm",
+            "spring_inner_error_cm",
+            "spring_outer_error_cm"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "free_cm": [
+                  42.04,
+                  42.06
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "free_cm": [
+                  0,
+                  0.02
+                ],
+                "radius_cm": [
+                  2.12,
+                  2.14
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "81f81b82c211f25e60f0f661161d6312bb2a262a6795879fd3848ba935423689": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "free_cm",
+            "wound_cm",
+            "radius_cm",
+            "axle_angle",
+            "released",
+            "core_clearance_cm",
+            "roller1_clearance_cm",
+            "roller2_clearance_cm",
+            "spring_present",
+            "spring_length_cm",
+            "spring_inner_error_cm",
+            "spring_outer_error_cm"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "free_cm": [
+                  0,
+                  0.02
+                ],
+                "radius_cm": [
+                  2.12,
+                  2.14
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "free_cm": [
+                  42.04,
+                  42.06
+                ],
+                "released": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "de1691efa8977b72b71ba1f404f7cff17c70d4f13c62879a94be796f95079802": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "free_cm",
+            "wound_cm",
+            "radius_cm",
+            "axle_angle",
+            "released",
+            "core_clearance_cm",
+            "roller1_clearance_cm",
+            "roller2_clearance_cm",
+            "spring_present",
+            "spring_length_cm",
+            "spring_inner_error_cm",
+            "spring_outer_error_cm"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "free_cm": [
+                  32.99,
+                  33.01
+                ],
+                "spring_present": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "free_cm": [
+                  0,
+                  0.02
+                ],
+                "radius_cm": [
+                  2.12,
+                  2.14
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "a710f3fa93712c807c45bdb1c71bf7ec08b267130a3309e54a49438ea88396e7": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "free_cm",
+            "wound_cm",
+            "radius_cm",
+            "axle_angle",
+            "released",
+            "core_clearance_cm",
+            "roller1_clearance_cm",
+            "roller2_clearance_cm",
+            "spring_present",
+            "spring_length_cm",
+            "spring_inner_error_cm",
+            "spring_outer_error_cm"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "free_cm": [
+                  33.99,
+                  34.01
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "free_cm": [
+                  27.99,
+                  28.01
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "d555d8bce350d8f81edbb7fcc1c9479c21c98ec29a2fc3141bb8b6329ede8078": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "free_cm",
+            "wound_cm",
+            "radius_cm",
+            "axle_angle",
+            "released",
+            "core_clearance_cm",
+            "roller1_clearance_cm",
+            "roller2_clearance_cm",
+            "spring_present",
+            "spring_length_cm",
+            "spring_inner_error_cm",
+            "spring_outer_error_cm"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "free_cm": [
+                  42.04,
+                  42.06
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "free_cm": [
+                  29.04,
+                  29.06
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "9c8cbd387f44918d40bc417e785e554dd82999fb5ef0e48660614805807e57d9": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "free_cm",
+            "wound_cm",
+            "radius_cm",
+            "axle_angle",
+            "released",
+            "core_clearance_cm",
+            "roller1_clearance_cm",
+            "roller2_clearance_cm",
+            "spring_present",
+            "spring_length_cm",
+            "spring_inner_error_cm",
+            "spring_outer_error_cm"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "free_cm": [
+                  21.99,
+                  22.01
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "free_cm": [
+                  0,
+                  0.02
+                ],
+                "radius_cm": [
+                  2.12,
+                  2.14
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "8641ae2b7b136b2dd3fdcf15802e4c70c13b0f1d220da5afaf450a60115796ee": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "free_cm",
+            "wound_cm",
+            "radius_cm",
+            "axle_angle",
+            "released",
+            "core_clearance_cm",
+            "roller1_clearance_cm",
+            "roller2_clearance_cm",
+            "spring_present",
+            "spring_length_cm",
+            "spring_inner_error_cm",
+            "spring_outer_error_cm"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "free_cm": [
+                  0,
+                  0.02
+                ],
+                "radius_cm": [
+                  2.12,
+                  2.14
+                ],
+                "spring_present": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "free_cm": [
+                  42.04,
+                  42.06
+                ],
+                "released": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "a8b35f7bc96ffe622c896329c294a4cdaea34741afc41ff672b59c5261bcc68c": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "free_cm",
+            "wound_cm",
+            "radius_cm",
+            "axle_angle",
+            "released",
+            "core_clearance_cm",
+            "roller1_clearance_cm",
+            "roller2_clearance_cm",
+            "spring_present",
+            "spring_length_cm",
+            "spring_inner_error_cm",
+            "spring_outer_error_cm"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "free_cm": [
+                  42.04,
+                  42.06
+                ],
+                "released": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "35a585ab36426cb7c41ed48455ee9219da9ed3d000c0579c864d8866e40f86ba": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "free_cm",
+            "wound_cm",
+            "radius_cm",
+            "axle_angle",
+            "released",
+            "core_clearance_cm",
+            "roller1_clearance_cm",
+            "roller2_clearance_cm",
+            "spring_present",
+            "spring_length_cm",
+            "spring_inner_error_cm",
+            "spring_outer_error_cm"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "free_cm": [
+                  42.04,
+                  42.06
+                ],
+                "released": [
+                  0,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "free_cm": [
+                  42.04,
+                  42.06
+                ],
+                "released": [
+                  0.999,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "free_cm": [
+                  0,
+                  0.02
+                ],
+                "radius_cm": [
+                  2.12,
+                  2.14
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "b5def1bf42149f566cd2c3cc470a03457365ccf2df9bee0e262e28ed04917059": {
+      "kind": "core",
+      "relations": {
+        "mechanism": {
+          "channels": [
+            "free_cm",
+            "wound_cm",
+            "radius_cm",
+            "axle_angle",
+            "released",
+            "core_clearance_cm",
+            "roller1_clearance_cm",
+            "roller2_clearance_cm",
+            "spring_present",
+            "spring_length_cm",
+            "spring_inner_error_cm",
+            "spring_outer_error_cm"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "free_cm": [
+                  0,
+                  0.02
+                ],
+                "radius_cm": [
+                  2.12,
+                  2.14
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  }
+}
