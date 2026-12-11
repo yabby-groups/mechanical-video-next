@@ -3331,6 +3331,7 @@
       "status_evidence": "正式入口生成完整有声预演、结尾有声尾段及 1080p 候选。连续原速观看、实听和独立验收待确认。"
     },
     {
+<<<<<<< HEAD
       "id": "braided-cable-grip",
       "name": "编织牵引网套",
       "aliases": [
@@ -3375,6 +3376,43 @@
       "status_evidence": "正式入口生成 1080p 有声候选及同版全程预演。全片解码和六镜抽帧核查完成，连续视听及独立验收为 UNKNOWN。见 docs/productions/polarized-lcd-20261211.md。",
       "local_film": "output/polarized-lcd/偏光墨镜一转，屏幕上的字去哪了-candidate.mp4",
       "local_film_on": "2026-12-11"
+    },
+    {
+      "id": "glass-wheel-scoring",
+      "name": "轮式玻璃刀划切",
+      "aliases": [
+        "玻璃刀划切"
+      ],
+      "status": "completed",
+      "applications": [
+        "五金工具"
+      ],
+      "principles": [
+        "材料成形"
+      ],
+      "question": "玻璃刀只划一道线，玻璃为什么会沿线断开？",
+      "sources": [],
+      "audience": "对手工工具和材料现象好奇的观众",
+      "audience_evidence": "抖音洗衣机与旋转拖把的近 24 小时快照显示，两条作品的播放规模和归因关注差异明显。玻璃刀的作品转化待发布后观察。",
+      "first_discovery": "沿同一条线观察玻璃划后仍相连，弯曲后裂纹贯穿并使两片分离。",
+      "depth": [
+        "小刀轮的窄轮缘集中载荷，在划痕下方留下浅裂纹",
+        "弯曲外弧受拉，裂口张开并贯穿玻璃厚度"
+      ],
+      "technical_evidence": "Bullseye 原厂划切图解及玻璃刀轮起裂的原位观测支持定性剖面。",
+      "production_risk": "裂纹、张口、弯曲量和传播时间采用教学放大。模型适用普通可划切平板玻璃。",
+      "portfolio_role": "材料科学探索",
+      "similar": [
+        {
+          "topic": "prince-ruperts-drop",
+          "overlap": "同样观察玻璃裂纹的扩展",
+          "new_value": "跟踪刀轮主动起裂，以及弯曲产生的拉应力如何使同一条裂纹贯穿平板玻璃"
+        }
+      ],
+      "understanding_difficulty": "在整体画面和不同方向剖面保留划线参照，让观众认出玻璃何时仍相连。",
+      "local_film": "output/glass-wheel-scoring/玻璃刀划切-candidate.mp4",
+      "local_film_on": "2026-12-10",
+      "status_evidence": "85.63 秒 1080p 有声候选通过全长解码。复查八镜关键帧，片尾随旁白切回划线后仍相连的玻璃板。连续原速视听和独立验收待确认。"
     }
   ]
 }
