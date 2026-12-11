@@ -3413,6 +3413,30 @@
       "local_film": "output/glass-wheel-scoring/玻璃刀划切-candidate.mp4",
       "local_film_on": "2026-12-10",
       "status_evidence": "85.63 秒 1080p 有声候选通过全长解码。复查八镜关键帧，片尾随旁白切回划线后仍相连的玻璃板。连续原速视听和独立验收待确认。"
+    },
+    {
+      "id": "braided-cable-grip",
+      "name": "编织牵引网套",
+      "aliases": [
+        "越拉越紧的网套",
+        "指套与电缆牵引网套"
+      ],
+      "status": "completed",
+      "applications": [
+        "工程建筑",
+        "家居生活"
+      ],
+      "principles": [
+        "运动转换",
+        "摩擦耦合"
+      ],
+      "question": "同一张网被拉长时为什么会变细，怎么靠这个现象拉电缆？",
+      "sources": [
+        "braided_cable_grip_research"
+      ],
+      "status_evidence": "正式入口生成 72.233 秒 1080p 候选及全程有声预演。全片解码和抽帧核查完成，连续视听及独立验收待确认。证据见 docs/productions/braided-cable-grip-20261211.md。",
+      "local_film": "output/braided-cable-grip/一个越拉越紧的指套，怎么帮电工拉电缆-candidate.mp4",
+      "local_film_on": "2026-12-11"
     }
   ]
 }
