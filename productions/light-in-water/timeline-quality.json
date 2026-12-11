@@ -1,0 +1,757 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "lab",
+        "start_frame": 0,
+        "end_frame": 383,
+        "source_start_frame": 0,
+        "action_views": {
+          "lab": 0
+        }
+      },
+      {
+        "id": "interface",
+        "start_frame": 383,
+        "end_frame": 727,
+        "source_start_frame": 0,
+        "action_views": {
+          "interface": 0
+        }
+      },
+      {
+        "id": "critical",
+        "start_frame": 727,
+        "end_frame": 1079,
+        "source_start_frame": 0,
+        "action_views": {
+          "critical": 0
+        }
+      },
+      {
+        "id": "path",
+        "start_frame": 1079,
+        "end_frame": 1381,
+        "source_start_frame": 0,
+        "action_views": {
+          "path": 0
+        }
+      },
+      {
+        "id": "fiber",
+        "start_frame": 1381,
+        "end_frame": 1844,
+        "source_start_frame": 0
+      },
+      {
+        "id": "bend",
+        "start_frame": 1844,
+        "end_frame": 2136,
+        "source_start_frame": 0,
+        "action_views": {
+          "bend": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 2136,
+        "end_frame": 2529,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "lab",
+        "start_frame": 0,
+        "end_frame": 383,
+        "source_start_frame": 0,
+        "action_views": {
+          "lab": 0
+        },
+        "source": {
+          "path": "scene_quality.py",
+          "sha256": "1deb6c9a03118c44bbd2a5ad230a271bf1ec93ae837819b98a47dc711d1ebd11"
+        },
+        "start_state": "同一光源的两个接收位置",
+        "end_state": "关水后，光点由接水盘换到挡板。",
+        "curve": "动画按镜头时钟连续推进，保留结果。",
+        "constraints": "教学几何光路。水柱、折射率和弯曲半径只对应片内示意。"
+      },
+      {
+        "id": "interface",
+        "start_frame": 383,
+        "end_frame": 727,
+        "source_start_frame": 0,
+        "action_views": {
+          "interface": 0
+        },
+        "source": {
+          "path": "scene_quality.py",
+          "sha256": "1deb6c9a03118c44bbd2a5ad230a271bf1ec93ae837819b98a47dc711d1ebd11"
+        },
+        "start_state": "水和空气的分界",
+        "end_state": "一部分光反射，另一部分折向水面。",
+        "curve": "动画按镜头时钟连续推进，保留结果。",
+        "constraints": "教学几何光路。水柱、折射率和弯曲半径只对应片内示意。"
+      },
+      {
+        "id": "critical",
+        "start_frame": 727,
+        "end_frame": 1079,
+        "source_start_frame": 0,
+        "action_views": {
+          "critical": 0
+        },
+        "source": {
+          "path": "scene_quality.py",
+          "sha256": "1deb6c9a03118c44bbd2a5ad230a271bf1ec93ae837819b98a47dc711d1ebd11"
+        },
+        "start_state": "垂直水面的虚线与两道光",
+        "end_state": "入射角连续增大，超过临界角后只有反射光。",
+        "curve": "动画按镜头时钟连续推进，保留结果。",
+        "constraints": "教学几何光路。水柱、折射率和弯曲半径只对应片内示意。"
+      },
+      {
+        "id": "path",
+        "start_frame": 1079,
+        "end_frame": 1381,
+        "source_start_frame": 0,
+        "action_views": {
+          "path": 0
+        },
+        "source": {
+          "path": "scene_quality.py",
+          "sha256": "1deb6c9a03118c44bbd2a5ad230a271bf1ec93ae837819b98a47dc711d1ebd11"
+        },
+        "start_state": "弯水柱上下边界",
+        "end_state": "光线两次在水空气界面改变方向。",
+        "curve": "动画按镜头时钟连续推进，保留结果。",
+        "constraints": "教学几何光路。水柱、折射率和弯曲半径只对应片内示意。"
+      },
+      {
+        "id": "bend",
+        "start_frame": 1844,
+        "end_frame": 2136,
+        "source_start_frame": 0,
+        "action_views": {
+          "bend": 0
+        },
+        "source": {
+          "path": "scene_quality.py",
+          "sha256": "1deb6c9a03118c44bbd2a5ad230a271bf1ec93ae837819b98a47dc711d1ebd11"
+        },
+        "start_state": "同样的入射方向和两种弯曲",
+        "end_state": "代表光线留在缓弯纤芯，越出急弯纤芯。",
+        "curve": "动画按镜头时钟连续推进，保留结果。",
+        "constraints": "教学几何光路。水柱、折射率和弯曲半径只对应片内示意。"
+      },
+      {
+        "id": "return",
+        "start_frame": 2136,
+        "end_frame": 2529,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        },
+        "source": {
+          "path": "scene_quality.py",
+          "sha256": "1deb6c9a03118c44bbd2a5ad230a271bf1ec93ae837819b98a47dc711d1ebd11"
+        },
+        "start_state": "挡板与接水盘",
+        "end_state": "再开水后，接水处变亮。",
+        "curve": "动画按镜头时钟连续推进，保留结果。",
+        "constraints": "教学几何光路。水柱、折射率和弯曲半径只对应片内示意。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "part-1",
+        "text": "把光打进一股弯曲的水流。水已经向下拐了，光还能从水落下的地方出来。把水关掉，同一束光，却打在了后面的挡板上。",
+        "start_frame": 3,
+        "deadline_frame": 377,
+        "knowledge_ids": [
+          "lab"
+        ],
+        "subtitles": [
+          {
+            "text": "把光打进一股弯曲的水流。水已经向下拐了，",
+            "offset_samples": 0
+          },
+          {
+            "text": "光还能从水落下的地方出来。把水关掉，",
+            "offset_samples": 219022
+          },
+          {
+            "text": "同一束光，却打在了后面的挡板上。",
+            "offset_samples": 416142
+          }
+        ]
+      },
+      {
+        "id": "part-2",
+        "text": "我们把水打开，放大水和空气交界的地方。光在水里遇到水面，有时候会穿出去。可你要是让它擦着水面过去，结果就会变。",
+        "start_frame": 387,
+        "deadline_frame": 721,
+        "knowledge_ids": [
+          "interface"
+        ],
+        "subtitles": [
+          {
+            "text": "我们把水打开，放大水和空气交界的地方。",
+            "offset_samples": 0
+          },
+          {
+            "text": "光在水里遇到水面，有时候会穿出去。",
+            "offset_samples": 182400
+          },
+          {
+            "text": "可你要是让它擦着水面过去，结果就会变。",
+            "offset_samples": 345600
+          }
+        ]
+      },
+      {
+        "id": "part-3",
+        "text": "这条虚线垂直于水面。光和虚线的夹角越大，折出去的光就越贴近水面。超过一个临界角，光就全部折回水里。这叫全反射。",
+        "start_frame": 731,
+        "deadline_frame": 1073,
+        "knowledge_ids": [
+          "critical"
+        ],
+        "subtitles": [
+          {
+            "text": "这条虚线垂直于水面。光和虚线的夹角越大，",
+            "offset_samples": 0
+          },
+          {
+            "text": "折出去的光就越贴近水面。超过一个临界角，",
+            "offset_samples": 196553
+          },
+          {
+            "text": "光就全部折回水里。这叫全反射。",
+            "offset_samples": 393105
+          }
+        ]
+      },
+      {
+        "id": "part-4",
+        "text": "弯水柱的表面一路在转向。光被弹回水里，又遇见下一处水面。只要每次都满足那个角度，它就能一路跟着水走。",
+        "start_frame": 1083,
+        "deadline_frame": 1375,
+        "knowledge_ids": [
+          "path"
+        ],
+        "subtitles": [
+          {
+            "text": "弯水柱的表面一路在转向。光被弹回水里，",
+            "offset_samples": 0
+          },
+          {
+            "text": "又遇见下一处水面。",
+            "offset_samples": 175104
+          },
+          {
+            "text": "只要每次都满足那个角度，",
+            "offset_samples": 258048
+          },
+          {
+            "text": "它就能一路跟着水走。",
+            "offset_samples": 368640
+          }
+        ]
+      },
+      {
+        "id": "part-5",
+        "text": "水流会晃，也会散。工程师用实心的玻璃来走这段路。光纤中间是纤芯，外面包着另一种玻璃。外层的折射率更低，光就有了一个可以反复全反射的边界。",
+        "start_frame": 1385,
+        "deadline_frame": 1838,
+        "knowledge_ids": [
+          "fiber"
+        ],
+        "subtitles": [
+          {
+            "text": "水流会晃，也会散。",
+            "offset_samples": 0
+          },
+          {
+            "text": "工程师用实心的玻璃来走这段路。",
+            "offset_samples": 94889
+          },
+          {
+            "text": "光纤中间是纤芯，外面包着另一种玻璃。",
+            "offset_samples": 253038
+          },
+          {
+            "text": "外层的折射率更低，",
+            "offset_samples": 442817
+          },
+          {
+            "text": "光就有了一个可以反复全反射的边界。",
+            "offset_samples": 537706
+          }
+        ]
+      },
+      {
+        "id": "part-6",
+        "text": "弯得太急，光撞到外侧的角度变了，就可能漏到包层里。纤维能弯，信号能不能跟着拐，还得看你把它弯成什么样。",
+        "start_frame": 1848,
+        "deadline_frame": 2130,
+        "knowledge_ids": [
+          "bend"
+        ],
+        "subtitles": [
+          {
+            "text": "弯得太急，光撞到外侧的角度变了，",
+            "offset_samples": 0
+          },
+          {
+            "text": "就可能漏到包层里。纤维能弯，",
+            "offset_samples": 139144
+          },
+          {
+            "text": "信号能不能跟着拐，",
+            "offset_samples": 260894
+          },
+          {
+            "text": "还得看你把它弯成什么样。",
+            "offset_samples": 339162
+          }
+        ]
+      },
+      {
+        "id": "part-7",
+        "text": "再看这股水。挡板上的光点消失了，接水处亮了。同一个光源，两种去处。水落到哪儿，就把还能留住的光带到哪儿。",
+        "start_frame": 2140,
+        "deadline_frame": 2506,
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "再看这股水。挡板上的光点消失了，",
+            "offset_samples": 0
+          },
+          {
+            "text": "接水处亮了。同一个光源，两种去处。",
+            "offset_samples": 177812
+          },
+          {
+            "text": "水落到哪儿，就把还能留住的光带到哪儿。",
+            "offset_samples": 366738
+          }
+        ]
+      }
+    ],
+    "frame_count": 2529
+  },
+  "creative": {
+    "question": "关掉这股水，光会照到哪里？",
+    "phenomenon": "弯水柱中的光从水落下的位置出来。",
+    "decision": "用同一光源的两个接收位置提出问题，沿界面追光，再比较光纤缓弯和急弯。",
+    "research": {
+      "path": "research.md",
+      "sha256": "8f048834da0eac75e2d2b5c739bdc1bb5d7418e7719289e91fb283732fee13f6"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "52e59957ba91c958e9e1d6109624bf4c63995f1557f6fb0e4f9464a2cbeb2d9a"
+    },
+    "discoveries": [
+      {
+        "id": "lab",
+        "discovery": "关水后，光点由接水盘换到挡板。",
+        "relevance": "同一光源的两个接收位置",
+        "limitations": "教学几何光路。水柱、折射率和弯曲半径只对应片内示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "8f048834da0eac75e2d2b5c739bdc1bb5d7418e7719289e91fb283732fee13f6",
+            "source": "https://www.physicsclassroom.com/class/refrn/Lesson-3/Total-Internal-Reflection",
+            "position": "技术研究和教学简化"
+          }
+        ]
+      },
+      {
+        "id": "interface",
+        "discovery": "一部分光反射，另一部分折向水面。",
+        "relevance": "水和空气的分界",
+        "limitations": "教学几何光路。水柱、折射率和弯曲半径只对应片内示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "8f048834da0eac75e2d2b5c739bdc1bb5d7418e7719289e91fb283732fee13f6",
+            "source": "https://openstax.org/books/college-physics-2e/pages/25-4-total-internal-reflection",
+            "position": "技术研究和教学简化"
+          }
+        ]
+      },
+      {
+        "id": "critical",
+        "discovery": "入射角连续增大，超过临界角后只有反射光。",
+        "relevance": "垂直水面的虚线与两道光",
+        "limitations": "教学几何光路。水柱、折射率和弯曲半径只对应片内示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "8f048834da0eac75e2d2b5c739bdc1bb5d7418e7719289e91fb283732fee13f6",
+            "source": "https://openstax.org/books/college-physics-2e/pages/25-4-total-internal-reflection",
+            "position": "技术研究和教学简化"
+          }
+        ]
+      },
+      {
+        "id": "path",
+        "discovery": "光线两次在水空气界面改变方向。",
+        "relevance": "弯水柱上下边界",
+        "limitations": "教学几何光路。水柱、折射率和弯曲半径只对应片内示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "8f048834da0eac75e2d2b5c739bdc1bb5d7418e7719289e91fb283732fee13f6",
+            "source": "https://www.physicsclassroom.com/class/refrn/Lesson-3/Total-Internal-Reflection",
+            "position": "技术研究和教学简化"
+          }
+        ]
+      },
+      {
+        "id": "fiber",
+        "discovery": "缓推逐层指向两个折射率不同的玻璃区域。",
+        "relevance": "外护套、包层和露出的芯",
+        "limitations": "教学几何光路。水柱、折射率和弯曲半径只对应片内示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "8f048834da0eac75e2d2b5c739bdc1bb5d7418e7719289e91fb283732fee13f6",
+            "source": "https://www.thefoa.org/tech/ref/basic/fiber.html",
+            "position": "技术研究和教学简化"
+          }
+        ]
+      },
+      {
+        "id": "bend",
+        "discovery": "代表光线留在缓弯纤芯，越出急弯纤芯。",
+        "relevance": "同样的入射方向和两种弯曲",
+        "limitations": "教学几何光路。水柱、折射率和弯曲半径只对应片内示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "8f048834da0eac75e2d2b5c739bdc1bb5d7418e7719289e91fb283732fee13f6",
+            "source": "https://www.thefoa.org/tech/ref/basic/fiber.html",
+            "position": "技术研究和教学简化"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "再开水后，接水处变亮。",
+        "relevance": "挡板与接水盘",
+        "limitations": "教学几何光路。水柱、折射率和弯曲半径只对应片内示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "8f048834da0eac75e2d2b5c739bdc1bb5d7418e7719289e91fb283732fee13f6",
+            "source": "https://www.physicsclassroom.com/class/refrn/Lesson-3/Total-Internal-Reflection",
+            "position": "技术研究和教学简化"
+          }
+        ]
+      }
+    ],
+    "topic_selection": {
+      "decision": {
+        "topic": "light-in-water",
+        "primary_platform": "douyin",
+        "mode": "exploration",
+        "decided_at": "2026-12-10T11:45:41.990353+08:00",
+        "stock_hypothesis": "沿日常实验追踪因果，承接观众对隐藏结构和真实现象的兴趣。",
+        "growth_hypothesis": "两个光点的实验证据便于转述，急弯对照给观众一个看完和收藏的理由。",
+        "verification": "在抖音同作品的约 24、72、168 小时观察播放、非粉触达、留存、分享、收藏和归因关注。",
+        "uncertainty": "中文同题需求、独立观众理解和发布后传播 UNKNOWN。",
+        "discovery": {
+          "candidate": {
+            "path": "discovery-receipt.json",
+            "sha256": "a6da2b7b6e156b4e0e5f759fe1e729fa68dbe72f9e9f5f1278adb511adb7fd98"
+          },
+          "origin": "original_exploration",
+          "signals": {
+            "signal-02f712182829f9170a717a1b": {
+              "path": "discovery-receipt.json",
+              "sha256": "a6da2b7b6e156b4e0e5f759fe1e729fa68dbe72f9e9f5f1278adb511adb7fd98"
+            }
+          }
+        },
+        "evidence_ids": [
+          "operations",
+          "research"
+        ],
+        "operating_goal": {
+          "stage": "增加归因关注",
+          "objective": "扩大能产生关注和分享的触达",
+          "core_audience_evidence": "卡尺触达高于同龄拖把，拖把归因关注更高。CoreXY 有同龄观看及关注的量级。",
+          "metric": "播放、分享、收藏、归因关注与千播归因关注",
+          "reason": "用可转述的具体发现同时检验触达和转化。",
+          "evidence_ids": [
+            "operations"
+          ]
+        },
+        "compared": [
+          {
+            "topic": "light-in-water",
+            "content": "先比较光点两种去向，再沿水空气界面追光，进入玻璃后比较缓弯和急弯。",
+            "feasibility": "OpenStax、Physics Classroom 和 FOA 分别支撑全反射、水柱与光纤。",
+            "disposition": "本轮制作"
+          },
+          {
+            "topic": "capillary-rise",
+            "content": "用粗细两支透明管等深入水，比较稳定液面，再沿一根灯芯的孔隙追踪液体。",
+            "feasibility": "OpenStax 支撑润湿、弯月面和静态液柱高度。灯芯的动态输运需要另查材料与蒸发条件。",
+            "disposition": "保留后续核实"
+          },
+          {
+            "topic": "eddy-current-braking",
+            "content": "实心与开槽的板等高释放。先看速度，再追踪开槽改变的电流回路。",
+            "feasibility": "OpenStax 有对照演示和制动例子，真实样品的可视化需要核实。",
+            "disposition": "保留后续核实"
+          }
+        ],
+        "portfolio": [
+          {
+            "topic": "light-in-water",
+            "role": "exploration",
+            "stock_hypothesis": "从熟悉现象进入",
+            "growth_hypothesis": "把弯水柱关掉，同一个光源会照到哪里？",
+            "mechanical_discovery": "先比较光点两种去向，再沿水空气界面追光，进入玻璃后比较缓弯和急弯。",
+            "verification": "在抖音同作品的约 24、72、168 小时观察播放、非粉触达、留存、分享、收藏和归因关注。"
+          },
+          {
+            "topic": "capillary-rise",
+            "role": "exploration",
+            "stock_hypothesis": "从熟悉现象进入",
+            "growth_hypothesis": "为什么同一杯水能在更细的玻璃管里爬得更高？",
+            "mechanical_discovery": "用粗细两支透明管等深入水，比较稳定液面，再沿一根灯芯的孔隙追踪液体。",
+            "verification": "在抖音同作品的约 24、72、168 小时观察播放、非粉触达、留存、分享、收藏和归因关注。"
+          },
+          {
+            "topic": "eddy-current-braking",
+            "role": "exploration",
+            "stock_hypothesis": "从熟悉现象进入",
+            "growth_hypothesis": "同样经过磁铁，为什么开槽的金属摆荡得更久？",
+            "mechanical_discovery": "实心与开槽的板等高释放。先看速度，再追踪开槽改变的电流回路。",
+            "verification": "在抖音同作品的约 24、72、168 小时观察播放、非粉触达、留存、分享、收藏和归因关注。"
+          }
+        ]
+      },
+      "account_evidence": {
+        "path": "account-evidence.json",
+        "sha256": "18e6fe32667e641cbe121d5974635d92a9c1e37ba266e4a29130aae564ad0aff"
+      }
+    },
+    "selection_domain": {
+      "primary": "数码设备",
+      "basis": "水柱导光连接通信用光纤。",
+      "intended_audience": "见过水流、用过光纤网络的普通观众"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "account-evidence.json",
+            "sha256": "18e6fe32667e641cbe121d5974635d92a9c1e37ba266e4a29130aae564ad0aff"
+          },
+          "location": "decision.operating_goal",
+          "finding": "卡尺触达高于同龄拖把，拖把归因关注更高。CoreXY 有同龄观看及关注的量级。",
+          "implication": "把容易转述的水开关实验与光纤使用限制放进同一个问题。"
+        }
+      ],
+      "uncertainty": "中文同题需求、独立观众理解和发布后传播 UNKNOWN。",
+      "hypothesis": "两个光点的实验证据便于转述，急弯对照给观众一个看完和收藏的理由。",
+      "verification": "在抖音同作品的约 24、72、168 小时观察播放、非粉触达、留存、分享、收藏和归因关注。",
+      "shot_ids": [
+        "lab",
+        "path",
+        "bend",
+        "return"
+      ]
+    }
+  },
+  "pacing": {
+    "lab": {
+      "watch_task": "同一光源的两个接收位置",
+      "camera_reason": "保留界面、光路和接收位置的对应关系。",
+      "mechanical_event": "关水后，光点由接水盘换到挡板。",
+      "exit_condition": "保留变化后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "lab-proof",
+          "knowledge_id": "lab",
+          "discovery": "关水后，光点由接水盘换到挡板。",
+          "evidence": "research.md",
+          "frames": [
+            8,
+            380
+          ],
+          "visual": {
+            "target": "同一光源的两个接收位置",
+            "action": "关水后，光点由接水盘换到挡板。",
+            "payoff": "关水后，光点由接水盘换到挡板。"
+          }
+        }
+      ]
+    },
+    "interface": {
+      "watch_task": "水和空气的分界",
+      "camera_reason": "保留界面、光路和接收位置的对应关系。",
+      "mechanical_event": "一部分光反射，另一部分折向水面。",
+      "exit_condition": "保留变化后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "interface-proof",
+          "knowledge_id": "interface",
+          "discovery": "一部分光反射，另一部分折向水面。",
+          "evidence": "research.md",
+          "frames": [
+            391,
+            724
+          ],
+          "visual": {
+            "target": "水和空气的分界",
+            "action": "一部分光反射，另一部分折向水面。",
+            "payoff": "一部分光反射，另一部分折向水面。"
+          }
+        }
+      ]
+    },
+    "critical": {
+      "watch_task": "垂直水面的虚线与两道光",
+      "camera_reason": "保留界面、光路和接收位置的对应关系。",
+      "mechanical_event": "入射角连续增大，超过临界角后只有反射光。",
+      "exit_condition": "保留变化后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "critical-proof",
+          "knowledge_id": "critical",
+          "discovery": "入射角连续增大，超过临界角后只有反射光。",
+          "evidence": "research.md",
+          "frames": [
+            735,
+            1076
+          ],
+          "visual": {
+            "target": "垂直水面的虚线与两道光",
+            "action": "入射角连续增大，超过临界角后只有反射光。",
+            "payoff": "入射角连续增大，超过临界角后只有反射光。"
+          }
+        }
+      ]
+    },
+    "path": {
+      "watch_task": "弯水柱上下边界",
+      "camera_reason": "保留界面、光路和接收位置的对应关系。",
+      "mechanical_event": "光线两次在水空气界面改变方向。",
+      "exit_condition": "保留变化后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "path-proof",
+          "knowledge_id": "path",
+          "discovery": "光线两次在水空气界面改变方向。",
+          "evidence": "research.md",
+          "frames": [
+            1087,
+            1378
+          ],
+          "visual": {
+            "target": "弯水柱上下边界",
+            "action": "光线两次在水空气界面改变方向。",
+            "payoff": "光线两次在水空气界面改变方向。"
+          }
+        }
+      ]
+    },
+    "fiber": {
+      "watch_task": "外护套、包层和露出的芯",
+      "camera_reason": "保留界面、光路和接收位置的对应关系。",
+      "mechanical_event": "缓推逐层指向两个折射率不同的玻璃区域。",
+      "exit_condition": "保留变化后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "fiber-proof",
+          "knowledge_id": "fiber",
+          "discovery": "缓推逐层指向两个折射率不同的玻璃区域。",
+          "evidence": "research.md",
+          "frames": [
+            1389,
+            1841
+          ],
+          "visual": {
+            "target": "外护套、包层和露出的芯",
+            "action": "缓推逐层指向两个折射率不同的玻璃区域。",
+            "payoff": "缓推逐层指向两个折射率不同的玻璃区域。"
+          }
+        }
+      ]
+    },
+    "bend": {
+      "watch_task": "同样的入射方向和两种弯曲",
+      "camera_reason": "保留界面、光路和接收位置的对应关系。",
+      "mechanical_event": "代表光线留在缓弯纤芯，越出急弯纤芯。",
+      "exit_condition": "保留变化后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "bend-proof",
+          "knowledge_id": "bend",
+          "discovery": "代表光线留在缓弯纤芯，越出急弯纤芯。",
+          "evidence": "research.md",
+          "frames": [
+            1852,
+            2133
+          ],
+          "visual": {
+            "target": "同样的入射方向和两种弯曲",
+            "action": "代表光线留在缓弯纤芯，越出急弯纤芯。",
+            "payoff": "代表光线留在缓弯纤芯，越出急弯纤芯。"
+          }
+        }
+      ]
+    },
+    "return": {
+      "watch_task": "挡板与接水盘",
+      "camera_reason": "保留界面、光路和接收位置的对应关系。",
+      "mechanical_event": "再开水后，接水处变亮。",
+      "exit_condition": "保留变化后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "return-proof",
+          "knowledge_id": "return",
+          "discovery": "再开水后，接水处变亮。",
+          "evidence": "research.md",
+          "frames": [
+            2144,
+            2526
+          ],
+          "visual": {
+            "target": "挡板与接水盘",
+            "action": "再开水后，接水处变亮。",
+            "payoff": "再开水后，接水处变亮。"
+          }
+        }
+      ]
+    }
+  },
+  "sounds": []
+}
