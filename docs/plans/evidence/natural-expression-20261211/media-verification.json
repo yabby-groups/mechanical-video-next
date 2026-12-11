@@ -1,0 +1,130 @@
+{
+  "candy-glass/A-voice.wav": {
+    "sha256": "dec2019f080fb9dd7779b5d4e36908bd441f89fc76a424ae7d0d6a9d79296b30",
+    "duration": "46.266667",
+    "streams": [
+      {
+        "codec_name": "pcm_s16le",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 1
+      }
+    ]
+  },
+  "candy-glass/A.mp4": {
+    "sha256": "4665221b2a800e2e571747244e1b13ec9e66ac22bbc2c673f630fcd516a9caa3",
+    "duration": "46.266667",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "nb_frames": "1388",
+        "avg_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "nb_frames": "2170",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 2
+      }
+    ]
+  },
+  "candy-glass/B-voice.wav": {
+    "sha256": "2691b80dbb4083eb4b6ab09b711dd4ee5440bb4d23bc9df4906c74c30ae48549",
+    "duration": "46.266667",
+    "streams": [
+      {
+        "codec_name": "pcm_s16le",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 1
+      }
+    ]
+  },
+  "candy-glass/B.mp4": {
+    "sha256": "fe1b5c79b30a075fe9030364d76b057b54cadb66ad84702a138c22c6d2d3c2a1",
+    "duration": "46.266667",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "nb_frames": "1388",
+        "avg_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "nb_frames": "2170",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 2
+      }
+    ]
+  },
+  "elevator-counterweight/A-voice.wav": {
+    "sha256": "a4380486cc337028fec3019293ba05a8ac42c038760a81e9b049c9771e595cdb",
+    "duration": "44.733333",
+    "streams": [
+      {
+        "codec_name": "pcm_s16le",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 1
+      }
+    ]
+  },
+  "elevator-counterweight/A.mp4": {
+    "sha256": "be258229907c57aeae4ba70f4f6182af0c27d15cd04f39e36530d7f6431c6f45",
+    "duration": "44.733333",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "nb_frames": "1342",
+        "avg_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "nb_frames": "2098",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 2
+      }
+    ]
+  },
+  "elevator-counterweight/B-voice.wav": {
+    "sha256": "4aaf85e3bc885b80dccfdc50e52f3d4164297c9ef504173e4eb5d952bae9db41",
+    "duration": "44.733333",
+    "streams": [
+      {
+        "codec_name": "pcm_s16le",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 1
+      }
+    ]
+  },
+  "elevator-counterweight/B.mp4": {
+    "sha256": "d287a799f354180ee23a186f775215e2971de711c66d36d4045e0230174fda77",
+    "duration": "44.733333",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "nb_frames": "1342",
+        "avg_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "nb_frames": "2098",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 2
+      }
+    ]
+  }
+}

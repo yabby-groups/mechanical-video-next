@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-11",
   "operations_as_of": "2026-12-06",
   "applications": [
     "工业制造",
@@ -447,6 +447,12 @@
       "title": "吸盘挂钩的压差、密封与插卡拆卸",
       "location": "../../productions/suction-hook/research.md",
       "finding": "原厂说明给出插卡拆卸方式，OpenStax 给出压强和静摩擦依据。结构、形变和进气路径采用定性示意。"
+    },
+    "braided_cable_grip_research": {
+      "kind": "local",
+      "title": "编织牵引网套",
+      "location": "../../productions/braided-cable-grip/research.md",
+      "finding": "核实网套用途和原创建模范围。"
     }
   },
   "future": [
@@ -3316,6 +3322,30 @@
       "local_film": "output/suction-hook/suction-hook-candidate.mp4",
       "local_film_on": "2026-12-09",
       "status_evidence": "正式入口生成完整有声预演、结尾有声尾段及 1080p 候选。连续原速观看、实听和独立验收待确认。"
+    },
+    {
+      "id": "braided-cable-grip",
+      "name": "编织牵引网套",
+      "aliases": [
+        "越拉越紧的网套",
+        "指套与电缆牵引网套"
+      ],
+      "status": "completed",
+      "applications": [
+        "工程建筑",
+        "家居生活"
+      ],
+      "principles": [
+        "运动转换",
+        "摩擦耦合"
+      ],
+      "question": "同一张网被拉长时为什么会变细，怎么靠这个现象拉电缆？",
+      "sources": [
+        "braided_cable_grip_research"
+      ],
+      "status_evidence": "正式入口生成 72.233 秒 1080p 候选及全程有声预演。全片解码和抽帧核查完成，连续视听及独立验收待确认。证据见 docs/productions/braided-cable-grip-20261211.md。",
+      "local_film": "output/braided-cable-grip/一个越拉越紧的指套，怎么帮电工拉电缆-candidate.mp4",
+      "local_film_on": "2026-12-11"
     }
   ]
 }

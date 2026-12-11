@@ -1,0 +1,107 @@
+{
+  "actual_engine": "cosyvoice3",
+  "model_id": "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+  "method": "instruct2",
+  "voice_profile_sha256": "e21d3312b4c8826ede5dae827913f11a74e33a343494541098354f9e9c6fdbfb",
+  "sample_rate": 48000,
+  "frames": 1388,
+  "listening": "UNKNOWN",
+  "speech": [
+    {
+      "id": "part-1",
+      "start_sample": 64000,
+      "end_sample": 354880,
+      "audio_sha256": "b768de95371bed8b1ea14163eb1afb2947577ea3f2f3baf9d01139132d65db4f",
+      "speed": 1.02,
+      "subtitles": [
+        {
+          "text": "敲起来像玻璃，隔壁那串却像落了雪。",
+          "offset_samples": 0
+        },
+        {
+          "text": "两串用的都是白糖。",
+          "offset_samples": 190191
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "start_sample": 408000,
+      "end_sample": 990540,
+      "audio_sha256": "5686aca3c99ebecfe0abde7735de3aec4eb4a671dd7c5f5c63f5dda8628523bc",
+      "speed": 1.04,
+      "subtitles": [
+        {
+          "text": "先看亮的这串。",
+          "offset_samples": 0
+        },
+        {
+          "text": "锅里是蔗糖熬出来的糖浆，",
+          "offset_samples": 71540
+        },
+        {
+          "text": "水已经蒸掉了大半。",
+          "offset_samples": 194180
+        },
+        {
+          "text": "山楂在里面滚一圈，带出来薄薄一层。",
+          "offset_samples": 286160
+        },
+        {
+          "text": "离了锅，这层糖就开始凉。",
+          "offset_samples": 459900
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "start_sample": 1040000,
+      "end_sample": 1404800,
+      "audio_sha256": "d99f6fc3b52f13105d4000e829706a7a0e200bff8607eec2a13dc8e030347b06",
+      "speed": 1.04,
+      "subtitles": [
+        {
+          "text": "凉下来，糖分子越动越慢，",
+          "offset_samples": 0
+        },
+        {
+          "text": "还没排成晶体，就硬在原地。",
+          "offset_samples": 104229
+        },
+        {
+          "text": "这层透明壳有个贴切的名字，糖玻璃。",
+          "offset_samples": 217143
+        }
+      ]
+    },
+    {
+      "id": "part-4",
+      "start_sample": 1470400,
+      "end_sample": 2077120,
+      "audio_sha256": "244f301162cf6164bfe98f064d50106e9192a14e013a97c128cf2fe79313d5ec",
+      "speed": 1.04,
+      "subtitles": [
+        {
+          "text": "雪白这串，糖浆多留些水，",
+          "offset_samples": 0
+        },
+        {
+          "text": "边凉边翻拌。",
+          "offset_samples": 134827
+        },
+        {
+          "text": "糖分子来得及排成细小的晶粒。",
+          "offset_samples": 202240
+        },
+        {
+          "text": "光遇到晶粒和空隙，被散向四面，",
+          "offset_samples": 359538
+        },
+        {
+          "text": "看上去就白了。",
+          "offset_samples": 528071
+        }
+      ]
+    }
+  ]
+}

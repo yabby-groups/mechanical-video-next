@@ -1,0 +1,317 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "2ee3b826b75d5e3ff4737fe3fda45dbba7cbe551f39f48499f13a98a7dd56a44"
+  },
+  "verifier_sha256": "711dd5e3bd769f42641b7f5c5dbaad15be882d7adfe099e7e1df5cf036fdd390",
+  "claims": {
+    "tighten": {
+      "source": "productions/braided-cable-grip/research.md#教学模型的可观察关系",
+      "quote": "手指外抽时网套变长变细，接触指面。",
+      "expectation": "手指外抽时网套变长变细，接触指面。"
+    },
+    "release": {
+      "source": "productions/braided-cable-grip/research.md#教学模型的可观察关系",
+      "quote": "两端内推时网套变短变宽，手指退出。",
+      "expectation": "两端内推时网套变短变宽，手指退出。"
+    },
+    "diamond": {
+      "source": "productions/braided-cable-grip/research.md#教学模型的可观察关系",
+      "quote": "上下两角离开时两侧靠拢，四条边等长。",
+      "expectation": "上下两角离开时两侧靠拢，四条边等长。"
+    },
+    "tube": {
+      "source": "productions/braided-cable-grip/research.md#教学模型的可观察关系",
+      "quote": "同一螺旋长度下，圆筒轴长增加，半径缩小。",
+      "expectation": "同一螺旋长度下，圆筒轴长增加，半径缩小。"
+    },
+    "thread": {
+      "source": "https://www.legrand.us/wiring-devices/wire-mesh-grips/pulling-grips/junior-duty-flexible-eye/p/pj100",
+      "quote": "电缆端面先进入宽松的网套。",
+      "expectation": "电缆端面先进入宽松的网套。"
+    },
+    "transfer": {
+      "source": "https://www.legrand.us/wiring-devices/wire-mesh-grips/pulling-grips/junior-duty-flexible-eye/p/pj100",
+      "quote": "网套先缩径接触缆皮，再与电缆同向移动。",
+      "expectation": "网套先缩径接触缆皮，再与电缆同向移动。"
+    },
+    "hold": {
+      "source": "https://www.legrand.us/wiring-devices/wire-mesh-grips/pulling-grips/junior-duty-flexible-eye/p/pj100",
+      "quote": "收紧状态保留，便于看清网套与护套交叠区。",
+      "expectation": "收紧状态保留，便于看清网套与护套交叠区。"
+    }
+  },
+  "shots": {
+    "2571e4b09e939e3b4ea43bdf9d880cfdd955bf42fa6c6289d3b1107c61df6bf4": {
+      "kind": "core",
+      "relations": {
+        "tighten": {
+          "channels": [
+            "finger_gap",
+            "radius"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "radius": [
+                  0.6199,
+                  0.6201
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "radius": [
+                  0.4599,
+                  0.4601
+                ],
+                "finger_gap": [
+                  -0.0001,
+                  0.0001
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "db5d85863f6f7098036cbdae3d1c66370c7803d78c0232a12632967e5dcccb90": {
+      "kind": "core",
+      "relations": {
+        "release": {
+          "channels": [
+            "finger_exit",
+            "radius"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "radius": [
+                  0.4599,
+                  0.4601
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "radius": [
+                  0.6199,
+                  0.6201
+                ],
+                "finger_exit": [
+                  0.08,
+                  0.1
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "43b3f8dd227876267f25f4b1a3694acb02d562c9c4f019f6fd060ce86f663791": {
+      "kind": "core",
+      "relations": {
+        "diamond": {
+          "channels": [
+            "height",
+            "width"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "height": [
+                  1.759,
+                  1.761
+                ],
+                "width": [
+                  3.09,
+                  3.11
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "height": [
+                  3.059,
+                  3.061
+                ],
+                "width": [
+                  1.81,
+                  1.83
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "ffe83e048acb0787091e4324193f2e2b8440c7ba7d7b0a931e77aae59ba2b7a8": {
+      "kind": "core",
+      "relations": {
+        "tube": {
+          "channels": [
+            "length",
+            "radius"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "radius": [
+                  0.6199,
+                  0.6201
+                ],
+                "length": [
+                  2.999,
+                  3.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "radius": [
+                  0.4599,
+                  0.4601
+                ],
+                "length": [
+                  3.67,
+                  3.7
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "3c04e1ecbd65e2ab609dab59744910c50b4797364439d66f851a52c79c0d7fd9": {
+      "kind": "core",
+      "relations": {
+        "thread": {
+          "channels": [
+            "gap",
+            "tip_x"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "tip_x": [
+                  0.09,
+                  0.11
+                ],
+                "gap": [
+                  0.159,
+                  0.161
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "tip_x": [
+                  0.97,
+                  0.99
+                ],
+                "gap": [
+                  0.159,
+                  0.161
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "9799a0ad24f1aead55a30601ad028f320b756748c320a5d9bbf3665b8199f211": {
+      "kind": "core",
+      "relations": {
+        "transfer": {
+          "channels": [
+            "axial_midpoint",
+            "gap",
+            "tip_x"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "gap": [
+                  0.159,
+                  0.161
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "gap": [
+                  -0.0001,
+                  0.0001
+                ],
+                "axial_midpoint": [
+                  0,
+                  0.002
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "gap": [
+                  -0.0001,
+                  0.0001
+                ],
+                "axial_midpoint": [
+                  0.6199,
+                  0.6201
+                ],
+                "tip_x": [
+                  1.599,
+                  1.601
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "84c8a24f2fe33f359d233df8abb39d29cef021b4313c067fca8933bf36c1f0c3": {
+      "kind": "core",
+      "relations": {
+        "hold": {
+          "channels": [
+            "axial_midpoint",
+            "gap",
+            "tip_x"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "axial_midpoint": [
+                  0.6199,
+                  0.6201
+                ],
+                "gap": [
+                  -0.0001,
+                  0.0001
+                ],
+                "tip_x": [
+                  1.599,
+                  1.601
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  }
+}
