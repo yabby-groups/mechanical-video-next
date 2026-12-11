@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-10T07:41:19.147612+00:00",
+  "signals": [
+    {
+      "platform": "douyin",
+      "key": "加油枪跳枪",
+      "type": "search",
+      "original": "抖音站内跳枪搜索结果",
+      "scope": "当天搜索结果，未确认卡片数字口径",
+      "url": "https://www.douyin.com/search/%E5%8A%A0%E6%B2%B9%E6%9E%AA%20%E8%87%AA%E5%8A%A8%E8%B7%B3%E6%9E%AA?type=video",
+      "observed_at": "2026-12-10T07:30:11.431Z",
+      "credibility": "official_visible_ui",
+      "metrics": {
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "platform": "bilibili",
+      "key": "BV1ScwnzFEPa",
+      "type": "public_work",
+      "original": "加油枪是如何知道油加满的？自动跳枪又是什么原理？",
+      "scope": "公开原页，2026-03-13，累计显示值",
+      "url": "https://www.bilibili.com/video/BV1ScwnzFEPa/",
+      "observed_at": "2026-12-10T07:32:51.106Z",
+      "credibility": "public_work_page",
+      "metrics": {
+        "views_display": "4.1万",
+        "shares": 41,
+        "followers_display": "2.4万",
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "platform": "bilibili",
+      "key": "BV1AwkRzUEaf",
+      "type": "public_work",
+      "original": "加油枪跳枪的机械奥秘",
+      "scope": "公开原页，2026-12-08，累计显示值",
+      "url": "https://www.bilibili.com/video/BV1AwkRzUEaf/",
+      "observed_at": "2026-12-10T07:36:03.122Z",
+      "credibility": "public_work_page",
+      "metrics": {
+        "views": 18,
+        "followers": 105,
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "platform": "bilibili",
+      "key": "BV1yW4y1V75T",
+      "type": "public_work",
+      "original": "为什么空油箱加油，也会跳枪？",
+      "scope": "公开原页，2023-01-03，累计显示值",
+      "url": "https://www.bilibili.com/video/BV1yW4y1V75T/",
+      "observed_at": "2026-12-10T07:36:06.943Z",
+      "credibility": "public_work_page",
+      "metrics": {
+        "views_display": "2.6万",
+        "shares": 15,
+        "followers_display": "45.7万",
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "platform": "youtube",
+      "key": "WznSaETrycE",
+      "type": "public_work",
+      "original": "How a Gas Nozzle Stops the Fuel",
+      "scope": "公开原页，页面显示约一个月，累计显示值",
+      "url": "https://www.youtube.com/watch?v=WznSaETrycE",
+      "observed_at": "2026-12-10T07:36:05.357Z",
+      "credibility": "public_work_page",
+      "metrics": {
+        "views": 23,
+        "followers": 18,
+        "followers_at_publication": "UNKNOWN"
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "fuel-nozzle-autostop",
+      "origin": "douyin_demand",
+      "signal_ids": [
+        "signal-391773b27dfdac8e667a66a0",
+        "signal-f08b7f5575ce331d0d32d889",
+        "signal-f867630b2d226b5d7bf7211b",
+        "signal-21f93abdb0020ec0f20ab3a3",
+        "signal-f3c29b6fa5d9c7d21610abd7"
+      ],
+      "audience": "有过加油经历、对日常设备如何感知条件好奇的观众",
+      "conversion": "同一个孔两次被油遮住，分别来自正常液面和局部回溅。",
+      "feasibility": "原厂技术通报支持感知气路及主阀关闭，三维定性剖面复演两种触发。",
+      "disposition": "本轮制作",
+      "topic": {
+        "id": "fuel-nozzle-autostop",
+        "name": "加油枪自动跳枪",
+        "aliases": [
+          "加油枪的小孔怎样关掉主阀？"
+        ],
+        "status": "candidate",
+        "applications": [
+          "汽车交通"
+        ],
+        "principles": [
+          "运动转换"
+        ],
+        "question": "加油枪的小孔怎样关掉主阀？",
+        "sources": [],
+        "audience": "普通原理科普受众",
+        "audience_evidence": "同场景的状态改变可能触发转述。",
+        "first_discovery": "从液面封住传感小孔追到气路和机械脱扣。",
+        "depth": [
+          "从液面封住传感小孔追到气路和机械脱扣。",
+          "加油枪的小孔怎样关掉主阀？"
+        ],
+        "technical_evidence": "同型号旁路和复位未完整核对。",
+        "production_risk": "教学几何及平台表现分开记录。",
+        "portfolio_role": "探索",
+        "similar": [],
+        "understanding_difficulty": "让首次观看者有整机参照。"
+      }
+    }
+  ]
+}
