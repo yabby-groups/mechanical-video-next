@@ -1,0 +1,72 @@
+{
+  "candy-glass": {
+    "video": "同样是白糖，一串像玻璃一串像雪-candidate.mp4",
+    "sha256": "d045a6993f177510116ffe6f05d51f401ecdf19a74cd76f9be2246e2048b0a20",
+    "seconds": [
+      2.0,
+      13.0,
+      30.0,
+      44.0
+    ]
+  },
+  "corexy": {
+    "video": "CoreXY-Kai-3D-v3-review.mp4",
+    "sha256": "eec7030b24216b2b11fcbfcfaefcdc60a0410a75edad1ee8555fde4e9860a9c5",
+    "seconds": [
+      2.0,
+      6.0,
+      11.0,
+      16.0
+    ]
+  },
+  "drinking-bird": {
+    "video": "drinking-bird-candidate.mp4",
+    "sha256": "267687760edeff312aee4ba67936606fc5e40a4e8b8bb110788de34a6c8e1087",
+    "seconds": [
+      2.0,
+      9.0,
+      24.0,
+      42.0
+    ]
+  },
+  "elevator-counterweight": {
+    "video": "电梯上楼时，井道里有什么正在往下走-candidate.mp4",
+    "sha256": "6fe3be5bd2de34678e6e86ece2ea963d7d1ae80ba8d709d0ceca766950c14911",
+    "seconds": [
+      4.0,
+      15.0,
+      34.0,
+      49.0
+    ]
+  },
+  "light-in-water": {
+    "video": "关掉这股水，光会照到哪里-candidate.mp4",
+    "sha256": "9850cc3e2222b632024c6c728d4c0abe10b793ad97c9b38405f7308ce729c54d",
+    "seconds": [
+      2.0,
+      13.0,
+      32.0,
+      55.0
+    ]
+  },
+  "music-box-cylinder": {
+    "video": "music-box-cylinder-candidate.mp4",
+    "sha256": "170c0ebbbaad51757a6277cc9ec12243da5bb04071b377cc352f7142e74dc233",
+    "seconds": [
+      2.0,
+      12.0,
+      37.0,
+      59.0
+    ]
+  },
+  "washer-balance": {
+    "video": "washer-balance-candidate.mp4",
+    "sha256": "8e4823794987979acfeee702f863a31745fb8d1f9e0999c0bca6b8595885c171",
+    "seconds": [
+      2.0,
+      13.0,
+      31.0,
+      49.0
+    ]
+  }
+}

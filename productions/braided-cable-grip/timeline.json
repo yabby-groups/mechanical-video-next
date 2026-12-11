@@ -1,0 +1,746 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "trap",
+        "start_frame": 0,
+        "end_frame": 287,
+        "source_start_frame": 0,
+        "action_views": {
+          "trap": 0
+        }
+      },
+      {
+        "id": "release",
+        "start_frame": 287,
+        "end_frame": 650,
+        "source_start_frame": 0,
+        "action_views": {
+          "release": 0
+        }
+      },
+      {
+        "id": "diamond",
+        "start_frame": 650,
+        "end_frame": 1001,
+        "source_start_frame": 0,
+        "action_views": {
+          "diamond": 0
+        }
+      },
+      {
+        "id": "tube",
+        "start_frame": 1001,
+        "end_frame": 1275,
+        "source_start_frame": 0,
+        "action_views": {
+          "tube": 0
+        }
+      },
+      {
+        "id": "thread",
+        "start_frame": 1275,
+        "end_frame": 1552,
+        "source_start_frame": 0,
+        "action_views": {
+          "thread": 0
+        }
+      },
+      {
+        "id": "pull",
+        "start_frame": 1552,
+        "end_frame": 1875,
+        "source_start_frame": 0,
+        "action_views": {
+          "pull": 0
+        }
+      },
+      {
+        "id": "hold",
+        "start_frame": 1875,
+        "end_frame": 2167,
+        "source_start_frame": 0,
+        "action_views": {
+          "hold": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "trap",
+        "start_frame": 0,
+        "end_frame": 287,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "534aed3a28b9138a06d90e41f7ec0e0cc57e0a325b44156f0a8273d181a32bca"
+        },
+        "start_state": "网套两端和两根手指",
+        "end_state": "手指外抽时网套变长变细，接触指面。",
+        "curve": "镜头内连续观察动作。",
+        "constraints": "原创几何示意。固定编织转数，省略实际载荷和接触应力。"
+      },
+      {
+        "id": "release",
+        "start_frame": 287,
+        "end_frame": 650,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "534aed3a28b9138a06d90e41f7ec0e0cc57e0a325b44156f0a8273d181a32bca"
+        },
+        "start_state": "网套口和退出的指尖",
+        "end_state": "两端内推时网套变短变宽，手指退出。",
+        "curve": "镜头内连续观察动作。",
+        "constraints": "原创几何示意。固定编织转数，省略实际载荷和接触应力。"
+      },
+      {
+        "id": "diamond",
+        "start_frame": 650,
+        "end_frame": 1001,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "534aed3a28b9138a06d90e41f7ec0e0cc57e0a325b44156f0a8273d181a32bca"
+        },
+        "start_state": "一个菱形的四个角",
+        "end_state": "上下两角离开时两侧靠拢，四条边等长。",
+        "curve": "镜头内连续观察动作。",
+        "constraints": "原创几何示意。固定编织转数，省略实际载荷和接触应力。"
+      },
+      {
+        "id": "tube",
+        "start_frame": 1001,
+        "end_frame": 1275,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "534aed3a28b9138a06d90e41f7ec0e0cc57e0a325b44156f0a8273d181a32bca"
+        },
+        "start_state": "围成圆筒的两组斜线",
+        "end_state": "同一螺旋长度下，圆筒轴长增加，半径缩小。",
+        "curve": "镜头内连续观察动作。",
+        "constraints": "原创几何示意。固定编织转数，省略实际载荷和接触应力。"
+      },
+      {
+        "id": "thread",
+        "start_frame": 1275,
+        "end_frame": 1552,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "534aed3a28b9138a06d90e41f7ec0e0cc57e0a325b44156f0a8273d181a32bca"
+        },
+        "start_state": "护套端面和牵引环",
+        "end_state": "电缆端面先进入宽松的网套。",
+        "curve": "镜头内连续观察动作。",
+        "constraints": "原创几何示意。固定编织转数，省略实际载荷和接触应力。"
+      },
+      {
+        "id": "pull",
+        "start_frame": 1552,
+        "end_frame": 1875,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "534aed3a28b9138a06d90e41f7ec0e0cc57e0a325b44156f0a8273d181a32bca"
+        },
+        "start_state": "交叠区、牵引环和端面",
+        "end_state": "网套先缩径接触缆皮，再与电缆同向移动。",
+        "curve": "镜头内连续观察动作。",
+        "constraints": "原创几何示意。固定编织转数，省略实际载荷和接触应力。"
+      },
+      {
+        "id": "hold",
+        "start_frame": 1875,
+        "end_frame": 2167,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "534aed3a28b9138a06d90e41f7ec0e0cc57e0a325b44156f0a8273d181a32bca"
+        },
+        "start_state": "收紧的网套与电缆",
+        "end_state": "收紧状态保留，便于看清网套与护套交叠区。",
+        "curve": "镜头内连续观察动作。",
+        "constraints": "原创几何示意。固定编织转数，省略实际载荷和接触应力。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "part-1",
+        "text": "先看一个指套。它松松地套在手指上。一往外抽，网套却跟着变细，把手指箍住了。",
+        "start_frame": 9,
+        "deadline_frame": 276,
+        "knowledge_ids": [
+          "trap"
+        ],
+        "subtitles": [
+          {
+            "text": "先看一个指套。它松松地套在手指上。",
+            "offset_samples": 0
+          },
+          {
+            "text": "一往外抽，网套却跟着变细，",
+            "offset_samples": 192138
+          },
+          {
+            "text": "把手指箍住了。",
+            "offset_samples": 339066
+          }
+        ]
+      },
+      {
+        "id": "part-2",
+        "text": "解开它，可比使劲拔容易。把两头往中间送，网套变短，孔也变宽，手指就能退出来。为什么拉长会让它收紧？",
+        "start_frame": 290,
+        "deadline_frame": 636,
+        "knowledge_ids": [
+          "release"
+        ],
+        "subtitles": [
+          {
+            "text": "解开它，可比使劲拔容易。",
+            "offset_samples": 0
+          },
+          {
+            "text": "把两头往中间送，网套变短，",
+            "offset_samples": 133419
+          },
+          {
+            "text": "孔也变宽，手指就能退出来。",
+            "offset_samples": 277957
+          },
+          {
+            "text": "为什么拉长会让它收紧？",
+            "offset_samples": 422495
+          }
+        ]
+      },
+      {
+        "id": "part-3",
+        "text": "盯住网里这一格。两条斜线交叉，围出一个菱形。把上角和下角拉远，两边的角就靠近了。四条边的长度，几乎没变。",
+        "start_frame": 653,
+        "deadline_frame": 985,
+        "knowledge_ids": [
+          "diamond"
+        ],
+        "subtitles": [
+          {
+            "text": "盯住网里这一格。两条斜线交叉，",
+            "offset_samples": 0
+          },
+          {
+            "text": "围出一个菱形。把上角和下角拉远，",
+            "offset_samples": 150923
+          },
+          {
+            "text": "两边的角就靠近了。四条边的长度，",
+            "offset_samples": 311908
+          },
+          {
+            "text": "几乎没变。",
+            "offset_samples": 472892
+          }
+        ]
+      },
+      {
+        "id": "part-4",
+        "text": "把这样的格子绕成一圈，宽窄就变成了管子的直径。网往长处走了一点，留给手指的空间就少了一圈。",
+        "start_frame": 1004,
+        "deadline_frame": 1265,
+        "knowledge_ids": [
+          "tube"
+        ],
+        "subtitles": [
+          {
+            "text": "把这样的格子绕成一圈，",
+            "offset_samples": 0
+          },
+          {
+            "text": "宽窄就变成了管子的直径。",
+            "offset_samples": 99968
+          },
+          {
+            "text": "网往长处走了一点，",
+            "offset_samples": 209024
+          },
+          {
+            "text": "留给手指的空间就少了一圈。",
+            "offset_samples": 290816
+          }
+        ]
+      },
+      {
+        "id": "part-5",
+        "text": "同样的动作，套到电缆上，麻烦就变成了用处。电工先把编织网套套上电缆，再拉前面的牵引环。",
+        "start_frame": 1278,
+        "deadline_frame": 1541,
+        "knowledge_ids": [
+          "thread"
+        ],
+        "subtitles": [
+          {
+            "text": "同样的动作，套到电缆上，",
+            "offset_samples": 0
+          },
+          {
+            "text": "麻烦就变成了用处。",
+            "offset_samples": 114824
+          },
+          {
+            "text": "电工先把编织网套套上电缆，",
+            "offset_samples": 200943
+          },
+          {
+            "text": "再拉前面的牵引环。",
+            "offset_samples": 325336
+          }
+        ]
+      },
+      {
+        "id": "part-6",
+        "text": "网一受拉，就沿着这一段缆皮往里收。往里压得更紧，接触处的摩擦就能把拉力传给电缆。勾住缆皮的，是整段网。",
+        "start_frame": 1555,
+        "deadline_frame": 1860,
+        "knowledge_ids": [
+          "pull"
+        ],
+        "subtitles": [
+          {
+            "text": "网一受拉，就沿着这一段缆皮往里收。",
+            "offset_samples": 0
+          },
+          {
+            "text": "往里压得更紧，",
+            "offset_samples": 160000
+          },
+          {
+            "text": "接触处的摩擦就能把拉力传给电缆。",
+            "offset_samples": 225882
+          },
+          {
+            "text": "勾住缆皮的，是整段网。",
+            "offset_samples": 376471
+          }
+        ]
+      },
+      {
+        "id": "part-7",
+        "text": "玩指套的时候，手越用力抽，越觉得它不肯松。拉电缆的时候，人们要的，恰恰就是它收紧的那一下。",
+        "start_frame": 1878,
+        "deadline_frame": 2141,
+        "knowledge_ids": [
+          "hold"
+        ],
+        "subtitles": [
+          {
+            "text": "玩指套的时候，手越用力抽，",
+            "offset_samples": 0
+          },
+          {
+            "text": "越觉得它不肯松。拉电缆的时候，",
+            "offset_samples": 119253
+          },
+          {
+            "text": "人们要的，恰恰就是它收紧的那一下。",
+            "offset_samples": 256853
+          }
+        ]
+      }
+    ],
+    "frame_count": 2167
+  },
+  "creative": {
+    "question": "一个越拉越紧的指套，怎么帮电工拉电缆？",
+    "phenomenon": "指套被拉长就会变窄，电缆牵引网套借助同一形变抱住护套。",
+    "decision": "从抽和推的相反结果出发，用菱形的变化解释网管直径，再看工业网套的接触过程。",
+    "research": {
+      "path": "research.md",
+      "sha256": "2ee3b826b75d5e3ff4737fe3fda45dbba7cbe551f39f48499f13a98a7dd56a44"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "95dad559a3adfb5e3c7e6b6acfbb982052167726286423596862318bcc3f1f53"
+    },
+    "discoveries": [
+      {
+        "id": "trap",
+        "discovery": "手指外抽时网套变长变细，接触指面。",
+        "relevance": "网套两端和两根手指",
+        "limitations": "原创几何示意。固定编织转数，省略实际载荷和接触应力。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "2ee3b826b75d5e3ff4737fe3fda45dbba7cbe551f39f48499f13a98a7dd56a44",
+            "source": "https://www.legrand.us/wiring-devices/wire-mesh-grips/pulling-grips/junior-duty-flexible-eye/p/pj100",
+            "position": "画面核实记录"
+          }
+        ]
+      },
+      {
+        "id": "release",
+        "discovery": "两端内推时网套变短变宽，手指退出。",
+        "relevance": "网套口和退出的指尖",
+        "limitations": "原创几何示意。固定编织转数，省略实际载荷和接触应力。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "2ee3b826b75d5e3ff4737fe3fda45dbba7cbe551f39f48499f13a98a7dd56a44",
+            "source": "https://www.legrand.us/wiring-devices/wire-mesh-grips/pulling-grips/junior-duty-flexible-eye/p/pj100",
+            "position": "画面核实记录"
+          }
+        ]
+      },
+      {
+        "id": "diamond",
+        "discovery": "上下两角离开时两侧靠拢，四条边等长。",
+        "relevance": "一个菱形的四个角",
+        "limitations": "原创几何示意。固定编织转数，省略实际载荷和接触应力。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "2ee3b826b75d5e3ff4737fe3fda45dbba7cbe551f39f48499f13a98a7dd56a44",
+            "source": "https://www.legrand.us/wiring-devices/wire-mesh-grips/pulling-grips/junior-duty-flexible-eye/p/pj100",
+            "position": "画面核实记录"
+          }
+        ]
+      },
+      {
+        "id": "tube",
+        "discovery": "同一螺旋长度下，圆筒轴长增加，半径缩小。",
+        "relevance": "围成圆筒的两组斜线",
+        "limitations": "原创几何示意。固定编织转数，省略实际载荷和接触应力。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "2ee3b826b75d5e3ff4737fe3fda45dbba7cbe551f39f48499f13a98a7dd56a44",
+            "source": "https://www.legrand.us/wiring-devices/wire-mesh-grips/pulling-grips/junior-duty-flexible-eye/p/pj100",
+            "position": "画面核实记录"
+          }
+        ]
+      },
+      {
+        "id": "thread",
+        "discovery": "电缆端面先进入宽松的网套。",
+        "relevance": "护套端面和牵引环",
+        "limitations": "原创几何示意。固定编织转数，省略实际载荷和接触应力。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "2ee3b826b75d5e3ff4737fe3fda45dbba7cbe551f39f48499f13a98a7dd56a44",
+            "source": "https://www.legrand.us/wiring-devices/wire-mesh-grips/pulling-grips/junior-duty-flexible-eye/p/pj100",
+            "position": "画面核实记录"
+          }
+        ]
+      },
+      {
+        "id": "pull",
+        "discovery": "网套先缩径接触缆皮，再与电缆同向移动。",
+        "relevance": "交叠区、牵引环和端面",
+        "limitations": "原创几何示意。固定编织转数，省略实际载荷和接触应力。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "2ee3b826b75d5e3ff4737fe3fda45dbba7cbe551f39f48499f13a98a7dd56a44",
+            "source": "https://www.legrand.us/wiring-devices/wire-mesh-grips/pulling-grips/junior-duty-flexible-eye/p/pj100",
+            "position": "画面核实记录"
+          }
+        ]
+      },
+      {
+        "id": "hold",
+        "discovery": "收紧状态保留，便于看清网套与护套交叠区。",
+        "relevance": "收紧的网套与电缆",
+        "limitations": "原创几何示意。固定编织转数，省略实际载荷和接触应力。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "2ee3b826b75d5e3ff4737fe3fda45dbba7cbe551f39f48499f13a98a7dd56a44",
+            "source": "https://www.legrand.us/wiring-devices/wire-mesh-grips/pulling-grips/junior-duty-flexible-eye/p/pj100",
+            "position": "画面核实记录"
+          }
+        ]
+      }
+    ],
+    "topic_selection": {
+      "decision": {
+        "topic": "braided-cable-grip",
+        "primary_platform": "douyin",
+        "mode": "exploration",
+        "decided_at": "2026-12-11T12:03:05.733632+08:00",
+        "evidence_ids": [
+          "operations",
+          "research"
+        ],
+        "stock_hypothesis": "喜欢追踪隐藏动作的观众可能愿意继续看同类作品。",
+        "growth_hypothesis": "指套越拔越紧，套在线缆上却正好能牵引。",
+        "verification": "实际首发后约24、72、168小时比较同龄归因关注、千播归因关注、分享和主页访问，按完整周看净增。",
+        "uncertainty": "同题平台需求、实际播放和关注转化 UNKNOWN。",
+        "operating_goal": {
+          "stage": "增加归因关注",
+          "objective": "扩大能回来看同类原理发现的观众",
+          "core_audience_evidence": "现有运营观察中 CoreXY 和卡尺可用来理解沿一条线或共同参照追踪的观看价值。",
+          "metric": "抖音归因关注、千播归因关注、分享和同龄播放",
+          "reason": "用两次相反操作识别编网变化，再把玩具体验接到工业应用。",
+          "evidence_ids": [
+            "operations"
+          ]
+        },
+        "compared": [
+          {
+            "topic": "braided-cable-grip",
+            "content": "指套越拔越紧，套在线缆上却正好能牵引。",
+            "feasibility": "原厂用途可核，能用同一三维约束表现轴长、直径和接触。",
+            "disposition": "本轮制作"
+          },
+          {
+            "topic": "synchronizer",
+            "content": "先摩擦追平转速再进挡。",
+            "feasibility": "可追两个旋转量，需要增加同型号锁止、回程证据。",
+            "disposition": "保留研究"
+          },
+          {
+            "topic": "lockstitch",
+            "content": "从布料下面追两根线的扣接。",
+            "feasibility": "跨视角识别线环有吸引力，需补同机针梭时序。",
+            "disposition": "保留研究"
+          }
+        ],
+        "portfolio": [
+          {
+            "topic": "braided-cable-grip",
+            "role": "exploration",
+            "stock_hypothesis": "喜欢追踪隐藏动作的观众可能愿意继续看同类作品。",
+            "growth_hypothesis": "指套越拔越紧，套在线缆上却正好能牵引。",
+            "mechanical_discovery": "原厂用途可核，能用同一三维约束表现轴长、直径和接触。",
+            "verification": "实际首发后约24、72、168小时比较同龄归因关注、千播归因关注、分享和主页访问，按完整周看净增。"
+          },
+          {
+            "topic": "synchronizer",
+            "role": "core",
+            "stock_hypothesis": "喜欢追踪隐藏动作的观众可能愿意继续看同类作品。",
+            "growth_hypothesis": "先摩擦追平转速再进挡。",
+            "mechanical_discovery": "可追两个旋转量，需要增加同型号锁止、回程证据。",
+            "verification": "实际首发后约24、72、168小时比较同龄归因关注、千播归因关注、分享和主页访问，按完整周看净增。"
+          },
+          {
+            "topic": "lockstitch",
+            "role": "adjacent",
+            "stock_hypothesis": "喜欢追踪隐藏动作的观众可能愿意继续看同类作品。",
+            "growth_hypothesis": "从布料下面追两根线的扣接。",
+            "mechanical_discovery": "跨视角识别线环有吸引力，需补同机针梭时序。",
+            "verification": "实际首发后约24、72、168小时比较同龄归因关注、千播归因关注、分享和主页访问，按完整周看净增。"
+          }
+        ]
+      },
+      "account_evidence": {
+        "path": "account-evidence.json",
+        "sha256": "2a9c2154ca93c96ffa90d4d39aa8d9bee4a85562330cb5346dcc878e3d378a25"
+      }
+    },
+    "selection_domain": {
+      "primary": "工程建筑",
+      "basis": "指套体验连接编织几何和电缆牵引",
+      "intended_audience": "喜欢跟着可见运动看明白日常装置和设计取舍的观众"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "account-evidence.json",
+            "sha256": "2a9c2154ca93c96ffa90d4d39aa8d9bee4a85562330cb5346dcc878e3d378a25"
+          },
+          "location": "decision.operating_goal",
+          "finding": "现有运营观察中 CoreXY 和卡尺可用来理解沿一条线或共同参照追踪的观看价值。",
+          "implication": "用同一组编织线和护套端面追踪几何与接触的变化。"
+        }
+      ],
+      "uncertainty": "同题平台需求、实际播放和关注转化 UNKNOWN。",
+      "hypothesis": "指套越拔越紧，套在线缆上却正好能牵引。",
+      "verification": "实际首发后约24、72、168小时比较同龄归因关注、千播归因关注、分享和主页访问，按完整周看净增。",
+      "shot_ids": [
+        "trap",
+        "release",
+        "pull"
+      ]
+    }
+  },
+  "pacing": {
+    "trap": {
+      "watch_task": "网套两端和两根手指",
+      "camera_reason": "同一构图内保留动作与参照。",
+      "mechanical_event": "手指外抽时网套变长变细，接触指面。",
+      "exit_condition": "可见变化落定后切镜。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "trap-discovery",
+          "knowledge_id": "trap",
+          "discovery": "手指外抽时网套变长变细，接触指面。",
+          "evidence": "research.md",
+          "frames": [
+            6,
+            284
+          ],
+          "visual": {
+            "target": "网套两端和两根手指",
+            "action": "手指外抽时网套变长变细，接触指面。",
+            "payoff": "手指外抽时网套变长变细，接触指面。"
+          }
+        }
+      ]
+    },
+    "release": {
+      "watch_task": "网套口和退出的指尖",
+      "camera_reason": "同一构图内保留动作与参照。",
+      "mechanical_event": "两端内推时网套变短变宽，手指退出。",
+      "exit_condition": "可见变化落定后切镜。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "release-discovery",
+          "knowledge_id": "release",
+          "discovery": "两端内推时网套变短变宽，手指退出。",
+          "evidence": "research.md",
+          "frames": [
+            293,
+            647
+          ],
+          "visual": {
+            "target": "网套口和退出的指尖",
+            "action": "两端内推时网套变短变宽，手指退出。",
+            "payoff": "两端内推时网套变短变宽，手指退出。"
+          }
+        }
+      ]
+    },
+    "diamond": {
+      "watch_task": "一个菱形的四个角",
+      "camera_reason": "同一构图内保留动作与参照。",
+      "mechanical_event": "上下两角离开时两侧靠拢，四条边等长。",
+      "exit_condition": "可见变化落定后切镜。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "diamond-discovery",
+          "knowledge_id": "diamond",
+          "discovery": "上下两角离开时两侧靠拢，四条边等长。",
+          "evidence": "research.md",
+          "frames": [
+            656,
+            998
+          ],
+          "visual": {
+            "target": "一个菱形的四个角",
+            "action": "上下两角离开时两侧靠拢，四条边等长。",
+            "payoff": "上下两角离开时两侧靠拢，四条边等长。"
+          }
+        }
+      ]
+    },
+    "tube": {
+      "watch_task": "围成圆筒的两组斜线",
+      "camera_reason": "同一构图内保留动作与参照。",
+      "mechanical_event": "同一螺旋长度下，圆筒轴长增加，半径缩小。",
+      "exit_condition": "可见变化落定后切镜。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "tube-discovery",
+          "knowledge_id": "tube",
+          "discovery": "同一螺旋长度下，圆筒轴长增加，半径缩小。",
+          "evidence": "research.md",
+          "frames": [
+            1007,
+            1272
+          ],
+          "visual": {
+            "target": "围成圆筒的两组斜线",
+            "action": "同一螺旋长度下，圆筒轴长增加，半径缩小。",
+            "payoff": "同一螺旋长度下，圆筒轴长增加，半径缩小。"
+          }
+        }
+      ]
+    },
+    "thread": {
+      "watch_task": "护套端面和牵引环",
+      "camera_reason": "同一构图内保留动作与参照。",
+      "mechanical_event": "电缆端面先进入宽松的网套。",
+      "exit_condition": "可见变化落定后切镜。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "thread-discovery",
+          "knowledge_id": "thread",
+          "discovery": "电缆端面先进入宽松的网套。",
+          "evidence": "research.md",
+          "frames": [
+            1281,
+            1549
+          ],
+          "visual": {
+            "target": "护套端面和牵引环",
+            "action": "电缆端面先进入宽松的网套。",
+            "payoff": "电缆端面先进入宽松的网套。"
+          }
+        }
+      ]
+    },
+    "pull": {
+      "watch_task": "交叠区、牵引环和端面",
+      "camera_reason": "同一构图内保留动作与参照。",
+      "mechanical_event": "网套先缩径接触缆皮，再与电缆同向移动。",
+      "exit_condition": "可见变化落定后切镜。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "pull-discovery",
+          "knowledge_id": "pull",
+          "discovery": "网套先缩径接触缆皮，再与电缆同向移动。",
+          "evidence": "research.md",
+          "frames": [
+            1558,
+            1872
+          ],
+          "visual": {
+            "target": "交叠区、牵引环和端面",
+            "action": "网套先缩径接触缆皮，再与电缆同向移动。",
+            "payoff": "网套先缩径接触缆皮，再与电缆同向移动。"
+          }
+        }
+      ]
+    },
+    "hold": {
+      "watch_task": "收紧的网套与电缆",
+      "camera_reason": "同一构图内保留动作与参照。",
+      "mechanical_event": "收紧状态保留，便于看清网套与护套交叠区。",
+      "exit_condition": "可见变化落定后切镜。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "hold-discovery",
+          "knowledge_id": "hold",
+          "discovery": "收紧状态保留，便于看清网套与护套交叠区。",
+          "evidence": "research.md",
+          "frames": [
+            1881,
+            2164
+          ],
+          "visual": {
+            "target": "收紧的网套与电缆",
+            "action": "收紧状态保留，便于看清网套与护套交叠区。",
+            "payoff": "收紧状态保留，便于看清网套与护套交叠区。"
+          }
+        }
+      ]
+    }
+  },
+  "sounds": []
+}

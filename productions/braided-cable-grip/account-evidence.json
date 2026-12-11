@@ -1,0 +1,91 @@
+{
+  "version": 3,
+  "observed_at": "2026-12-11T12:03:05.733632+08:00",
+  "sources": {
+    "operations": {
+      "path": "../../docs/plans/operations-growth-review-20261208.md",
+      "sha256": "657034cef5e3e37ca3852adff5b34a0d12cca28ef203787a05253167973e172e"
+    },
+    "research": {
+      "path": "research.md",
+      "sha256": "2ee3b826b75d5e3ff4737fe3fda45dbba7cbe551f39f48499f13a98a7dd56a44"
+    }
+  },
+  "observations": [
+    {
+      "path": "../../docs/plans/evidence/operations-20261206-followup/douyin-matched-observations.json",
+      "sha256": "b423d219f5695f0ccdbedfd1c58f60bd9f2190652987a967c97f33706b746c10"
+    }
+  ],
+  "accounts": {},
+  "decision": {
+    "topic": "braided-cable-grip",
+    "primary_platform": "douyin",
+    "mode": "exploration",
+    "decided_at": "2026-12-11T12:03:05.733632+08:00",
+    "evidence_ids": [
+      "operations",
+      "research"
+    ],
+    "stock_hypothesis": "喜欢追踪隐藏动作的观众可能愿意继续看同类作品。",
+    "growth_hypothesis": "指套越拔越紧，套在线缆上却正好能牵引。",
+    "verification": "实际首发后约24、72、168小时比较同龄归因关注、千播归因关注、分享和主页访问，按完整周看净增。",
+    "uncertainty": "同题平台需求、实际播放和关注转化 UNKNOWN。",
+    "operating_goal": {
+      "stage": "增加归因关注",
+      "objective": "扩大能回来看同类原理发现的观众",
+      "core_audience_evidence": "现有运营观察中 CoreXY 和卡尺可用来理解沿一条线或共同参照追踪的观看价值。",
+      "metric": "抖音归因关注、千播归因关注、分享和同龄播放",
+      "reason": "用两次相反操作识别编网变化，再把玩具体验接到工业应用。",
+      "evidence_ids": [
+        "operations"
+      ]
+    },
+    "compared": [
+      {
+        "topic": "braided-cable-grip",
+        "content": "指套越拔越紧，套在线缆上却正好能牵引。",
+        "feasibility": "原厂用途可核，能用同一三维约束表现轴长、直径和接触。",
+        "disposition": "本轮制作"
+      },
+      {
+        "topic": "synchronizer",
+        "content": "先摩擦追平转速再进挡。",
+        "feasibility": "可追两个旋转量，需要增加同型号锁止、回程证据。",
+        "disposition": "保留研究"
+      },
+      {
+        "topic": "lockstitch",
+        "content": "从布料下面追两根线的扣接。",
+        "feasibility": "跨视角识别线环有吸引力，需补同机针梭时序。",
+        "disposition": "保留研究"
+      }
+    ],
+    "portfolio": [
+      {
+        "topic": "braided-cable-grip",
+        "role": "exploration",
+        "stock_hypothesis": "喜欢追踪隐藏动作的观众可能愿意继续看同类作品。",
+        "growth_hypothesis": "指套越拔越紧，套在线缆上却正好能牵引。",
+        "mechanical_discovery": "原厂用途可核，能用同一三维约束表现轴长、直径和接触。",
+        "verification": "实际首发后约24、72、168小时比较同龄归因关注、千播归因关注、分享和主页访问，按完整周看净增。"
+      },
+      {
+        "topic": "synchronizer",
+        "role": "core",
+        "stock_hypothesis": "喜欢追踪隐藏动作的观众可能愿意继续看同类作品。",
+        "growth_hypothesis": "先摩擦追平转速再进挡。",
+        "mechanical_discovery": "可追两个旋转量，需要增加同型号锁止、回程证据。",
+        "verification": "实际首发后约24、72、168小时比较同龄归因关注、千播归因关注、分享和主页访问，按完整周看净增。"
+      },
+      {
+        "topic": "lockstitch",
+        "role": "adjacent",
+        "stock_hypothesis": "喜欢追踪隐藏动作的观众可能愿意继续看同类作品。",
+        "growth_hypothesis": "从布料下面追两根线的扣接。",
+        "mechanical_discovery": "跨视角识别线环有吸引力，需补同机针梭时序。",
+        "verification": "实际首发后约24、72、168小时比较同龄归因关注、千播归因关注、分享和主页访问，按完整周看净增。"
+      }
+    ]
+  }
+}

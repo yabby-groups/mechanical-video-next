@@ -1,0 +1,112 @@
+{
+  "actual_engine": "cosyvoice3",
+  "model_id": "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+  "method": "instruct2",
+  "voice_profile_sha256": "e21d3312b4c8826ede5dae827913f11a74e33a343494541098354f9e9c6fdbfb",
+  "sample_rate": 48000,
+  "frames": 1342,
+  "listening": "UNKNOWN",
+  "speech": [
+    {
+      "id": "part-1",
+      "start_sample": 14400,
+      "end_sample": 162240,
+      "audio_sha256": "0ff18927be32997e97fb3efb7289bd5494189a81e41779c9613ae1800c319be6",
+      "speed": 1.02,
+      "subtitles": [
+        {
+          "text": "电梯门一关，有东西悄悄往楼下走。",
+          "offset_samples": 0
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "start_sample": 243200,
+      "end_sample": 611220,
+      "audio_sha256": "5570d2f8e7f0e27f36d9df4559b283b59c6785ddd67b0cfe32b70b2a4326c57c",
+      "speed": 1.04,
+      "subtitles": [
+        {
+          "text": "左边，轿厢在往上。右边，",
+          "offset_samples": 0
+        },
+        {
+          "text": "这叠铁块在往下。它叫对重，",
+          "offset_samples": 113237
+        },
+        {
+          "text": "跟轿厢挂在同一组绳子的两头。",
+          "offset_samples": 235910
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "start_sample": 643200,
+      "end_sample": 1033462,
+      "audio_sha256": "a850f923bc076a9f2dc2bf6158b66f4e9bd203915d7cb6881919850cd4907698",
+      "speed": 1.04,
+      "subtitles": [
+        {
+          "text": "拿蓝点当路标。它跟着钢丝绳进槽，",
+          "offset_samples": 0
+        },
+        {
+          "text": "绕半圈，从另一边出来。",
+          "offset_samples": 132855
+        },
+        {
+          "text": "电机只管转轮，",
+          "offset_samples": 224193
+        },
+        {
+          "text": "绳槽里的摩擦会把绳子带走。",
+          "offset_samples": 282317
+        }
+      ]
+    },
+    {
+      "id": "part-4",
+      "start_sample": 1188800,
+      "end_sample": 1529600,
+      "audio_sha256": "4851548eb5451bc3f3f05fd598e596344176f75d3e24e3bdc140832179fdb081",
+      "speed": 1.04,
+      "subtitles": [
+        {
+          "text": "挂这么沉的铁块，有什么好处？",
+          "offset_samples": 0
+        },
+        {
+          "text": "先看空轿厢。对重比它沉，",
+          "offset_samples": 110958
+        },
+        {
+          "text": "铁块往下一落，就帮着把空厢提上去。",
+          "offset_samples": 206065
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "start_sample": 1721600,
+      "end_sample": 2086860,
+      "audio_sha256": "2975d55966745153da547870420eafe01f82cddc1557279581fccf058868491f",
+      "speed": 1.04,
+      "subtitles": [
+        {
+          "text": "人一多，轿厢这头可能反过来更沉。",
+          "offset_samples": 0
+        },
+        {
+          "text": "同样是上楼，",
+          "offset_samples": 157950
+        },
+        {
+          "text": "电机这回就得补上两边的重量差。",
+          "offset_samples": 217182
+        }
+      ]
+    }
+  ]
+}

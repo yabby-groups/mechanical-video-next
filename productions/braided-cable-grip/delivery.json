@@ -1,0 +1,209 @@
+{
+  "topic": "braided-cable-grip",
+  "format": "video",
+  "selection": {
+    "entry": "produce --next-topic",
+    "mode": "open_discovery",
+    "decision_needs_review": false
+  },
+  "timeline": {
+    "path": "productions/braided-cable-grip/timeline.json",
+    "sha256": "6c34f2b966fb8f1368f8451be9483b21ee8864067f838615366b597b7b32e76c"
+  },
+  "media": {
+    "path": "output/braided-cable-grip/一个越拉越紧的指套，怎么帮电工拉电缆-candidate.mp4",
+    "sha256": "d5867e9fc69a44d2d230ac3af20385d03aca6c4e3a1362b1dd41866594088651",
+    "frames": 2167
+  },
+  "audiovisual_preview": {
+    "path": "output/braided-cable-grip/review/full-audiovisual-preview.mp4",
+    "sha256": "511ea71a5192fad14884bfb1eecc10dff05db6b570eedcae358d9320146d8701"
+  },
+  "bgm_sha256": "5c2eb17207674638be801fb2e5b4afb7e0220592cf54419f038d69ff7228bfa1",
+  "voice": {
+    "actual_engine": "cosyvoice3",
+    "model_id": "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+    "method": "instruct2",
+    "voice_profile_sha256": "e21d3312b4c8826ede5dae827913f11a74e33a343494541098354f9e9c6fdbfb",
+    "sample_rate": 48000,
+    "frames": 2167,
+    "listening": "UNKNOWN",
+    "speech": [
+      {
+        "id": "part-1",
+        "start_sample": 14400,
+        "end_sample": 432582,
+        "audio_sha256": "1ad3f72d6e0faab2684e72809fd5ef169f1549c5e4d86b1da08c291d34c6ff52",
+        "speed": 1.0,
+        "subtitles": [
+          {
+            "text": "先看一个指套。它松松地套在手指上。",
+            "offset_samples": 0
+          },
+          {
+            "text": "一往外抽，网套却跟着变细，",
+            "offset_samples": 192138
+          },
+          {
+            "text": "把手指箍住了。",
+            "offset_samples": 339066
+          }
+        ]
+      },
+      {
+        "id": "part-2",
+        "start_sample": 464000,
+        "end_sample": 1008796,
+        "audio_sha256": "4455c897f8998a387ce9d353f1c1bfef02773d9274f5cd6574025ca3cded9632",
+        "speed": 1.02,
+        "subtitles": [
+          {
+            "text": "解开它，可比使劲拔容易。",
+            "offset_samples": 0
+          },
+          {
+            "text": "把两头往中间送，网套变短，",
+            "offset_samples": 133419
+          },
+          {
+            "text": "孔也变宽，手指就能退出来。",
+            "offset_samples": 277957
+          },
+          {
+            "text": "为什么拉长会让它收紧？",
+            "offset_samples": 422495
+          }
+        ]
+      },
+      {
+        "id": "part-3",
+        "start_sample": 1044800,
+        "end_sample": 1568000,
+        "audio_sha256": "cf34231477868a899bccae2ef539ed83746cf24c8c0b8cbb09d9f57c239d1173",
+        "speed": 1.02,
+        "subtitles": [
+          {
+            "text": "盯住网里这一格。两条斜线交叉，",
+            "offset_samples": 0
+          },
+          {
+            "text": "围出一个菱形。把上角和下角拉远，",
+            "offset_samples": 150923
+          },
+          {
+            "text": "两边的角就靠近了。四条边的长度，",
+            "offset_samples": 311908
+          },
+          {
+            "text": "几乎没变。",
+            "offset_samples": 472892
+          }
+        ]
+      },
+      {
+        "id": "part-4",
+        "start_sample": 1606400,
+        "end_sample": 2015360,
+        "audio_sha256": "d96ee47a33a85dbb1653c074285f3024a18b1e1e22bebd3146ad12da267cbe53",
+        "speed": 1.0,
+        "subtitles": [
+          {
+            "text": "把这样的格子绕成一圈，",
+            "offset_samples": 0
+          },
+          {
+            "text": "宽窄就变成了管子的直径。",
+            "offset_samples": 99968
+          },
+          {
+            "text": "网往长处走了一点，",
+            "offset_samples": 209024
+          },
+          {
+            "text": "留给手指的空间就少了一圈。",
+            "offset_samples": 290816
+          }
+        ]
+      },
+      {
+        "id": "part-5",
+        "start_sample": 2044800,
+        "end_sample": 2456254,
+        "audio_sha256": "4ce63a698780caab769065acf8f86bee765657c5f6d476e9bbf5a074ab7bf11e",
+        "speed": 1.0,
+        "subtitles": [
+          {
+            "text": "同样的动作，套到电缆上，",
+            "offset_samples": 0
+          },
+          {
+            "text": "麻烦就变成了用处。",
+            "offset_samples": 114824
+          },
+          {
+            "text": "电工先把编织网套套上电缆，",
+            "offset_samples": 200943
+          },
+          {
+            "text": "再拉前面的牵引环。",
+            "offset_samples": 325336
+          }
+        ]
+      },
+      {
+        "id": "part-6",
+        "start_sample": 2488000,
+        "end_sample": 2968000,
+        "audio_sha256": "00e2a50701312b1250fb7d3483688ca8ac11d768b2345a0d4007cebc8ed4b45c",
+        "speed": 1.02,
+        "subtitles": [
+          {
+            "text": "网一受拉，就沿着这一段缆皮往里收。",
+            "offset_samples": 0
+          },
+          {
+            "text": "往里压得更紧，",
+            "offset_samples": 160000
+          },
+          {
+            "text": "接触处的摩擦就能把拉力传给电缆。",
+            "offset_samples": 225882
+          },
+          {
+            "text": "勾住缆皮的，是整段网。",
+            "offset_samples": 376471
+          }
+        ]
+      },
+      {
+        "id": "part-7",
+        "start_sample": 3004800,
+        "end_sample": 3417600,
+        "audio_sha256": "9a71e0a6fe9ea830d55015e6a59081dfd96914b58bd3752150560136ec07d4ea",
+        "speed": 1.0,
+        "subtitles": [
+          {
+            "text": "玩指套的时候，手越用力抽，",
+            "offset_samples": 0
+          },
+          {
+            "text": "越觉得它不肯松。拉电缆的时候，",
+            "offset_samples": 119253
+          },
+          {
+            "text": "人们要的，恰恰就是它收紧的那一下。",
+            "offset_samples": 256853
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "technical_status": "PASS",
+    "decoded_picture_status": "PASS",
+    "mechanical_status": "UNKNOWN",
+    "continuous_viewing": "UNKNOWN",
+    "perceptual_listening": "UNKNOWN",
+    "independent_acceptance": "UNKNOWN"
+  }
+}

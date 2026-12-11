@@ -1,0 +1,27 @@
+{
+  "original": "output/elevator-counterweight/电梯上楼时，井道里有什么正在往下走-candidate.mp4",
+  "frames": 1342,
+  "shots": [
+    {
+      "id": "lobby",
+      "sha256": "e65462334fa5795b238b443e8e65f0b53b4a68a041be27dca33fe48f5215d0d0"
+    },
+    {
+      "id": "opposite",
+      "sha256": "e1f2be395fb1dffae82815f73f78c8eadf004c11c0babea48ec652ad8b460686"
+    },
+    {
+      "id": "groove",
+      "sha256": "884c96b73c4f6becf3979157a48a02c990ebe3ce5fb61d75225dc59ade248790"
+    },
+    {
+      "id": "empty",
+      "sha256": "8c97d6c5019696239500fdb84af0689a0f566e2577de2e2af62c1d379adc0fcc"
+    },
+    {
+      "id": "loaded",
+      "sha256": "5452d6890169eb16a9ebd6cfa64489ad06ffbea19e57754c1c94770b39334dd3"
+    }
+  ],
+  "original_sha256": "6fe3be5bd2de34678e6e86ece2ea963d7d1ae80ba8d709d0ceca766950c14911"
+}
