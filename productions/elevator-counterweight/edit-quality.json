@@ -1,0 +1,131 @@
+{
+  "title": "电梯上楼时，井道里有什么正在往下走？",
+  "output": "电梯上楼时，井道里有什么正在往下走-画质优化.mp4",
+  "visual_pipeline": 3,
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline-quality.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 4,
+  "shots": [
+    {
+      "id": "lobby",
+      "scene": "scene_quality.py",
+      "scene_shot": 0,
+      "frames": 149,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "opposite",
+      "scene": "scene_quality.py",
+      "scene_shot": 1,
+      "frames": 250,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          3.9,
+          8.333333333333334,
+          "轿厢上行  ·  对重下行"
+        ]
+      ]
+    },
+    {
+      "id": "groove",
+      "scene": "scene_quality.py",
+      "scene_shot": 2,
+      "frames": 341,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          4.6,
+          11.366666666666667,
+          "曳引轮"
+        ]
+      ]
+    },
+    {
+      "id": "empty",
+      "scene": "scene_quality.py",
+      "scene_shot": 3,
+      "frames": 333,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          2.8,
+          11.1,
+          "空厢  ·  对重一侧更沉"
+        ]
+      ]
+    },
+    {
+      "id": "loaded",
+      "scene": "scene_quality.py",
+      "scene_shot": 4,
+      "frames": 269,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          2.1,
+          8.966666666666667,
+          "载人  ·  轿厢一侧更沉"
+        ]
+      ]
+    },
+    {
+      "id": "seesaw",
+      "scene": "scene_quality.py",
+      "scene_shot": 5,
+      "frames": 246,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "arrival",
+      "scene": "scene_quality.py",
+      "scene_shot": 6,
+      "frames": 242,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "mechanics_review.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}
