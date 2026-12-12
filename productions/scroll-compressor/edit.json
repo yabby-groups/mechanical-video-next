@@ -1,0 +1,103 @@
+{
+  "title": "空调里这两道弯墙，怎么把冷媒挤向中央",
+  "output": "空调里这两道弯墙，怎么把冷媒挤向中央.mp4",
+  "visual_pipeline": 1,
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 4,
+  "shots": [
+    {
+      "id": "intake",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 422,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "geometry.json"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "orbit",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 427,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "geometry.json"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "eccentric",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 252,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "geometry.json"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "keys",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 332,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "geometry.json"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "compress",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 556,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "geometry.json"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "discharge",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 457,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "geometry.json"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 531,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "geometry.json"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

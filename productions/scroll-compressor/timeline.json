@@ -1,0 +1,577 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "intake",
+        "start_frame": 0,
+        "end_frame": 422,
+        "source_start_frame": 0,
+        "action_views": {
+          "intake": 0
+        }
+      },
+      {
+        "id": "orbit",
+        "start_frame": 422,
+        "end_frame": 849,
+        "source_start_frame": 0,
+        "action_views": {
+          "orbit": 0
+        }
+      },
+      {
+        "id": "eccentric",
+        "start_frame": 849,
+        "end_frame": 1101,
+        "source_start_frame": 0,
+        "action_views": {
+          "eccentric": 0
+        }
+      },
+      {
+        "id": "keys",
+        "start_frame": 1101,
+        "end_frame": 1433,
+        "source_start_frame": 0,
+        "action_views": {
+          "keys": 0
+        }
+      },
+      {
+        "id": "compress",
+        "start_frame": 1433,
+        "end_frame": 1989,
+        "source_start_frame": 0,
+        "action_views": {
+          "compress": 0
+        }
+      },
+      {
+        "id": "discharge",
+        "start_frame": 1989,
+        "end_frame": 2446,
+        "source_start_frame": 0,
+        "action_views": {
+          "discharge": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 2446,
+        "end_frame": 2977,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      }
+    ],
+    "narration": [
+      {
+        "id": "part-1",
+        "text": "空调外机里，有一种压缩机用两片卷起来的金属墙挤冷媒。看外圈这团气。两面墙一贴，它被关了进去。接下来，它会一边变小，一边被送到正中央。",
+        "start_frame": 10,
+        "deadline_frame": 411,
+        "knowledge_ids": [
+          "intake"
+        ],
+        "subtitles": [
+          {
+            "text": "空调外机里，",
+            "offset_samples": 0
+          },
+          {
+            "text": "有一种压缩机用两片卷起来的金属",
+            "offset_samples": 57483
+          },
+          {
+            "text": "墙挤冷媒。看外圈这团气。两面墙一贴，",
+            "offset_samples": 201189
+          },
+          {
+            "text": "它被关了进去。接下来，它会一边变小，",
+            "offset_samples": 373637
+          },
+          {
+            "text": "一边被送到正中央。",
+            "offset_samples": 546084
+          }
+        ]
+      },
+      {
+        "id": "part-2",
+        "text": "先在动的那片上做个记号。它朝右、朝上、再绕回来，可记号一直朝着原来的方向。像端着一盘汤在桌上画小圈，盘子走了一圈，盘子本身没转。",
+        "start_frame": 426,
+        "deadline_frame": 838,
+        "knowledge_ids": [
+          "orbit"
+        ],
+        "subtitles": [
+          {
+            "text": "先在动的那片上做个记号。它朝右、",
+            "offset_samples": 0
+          },
+          {
+            "text": "朝上、再绕回来，",
+            "offset_samples": 162720
+          },
+          {
+            "text": "可记号一直朝着原来的方向。",
+            "offset_samples": 244080
+          },
+          {
+            "text": "像端着一盘汤在桌上画小圈，",
+            "offset_samples": 376290
+          },
+          {
+            "text": "盘子走了一圈，盘子本身没转。",
+            "offset_samples": 508500
+          }
+        ]
+      },
+      {
+        "id": "part-3",
+        "text": "这个小圈从哪儿来？沿轴往上看，电机转的是这根轴，轴顶的销偏在一边。它把上面的涡盘推着走小圈。下面的防转环沿两组垂直的导槽滑动，给它留出了左右和前后的位移，同时托住它的朝向。",
+        "start_frame": 853,
+        "deadline_frame": 1422,
+        "knowledge_ids": [
+          "eccentric",
+          "keys"
+        ],
+        "subtitles": [
+          {
+            "text": "这个小圈从哪儿来？沿轴往上看，",
+            "offset_samples": 0
+          },
+          {
+            "text": "电机转的是这根轴，轴顶的销偏在一边。",
+            "offset_samples": 157395
+          },
+          {
+            "text": "它把上面的涡盘推着走小圈。",
+            "offset_samples": 346270
+          },
+          {
+            "text": "下面的防转环沿两组垂直的导槽滑动，",
+            "offset_samples": 482679
+          },
+          {
+            "text": "给它留出了左右和前后的位移，",
+            "offset_samples": 661060
+          },
+          {
+            "text": "同时托住它的朝向。",
+            "offset_samples": 807963
+          }
+        ]
+      },
+      {
+        "id": "part-4",
+        "text": "再回到那团气。外圈刚吸进来时，夹在两面墙之间的空间又宽又长。转过一段，前后的接触点一起往里移。气还在同一个腔里，腔却越来越小。冷媒受到压缩，压力升高。",
+        "start_frame": 1437,
+        "deadline_frame": 1978,
+        "knowledge_ids": [
+          "compress"
+        ],
+        "subtitles": [
+          {
+            "text": "再回到那团气。外圈刚吸进来时，",
+            "offset_samples": 0
+          },
+          {
+            "text": "夹在两面墙之间的空间又宽又长。",
+            "offset_samples": 171264
+          },
+          {
+            "text": "转过一段，前后的接触点一起往里移。",
+            "offset_samples": 342528
+          },
+          {
+            "text": "气还在同一个腔里，腔却越来越小。",
+            "offset_samples": 536627
+          },
+          {
+            "text": "冷媒受到压缩，压力升高。",
+            "offset_samples": 719309
+          }
+        ]
+      },
+      {
+        "id": "part-5",
+        "text": "等气腔接通中心的排气口，压缩好的冷媒就从那里排出。与此同时，外圈又接进了下一团气。吸气、压缩、排气，可以在这对涡盘的不同位置同时发生。",
+        "start_frame": 1993,
+        "deadline_frame": 2435,
+        "knowledge_ids": [
+          "discharge"
+        ],
+        "subtitles": [
+          {
+            "text": "等气腔接通中心的排气口，",
+            "offset_samples": 0
+          },
+          {
+            "text": "压缩好的冷媒就从那里排出。与此同时，",
+            "offset_samples": 125166
+          },
+          {
+            "text": "外圈又接进了下一团气。吸气、压缩、",
+            "offset_samples": 312914
+          },
+          {
+            "text": "排气，可以在这对涡盘的不同位置同时发",
+            "offset_samples": 490232
+          },
+          {
+            "text": "生。",
+            "offset_samples": 677981
+          }
+        ]
+      },
+      {
+        "id": "part-6",
+        "text": "这台机器的巧妙之处，是用一对涡盘和一个小小的公转，把原来分开的几个步骤接在了一起。下次听见空调外机启动，可以想想那两面墙，里面正有一团冷媒沿着弯路被挤向中央。",
+        "start_frame": 2450,
+        "deadline_frame": 2948,
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "这台机器的巧妙之处，",
+            "offset_samples": 0
+          },
+          {
+            "text": "是用一对涡盘和一个小小的公转，",
+            "offset_samples": 99794
+          },
+          {
+            "text": "把原来分开的几个步骤接在了一起。",
+            "offset_samples": 249484
+          },
+          {
+            "text": "下次听见空调外机启动，",
+            "offset_samples": 409154
+          },
+          {
+            "text": "可以想想那两面墙，",
+            "offset_samples": 518927
+          },
+          {
+            "text": "里面正有一团冷媒沿着弯路被挤向中央。",
+            "offset_samples": 608741
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "intake",
+        "start_frame": 0,
+        "end_frame": 422,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "028d01c2fd88a26a6eee20483bb9c4db98029a53102acbfb4e168217cd22df0d"
+        },
+        "start_state": "intake",
+        "end_state": "从空调外机进入压缩机，外缘的气腔被涡壁关住。",
+        "curve": "偏心轴角与独立摄影时钟",
+        "constraints": "原理模型。涡壁、气腔、销与导槽相位联动，省略泄漏、阀片、油路和实际尺寸。"
+      },
+      {
+        "id": "orbit",
+        "start_frame": 422,
+        "end_frame": 849,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "028d01c2fd88a26a6eee20483bb9c4db98029a53102acbfb4e168217cd22df0d"
+        },
+        "start_state": "orbit",
+        "end_state": "涡盘中心做绕行，方向标持续平行。",
+        "curve": "偏心轴角与独立摄影时钟",
+        "constraints": "原理模型。涡壁、气腔、销与导槽相位联动，省略泄漏、阀片、油路和实际尺寸。"
+      },
+      {
+        "id": "eccentric",
+        "start_frame": 849,
+        "end_frame": 1101,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "028d01c2fd88a26a6eee20483bb9c4db98029a53102acbfb4e168217cd22df0d"
+        },
+        "start_state": "eccentric",
+        "end_state": "轴转一圈，偏心销驱动动涡盘中心绕行。",
+        "curve": "偏心轴角与独立摄影时钟",
+        "constraints": "原理模型。涡壁、气腔、销与导槽相位联动，省略泄漏、阀片、油路和实际尺寸。"
+      },
+      {
+        "id": "keys",
+        "start_frame": 1101,
+        "end_frame": 1433,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "028d01c2fd88a26a6eee20483bb9c4db98029a53102acbfb4e168217cd22df0d"
+        },
+        "start_state": "keys",
+        "end_state": "防转环与上、下两个垂直约束分别作直线滑动。",
+        "curve": "偏心轴角与独立摄影时钟",
+        "constraints": "原理模型。涡壁、气腔、销与导槽相位联动，省略泄漏、阀片、油路和实际尺寸。"
+      },
+      {
+        "id": "compress",
+        "start_frame": 1433,
+        "end_frame": 1989,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "028d01c2fd88a26a6eee20483bb9c4db98029a53102acbfb4e168217cd22df0d"
+        },
+        "start_state": "compress",
+        "end_state": "同一个气腔的边界向中心移动，截面积缩小。",
+        "curve": "偏心轴角与独立摄影时钟",
+        "constraints": "原理模型。涡壁、气腔、销与导槽相位联动，省略泄漏、阀片、油路和实际尺寸。"
+      },
+      {
+        "id": "discharge",
+        "start_frame": 1989,
+        "end_frame": 2446,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "028d01c2fd88a26a6eee20483bb9c4db98029a53102acbfb4e168217cd22df0d"
+        },
+        "start_state": "discharge",
+        "end_state": "早一批气腔接通中心口，外缘吸入新气。",
+        "curve": "偏心轴角与独立摄影时钟",
+        "constraints": "原理模型。涡壁、气腔、销与导槽相位联动，省略泄漏、阀片、油路和实际尺寸。"
+      },
+      {
+        "id": "return",
+        "start_frame": 2446,
+        "end_frame": 2977,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "028d01c2fd88a26a6eee20483bb9c4db98029a53102acbfb4e168217cd22df0d"
+        },
+        "start_state": "return",
+        "end_state": "回到外机，气腔的行程发生在壳体内。",
+        "curve": "偏心轴角与独立摄影时钟",
+        "constraints": "原理模型。涡壁、气腔、销与导槽相位联动，省略泄漏、阀片、油路和实际尺寸。"
+      }
+    ],
+    "frame_count": 2977
+  },
+  "creative": {
+    "question": "空调里这两道弯墙，怎么把冷媒挤向中央",
+    "phenomenon": "两个互相配合的卷形涡壁推动气腔沿向内的路径缩小。",
+    "decision": "让观众先看到气被关住，再沿朝向标记往下找到偏心与防转，最后接回同一团气。",
+    "research": {
+      "path": "research.md",
+      "sha256": "7e9b1699a4aa08a29771650de160ca7778c7f303a85f610873dc9e221b872514"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "8cc49184ae8d0bd9591f3ddf4c47a146eacf6cd3c8c47defa9f8ea86350ae7bd"
+    },
+    "topic_selection": {
+      "decision": {
+        "topic": "scroll-compressor",
+        "mode": "open_discovery",
+        "primary_platform": "douyin",
+        "decided_at": "2026-12-13T00:04:16.179555+08:00",
+        "evidence_ids": [
+          "ops",
+          "douyin",
+          "research"
+        ],
+        "operating_goal": {
+          "stage": "机械核心回归实验",
+          "objective": "扩大同龄新作品传播并恢复关注转化",
+          "core_audience_evidence": "卡尺与脱水贡献七天约61%播放。皂液泵2030播归因9关注，CoreXY累计23455播归因37关注。",
+          "metric": "抖音同龄播放、作品归因关注及千播归因关注",
+          "reason": "空调入口熟悉，涡壁、两轴导向和气腔缩小连成可见发现。机械类电梯和网套的低播构成反例。",
+          "evidence_ids": [
+            "ops",
+            "douyin",
+            "research"
+          ]
+        },
+        "supporting_observations": [
+          {
+            "platform": "xiaohongshu",
+            "finding": "鲁珀特之泪252看、12关注、14收藏，保留平台独立的科学延伸价值和后续验证。",
+            "evidence_ids": [
+              "xhs"
+            ]
+          }
+        ],
+        "stock_hypothesis": "延续皂液泵的流体机构和卡尺可见的因果",
+        "growth_hypothesis": "空调外机使用者会把熟悉的噪声连接到隐藏动作",
+        "verification": "分别取抖音约24/72/168小时快照，看推荐和非粉触达、留存、分享、归因关注与千播归因关注。",
+        "uncertainty": "外部样本未证实低粉高传播。近期题材、片长、开场、包装与推荐来源混杂。首片单题需求和转化待验证。",
+        "portfolio": [
+          {
+            "topic": "scroll-compressor",
+            "role": "core",
+            "stock_hypothesis": "延续皂液泵的流体机构和卡尺可见的因果",
+            "growth_hypothesis": "空调外机使用者会把熟悉的噪声连接到隐藏动作",
+            "mechanical_discovery": "偏心驱动与防转环让同一气腔逐段缩小",
+            "verification": "分别取抖音约24/72/168小时快照，看推荐和非粉触达、留存、分享、归因关注与千播归因关注。"
+          },
+          {
+            "topic": "swashplate",
+            "role": "core",
+            "stock_hypothesis": "承接流体机械与设备拆解",
+            "growth_hypothesis": "挖掘机操作者可能关心流量控制",
+            "mechanical_discovery": "同转速更改斜盘角，柱塞行程随之改变",
+            "verification": "分别取抖音约24/72/168小时快照，看推荐和非粉触达、留存、分享、归因关注与千播归因关注。"
+          },
+          {
+            "topic": "synchronizer",
+            "role": "core",
+            "stock_hypothesis": "承接棘轮和传动系列",
+            "growth_hypothesis": "手动挡使用者能带入换挡问题",
+            "mechanical_discovery": "同步环先靠摩擦匹配速度再允许接齿",
+            "verification": "分别取抖音约24/72/168小时快照，看推荐和非粉触达、留存、分享、归因关注与千播归因关注。"
+          }
+        ],
+        "compared": [
+          {
+            "topic": "scroll-compressor",
+            "content": "偏心驱动与防转环让同一气腔逐段缩小",
+            "feasibility": "使用原厂培训图与独立几何可复核",
+            "disposition": "首片"
+          },
+          {
+            "topic": "swashplate",
+            "content": "同转速更改斜盘角，柱塞行程随之改变",
+            "feasibility": "同件配流及控制样本未齐",
+            "disposition": "候选"
+          },
+          {
+            "topic": "synchronizer",
+            "content": "同步环先靠摩擦匹配速度再允许接齿",
+            "feasibility": "同版接触和故障证据待补",
+            "disposition": "候选"
+          }
+        ],
+        "discovery": {
+          "candidate": {
+            "path": "discovery.json",
+            "sha256": "ba0c42bd1c1ef5afefab53895e71e0c5536aa6ad4d994d7626f0d4b06f5f1f96"
+          },
+          "signals": {},
+          "origin": "account_extension"
+        }
+      },
+      "account_evidence": {
+        "path": "account-evidence.json",
+        "sha256": "06185998ef748c2a367a1524687d636c9432fd0b404f8a99b2900160c74d563b"
+      }
+    },
+    "discoveries": [
+      {
+        "id": "intake",
+        "discovery": "从空调外机进入压缩机，外缘的气腔被涡壁关住。",
+        "relevance": "从空调外机进入压缩机，外缘的气腔被涡壁关住。",
+        "limitations": "原理模型。涡壁、气腔、销与导槽相位联动，省略泄漏、阀片、油路和实际尺寸。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "7e9b1699a4aa08a29771650de160ca7778c7f303a85f610873dc9e221b872514",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      },
+      {
+        "id": "orbit",
+        "discovery": "涡盘中心做绕行，方向标持续平行。",
+        "relevance": "涡盘中心做绕行，方向标持续平行。",
+        "limitations": "原理模型。涡壁、气腔、销与导槽相位联动，省略泄漏、阀片、油路和实际尺寸。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "7e9b1699a4aa08a29771650de160ca7778c7f303a85f610873dc9e221b872514",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      },
+      {
+        "id": "eccentric",
+        "discovery": "轴转一圈，偏心销驱动动涡盘中心绕行。",
+        "relevance": "轴转一圈，偏心销驱动动涡盘中心绕行。",
+        "limitations": "原理模型。涡壁、气腔、销与导槽相位联动，省略泄漏、阀片、油路和实际尺寸。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "7e9b1699a4aa08a29771650de160ca7778c7f303a85f610873dc9e221b872514",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      },
+      {
+        "id": "keys",
+        "discovery": "防转环与上、下两个垂直约束分别作直线滑动。",
+        "relevance": "防转环与上、下两个垂直约束分别作直线滑动。",
+        "limitations": "原理模型。涡壁、气腔、销与导槽相位联动，省略泄漏、阀片、油路和实际尺寸。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "7e9b1699a4aa08a29771650de160ca7778c7f303a85f610873dc9e221b872514",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      },
+      {
+        "id": "compress",
+        "discovery": "同一个气腔的边界向中心移动，截面积缩小。",
+        "relevance": "同一个气腔的边界向中心移动，截面积缩小。",
+        "limitations": "原理模型。涡壁、气腔、销与导槽相位联动，省略泄漏、阀片、油路和实际尺寸。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "7e9b1699a4aa08a29771650de160ca7778c7f303a85f610873dc9e221b872514",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      },
+      {
+        "id": "discharge",
+        "discovery": "早一批气腔接通中心口，外缘吸入新气。",
+        "relevance": "早一批气腔接通中心口，外缘吸入新气。",
+        "limitations": "原理模型。涡壁、气腔、销与导槽相位联动，省略泄漏、阀片、油路和实际尺寸。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "7e9b1699a4aa08a29771650de160ca7778c7f303a85f610873dc9e221b872514",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "回到外机，气腔的行程发生在壳体内。",
+        "relevance": "回到外机，气腔的行程发生在壳体内。",
+        "limitations": "原理模型。涡壁、气腔、销与导槽相位联动，省略泄漏、阀片、油路和实际尺寸。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "7e9b1699a4aa08a29771650de160ca7778c7f303a85f610873dc9e221b872514",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      }
+    ]
+  },
+  "sounds": []
+}

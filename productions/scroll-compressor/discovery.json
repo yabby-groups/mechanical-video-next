@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-13T00:04:16.179555+08:00",
+  "signals": [],
+  "candidates": [
+    {
+      "id": "scroll-compressor",
+      "origin": "account_extension",
+      "signal_ids": [],
+      "audience": "延续皂液泵的流体机构和卡尺可见的因果",
+      "conversion": "偏心驱动与防转环让同一气腔逐段缩小",
+      "feasibility": "使用原厂培训图与独立几何可复核",
+      "disposition": "首片"
+    },
+    {
+      "id": "swashplate",
+      "origin": "account_extension",
+      "signal_ids": [],
+      "audience": "承接流体机械与设备拆解",
+      "conversion": "同转速更改斜盘角，柱塞行程随之改变",
+      "feasibility": "同件配流及控制样本未齐",
+      "disposition": "候选"
+    },
+    {
+      "id": "synchronizer",
+      "origin": "account_extension",
+      "signal_ids": [],
+      "audience": "承接棘轮和传动系列",
+      "conversion": "同步环先靠摩擦匹配速度再允许接齿",
+      "feasibility": "同版接触和故障证据待补",
+      "disposition": "候选"
+    }
+  ]
+}

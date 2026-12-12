@@ -1,0 +1,184 @@
+{
+  "corexy": {
+    "path": "../xiaohongshu-workflow/06_内容草稿/机械系列_CoreXY_v3_发布包/CoreXY-Kai-3D-v3-review.mp4",
+    "duration": 20.0,
+    "streams": [
+      "video",
+      "audio"
+    ],
+    "times": [
+      0.5,
+      4,
+      13,
+      19.8
+    ]
+  },
+  "ratchet": {
+    "path": "../xiaohongshu-workflow/06_内容草稿/日常机械_EVERYDAY_EP01_发布包/Ratchet-Kai-extended-principle-v2-review.mp4",
+    "duration": 36.866667,
+    "streams": [
+      "video",
+      "audio"
+    ],
+    "times": [
+      0.5,
+      3,
+      10,
+      24
+    ]
+  },
+  "mop": {
+    "path": "../xiaohongshu-workflow/06_内容草稿/日常机械_旋转拖把_发布包_20261116/旋转拖把_3D_1080p.mp4",
+    "duration": 125.9,
+    "streams": [
+      "video",
+      "audio"
+    ],
+    "times": [
+      0.5,
+      4,
+      15,
+      43
+    ]
+  },
+  "soap": {
+    "path": "../xiaohongshu-workflow/06_内容草稿/日常机械_皂液泵拆解_发布包_20261121/皂液泵拆解_修复版.mp4",
+    "duration": 65.4,
+    "streams": [
+      "video",
+      "audio"
+    ],
+    "times": [
+      0.5,
+      4,
+      16,
+      56
+    ]
+  },
+  "correction": {
+    "path": "../xiaohongshu-workflow/06_内容草稿/日常机械_修正带_发布包_20261119/修正带_V7.mp4",
+    "duration": 125.633333,
+    "streams": [
+      "video",
+      "audio"
+    ],
+    "times": [
+      0.5,
+      4,
+      21,
+      48
+    ]
+  },
+  "caliper": {
+    "path": "output/vernier-caliper/游标卡尺怎么从两排线读出小数.mp4",
+    "duration": 89.9,
+    "streams": [
+      "video",
+      "audio"
+    ],
+    "times": [
+      0.5,
+      4,
+      11,
+      35
+    ]
+  },
+  "washer": {
+    "path": "output/washer-balance/washer-balance-candidate.mp4",
+    "duration": 78.433333,
+    "streams": [
+      "video",
+      "audio"
+    ],
+    "times": [
+      0.5,
+      4,
+      15,
+      50
+    ]
+  },
+  "bird": {
+    "path": "output/drinking-bird/drinking-bird-visual-upgrade-candidate.mp4",
+    "duration": 104.333333,
+    "streams": [
+      "video",
+      "audio"
+    ],
+    "times": [
+      0.5,
+      4,
+      22,
+      44
+    ]
+  },
+  "drop": {
+    "path": "output/prince-ruperts-drop/prince-ruperts-drop-quality-candidate.mp4",
+    "duration": 89.1,
+    "streams": [
+      "video",
+      "audio"
+    ],
+    "times": [
+      0.5,
+      4,
+      25,
+      48
+    ]
+  },
+  "light": {
+    "path": "output/light-in-water/关掉这股水，光会照到哪里-画质优化-candidate.mp4",
+    "duration": 84.3,
+    "streams": [
+      "video",
+      "audio"
+    ],
+    "times": [
+      0.5,
+      4,
+      12,
+      37
+    ]
+  },
+  "elevator": {
+    "path": "output/elevator-counterweight/电梯上楼时，井道里有什么正在往下走-画质优化-candidate.mp4",
+    "duration": 61.0,
+    "streams": [
+      "video",
+      "audio"
+    ],
+    "times": [
+      0.5,
+      4,
+      14,
+      40
+    ]
+  },
+  "grip": {
+    "path": "output/braided-cable-grip/local-revision/编织牵引网套-画质优化-1080p.mp4",
+    "duration": 67.166667,
+    "streams": [
+      "video",
+      "audio"
+    ],
+    "times": [
+      0.5,
+      4,
+      25,
+      48
+    ]
+  },
+  "polar": {
+    "path": "output/polarized-lcd/偏光墨镜一转，屏幕上的字去哪了-画质优化-1080p.mp4",
+    "duration": 86.433333,
+    "streams": [
+      "video",
+      "audio"
+    ],
+    "times": [
+      0.5,
+      4,
+      14,
+      40
+    ]
+  }
+}
