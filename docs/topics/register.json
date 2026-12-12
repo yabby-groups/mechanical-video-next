@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11",
-  "operations_as_of": "2026-12-06",
+  "updated_at": "2026-12-13",
+  "operations_as_of": "2026-12-12",
   "applications": [
     "工业制造",
     "工程建筑",
@@ -460,6 +460,12 @@
       "title": "偏光镜与液晶屏",
       "location": "../../productions/polarized-lcd/research.md",
       "finding": "公开使用需求、出射偏振和反射眩光。"
+    },
+    "ops_20261212_evening": {
+      "kind": "local",
+      "title": "12 月 12 日双平台运营复盘",
+      "location": "../plans/operations-growth-review-20261212-evening.md",
+      "finding": "用作品后台及首发时间核对已发布主题，作品数据保留平台和龄期。"
     }
   },
   "future": [
@@ -469,7 +475,6 @@
     "cv-joint",
     "rear-derailleur",
     "spiral-escalator",
-    "scroll-compressor",
     "swashplate",
     "fill-valve",
     "paper-feed",
@@ -1983,7 +1988,10 @@
         "空调涡旋压缩机",
         "双涡旋盘"
       ],
-      "status": "candidate",
+      "status": "completed",
+      "status_evidence": "2026-12-13 正式入口生成有声预演与横屏 1080p 本地候选，七镜机构检查通过，原速感知审核和平台发布待确认。详见机械领域回归报告。",
+      "local_film": "output/scroll-compressor/空调里这两道弯墙，怎么把冷媒挤向中央-candidate.mp4",
+      "local_film_on": "2026-12-13",
       "applications": [
         "工业制造",
         "家居生活"
@@ -2008,7 +2016,7 @@
         "吸气、压缩和排气",
         "与往复泵差别"
       ],
-      "technical_evidence": "定位 Copeland 原厂产品页线索，需落实一台压缩机的双盘、防转件和排气口。",
+      "technical_evidence": "Copeland 原厂产品页确认应用，Carrier 培训图支持双盘、防转件及中央排气顺序。原创通用剖面的封闭腔截面积经过连续相位抽样检查。",
       "production_risk": "需连续无穿插的涡旋接触。压力与气室体积可用图示，计算量和实际泄漏另查。",
       "portfolio_role": "流体机械延伸至热管理",
       "similar": [
@@ -3112,9 +3120,10 @@
       "aliases": [
         "石英挂钟",
         "石英钟",
-        "石英钟的秒针为什么每秒跳一次"
+        "石英钟的秒针为什么每秒跳一次",
+        "电机转了半圈，石英钟的秒针为什么才走一格"
       ],
-      "status": "completed",
+      "status": "published",
       "applications": [
         "家居生活",
         "精密仪器"
@@ -3127,13 +3136,17 @@
       "question": "石英钟的秒针，为什么每秒跳一次？",
       "sources": [
         "quartz_wall_clock_research",
-        "ops_report"
+        "ops_report",
+        "ops_20261212_evening"
       ],
       "first_discovery": "同一节拍下，小转子转半圈，秒针只前进六度。",
       "technical_evidence": "两级教学轮系及步进相位用 Blender 求值核对。资料范围见研究记录。",
-      "status_evidence": "163.167 秒 1080p 本地候选，完整解码、音轨及运动技术核验通过。连续视听与独立验收待核。",
+      "status_evidence": "163.167 秒 1080p 本地候选，完整解码、音轨及运动技术核验通过。连续视听与独立验收待核。 12 月 12 日抖音后台导出可核实已发布，上传版本哈希 UNKNOWN。",
       "local_film": "output/quartz-wall-clock/石英钟的秒针为什么每秒跳一次-candidate.mp4",
-      "local_film_on": "2026-12-06"
+      "local_film_on": "2026-12-06",
+      "publication": [
+        "douyin"
+      ]
     },
     {
       "id": "scissor-jack",
@@ -3142,7 +3155,7 @@
         "剪式车载千斤顶",
         "螺旋千斤顶"
       ],
-      "status": "completed",
+      "status": "published",
       "applications": [
         "汽车交通",
         "五金工具"
@@ -3155,12 +3168,16 @@
       "question": "剪式千斤顶为什么刚顶起来最费劲？",
       "sources": [
         "scissor_jack_research",
-        "ops_20261206_followup"
+        "ops_20261206_followup",
+        "ops_20261212_evening"
       ],
       "first_discovery": "横丝杆让左右支点靠近，车轮升高。同样转一圈，低位托头升得更高。",
-      "status_evidence": "65.6 秒 1080p 成片，机械和编码核证通过。连续原速视听待确认。",
+      "status_evidence": "65.6 秒 1080p 成片，机械和编码核证通过。连续原速视听待确认。 12 月 12 日抖音后台导出可核实已发布，上传版本哈希 UNKNOWN。",
       "local_film": "output/scissor-jack/剪式千斤顶为什么刚顶起来最费劲.mp4",
-      "local_film_on": "2026-12-06"
+      "local_film_on": "2026-12-06",
+      "publication": [
+        "douyin"
+      ]
     },
     {
       "id": "rail-wheelset",
@@ -3207,9 +3224,10 @@
       "name": "鲁珀特之泪的裂纹",
       "aliases": [
         "鲁珀特之泪",
-        "玻璃泪滴"
+        "玻璃泪滴",
+        "锤子敲粗头没碎，掰一下细尾却炸了"
       ],
-      "status": "completed",
+      "status": "published",
       "applications": [
         "工业制造",
         "办公文教"
@@ -3220,7 +3238,8 @@
       "question": "玻璃滴的粗头为什么能承压，细尾裂开却能让整滴碎掉？",
       "sources": [
         "glass_drop_comparison",
-        "glass_drop_stress"
+        "glass_drop_stress",
+        "ops_20261212_evening"
       ],
       "audience": "对玻璃强度、破碎现象和日常材料好奇的观众",
       "audience_evidence": "公开搜索可见对承载、原理和去尾的疑问。外部作品存在显著的传播规模差异。中文平台可比播放、同题官方推荐及本账号转化 UNKNOWN。",
@@ -3237,7 +3256,11 @@
       "understanding_difficulty": "先保留粗头与细尾两个参照，再把剖面应力的示意接到同一条裂纹。",
       "local_film": "output/prince-ruperts-drop/prince-ruperts-drop-quality-candidate.mp4",
       "local_film_on": "2026-12-10",
-      "status_evidence": "画质优化版为 89.1 秒 1080p 有声影片。全长音画解码通过，16 个同时间点对照复查，AAC 音轨与原版一致。连续原速视听与发布待确认。"
+      "status_evidence": "画质优化版为 89.1 秒 1080p 有声影片。全长音画解码通过，16 个同时间点对照复查，AAC 音轨与原版一致。连续原速视听待确认。 12 月 12 日抖音后台导出可核实已发布，上传版本哈希 UNKNOWN。",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "music-box-cylinder",
@@ -3331,52 +3354,6 @@
       "status_evidence": "正式入口生成完整有声预演、结尾有声尾段及 1080p 候选。连续原速观看、实听和独立验收待确认。"
     },
     {
-      "id": "braided-cable-grip",
-      "name": "编织牵引网套",
-      "aliases": [
-        "越拉越紧的网套",
-        "指套与电缆牵引网套"
-      ],
-      "status": "completed",
-      "applications": [
-        "工程建筑",
-        "家居生活"
-      ],
-      "principles": [
-        "运动转换",
-        "摩擦耦合"
-      ],
-      "question": "同一张网被拉长时为什么会变细，怎么靠这个现象拉电缆？",
-      "sources": [
-        "braided_cable_grip_research"
-      ],
-      "status_evidence": "正式入口生成 72.233 秒 1080p 候选及全程有声预演。全片解码和抽帧核查完成，连续视听及独立验收待确认。证据见 docs/productions/braided-cable-grip-20261211.md。",
-      "local_film": "output/braided-cable-grip/一个越拉越紧的指套，怎么帮电工拉电缆-candidate.mp4",
-      "local_film_on": "2026-12-11"
-    },
-    {
-      "id": "polarized-lcd",
-      "name": "偏光镜与液晶屏",
-      "aliases": [
-        "镜片一转，屏幕上的字去哪了"
-      ],
-      "status": "completed",
-      "applications": [
-        "数码设备",
-        "家居生活"
-      ],
-      "principles": [
-        "光学"
-      ],
-      "question": "偏光墨镜一转，为什么有些屏幕上的字变暗？",
-      "sources": [
-        "polarized_lcd_research"
-      ],
-      "status_evidence": "正式入口生成 1080p 有声候选及同版全程预演。全片解码和六镜抽帧核查完成，连续视听及独立验收为 UNKNOWN。见 docs/productions/polarized-lcd-20261211.md。",
-      "local_film": "output/polarized-lcd/偏光墨镜一转，屏幕上的字去哪了-candidate.mp4",
-      "local_film_on": "2026-12-11"
-    },
-    {
       "id": "glass-wheel-scoring",
       "name": "轮式玻璃刀划切",
       "aliases": [
@@ -3418,9 +3395,10 @@
       "name": "编织牵引网套",
       "aliases": [
         "越拉越紧的网套",
-        "指套与电缆牵引网套"
+        "指套与电缆牵引网套",
+        "手指越拔越紧，电工怎么用这股劲拉电缆"
       ],
-      "status": "completed",
+      "status": "published",
       "applications": [
         "工程建筑",
         "家居生活"
@@ -3431,17 +3409,23 @@
       ],
       "question": "同一张网被拉长时为什么会变细，怎么靠这个现象拉电缆？",
       "sources": [
-        "braided_cable_grip_research"
+        "braided_cable_grip_research",
+        "ops_20261212_evening"
       ],
-      "status_evidence": "正式入口生成 72.233 秒 1080p 候选及全程有声预演。全片解码和抽帧核查完成，连续视听及独立验收待确认。证据见 docs/productions/braided-cable-grip-20261211.md。",
+      "status_evidence": "正式入口生成 72.233 秒 1080p 候选及全程有声预演。全片解码和抽帧核查完成，连续视听及独立验收待确认。证据见 docs/productions/braided-cable-grip-20261211.md。 12 月 12 日抖音后台导出可核实已发布，上传版本哈希 UNKNOWN。",
       "local_film": "output/braided-cable-grip/一个越拉越紧的指套，怎么帮电工拉电缆-candidate.mp4",
-      "local_film_on": "2026-12-11"
+      "local_film_on": "2026-12-11",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "polarized-lcd",
       "name": "偏光镜与液晶屏",
       "aliases": [
-        "镜片一转，屏幕上的字去哪了"
+        "镜片一转，屏幕上的字去哪了",
+        "偏光墨镜一转，液晶屏上的字怎么没了"
       ],
       "status": "published",
       "applications": [
@@ -3453,11 +3437,133 @@
       ],
       "question": "偏光墨镜一转，为什么有些屏幕上的字变暗？",
       "sources": [
-        "polarized_lcd_research"
+        "polarized_lcd_research",
+        "ops_20261212_evening"
       ],
-      "status_evidence": "2026-12-12 用户确认已发布，具体平台和作品链接待核。成片核查见 docs/productions/polarized-lcd-20261211.md。",
+      "status_evidence": "正式入口生成 1080p 有声候选及同版全程预演。全片解码和六镜抽帧核查完成，连续视听及独立验收为 UNKNOWN。见 docs/productions/polarized-lcd-20261211.md。 12 月 12 日抖音后台导出可核实已发布，上传版本哈希 UNKNOWN。",
       "local_film": "output/polarized-lcd/偏光墨镜一转，屏幕上的字去哪了-candidate.mp4",
-      "local_film_on": "2026-12-11"
+      "local_film_on": "2026-12-11",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "cd-rainbow",
+      "name": "光盘彩虹",
+      "aliases": [
+        "光盘上的彩虹，和里面的歌有什么关系"
+      ],
+      "status": "published",
+      "applications": [
+        "数码设备"
+      ],
+      "principles": [
+        "光学"
+      ],
+      "question": "同一条螺旋轨道怎样形成彩虹，又怎样被读成信号？",
+      "sources": [
+        "ops_20261212_evening"
+      ],
+      "status_evidence": "12 月 12 日抖音后台导出可核实已发布，上传版本哈希 UNKNOWN。",
+      "publication": [
+        "douyin"
+      ]
+    },
+    {
+      "id": "washer-balance",
+      "name": "洗衣机脱水偏载",
+      "aliases": [
+        "洗衣机一到脱水就减速"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "力的转换",
+        "精密控制"
+      ],
+      "question": "衣物偏在滚筒一侧时，转速和分布怎样影响偏心力？",
+      "sources": [
+        "ops_20261212_evening"
+      ],
+      "status_evidence": "12 月 12 日抖音后台导出可核实已发布，上传版本哈希 UNKNOWN。",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "drinking-bird",
+      "name": "饮水鸟",
+      "aliases": [
+        "给它一杯水，这只鸟为什么不停鞠躬"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "热交换",
+        "运动转换"
+      ],
+      "question": "蒸发、压差和重心移动怎样让饮水鸟反复俯仰？",
+      "sources": [
+        "ops_20261212_evening"
+      ],
+      "status_evidence": "12 月 12 日抖音后台导出可核实已发布，上传版本哈希 UNKNOWN。",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "light-in-water",
+      "name": "水流导光",
+      "aliases": [
+        "关掉这股水，光会照到哪里"
+      ],
+      "status": "published",
+      "applications": [
+        "办公文教"
+      ],
+      "principles": [
+        "光学"
+      ],
+      "question": "水柱怎样让光转弯，并且把光带到新的位置？",
+      "sources": [
+        "ops_20261212_evening"
+      ],
+      "status_evidence": "12 月 12 日抖音后台导出可核实已发布，上传版本哈希 UNKNOWN。",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "elevator-counterweight",
+      "name": "电梯对重",
+      "aliases": [
+        "电梯上楼时，井道里有什么正在往下走"
+      ],
+      "status": "published",
+      "applications": [
+        "工程建筑"
+      ],
+      "principles": [
+        "传动",
+        "力的转换"
+      ],
+      "question": "轿厢上升时对重怎样下降，空厢与载人时的负载如何变化？",
+      "sources": [
+        "ops_20261212_evening"
+      ],
+      "status_evidence": "12 月 12 日抖音后台导出可核实已发布，上传版本哈希 UNKNOWN。",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
     }
   ]
 }
