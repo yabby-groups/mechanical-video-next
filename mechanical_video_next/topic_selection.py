@@ -418,6 +418,31 @@ def review(args):
                 records.append(observation)
                 seen.add(key)
     names = names_for(topics)
+    experience_path = getattr(args, 'content_experience', None) or content_experience.STORE
+    experience_rows = []
+    result_experience = None
+    if experience_path.is_file():
+        experience = content_experience.read(experience_path)
+        experience_rows = [row for row in experience['snapshots']
+                           if not row.get('observed_at') or channel_day(row['observed_at']) <=
+                           (args.as_of or date.max)]
+        if args.as_of:
+            experience = dict(experience, experiments=[row for row in experience['experiments']
+                                           if channel_day(row['recorded_at']) <= args.as_of])
+        experience = dict(experience, analysis=content_experience.analyze(experience_rows))
+        known_topics = name_matches(args.next_topic, names) if args.next_topic else ()
+        result_experience = content_experience.editorial_digest(experience, topics=known_topics)
+    # An explicit observation set still controls a replay. In the default
+    # path, dated imports extend both the portfolio and the account history.
+    imported = []
+    if not (explicit_paths or args.topic_register) or getattr(args, 'content_experience', None):
+        imported = [row for row in experience_rows if row.get('observed_at')]
+    records.extend(imported)
+    observation_days = [channel_day(row['observed_at']) for row in records if row.get('observed_at')]
+    as_of = args.as_of or max(observation_days, default=date.fromisoformat(register['operations_as_of']))
+    records = [row for row in records
+               if not row.get('observed_at') or channel_day(row['observed_at']) <= as_of]
+    records = list(content_experience.reconcile_export_ids(records))
     for row in records:
         topic_id = row.get('topic_id')
         if not topic_id:
@@ -426,10 +451,6 @@ def review(args):
                 topic_id = next(iter(matches))
         if (topic := topics.get(topic_id)) and row.get('content_family') in (None, '机械系列'):
             row.update(topic_id=topic_id, **{dimension: topic[dimension] for dimension in DIMENSIONS})
-    observation_days = [channel_day(row['observed_at']) for row in records if row.get('observed_at')]
-    as_of = args.as_of or max(observation_days, default=date.fromisoformat(register['operations_as_of']))
-    records = [row for row in records
-               if not row.get('observed_at') or channel_day(row['observed_at']) <= as_of]
     film_as_of = args.as_of or max(as_of, date.fromisoformat(register['updated_at']))
     proposed = [topics[topic_id] for topic_id in register['future'] if topics[topic_id]['status'] in ACTIVE]
     history = [row for row in topics.values() if row['id'] not in register['future']
@@ -453,28 +474,21 @@ def review(args):
     )
     if unavailable_media:
         result['unavailable_local_media'] = unavailable_media
-    experience_path = getattr(args, 'content_experience', None) or content_experience.STORE
-    experience_rows = []
-    if experience_path.is_file():
-        known_topics = name_matches(args.next_topic, names) if args.next_topic else ()
-        experience = content_experience.read(experience_path)
-        experience_rows = [row for row in experience['snapshots']
-                           if not row.get('observed_at') or channel_day(row['observed_at']) <=
-                           (args.as_of or date.max)]
-        if args.as_of:
-            experience = dict(experience, experiments=[row for row in experience['experiments']
-                                           if channel_day(row['recorded_at']) <= args.as_of])
-        experience = dict(experience, analysis=content_experience.analyze(experience_rows))
-        result['content_experience'] = content_experience.editorial_digest(experience, topics=known_topics)
-    outcomes = topic_discovery.outcomes([*records, *experience_rows], productions)
+    if result_experience is not None:
+        result['content_experience'] = result_experience
+    if imported:
+        result['imported_observations'] = str(experience_path)
+    outcome_records = content_experience.reconcile_export_ids([*records, *experience_rows])
+    outcomes = topic_discovery.outcomes(outcome_records, productions)
     result['discovery'] = dict(
         capture=capture, mobile=mobile, signals=signals, research=research, errors=discovery_errors,
         productions=productions, outcomes=outcomes, source_cohorts=topic_discovery.compare_outcomes(outcomes),
-        producer_next='Follow current signals into actual works, audience questions and independent research. '
-                      'Compare high-reach works with ordinary examples across creators and fields. '
-                      'Compare distinct audience questions and visual discoveries, including topics beyond the register. '
-                      'Use account reach and attributed follows to study trends and test hypotheses. '
-                      'Keep exploratory ideas in the comparison and mark evidence gaps UNKNOWN. '
+        producer_next='Read the current channel strategy in docs/topics/README.md and the latest per-platform operations. '
+                      'Compare several original ideas around real machines, tools or engineered products. '
+                      'Name the hidden event viewers can see, the previous work they may return for and the reason to share. '
+                      'Use trends and outside works to find questions. Compare several high-reach and ordinary examples. '
+                      'Compare reach and attributed follows within each platform and age window. '
+                      'Use relevant science, history and design to deepen the subject and mark gaps UNKNOWN. '
                       'Import creative conversions and record the comparative decision in account evidence.',
     )
     if args.next_topic:

@@ -1,0 +1,204 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "7e9b1699a4aa08a29771650de160ca7778c7f303a85f610873dc9e221b872514"
+  },
+  "verifier_sha256": "549d22e5fa7b4fc683593dfa9479bf0068d171e0f53b746c05647a01e397ca01",
+  "claims": {
+    "orbit": {
+      "source": "https://www.shareddocs.com/hvac/docs/1001/Public/0E/04-581089-01.pdf",
+      "quote": "Oldham 环在机架与动盘之间滑动",
+      "expectation": "固定涡壁保持位置，动涡壁始终以同一朝向绕行"
+    },
+    "drive": {
+      "source": "https://www.shareddocs.com/hvac/docs/1001/Public/0E/04-581089-01.pdf",
+      "quote": "偏心轴驱动另一盘公转",
+      "expectation": "主轴与偏心销分轴，销和承孔同轴"
+    },
+    "guides": {
+      "source": "https://doi.org/10.3390/machines10080623",
+      "quote": "两个约束方向垂直",
+      "expectation": "长方键分别沿固定件和动盘的正交导向行走"
+    },
+    "intake": {
+      "source": "https://www.shareddocs.com/hvac/docs/1001/Public/0E/04-581089-01.pdf",
+      "quote": "分别对应流入、关腔、接通排气口和排出",
+      "expectation": "外缘形成封闭空间，绿色截面随后持续可见"
+    },
+    "compression": {
+      "source": "https://www.shareddocs.com/hvac/docs/1001/Public/0E/04-581089-01.pdf",
+      "quote": "同一封闭区域，截面积单调减小",
+      "expectation": "连续追踪同一截面，起末截面积有可见下降"
+    },
+    "discharge": {
+      "source": "https://www.shareddocs.com/hvac/docs/1001/Public/0E/04-581089-01.pdf",
+      "quote": "图 5 示意不同阶段交叠",
+      "expectation": "显示气腔连通中央排气口后，边缘也有吸气方向标记"
+    }
+  },
+  "shots": {
+    "6aa76453e265f09ba1e066bee7120010eb68e23992b46ef055e5cecf4bb730a3": {
+      "kind": "core",
+      "relations": {
+        "orbit": {
+          "channels": [
+            "x",
+            "y"
+          ]
+        },
+        "intake": {
+          "channels": [
+            "area"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "area": [
+                  0.0,
+                  0.001
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "area": [
+                  6.0,
+                  7.0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "c60f58c679570297ef5e1a332e11319f6f1b7e2d209df55708b81249f52eface": {
+      "kind": "core",
+      "relations": {
+        "orbit": {
+          "channels": [
+            "x",
+            "y"
+          ]
+        }
+      }
+    },
+    "ed6be9ebe99239f5004b4fce16f7dca72b812ddad450562dce71bfc478988bb8": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "pin_x",
+            "pin_y"
+          ]
+        }
+      }
+    },
+    "022be9e1091ff285562d160fb598b1e7ec984d87a22b4596ef158f3805fbb125": {
+      "kind": "core",
+      "relations": {
+        "drive": {
+          "channels": [
+            "pin_x",
+            "pin_y"
+          ]
+        },
+        "guides": {
+          "channels": [
+            "travel_x",
+            "travel_y"
+          ]
+        }
+      }
+    },
+    "ab3574b1ff06196e6d671e8e98420283ea21be9725444196c3c9b6a22e9448a5": {
+      "kind": "core",
+      "relations": {
+        "orbit": {
+          "channels": [
+            "x",
+            "y"
+          ]
+        },
+        "compression": {
+          "channels": [
+            "area"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "area": [
+                  6.6,
+                  7.0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "area": [
+                  4.8,
+                  5.1
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "83ea1637e98caad7c559bf9ec25a0a881c19b1f39f74cf6281dabf03d993bb9f": {
+      "kind": "core",
+      "relations": {
+        "orbit": {
+          "channels": [
+            "x",
+            "y"
+          ]
+        },
+        "discharge": {
+          "channels": [
+            "outlet",
+            "intake"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "outlet": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "outlet": [
+                  1.0,
+                  1.0
+                ],
+                "intake": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "3720de115ed9e2e20d69814e76ece7dc4ae8642c93565fcf73397b45e3c4f34a": {
+      "kind": "core",
+      "relations": {
+        "orbit": {
+          "channels": [
+            "x",
+            "y"
+          ]
+        }
+      }
+    }
+  }
+}

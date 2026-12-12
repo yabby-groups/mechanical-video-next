@@ -1,0 +1,118 @@
+{
+  "version": 3,
+  "observed_at": "2026-12-12T23:16:00+08:00",
+  "sources": {
+    "ops": {
+      "path": "../../docs/plans/operations-growth-review-20261212-evening.md",
+      "sha256": "50fa071f09f55d36bf8bda04b62c40292e8d2e70b559f319b1f9f3bd359325a0"
+    },
+    "douyin": {
+      "path": "../../docs/plans/evidence/operations-20261212-evening/douyin-works.xlsx",
+      "sha256": "cf213145b275812a30c28350a993d106518481896ef70c466ac62e65d7d3c7f1"
+    },
+    "xhs": {
+      "path": "../../docs/plans/evidence/operations-20261212-evening/xhs-works.json",
+      "sha256": "479a16d1c908b25c5e593944e392f46f76cf5fad3f31fe38a2a06d2d485fecaf"
+    },
+    "research": {
+      "path": "research.md",
+      "sha256": "7e9b1699a4aa08a29771650de160ca7778c7f303a85f610873dc9e221b872514"
+    }
+  },
+  "observations": [
+    {
+      "path": "../../docs/plans/evidence/operations-20261206-followup/douyin-matched-observations.json",
+      "sha256": "b423d219f5695f0ccdbedfd1c58f60bd9f2190652987a967c97f33706b746c10"
+    }
+  ],
+  "decision": {
+    "topic": "scroll-compressor",
+    "mode": "open_discovery",
+    "primary_platform": "douyin",
+    "decided_at": "2026-12-13T00:04:16.179555+08:00",
+    "evidence_ids": [
+      "ops",
+      "douyin",
+      "research"
+    ],
+    "operating_goal": {
+      "stage": "机械核心回归实验",
+      "objective": "扩大同龄新作品传播并恢复关注转化",
+      "core_audience_evidence": "卡尺与脱水贡献七天约61%播放。皂液泵2030播归因9关注，CoreXY累计23455播归因37关注。",
+      "metric": "抖音同龄播放、作品归因关注及千播归因关注",
+      "reason": "空调入口熟悉，涡壁、两轴导向和气腔缩小连成可见发现。机械类电梯和网套的低播构成反例。",
+      "evidence_ids": [
+        "ops",
+        "douyin",
+        "research"
+      ]
+    },
+    "supporting_observations": [
+      {
+        "platform": "xiaohongshu",
+        "finding": "鲁珀特之泪252看、12关注、14收藏，保留平台独立的科学延伸价值和后续验证。",
+        "evidence_ids": [
+          "xhs"
+        ]
+      }
+    ],
+    "stock_hypothesis": "延续皂液泵的流体机构和卡尺可见的因果",
+    "growth_hypothesis": "空调外机使用者会把熟悉的噪声连接到隐藏动作",
+    "verification": "分别取抖音约24/72/168小时快照，看推荐和非粉触达、留存、分享、归因关注与千播归因关注。",
+    "uncertainty": "外部样本未证实低粉高传播。近期题材、片长、开场、包装与推荐来源混杂。首片单题需求和转化待验证。",
+    "portfolio": [
+      {
+        "topic": "scroll-compressor",
+        "role": "core",
+        "stock_hypothesis": "延续皂液泵的流体机构和卡尺可见的因果",
+        "growth_hypothesis": "空调外机使用者会把熟悉的噪声连接到隐藏动作",
+        "mechanical_discovery": "偏心驱动与防转环让同一气腔逐段缩小",
+        "verification": "分别取抖音约24/72/168小时快照，看推荐和非粉触达、留存、分享、归因关注与千播归因关注。"
+      },
+      {
+        "topic": "swashplate",
+        "role": "core",
+        "stock_hypothesis": "承接流体机械与设备拆解",
+        "growth_hypothesis": "挖掘机操作者可能关心流量控制",
+        "mechanical_discovery": "同转速更改斜盘角，柱塞行程随之改变",
+        "verification": "分别取抖音约24/72/168小时快照，看推荐和非粉触达、留存、分享、归因关注与千播归因关注。"
+      },
+      {
+        "topic": "synchronizer",
+        "role": "core",
+        "stock_hypothesis": "承接棘轮和传动系列",
+        "growth_hypothesis": "手动挡使用者能带入换挡问题",
+        "mechanical_discovery": "同步环先靠摩擦匹配速度再允许接齿",
+        "verification": "分别取抖音约24/72/168小时快照，看推荐和非粉触达、留存、分享、归因关注与千播归因关注。"
+      }
+    ],
+    "compared": [
+      {
+        "topic": "scroll-compressor",
+        "content": "偏心驱动与防转环让同一气腔逐段缩小",
+        "feasibility": "使用原厂培训图与独立几何可复核",
+        "disposition": "首片"
+      },
+      {
+        "topic": "swashplate",
+        "content": "同转速更改斜盘角，柱塞行程随之改变",
+        "feasibility": "同件配流及控制样本未齐",
+        "disposition": "候选"
+      },
+      {
+        "topic": "synchronizer",
+        "content": "同步环先靠摩擦匹配速度再允许接齿",
+        "feasibility": "同版接触和故障证据待补",
+        "disposition": "候选"
+      }
+    ],
+    "discovery": {
+      "candidate": {
+        "path": "discovery.json",
+        "sha256": "ba0c42bd1c1ef5afefab53895e71e0c5536aa6ad4d994d7626f0d4b06f5f1f96"
+      },
+      "signals": {},
+      "origin": "account_extension"
+    }
+  }
+}
