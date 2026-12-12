@@ -335,6 +335,25 @@ def build(kind, span):
     return scene, move
 
 
+ACTIVE_RANGES = (
+    ((.14, .44), (.57, .86)),
+    ((.24, .78),),
+    ((.08, .88),),
+    ((.18, .38), (.48, .66), (.687, .945)),
+    ((0, 1),),
+    ((.34, .70),),
+)
+
+
+def pose_frame(shot, count, frame):
+    source = 0
+    for start, end in ACTIVE_RANGES[shot]:
+        if frame < int(start * (count - 1)):
+            break
+        source = min(count - 1, 1 + int(end * (count - 1)), frame)
+    return source
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--timing",type=Path,required=True)
@@ -354,16 +373,9 @@ def main():
     folder = args.directory / f"shot-{args.shot}"
     folder.mkdir(parents=True,exist_ok=True)
     cached = {}
-    active_ranges = (((.14,.44),(.57,.86)),((.24,.78),),((.08,.88),),
-                     ((.18,.38),(.48,.66),(.687,.945)),((0,1),),((.34,.70),))
     for frame in range(0,count,4 if args.preview else 1):
         out = folder/f"{frame:05d}.jpg"
-        source = 0
-        for start,end in active_ranges[args.shot]:
-            lo,hi = int(start*(count-1)), min(count-1,1+int(end*(count-1)))
-            if frame < lo:
-                break
-            source = min(hi,frame)
+        source = pose_frame(args.shot, count, frame)
         if not out.exists():
             if source in cached:
                 out.hardlink_to(cached[source])
