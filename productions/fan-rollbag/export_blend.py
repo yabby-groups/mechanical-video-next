@@ -13,7 +13,7 @@ from mechanism import FREE_MAX, pose_values
 def key_shapes(obj, frame, step, end):
     if not obj.data.shape_keys:
         obj.shape_key_add(name='Basis', from_mix=False)
-    block = obj.shape_key_add(name=f'Pose {frame:04d}', from_mix=False)
+    block = obj.shape_key_add(name=f'Pose {frame:06.1f}', from_mix=False)
     coords = np.empty(len(obj.data.vertices)*3, dtype=np.float32)
     obj.data.vertices.foreach_get('co',coords)
     block.data.foreach_set('co',coords)
@@ -37,11 +37,13 @@ def bake(scene, pose, directory, section):
     pieces=['Continuous ripstop tote · twin panels with openings','Flat spiral drive spring']
     parts=[scene.objects[name] for name in pieces]
     scene.frame_end=753
-    step=4
+    # Keep the chord between consecutive cloth poses outside the core.
+    step=.5
     transforms={'Rotating spindle':'rotation_euler','Pull stop':'location',
                 'Guide roller 1':'rotation_euler','Guide roller 2':'rotation_euler',
                 'Axial dog and external slider':'location'}
-    for frame in range(1,scene.frame_end+1,step):
+    for sample in range(2*(scene.frame_end-1)+1):
+        frame=1+sample*step
         t=(frame-1)/30
         pose(t,cycle_pose(t))
         for item in parts:
