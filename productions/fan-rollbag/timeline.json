@@ -2,90 +2,72 @@
   "plan": {
     "shots": [
       {
-        "id": "rewind",
+        "id": "opening",
         "start_frame": 0,
         "end_frame": 240,
+        "source_start_frame": 0,
+        "action_views": {
+          "opening": 0
+        }
+      },
+      {
+        "id": "open-shell",
+        "start_frame": 240,
+        "end_frame": 570,
+        "source_start_frame": 0,
+        "action_views": {
+          "open-shell": 0
+        }
+      },
+      {
+        "id": "lift-assembly",
+        "start_frame": 570,
+        "end_frame": 915,
+        "source_start_frame": 0,
+        "action_views": {
+          "lift-assembly": 0
+        }
+      },
+      {
+        "id": "bare-assembly",
+        "start_frame": 915,
+        "end_frame": 1200,
+        "source_start_frame": 0,
+        "action_views": {
+          "bare-assembly": 0
+        }
+      },
+      {
+        "id": "unwind",
+        "start_frame": 1200,
+        "end_frame": 1575,
+        "source_start_frame": 0,
+        "action_views": {
+          "unwind": 0
+        }
+      },
+      {
+        "id": "rewind",
+        "start_frame": 1575,
+        "end_frame": 1935,
         "source_start_frame": 0,
         "action_views": {
           "rewind": 0
         }
       },
       {
-        "id": "question",
-        "start_frame": 240,
-        "end_frame": 570,
+        "id": "reassemble",
+        "start_frame": 1935,
+        "end_frame": 2325,
         "source_start_frame": 0,
         "action_views": {
-          "question": 0
-        }
-      },
-      {
-        "id": "manual",
-        "start_frame": 570,
-        "end_frame": 994,
-        "source_start_frame": 0,
-        "action_views": {
-          "manual": 0
-        }
-      },
-      {
-        "id": "jam",
-        "start_frame": 994,
-        "end_frame": 1430,
-        "source_start_frame": 0,
-        "action_views": {
-          "jam": 0
-        }
-      },
-      {
-        "id": "fold",
-        "start_frame": 1430,
-        "end_frame": 1889,
-        "source_start_frame": 0,
-        "action_views": {
-          "fold": 0
-        }
-      },
-      {
-        "id": "space",
-        "start_frame": 1889,
-        "end_frame": 2447,
-        "source_start_frame": 0,
-        "action_views": {
-          "space": 0
-        }
-      },
-      {
-        "id": "spring",
-        "start_frame": 2447,
-        "end_frame": 2957,
-        "source_start_frame": 0,
-        "action_views": {
-          "spring": 0
-        }
-      },
-      {
-        "id": "carry",
-        "start_frame": 2957,
-        "end_frame": 3347,
-        "source_start_frame": 0,
-        "action_views": {
-          "carry": 0
-        }
-      },
-      {
-        "id": "cycle",
-        "start_frame": 3347,
-        "end_frame": 3887,
-        "source_start_frame": 0,
-        "action_views": {
-          "cycle": 0
+          "reassemble": 0
         }
       },
       {
         "id": "close",
-        "start_frame": 3887,
-        "end_frame": 4411,
+        "start_frame": 2325,
+        "end_frame": 2640,
         "source_start_frame": 0,
         "action_views": {
           "close": 0
@@ -94,7 +76,7 @@
     ],
     "actions": [
       {
-        "id": "rewind",
+        "id": "opening",
         "start_frame": 0,
         "end_frame": 240,
         "source_start_frame": 0,
@@ -102,527 +84,353 @@
           "path": "scene.py",
           "sha256": "fee78d1eed5c5b46938f1f57ed142f676bc0b210f604044540dc7dfd07c7bdd7"
         },
-        "start_state": "用一次连续收袋建立成品和反差",
-        "end_state": "原创机械概念 · 空袋合拢后回卷",
-        "curve": "连续参数位姿",
-        "constraints": "原创概念运动，尺寸、阻力、材料和实承重待打样"
+        "start_state": "整只袋子卷回小圆筒",
+        "end_state": "整只袋子卷回小圆筒",
+        "curve": "连续运动",
+        "constraints": "织物和圆杆、卷轴保持相对位置"
       },
       {
-        "id": "question",
+        "id": "open-shell",
         "start_frame": 240,
         "end_frame": 570,
         "source_start_frame": 0,
         "source": {
-          "path": "scene.py",
-          "sha256": "fee78d1eed5c5b46938f1f57ed142f676bc0b210f604044540dc7dfd07c7bdd7"
+          "path": "teardown_scene.py",
+          "sha256": "5f3012db349855022e7d7176653f9abead74d619915c5fe31729ad9204a8eed7"
         },
-        "start_state": "回到粉丝的替换问题，保留袋口作为物体参照",
-        "end_state": "从卷尺想到的购物袋",
-        "curve": "连续参数位姿",
-        "constraints": "原创概念运动，尺寸、阻力、材料和实承重待打样"
+        "start_state": "两片壳沿接缝拉开",
+        "end_state": "两片壳沿接缝拉开",
+        "curve": "连续运动",
+        "constraints": "织物和圆杆、卷轴保持相对位置"
       },
       {
-        "id": "manual",
+        "id": "lift-assembly",
         "start_frame": 570,
-        "end_frame": 994,
+        "end_frame": 915,
         "source_start_frame": 0,
         "source": {
-          "path": "scene.py",
-          "sha256": "fee78d1eed5c5b46938f1f57ed142f676bc0b210f604044540dc7dfd07c7bdd7"
+          "path": "teardown_extract_scene.py",
+          "sha256": "1435da5317bc7d86e22313beea01e388647cd8a0207c5757ccdd66c68dc663da"
         },
-        "start_state": "用自制手动示意把手拨旋钮与袋子进壳连在一起",
-        "end_state": "手动卷收示意 · Nendo 为 Lawson 设计的原作使用旋钮",
-        "curve": "连续参数位姿",
-        "constraints": "原创概念运动，尺寸、阻力、材料和实承重待打样"
+        "start_state": "整组取出，看清并排的两根导杆",
+        "end_state": "整组取出，看清并排的两根导杆",
+        "curve": "连续运动",
+        "constraints": "织物和圆杆、卷轴保持相对位置"
       },
       {
-        "id": "jam",
-        "start_frame": 994,
-        "end_frame": 1430,
+        "id": "bare-assembly",
+        "start_frame": 915,
+        "end_frame": 1200,
         "source_start_frame": 0,
         "source": {
-          "path": "scene.py",
-          "sha256": "fee78d1eed5c5b46938f1f57ed142f676bc0b210f604044540dc7dfd07c7bdd7"
+          "path": "explode_scene.py",
+          "sha256": "551e1cd8777436202ea8bd95c3e3e88c354c9d0451f28b05c60414c89541f8cb"
         },
-        "start_state": "让一侧先碰到入口，用同一卷芯表现偏斜和停滞",
-        "end_state": "假设的故障 · 布幅偏斜",
-        "curve": "连续参数位姿",
-        "constraints": "原创概念运动，尺寸、阻力、材料和实承重待打样"
+        "start_state": "分开端盘和双导杆，直视卷轴长槽",
+        "end_state": "分开端盘和双导杆，直视卷轴长槽",
+        "curve": "连续运动",
+        "constraints": "织物和圆杆、卷轴保持相对位置"
       },
       {
-        "id": "fold",
-        "start_frame": 1430,
-        "end_frame": 1889,
+        "id": "unwind",
+        "start_frame": 1200,
+        "end_frame": 1575,
         "source_start_frame": 0,
         "source": {
-          "path": "scene.py",
-          "sha256": "fee78d1eed5c5b46938f1f57ed142f676bc0b210f604044540dc7dfd07c7bdd7"
+          "path": "drive_scene.py",
+          "sha256": "ba119cc990e62f51a8a5785623a7b74cbdb2acfc0c647520ed331a9d1239fb84"
         },
-        "start_state": "折线、提手孔和双导杆始终在同一件袋身上",
-        "end_state": "预折至 55 mm · 双圆杆导向",
-        "curve": "连续参数位姿",
-        "constraints": "原创概念运动，尺寸、阻力、材料和实承重待打样"
+        "start_state": "沿卷轴看到卷簧收紧，布层逐渐变薄",
+        "end_state": "沿卷轴看到卷簧收紧，布层逐渐变薄",
+        "curve": "连续运动",
+        "constraints": "织物和圆杆、卷轴保持相对位置"
       },
       {
-        "id": "space",
-        "start_frame": 1889,
-        "end_frame": 2447,
+        "id": "rewind",
+        "start_frame": 1575,
+        "end_frame": 1935,
         "source_start_frame": 0,
         "source": {
-          "path": "scene.py",
-          "sha256": "fee78d1eed5c5b46938f1f57ed142f676bc0b210f604044540dc7dfd07c7bdd7"
+          "path": "drive_scene.py",
+          "sha256": "ba119cc990e62f51a8a5785623a7b74cbdb2acfc0c647520ed331a9d1239fb84"
         },
-        "start_state": "将卷满状态与两侧空间并列展示",
-        "end_state": "起点 Ø60 × 72 mm    概念 Ø66 × 84 mm",
-        "curve": "连续参数位姿",
-        "constraints": "原创概念运动，尺寸、阻力、材料和实承重待打样"
+        "start_state": "卷簧带卷轴回转，布带经过双杆连续卷入",
+        "end_state": "卷簧带卷轴回转，布带经过双杆连续卷入",
+        "curve": "连续运动",
+        "constraints": "织物和圆杆、卷轴保持相对位置"
       },
       {
-        "id": "spring",
-        "start_frame": 2447,
-        "end_frame": 2957,
+        "id": "reassemble",
+        "start_frame": 1935,
+        "end_frame": 2325,
         "source_start_frame": 0,
         "source": {
-          "path": "detail_scene.py",
-          "sha256": "6968cedce183505af543323af8f3b536a941920a0de4cd68ae0e95ccd747471d"
+          "path": "teardown_scene.py",
+          "sha256": "5f3012db349855022e7d7176653f9abead74d619915c5fe31729ad9204a8eed7"
         },
-        "start_state": "从卷芯追到卷簧，停在锁销接合，再给阻尼器留特写",
-        "end_state": "拉出储能 → 锁销保持",
-        "curve": "连续参数位姿",
-        "constraints": "原创概念运动，尺寸、阻力、材料和实承重待打样"
-      },
-      {
-        "id": "carry",
-        "start_frame": 2957,
-        "end_frame": 3347,
-        "source_start_frame": 0,
-        "source": {
-          "path": "detail_scene.py",
-          "sha256": "6968cedce183505af543323af8f3b536a941920a0de4cd68ae0e95ccd747471d"
-        },
-        "start_state": "袋口朝上，两件物品进入开口，外壳随袋底移动",
-        "end_state": "载荷沿提手、袋身和底缝传递",
-        "curve": "连续参数位姿",
-        "constraints": "原创概念运动，尺寸、阻力、材料和实承重待打样"
-      },
-      {
-        "id": "cycle",
-        "start_frame": 3347,
-        "end_frame": 3887,
-        "source_start_frame": 0,
-        "source": {
-          "path": "detail_scene.py",
-          "sha256": "6968cedce183505af543323af8f3b536a941920a0de4cd68ae0e95ccd747471d"
-        },
-        "start_state": "清空、合拢、解锁和回收在原速源中连贯展示",
-        "end_state": "空袋整齐后释放 · 概念运动",
-        "curve": "连续参数位姿",
-        "constraints": "原创概念运动，尺寸、阻力、材料和实承重待打样"
+        "start_state": "卷轴组件对准开口并装回",
+        "end_state": "卷轴组件对准开口并装回",
+        "curve": "连续运动",
+        "constraints": "织物和圆杆、卷轴保持相对位置"
       },
       {
         "id": "close",
-        "start_frame": 3887,
-        "end_frame": 4411,
+        "start_frame": 2325,
+        "end_frame": 2640,
         "source_start_frame": 0,
         "source": {
           "path": "close_scene.py",
           "sha256": "0a3b73fdeb9f7eee31f7b3ca30c16056796dde33c947de612a15eddf62fc7de4"
         },
-        "start_state": "从停靠的拉片移到壳体与挂环",
-        "end_state": "概念设计 · 尺寸、耐久与承重待打样",
-        "curve": "连续参数位姿",
-        "constraints": "原创概念运动，尺寸、阻力、材料和实承重待打样"
+        "start_state": "合拢后回到外观",
+        "end_state": "合拢后回到外观",
+        "curve": "连续运动",
+        "constraints": "织物和圆杆、卷轴保持相对位置"
       }
     ],
     "narration": [
       {
-        "id": "part-1",
-        "text": "袋口一松，这只购物袋就往一个小圆筒里钻。等最后一截也收进去，圆筒又能挂回包上。",
+        "id": "teardown-1",
+        "text": "这么大一只购物袋，几秒就卷回了这个小圆筒。里面是什么在带着它转？",
         "start_frame": 4,
         "deadline_frame": 234,
+        "shot_id": "opening",
+        "knowledge_ids": [
+          "opening"
+        ],
+        "subtitles": [
+          {
+            "text": "这么大一只购物袋，",
+            "offset_samples": 0
+          },
+          {
+            "text": "几秒就卷回了这个小圆筒。",
+            "offset_samples": 65280
+          },
+          {
+            "text": "里面是什么在带着它转？",
+            "offset_samples": 148800
+          }
+        ]
+      },
+      {
+        "id": "teardown-2",
+        "text": "圆筒顺着中间这道接缝分成两半。两片壳移开，那卷布还在原地，两头各顶着一块圆盘。",
+        "start_frame": 244,
+        "deadline_frame": 564,
+        "shot_id": "open-shell",
+        "knowledge_ids": [
+          "open-shell"
+        ],
+        "subtitles": [
+          {
+            "text": "圆筒顺着中间这道接缝分成两半。",
+            "offset_samples": 0
+          },
+          {
+            "text": "两片壳移开，",
+            "offset_samples": 168960
+          },
+          {
+            "text": "那卷布还在原地，",
+            "offset_samples": 232320
+          },
+          {
+            "text": "两头各顶着一块圆盘。",
+            "offset_samples": 315840
+          }
+        ]
+      },
+      {
+        "id": "teardown-3",
+        "text": "卷轴和圆杆是一整组。拿出来以后，出袋口这边，还能看到布卷贴着两根细杆。",
+        "start_frame": 574,
+        "deadline_frame": 909,
+        "shot_id": "lift-assembly",
+        "knowledge_ids": [
+          "lift-assembly"
+        ],
+        "subtitles": [
+          {
+            "text": "卷轴和圆杆是一整组。",
+            "offset_samples": 0
+          },
+          {
+            "text": "拿出来以后，",
+            "offset_samples": 102720
+          },
+          {
+            "text": "出袋口这边，",
+            "offset_samples": 154560
+          },
+          {
+            "text": "还能看到布卷贴着两根细杆。",
+            "offset_samples": 203520
+          }
+        ]
+      },
+      {
+        "id": "bare-assembly",
+        "text": "把布卷拿开，两端的圆盘向外退，两根导杆在前面分开。卷轴中间露出一条长槽。",
+        "start_frame": 919,
+        "deadline_frame": 1194,
+        "shot_id": "bare-assembly",
+        "knowledge_ids": [
+          "bare-assembly"
+        ],
+        "subtitles": [
+          {
+            "text": "把布卷拿开，",
+            "offset_samples": 0
+          },
+          {
+            "text": "两端的圆盘向外退，",
+            "offset_samples": 62400
+          },
+          {
+            "text": "两根导杆在前面分开。",
+            "offset_samples": 145920
+          },
+          {
+            "text": "卷轴中间露出一条长槽。",
+            "offset_samples": 252480
+          }
+        ]
+      },
+      {
+        "id": "teardown-4",
+        "text": "靠近轴端看这片卷簧。外端扣在端盘上，里面那一头跟着轴转。布往外走，卷簧一圈圈收紧。",
+        "start_frame": 1220,
+        "deadline_frame": 1569,
+        "shot_id": "unwind",
+        "knowledge_ids": [
+          "unwind"
+        ],
+        "subtitles": [
+          {
+            "text": "靠近轴端看这片卷簧。",
+            "offset_samples": 0
+          },
+          {
+            "text": "外端扣在端盘上，",
+            "offset_samples": 105600
+          },
+          {
+            "text": "里面那一头跟着轴转。",
+            "offset_samples": 180480
+          },
+          {
+            "text": "布往外走，",
+            "offset_samples": 281280
+          },
+          {
+            "text": "卷簧一圈圈收紧。",
+            "offset_samples": 333120
+          }
+        ]
+      },
+      {
+        "id": "teardown-5",
+        "text": "现在松开布带。卷簧带着轴往回转，布就从两根杆中间滑进去。一圈叠一圈，轴身慢慢被盖住。",
+        "start_frame": 1585,
+        "deadline_frame": 1929,
         "shot_id": "rewind",
         "knowledge_ids": [
           "rewind"
         ],
         "subtitles": [
           {
-            "text": "袋口一松，这只购物袋就往一个小圆筒里钻。",
+            "text": "现在松开布带。",
             "offset_samples": 0
           },
           {
-            "text": "等最后一截也收进去，圆筒又能挂回包上。",
-            "offset_samples": 174396
+            "text": "卷簧带着轴往回转，",
+            "offset_samples": 68160
+          },
+          {
+            "text": "布就从两根杆中间滑进去。",
+            "offset_samples": 160320
+          },
+          {
+            "text": "一圈叠一圈，",
+            "offset_samples": 264000
+          },
+          {
+            "text": "轴身慢慢被盖住。",
+            "offset_samples": 338880
           }
         ]
       },
       {
-        "id": "part-2",
-        "text": "这主意来自一位看过卷尺那期的朋友。他问，卷尺里面要是卷的不是钢带，而是一只购物袋，能不能用同一根卷簧收回来？",
-        "start_frame": 244,
-        "deadline_frame": 564,
-        "shot_id": "question",
+        "id": "teardown-6",
+        "text": "卷轴和圆杆回到壳里，刚才露出来的那道窄缝，正好对着外壳的开口。两片壳扣拢，外面只剩下露在口边的拉片。",
+        "start_frame": 1939,
+        "deadline_frame": 2319,
+        "shot_id": "reassemble",
         "knowledge_ids": [
-          "question"
+          "reassemble"
         ],
         "subtitles": [
           {
-            "text": "这主意来自一位看过卷尺那期的朋友。",
+            "text": "卷轴和圆杆回到壳里，",
             "offset_samples": 0
           },
           {
-            "text": "他问，卷尺里面要是卷的不是钢带，",
-            "offset_samples": 161567
+            "text": "刚才露出来的那道窄缝，",
+            "offset_samples": 114240
           },
           {
-            "text": "而是一只购物袋，",
-            "offset_samples": 303920
+            "text": "正好对着外壳的开口。",
+            "offset_samples": 200640
           },
           {
-            "text": "能不能用同一根卷簧收回来？",
-            "offset_samples": 376407
+            "text": "两片壳扣拢，",
+            "offset_samples": 318720
+          },
+          {
+            "text": "外面只剩下露在口边的拉片。",
+            "offset_samples": 402240
           }
         ]
       },
       {
-        "id": "part-3",
-        "text": "有人已经把袋子做成过卷收式。日本的罗森请设计团队做了一款，拿出来时一拉，收回去时用手转旋钮。设计师还专门给袋子留了排气的路，免得布绕着绕着拧起来。",
-        "start_frame": 574,
-        "deadline_frame": 988,
-        "shot_id": "manual",
-        "knowledge_ids": [
-          "manual"
-        ],
-        "subtitles": [
-          {
-            "text": "有人已经把袋子做成过卷收式。",
-            "offset_samples": 0
-          },
-          {
-            "text": "日本的罗森请设计团队做了一款，",
-            "offset_samples": 129731
-          },
-          {
-            "text": "拿出来时一拉，收回去时用手转旋钮。",
-            "offset_samples": 257789
-          },
-          {
-            "text": "设计师还专门给袋子留了排气的路，",
-            "offset_samples": 412629
-          },
-          {
-            "text": "免得布绕着绕着拧起来。",
-            "offset_samples": 549056
-          }
-        ]
-      },
-      {
-        "id": "part-4",
-        "text": "用手转，布卡住了，你能停下来理一理。交给弹簧以后，布一偏，弹簧还会继续拉。想象一下，软布的一角先钻进去，另一角又带着提手叠过来。越拉，入口越挤。",
-        "start_frame": 998,
-        "deadline_frame": 1424,
-        "shot_id": "jam",
-        "knowledge_ids": [
-          "jam"
-        ],
-        "subtitles": [
-          {
-            "text": "用手转，布卡住了，你能停下来理一理。",
-            "offset_samples": 0
-          },
-          {
-            "text": "交给弹簧以后，布一偏，弹簧还会继续拉。",
-            "offset_samples": 167438
-          },
-          {
-            "text": "想象一下，软布的一角先钻进去，",
-            "offset_samples": 343462
-          },
-          {
-            "text": "另一角又带着提手叠过来。",
-            "offset_samples": 474836
-          },
-          {
-            "text": "越拉，入口越挤。",
-            "offset_samples": 590754
-          }
-        ]
-      },
-      {
-        "id": "part-5",
-        "text": "我想把最难的那一步留在盒子外面。空袋先沿折痕合成六折，袋口上直接开两个提手孔，就少了两条可能被卷进去的提手带。到了口子这里，上下两根能转的圆杆，再把折好的布送进卷芯。",
-        "start_frame": 1434,
-        "deadline_frame": 1883,
-        "shot_id": "fold",
-        "knowledge_ids": [
-          "fold"
-        ],
-        "subtitles": [
-          {
-            "text": "我想把最难的那一步留在盒子外面。",
-            "offset_samples": 0
-          },
-          {
-            "text": "空袋先沿折痕合成六折，",
-            "offset_samples": 140443
-          },
-          {
-            "text": "袋口上直接开两个提手孔，",
-            "offset_samples": 231130
-          },
-          {
-            "text": "就少了两条可能被卷进去的提手带。",
-            "offset_samples": 329841
-          },
-          {
-            "text": "到了口子这里，上下两根能转的圆杆，",
-            "offset_samples": 470285
-          },
-          {
-            "text": "再把折好的布送进卷芯。",
-            "offset_samples": 609123
-          }
-        ]
-      },
-      {
-        "id": "part-6",
-        "text": "粉丝给的起点是六厘米直径，七厘米多长。布摊开很薄，可两面袋身折成六折，卷起来已经是十二层。加上边上的线、折缝和空隙，留给轴承和弹簧的空间就变了。这个概念先做到直径六点六厘米，长八点四厘米。",
-        "start_frame": 1893,
-        "deadline_frame": 2441,
-        "shot_id": "space",
-        "knowledge_ids": [
-          "space"
-        ],
-        "subtitles": [
-          {
-            "text": "粉丝给的起点是六厘米直径，七厘米多长。",
-            "offset_samples": 0
-          },
-          {
-            "text": "布摊开很薄，可两面袋身折成六折，",
-            "offset_samples": 176320
-          },
-          {
-            "text": "卷起来已经是十二层。",
-            "offset_samples": 316516
-          },
-          {
-            "text": "加上边上的线、折缝和空隙，",
-            "offset_samples": 415428
-          },
-          {
-            "text": "留给轴承和弹簧的空间就变了。",
-            "offset_samples": 529821
-          },
-          {
-            "text": "这个概念先做到直径六点六厘米，",
-            "offset_samples": 663136
-          },
-          {
-            "text": "长八点四厘米。",
-            "offset_samples": 794732
-          }
-        ]
-      },
-      {
-        "id": "part-7",
-        "text": "往外拉的时候，卷轴带着旁边的卷簧转，手拉出去的功，有一部分存进弹簧。拉到头，锁销卡进槽里，让你有空把袋口撑开。另一端还留了个阻尼器的位置，回收时让轴别转得太快。",
-        "start_frame": 2451,
-        "deadline_frame": 2951,
-        "shot_id": "spring",
-        "knowledge_ids": [
-          "spring"
-        ],
-        "subtitles": [
-          {
-            "text": "往外拉的时候，卷轴带着旁边的卷簧转，",
-            "offset_samples": 0
-          },
-          {
-            "text": "手拉出去的功，有一部分存进弹簧。",
-            "offset_samples": 151731
-          },
-          {
-            "text": "拉到头，锁销卡进槽里，",
-            "offset_samples": 296830
-          },
-          {
-            "text": "让你有空把袋口撑开。",
-            "offset_samples": 390522
-          },
-          {
-            "text": "另一端还留了个阻尼器的位置，",
-            "offset_samples": 485872
-          },
-          {
-            "text": "回收时让轴别转得太快。",
-            "offset_samples": 604438
-          }
-        ]
-      },
-      {
-        "id": "part-8",
-        "text": "装上东西，手提的是袋子自己的两个孔。重量顺着袋身和缝线往下走，小盒子只跟着挂在袋底。这样我们不用拉着一根弹簧逛菜市场。",
-        "start_frame": 2961,
-        "deadline_frame": 3341,
-        "shot_id": "carry",
-        "knowledge_ids": [
-          "carry"
-        ],
-        "subtitles": [
-          {
-            "text": "装上东西，手提的是袋子自己的两个孔。",
-            "offset_samples": 0
-          },
-          {
-            "text": "重量顺着袋身和缝线往下走，",
-            "offset_samples": 169595
-          },
-          {
-            "text": "小盒子只跟着挂在袋底。",
-            "offset_samples": 285267
-          },
-          {
-            "text": "这样我们不用拉着一根弹簧逛菜市场。",
-            "offset_samples": 393982
-          }
-        ]
-      },
-      {
-        "id": "part-9",
-        "text": "用完先把东西拿出来，排掉空气，把两侧顺着折痕收齐。再拨开锁销。你看，卷轴一边转，布一边从两根杆中间进去，卷也跟着变粗。",
-        "start_frame": 3351,
-        "deadline_frame": 3881,
-        "shot_id": "cycle",
-        "knowledge_ids": [
-          "cycle"
-        ],
-        "subtitles": [
-          {
-            "text": "用完先把东西拿出来，排掉空气，",
-            "offset_samples": 0
-          },
-          {
-            "text": "把两侧顺着折痕收齐。",
-            "offset_samples": 136909
-          },
-          {
-            "text": "再拨开锁销。",
-            "offset_samples": 239814
-          },
-          {
-            "text": "你看，卷轴一边转，",
-            "offset_samples": 306926
-          },
-          {
-            "text": "布一边从两根杆中间进去，卷也跟着变粗。",
-            "offset_samples": 390144
-          }
-        ]
-      },
-      {
-        "id": "part-10",
-        "text": "如果打样，我最想知道的是，提手边那道厚缝会不会卡在入口。还有盒子究竟能做多小，弹簧用了几百次还拉不拉得动，袋子究竟能提多重。现在看到的是概念动画，这些得让实物来回答。",
-        "start_frame": 3891,
-        "deadline_frame": 4405,
+        "id": "teardown-7",
+        "text": "拆开时看见的是一只布卷，合起来又成了挂在包上的小圆筒。整只袋子，就藏在这一圈一圈里。",
+        "start_frame": 2329,
+        "deadline_frame": 2634,
         "shot_id": "close",
         "knowledge_ids": [
           "close"
         ],
         "subtitles": [
           {
-            "text": "如果打样，我最想知道的是，",
+            "text": "拆开时看见的是一只布卷，",
             "offset_samples": 0
           },
           {
-            "text": "提手边那道厚缝会不会卡在入口。",
+            "text": "合起来又成了挂在包上的小圆筒。",
             "offset_samples": 122880
           },
           {
-            "text": "还有盒子究竟能做多小，",
-            "offset_samples": 276480
+            "text": "整只袋子，",
+            "offset_samples": 275520
           },
           {
-            "text": "弹簧用了几百次还拉不拉得动，",
-            "offset_samples": 391680
-          },
-          {
-            "text": "袋子究竟能提多重。",
-            "offset_samples": 526080
-          },
-          {
-            "text": "现在看到的是概念动画，",
-            "offset_samples": 622080
-          },
-          {
-            "text": "这些得让实物来回答。",
-            "offset_samples": 718080
+            "text": "就藏在这一圈一圈里。",
+            "offset_samples": 330240
           }
         ]
       }
     ],
-    "frame_count": 4411
+    "frame_count": 2640
   },
   "sounds": [
     {
-      "action_id": "rewind",
+      "action_id": "opening",
       "kind": "contact",
       "event": "拉片到达壳口",
       "start_frame": 179,
       "end_frame": 182,
-      "witness": {
-        "channel": "review.mechanism.free_cm",
-        "previous_range": [
-          1e-06,
-          0.01
-        ],
-        "range": [
-          0,
-          0
-        ]
-      }
-    },
-    {
-      "action_id": "spring",
-      "kind": "latch",
-      "event": "锁销完成接合",
-      "start_frame": 2675,
-      "end_frame": 2678,
-      "witness": {
-        "channel": "review.mechanism.released",
-        "previous_range": [
-          1e-06,
-          0.05
-        ],
-        "range": [
-          0,
-          0
-        ]
-      }
-    },
-    {
-      "action_id": "cycle",
-      "kind": "release",
-      "event": "锁销完全退开",
-      "start_frame": 3563,
-      "end_frame": 3566,
-      "witness": {
-        "channel": "review.mechanism.released",
-        "previous_range": [
-          0.98,
-          0.999999
-        ],
-        "range": [
-          1,
-          1
-        ]
-      }
-    },
-    {
-      "action_id": "cycle",
-      "kind": "contact",
-      "event": "拉片到达壳口",
-      "start_frame": 3818,
-      "end_frame": 3821,
       "witness": {
         "channel": "review.mechanism.free_cm",
         "previous_range": [

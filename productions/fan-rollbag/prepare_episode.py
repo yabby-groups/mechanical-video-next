@@ -1,4 +1,4 @@
-"""Build the episode's editable joint timeline from its narration and shot plan."""
+"""Build the teardown episode's editable joint timeline."""
 from hashlib import sha256
 import json
 from math import ceil
@@ -8,152 +8,136 @@ import re
 from mechanical_video_next.episode_evidence import shot_signature
 
 ROOT = Path(__file__).resolve().parent
-TITLE = '如果把卷尺里的钢带换成购物袋，会发生什么？'
+TITLE = '拆开自动卷收购物袋'
+# ID, source script, Blender shot number, edit frames, full source frames, story purpose.
 SHOTS = [
-    ('rewind', 8, '用一次连续收袋建立成品和反差', '原创机械概念 · 空袋合拢后回卷'),
-    ('question', 11, '回到粉丝的替换问题，保留袋口作为物体参照', '从卷尺想到的购物袋'),
-    ('manual', 13, '用自制手动示意把手拨旋钮与袋子进壳连在一起', '手动卷收示意 · Nendo 为 Lawson 设计的原作使用旋钮'),
-    ('jam', 14, '让一侧先碰到入口，用同一卷芯表现偏斜和停滞', '假设的故障 · 布幅偏斜'),
-    ('fold', 15, '折线、提手孔和双导杆始终在同一件袋身上', '预折至 55 mm · 双圆杆导向'),
-    ('space', 16, '将卷满状态与两侧空间并列展示', '起点 Ø60 × 72 mm    概念 Ø66 × 84 mm'),
-    ('spring', 17, '从卷芯追到卷簧，停在锁销接合，再给阻尼器留特写', '拉出储能 → 锁销保持'),
-    ('carry', 13, '袋口朝上，两件物品进入开口，外壳随袋底移动', '载荷沿提手、袋身和底缝传递'),
-    ('cycle', 18, '清空、合拢、解锁和回收在原速源中连贯展示', '空袋整齐后释放 · 概念运动'),
-    ('close', 15, '从停靠的拉片移到壳体与挂环', '概念设计 · 尺寸、耐久与承重待打样'),
+    ('opening', 'scene.py', 0, 240, 240, '整只袋子卷回小圆筒'),
+    ('open-shell', 'teardown_scene.py', 10, 330, 330, '两片壳沿接缝拉开'),
+    ('lift-assembly', 'teardown_extract_scene.py', 11, 345, 345, '整组取出，看清并排的两根导杆'),
+    ('bare-assembly', 'explode_scene.py', 17, 285, 285, '分开端盘和双导杆，直视卷轴长槽'),
+    ('unwind', 'drive_scene.py', 15, 375, 375, '沿卷轴看到卷簧收紧，布层逐渐变薄'),
+    ('rewind', 'drive_scene.py', 16, 360, 360, '卷簧带卷轴回转，布带经过双杆连续卷入'),
+    ('reassemble', 'teardown_scene.py', 14, 390, 390, '卷轴组件对准开口并装回'),
+    ('close', 'close_scene.py', 9, 315, 524, '合拢后回到外观'),
 ]
+WINDOWS = {
+    'opening': [{'free_cm': [42.04, 42.06]}, {'free_cm': [0, .02]}],
+    'open-shell': [{'free_cm': [0, .02], 'spring_present': [0, 0]}],
+    'lift-assembly': [{'free_cm': [0, .02], 'spring_present': [0, 0]}],
+    'bare-assembly': [{'end_spread_cm': [0, .01], 'rod_gap_cm': [.76, .78]},
+                      {'end_spread_cm': [5.89, 5.91], 'rod_gap_cm': [3.44, 3.46],
+                       'slot_present': [1, 1]}],
+    'unwind': [{'free_cm': [0, .02], 'axle_angle': [25, 27], 'spring_present': [1, 1]},
+               {'free_cm': [42.04, 42.06], 'axle_angle': [2, 3], 'spring_present': [1, 1]}],
+    'rewind': [{'free_cm': [42.04, 42.06], 'radius_cm': [1.48, 1.51],
+                'axle_angle': [2, 3], 'spring_present': [1, 1]},
+               {'free_cm': [0, .02], 'radius_cm': [2.12, 2.14],
+                'axle_angle': [25, 27], 'spring_present': [1, 1]}],
+    'reassemble': [{'free_cm': [0, .02], 'spring_present': [0, 0]}],
+    'close': [{'free_cm': [0, .02], 'radius_cm': [2.12, 2.14]}],
+}
+
+
+def file_hash(name):
+    return sha256((ROOT / name).read_bytes()).hexdigest()
 
 
 def write(name, value):
     (ROOT / name).write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
 
 
-def write_mechanics(cuts, lines):
-    channels = [
-        'free_cm', 'wound_cm', 'radius_cm', 'axle_angle', 'released',
-        'core_clearance_cm', 'roller1_clearance_cm', 'roller2_clearance_cm',
-        'spring_present', 'spring_length_cm', 'spring_inner_error_cm', 'spring_outer_error_cm',
-    ]
-    closed = dict(free_cm=[0, .02], radius_cm=[2.12, 2.14])
-    held = dict(free_cm=[42.04, 42.06], released=[0, .001])
-    windows = {
-        'rewind': [dict(free_cm=[42.04,42.06]), closed],
-        'question': [closed, held],
-        'manual': [dict(free_cm=[32.99,33.01], spring_present=[0,0]), closed],
-        'jam': [dict(free_cm=[33.99,34.01]), dict(free_cm=[27.99,28.01])],
-        'fold': [dict(free_cm=[42.04,42.06]), dict(free_cm=[29.04,29.06])],
-        'space': [dict(free_cm=[21.99,22.01]), closed],
-        'spring': [dict(closed, spring_present=[1,1]), held],
-        'carry': [held],
-        'cycle': [held, dict(free_cm=[42.04,42.06], released=[.999,1]), closed],
-        'close': [closed],
-    }
-    coverage = {}
-    for index, (cut, line) in enumerate(zip(cuts, lines)):
-        signature = shot_signature(ROOT, dict(cut, source_start_frame=0), index, line)
-        events = [dict(ranges=limits, hold_frames=2) for limits in windows[cut['id']]]
-        coverage[signature] = dict(kind='core', relations={
-            'mechanism': dict(channels=channels, events=events),
-        })
-    write('mechanics-plan.json', dict(
-        evidence=dict(path='concept.md', sha256=sha256((ROOT / 'concept.md').read_bytes()).hexdigest()),
-        verifier_sha256=sha256((ROOT / 'mechanics_review.py').read_bytes()).hexdigest(),
-        claims={'mechanism': dict(
-            source='本集原创概念及独立 Blender 关系验证器',
-            quote='轴向锁销离开齿圈后才开始回卷。',
-            expectation='检查布带长向边净距、卷簧长度及端点、全锁状态下轴静止与关键姿态时序。',
-        )},
-        shots=coverage,
-    ))
-
-
-def captions(line, speech_samples):
-    phrases = re.findall(r'[^，。！？；]+[，。！？；]?', line)
-    groups = []
-    pending = ''
-    for phrase in phrases:
-        if len(pending + phrase) > 20:
-            groups.append(pending)
-            pending = ''
-        pending += phrase
-        if pending.endswith(('。', '？', '！')):
-            groups.append(pending)
-            pending = ''
-    if pending:
-        groups.append(pending)
-    weights = [len(g) + (1.5 if g.endswith(('。', '？', '！')) else .3) for g in groups]
-    return [dict(text=g, offset_samples=round(sum(weights[:i])*speech_samples/sum(weights)))
-            for i, g in enumerate(groups)]
+def captions(line, speech_samples, measured_offsets=None):
+    phrases = re.findall(r'[^、，。！？；]+[、，。！？；]?', line)
+    if measured_offsets is not None:
+        return [dict(text=phrase, offset_samples=offset)
+                for phrase, offset in zip(phrases, measured_offsets, strict=True)]
+    weights = [len(phrase) + (1.5 if phrase.endswith(('。', '？', '！')) else .3)
+               for phrase in phrases]
+    return [dict(text=phrase, offset_samples=round(sum(weights[:i])*speech_samples/sum(weights)))
+            for i, phrase in enumerate(phrases)]
 
 
 def main():
     lines = (ROOT / 'narration.txt').read_text().splitlines()
-    assert len(lines) == len(SHOTS)
-    directions, shots, actions, narration, edit, sounds = [], [], [], [], [], []
-    start = 0
-    contacts = {
-        'rewind': [('contact', 179, '拉片到达壳口', 'free_cm', [1e-6, .01], [0, 0])],
-        'spring': [('latch', 228, '锁销完成接合', 'released', [1e-6, .05], [0, 0])],
-        'cycle': [('release', 216, '锁销完全退开', 'released', [.98, .999999], [1, 1]),
-                  ('contact', 471, '拉片到达壳口', 'free_cm', [1e-6, .01], [0, 0])],
-    }
-    durations_file = ROOT / 'speech-lengths.json'
+    durations_file = ROOT / 'teardown-speech-lengths.json'
     durations = json.loads(durations_file.read_text()) if durations_file.exists() else {}
-    for i, ((shot, seconds, purpose, label), line) in enumerate(zip(SHOTS, lines)):
-        scene = {
-            'spring': 'detail_scene.py',
-            'carry': 'detail_scene.py',
-            'cycle': 'detail_scene.py',
-            'close': 'close_scene.py',
-        }.get(shot, 'scene.py')
-        scene_hash = sha256((ROOT / scene).read_bytes()).hexdigest()
+    captions_file = ROOT / 'teardown-caption-offsets.json'
+    caption_offsets = json.loads(captions_file.read_text()) if captions_file.exists() else {}
+    directions, shots, actions, narration, edit, sounds = [], [], [], [], [], []
+    coverage = {}
+    start = 0
+    for i, ((shot, scene, source_shot, planned_frames, source_frames, purpose), line) in enumerate(
+            zip(SHOTS, lines, strict=True)):
+        previous_id = i + 1 - (i >= 4)
+        segment = 'bare-assembly' if shot == 'bare-assembly' else f'teardown-{previous_id}'
+        spoken = durations.get(segment, min(planned_frames*1600-16000, len(line)*8500))
+        frames = max(planned_frames, ceil(spoken/1600)+15)
+        end = start + frames
         dependencies = ['mechanism.py', '../../blender/cinematic.py', 'mechanics_review.py']
         if scene != 'scene.py':
             dependencies.append('scene.py')
-        segment = f'part-{i + 1}'
-        frames = max(seconds * 30, ceil(durations.get(segment,0)/1600)+15)
-        seconds = frames/30
-        end = start + frames
+        if scene in ('teardown_extract_scene.py', 'drive_scene.py', 'explode_scene.py'):
+            dependencies.append('teardown_scene.py')
+        evidence = 'teardown.md'
         shots.append(dict(id=shot, start_frame=start, end_frame=end, source_start_frame=0,
                           action_views={shot: 0}))
         actions.append(dict(id=shot, start_frame=start, end_frame=end, source_start_frame=0,
-                            source=dict(path=scene, sha256=scene_hash),
-                            start_state=purpose, end_state=label, curve='连续参数位姿',
-                            constraints='原创概念运动，尺寸、阻力、材料和实承重待打样'))
-        spoken = durations.get(segment, min(frames*1600-16000, len(line)*7000))
-        subtitles = captions(line, spoken)
-        if shot == 'close':
-            # Phrase boundaries from the transcript of the replacement take.
-            for cue, time in zip(subtitles, [0, 2.56, 5.76, 8.16, 10.96, 12.96, 14.96],
-                                 strict=True):
-                cue['offset_samples'] = round(time * 48000)
-        narration.append(dict(id=segment, text=line, start_frame=start + 4, deadline_frame=end - 6,
-                              shot_id=shot, knowledge_ids=[shot], subtitles=subtitles))
-        emotion = 'curious' if i < 2 else 'explanatory'
-        intensity, style = 0, '自然的日常讨论，在句号处停顿，语气平实'
-        if shot == 'close':
-            emotion, intensity, style = 'neutral', .3, '像面对面讲解一样自然陈述'
-        directions.append(dict(segment_id=segment, text=line, story_purpose=purpose,
-                               emotion=emotion, emotion_intensity=intensity, delivery_style=style,
-                               speaking_rate=1.03, emphasis_words=[], pause_before_ms=0, pause_after_ms=0,
-                               target_duration_ms=(frames-10)*1000//30, scene_id=shot,
-                               voice_id='junge-mandarin-v1', selected_tts='cosyvoice3', review_required=True))
-        edit.append(dict(id=shot, scene=scene, scene_shot=i, frames=frames,
-                         scene_inputs=dependencies,
-                         mechanics=dict(evidence='concept.md'), labels=[[0.5, seconds-0.35, label]]))
-        for kind, local, event, channel, previous, current in contacts.get(shot, []):
-            first = start + local
-            sounds.append(dict(action_id=shot, kind=kind, event=event, start_frame=first,
-                               end_frame=first+3, witness=dict(
-                                   channel=f'review.mechanism.{channel}',
-                                   previous_range=previous, range=current)))
+                            source=dict(path=scene, sha256=file_hash(scene)),
+                            start_state=purpose, end_state=purpose, curve='连续运动',
+                            constraints='织物和圆杆、卷轴保持相对位置'))
+        speech_start = start + {'unwind': 20, 'rewind': 10}.get(shot, 4)
+        narration.append(dict(id=segment, text=line, start_frame=speech_start, deadline_frame=end - 6,
+                              shot_id=shot, knowledge_ids=[shot],
+                              subtitles=captions(line, spoken, caption_offsets.get(segment))))
+        directions.append(dict(
+            segment_id=segment, text=line, story_purpose=purpose, emotion='neutral',
+            emotion_intensity=.25, delivery_style='近距离观察正在发生的动作，语气自然克制，短句之间轻停顿',
+            speaking_rate=1.04, emphasis_words=[], pause_before_ms=0, pause_after_ms=0,
+            target_duration_ms=(end-6-speech_start)*1000//30, scene_id=shot, voice_id='junge-mandarin-v1',
+            selected_tts='cosyvoice3', review_required=True))
+        cut = dict(id=shot, scene=scene, scene_shot=source_shot, frames=frames,
+                   scene_inputs=dependencies, mechanics=dict(evidence=evidence))
+        if source_frames != frames:
+            cut['source_frames'] = max(source_frames, frames)
+        if shot == 'open-shell':
+            cut['labels'] = [[.45, 3.8, '三维拆解 · 据结构图复原']]
+        if scene == 'drive_scene.py':
+            cut['labels'] = [[0., frames/30, '卷簧回卷示意']]
+        if shot == 'bare-assembly':
+            cut['labels'] = [[.2, 4.4, '卷轴组件拆解'], [4.4, 8.8, '端盘 × 2 · 开槽卷轴 · 导杆 × 2']]
+        edit.append(cut)
+        signature = shot_signature(ROOT, dict(cut, source_start_frame=0), i, line)
+        channels = sorted({key for row in WINDOWS[shot] for key in row})
+        if scene == 'drive_scene.py':
+            channels += ['spring_length_cm', 'spring_inner_error_cm', 'spring_outer_error_cm',
+                         'core_clearance_cm', 'roller1_clearance_cm', 'roller2_clearance_cm']
+        relation = 'exploded' if shot == 'bare-assembly' else 'mechanism'
+        coverage[signature] = dict(kind='core', relations={relation: dict(
+            channels=channels, events=[dict(ranges=row, hold_frames=2) for row in WINDOWS[shot]])})
+        if shot == 'opening':
+            sounds.append(dict(action_id=shot, kind='contact', event='拉片到达壳口',
+                               start_frame=start+179, end_frame=start+182, witness=dict(
+                                   channel='review.mechanism.free_cm',
+                                   previous_range=[1e-6, .01], range=[0, 0])))
         start = end
     write('timeline.json', dict(plan=dict(shots=shots, actions=actions, narration=narration,
                                          frame_count=start), sounds=sounds))
     write('voice_direction.json', dict(schema_version=1, script_feedback=[], segments=directions))
-    write('edit.json', dict(title=TITLE, output=f'{TITLE}.mp4', visual_pipeline=1, composition='ffmpeg',
+    write('edit.json', dict(title=TITLE, output=f'{TITLE}-回卷修订.mp4', visual_pipeline=1, composition='ffmpeg',
                             bgm='assets/audio/bgm/君哥拆机器-V7.wav', timeline='timeline.json',
                             voice_direction='voice_direction.json', preview_step=5, shots=edit))
-    write_mechanics(edit, lines)
+    write('mechanics-plan.json', dict(
+        evidence=dict(path='teardown.md', sha256=file_hash('teardown.md')),
+        verifier_sha256=file_hash('mechanics_review.py'),
+        claims={'mechanism': dict(
+            source='中央卷轴、双圆杆的结构图及卷簧回卷示意的 Blender 网格求值',
+            quote='布带穿过双杆间隙。示意中，卷簧外端固定，内端随轴转动。',
+            expectation='检查织物净距、布长、卷径、卷轴转向、卷簧长度和端点。'),
+            'exploded': dict(
+                source='参考图右下的轴组',
+                quote='一根带长槽的中央卷轴、轴向两端圆盘及靠出袋口的两根平行圆杆',
+                expectation='检查端盘沿轴分离、两根导杆拉开和槽口露出。')},
+        shots=coverage))
 
 
 if __name__ == '__main__':

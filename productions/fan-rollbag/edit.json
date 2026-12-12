@@ -1,6 +1,6 @@
 {
-  "title": "如果把卷尺里的钢带换成购物袋，会发生什么？",
-  "output": "如果把卷尺里的钢带换成购物袋，会发生什么？.mp4",
+  "title": "拆开自动卷收购物袋",
+  "output": "拆开自动卷收购物袋-回卷修订.mp4",
   "visual_pipeline": 1,
   "composition": "ffmpeg",
   "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
@@ -9,7 +9,7 @@
   "preview_step": 5,
   "shots": [
     {
-      "id": "rewind",
+      "id": "opening",
       "scene": "scene.py",
       "scene_shot": 0,
       "frames": 240,
@@ -19,126 +19,14 @@
         "mechanics_review.py"
       ],
       "mechanics": {
-        "evidence": "concept.md"
-      },
-      "labels": [
-        [
-          0.5,
-          7.65,
-          "原创机械概念 · 空袋合拢后回卷"
-        ]
-      ]
+        "evidence": "teardown.md"
+      }
     },
     {
-      "id": "question",
-      "scene": "scene.py",
-      "scene_shot": 1,
+      "id": "open-shell",
+      "scene": "teardown_scene.py",
+      "scene_shot": 10,
       "frames": 330,
-      "scene_inputs": [
-        "mechanism.py",
-        "../../blender/cinematic.py",
-        "mechanics_review.py"
-      ],
-      "mechanics": {
-        "evidence": "concept.md"
-      },
-      "labels": [
-        [
-          0.5,
-          10.65,
-          "从卷尺想到的购物袋"
-        ]
-      ]
-    },
-    {
-      "id": "manual",
-      "scene": "scene.py",
-      "scene_shot": 2,
-      "frames": 424,
-      "scene_inputs": [
-        "mechanism.py",
-        "../../blender/cinematic.py",
-        "mechanics_review.py"
-      ],
-      "mechanics": {
-        "evidence": "concept.md"
-      },
-      "labels": [
-        [
-          0.5,
-          13.783333333333333,
-          "手动卷收示意 · Nendo 为 Lawson 设计的原作使用旋钮"
-        ]
-      ]
-    },
-    {
-      "id": "jam",
-      "scene": "scene.py",
-      "scene_shot": 3,
-      "frames": 436,
-      "scene_inputs": [
-        "mechanism.py",
-        "../../blender/cinematic.py",
-        "mechanics_review.py"
-      ],
-      "mechanics": {
-        "evidence": "concept.md"
-      },
-      "labels": [
-        [
-          0.5,
-          14.183333333333334,
-          "假设的故障 · 布幅偏斜"
-        ]
-      ]
-    },
-    {
-      "id": "fold",
-      "scene": "scene.py",
-      "scene_shot": 4,
-      "frames": 459,
-      "scene_inputs": [
-        "mechanism.py",
-        "../../blender/cinematic.py",
-        "mechanics_review.py"
-      ],
-      "mechanics": {
-        "evidence": "concept.md"
-      },
-      "labels": [
-        [
-          0.5,
-          14.950000000000001,
-          "预折至 55 mm · 双圆杆导向"
-        ]
-      ]
-    },
-    {
-      "id": "space",
-      "scene": "scene.py",
-      "scene_shot": 5,
-      "frames": 558,
-      "scene_inputs": [
-        "mechanism.py",
-        "../../blender/cinematic.py",
-        "mechanics_review.py"
-      ],
-      "mechanics": {
-        "evidence": "concept.md"
-      },
-      "labels": [
-        [
-          0.5,
-          18.25,
-          "起点 Ø60 × 72 mm    概念 Ø66 × 84 mm"
-        ]
-      ]
-    },
-    {
-      "id": "spring",
-      "scene": "detail_scene.py",
-      "scene_shot": 6,
-      "frames": 510,
       "scene_inputs": [
         "mechanism.py",
         "../../blender/cinematic.py",
@@ -146,20 +34,110 @@
         "scene.py"
       ],
       "mechanics": {
-        "evidence": "concept.md"
+        "evidence": "teardown.md"
       },
       "labels": [
         [
-          0.5,
-          16.65,
-          "拉出储能 → 锁销保持"
+          0.45,
+          3.8,
+          "三维拆解 · 据结构图复原"
         ]
       ]
     },
     {
-      "id": "carry",
-      "scene": "detail_scene.py",
-      "scene_shot": 7,
+      "id": "lift-assembly",
+      "scene": "teardown_extract_scene.py",
+      "scene_shot": 11,
+      "frames": 345,
+      "scene_inputs": [
+        "mechanism.py",
+        "../../blender/cinematic.py",
+        "mechanics_review.py",
+        "scene.py",
+        "teardown_scene.py"
+      ],
+      "mechanics": {
+        "evidence": "teardown.md"
+      }
+    },
+    {
+      "id": "bare-assembly",
+      "scene": "explode_scene.py",
+      "scene_shot": 17,
+      "frames": 285,
+      "scene_inputs": [
+        "mechanism.py",
+        "../../blender/cinematic.py",
+        "mechanics_review.py",
+        "scene.py",
+        "teardown_scene.py"
+      ],
+      "mechanics": {
+        "evidence": "teardown.md"
+      },
+      "labels": [
+        [
+          0.2,
+          4.4,
+          "卷轴组件拆解"
+        ],
+        [
+          4.4,
+          8.8,
+          "端盘 × 2 · 开槽卷轴 · 导杆 × 2"
+        ]
+      ]
+    },
+    {
+      "id": "unwind",
+      "scene": "drive_scene.py",
+      "scene_shot": 15,
+      "frames": 375,
+      "scene_inputs": [
+        "mechanism.py",
+        "../../blender/cinematic.py",
+        "mechanics_review.py",
+        "scene.py",
+        "teardown_scene.py"
+      ],
+      "mechanics": {
+        "evidence": "teardown.md"
+      },
+      "labels": [
+        [
+          0.0,
+          12.5,
+          "卷簧回卷示意"
+        ]
+      ]
+    },
+    {
+      "id": "rewind",
+      "scene": "drive_scene.py",
+      "scene_shot": 16,
+      "frames": 360,
+      "scene_inputs": [
+        "mechanism.py",
+        "../../blender/cinematic.py",
+        "mechanics_review.py",
+        "scene.py",
+        "teardown_scene.py"
+      ],
+      "mechanics": {
+        "evidence": "teardown.md"
+      },
+      "labels": [
+        [
+          0.0,
+          12.0,
+          "卷簧回卷示意"
+        ]
+      ]
+    },
+    {
+      "id": "reassemble",
+      "scene": "teardown_scene.py",
+      "scene_shot": 14,
       "frames": 390,
       "scene_inputs": [
         "mechanism.py",
@@ -168,43 +146,14 @@
         "scene.py"
       ],
       "mechanics": {
-        "evidence": "concept.md"
-      },
-      "labels": [
-        [
-          0.5,
-          12.65,
-          "载荷沿提手、袋身和底缝传递"
-        ]
-      ]
-    },
-    {
-      "id": "cycle",
-      "scene": "detail_scene.py",
-      "scene_shot": 8,
-      "frames": 540,
-      "scene_inputs": [
-        "mechanism.py",
-        "../../blender/cinematic.py",
-        "mechanics_review.py",
-        "scene.py"
-      ],
-      "mechanics": {
-        "evidence": "concept.md"
-      },
-      "labels": [
-        [
-          0.5,
-          17.65,
-          "空袋整齐后释放 · 概念运动"
-        ]
-      ]
+        "evidence": "teardown.md"
+      }
     },
     {
       "id": "close",
       "scene": "close_scene.py",
       "scene_shot": 9,
-      "frames": 524,
+      "frames": 315,
       "scene_inputs": [
         "mechanism.py",
         "../../blender/cinematic.py",
@@ -212,15 +161,9 @@
         "scene.py"
       ],
       "mechanics": {
-        "evidence": "concept.md"
+        "evidence": "teardown.md"
       },
-      "labels": [
-        [
-          0.5,
-          17.116666666666664,
-          "概念设计 · 尺寸、耐久与承重待打样"
-        ]
-      ]
+      "source_frames": 524
     }
   ]
 }
