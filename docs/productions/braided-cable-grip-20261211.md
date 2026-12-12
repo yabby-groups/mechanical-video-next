@@ -17,3 +17,9 @@
 牵引环受拉后，编织网延伸并向内收紧，网与缆皮沿包覆区的摩擦使电缆跟着移动。旁白改为「牵引环一拉，整段网就向里收，压紧这一圈缆皮。网和缆皮之间的摩擦，把拉力传给电缆。」只重配末两段，沿用原版前五段 PCM 与逐镜素材。同用 CosyVoice 3.0 与 V7 混音。 [修订片](../../output/braided-cable-grip/local-revision/编织牵引网套-局部修订-1080p.mp4) · [实际完整文案](../../productions/braided-cable-grip/local-revision/narration.txt) · [剪辑与配音时点](../../productions/braided-cable-grip/local-revision/revision.json)
 
 约 58.8 至 62.4 秒的间隔内仍可看见电缆和网同向移动。第 1875 帧（62.50 秒）切回首镜原始第 128 帧起的指套动作，第 1958 帧（65.27 秒）切回原末镜开头的电缆。末句在 66.39 秒退出，以约 0.77 秒收尾。修订片 2,015 帧、67.167 秒，比原片短 5.067 秒。复查 58.8、62.5、64.0、65.3 秒及 58.7 秒起每半秒的动作帧，检查切换和移动。全片解码通过，1920×1080、30 fps、AAC 48 kHz 双声道，−16.7 LUFS、约 −2.8 dBTP。原版与修订版 SHA-256 分别为 `d5867e9fc69a44d2d230ac3af20385d03aca6c4e3a1362b1dd41866594088651` 和 `6b277788a2d9cc85e7e7c0467dde9df15433ba7c6d81518ba55a3bd011fdb1f6`。结尾主观听感与观众理解为 UNKNOWN。
+
+## 12 月 12 日画质优化
+
+以 67 秒修订片为基准。原片在 4.50 秒的手指和台面阴影、54.50 秒的钢丝下方有可见颗粒，柔亮的缆皮反光也降低了钢丝轮廓的辨识度。七个三维镜头沿用原机位与动作，EEVEE 渲染采样从 4 提到 8，增加阴影采样，由主灯投影。加深蓝色台面，拉开橙色和浅色织线的明度，压低缆皮反光。逐帧以 PNG 写出再合成字幕，沿用修订版剪辑时点。 [画质优化 MP4](../../output/braided-cable-grip/local-revision/编织牵引网套-画质优化-1080p.mp4) · [五组同帧细节](../../output/braided-cable-grip/local-revision/编织牵引网套-画质同帧对比.png) · [重渲场景](../../productions/braided-cable-grip/local-revision/quality_scene.py)
+
+成片为 1920×1080、30 fps、2,015 帧、67.167 秒，H.264 与 AAC 完整解码通过。3,150 个 AAC 音频包的内容与时点逐包相同，25 条字幕和 1 条部件标注的显示帧核对通过。抽查 38 帧，覆盖七个三维镜头、七处剪辑切点两侧及最终出点。32.63 秒附近，字幕与菱形下端短暂重叠，沿用修订版的字幕位置。原速连续观看和主观听审仍待复核。成片 SHA-256 为 `9ef1c2a80b999a24fd094b559323847c5d2012190144ae37e18c1430961a78e8`。 [技术核验](../../work/braided-cable-grip/quality/verification.json) · [画面与字幕核验](../../work/braided-cable-grip/quality/picture-check.json)
