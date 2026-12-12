@@ -3437,6 +3437,28 @@
       "status_evidence": "正式入口生成 72.233 秒 1080p 候选及全程有声预演。全片解码和抽帧核查完成，连续视听及独立验收待确认。证据见 docs/productions/braided-cable-grip-20261211.md。",
       "local_film": "output/braided-cable-grip/一个越拉越紧的指套，怎么帮电工拉电缆-candidate.mp4",
       "local_film_on": "2026-12-11"
+    },
+    {
+      "id": "polarized-lcd",
+      "name": "偏光镜与液晶屏",
+      "aliases": [
+        "镜片一转，屏幕上的字去哪了"
+      ],
+      "status": "published",
+      "applications": [
+        "数码设备",
+        "家居生活"
+      ],
+      "principles": [
+        "光学"
+      ],
+      "question": "偏光墨镜一转，为什么有些屏幕上的字变暗？",
+      "sources": [
+        "polarized_lcd_research"
+      ],
+      "status_evidence": "2026-12-12 用户确认已发布，具体平台和作品链接待核。成片核查见 docs/productions/polarized-lcd-20261211.md。",
+      "local_film": "output/polarized-lcd/偏光墨镜一转，屏幕上的字去哪了-candidate.mp4",
+      "local_film_on": "2026-12-11"
     }
   ]
 }
