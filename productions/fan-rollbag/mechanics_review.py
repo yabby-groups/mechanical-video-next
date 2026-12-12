@@ -99,4 +99,21 @@ def mechanism(scene, graph):
     return measure
 
 
-RELATIONS = {'mechanism': mechanism}
+def exploded(scene, graph):
+    objects = scene.objects
+    ends = [objects[f'End support group {side}'] for side in (-1, 1)]
+    rods = [objects[f'Guide roller {i}'] for i in (1, 2)]
+
+    def measure(dg):
+        end_a, end_b = (obj.evaluated_get(dg).matrix_world.translation for obj in ends)
+        rod_a, rod_b = (obj.evaluated_get(dg).matrix_world.translation for obj in rods)
+        if abs(rod_b.y - rod_a.y) > .771:
+            require_range('Roller seats clear before the rods separate', end_b.z-end_a.z, 1.0, 6)
+        return dict(end_spread_cm=end_b.z-end_a.z, rod_gap_cm=rod_b.y-rod_a.y,
+                    slot_present=float('Web spool' in objects and
+                                       'Fabric anchor spline' not in objects))
+
+    return measure
+
+
+RELATIONS = {'mechanism': mechanism, 'exploded': exploded}
