@@ -1,0 +1,769 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "lobby",
+        "start_frame": 0,
+        "end_frame": 149,
+        "source_start_frame": 0,
+        "action_views": {
+          "lobby": 0
+        }
+      },
+      {
+        "id": "opposite",
+        "start_frame": 149,
+        "end_frame": 399,
+        "source_start_frame": 0,
+        "action_views": {
+          "opposite": 0
+        }
+      },
+      {
+        "id": "groove",
+        "start_frame": 399,
+        "end_frame": 740,
+        "source_start_frame": 0,
+        "action_views": {
+          "groove": 0
+        }
+      },
+      {
+        "id": "empty",
+        "start_frame": 740,
+        "end_frame": 1073,
+        "source_start_frame": 0,
+        "action_views": {
+          "empty": 0
+        }
+      },
+      {
+        "id": "loaded",
+        "start_frame": 1073,
+        "end_frame": 1342,
+        "source_start_frame": 0,
+        "action_views": {
+          "loaded": 0
+        }
+      },
+      {
+        "id": "seesaw",
+        "start_frame": 1342,
+        "end_frame": 1588,
+        "source_start_frame": 0,
+        "action_views": {
+          "seesaw": 0
+        }
+      },
+      {
+        "id": "arrival",
+        "start_frame": 1588,
+        "end_frame": 1830,
+        "source_start_frame": 0,
+        "action_views": {
+          "arrival": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "lobby",
+        "start_frame": 0,
+        "end_frame": 149,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene_quality.py",
+          "sha256": "bb3688b689e4baa5145d41142dba2703de31293440054a858ebbebdf1551dd3a"
+        },
+        "start_state": "大厅门与井道全景",
+        "end_state": "大厅剖开后，轿厢和对重沿同一参照等量反向运动。",
+        "curve": "镜头内连续观察动作。",
+        "constraints": "教学井道采用 1∶1 悬挂。省略门机和控制。重力箭头比较相对大小。"
+      },
+      {
+        "id": "opposite",
+        "start_frame": 149,
+        "end_frame": 399,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene_quality.py",
+          "sha256": "bb3688b689e4baa5145d41142dba2703de31293440054a858ebbebdf1551dd3a"
+        },
+        "start_state": "同框的轿厢和对重",
+        "end_state": "大厅剖开后，轿厢和对重沿同一参照等量反向运动。",
+        "curve": "镜头内连续观察动作。",
+        "constraints": "教学井道采用 1∶1 悬挂。省略门机和控制。重力箭头比较相对大小。"
+      },
+      {
+        "id": "groove",
+        "start_frame": 399,
+        "end_frame": 740,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene_quality.py",
+          "sha256": "bb3688b689e4baa5145d41142dba2703de31293440054a858ebbebdf1551dd3a"
+        },
+        "start_state": "近景里的蓝色绳标",
+        "end_state": "蓝标随绳经过曳引轮上半圈，从另一侧离开。",
+        "curve": "镜头内连续观察动作。",
+        "constraints": "教学井道采用 1∶1 悬挂。省略门机和控制。重力箭头比较相对大小。"
+      },
+      {
+        "id": "empty",
+        "start_frame": 740,
+        "end_frame": 1073,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene_quality.py",
+          "sha256": "bb3688b689e4baa5145d41142dba2703de31293440054a858ebbebdf1551dd3a"
+        },
+        "start_state": "空载轿厢和对重的重力箭头",
+        "end_state": "相同的上行行程中，增加载荷会改变轿厢与对重的重量关系。",
+        "curve": "镜头内连续观察动作。",
+        "constraints": "教学井道采用 1∶1 悬挂。省略门机和控制。重力箭头比较相对大小。"
+      },
+      {
+        "id": "loaded",
+        "start_frame": 1073,
+        "end_frame": 1342,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene_quality.py",
+          "sha256": "bb3688b689e4baa5145d41142dba2703de31293440054a858ebbebdf1551dd3a"
+        },
+        "start_state": "载人轿厢和对重的重力箭头",
+        "end_state": "相同的上行行程中，增加载荷会改变轿厢与对重的重量关系。",
+        "curve": "镜头内连续观察动作。",
+        "constraints": "教学井道采用 1∶1 悬挂。省略门机和控制。重力箭头比较相对大小。"
+      },
+      {
+        "id": "seesaw",
+        "start_frame": 1342,
+        "end_frame": 1588,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene_quality.py",
+          "sha256": "bb3688b689e4baa5145d41142dba2703de31293440054a858ebbebdf1551dd3a"
+        },
+        "start_state": "转轴两侧等长的跷跷板",
+        "end_state": "等臂跷跷板把两端重量差表现为转动倾向。",
+        "curve": "镜头内连续观察动作。",
+        "constraints": "教学井道采用 1∶1 悬挂。省略门机和控制。重力箭头比较相对大小。"
+      },
+      {
+        "id": "arrival",
+        "start_frame": 1588,
+        "end_frame": 1830,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene_quality.py",
+          "sha256": "bb3688b689e4baa5145d41142dba2703de31293440054a858ebbebdf1551dd3a"
+        },
+        "start_state": "第三层门槛",
+        "end_state": "轿厢先与第三层齐平，随后门才开启。",
+        "curve": "镜头内连续观察动作。",
+        "constraints": "教学井道采用 1∶1 悬挂。省略门机和控制。重力箭头比较相对大小。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "part-1",
+        "text": "电梯上楼时，井道里还有一样东西，正往下走。",
+        "start_frame": 9,
+        "deadline_frame": 141,
+        "knowledge_ids": [
+          "lobby"
+        ],
+        "subtitles": [
+          {
+            "text": "电梯上楼时，井道里还有一样东西，",
+            "offset_samples": 0
+          },
+          {
+            "text": "正往下走。",
+            "offset_samples": 154415
+          }
+        ]
+      },
+      {
+        "id": "part-2",
+        "text": "扒开墙看。左边轿厢上升，右边这叠铁块下降。它叫对重，和轿厢挂在同一组钢丝绳的两端。",
+        "start_frame": 152,
+        "deadline_frame": 387,
+        "knowledge_ids": [
+          "opposite"
+        ],
+        "subtitles": [
+          {
+            "text": "扒开墙看。左边轿厢上升，",
+            "offset_samples": 0
+          },
+          {
+            "text": "右边这叠铁块下降。它叫对重，",
+            "offset_samples": 107444
+          },
+          {
+            "text": "和轿厢挂在同一组钢丝绳的两端。",
+            "offset_samples": 232796
+          }
+        ]
+      },
+      {
+        "id": "part-3",
+        "text": "盯住这道蓝标记。它跟着绳子进绳槽，绕过半个轮子，又从另一侧出来。电机转动曳引轮，靠绳槽和钢丝绳之间的摩擦，把绳子带过去。",
+        "start_frame": 402,
+        "deadline_frame": 724,
+        "knowledge_ids": [
+          "groove"
+        ],
+        "subtitles": [
+          {
+            "text": "盯住这道蓝标记。它跟着绳子进绳槽，",
+            "offset_samples": 0
+          },
+          {
+            "text": "绕过半个轮子，又从另一侧出来。",
+            "offset_samples": 143616
+          },
+          {
+            "text": "电机转动曳引轮，",
+            "offset_samples": 270336
+          },
+          {
+            "text": "靠绳槽和钢丝绳之间的摩擦，",
+            "offset_samples": 337920
+          },
+          {
+            "text": "把绳子带过去。",
+            "offset_samples": 447744
+          }
+        ]
+      },
+      {
+        "id": "part-4",
+        "text": "那为什么要在另一头挂铁块？看同一部电梯上楼。轿厢空着的时候，对重更沉。右边下降，反而能帮左边上升。",
+        "start_frame": 743,
+        "deadline_frame": 1052,
+        "knowledge_ids": [
+          "empty"
+        ],
+        "subtitles": [
+          {
+            "text": "那为什么要在另一头挂铁块？",
+            "offset_samples": 0
+          },
+          {
+            "text": "看同一部电梯上楼。轿厢空着的时候，",
+            "offset_samples": 129008
+          },
+          {
+            "text": "对重更沉。右边下降，",
+            "offset_samples": 297710
+          },
+          {
+            "text": "反而能帮左边上升。",
+            "offset_samples": 396947
+          }
+        ]
+      },
+      {
+        "id": "part-5",
+        "text": "坐进去的人多了，轿厢这一侧可能更沉。同样上楼，这回就得由电机补上两边重量的差。",
+        "start_frame": 1076,
+        "deadline_frame": 1320,
+        "knowledge_ids": [
+          "loaded"
+        ],
+        "subtitles": [
+          {
+            "text": "坐进去的人多了，",
+            "offset_samples": 0
+          },
+          {
+            "text": "轿厢这一侧可能更沉。同样上楼，",
+            "offset_samples": 78375
+          },
+          {
+            "text": "这回就得由电机补上两边重量的差。",
+            "offset_samples": 225329
+          }
+        ]
+      },
+      {
+        "id": "part-6",
+        "text": "就像跷跷板。另一头有人，抬起来就省力。谁更重，也会改变哪一头想往下走。",
+        "start_frame": 1345,
+        "deadline_frame": 1570,
+        "knowledge_ids": [
+          "seesaw"
+        ],
+        "subtitles": [
+          {
+            "text": "就像跷跷板。另一头有人，",
+            "offset_samples": 0
+          },
+          {
+            "text": "抬起来就省力。谁更重，",
+            "offset_samples": 120560
+          },
+          {
+            "text": "也会改变哪一头想往下走。",
+            "offset_samples": 231072
+          }
+        ]
+      },
+      {
+        "id": "part-7",
+        "text": "现在回到电梯门口。你这一趟到站的时候，井道里的对重，也走完了方向相反的一程。",
+        "start_frame": 1591,
+        "deadline_frame": 1787,
+        "knowledge_ids": [
+          "arrival"
+        ],
+        "subtitles": [
+          {
+            "text": "现在回到电梯门口。",
+            "offset_samples": 0
+          },
+          {
+            "text": "你这一趟到站的时候，井道里的对重，",
+            "offset_samples": 72303
+          },
+          {
+            "text": "也走完了方向相反的一程。",
+            "offset_samples": 208876
+          }
+        ]
+      }
+    ],
+    "frame_count": 1830
+  },
+  "creative": {
+    "question": "电梯上楼时，井道里有什么正在往下走？",
+    "phenomenon": "电梯上行时，井道侧面的对重同时下行。",
+    "decision": "用同一井道和楼层参照追踪绳路，再用空厢与载人对照解释重量差。",
+    "research": {
+      "path": "research.md",
+      "sha256": "d1bb0989b5b9ccf42a9294113f7334b1f6bb62f24ce747cd8b2b31a1cd89c80e"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "f8235d042d375299f9c8718bb0f6d2be89fb9797deb0e5798fdbe3adada53ecf"
+    },
+    "discoveries": [
+      {
+        "id": "lobby",
+        "discovery": "大厅剖开后，轿厢和对重沿同一参照等量反向运动。",
+        "relevance": "大厅门与井道全景",
+        "limitations": "教学井道采用 1∶1 悬挂。省略门机和控制。重力箭头比较相对大小。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "d1bb0989b5b9ccf42a9294113f7334b1f6bb62f24ce747cd8b2b31a1cd89c80e",
+            "source": "https://www.kone.com/en/glossary/",
+            "position": "画面核实记录"
+          }
+        ]
+      },
+      {
+        "id": "opposite",
+        "discovery": "大厅剖开后，轿厢和对重沿同一参照等量反向运动。",
+        "relevance": "同框的轿厢和对重",
+        "limitations": "教学井道采用 1∶1 悬挂。省略门机和控制。重力箭头比较相对大小。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "d1bb0989b5b9ccf42a9294113f7334b1f6bb62f24ce747cd8b2b31a1cd89c80e",
+            "source": "https://www.kone.com/en/glossary/",
+            "position": "画面核实记录"
+          }
+        ]
+      },
+      {
+        "id": "groove",
+        "discovery": "蓝标随绳经过曳引轮上半圈，从另一侧离开。",
+        "relevance": "近景里的蓝色绳标",
+        "limitations": "教学井道采用 1∶1 悬挂。省略门机和控制。重力箭头比较相对大小。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "d1bb0989b5b9ccf42a9294113f7334b1f6bb62f24ce747cd8b2b31a1cd89c80e",
+            "source": "https://www.nidec.com/en/products/medium-large-motors/solution/solution/elevator/",
+            "position": "画面核实记录"
+          }
+        ]
+      },
+      {
+        "id": "empty",
+        "discovery": "相同的上行行程中，增加载荷会改变轿厢与对重的重量关系。",
+        "relevance": "空载轿厢和对重的重力箭头",
+        "limitations": "教学井道采用 1∶1 悬挂。省略门机和控制。重力箭头比较相对大小。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "d1bb0989b5b9ccf42a9294113f7334b1f6bb62f24ce747cd8b2b31a1cd89c80e",
+            "source": "https://www.elevator.tr/en/glossary/counterweight/",
+            "position": "画面核实记录"
+          }
+        ]
+      },
+      {
+        "id": "loaded",
+        "discovery": "相同的上行行程中，增加载荷会改变轿厢与对重的重量关系。",
+        "relevance": "载人轿厢和对重的重力箭头",
+        "limitations": "教学井道采用 1∶1 悬挂。省略门机和控制。重力箭头比较相对大小。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "d1bb0989b5b9ccf42a9294113f7334b1f6bb62f24ce747cd8b2b31a1cd89c80e",
+            "source": "https://www.elevator.tr/en/glossary/counterweight/",
+            "position": "画面核实记录"
+          }
+        ]
+      },
+      {
+        "id": "seesaw",
+        "discovery": "等臂跷跷板把两端重量差表现为转动倾向。",
+        "relevance": "转轴两侧等长的跷跷板",
+        "limitations": "教学井道采用 1∶1 悬挂。省略门机和控制。重力箭头比较相对大小。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "d1bb0989b5b9ccf42a9294113f7334b1f6bb62f24ce747cd8b2b31a1cd89c80e",
+            "source": "https://openstax.org/books/university-physics-volume-1/pages/8-1-potential-energy-of-a-system",
+            "position": "画面核实记录"
+          }
+        ]
+      },
+      {
+        "id": "arrival",
+        "discovery": "轿厢先与第三层齐平，随后门才开启。",
+        "relevance": "第三层门槛",
+        "limitations": "教学井道采用 1∶1 悬挂。省略门机和控制。重力箭头比较相对大小。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "d1bb0989b5b9ccf42a9294113f7334b1f6bb62f24ce747cd8b2b31a1cd89c80e",
+            "source": "https://www.kone.com/en/glossary/",
+            "position": "画面核实记录"
+          }
+        ]
+      }
+    ],
+    "topic_selection": {
+      "decision": {
+        "topic": "elevator-counterweight",
+        "primary_platform": "douyin",
+        "mode": "exploration",
+        "decided_at": "2026-12-10T06:00:54.450671+00:00",
+        "evidence_ids": [
+          "operations",
+          "market"
+        ],
+        "stock_hypothesis": "喜欢 CoreXY 隐藏走线和卡尺里的同参照比较的观众，能沿同一根绳看出反向同程，再看相同井道中的重量对照。",
+        "growth_hypothesis": "电梯本身容易代入。看到轿厢与对重反向同程之后，观众有一句可以转述的发现。",
+        "verification": "绑定实际发布 ID。约 24、72、168 小时比较同龄播放、分享、归因关注、千播关注、主页访问和可见回访，按周看净增。",
+        "uncertainty": "抖音样片播放和首发粉丝 UNKNOWN。归因关注、回访和爆款潜力等待真实发布验证。",
+        "operating_goal": {
+          "stage": "增加归因关注",
+          "objective": "扩大能积累目标观众的触达",
+          "core_audience_evidence": "同龄卡尺触达较高，拖把归因关注更多。CoreXY 兼有触达与关注。",
+          "metric": "播放、归因关注、千播归因关注、可见主页访问和回访",
+          "reason": "大厅到井道的空间揭示扩大入口，蓝标沿绳路的发现延续账号既有作品的观看体验。",
+          "evidence_ids": [
+            "operations"
+          ]
+        },
+        "compared": [
+          {
+            "topic": "elevator-counterweight",
+            "content": "大厅剖到井道，跟蓝标过曳引轮，在同一井道复演空厢与载人上楼。",
+            "feasibility": "原厂和行业资料支撑摩擦与对重。原创 1∶1 教学模型可观察连续反向和相同参照。",
+            "disposition": "本轮制作"
+          },
+          {
+            "topic": "elevator-door-vane",
+            "content": "门前回看两套门叶，追门刀与滚轮首次接触、开门与脱离。",
+            "feasibility": "已开展抖音门刀检索。具体门机版本的接触、脱离与联锁需要同机来源。",
+            "disposition": "保留独立题线"
+          },
+          {
+            "topic": "candy-pulling-aeration",
+            "content": "把苹果糖热度转成制造问题。跟一段糖团拉伸折回，研究裹入空气后怎样改变外观。",
+            "feasibility": "已开实拍原页。具体拉臂轨迹和含气对颜色的适用条件需进一步核证。",
+            "disposition": "保留独立题线"
+          }
+        ],
+        "portfolio": [
+          {
+            "topic": "elevator-counterweight",
+            "role": "core",
+            "stock_hypothesis": "喜欢 CoreXY 隐藏走线和卡尺里的同参照比较的观众，能沿同一根绳看出反向同程，再看相同井道中的重量对照。",
+            "growth_hypothesis": "电梯上楼时，井道里有什么正在往下走？",
+            "mechanical_discovery": "大厅剖到井道，跟蓝标过曳引轮，在同一井道复演空厢与载人上楼。",
+            "verification": "绑定实际发布 ID。约 24、72、168 小时比较同龄播放、分享、归因关注、千播关注、主页访问和可见回访，按周看净增。"
+          },
+          {
+            "topic": "elevator-door-vane",
+            "role": "adjacent",
+            "stock_hypothesis": "常乘电梯、好奇门在不同楼层如何同步的人",
+            "growth_hypothesis": "轿厢到站后，怎样让楼层外侧那扇门一起开？",
+            "mechanical_discovery": "门前回看两套门叶，追门刀与滚轮首次接触、开门与脱离。",
+            "verification": "绑定实际发布 ID。约 24、72、168 小时比较同龄播放、分享、归因关注、千播关注、主页访问和可见回访，按周看净增。"
+          },
+          {
+            "topic": "candy-pulling-aeration",
+            "role": "exploration",
+            "stock_hypothesis": "看加工过程、想知道同一种材料为何变样的人",
+            "growth_hypothesis": "同一块糖反复拉过以后，为什么发白？",
+            "mechanical_discovery": "把苹果糖热度转成制造问题。跟一段糖团拉伸折回，研究裹入空气后怎样改变外观。",
+            "verification": "绑定实际发布 ID。约 24、72、168 小时比较同龄播放、分享、归因关注、千播关注、主页访问和可见回访，按周看净增。"
+          }
+        ],
+        "supporting_observations": [
+          {
+            "platform": "bilibili",
+            "finding": "拉链作品原页复查约 11.3 万播放，可用小部件的移动路径组织故事。",
+            "evidence_ids": [
+              "market"
+            ]
+          }
+        ],
+        "discovery": {
+          "candidate": {
+            "path": "discovery-receipt.json",
+            "sha256": "0d64cfd3d9afe793cd739eec73e4d671a52e52b6940bbf4d8a474419888c2ed9"
+          },
+          "origin": "douyin_demand",
+          "signals": {
+            "signal-2d2155fa954aaf9aa1cfb086": {
+              "path": "signal-receipt.json",
+              "sha256": "98d91ed0a3be4b1b56d40fa6d6128317825f3beed5fef8ddf80f3d8bf18650ed"
+            },
+            "signal-d2ee5e1686709e6ca806d0eb": {
+              "path": "signal-receipt.json",
+              "sha256": "98d91ed0a3be4b1b56d40fa6d6128317825f3beed5fef8ddf80f3d8bf18650ed"
+            },
+            "signal-5f1ff3120fa58bb1d8c1fb69": {
+              "path": "signal-receipt.json",
+              "sha256": "98d91ed0a3be4b1b56d40fa6d6128317825f3beed5fef8ddf80f3d8bf18650ed"
+            },
+            "signal-3a80215f2cbde750b06d4996": {
+              "path": "signal-receipt.json",
+              "sha256": "98d91ed0a3be4b1b56d40fa6d6128317825f3beed5fef8ddf80f3d8bf18650ed"
+            }
+          }
+        }
+      },
+      "account_evidence": {
+        "path": "account-evidence.json",
+        "sha256": "5f528f1e898f3ed8beeb62d4351de69caf9b9c2270915d8ceec8872d78fea05c"
+      }
+    },
+    "selection_domain": {
+      "primary": "工程建筑",
+      "basis": "乘梯体验连接曳引和重力势能",
+      "intended_audience": "喜欢跟着可见运动看明白日常装置和设计取舍的观众"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "account-evidence.json",
+            "sha256": "5f528f1e898f3ed8beeb62d4351de69caf9b9c2270915d8ceec8872d78fea05c"
+          },
+          "location": "decision.operating_goal",
+          "finding": "同龄卡尺触达较高，拖把归因关注更多。CoreXY 兼有触达与关注。",
+          "implication": "从日常入口揭示隐藏运动，延续 CoreXY 和卡尺的观看价值。"
+        }
+      ],
+      "uncertainty": "抖音样片播放和首发粉丝 UNKNOWN。归因关注、回访和爆款潜力等待真实发布验证。",
+      "hypothesis": "电梯本身容易代入。看到轿厢与对重反向同程之后，观众有一句可以转述的发现。",
+      "verification": "绑定实际发布 ID。约 24、72、168 小时比较同龄播放、分享、归因关注、千播关注、主页访问和可见回访，按周看净增。",
+      "shot_ids": [
+        "lobby",
+        "opposite",
+        "empty",
+        "loaded"
+      ]
+    }
+  },
+  "pacing": {
+    "lobby": {
+      "watch_task": "大厅门与井道全景",
+      "camera_reason": "同一构图内保留动作与参照。",
+      "mechanical_event": "大厅剖开后，轿厢和对重沿同一参照等量反向运动。",
+      "exit_condition": "可见变化落定后切镜。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "lobby-discovery",
+          "knowledge_id": "lobby",
+          "discovery": "大厅剖开后，轿厢和对重沿同一参照等量反向运动。",
+          "evidence": "research.md",
+          "frames": [
+            6,
+            146
+          ],
+          "visual": {
+            "target": "大厅门与井道全景",
+            "action": "大厅剖开后，轿厢和对重沿同一参照等量反向运动。",
+            "payoff": "大厅剖开后，轿厢和对重沿同一参照等量反向运动。"
+          }
+        }
+      ]
+    },
+    "opposite": {
+      "watch_task": "同框的轿厢和对重",
+      "camera_reason": "同一构图内保留动作与参照。",
+      "mechanical_event": "大厅剖开后，轿厢和对重沿同一参照等量反向运动。",
+      "exit_condition": "可见变化落定后切镜。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "opposite-discovery",
+          "knowledge_id": "opposite",
+          "discovery": "大厅剖开后，轿厢和对重沿同一参照等量反向运动。",
+          "evidence": "research.md",
+          "frames": [
+            155,
+            396
+          ],
+          "visual": {
+            "target": "同框的轿厢和对重",
+            "action": "大厅剖开后，轿厢和对重沿同一参照等量反向运动。",
+            "payoff": "大厅剖开后，轿厢和对重沿同一参照等量反向运动。"
+          }
+        }
+      ]
+    },
+    "groove": {
+      "watch_task": "近景里的蓝色绳标",
+      "camera_reason": "同一构图内保留动作与参照。",
+      "mechanical_event": "蓝标随绳经过曳引轮上半圈，从另一侧离开。",
+      "exit_condition": "可见变化落定后切镜。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "groove-discovery",
+          "knowledge_id": "groove",
+          "discovery": "蓝标随绳经过曳引轮上半圈，从另一侧离开。",
+          "evidence": "research.md",
+          "frames": [
+            405,
+            737
+          ],
+          "visual": {
+            "target": "近景里的蓝色绳标",
+            "action": "蓝标随绳经过曳引轮上半圈，从另一侧离开。",
+            "payoff": "蓝标随绳经过曳引轮上半圈，从另一侧离开。"
+          }
+        }
+      ]
+    },
+    "empty": {
+      "watch_task": "空载轿厢和对重的重力箭头",
+      "camera_reason": "同一构图内保留动作与参照。",
+      "mechanical_event": "相同的上行行程中，增加载荷会改变轿厢与对重的重量关系。",
+      "exit_condition": "可见变化落定后切镜。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "empty-discovery",
+          "knowledge_id": "empty",
+          "discovery": "相同的上行行程中，增加载荷会改变轿厢与对重的重量关系。",
+          "evidence": "research.md",
+          "frames": [
+            746,
+            1070
+          ],
+          "visual": {
+            "target": "空载轿厢和对重的重力箭头",
+            "action": "相同的上行行程中，增加载荷会改变轿厢与对重的重量关系。",
+            "payoff": "相同的上行行程中，增加载荷会改变轿厢与对重的重量关系。"
+          }
+        }
+      ]
+    },
+    "loaded": {
+      "watch_task": "载人轿厢和对重的重力箭头",
+      "camera_reason": "同一构图内保留动作与参照。",
+      "mechanical_event": "相同的上行行程中，增加载荷会改变轿厢与对重的重量关系。",
+      "exit_condition": "可见变化落定后切镜。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "loaded-discovery",
+          "knowledge_id": "loaded",
+          "discovery": "相同的上行行程中，增加载荷会改变轿厢与对重的重量关系。",
+          "evidence": "research.md",
+          "frames": [
+            1079,
+            1339
+          ],
+          "visual": {
+            "target": "载人轿厢和对重的重力箭头",
+            "action": "相同的上行行程中，增加载荷会改变轿厢与对重的重量关系。",
+            "payoff": "相同的上行行程中，增加载荷会改变轿厢与对重的重量关系。"
+          }
+        }
+      ]
+    },
+    "seesaw": {
+      "watch_task": "转轴两侧等长的跷跷板",
+      "camera_reason": "同一构图内保留动作与参照。",
+      "mechanical_event": "等臂跷跷板把两端重量差表现为转动倾向。",
+      "exit_condition": "可见变化落定后切镜。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "seesaw-discovery",
+          "knowledge_id": "seesaw",
+          "discovery": "等臂跷跷板把两端重量差表现为转动倾向。",
+          "evidence": "research.md",
+          "frames": [
+            1348,
+            1585
+          ],
+          "visual": {
+            "target": "转轴两侧等长的跷跷板",
+            "action": "等臂跷跷板把两端重量差表现为转动倾向。",
+            "payoff": "等臂跷跷板把两端重量差表现为转动倾向。"
+          }
+        }
+      ]
+    },
+    "arrival": {
+      "watch_task": "第三层门槛",
+      "camera_reason": "同一构图内保留动作与参照。",
+      "mechanical_event": "轿厢先与第三层齐平，随后门才开启。",
+      "exit_condition": "可见变化落定后切镜。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "arrival-discovery",
+          "knowledge_id": "arrival",
+          "discovery": "轿厢先与第三层齐平，随后门才开启。",
+          "evidence": "research.md",
+          "frames": [
+            1594,
+            1827
+          ],
+          "visual": {
+            "target": "第三层门槛",
+            "action": "轿厢先与第三层齐平，随后门才开启。",
+            "payoff": "轿厢先与第三层齐平，随后门才开启。"
+          }
+        }
+      ]
+    }
+  },
+  "sounds": []
+}

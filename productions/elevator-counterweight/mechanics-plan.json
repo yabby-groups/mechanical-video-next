@@ -255,6 +255,225 @@
           ]
         }
       }
+    },
+    "3f17ff5306c694948dc197b841a95da6b71dff386f07e01bc7e321650766416f": {
+      "kind": "core",
+      "relations": {
+        "opposed": {
+          "channels": [
+            "travel"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "travel": [
+                  0,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "travel": [
+                  0.91,
+                  0.95
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "4a507a345abbbe472a726a195f05eb8da6d95e51619bf4ae07333e34051d7376": {
+      "kind": "core",
+      "relations": {
+        "opposed": {
+          "channels": [
+            "travel"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "travel": [
+                  0.92,
+                  0.95
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "travel": [
+                  4.05,
+                  4.07
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "df68b98666f10866aff002b7b46554dd93bba7c5c3f445f7a51ccea1fbdfb95d": {
+      "kind": "core",
+      "relations": {
+        "traction": {
+          "channels": [
+            "lane"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "lane": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "lane": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "lane": [
+                  2,
+                  2
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "592d9a02b11e3c88508716b63862cf96854796f8b4883c0a16bf91b7f5773bad": {
+      "kind": "core",
+      "relations": {
+        "empty": {
+          "channels": [
+            "travel"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "travel": [
+                  0,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "travel": [
+                  4.05,
+                  4.07
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "6aec3cdccef0a39478940a33e7bdfe2f697f232f78faf00e658f6eec1f20ae7a": {
+      "kind": "core",
+      "relations": {
+        "loaded": {
+          "channels": [
+            "travel"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "travel": [
+                  0,
+                  0.01
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "travel": [
+                  4.05,
+                  4.07
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "7c11a6ca7facdbe064fa1a1936c15beba27cc0612cdd2bf04afe5ff292090059": {
+      "kind": "core",
+      "relations": {
+        "lever": {
+          "channels": [
+            "tilt"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "tilt": [
+                  -1.25,
+                  -1.2
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "tilt": [
+                  0.93,
+                  0.95
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "334f6a1382dcc285bb86f0267ec50659cd6612c1743e07f48730804f449485a2": {
+      "kind": "core",
+      "relations": {
+        "arrival": {
+          "channels": [
+            "opening"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "opening": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "opening": [
+                  0.68,
+                  0.7
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
     }
   }
 }

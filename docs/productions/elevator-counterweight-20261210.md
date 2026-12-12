@@ -34,4 +34,16 @@ Producer 和爆款研究使用已有制作契约与选题台账。观众审核�
 
 SenseVoice 对实际混音的识别覆盖七段旁白及其顺序，曳引相关术语出现同音误识。原速连续观看、人工听感、独立验收与正式机械总状态仍为 `UNKNOWN`。 [混音识别](../../work/elevator-counterweight/final-qa/preview-mix-asr.json)
 
-正式选题入口已导入绑定候选及联合时间轴 SHA-256 的制作回执，本集出现在 `discovery.productions`，导入错误为空。平台作品 ID 和发布结果待实际发布后写入。 [选题侧制作回执](../../output/operations/topic-discovery/position-20261210/elevator-production-receipt.json) · [导入结果](../../work/elevator-counterweight/final-qa/production-import.json)
+正式选题入口已导入绑定候选及联合时间轴 SHA-256 的制作回执，本集出现在 `discovery.productions`，导入错误为空。 [选题侧制作回执](../../output/operations/topic-discovery/position-20261210/elevator-production-receipt.json) · [导入结果](../../work/elevator-counterweight/final-qa/production-import.json)
+
+## 12 月 11 日画质优化
+
+原片井道背景偏亮，曳引轮、轮槽和钢丝绳高光接近。18 秒蓝标到达轮顶时颜色偏浅，和亮色钢丝绳难区分。大厅门板和墙面纹理也偏重。调整 Blender 灯光、曝光和材质后重渲七镜。井道背景压暗，青色轿厢和橙色对重更突出。曳引轮改用深灰金属，轮槽和钢丝绳采用不同的明度与粗糙度，深蓝标记在 14、18、22 秒分别可见于入槽侧、轮顶和出槽侧。大厅和轿厢内壁减弱了高频纹理，59.33 秒左侧门板仍有较亮的反光。 [六组同帧对比](../../output/elevator-counterweight/画质优化-成片对比.jpg)
+
+优化版为 1920×1080、30 fps、1,830 帧、61 秒。H.264 画面和 48 kHz 双声道 AAC 混音完整解码通过。AAC 数据包 SHA-256 和 SRT 均与原版一致，七镜机械预检通过，3,653 个求值姿态的机械采样数据逐镜一致。成片 SHA-256 为 `02e24f82c9894d707ebf21c93d4c935b191dd4d80c447de50158c9c37c2cb11c`。 [画质优化 MP4](../../output/elevator-counterweight/电梯上楼时，井道里有什么正在往下走-画质优化-candidate.mp4) · [技术核验](../../work/elevator-counterweight/quality-samples/verification.log)
+
+复看优化成片 32 个实帧，覆盖七镜、六个切点和 60.96 秒出点。57 秒画面已平层且门仍关闭，58.70 秒已开门，出点保持三楼开门状态。制作回执的技术与解码画面状态为 `PASS`。原速连续观看、主观听审、独立验收和正式机械总状态仍为 `UNKNOWN`。 [实帧索引](../../work/elevator-counterweight/final-qa/quality-candidate-frames.json) · [制作回执](../../output/elevator-counterweight/电梯上楼时，井道里有什么正在往下走-画质优化-candidate.mechanics.json)
+
+## 12 月 11 日发布核对
+
+抖音后台显示 20:14 发布，小红书后台显示 20:15 发布，均为北京时间。两端的作品 ID 和 24 小时、72 小时、7 天同龄复盘节点已记入回执。视频号助手跳转登录页，后台状态和实际发布时间待核实。 [三平台发布回执](../../output/elevator-counterweight/封面与文案/发布回执.md)
