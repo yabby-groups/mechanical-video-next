@@ -270,7 +270,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "028d01c2fd88a26a6eee20483bb9c4db98029a53102acbfb4e168217cd22df0d"
+          "sha256": "b7348c75677904f4211a4149bee1fd459a2e00bb2b3f0c190511b03cf30ca9e2"
         },
         "start_state": "intake",
         "end_state": "从空调外机进入压缩机，外缘的气腔被涡壁关住。",
@@ -284,7 +284,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "028d01c2fd88a26a6eee20483bb9c4db98029a53102acbfb4e168217cd22df0d"
+          "sha256": "b7348c75677904f4211a4149bee1fd459a2e00bb2b3f0c190511b03cf30ca9e2"
         },
         "start_state": "orbit",
         "end_state": "涡盘中心做绕行，方向标持续平行。",
@@ -298,7 +298,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "028d01c2fd88a26a6eee20483bb9c4db98029a53102acbfb4e168217cd22df0d"
+          "sha256": "b7348c75677904f4211a4149bee1fd459a2e00bb2b3f0c190511b03cf30ca9e2"
         },
         "start_state": "eccentric",
         "end_state": "轴转一圈，偏心销驱动动涡盘中心绕行。",
@@ -312,7 +312,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "028d01c2fd88a26a6eee20483bb9c4db98029a53102acbfb4e168217cd22df0d"
+          "sha256": "b7348c75677904f4211a4149bee1fd459a2e00bb2b3f0c190511b03cf30ca9e2"
         },
         "start_state": "keys",
         "end_state": "防转环与上、下两个垂直约束分别作直线滑动。",
@@ -326,7 +326,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "028d01c2fd88a26a6eee20483bb9c4db98029a53102acbfb4e168217cd22df0d"
+          "sha256": "b7348c75677904f4211a4149bee1fd459a2e00bb2b3f0c190511b03cf30ca9e2"
         },
         "start_state": "compress",
         "end_state": "同一个气腔的边界向中心移动，截面积缩小。",
@@ -340,7 +340,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "028d01c2fd88a26a6eee20483bb9c4db98029a53102acbfb4e168217cd22df0d"
+          "sha256": "b7348c75677904f4211a4149bee1fd459a2e00bb2b3f0c190511b03cf30ca9e2"
         },
         "start_state": "discharge",
         "end_state": "早一批气腔接通中心口，外缘吸入新气。",
@@ -354,7 +354,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "028d01c2fd88a26a6eee20483bb9c4db98029a53102acbfb4e168217cd22df0d"
+          "sha256": "b7348c75677904f4211a4149bee1fd459a2e00bb2b3f0c190511b03cf30ca9e2"
         },
         "start_state": "return",
         "end_state": "回到外机，气腔的行程发生在壳体内。",
