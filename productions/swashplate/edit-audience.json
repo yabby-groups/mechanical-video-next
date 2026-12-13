@@ -1,0 +1,157 @@
+{
+  "title": "发动机转速一样，挖掘机的液压泵怎么改变油量",
+  "output": "发动机转速一样，挖掘机的液压泵怎么改变油量-观感优化.mp4",
+  "visual_pipeline": 1,
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline-audience.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 4,
+  "shots": [
+    {
+      "id": "excavator",
+      "scene": "audience_revision.py",
+      "scene_shot": 0,
+      "frames": 182,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "comparison",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 286,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "shoe",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 460,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.2,
+          15.213333333333335,
+          "滑靴贴着斜盘"
+        ]
+      ]
+    },
+    {
+      "id": "ports",
+      "scene": "audience_revision.py",
+      "scene_shot": 3,
+      "frames": 463,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          1.85,
+          15.313333333333334,
+          "蓝吸油　橙排油"
+        ]
+      ]
+    },
+    {
+      "id": "stroke",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 294,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.2,
+          9.680000000000001,
+          "斜盘角度增大"
+        ]
+      ]
+    },
+    {
+      "id": "neutral",
+      "scene": "audience_revision.py",
+      "scene_shot": 5,
+      "frames": 209,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          1.8333333333333333,
+          6.846666666666667,
+          "理论排量归零"
+        ]
+      ]
+    },
+    {
+      "id": "cylinder",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 340,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.2,
+          11.213333333333335,
+          "上缸流量更大"
+        ]
+      ]
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "frames": 158,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ],
+  "subtitle_center_y": {
+    "cylinder": 0.953
+  }
+}
