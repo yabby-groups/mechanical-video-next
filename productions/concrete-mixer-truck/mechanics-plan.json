@@ -1,0 +1,327 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "b6d729cbb2a2a3446d77526e4aeb2f60ce6e257badadd07394fc3fff90875f73"
+  },
+  "verifier_sha256": "ee3b91550cd89eb71024daf1b17936e7d5d8072be1eaf95d84f6c0b19974f23a",
+  "claims": {
+    "helix": {
+      "source": "https://www.xinghuotec.com/products/Construction-Equipment/Concrete-Machinery_1560163/concrete-mixer-truck.html",
+      "quote": "双螺旋叶片随液压驱动滚筒转动",
+      "expectation": "核对叶根与筒壁、两片相位和过底位置的扫掠方向"
+    },
+    "lift": {
+      "source": "https://www.xinghuotec.com/products/Construction-Equipment/Concrete-Machinery_1560163/concrete-mixer-truck.html",
+      "quote": "搅拌方向不断抬起和翻动物料",
+      "expectation": "示踪料团在滚筒内抬落，换向后向尾口移动"
+    },
+    "discharge": {
+      "source": "research.md",
+      "quote": "倾斜筒身、尾架、料斗和固定溜槽",
+      "expectation": "料流从抬高的尾口沿固定槽下降，落入模框"
+    }
+  },
+  "shots": {
+    "d3d1b269e1fbd0a10a1920e21ded306c8493973e151a7e82ebe7df2e1306f58a": {
+      "kind": "core",
+      "relations": {
+        "helix": {
+          "channels": [
+            "speed",
+            "sweep"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "speed": [
+                  -0.91,
+                  -0.89
+                ],
+                "sweep": [
+                  0.6,
+                  0.64
+                ]
+              },
+              "hold_frames": 10
+            }
+          ]
+        },
+        "discharge": {
+          "channels": [
+            "fall"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "fall": [
+                  2.1,
+                  2.7
+                ]
+              },
+              "hold_frames": 30
+            }
+          ]
+        }
+      }
+    },
+    "5d9e39bbc6892feacf8c7445cf69f281446a515eeba2f4d3dae0219b3ace9661": {
+      "kind": "core",
+      "relations": {
+        "helix": {
+          "channels": [
+            "speed",
+            "sweep"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "speed": [
+                  0.89,
+                  0.91
+                ],
+                "sweep": [
+                  -0.64,
+                  -0.6
+                ]
+              },
+              "hold_frames": 10
+            }
+          ]
+        }
+      }
+    },
+    "137717925c68e99d8c2d1d69e6ac02a6689c46e9cda06f6994183d29cc564299": {
+      "kind": "core",
+      "relations": {
+        "helix": {
+          "channels": [
+            "speed",
+            "sweep"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "speed": [
+                  0.89,
+                  0.91
+                ],
+                "sweep": [
+                  -0.64,
+                  -0.6
+                ]
+              },
+              "hold_frames": 10
+            }
+          ]
+        },
+        "lift": {
+          "channels": [
+            "height",
+            "axial"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "height": [
+                  -1.3,
+                  -1.08
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "height": [
+                  -0.8,
+                  -0.43
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "height": [
+                  -1.3,
+                  -1.08
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "747c926a740e0906b4f5767be0cf890ed7d477764f47855f252352d1b49e0e0a": {
+      "kind": "core",
+      "relations": {
+        "helix": {
+          "channels": [
+            "speed",
+            "sweep"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "speed": [
+                  0.89,
+                  0.91
+                ],
+                "sweep": [
+                  -0.64,
+                  -0.6
+                ]
+              },
+              "hold_frames": 10
+            }
+          ]
+        },
+        "lift": {
+          "channels": [
+            "height",
+            "axial"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "axial": [
+                  1.35,
+                  1.85
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "axial": [
+                  -1.2,
+                  -0.75
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "78d2c3fddcce59fe57b80de9bd48d7e59df759c7d43fb36a01655b7bad5eb418": {
+      "kind": "core",
+      "relations": {
+        "helix": {
+          "channels": [
+            "speed",
+            "sweep"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "speed": [
+                  0.62,
+                  0.89
+                ],
+                "sweep": [
+                  -0.62,
+                  -0.42
+                ]
+              },
+              "hold_frames": 10
+            },
+            {
+              "ranges": {
+                "speed": [
+                  -0.001,
+                  0.001
+                ],
+                "sweep": [
+                  -0.001,
+                  0.001
+                ]
+              },
+              "hold_frames": 20
+            },
+            {
+              "ranges": {
+                "speed": [
+                  -0.91,
+                  -0.89
+                ],
+                "sweep": [
+                  0.6,
+                  0.64
+                ]
+              },
+              "hold_frames": 10
+            }
+          ]
+        },
+        "lift": {
+          "channels": [
+            "height",
+            "axial"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "axial": [
+                  -1.35,
+                  -0.8
+                ]
+              },
+              "hold_frames": 3
+            },
+            {
+              "ranges": {
+                "axial": [
+                  2.5,
+                  2.85
+                ]
+              },
+              "hold_frames": 3
+            }
+          ]
+        }
+      }
+    },
+    "ef5da517ddca9a77499cf4cb542920fcc90ee7b42582f916885b147609fddcc8": {
+      "kind": "core",
+      "relations": {
+        "helix": {
+          "channels": [
+            "speed",
+            "sweep"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "speed": [
+                  -0.91,
+                  -0.89
+                ],
+                "sweep": [
+                  0.6,
+                  0.64
+                ]
+              },
+              "hold_frames": 10
+            }
+          ]
+        },
+        "discharge": {
+          "channels": [
+            "fall"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "fall": [
+                  2.1,
+                  2.7
+                ]
+              },
+              "hold_frames": 30
+            }
+          ]
+        }
+      }
+    }
+  }
+}

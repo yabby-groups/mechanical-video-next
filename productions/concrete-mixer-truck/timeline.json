@@ -1,0 +1,451 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "tail",
+        "start_frame": 0,
+        "end_frame": 278,
+        "source_start_frame": 0,
+        "action_views": {
+          "tail": 0
+        }
+      },
+      {
+        "id": "section",
+        "start_frame": 278,
+        "end_frame": 574,
+        "source_start_frame": 0,
+        "action_views": {
+          "section": 0
+        }
+      },
+      {
+        "id": "tumble",
+        "start_frame": 574,
+        "end_frame": 1026,
+        "source_start_frame": 0,
+        "action_views": {
+          "tumble": 0
+        }
+      },
+      {
+        "id": "inward",
+        "start_frame": 1026,
+        "end_frame": 1605,
+        "source_start_frame": 0,
+        "action_views": {
+          "inward": 0
+        }
+      },
+      {
+        "id": "reverse",
+        "start_frame": 1605,
+        "end_frame": 2176,
+        "source_start_frame": 0,
+        "action_views": {
+          "reverse": 0
+        }
+      },
+      {
+        "id": "exit",
+        "start_frame": 2176,
+        "end_frame": 2877,
+        "source_start_frame": 0,
+        "action_views": {
+          "exit": 0
+        }
+      }
+    ],
+    "narration": [
+      {
+        "id": "part-1",
+        "text": "这车刚把滚筒反过来转，混凝土就顺着溜槽下来了。筒口一直朝上，里面这么重的料，怎么自己爬了出来？",
+        "start_frame": 11,
+        "deadline_frame": 262,
+        "knowledge_ids": [
+          "tail"
+        ],
+        "subtitles": [
+          {
+            "text": "这车刚把滚筒反过来转，",
+            "offset_samples": 0
+          },
+          {
+            "text": "混凝土就顺着溜槽下来了。",
+            "offset_samples": 91670
+          },
+          {
+            "text": "筒口一直朝上，里面这么重的料，",
+            "offset_samples": 191673
+          },
+          {
+            "text": "怎么自己爬了出来？",
+            "offset_samples": 316677
+          }
+        ]
+      },
+      {
+        "id": "part-2",
+        "text": "把筒壁剖开看。里面这两道叶片就焊在筒壁上，一道接着一道，沿筒身绕到了尾部。滚筒一转，它们也一起转。",
+        "start_frame": 282,
+        "deadline_frame": 558,
+        "knowledge_ids": [
+          "section"
+        ],
+        "subtitles": [
+          {
+            "text": "把筒壁剖开看。",
+            "offset_samples": 0
+          },
+          {
+            "text": "里面这两道叶片就焊在筒壁上，",
+            "offset_samples": 61714
+          },
+          {
+            "text": "一道接着一道，沿筒身绕到了尾部。",
+            "offset_samples": 185143
+          },
+          {
+            "text": "滚筒一转，它们也一起转。",
+            "offset_samples": 326204
+          }
+        ]
+      },
+      {
+        "id": "part-3",
+        "text": "先看路上转的方向。盯住筒底这团料。叶片从底下兜上来，把料抬高，料又从边上落下去。下一道叶片过来，再兜一遍。就这么一抬一落，筒里的料不断翻动。",
+        "start_frame": 584,
+        "deadline_frame": 1006,
+        "knowledge_ids": [
+          "tumble"
+        ],
+        "subtitles": [
+          {
+            "text": "先看路上转的方向。盯住筒底这团料。",
+            "offset_samples": 0
+          },
+          {
+            "text": "叶片从底下兜上来，把料抬高，",
+            "offset_samples": 161335
+          },
+          {
+            "text": "料又从边上落下去。下一道叶片过来，",
+            "offset_samples": 294199
+          },
+          {
+            "text": "再兜一遍。就这么一抬一落，",
+            "offset_samples": 455534
+          },
+          {
+            "text": "筒里的料不断翻动。",
+            "offset_samples": 578907
+          }
+        ]
+      },
+      {
+        "id": "part-4",
+        "text": "再盯住底部这个位置。你会看到，碰到这里的叶片，好像一直在往车头走。叶片其实一直焊在原处。因为它是斜着绕的，先扫过筒底的是这一截，接着是更靠前的一截。筒底的料就被一段段往里推。",
+        "start_frame": 1034,
+        "deadline_frame": 1590,
+        "knowledge_ids": [
+          "inward"
+        ],
+        "subtitles": [
+          {
+            "text": "再盯住底部这个位置。你会看到，",
+            "offset_samples": 0
+          },
+          {
+            "text": "碰到这里的叶片，好像一直在往车头走。",
+            "offset_samples": 151614
+          },
+          {
+            "text": "叶片其实一直焊在原处。",
+            "offset_samples": 333550
+          },
+          {
+            "text": "因为它是斜着绕的，",
+            "offset_samples": 444734
+          },
+          {
+            "text": "先扫过筒底的是这一截，",
+            "offset_samples": 535702
+          },
+          {
+            "text": "接着是更靠前的一截。",
+            "offset_samples": 646886
+          },
+          {
+            "text": "筒底的料就被一段段往里推。",
+            "offset_samples": 747961
+          }
+        ]
+      },
+      {
+        "id": "part-5",
+        "text": "现在车停到工地，滚筒慢下来，换个方向。看同一条叶片，它扫过筒底的顺序正好倒过来。原来先碰到料的是靠车尾的一截，现在是靠车头的一截。料往尾部走，沿着收窄、抬高的筒身，一段一段被送到出口。",
+        "start_frame": 1616,
+        "deadline_frame": 2150,
+        "knowledge_ids": [
+          "reverse"
+        ],
+        "subtitles": [
+          {
+            "text": "现在车停到工地，滚筒慢下来，",
+            "offset_samples": 0
+          },
+          {
+            "text": "换个方向。看同一条叶片，",
+            "offset_samples": 128557
+          },
+          {
+            "text": "它扫过筒底的顺序正好倒过来。",
+            "offset_samples": 238748
+          },
+          {
+            "text": "原来先碰到料的是靠车尾的一截，",
+            "offset_samples": 367304
+          },
+          {
+            "text": "现在是靠车头的一截。料往尾部走，",
+            "offset_samples": 505043
+          },
+          {
+            "text": "沿着收窄、抬高的筒身，",
+            "offset_samples": 651965
+          },
+          {
+            "text": "一段一段被送到出口。",
+            "offset_samples": 752974
+          }
+        ]
+      },
+      {
+        "id": "part-6",
+        "text": "跟着这团料走到最后。叶片转到筒口，把料带出滚筒。过了筒口，料落进固定的接料槽，再沿斜槽往下走。路上的翻动和到场后的卸料，用的是同一套叶片。下次看见搅拌车，你可以等它换向时，看料是从哪儿冒出来的。",
+        "start_frame": 2183,
+        "deadline_frame": 2832,
+        "knowledge_ids": [
+          "exit"
+        ],
+        "subtitles": [
+          {
+            "text": "跟着这团料走到最后。叶片转到筒口，",
+            "offset_samples": 0
+          },
+          {
+            "text": "把料带出滚筒。过了筒口，",
+            "offset_samples": 180105
+          },
+          {
+            "text": "料落进固定的接料槽，再沿斜槽往下走。",
+            "offset_samples": 307238
+          },
+          {
+            "text": "路上的翻动和到场后的卸料，",
+            "offset_samples": 497937
+          },
+          {
+            "text": "用的是同一套叶片。下次看见搅拌车，",
+            "offset_samples": 635665
+          },
+          {
+            "text": "你可以等它换向时，",
+            "offset_samples": 815770
+          },
+          {
+            "text": "看料是从哪儿冒出来的。",
+            "offset_samples": 911119
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "tail",
+        "start_frame": 0,
+        "end_frame": 278,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d9c95644b8fe4d228b712a5e4cd7601db4e7e4f29fff326db83716859fe76ed8"
+        },
+        "start_state": "tail",
+        "end_state": "车尾抬高的滚筒口正在落料，固定溜槽接住混凝土。",
+        "curve": "筒体角度和示踪物轨迹",
+        "constraints": "原创教学剖视，料团为定性示踪，设备尺寸和材料流变为示意。"
+      },
+      {
+        "id": "section",
+        "start_frame": 278,
+        "end_frame": 574,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d9c95644b8fe4d228b712a5e4cd7601db4e7e4f29fff326db83716859fe76ed8"
+        },
+        "start_state": "section",
+        "end_state": "整套双螺旋贴着筒壁转，延伸到同一个筒口。",
+        "curve": "筒体角度和示踪物轨迹",
+        "constraints": "原创教学剖视，料团为定性示踪，设备尺寸和材料流变为示意。"
+      },
+      {
+        "id": "tumble",
+        "start_frame": 574,
+        "end_frame": 1026,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d9c95644b8fe4d228b712a5e4cd7601db4e7e4f29fff326db83716859fe76ed8"
+        },
+        "start_state": "tumble",
+        "end_state": "叶片拨起筒底料团，料团脱离叶片并落回。",
+        "curve": "筒体角度和示踪物轨迹",
+        "constraints": "原创教学剖视，料团为定性示踪，设备尺寸和材料流变为示意。"
+      },
+      {
+        "id": "inward",
+        "start_frame": 1026,
+        "end_frame": 1605,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d9c95644b8fe4d228b712a5e4cd7601db4e7e4f29fff326db83716859fe76ed8"
+        },
+        "start_state": "inward",
+        "end_state": "同一条螺旋依次扫过几个固定底点，过底位置朝车头。",
+        "curve": "筒体角度和示踪物轨迹",
+        "constraints": "原创教学剖视，料团为定性示踪，设备尺寸和材料流变为示意。"
+      },
+      {
+        "id": "reverse",
+        "start_frame": 1605,
+        "end_frame": 2176,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d9c95644b8fe4d228b712a5e4cd7601db4e7e4f29fff326db83716859fe76ed8"
+        },
+        "start_state": "reverse",
+        "end_state": "同一构图中滚筒减速、停顿并反转，过底位置开始朝车尾。",
+        "curve": "筒体角度和示踪物轨迹",
+        "constraints": "原创教学剖视，料团为定性示踪，设备尺寸和材料流变为示意。"
+      },
+      {
+        "id": "exit",
+        "start_frame": 2176,
+        "end_frame": 2877,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "d9c95644b8fe4d228b712a5e4cd7601db4e7e4f29fff326db83716859fe76ed8"
+        },
+        "start_state": "exit",
+        "end_state": "料经过筒口落到固定槽中并滑入工地模框。",
+        "curve": "筒体角度和示踪物轨迹",
+        "constraints": "原创教学剖视，料团为定性示踪，设备尺寸和材料流变为示意。"
+      }
+    ],
+    "frame_count": 2877
+  },
+  "creative": {
+    "question": "搅拌车滚筒一反转，混凝土怎么自己爬了出来",
+    "phenomenon": "双螺旋随滚筒一起转，搅拌和卸料时扫过筒底的顺序相反。",
+    "decision": "以车架为参照观察出料，再固定剖视比较同一螺旋的两个方向。",
+    "research": {
+      "path": "research.md",
+      "sha256": "b6d729cbb2a2a3446d77526e4aeb2f60ce6e257badadd07394fc3fff90875f73"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "67400a3396c58b4ea487909be45cdc35f290dc439b9af32b095f3f951f897a0f"
+    },
+    "discoveries": [
+      {
+        "id": "tail",
+        "discovery": "车尾抬高的滚筒口正在落料，固定溜槽接住混凝土。",
+        "relevance": "车尾抬高的滚筒口正在落料，固定溜槽接住混凝土。",
+        "limitations": "原创教学剖视，料团为定性示踪，设备尺寸和材料流变为示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "b6d729cbb2a2a3446d77526e4aeb2f60ce6e257badadd07394fc3fff90875f73",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      },
+      {
+        "id": "section",
+        "discovery": "整套双螺旋贴着筒壁转，延伸到同一个筒口。",
+        "relevance": "整套双螺旋贴着筒壁转，延伸到同一个筒口。",
+        "limitations": "原创教学剖视，料团为定性示踪，设备尺寸和材料流变为示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "b6d729cbb2a2a3446d77526e4aeb2f60ce6e257badadd07394fc3fff90875f73",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      },
+      {
+        "id": "tumble",
+        "discovery": "叶片拨起筒底料团，料团脱离叶片并落回。",
+        "relevance": "叶片拨起筒底料团，料团脱离叶片并落回。",
+        "limitations": "原创教学剖视，料团为定性示踪，设备尺寸和材料流变为示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "b6d729cbb2a2a3446d77526e4aeb2f60ce6e257badadd07394fc3fff90875f73",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      },
+      {
+        "id": "inward",
+        "discovery": "同一条螺旋依次扫过几个固定底点，过底位置朝车头。",
+        "relevance": "同一条螺旋依次扫过几个固定底点，过底位置朝车头。",
+        "limitations": "原创教学剖视，料团为定性示踪，设备尺寸和材料流变为示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "b6d729cbb2a2a3446d77526e4aeb2f60ce6e257badadd07394fc3fff90875f73",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      },
+      {
+        "id": "reverse",
+        "discovery": "同一构图中滚筒减速、停顿并反转，过底位置开始朝车尾。",
+        "relevance": "同一构图中滚筒减速、停顿并反转，过底位置开始朝车尾。",
+        "limitations": "原创教学剖视，料团为定性示踪，设备尺寸和材料流变为示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "b6d729cbb2a2a3446d77526e4aeb2f60ce6e257badadd07394fc3fff90875f73",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      },
+      {
+        "id": "exit",
+        "discovery": "料经过筒口落到固定槽中并滑入工地模框。",
+        "relevance": "料经过筒口落到固定槽中并滑入工地模框。",
+        "limitations": "原创教学剖视，料团为定性示踪，设备尺寸和材料流变为示意。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "b6d729cbb2a2a3446d77526e4aeb2f60ce6e257badadd07394fc3fff90875f73",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      }
+    ]
+  },
+  "sounds": []
+}

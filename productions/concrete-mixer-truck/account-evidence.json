@@ -1,0 +1,125 @@
+{
+  "version": 3,
+  "observed_at": "2026-12-13T22:34:59+08:00",
+  "sources": {
+    "ops": {
+      "path": "../../docs/plans/operations-growth-review-20261213.md",
+      "sha256": "6f8248e7525701f893d1f20df54c3538fad471b2b595ce44da379e443d763aa2"
+    },
+    "recovery": {
+      "path": "../../docs/plans/mechanical-core-recovery-20261213.md",
+      "sha256": "f60b36c8e79a9cb09f7697290056dc7aeba4116b5a94efbb0fbb7b4188e01212"
+    },
+    "douyin": {
+      "path": "../../docs/plans/evidence/operations-20261213/douyin-works.xlsx",
+      "sha256": "604753a269ab536481f484221b2431a7472b407d79ded5c0fd8bfa7935e25d8a"
+    },
+    "xhs": {
+      "path": "../../docs/plans/evidence/operations-20261213/xhs-works.json",
+      "sha256": "19292b99971f26293e94c2e1debe1b22c01c317a28eae2db5f9e04e87acbc761"
+    },
+    "research": {
+      "path": "research.md",
+      "sha256": "b6d729cbb2a2a3446d77526e4aeb2f60ce6e257badadd07394fc3fff90875f73"
+    }
+  },
+  "observations": [
+    {
+      "path": "../../docs/plans/evidence/operations-20261206-followup/douyin-matched-observations.json",
+      "sha256": "b423d219f5695f0ccdbedfd1c58f60bd9f2190652987a967c97f33706b746c10"
+    }
+  ],
+  "decision": {
+    "topic": "concrete-mixer-truck",
+    "mode": "exploration",
+    "primary_platform": "douyin",
+    "decided_at": "2026-12-13T22:38:00+08:00",
+    "evidence_ids": [
+      "ops",
+      "recovery",
+      "douyin",
+      "research"
+    ],
+    "operating_goal": {
+      "stage": "机械核心回归实验",
+      "objective": "恢复新作品同龄传播和关注转化",
+      "core_audience_evidence": "抖音七天 28199 播，卡尺和洗衣机合计占 64.7%。网套从第六秒起落后于同类。",
+      "metric": "抖音约24、72、168小时的播放、留存和归因关注",
+      "reason": "让完整车辆在首帧产生真实工作结果，再去发现筒内怎样完成输送。",
+      "evidence_ids": [
+        "ops",
+        "recovery",
+        "douyin",
+        "research"
+      ]
+    },
+    "supporting_observations": [
+      {
+        "platform": "xiaohongshu",
+        "finding": "同一期电梯和鲁珀特的作品归因表现和抖音有差别，搅拌车按平台各自观察。",
+        "evidence_ids": [
+          "ops",
+          "xhs"
+        ]
+      }
+    ],
+    "stock_hypothesis": "卡尺的可见参照与洗衣机的同一滚筒内外对照。",
+    "growth_hypothesis": "道路和工地看得到的车辆带来新的分享场景。",
+    "verification": "发布后抖音约24、72、168小时对照同龄播放、前段留存、分享、收藏与归因关注，小红书独立统计。",
+    "uncertainty": "本题低粉高播放、平台新增需求和转粉效果待验证。现有卷筒运输和剖面示踪为教学通用模型。",
+    "portfolio": [
+      {
+        "topic": "concrete-mixer-truck",
+        "role": "core",
+        "stock_hypothesis": "卡尺的可见参照与洗衣机的同一滚筒内外对照。",
+        "growth_hypothesis": "道路和工地看得到的车辆带来新的分享场景。",
+        "mechanical_discovery": "车尾高处先出料，再看双螺旋如何用同一片叶子的换向输送拌合物。",
+        "verification": "发布后抖音约24、72、168小时对照同龄播放、前段留存、分享、收藏与归因关注，小红书独立统计。"
+      },
+      {
+        "topic": "synchronizer",
+        "role": "core",
+        "stock_hypothesis": "延伸棘轮与精密机械",
+        "growth_hypothesis": "手动挡驾驶和修理观众有换挡参照。",
+        "mechanical_discovery": "在同轴上先看到两种速度，摩擦锥同步后才接齿。",
+        "verification": "发布后抖音约24、72、168小时对照同龄播放、前段留存、分享、收藏与归因关注，小红书独立统计。"
+      },
+      {
+        "topic": "blum-hinge",
+        "role": "core",
+        "stock_hypothesis": "延伸抽屉和门五金",
+        "growth_hypothesis": "改装橱柜时可直接观察门厚与安装净空。",
+        "mechanical_discovery": "画出开门时门另外让出的距离，对比单轴铰链会碰到的位置。",
+        "verification": "发布后抖音约24、72、168小时对照同龄播放、前段留存、分享、收藏与归因关注，小红书独立统计。"
+      }
+    ],
+    "compared": [
+      {
+        "topic": "concrete-mixer-truck",
+        "content": "车尾高处先出料，再看双螺旋如何用同一片叶子的换向输送拌合物。",
+        "feasibility": "原厂资料、固定车架参照及原创剖面足以展示排料过程。",
+        "disposition": "立项"
+      },
+      {
+        "topic": "synchronizer",
+        "content": "在同轴上先看到两种速度，摩擦锥同步后才接齿。",
+        "feasibility": "TREMEC 维修资料可定位部件，同型动态阻挡和进齿还需核实。",
+        "disposition": "候选"
+      },
+      {
+        "topic": "blum-hinge",
+        "content": "画出开门时门另外让出的距离，对比单轴铰链会碰到的位置。",
+        "feasibility": "已有原厂型号入口，要补具体四杆节点与厚门干涉。",
+        "disposition": "候选"
+      }
+    ],
+    "discovery": {
+      "candidate": {
+        "path": "discovery.json",
+        "sha256": "460fea7ea5a80ea4b6caf51d115e3ead7105a15c6cd8bb96d5f92aa698dcebdb"
+      },
+      "signals": {},
+      "origin": "original_exploration"
+    }
+  }
+}

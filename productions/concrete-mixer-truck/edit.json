@@ -1,0 +1,124 @@
+{
+  "title": "搅拌车滚筒一反转，混凝土怎么自己爬了出来",
+  "output": "搅拌车滚筒一反转，混凝土怎么自己爬了出来.mp4",
+  "visual_pipeline": 1,
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 4,
+  "shots": [
+    {
+      "id": "tail",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 278,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "shot-lengths.json"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "section",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 296,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "shot-lengths.json"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.48,
+          3.9,
+          "剖视 · 料流示意"
+        ]
+      ]
+    },
+    {
+      "id": "tumble",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 452,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "shot-lengths.json"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.48,
+          3.9,
+          "搅拌方向 · 料流示意"
+        ]
+      ]
+    },
+    {
+      "id": "inward",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 579,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "shot-lengths.json"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.48,
+          3.9,
+          "车头在左 · 筒口在右"
+        ]
+      ]
+    },
+    {
+      "id": "reverse",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 571,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "shot-lengths.json"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.48,
+          3.9,
+          "换向 · 料流示意"
+        ]
+      ]
+    },
+    {
+      "id": "exit",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 701,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "shot-lengths.json"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-13T22:38:00+08:00",
+  "signals": [],
+  "candidates": [
+    {
+      "id": "concrete-mixer-truck",
+      "origin": "original_exploration",
+      "signal_ids": [],
+      "audience": "卡尺的可见参照与洗衣机的同一滚筒内外对照。",
+      "conversion": "车尾高处先出料，再看双螺旋如何用同一片叶子的换向输送拌合物。",
+      "feasibility": "原厂资料、固定车架参照及原创剖面足以展示排料过程。",
+      "disposition": "立项"
+    },
+    {
+      "id": "synchronizer",
+      "origin": "account_extension",
+      "signal_ids": [],
+      "audience": "延伸棘轮与精密机械",
+      "conversion": "在同轴上先看到两种速度，摩擦锥同步后才接齿。",
+      "feasibility": "TREMEC 维修资料可定位部件，同型动态阻挡和进齿还需核实。",
+      "disposition": "候选"
+    },
+    {
+      "id": "blum-hinge",
+      "origin": "account_extension",
+      "signal_ids": [],
+      "audience": "延伸抽屉和门五金",
+      "conversion": "画出开门时门另外让出的距离，对比单轴铰链会碰到的位置。",
+      "feasibility": "已有原厂型号入口，要补具体四杆节点与厚门干涉。",
+      "disposition": "候选"
+    }
+  ]
+}
