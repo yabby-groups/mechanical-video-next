@@ -1,0 +1,672 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "bdc8309e68ec0cb660de8f6f3f60c020e0855f950af75045a269fce35268e374"
+  },
+  "verifier_sha256": "3e64c14b95668755ae08dc0e0d396a53298b78482f4769fff90f87acfee9370d",
+  "claims": {
+    "paired_pumps": {
+      "source": "https://www.boschrexroth.com/media/5233d013-40b6-4e74-9f94-ea466fded6d1",
+      "quote": "以相同角速度同步转动",
+      "expectation": "两个绿标同相，右侧行程更长"
+    },
+    "shoe_contact": {
+      "source": "https://www.kawasakihydraulics.com/app/uploads/2019/10/k3vk5vSeries.pdf#page=4",
+      "quote": "滑靴接触面始终贴着斜盘",
+      "expectation": "跟踪球头、滑靴接触面与缸孔轴线"
+    },
+    "port_phasing": {
+      "source": "https://www.kawasakihydraulics.com/app/uploads/2019/10/k3vk5vSeries.pdf#page=4",
+      "quote": "缸孔随缸体依次扫过两条弧形通口",
+      "expectation": "吸油时油腔扩大，排油时油腔缩小"
+    },
+    "displacement": {
+      "source": "https://www.boschrexroth.com/media/5233d013-40b6-4e74-9f94-ea466fded6d1",
+      "quote": "柱塞的理论轴向行程和几何排量为零",
+      "expectation": "斜盘改角，归零后轴仍转"
+    },
+    "cylinder_flow": {
+      "source": "research.md",
+      "quote": "位移增加对应更大的进油体积",
+      "expectation": "相同缸径下进油体积和伸杆位移同步"
+    },
+    "excavator_tip": {
+      "source": "research.md",
+      "quote": "简化动臂、铰点和举升缸",
+      "expectation": "斗尖随动臂上升且铰点相连"
+    }
+  },
+  "shots": {
+    "629a5e60d2cf2a3c32112135a23903181ccbb00c5c11873cfdb70c76d5856539": {
+      "kind": "core",
+      "relations": {
+        "excavator_tip": {
+          "channels": [
+            "height"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "height": [
+                  0.25,
+                  1.2
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "height": [
+                  1.4,
+                  3.0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "397a8cef0c1c62ccf455bf9007754c70b805af80b868a77c0f0e4f4196ff4845": {
+      "kind": "core",
+      "relations": {
+        "paired_pumps": {
+          "channels": [
+            "az",
+            "bz",
+            "x"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "x": [
+                  0.94,
+                  1.0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "x": [
+                  -1.0,
+                  -0.94
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "ed182739af75bea1980714bd066df6c8ca4a0040bf76d8572e42a648940f12d4": {
+      "kind": "core",
+      "relations": {
+        "shoe_contact": {
+          "channels": [
+            "height",
+            "contact"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "height": [
+                  -0.34,
+                  -0.28
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "height": [
+                  -1.15,
+                  -1.09
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "4a330a4023748d3b26055bd580c651384254ca01a1662af04d9988a98d0100c7": {
+      "kind": "core",
+      "relations": {
+        "port_phasing": {
+          "channels": [
+            "side",
+            "length"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "side": [
+                  0.95,
+                  1.231
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "side": [
+                  -1.231,
+                  -0.95
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "bd4c06ff3055e69ce6d09ce903a3e70b964c81c2ba40afbea45a7748535a028a": {
+      "kind": "core",
+      "relations": {
+        "displacement": {
+          "channels": [
+            "slope",
+            "height",
+            "shaft_x"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "slope": [
+                  0.14,
+                  0.15
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "slope": [
+                  0.33,
+                  0.35
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "c5b0ca467d8d8395aa7d152ca99c6fa6dba5a725b0aec0878e68c1f96c5a7ac8": {
+      "kind": "core",
+      "relations": {
+        "displacement": {
+          "channels": [
+            "slope",
+            "height",
+            "shaft_x"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "slope": [
+                  0,
+                  0.0001
+                ],
+                "shaft_x": [
+                  0.65,
+                  1.0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "slope": [
+                  0,
+                  0.0001
+                ],
+                "shaft_x": [
+                  -1.0,
+                  -0.65
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "4ae565430643f78eed75abcf4306fa420c70b16d40dfa4166b94c3f039edca05": {
+      "kind": "core",
+      "relations": {
+        "cylinder_flow": {
+          "channels": [
+            "low",
+            "high"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "low": [
+                  0.1,
+                  0.25
+                ],
+                "high": [
+                  0.25,
+                  0.52
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "low": [
+                  0.45,
+                  0.465
+                ],
+                "high": [
+                  0.94,
+                  0.965
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "e936c53ebde674eb93004d2e1ba6b575a70791f5577c5fa1d0110abb90374d75": {
+      "kind": "core",
+      "relations": {
+        "excavator_tip": {
+          "channels": [
+            "height"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "height": [
+                  0.25,
+                  1.2
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "height": [
+                  1.45,
+                  3.0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "8d9a057c027971c893aef86693603006b391679d05118f696169ae1fc06bf302": {
+      "kind": "core",
+      "relations": {
+        "excavator_tip": {
+          "channels": [
+            "height"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "height": [
+                  0.25,
+                  1.2
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "height": [
+                  1.4,
+                  3.0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "c03471acebb2e62e5a07b8371a76e62b9c16a9f269a7abf14e55aa5451596826": {
+      "kind": "core",
+      "relations": {
+        "port_phasing": {
+          "channels": [
+            "side",
+            "length"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "side": [
+                  0.95,
+                  1.231
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "side": [
+                  -1.231,
+                  -0.95
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "899e440d1d7a27899b3f2f33c55d7718bd7e755ba643e50147e265020aaf98ad": {
+      "kind": "core",
+      "relations": {
+        "displacement": {
+          "channels": [
+            "slope",
+            "height",
+            "shaft_x"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "slope": [
+                  0,
+                  0.0001
+                ],
+                "shaft_x": [
+                  0.65,
+                  1.0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "slope": [
+                  0,
+                  0.0001
+                ],
+                "shaft_x": [
+                  -1.0,
+                  -0.65
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "79f0e03daa3c94c7ab8c413c235ce8928f1180f9d012644760a738394c403e53": {
+      "kind": "core",
+      "relations": {
+        "excavator_tip": {
+          "channels": [
+            "height"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "height": [
+                  0.25,
+                  1.2
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "height": [
+                  1.4,
+                  3.0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "9401b14f0c9f347390d3b6096096636bf5490dc63a315a8d26dc2809693e34d2": {
+      "kind": "core",
+      "relations": {
+        "paired_pumps": {
+          "channels": [
+            "az",
+            "bz",
+            "x"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "x": [
+                  0.94,
+                  1.0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "x": [
+                  -1.0,
+                  -0.94
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "e0769e581440dcf233d746f6631bd75c1038592c42bcfc6b2f0438f092a31371": {
+      "kind": "core",
+      "relations": {
+        "shoe_contact": {
+          "channels": [
+            "height",
+            "contact"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "height": [
+                  -0.34,
+                  -0.28
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "height": [
+                  -1.15,
+                  -1.09
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "2f7e7c581b282af53de5336ada1548373620c8edbbf3f6b7194befff0ad283de": {
+      "kind": "core",
+      "relations": {
+        "port_phasing": {
+          "channels": [
+            "side",
+            "length"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "side": [
+                  0.95,
+                  1.231
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "side": [
+                  -1.231,
+                  -0.95
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "ea0adbfbc84a984c8793c7e3dfd576a6da1c1dd73d4326de9c81931f35431a4b": {
+      "kind": "core",
+      "relations": {
+        "displacement": {
+          "channels": [
+            "slope",
+            "height",
+            "shaft_x"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "slope": [
+                  0.14,
+                  0.15
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "slope": [
+                  0.33,
+                  0.35
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "2b5724a93b3f3db2aea1baa843cbddcea96380084ab433463c6a974e551ef04f": {
+      "kind": "core",
+      "relations": {
+        "displacement": {
+          "channels": [
+            "slope",
+            "height",
+            "shaft_x"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "slope": [
+                  0,
+                  0.0001
+                ],
+                "shaft_x": [
+                  0.65,
+                  1.0
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "slope": [
+                  0,
+                  0.0001
+                ],
+                "shaft_x": [
+                  -1.0,
+                  -0.65
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "6b83655cb66b20a4100167c9f9b6adf366e7a187cf84140760c6ff1134466cfc": {
+      "kind": "core",
+      "relations": {
+        "cylinder_flow": {
+          "channels": [
+            "low",
+            "high"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "low": [
+                  0.1,
+                  0.25
+                ],
+                "high": [
+                  0.25,
+                  0.52
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "low": [
+                  0.45,
+                  0.465
+                ],
+                "high": [
+                  0.94,
+                  0.965
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "e0e023a1f6c2f0adb93bc7364d35640445c32f796b7a72a031f17ef8f54e0937": {
+      "kind": "core",
+      "relations": {
+        "excavator_tip": {
+          "channels": [
+            "height"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "height": [
+                  0.25,
+                  1.2
+                ]
+              },
+              "hold_frames": 2
+            },
+            {
+              "ranges": {
+                "height": [
+                  1.45,
+                  3.0
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    }
+  }
+}

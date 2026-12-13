@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-13T12:57:06.902423+08:00",
+  "signals": [],
+  "candidates": [
+    {
+      "id": "swashplate",
+      "origin": "account_extension",
+      "signal_ids": [],
+      "audience": "承接皂液泵的吸入和挤出，以及卡尺的可见因果",
+      "conversion": "斜盘角改变单次行程，同转速下每转排量改变",
+      "feasibility": "原厂样本和几何支持原创教学剖面",
+      "disposition": "立项"
+    },
+    {
+      "id": "synchronizer",
+      "origin": "account_extension",
+      "signal_ids": [],
+      "audience": "承接棘轮与精密配合题材",
+      "conversion": "摩擦先同步再进入接齿",
+      "feasibility": "待补同型锁止和接合阶段",
+      "disposition": "候选"
+    },
+    {
+      "id": "lockstitch",
+      "origin": "account_extension",
+      "signal_ids": [],
+      "audience": "承接小工具内部的同周期配合",
+      "conversion": "上、下两线在梭芯周围交织",
+      "feasibility": "待补同型旋梭和针的连续相位",
+      "disposition": "候选"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "version": 3,
+  "observed_at": "2026-12-13T12:57:06.902423+08:00",
+  "sources": {
+    "ops": {
+      "path": "../../docs/plans/operations-growth-review-20261212-evening.md",
+      "sha256": "50fa071f09f55d36bf8bda04b62c40292e8d2e70b559f319b1f9f3bd359325a0"
+    },
+    "douyin": {
+      "path": "../../docs/plans/evidence/operations-20261212-evening/douyin-works.xlsx",
+      "sha256": "cf213145b275812a30c28350a993d106518481896ef70c466ac62e65d7d3c7f1"
+    },
+    "xhs": {
+      "path": "../../docs/plans/evidence/operations-20261212-evening/xhs-works.json",
+      "sha256": "479a16d1c908b25c5e593944e392f46f76cf5fad3f31fe38a2a06d2d485fecaf"
+    },
+    "research": {
+      "path": "research.md",
+      "sha256": "bdc8309e68ec0cb660de8f6f3f60c020e0855f950af75045a269fce35268e374"
+    }
+  },
+  "observations": [
+    {
+      "path": "../../docs/plans/evidence/operations-20261206-followup/douyin-matched-observations.json",
+      "sha256": "b423d219f5695f0ccdbedfd1c58f60bd9f2190652987a967c97f33706b746c10"
+    }
+  ],
+  "decision": {
+    "topic": "swashplate",
+    "mode": "exploration",
+    "primary_platform": "douyin",
+    "decided_at": "2026-12-13T12:57:06.902423+08:00",
+    "evidence_ids": [
+      "ops",
+      "douyin",
+      "research"
+    ],
+    "operating_goal": {
+      "stage": "机械核心回归实验",
+      "objective": "扩大同龄新作品传播并恢复关注转化",
+      "core_audience_evidence": "卡尺与脱水贡献七天约61%播放。皂液泵2030播归因9关注，CoreXY累计23455播归因37关注。",
+      "metric": "抖音同龄播放、作品归因关注及千播归因关注",
+      "reason": "用可直接比较的同速双泵，延续流体和精密机构的三维解释。",
+      "evidence_ids": [
+        "ops",
+        "douyin",
+        "research"
+      ]
+    },
+    "supporting_observations": [
+      {
+        "platform": "xiaohongshu",
+        "finding": "鲁珀特之泪252看、12关注、14收藏，保留平台独立的科学延伸价值和后续验证。",
+        "evidence_ids": [
+          "xhs"
+        ]
+      }
+    ],
+    "stock_hypothesis": "承接皂液泵的吸入和挤出，以及卡尺的可见因果",
+    "growth_hypothesis": "挖掘机操作者和设备观众看到同速流量变化",
+    "verification": "抖音约24、72、168小时观察同龄播放、非粉触达、留存、分享、归因关注与千播归因关注。",
+    "uncertainty": "抖音实时发现未取到。同题需求、低粉高传播和转粉为 UNKNOWN。",
+    "portfolio": [
+      {
+        "topic": "swashplate",
+        "role": "core",
+        "stock_hypothesis": "承接皂液泵的吸入和挤出，以及卡尺的可见因果",
+        "growth_hypothesis": "挖掘机操作者和设备观众看到同速流量变化",
+        "mechanical_discovery": "斜盘角改变单次行程，同转速下每转排量改变",
+        "verification": "抖音约24、72、168小时观察同龄播放、非粉触达、留存、分享、归因关注与千播归因关注。"
+      },
+      {
+        "topic": "synchronizer",
+        "role": "core",
+        "stock_hypothesis": "承接棘轮与精密配合题材",
+        "growth_hypothesis": "手动挡用户有换挡体验",
+        "mechanical_discovery": "摩擦先同步再进入接齿",
+        "verification": "抖音约24、72、168小时观察同龄播放、非粉触达、留存、分享、归因关注与千播归因关注。"
+      },
+      {
+        "topic": "lockstitch",
+        "role": "core",
+        "stock_hypothesis": "承接小工具内部的同周期配合",
+        "growth_hypothesis": "缝补使用者认识针与线迹",
+        "mechanical_discovery": "上、下两线在梭芯周围交织",
+        "verification": "抖音约24、72、168小时观察同龄播放、非粉触达、留存、分享、归因关注与千播归因关注。"
+      }
+    ],
+    "compared": [
+      {
+        "topic": "swashplate",
+        "content": "斜盘角改变单次行程，同转速下每转排量改变",
+        "feasibility": "原厂样本和几何支持原创教学剖面",
+        "disposition": "立项"
+      },
+      {
+        "topic": "synchronizer",
+        "content": "摩擦先同步再进入接齿",
+        "feasibility": "待补同型锁止和接合阶段",
+        "disposition": "候选"
+      },
+      {
+        "topic": "lockstitch",
+        "content": "上、下两线在梭芯周围交织",
+        "feasibility": "待补同型旋梭和针的连续相位",
+        "disposition": "候选"
+      }
+    ],
+    "discovery": {
+      "candidate": {
+        "path": "discovery.json",
+        "sha256": "dbf2805683e335470eba73c3a845586ca5e45242c2ff79084c52e2ca935b70d6"
+      },
+      "signals": {},
+      "origin": "account_extension"
+    }
+  }
+}
