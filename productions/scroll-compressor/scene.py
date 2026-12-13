@@ -11,7 +11,7 @@ from mathutils.geometry import tessellate_polygon
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1] / "blender"))
-from cinematic import area, render_settings, studio_world, surface
+from cinematic import area, finish, render_bevel, render_settings, studio_world, surface
 
 GEOMETRY = json.loads((HERE / 'geometry.json').read_text())
 RADIUS = GEOMETRY['radius']
@@ -30,26 +30,31 @@ def prism(name, path, base, height, material, bevel=0):
     mesh = bpy.data.meshes.new(name)
     mesh.from_pydata(vertices, [], faces)
     mesh.update()
+    for polygon in mesh.polygons[2 * len(top):]:
+        polygon.use_smooth = True
+    for edge in mesh.edges:
+        a, b = edge.vertices
+        edge.use_edge_sharp = (a < count) == (b < count)
     obj = bpy.data.objects.new(name, mesh)
     bpy.context.collection.objects.link(obj)
     mesh.materials.append(material)
     if bevel:
-        modifier = obj.modifiers.new('Machined edges', 'BEVEL')
-        modifier.width, modifier.segments = bevel, 2
-        modifier.limit_method = 'ANGLE'
-        obj.modifiers.new('Face normals', 'WEIGHTED_NORMAL')
+        render_bevel(obj, bevel)
     return obj
 
 
 def solid(name, kind, location, size, material, bevel=.035):
     if kind == 'disk':
-        bpy.ops.mesh.primitive_cylinder_add(vertices=72, location=location)
+        bpy.ops.mesh.primitive_cylinder_add(vertices=96, location=location)
     else:
         bpy.ops.mesh.primitive_cube_add(size=2, location=location)
     obj = bpy.context.object
     obj.name, obj.scale = name, size
     bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
     obj.data.materials.append(material)
+    if kind == 'disk':
+        for polygon in obj.data.polygons:
+            polygon.use_smooth = abs(polygon.normal.z) < .5
     if bevel:
         edges = obj.modifiers.new('Machined edges', 'BEVEL')
         edges.width, edges.segments, edges.limit_method = bevel, 3, 'ANGLE'
@@ -57,23 +62,31 @@ def solid(name, kind, location, size, material, bevel=.035):
     return obj
 
 
-def ring(name, center, outer, inner, height, material, bore=None):
+def ring(name, center, outer, inner, height, material, bore=None, *, bevel=0):
     bore = center if bore is None else bore
     z = center[2]
     scale_data = [(center[:2], outer), (bore[:2], inner)]
-    vertices = [(origin[0] + radius*cos(i*tau/96), origin[1] + radius*sin(i*tau/96), zz)
-                for zz in (z-height/2, z+height/2) for origin, radius in scale_data for i in range(96)]
+    sides = 144
+    vertices = [(origin[0] + radius*cos(i*tau/sides), origin[1] + radius*sin(i*tau/sides), zz)
+                for zz in (z-height/2, z+height/2) for origin, radius in scale_data for i in range(sides)]
     faces = []
-    for i in range(96):
-        j = (i+1) % 96
-        faces.extend(((j, i, i+96, j+96), (i+192,j+192,j+288,i+288),
-                      (i,j,j+192,i+192), (j+96,i+96,i+288,j+288)))
+    for i in range(sides):
+        j = (i+1) % sides
+        faces.extend(((j,i,i+sides,j+sides), (i+2*sides,j+2*sides,j+3*sides,i+3*sides),
+                      (i,j,j+2*sides,i+2*sides), (j+sides,i+sides,i+3*sides,j+3*sides)))
     mesh = bpy.data.meshes.new(name)
     mesh.from_pydata(vertices, [], faces)
     mesh.update()
+    for polygon in mesh.polygons:
+        polygon.use_smooth = polygon.index % 4 >= 2
+    for edge in mesh.edges:
+        a, b = edge.vertices
+        edge.use_edge_sharp = a // sides == b // sides
     obj = bpy.data.objects.new(name, mesh)
     bpy.context.collection.objects.link(obj)
     mesh.materials.append(material)
+    if bevel:
+        render_bevel(obj, bevel)
     return obj
 
 
@@ -128,37 +141,47 @@ def outdoor_unit(materials):
 def build(index, frames):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     scene = bpy.context.scene
-    render_settings(scene, 'BLENDER_EEVEE', 1920, 1080, 4)
-    studio_world(scene, (.20,.29,.39), .52)
-    steel = surface('Fixed scroll, satin nickel', (.36,.54,.66), .63, .37)
-    brass = surface('Orbiting scroll, warm machining finish', (.64,.30,.09), .57, .36)
-    dark = surface('Blue-black engineering bench', (.024,.054,.085), .18, .65)
-    enamel = surface('Outdoor case enamel', (.65,.77,.81), .16, .31)
-    mint = surface('Traced refrigerant pocket', (.02,.69,.51), .18, .30)
-    blue = surface('Other pockets', (.035,.24,.55), .18, .38)
-    orange = surface('Discharge marker', (.92,.24,.045), .13, .32)
-    mark = surface('Direction marks', (.92,.93,.55), .06, .33)
+    render_settings(scene, 'BLENDER_EEVEE', 1920, 1080, 32)
+    studio_world(scene, (.065,.094,.13), .55)
+    steel = finish('Fixed scroll, cool machined finish', 'aluminium', color=(.47,.59,.68),
+                   roughness=.36, grain_mm=(4.5,.70,3.6), mm_per_unit=40,
+                   bump_mm=.002, illustrative=True)
+    brass = finish('Orbiting scroll, warm machined finish', 'brass', color=(.68,.36,.13),
+                   roughness=.42, grain_mm=(4.5,.70,3.6), mm_per_unit=40,
+                   bump_mm=.0025, illustrative=True)
+    dark = surface('Dark machined housing', (.052,.079,.105), .32, .50)
+    bench = surface('Studio cyclorama', (.048,.073,.10), 0, .84)
+    enamel = finish('Outdoor case enamel', 'coated_metal', color=(.59,.65,.68),
+                    roughness=.35, illustrative=True)
+    mint = surface('Traced refrigerant pocket', (.018,.51,.30), 0, .54)
+    blue = surface('Other pockets', (.028,.16,.31), 0, .62)
+    orange = surface('Discharge marker', (.83,.18,.035), .06, .42)
+    mark = surface('Direction marks', (.87,.91,.57), 0, .56)
+    guide = surface('Satin teal Oldham ring', (.025,.39,.31), .32, .39)
     bpy.ops.object.camera_add()
     camera = bpy.context.object
     scene.camera = camera
     camera.data.type = 'ORTHO'
     product = index in (0, 6)
     if index != 3:
-        solid('Studio surface', 'box', (0,0,-2.76), (200,200,.1), dark, 0)
-    area(scene, 'Key', (-3,-4,7), (0,0,0), 1550, (7,5), (1,.89,.73))
-    area(scene, 'Rim', (3,3,6), (0,0,0), 1750, (5,6), (.61,.82,1))
-    area(scene, 'Soft fill', (1,-5,4), (0,0,0), 520, (6,6), (.86,.94,1))
+        solid('Studio surface', 'box', (0,0,-2.76), (200,200,.1), bench, 0)
+    area(scene, 'Key strip', (-3,-4,6), (0,0,0), 1270, (5,2.8), (1,.94,.86))
+    area(scene, 'Cool rim', (4,3,5), (0,0,0), 1070, (3,5), (.70,.85,1))
+    area(scene, 'Visible contact fill', (1,-6,2), (0,0,-.5), 720, (6,4), (.88,.95,1))
+    case_x = -5.92
+    if product:
+        area(scene, 'Outdoor case softbox', (-7,-2,5), (case_x,0,0), 560, (3,4))
 
     focus = Vector((0,0,0))
-    cameras = ((.0,-1.4,11), (.0,-.04,11), (4,-9,1.25), (6,-9,-1.55),
-               (.0,-.03,11), (1,-2.2,11), (.0,-1.4,11))
-    scales = (12.1,9.2,10.0,9.6,9.0,8.4,12.1)
+    cameras = ((.0,-1.4,11), (.0,-.8,11), (4,-9,1.25), (6,-9,-1.55),
+               (.0,-.72,11), (1,-1.5,11), (.0,-1.4,11))
+    scales = (13.8,13.4,9.6,9.6,12.5,12.4,13.8)
     moving = anchor('Orbit translates without spin')
     fixed = prism('Fixed wrap', GEOMETRY['wrap'], 0, .62, steel, .022)
     moving_wall = prism('Orbiting wrap', GEOMETRY['wrap'], 0, .62, brass, .022)
     moving_wall.rotation_euler.z, moving_wall.parent = pi, moving
     port = GEOMETRY['port']
-    plate = ring('Section background and port projection', (0,0,-.10), 3.72, .15, .2, dark, port)
+    plate = ring('Section background and port projection', (0,0,-.10), 3.72, .15, .2, dark, port, bevel=.027)
     mouth = ring('Central discharge lip', (*port,.006), .182,.15,.01, orange)
     scroll = (fixed, moving_wall, plate, mouth)
     if product:
@@ -169,20 +192,22 @@ def build(index, frames):
         for obj in outside:
             if obj.parent is None:
                 obj.parent = outside_root
-        outside_root.location = (-5.25,0,0)
+        outside_root.location = (case_x,0,0)
         outside_root.scale = (.37,.37,.37)
         outside_root.rotation_euler.z = .18
         outside_root.rotation_euler.x = -1.12
-        focus.x = -1.60
+        focus.x = -1.82
     if index == 5:
         ring('Discharge aperture overlay', (*port,.462), .187,.158,.017, mark)
         exhaust = solid('Refrigerant flow in the central port', 'disk', (*port,.48),
                         (.105,.105,.14), orange)
         inlet = arrow('Refrigerant supply at the outer edge', mint)
+    if index in (1,4,5):
+        focus.y = -.11
     if index == 1:
         path = ring('Circular center path', (0,0,.65), RADIUS+.013,RADIUS-.013,.013, mint)
         stationary_mark = arrow('Reference pointing right', mark)
-        stationary_mark.location = (-3.03,-2.3,0)
+        stationary_mark.location = (-3.03,-1.95,0)
         moving_mark = arrow('Witness on the orbiting disk', mark)
         moving_mark.parent = moving
         moving_mark.location = (0,-1.95,0)
@@ -200,19 +225,19 @@ def build(index, frames):
         offset_disk.parent = crank
         pin = solid('Offset driving pin', 'disk', (0,RADIUS,-1.09), (.15,.15,.30), orange)
         pin.parent = crank
-        back = ring('Orbiting plate back and pin receiver', (0,0,-.29), 3.38,.17,.40, brass)
+        back = ring('Orbiting plate back and pin receiver', (0,0,-.29), 3.38,.17,.40, brass, bevel=.042)
         back.parent = moving
         if index == 3:
             area(scene, 'Light under the orbiting plate', (3,-6,.2), (0,0,-.65),
-                 950, (4,3), (.78,.93,1))
+                 660, (4,3), (.86,.95,1))
             slider = anchor('Oldham ring slides on housing X')
-            slider_ring = ring('Oldham ring', (0,0,-.70),2.18,1.92,.24, mint)
+            slider_ring = ring('Oldham ring', (0,0,-.70),2.18,1.92,.24, guide, bevel=.024)
             slider_ring.parent = slider
             for sign in (-1,1):
                 lower = solid('Housing key, X slide', 'box', (sign*2.05,0,-.90),
-                              (.24,.14,.17), mint)
+                              (.24,.14,.17), guide)
                 upper = solid('Orbiting key, Y slide', 'box', (0,sign*2.05,-.50),
-                              (.14,.24,.17), mint)
+                              (.14,.24,.17), guide)
                 lower.parent = upper.parent = slider
                 for border in (-1,1):
                     solid('Fixed X guide face', 'box', (sign*2.05,border*.25,-.98),
@@ -237,9 +262,9 @@ def build(index, frames):
             reveal = eased((seconds-.75)/2.1)
             if index == 6:
                 reveal = 1 - eased((seconds-7)/3.5)
-            camera.location.x = -5.25 + 3.65 * reveal
+            camera.location.x = case_x + (focus.x - case_x) * reveal
             camera.rotation_euler = (Vector((camera.location.x,0,0))-camera.location).to_track_quat('-Z','Y').to_euler()
-            camera.data.ortho_scale = 3.85 + 8.25 * reveal
+            camera.data.ortho_scale = 4.02 + (scales[index] - 4.02) * reveal
         phase = (
             144 - 24*eased((progress-.18)/.59),
             120 - 240*eased((progress-.02)/.96),

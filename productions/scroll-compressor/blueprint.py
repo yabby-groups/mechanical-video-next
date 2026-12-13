@@ -112,7 +112,7 @@ def main():
         discoveries=[dict(id=shot, discovery=finding, relevance=finding, limitations=LIMITS,
                           evidence=[dict(bind("research.md"), source="research.md", position="机械证据")])
                      for shot, finding in DISCOVERIES.items()]), sounds=[]))
-    writejson(HERE / "edit.json", dict(title=TITLE, output=f"{TITLE}.mp4", visual_pipeline=1,
+    writejson(HERE / "edit.json", dict(title=TITLE, output=f"{TITLE}-画质优化.mp4", visual_pipeline=3,
         composition="ffmpeg", bgm="assets/audio/bgm/君哥拆机器-V7.wav",
         timeline="timeline.json", voice_direction="voice_direction.json", preview_step=4, shots=cuts))
 
