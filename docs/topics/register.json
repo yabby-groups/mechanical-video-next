@@ -466,6 +466,18 @@
       "title": "12 月 12 日双平台运营复盘",
       "location": "../plans/operations-growth-review-20261212-evening.md",
       "finding": "用作品后台及首发时间核对已发布主题，作品数据保留平台和龄期。"
+    },
+    "mixer_manufacturer": {
+      "kind": "manufacturer",
+      "title": "Concrete mixer truck",
+      "location": "https://www.xinghuotec.com/products/Construction-Equipment/Concrete-Machinery_1560163/concrete-mixer-truck.html",
+      "finding": "原厂页面说明液压滚筒、双螺旋叶片和反转卸料。"
+    },
+    "mixer_20261213": {
+      "kind": "local",
+      "title": "12 月 13 日双平台数据",
+      "location": "../plans/operations-growth-review-20261213.md",
+      "finding": "卡尺和洗衣机占抖音七天播放 64.7%。"
     }
   },
   "future": [
@@ -486,7 +498,8 @@
     "belt-tensioner",
     "selectric",
     "multi-filament",
-    "cassette-transport"
+    "cassette-transport",
+    "concrete-mixer-truck"
   ],
   "topics": [
     {
@@ -1988,8 +2001,8 @@
         "空调涡旋压缩机",
         "双涡旋盘"
       ],
-      "status": "completed",
-      "status_evidence": "2026-12-13 正式入口生成有声预演与横屏 1080p 本地候选，七镜机构检查通过，原速感知审核和平台发布待确认。详见机械领域回归报告。",
+      "status": "published",
+      "status_evidence": "2026-12-13 正式入口生成有声预演与横屏 1080p 本地候选，七镜机构检查通过。当天抖音和小红书后台确认首发，平台上传文件哈希待核。见机械作品复看与回归实验。",
       "local_film": "output/scroll-compressor/空调里这两道弯墙，怎么把冷媒挤向中央-candidate.mp4",
       "local_film_on": "2026-12-13",
       "applications": [
@@ -2035,7 +2048,10 @@
         "斜盘泵",
         "变量柱塞泵"
       ],
-      "status": "candidate",
+      "status": "published",
+      "status_evidence": "2026-12-13 抖音和小红书后台确认首发，平台上传文件哈希待核。见机械作品复看与回归实验。",
+      "local_film": "output/swashplate/发动机转速一样，挖掘机的液压泵怎么改变油量-画质优化-candidate.mp4",
+      "local_film_on": "2026-12-13",
       "applications": [
         "工程建筑",
         "工业制造"
@@ -3564,6 +3580,53 @@
         "douyin",
         "xiaohongshu"
       ]
+    },
+    {
+      "id": "concrete-mixer-truck",
+      "name": "混凝土搅拌车滚筒",
+      "aliases": [
+        "搅拌车",
+        "罐车双螺旋",
+        "混凝土搅拌车卸料"
+      ],
+      "status": "completed",
+      "status_evidence": "2026-12-13 正式入口生成 95.9 秒完整有声预演及横屏 1080p 候选。六镜独立机构求值及全片音画解码通过，感知审核待完成，尚未发布。见机械作品复看与回归实验。",
+      "local_film": "output/concrete-mixer-truck/搅拌车滚筒一反转，混凝土怎么自己爬了出来-candidate.mp4",
+      "local_film_on": "2026-12-13",
+      "applications": [
+        "工程建筑",
+        "汽车交通"
+      ],
+      "principles": [
+        "运动转换",
+        "材料成形"
+      ],
+      "question": "筒口高于筒底，换个转向后，混凝土怎么沿筒口出料？",
+      "sources": [
+        "mixer_manufacturer",
+        "mixer_20261213"
+      ],
+      "audience": "认得搅拌车、在道路或工地见过它的人",
+      "audience_evidence": "卡尺和洗衣机有本账号传播证据。搅拌车单题需求和低粉高播样本 UNKNOWN。",
+      "first_discovery": "完整车辆在卸料，筒口抬高，固定溜槽接住从高处出来的湿混凝土。",
+      "depth": [
+        "同筒双螺旋",
+        "抬起与翻落",
+        "固定参照下顺次过底",
+        "减速、停住和反转",
+        "同口装卸与施工浇筑"
+      ],
+      "technical_evidence": "原厂说明内置双螺旋和反转卸料，原创剖面示踪清楚标为料流示意。",
+      "production_risk": "须保持筒壁和叶片相位、两列交替、换向衔接、筒尾向固定接料槽的接触路径。",
+      "portfolio_role": "机械回归实验的工程车辆作品",
+      "similar": [
+        {
+          "topic": "washer-balance",
+          "overlap": "滚筒内材料连续运动",
+          "new_value": "倾斜同口装卸、双螺旋扫掠和换向输送"
+        }
+      ],
+      "understanding_difficulty": "整车卸料先建立参照，剖面依次展示抬料与轴向输送。"
     }
   ]
 }
