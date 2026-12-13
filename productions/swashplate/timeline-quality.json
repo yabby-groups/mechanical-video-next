@@ -1,0 +1,589 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "excavator",
+        "start_frame": 0,
+        "end_frame": 182,
+        "source_start_frame": 0,
+        "action_views": {
+          "excavator": 0
+        }
+      },
+      {
+        "id": "comparison",
+        "start_frame": 182,
+        "end_frame": 468,
+        "source_start_frame": 0,
+        "action_views": {
+          "comparison": 0
+        }
+      },
+      {
+        "id": "shoe",
+        "start_frame": 468,
+        "end_frame": 928,
+        "source_start_frame": 0,
+        "action_views": {
+          "shoe": 0
+        }
+      },
+      {
+        "id": "ports",
+        "start_frame": 928,
+        "end_frame": 1391,
+        "source_start_frame": 0,
+        "action_views": {
+          "ports": 0
+        }
+      },
+      {
+        "id": "stroke",
+        "start_frame": 1391,
+        "end_frame": 1685,
+        "source_start_frame": 0,
+        "action_views": {
+          "stroke": 0
+        }
+      },
+      {
+        "id": "neutral",
+        "start_frame": 1685,
+        "end_frame": 1894,
+        "source_start_frame": 0,
+        "action_views": {
+          "neutral": 0
+        }
+      },
+      {
+        "id": "cylinder",
+        "start_frame": 1894,
+        "end_frame": 2234,
+        "source_start_frame": 0,
+        "action_views": {
+          "cylinder": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 2234,
+        "end_frame": 2392,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      }
+    ],
+    "narration": [
+      {
+        "id": "part-1",
+        "text": "挖掘机抬臂，有时很快，有时又能一点点对准。发动机转得一样快，液压泵还能改变送出去的油量。把两台泵剖开，转同样一圈，你看，右边这根柱塞走得更远。",
+        "start_frame": 10,
+        "deadline_frame": 457,
+        "knowledge_ids": [
+          "excavator",
+          "comparison"
+        ],
+        "subtitles": [
+          {
+            "text": "挖掘机抬臂，有时很快，",
+            "offset_samples": 0
+          },
+          {
+            "text": "有时又能一点点对准。",
+            "offset_samples": 109467
+          },
+          {
+            "text": "发动机转得一样快，",
+            "offset_samples": 208983
+          },
+          {
+            "text": "液压泵还能改变送出去的油量。",
+            "offset_samples": 298546
+          },
+          {
+            "text": "把两台泵剖开，转同样一圈，你看，",
+            "offset_samples": 437868
+          },
+          {
+            "text": "右边这根柱塞走得更远。",
+            "offset_samples": 597093
+          }
+        ]
+      },
+      {
+        "id": "part-2",
+        "text": "差别在这块能改变角度的斜盘。轴带着缸体转，每根柱塞脚下有一只滑靴，沿着斜盘滑。走到低处，柱塞跟着退，油腔变大。转到高处，柱塞被推回去，油腔变小。",
+        "start_frame": 472,
+        "deadline_frame": 917,
+        "knowledge_ids": [
+          "shoe"
+        ],
+        "subtitles": [
+          {
+            "text": "差别在这块能改变角度的斜盘。",
+            "offset_samples": 0
+          },
+          {
+            "text": "轴带着缸体转，",
+            "offset_samples": 136884
+          },
+          {
+            "text": "每根柱塞脚下有一只滑靴，沿着斜盘滑。",
+            "offset_samples": 205326
+          },
+          {
+            "text": "走到低处，柱塞跟着退，油腔变大。",
+            "offset_samples": 381320
+          },
+          {
+            "text": "转到高处，柱塞被推回去，油腔变小。",
+            "offset_samples": 537759
+          }
+        ]
+      },
+      {
+        "id": "part-3",
+        "text": "吸油和排油，靠缸体背后的配流盘分开。它留着两道弯口。油腔变大时，缸孔转到蓝色的入口。油腔缩小时，缸孔转到橙色的出口。每根柱塞都是这样轮着来。",
+        "start_frame": 932,
+        "deadline_frame": 1380,
+        "knowledge_ids": [
+          "ports"
+        ],
+        "subtitles": [
+          {
+            "text": "吸油和排油，靠缸体背后的配流盘分开。",
+            "offset_samples": 0
+          },
+          {
+            "text": "它留着两道弯口。油腔变大时，",
+            "offset_samples": 182181
+          },
+          {
+            "text": "缸孔转到蓝色的入口。油腔缩小时，",
+            "offset_samples": 323877
+          },
+          {
+            "text": "缸孔转到橙色的出口。",
+            "offset_samples": 485815
+          },
+          {
+            "text": "每根柱塞都是这样轮着来。",
+            "offset_samples": 587026
+          }
+        ]
+      },
+      {
+        "id": "part-4",
+        "text": "现在只改斜盘的角度。斜一点，滑靴绕一圈碰到的高低差就更大，柱塞每次推走的油也更多。把斜盘放平，缸体还在转，柱塞已经没有来回的行程。理想情况下，这时几乎不往外送油。",
+        "start_frame": 1395,
+        "deadline_frame": 1883,
+        "knowledge_ids": [
+          "stroke",
+          "neutral"
+        ],
+        "subtitles": [
+          {
+            "text": "现在只改斜盘的角度。斜一点，",
+            "offset_samples": 0
+          },
+          {
+            "text": "滑靴绕一圈碰到的高低差就更大，",
+            "offset_samples": 133404
+          },
+          {
+            "text": "柱塞每次推走的油也更多。把斜盘放平，",
+            "offset_samples": 276338
+          },
+          {
+            "text": "缸体还在转，",
+            "offset_samples": 447858
+          },
+          {
+            "text": "柱塞已经没有来回的行程。",
+            "offset_samples": 520000
+          },
+          {
+            "text": "理想情况下，这时几乎不往外送油。",
+            "offset_samples": 619378
+          }
+        ]
+      },
+      {
+        "id": "part-5",
+        "text": "这就把转速和每圈的油量分开了。回到大臂，假设负载和阀的开度相同，送进同一只油缸的油越多，活塞杆伸出去就越快。泵里的斜盘动了一点，到了挖斗尖上，就成了一次看得见的速度变化。",
+        "start_frame": 1898,
+        "deadline_frame": 2357,
+        "knowledge_ids": [
+          "cylinder",
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "这就把转速和每圈的油量分开了。",
+            "offset_samples": 0
+          },
+          {
+            "text": "回到大臂，假设负载和阀的开度相同，",
+            "offset_samples": 128075
+          },
+          {
+            "text": "送进同一只油缸的油越多，",
+            "offset_samples": 273227
+          },
+          {
+            "text": "活塞杆伸出去就越快。",
+            "offset_samples": 375688
+          },
+          {
+            "text": "泵里的斜盘动了一点，到了挖斗尖上，",
+            "offset_samples": 461071
+          },
+          {
+            "text": "就成了一次看得见的速度变化。",
+            "offset_samples": 606223
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "excavator",
+        "start_frame": 0,
+        "end_frame": 182,
+        "source_start_frame": 0,
+        "source": {
+          "path": "quality_revision.py",
+          "sha256": "0121c00a3810bac68bbb49f32cc49572b7a50ccebcbde7c32bcdbabcb7a455ae"
+        },
+        "start_state": "excavator",
+        "end_state": "挖掘机举臂与细调，引出泵内同转速的对照。",
+        "curve": "同一起始角度，两档举臂速度",
+        "constraints": "单泵原理模型，轴向尺寸与斜盘角用于示意。忽略泄漏、过渡槽、控制回路与压力波动。"
+      },
+      {
+        "id": "comparison",
+        "start_frame": 182,
+        "end_frame": 468,
+        "source_start_frame": 0,
+        "source": {
+          "path": "quality_revision.py",
+          "sha256": "0121c00a3810bac68bbb49f32cc49572b7a50ccebcbde7c32bcdbabcb7a455ae"
+        },
+        "start_state": "comparison",
+        "end_state": "转轴同步，大斜角一侧的柱塞移动更远。",
+        "curve": "统一的缸体角与斜盘位姿函数",
+        "constraints": "单泵原理模型，轴向尺寸与斜盘角用于示意。忽略泄漏、过渡槽、控制回路与压力波动。"
+      },
+      {
+        "id": "shoe",
+        "start_frame": 468,
+        "end_frame": 928,
+        "source_start_frame": 0,
+        "source": {
+          "path": "quality_revision.py",
+          "sha256": "0121c00a3810bac68bbb49f32cc49572b7a50ccebcbde7c32bcdbabcb7a455ae"
+        },
+        "start_state": "shoe",
+        "end_state": "滑靴贴着斜盘，在一圈内顺次经过低点与高点。",
+        "curve": "统一的缸体角与斜盘位姿函数",
+        "constraints": "单泵原理模型，轴向尺寸与斜盘角用于示意。忽略泄漏、过渡槽、控制回路与压力波动。"
+      },
+      {
+        "id": "ports",
+        "start_frame": 928,
+        "end_frame": 1391,
+        "source_start_frame": 0,
+        "source": {
+          "path": "quality_revision.py",
+          "sha256": "0121c00a3810bac68bbb49f32cc49572b7a50ccebcbde7c32bcdbabcb7a455ae"
+        },
+        "start_state": "ports",
+        "end_state": "固定配流盘把扩张油腔接向入口，把收缩油腔接向出口。",
+        "curve": "从滑靴镜连续跟踪同一缸孔，机位抬到配流盘正上方",
+        "constraints": "单泵原理模型，轴向尺寸与斜盘角用于示意。忽略泄漏、过渡槽、控制回路与压力波动。"
+      },
+      {
+        "id": "stroke",
+        "start_frame": 1391,
+        "end_frame": 1685,
+        "source_start_frame": 0,
+        "source": {
+          "path": "quality_revision.py",
+          "sha256": "0121c00a3810bac68bbb49f32cc49572b7a50ccebcbde7c32bcdbabcb7a455ae"
+        },
+        "start_state": "stroke",
+        "end_state": "斜盘角改变工作行程及每转理论排量。",
+        "curve": "统一的缸体角与斜盘位姿函数",
+        "constraints": "单泵原理模型，轴向尺寸与斜盘角用于示意。忽略泄漏、过渡槽、控制回路与压力波动。"
+      },
+      {
+        "id": "neutral",
+        "start_frame": 1685,
+        "end_frame": 1894,
+        "source_start_frame": 0,
+        "source": {
+          "path": "quality_revision.py",
+          "sha256": "0121c00a3810bac68bbb49f32cc49572b7a50ccebcbde7c32bcdbabcb7a455ae"
+        },
+        "start_state": "neutral",
+        "end_state": "斜盘到零角，缸体仍转，柱塞轴向往复消失。",
+        "curve": "缸体保持匀速，斜盘先放平并观察轴向行程归零",
+        "constraints": "单泵原理模型，轴向尺寸与斜盘角用于示意。忽略泄漏、过渡槽、控制回路与压力波动。"
+      },
+      {
+        "id": "cylinder",
+        "start_frame": 1894,
+        "end_frame": 2234,
+        "source_start_frame": 0,
+        "source": {
+          "path": "quality_revision.py",
+          "sha256": "0121c00a3810bac68bbb49f32cc49572b7a50ccebcbde7c32bcdbabcb7a455ae"
+        },
+        "start_state": "cylinder",
+        "end_state": "相同油缸和工况下，比较实际进入油缸的流量和伸杆速度。",
+        "curve": "统一的缸体角与斜盘位姿函数",
+        "constraints": "单泵原理模型，轴向尺寸与斜盘角用于示意。忽略泄漏、过渡槽、控制回路与压力波动。"
+      },
+      {
+        "id": "return",
+        "start_frame": 2234,
+        "end_frame": 2392,
+        "source_start_frame": 0,
+        "source": {
+          "path": "quality_revision.py",
+          "sha256": "0121c00a3810bac68bbb49f32cc49572b7a50ccebcbde7c32bcdbabcb7a455ae"
+        },
+        "start_state": "return",
+        "end_state": "用挖掘机斗尖的移动收束到开场的精细定位。",
+        "curve": "统一的缸体角与斜盘位姿函数",
+        "constraints": "单泵原理模型，轴向尺寸与斜盘角用于示意。忽略泄漏、过渡槽、控制回路与压力波动。"
+      }
+    ],
+    "frame_count": 2392
+  },
+  "creative": {
+    "question": "发动机转速一样，挖掘机的液压泵怎么改变油量",
+    "phenomenon": "转速相同，斜盘角度不同，柱塞往复行程和每转排量随之改变。",
+    "decision": "从同速的两根柱塞入手，追滑靴和配流口，再比较归零和液压缸的可见结果。",
+    "research": {
+      "path": "research.md",
+      "sha256": "bdc8309e68ec0cb660de8f6f3f60c020e0855f950af75045a269fce35268e374"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "1f2429735587398d80498a6970d3d375782a1cf3711c7f576e0b87a59087785f"
+    },
+    "topic_selection": {
+      "decision": {
+        "topic": "swashplate",
+        "mode": "exploration",
+        "primary_platform": "douyin",
+        "decided_at": "2026-12-13T12:57:06.902423+08:00",
+        "evidence_ids": [
+          "ops",
+          "douyin",
+          "research"
+        ],
+        "operating_goal": {
+          "stage": "机械核心回归实验",
+          "objective": "扩大同龄新作品传播并恢复关注转化",
+          "core_audience_evidence": "卡尺与脱水贡献七天约61%播放。皂液泵2030播归因9关注，CoreXY累计23455播归因37关注。",
+          "metric": "抖音同龄播放、作品归因关注及千播归因关注",
+          "reason": "用可直接比较的同速双泵，延续流体和精密机构的三维解释。",
+          "evidence_ids": [
+            "ops",
+            "douyin",
+            "research"
+          ]
+        },
+        "supporting_observations": [
+          {
+            "platform": "xiaohongshu",
+            "finding": "鲁珀特之泪252看、12关注、14收藏，保留平台独立的科学延伸价值和后续验证。",
+            "evidence_ids": [
+              "xhs"
+            ]
+          }
+        ],
+        "stock_hypothesis": "承接皂液泵的吸入和挤出，以及卡尺的可见因果",
+        "growth_hypothesis": "挖掘机操作者和设备观众看到同速流量变化",
+        "verification": "抖音约24、72、168小时观察同龄播放、非粉触达、留存、分享、归因关注与千播归因关注。",
+        "uncertainty": "抖音实时发现未取到。同题需求、低粉高传播和转粉为 UNKNOWN。",
+        "portfolio": [
+          {
+            "topic": "swashplate",
+            "role": "core",
+            "stock_hypothesis": "承接皂液泵的吸入和挤出，以及卡尺的可见因果",
+            "growth_hypothesis": "挖掘机操作者和设备观众看到同速流量变化",
+            "mechanical_discovery": "斜盘角改变单次行程，同转速下每转排量改变",
+            "verification": "抖音约24、72、168小时观察同龄播放、非粉触达、留存、分享、归因关注与千播归因关注。"
+          },
+          {
+            "topic": "synchronizer",
+            "role": "core",
+            "stock_hypothesis": "承接棘轮与精密配合题材",
+            "growth_hypothesis": "手动挡用户有换挡体验",
+            "mechanical_discovery": "摩擦先同步再进入接齿",
+            "verification": "抖音约24、72、168小时观察同龄播放、非粉触达、留存、分享、归因关注与千播归因关注。"
+          },
+          {
+            "topic": "lockstitch",
+            "role": "core",
+            "stock_hypothesis": "承接小工具内部的同周期配合",
+            "growth_hypothesis": "缝补使用者认识针与线迹",
+            "mechanical_discovery": "上、下两线在梭芯周围交织",
+            "verification": "抖音约24、72、168小时观察同龄播放、非粉触达、留存、分享、归因关注与千播归因关注。"
+          }
+        ],
+        "compared": [
+          {
+            "topic": "swashplate",
+            "content": "斜盘角改变单次行程，同转速下每转排量改变",
+            "feasibility": "原厂样本和几何支持原创教学剖面",
+            "disposition": "立项"
+          },
+          {
+            "topic": "synchronizer",
+            "content": "摩擦先同步再进入接齿",
+            "feasibility": "待补同型锁止和接合阶段",
+            "disposition": "候选"
+          },
+          {
+            "topic": "lockstitch",
+            "content": "上、下两线在梭芯周围交织",
+            "feasibility": "待补同型旋梭和针的连续相位",
+            "disposition": "候选"
+          }
+        ],
+        "discovery": {
+          "candidate": {
+            "path": "discovery.json",
+            "sha256": "dbf2805683e335470eba73c3a845586ca5e45242c2ff79084c52e2ca935b70d6"
+          },
+          "signals": {},
+          "origin": "account_extension"
+        }
+      },
+      "account_evidence": {
+        "path": "account-evidence.json",
+        "sha256": "3c2a38e662b8b2b7c7635837f6bac41d29acc14ce8ed12492022051234e19c65"
+      }
+    },
+    "discoveries": [
+      {
+        "id": "excavator",
+        "discovery": "挖掘机举臂与细调，引出泵内同转速的对照。",
+        "relevance": "挖掘机举臂与细调，引出泵内同转速的对照。",
+        "limitations": "单泵原理模型，轴向尺寸与斜盘角用于示意。忽略泄漏、过渡槽、控制回路与压力波动。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "bdc8309e68ec0cb660de8f6f3f60c020e0855f950af75045a269fce35268e374",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      },
+      {
+        "id": "comparison",
+        "discovery": "转轴同步，大斜角一侧的柱塞移动更远。",
+        "relevance": "转轴同步，大斜角一侧的柱塞移动更远。",
+        "limitations": "单泵原理模型，轴向尺寸与斜盘角用于示意。忽略泄漏、过渡槽、控制回路与压力波动。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "bdc8309e68ec0cb660de8f6f3f60c020e0855f950af75045a269fce35268e374",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      },
+      {
+        "id": "shoe",
+        "discovery": "滑靴贴着斜盘，在一圈内顺次经过低点与高点。",
+        "relevance": "滑靴贴着斜盘，在一圈内顺次经过低点与高点。",
+        "limitations": "单泵原理模型，轴向尺寸与斜盘角用于示意。忽略泄漏、过渡槽、控制回路与压力波动。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "bdc8309e68ec0cb660de8f6f3f60c020e0855f950af75045a269fce35268e374",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      },
+      {
+        "id": "ports",
+        "discovery": "固定配流盘把扩张油腔接向入口，把收缩油腔接向出口。",
+        "relevance": "固定配流盘把扩张油腔接向入口，把收缩油腔接向出口。",
+        "limitations": "单泵原理模型，轴向尺寸与斜盘角用于示意。忽略泄漏、过渡槽、控制回路与压力波动。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "bdc8309e68ec0cb660de8f6f3f60c020e0855f950af75045a269fce35268e374",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      },
+      {
+        "id": "stroke",
+        "discovery": "斜盘角改变工作行程及每转理论排量。",
+        "relevance": "斜盘角改变工作行程及每转理论排量。",
+        "limitations": "单泵原理模型，轴向尺寸与斜盘角用于示意。忽略泄漏、过渡槽、控制回路与压力波动。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "bdc8309e68ec0cb660de8f6f3f60c020e0855f950af75045a269fce35268e374",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      },
+      {
+        "id": "neutral",
+        "discovery": "斜盘到零角，缸体仍转，柱塞轴向往复消失。",
+        "relevance": "斜盘到零角，缸体仍转，柱塞轴向往复消失。",
+        "limitations": "单泵原理模型，轴向尺寸与斜盘角用于示意。忽略泄漏、过渡槽、控制回路与压力波动。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "bdc8309e68ec0cb660de8f6f3f60c020e0855f950af75045a269fce35268e374",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      },
+      {
+        "id": "cylinder",
+        "discovery": "相同油缸和工况下，比较实际进入油缸的流量和伸杆速度。",
+        "relevance": "相同油缸和工况下，比较实际进入油缸的流量和伸杆速度。",
+        "limitations": "单泵原理模型，轴向尺寸与斜盘角用于示意。忽略泄漏、过渡槽、控制回路与压力波动。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "bdc8309e68ec0cb660de8f6f3f60c020e0855f950af75045a269fce35268e374",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "用挖掘机斗尖的移动收束到开场的精细定位。",
+        "relevance": "用挖掘机斗尖的移动收束到开场的精细定位。",
+        "limitations": "单泵原理模型，轴向尺寸与斜盘角用于示意。忽略泄漏、过渡槽、控制回路与压力波动。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "bdc8309e68ec0cb660de8f6f3f60c020e0855f950af75045a269fce35268e374",
+            "source": "research.md",
+            "position": "机械证据"
+          }
+        ]
+      }
+    ]
+  },
+  "sounds": []
+}
