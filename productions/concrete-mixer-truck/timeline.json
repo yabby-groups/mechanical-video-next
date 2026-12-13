@@ -268,7 +268,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "d9c95644b8fe4d228b712a5e4cd7601db4e7e4f29fff326db83716859fe76ed8"
+          "sha256": "01b43009bbc9f4091602a43bab879fb1b1da5866185db13d7dc92bae0ddd3a37"
         },
         "start_state": "tail",
         "end_state": "车尾抬高的滚筒口正在落料，固定溜槽接住混凝土。",
@@ -282,7 +282,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "d9c95644b8fe4d228b712a5e4cd7601db4e7e4f29fff326db83716859fe76ed8"
+          "sha256": "01b43009bbc9f4091602a43bab879fb1b1da5866185db13d7dc92bae0ddd3a37"
         },
         "start_state": "section",
         "end_state": "整套双螺旋贴着筒壁转，延伸到同一个筒口。",
@@ -296,7 +296,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "d9c95644b8fe4d228b712a5e4cd7601db4e7e4f29fff326db83716859fe76ed8"
+          "sha256": "01b43009bbc9f4091602a43bab879fb1b1da5866185db13d7dc92bae0ddd3a37"
         },
         "start_state": "tumble",
         "end_state": "叶片拨起筒底料团，料团脱离叶片并落回。",
@@ -310,7 +310,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "d9c95644b8fe4d228b712a5e4cd7601db4e7e4f29fff326db83716859fe76ed8"
+          "sha256": "01b43009bbc9f4091602a43bab879fb1b1da5866185db13d7dc92bae0ddd3a37"
         },
         "start_state": "inward",
         "end_state": "同一条螺旋依次扫过几个固定底点，过底位置朝车头。",
@@ -324,7 +324,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "d9c95644b8fe4d228b712a5e4cd7601db4e7e4f29fff326db83716859fe76ed8"
+          "sha256": "01b43009bbc9f4091602a43bab879fb1b1da5866185db13d7dc92bae0ddd3a37"
         },
         "start_state": "reverse",
         "end_state": "同一构图中滚筒减速、停顿并反转，过底位置开始朝车尾。",
@@ -338,7 +338,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "d9c95644b8fe4d228b712a5e4cd7601db4e7e4f29fff326db83716859fe76ed8"
+          "sha256": "01b43009bbc9f4091602a43bab879fb1b1da5866185db13d7dc92bae0ddd3a37"
         },
         "start_state": "exit",
         "end_state": "料经过筒口落到固定槽中并滑入工地模框。",
@@ -354,11 +354,11 @@
     "decision": "以车架为参照观察出料，再固定剖视比较同一螺旋的两个方向。",
     "research": {
       "path": "research.md",
-      "sha256": "b6d729cbb2a2a3446d77526e4aeb2f60ce6e257badadd07394fc3fff90875f73"
+      "sha256": "daaebf43d61cb1cfe4f08c01aad3cccfe550015461da9f413e4e95a55f6cdf4c"
     },
     "treatment": {
       "path": "treatment.md",
-      "sha256": "67400a3396c58b4ea487909be45cdc35f290dc439b9af32b095f3f951f897a0f"
+      "sha256": "3965bc084879c4d683a901ac47cebb7b9e0641a3a12aca0842332e1af6ae012c"
     },
     "discoveries": [
       {
@@ -369,7 +369,7 @@
         "evidence": [
           {
             "path": "research.md",
-            "sha256": "b6d729cbb2a2a3446d77526e4aeb2f60ce6e257badadd07394fc3fff90875f73",
+            "sha256": "daaebf43d61cb1cfe4f08c01aad3cccfe550015461da9f413e4e95a55f6cdf4c",
             "source": "research.md",
             "position": "机械证据"
           }
@@ -383,7 +383,7 @@
         "evidence": [
           {
             "path": "research.md",
-            "sha256": "b6d729cbb2a2a3446d77526e4aeb2f60ce6e257badadd07394fc3fff90875f73",
+            "sha256": "daaebf43d61cb1cfe4f08c01aad3cccfe550015461da9f413e4e95a55f6cdf4c",
             "source": "research.md",
             "position": "机械证据"
           }
@@ -397,7 +397,7 @@
         "evidence": [
           {
             "path": "research.md",
-            "sha256": "b6d729cbb2a2a3446d77526e4aeb2f60ce6e257badadd07394fc3fff90875f73",
+            "sha256": "daaebf43d61cb1cfe4f08c01aad3cccfe550015461da9f413e4e95a55f6cdf4c",
             "source": "research.md",
             "position": "机械证据"
           }
@@ -411,7 +411,7 @@
         "evidence": [
           {
             "path": "research.md",
-            "sha256": "b6d729cbb2a2a3446d77526e4aeb2f60ce6e257badadd07394fc3fff90875f73",
+            "sha256": "daaebf43d61cb1cfe4f08c01aad3cccfe550015461da9f413e4e95a55f6cdf4c",
             "source": "research.md",
             "position": "机械证据"
           }
@@ -425,7 +425,7 @@
         "evidence": [
           {
             "path": "research.md",
-            "sha256": "b6d729cbb2a2a3446d77526e4aeb2f60ce6e257badadd07394fc3fff90875f73",
+            "sha256": "daaebf43d61cb1cfe4f08c01aad3cccfe550015461da9f413e4e95a55f6cdf4c",
             "source": "research.md",
             "position": "机械证据"
           }
@@ -439,7 +439,7 @@
         "evidence": [
           {
             "path": "research.md",
-            "sha256": "b6d729cbb2a2a3446d77526e4aeb2f60ce6e257badadd07394fc3fff90875f73",
+            "sha256": "daaebf43d61cb1cfe4f08c01aad3cccfe550015461da9f413e4e95a55f6cdf4c",
             "source": "research.md",
             "position": "机械证据"
           }
