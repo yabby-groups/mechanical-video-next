@@ -129,10 +129,12 @@ def mats():
         "glass": surface("Smoked blue windscreen", (.035, .123, .16), .56, .16),
         "red": surface("Red reflectors", (.61, .043, .021), .23, .32),
         "blade": surface("Blue steel blade face", (.068, .31, .36), .45, .27),
+        "marked_blade": surface("Ochre steel blade face", (.54, .25, .065), .27, .34),
         "cut": surface("Bright cut edge", (.78, .43, .13), .55, .26),
         "load": surface("Wet aggregate", (.38, .355, .305), .04, .64,
                         grain=(8, 8, 8), grain_colors=((.16, .151, .132), (.61, .565, .495)), bump=.075),
         "tracer": surface("Light aggregate tracer", (.73, .55, .32), .07, .52),
+        "tracer_accent": surface("Ochre tracing aggregate", (.95, .51, .075), .04, .57),
         "ground": surface("Construction pad", (.132, .183, .183), .06, .78,
                           grain=(2, 2, 2), grain_colors=((.095, .137, .145), (.23, .27, .25)), bump=.042),
         "timber": surface("Formwork", (.27, .17, .092), .05, .61),
@@ -190,7 +192,7 @@ def truck(mat, visible=True):
     chute("Loading hopper trough", *hopper, .52, .29, mat["steel"])
 
 
-def mixer(mat, cutaway):
+def mixer(mat, cutaway, tail_view):
     axis = new_empty("Inclined mixer axis")
     axis.location.z = DRUM_Z
     axis.rotation_euler.y = -TILT
@@ -198,11 +200,19 @@ def mixer(mat, cutaway):
     rotor.parent = axis
     if cutaway:
         begin, end = pi * .92, pi * 2.01
-        shell = lathe("Sectioned far side of drum", PROFILE, begin, end, mat["dark"])
+        section_profile = PROFILE
+        if tail_view:
+            seam = (.53, radius(.53))
+            section_profile = (seam, *PROFILE[3:])
+            sleeve = lathe("Forward drum exterior", ((-2.40, 0), *PROFILE[:3], seam),
+                           0, tau, mat["orange"])
+            sleeve.parent = rotor
+            sleeve.modifiers.new("Wall thickness", "SOLIDIFY").thickness = .047
+        shell = lathe("Sectioned far side of drum", section_profile, begin, end, mat["dark"])
         shell.parent = axis
         shell.modifiers.new("Wall thickness", "SOLIDIFY").thickness = .047
         for angle in (begin, end):
-            for (x0, r0), (x1, r1) in zip(PROFILE, PROFILE[1:]):
+            for (x0, r0), (x1, r1) in zip(section_profile, section_profile[1:]):
                 cylinder("Fixed cut edge", radial(x0, angle, r0), radial(x1, angle, r1),
                          .024, mat["cut"], to=axis)
     else:
@@ -238,7 +248,8 @@ def mixer(mat, cutaway):
             points.extend((radial(x, phi, radius(x) + .006),
                            radial(x, phi + .09, radius(x) - thick)))
         faces = [(j, j + 2, j + 3, j + 1) for j in range(0, len(points) - 2, 2)]
-        blade = mesh(f"Helical blade {blade_index + 1}", points, faces, mat["blade"], True)
+        blade_material = mat["marked_blade"] if blade_index == 0 else mat["blade"]
+        blade = mesh(f"Helical blade {blade_index + 1}", points, faces, blade_material, True)
         blade.parent = rotor
         blade.modifiers.new("Welded plate thickness", "SOLIDIFY").thickness = .052
         edge = []
@@ -247,8 +258,7 @@ def mixer(mat, cutaway):
             r = radius(x) - min(.41, radius(x) * .42)
             phi = PITCH * x + blade_index * pi + .09
             edge.extend((radial(x, phi, r), radial(x, phi, r + .042)))
-        rim_material = mat["steel"] if blade_index == 0 else mat["blade"]
-        mesh("Blade rim", edge, faces, rim_material, True).parent = rotor
+        mesh("Blade rim", edge, faces, blade_material, True).parent = rotor
     return rotor
 
 
@@ -347,16 +357,17 @@ def build(shot, duration, angles, preview):
     scene.render.fps = 30
     studio_world(scene, (.38, .48, .57), .42)
     mat = mats()
-    cutaway = 1 <= shot <= 4
+    cutaway = shot != 0
+    tail_view = shot == 5
     truck(mat)
     worksite(mat)
-    rotor = mixer(mat, cutaway)
+    rotor = mixer(mat, cutaway, tail_view)
     rng = Random(129)
     spill = []
     bed = []
     tracked = []
     stream = None
-    if not cutaway:
+    if not cutaway or tail_view:
         stream = concrete_stream(mat["load"])
         for i in range(27):
             size = tuple(rng.uniform(*bounds) for bounds in ((.045, .11), (.041, .095), (.025, .065)))
@@ -364,14 +375,17 @@ def build(shot, duration, angles, preview):
         for i in range(22):
             grain = stone("Concrete already in form", mat["load"], (.16, .13, .08), rng)
             grain.location = (5.12 + rng.random() * .64, -.57 + rng.random() * .74, .24 + rng.random() * .04)
-    else:
+    if cutaway:
+        # Use the same source distribution even where the external stream is present.
+        rng = Random(129)
         for i in range(58):
             size = (rng.uniform(.155, .28), rng.uniform(.17, .30), rng.uniform(.12, .23))
             obj = stone("Wet concrete at bottom", mat["load"], size, rng)
             bed.append((obj, rng.uniform(-2.07, 2.43), rng.uniform(-.32, .34), rng.random()))
         for i in range(13):
             scale = (rng.uniform(.067, .14), rng.uniform(.061, .14), rng.uniform(.064, .095))
-            tracked.append((stone("Representative lifted concrete", mat["tracer"], scale, rng),
+            material = mat["tracer_accent"] if i < 4 and shot >= 3 else mat["tracer"]
+            tracked.append((stone("Representative lifted concrete", material, scale, rng),
                             rng.uniform(-.16, .16), rng.uniform(-.12, .12)))
 
     fiducials = []
@@ -379,8 +393,8 @@ def build(shot, duration, angles, preview):
         for x in (-1.5, -.55, .4, 1.35, 2.25):
             point = world(x, -.72, -radius(x) + .15)
             rod = cylinder("Fixed axial reference", point + Vector((0, -.13, 0)), point,
-                           .033, mat["mark"], sides=12)
-            marker = stone("Moving contact highlight", mat["active"], (.12, .08, .07), rng)
+                           .048, mat["mark"], sides=12)
+            marker = stone("Moving contact highlight", mat["active"], (.15, .10, .09), rng)
             fiducials.append((x, rod, marker))
 
     target, location, scale = (
@@ -447,13 +461,27 @@ def build(shot, duration, angles, preview):
             if shot == 4:
                 progress = smooth((t - 3.12) / max(.2, duration - 3.5))
                 x = -1.0 - .17 * smooth(t / 2.0) + 3.95 * progress
+            if tail_view:
+                x = 2.78
             x = min(x + axial, 2.84)
-            direction = 1. - 2. * smooth((t - 2.) / 3.12) if shot == 4 else 1.
+            direction = 1.
+            if shot == 4:
+                direction -= 2. * smooth((t - 2.) / 3.12)
+            if tail_view:
+                direction = -1.
             phase = (phi + PITCH * x) % pi / pi
             rising = phase * direction + (1. - direction) / 2.
             lift = 1.16 * max(0., min(rising / .50, (1. - rising) / .50))
             r = radius(x) - .155 + lateral * .43
-            obj.location = world(*radial(x, pi + direction * (lift + lateral), r))
+            point = world(*radial(x, pi + direction * (lift + lateral), r))
+            if tail_view:
+                # Bridge the cut from the outlet tracer to the actual stream, then let it join the pour.
+                travel = max(0., t - .18 - (axial + .16))
+                downstream = clamp((travel - .68) / 3.50)
+                stream_point = outer_path(downstream) + Vector((0, lateral, .065))
+                point = point.lerp(stream_point, smooth(travel / .68))
+                obj.hide_render = downstream >= 1.
+            obj.location = point
             obj.rotation_euler.x = .62 * phi + 6 * axial
         for x, rod, marker in fiducials:
             angle = (PITCH * x + phi) % tau - pi

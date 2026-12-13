@@ -1,9 +1,9 @@
 {
   "evidence": {
     "path": "research.md",
-    "sha256": "b6d729cbb2a2a3446d77526e4aeb2f60ce6e257badadd07394fc3fff90875f73"
+    "sha256": "daaebf43d61cb1cfe4f08c01aad3cccfe550015461da9f413e4e95a55f6cdf4c"
   },
-  "verifier_sha256": "ee3b91550cd89eb71024daf1b17936e7d5d8072be1eaf95d84f6c0b19974f23a",
+  "verifier_sha256": "fc793976a556bc83247b3ca6dc70a40d7cee4086b5c39461d7753b5f992d440a",
   "claims": {
     "helix": {
       "source": "https://www.xinghuotec.com/products/Construction-Equipment/Concrete-Machinery_1560163/concrete-mixer-truck.html",
@@ -22,7 +22,7 @@
     }
   },
   "shots": {
-    "d3d1b269e1fbd0a10a1920e21ded306c8493973e151a7e82ebe7df2e1306f58a": {
+    "47aa90707f7a856020e40bf9694dc9e416fc11675ebcc91672d0b37976c12f84": {
       "kind": "core",
       "relations": {
         "helix": {
@@ -64,7 +64,7 @@
         }
       }
     },
-    "5d9e39bbc6892feacf8c7445cf69f281446a515eeba2f4d3dae0219b3ace9661": {
+    "05858c55751f8a04ee643bf1f877b27cd6bc341e6df10ab0b2951f9c7d71b462": {
       "kind": "core",
       "relations": {
         "helix": {
@@ -90,7 +90,7 @@
         }
       }
     },
-    "137717925c68e99d8c2d1d69e6ac02a6689c46e9cda06f6994183d29cc564299": {
+    "37a7eda8d482c99a1d647f9442b0ab5bab3465b0d08ec7e6c997766c3ac361e4": {
       "kind": "core",
       "relations": {
         "helix": {
@@ -151,7 +151,7 @@
         }
       }
     },
-    "747c926a740e0906b4f5767be0cf890ed7d477764f47855f252352d1b49e0e0a": {
+    "bc541d7733d62c4ee205fb1d0e19dba58db66fb412ce8495aacd336449db8cee": {
       "kind": "core",
       "relations": {
         "helix": {
@@ -203,7 +203,7 @@
         }
       }
     },
-    "78d2c3fddcce59fe57b80de9bd48d7e59df759c7d43fb36a01655b7bad5eb418": {
+    "f4aa7456daea878bb5413fd3d086b453af2e46ab760fd6c6989927d1fe5240f4": {
       "kind": "core",
       "relations": {
         "helix": {
@@ -281,7 +281,7 @@
         }
       }
     },
-    "ef5da517ddca9a77499cf4cb542920fcc90ee7b42582f916885b147609fddcc8": {
+    "f13340ed003d169727257fa977aced0446f8ac8c27388236026860c79275717f": {
       "kind": "core",
       "relations": {
         "helix": {

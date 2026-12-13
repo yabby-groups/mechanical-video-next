@@ -22,11 +22,10 @@ def helix(scene, graph):
     pitch = remainder(angle(root1) - angle(root0), tau) / (root1.x - root0.x)
     require_range("Right-handed sweep along the inclined axis", pitch, 1.45, 1.47)
 
-    shell = scene.objects.get("Rotating steel drum")
-    if shell is None:
-        shell = scene.objects["Sectioned far side of drum"]
+    shell_names = ("Rotating steel drum", "Forward drum exterior", "Sectioned far side of drum")
+    shells = [scene.objects[name] for name in shell_names if name in scene.objects]
     profile = sorted({(round(v.co.x, 5), round(hypot(v.co.y, v.co.z), 5))
-                      for v in shell.data.vertices})
+                      for shell in shells for v in shell.data.vertices})
 
     for index in range(0, len(blades[0].data.vertices), 10):
         root, opposed = (blade.data.vertices[index].co for blade in blades)
