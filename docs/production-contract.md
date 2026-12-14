@@ -16,6 +16,8 @@ Producer 研究时，留意自己和观众各自想弄明白什么。找到值�
 
 使用 `produce --episode` 直接渲染 1920×1080、30 fps 成片。需要先看某段时，可显式指定 `--preview-shots N`。使用 CosyVoice 3.0 频道配置和 V7 配乐，按实测 PCM 编排逐句语音及字幕。已有 Blender 锁、逐镜缓存、逐句配音及局部修复路径继续支持重剪。 [制作命令](../README.md) · [正式配音](voice-direction.md) · [共享渲染](cinematic-production.md)
 
+参考学习可在联合时间轴的 `reference_learning` 中绑定带哈希的 `analysis`、`treatment` 和 `reference_principles`。实际采用的手法关联已观察参考区间、原创场景及画面镜头；渲染后生成绑定成片哈希的效果观察模板，初始为 UNKNOWN，需对照实际动态声画填写。缺少连续观看或听审时保持 UNKNOWN；模板不是观众反馈，也不是创作质量通过证明。参考研究和手法选择由本集创作需要决定，历史 Episode 无需补造研究记录。
+
 ### 机械检查
 
 现有 `mechanics-plan.json` 将讲解需要的关系绑定到对应来源及镜头。核心三维场景通过 `mechanics.evidence`、`scene_inputs` 及本集 `mechanics_review.py` 对 Blender 求值结果核实关键相对运动、接触、方向和顺序。按需要检查完整帧区间及子帧。辅助镜按实际内容记录依据。确认有错误时修复相关镜头并复查相邻切点，缓存用于复用其余镜头。 [画面诊断](qa-images.md#机械画面诊断)
