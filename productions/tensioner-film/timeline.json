@@ -1,0 +1,520 @@
+{
+  "plan": {
+    "frame_count": 2180,
+    "shots": [
+      {
+        "id": "drive",
+        "start_frame": 0,
+        "end_frame": 577,
+        "source_start_frame": 0,
+        "action_views": {
+          "drive": 0
+        }
+      },
+      {
+        "id": "pivot",
+        "start_frame": 577,
+        "end_frame": 1084,
+        "source_start_frame": 0,
+        "action_views": {
+          "pivot": 0
+        }
+      },
+      {
+        "id": "contact",
+        "start_frame": 1084,
+        "end_frame": 1640,
+        "source_start_frame": 0,
+        "action_views": {
+          "contact": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 1640,
+        "end_frame": 2180,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "drive",
+        "start_frame": 0,
+        "end_frame": 577,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "38f13f8b6b7f44c0ae34b2a73a89113e95ff244c6827bc804d5cf8de9e0638fd"
+        },
+        "start_state": "带轮与皮带同框",
+        "end_state": "观察摆臂与皮带关系",
+        "curve": "定性让位与回位",
+        "constraints": "非具体车型、非实测摆幅"
+      },
+      {
+        "id": "pivot",
+        "start_frame": 577,
+        "end_frame": 1084,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "38f13f8b6b7f44c0ae34b2a73a89113e95ff244c6827bc804d5cf8de9e0638fd"
+        },
+        "start_state": "带轮与皮带同框",
+        "end_state": "观察摆臂与皮带关系",
+        "curve": "定性让位与回位",
+        "constraints": "非具体车型、非实测摆幅"
+      },
+      {
+        "id": "contact",
+        "start_frame": 1084,
+        "end_frame": 1640,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "38f13f8b6b7f44c0ae34b2a73a89113e95ff244c6827bc804d5cf8de9e0638fd"
+        },
+        "start_state": "带轮与皮带同框",
+        "end_state": "观察摆臂与皮带关系",
+        "curve": "定性让位与回位",
+        "constraints": "非具体车型、非实测摆幅"
+      },
+      {
+        "id": "return",
+        "start_frame": 1640,
+        "end_frame": 2180,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "38f13f8b6b7f44c0ae34b2a73a89113e95ff244c6827bc804d5cf8de9e0638fd"
+        },
+        "start_state": "带轮与皮带同框",
+        "end_state": "观察摆臂与皮带关系",
+        "curve": "定性让位与回位",
+        "constraints": "非具体车型、非实测摆幅"
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "start_frame": 5,
+        "deadline_frame": 289,
+        "text": "发动机附件皮带绕过好几个轮子，把转动传给附件；其中一个轮子会随着皮带推压而摆开，它就是自动张紧器的一部分。",
+        "knowledge_ids": [
+          "drive"
+        ],
+        "subtitles": [
+          {
+            "text": "发动机附件皮带绕过好几个轮子，",
+            "offset_samples": 0
+          },
+          {
+            "text": "把转动传给附件；",
+            "offset_samples": 123894
+          },
+          {
+            "text": "其中一个轮子会随着皮带推压而摆开，",
+            "offset_samples": 189971
+          },
+          {
+            "text": "它就是自动张紧器的一部分。",
+            "offset_samples": 330385
+          }
+        ]
+      },
+      {
+        "id": "line-02",
+        "start_frame": 294,
+        "deadline_frame": 565,
+        "text": "看清这两个中心：固定在发动机上的支点，以及压着皮带的张紧轮；皮带一推，轮心便绕支点走弧线。",
+        "knowledge_ids": [
+          "drive"
+        ],
+        "subtitles": [
+          {
+            "text": "看清这两个中心：",
+            "offset_samples": 0
+          },
+          {
+            "text": "固定在发动机上的支点，",
+            "offset_samples": 74069
+          },
+          {
+            "text": "以及压着皮带的张紧轮；",
+            "offset_samples": 175915
+          },
+          {
+            "text": "皮带一推，",
+            "offset_samples": 277760
+          },
+          {
+            "text": "轮心便绕支点走弧线。",
+            "offset_samples": 324053
+          }
+        ]
+      },
+      {
+        "id": "line-03",
+        "start_frame": 582,
+        "deadline_frame": 832,
+        "text": "张紧轮装在摆臂末端，还能绕自己的轴转；摆臂负责换位置，皮带经过时则带着轮子自转。",
+        "knowledge_ids": [
+          "pivot"
+        ],
+        "subtitles": [
+          {
+            "text": "张紧轮装在摆臂末端，",
+            "offset_samples": 0
+          },
+          {
+            "text": "还能绕自己的轴转；",
+            "offset_samples": 96000
+          },
+          {
+            "text": "摆臂负责换位置，",
+            "offset_samples": 182400
+          },
+          {
+            "text": "皮带经过时则带着轮子自转。",
+            "offset_samples": 259200
+          }
+        ]
+      },
+      {
+        "id": "line-04",
+        "start_frame": 837,
+        "deadline_frame": 1072,
+        "text": "现在把皮带往外推，摆臂让开；松手后，内部弹簧把它压回来，让张紧轮再次抵住皮带背面。",
+        "knowledge_ids": [
+          "pivot"
+        ],
+        "subtitles": [
+          {
+            "text": "现在把皮带往外推，",
+            "offset_samples": 0
+          },
+          {
+            "text": "摆臂让开；",
+            "offset_samples": 78814
+          },
+          {
+            "text": "松手后，",
+            "offset_samples": 122599
+          },
+          {
+            "text": "内部弹簧把它压回来，",
+            "offset_samples": 157627
+          },
+          {
+            "text": "让张紧轮再次抵住皮带背面。",
+            "offset_samples": 245198
+          }
+        ]
+      },
+      {
+        "id": "line-05",
+        "start_frame": 1089,
+        "deadline_frame": 1373,
+        "text": "弹簧不替皮带传动力，它提供回推，让张紧器持续压住皮带；画面里的推压只是台架示意，不代表发动机真实摆幅。",
+        "knowledge_ids": [
+          "contact"
+        ],
+        "subtitles": [
+          {
+            "text": "弹簧不替皮带传动力，",
+            "offset_samples": 0
+          },
+          {
+            "text": "它提供回推，",
+            "offset_samples": 85835
+          },
+          {
+            "text": "让张紧器持续压住皮带；",
+            "offset_samples": 137336
+          },
+          {
+            "text": "画面里的推压只是台架示意，",
+            "offset_samples": 231755
+          },
+          {
+            "text": "不代表发动机真实摆幅。",
+            "offset_samples": 343341
+          }
+        ]
+      },
+      {
+        "id": "line-06",
+        "start_frame": 1378,
+        "deadline_frame": 1628,
+        "text": "皮带要绕过多个附件轮，张紧器可以随系统变化摆动；具体补偿范围取决于车型、皮带和张紧器设计。",
+        "knowledge_ids": [
+          "contact"
+        ],
+        "subtitles": [
+          {
+            "text": "皮带要绕过多个附件轮，",
+            "offset_samples": 0
+          },
+          {
+            "text": "张紧器可以随系统变化摆动；",
+            "offset_samples": 93867
+          },
+          {
+            "text": "具体补偿范围取决于车型、皮带和张紧器设计。",
+            "offset_samples": 204800
+          }
+        ]
+      },
+      {
+        "id": "line-07",
+        "start_frame": 1645,
+        "deadline_frame": 1873,
+        "text": "注意固定支点没动，轮心却走了弧线；如果轮子和支点重合，就没有这段摆臂让位的空间。",
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "注意固定支点没动，",
+            "offset_samples": 0
+          },
+          {
+            "text": "轮心却走了弧线；",
+            "offset_samples": 78192
+          },
+          {
+            "text": "如果轮子和支点重合，",
+            "offset_samples": 147696
+          },
+          {
+            "text": "就没有这段摆臂让位的空间。",
+            "offset_samples": 234576
+          }
+        ]
+      },
+      {
+        "id": "line-08",
+        "start_frame": 1878,
+        "deadline_frame": 2168,
+        "text": "刚才不是轮子逃跑，而是皮带把摆臂推开、弹簧再把它送回去；认准支点，跟着轮心看，动作就清楚了。",
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "刚才不是轮子逃跑，",
+            "offset_samples": 0
+          },
+          {
+            "text": "而是皮带把摆臂推开、弹簧再把它送回去；",
+            "offset_samples": 87527
+          },
+          {
+            "text": "认准支点，",
+            "offset_samples": 272306
+          },
+          {
+            "text": "跟着轮心看，",
+            "offset_samples": 320932
+          },
+          {
+            "text": "动作就清楚了。",
+            "offset_samples": 379283
+          }
+        ]
+      }
+    ]
+  },
+  "creative": {
+    "phenomenon": "张紧轮沿圆弧让位",
+    "question": "为什么有一个皮带轮能够移动？",
+    "decision": "跟随同一条皮带和张紧轮，先辨认固定支点，再看让位和回位。",
+    "research": {
+      "path": "research.md",
+      "sha256": "38b87b8303a0c6c622e1ce71e653aa6f21a6314b5bdf42afb6cb531093cc749e"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "9120c010f9af3e784f4352d7f413f2ac198b87176967bcfe04fc8483a6837438"
+    },
+    "discoveries": [
+      {
+        "id": "drive",
+        "discovery": "发动机附件皮带绕过好几个轮子，把转动传给附件；其中一个轮子会随着皮带推压而摆开，它就是自动张紧器的一部分。 看清这两个中心：固定在发动机上的支点，以及压着皮带的张紧轮；皮带一推，轮心便绕支点走弧线。",
+        "relevance": "附件皮带 · 位置示意",
+        "limitations": "台架和皮带路由为定性示意，不代表具体车型。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "38b87b8303a0c6c622e1ce71e653aa6f21a6314b5bdf42afb6cb531093cc749e",
+            "source": "https://www.gates.com/us/en/products/automotive-on-highway/belt-drive-components/belt-drive-pulleys-and-tensioners/drivealign-automatic-belt-tensioners/p/7808-000000-000000.html",
+            "position": "DriveAlign 产品系列"
+          }
+        ]
+      },
+      {
+        "id": "pivot",
+        "discovery": "张紧轮装在摆臂末端，还能绕自己的轴转；摆臂负责换位置，皮带经过时则带着轮子自转。 现在把皮带往外推，摆臂让开；松手后，内部弹簧把它压回来，让张紧轮再次抵住皮带背面。",
+        "relevance": "固定支点与张紧轮",
+        "limitations": "台架和皮带路由为定性示意，不代表具体车型。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "38b87b8303a0c6c622e1ce71e653aa6f21a6314b5bdf42afb6cb531093cc749e",
+            "source": "https://www.gates.com/us/en/products/automotive-on-highway/belt-drive-components/belt-drive-pulleys-and-tensioners/drivealign-automatic-belt-tensioners/p/7808-000000-000000.html",
+            "position": "DriveAlign 产品系列"
+          }
+        ]
+      },
+      {
+        "id": "contact",
+        "discovery": "弹簧不替皮带传动力，它提供回推，让张紧器持续压住皮带；画面里的推压只是台架示意，不代表发动机真实摆幅。 皮带要绕过多个附件轮，张紧器可以随系统变化摆动；具体补偿范围取决于车型、皮带和张紧器设计。",
+        "relevance": "带背接触 · 台架示意",
+        "limitations": "台架和皮带路由为定性示意，不代表具体车型。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "38b87b8303a0c6c622e1ce71e653aa6f21a6314b5bdf42afb6cb531093cc749e",
+            "source": "https://www.gates.com/us/en/products/automotive-on-highway/belt-drive-components/belt-drive-pulleys-and-tensioners/drivealign-automatic-belt-tensioners/p/7808-000000-000000.html",
+            "position": "DriveAlign 产品系列"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "注意固定支点没动，轮心却走了弧线；如果轮子和支点重合，就没有这段摆臂让位的空间。 刚才不是轮子逃跑，而是皮带把摆臂推开、弹簧再把它送回去；认准支点，跟着轮心看，动作就清楚了。",
+        "relevance": "摆臂让位与回位",
+        "limitations": "台架和皮带路由为定性示意，不代表具体车型。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "38b87b8303a0c6c622e1ce71e653aa6f21a6314b5bdf42afb6cb531093cc749e",
+            "source": "https://www.gates.com/us/en/products/automotive-on-highway/belt-drive-components/belt-drive-pulleys-and-tensioners/drivealign-automatic-belt-tensioners/p/7808-000000-000000.html",
+            "position": "DriveAlign 产品系列"
+          }
+        ]
+      }
+    ],
+    "operations": {
+      "observations": [],
+      "uncertainty": "本集独立观众理解及实发反馈 UNKNOWN。",
+      "hypothesis": "固定参照让轮心移动与轮子自转容易区分。",
+      "verification": "检查画面中的支点、轮心和带背。",
+      "shot_ids": [
+        "drive",
+        "pivot",
+        "contact",
+        "return"
+      ]
+    }
+  },
+  "pacing": {
+    "drive": {
+      "watch_task": "附件皮带 · 位置示意",
+      "camera_reason": "持续观察同一个张紧器的固定和运动部分",
+      "exit_condition": "观察摆臂与带背关系",
+      "mechanical_event": "摆臂绕固定支点运动",
+      "increments": [
+        {
+          "id": "drive-proof",
+          "discovery": "发动机附件皮带绕过好几个轮子，把转动传给附件；其中一个轮子会随着皮带推压而摆开，它就是自动张紧器的一部分。 看清这两个中心：固定在发动机上的支点，以及压着皮带的张紧轮；皮带一推，轮心便绕支点走弧线。",
+          "evidence": "research.md",
+          "knowledge_id": "drive",
+          "frames": [
+            5,
+            572
+          ],
+          "visual": {
+            "target": "附件皮带 · 位置示意",
+            "action": "跟踪皮带与带轮",
+            "payoff": "区分轮心移动和轮子自转",
+            "action_id": "drive"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "pivot": {
+      "watch_task": "固定支点与张紧轮",
+      "camera_reason": "持续观察同一个张紧器的固定和运动部分",
+      "exit_condition": "观察摆臂与带背关系",
+      "mechanical_event": "摆臂绕固定支点运动",
+      "increments": [
+        {
+          "id": "pivot-proof",
+          "discovery": "张紧轮装在摆臂末端，还能绕自己的轴转；摆臂负责换位置，皮带经过时则带着轮子自转。 现在把皮带往外推，摆臂让开；松手后，内部弹簧把它压回来，让张紧轮再次抵住皮带背面。",
+          "evidence": "research.md",
+          "knowledge_id": "pivot",
+          "frames": [
+            582,
+            1079
+          ],
+          "visual": {
+            "target": "固定支点与张紧轮",
+            "action": "跟踪皮带与带轮",
+            "payoff": "区分轮心移动和轮子自转",
+            "action_id": "pivot"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "contact": {
+      "watch_task": "带背接触 · 台架示意",
+      "camera_reason": "持续观察同一个张紧器的固定和运动部分",
+      "exit_condition": "观察摆臂与带背关系",
+      "mechanical_event": "摆臂绕固定支点运动",
+      "increments": [
+        {
+          "id": "contact-proof",
+          "discovery": "弹簧不替皮带传动力，它提供回推，让张紧器持续压住皮带；画面里的推压只是台架示意，不代表发动机真实摆幅。 皮带要绕过多个附件轮，张紧器可以随系统变化摆动；具体补偿范围取决于车型、皮带和张紧器设计。",
+          "evidence": "research.md",
+          "knowledge_id": "contact",
+          "frames": [
+            1089,
+            1635
+          ],
+          "visual": {
+            "target": "带背接触 · 台架示意",
+            "action": "跟踪皮带与带轮",
+            "payoff": "区分轮心移动和轮子自转",
+            "action_id": "contact"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "return": {
+      "watch_task": "摆臂让位与回位",
+      "camera_reason": "持续观察同一个张紧器的固定和运动部分",
+      "exit_condition": "观察摆臂与带背关系",
+      "mechanical_event": "摆臂绕固定支点运动",
+      "increments": [
+        {
+          "id": "return-proof",
+          "discovery": "注意固定支点没动，轮心却走了弧线；如果轮子和支点重合，就没有这段摆臂让位的空间。 刚才不是轮子逃跑，而是皮带把摆臂推开、弹簧再把它送回去；认准支点，跟着轮心看，动作就清楚了。",
+          "evidence": "research.md",
+          "knowledge_id": "return",
+          "frames": [
+            1645,
+            2175
+          ],
+          "visual": {
+            "target": "摆臂让位与回位",
+            "action": "跟踪皮带与带轮",
+            "payoff": "区分轮心移动和轮子自转",
+            "action_id": "return"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    }
+  }
+}

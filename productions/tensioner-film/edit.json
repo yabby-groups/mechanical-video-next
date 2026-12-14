@@ -1,0 +1,99 @@
+{
+  "title": "皮带轮为什么会让开？",
+  "output": "tensioner-film.mp4",
+  "composition": "ffmpeg",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "preview_step": 5,
+  "shots": [
+    {
+      "id": "drive",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 577,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.2,
+          3.8,
+          "附件皮带 · 位置示意"
+        ]
+      ],
+      "scene_inputs": [
+        "../belt-tensioner/scene.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "../../blender/observation_path.py"
+      ]
+    },
+    {
+      "id": "pivot",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 507,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.2,
+          3.8,
+          "固定支点与张紧轮"
+        ]
+      ],
+      "scene_inputs": [
+        "../belt-tensioner/scene.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "../../blender/observation_path.py"
+      ]
+    },
+    {
+      "id": "contact",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 556,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.2,
+          3.8,
+          "带背接触 · 台架示意"
+        ]
+      ],
+      "scene_inputs": [
+        "../belt-tensioner/scene.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "../../blender/observation_path.py"
+      ]
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 540,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.2,
+          3.8,
+          "摆臂让位与回位"
+        ]
+      ],
+      "scene_inputs": [
+        "../belt-tensioner/scene.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "../../blender/observation_path.py"
+      ]
+    }
+  ]
+}
