@@ -985,6 +985,45 @@ def select_visual_pipeline(episode, edit, *, joint_edit):
     return 1
 
 
+def reference_learning(episode, document):
+    """Bind optional observed techniques to the actual joint picture clock."""
+    learning = document.get('reference_learning')
+    if learning is None:
+        return None
+    from .viral import validate_directed_analysis, validate_reference_direction, reference_shot_map
+
+    analysis = json.loads(joint.bound(learning['analysis'], root=episode).read_text())
+    treatment = json.loads(joint.bound(learning['treatment'], root=episode).read_text())
+    validate_directed_analysis(analysis, require_techniques=True)
+    validate_reference_direction(treatment, analysis)
+    return reference_shot_map(treatment, {
+        'timeline': document['plan'],
+        'reference_principles': learning['reference_principles'],
+    })
+
+
+def reference_review_template(mapping, output, *, shot_limit=None):
+    """Create honest, media-bound placeholders for an actual sensory review."""
+    from .viral import validate_reference_effects
+
+    shots = mapping['shots'][:shot_limit]
+    shot_ids = {shot['shot_id'] for shot in shots}
+    principles = [dict(row, shot_ids=[s for s in row['shot_ids'] if s in shot_ids])
+                  for row in mapping['reference_principles']]
+    principles = [row for row in principles if row['shot_ids']]
+    scoped = dict(reference_principles=principles, shots=shots)
+    digest = filehash(output)
+    spans = {shot['shot_id']: shot['time_range'] for shot in shots}
+    effects = [dict(reference_id=row['reference_id'], technique_id=row['technique_id'],
+                    shot_id=shot, time_range=spans[shot], media_sha256=digest,
+                    status='UNKNOWN', observation='尚未对实际动态画面进行感知复查',
+                    limitation='需要实际观察本媒体及其参考片段')
+               for row in principles for shot in row['shot_ids']]
+    report = dict(media_sha256=digest, reference_effects=effects)
+    validate_reference_effects(scoped, report, digest)
+    return report
+
+
 def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_shots=None,
             allow_short=False):
     episode = Path(episode).resolve()
@@ -999,6 +1038,7 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
                                                        for y in positions.values())):
             raise ValueError('FFmpeg subtitle_center_y requires shot IDs mapped to fractions of frame height')
     document, cuts = load_joint_edit(episode, edit) if 'timeline' in edit else (None, edit['shots'])
+    reference_mapping = reference_learning(episode, document) if document is not None else None
     ending_start = edit.get('ending_start_frame')
     if ending_start is not None and (document is None or type(ending_start) is not int
                                      or not 0 <= ending_start < document['plan']['frame_count']):
@@ -1089,6 +1129,20 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
         if asset_records:
             writejson(work / 'visual-assets.json', asset_results)
         output = render_into(work, preview_shots)
+        if reference_mapping is not None:
+            review = reference_review_template(reference_mapping, output, shot_limit=preview_shots)
+            review_path = output.with_suffix(f".reference-effects-{review['media_sha256']}.json")
+            if not review_path.exists():
+                writejson(review_path, review)
+            else:
+                from .viral import validate_reference_effects
+
+                ids = {shot['shot_id'] for shot in reference_mapping['shots'][:preview_shots]}
+                rows = [dict(row, shot_ids=[shot for shot in row['shot_ids'] if shot in ids])
+                        for row in reference_mapping['reference_principles']]
+                scoped = dict(shots=reference_mapping['shots'][:preview_shots],
+                              reference_principles=[row for row in rows if row['shot_ids']])
+                validate_reference_effects(scoped, json.loads(review_path.read_text()), review['media_sha256'])
         if document is not None and preview_shots == len(cuts):
             report = json.loads(output.with_suffix('.mechanics.json').read_text())
             analysis = pacing.producer_preview(
