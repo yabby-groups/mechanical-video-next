@@ -113,8 +113,8 @@ def render(mode, duration):
             cylinder('Wheel rim', (side * .204, 0, 0), .31, .034, metal, wheel)
             block('Tread marker', (0, 0, .505), (.38, .17, .072), white, wheel)
             if brake and side < 0 and not y:
-                cylinder('Brake disc', (.26, 0, 0), .388, .034, metal, steering)
-                block('Applied brake caliper', (.25, 0, .36), (.15, .31, .24), red, steering)
+                cylinder('Brake disc', (-.23, 0, 0), .388, .034, metal, steering)
+                block('Applied brake caliper', (-.30, 0, .36), (.20, .38, .30), red, steering)
     tracks = [arc(r, col, .047, .017) for r, col in ((3.4, ice), (6.2, amber))] if bend else []
     if bend:
         for r in (2.35, 7.25):
@@ -155,7 +155,7 @@ def render(mode, duration):
             if locked:
                 radii[:2] = [4.8, 4.8]
             rotations = [r * theta / .54 for r in radii]
-            target, offset, scale = Vector((3.45, 3.12, .05)), Vector((.05, -.38, 17)), 12.1
+            target, offset, scale = Vector((3.0, 3.0, .05)), Vector((.05, -.38, 17)), 16.0
         else:
             launch = max(0, min(1, (t - .36) / .56))
             travel = 5.4 * launch**1.45 if (locked or brake) else 0
