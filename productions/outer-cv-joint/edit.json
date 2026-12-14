@@ -1,0 +1,160 @@
+{
+  "title": "车轮拐着弯，半轴怎么传动力？",
+  "output": "outer-cv-joint.mp4",
+  "composition": "ffmpeg",
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 5,
+  "ending_start_frame": 2645,
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "shots": [
+    {
+      "id": "steering",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 255,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": []
+    },
+    {
+      "id": "cross",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 440,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.2,
+          14.416666666666666,
+          "单十字轴 · 蓝轴匀速"
+        ]
+      ]
+    },
+    {
+      "id": "locate",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 345,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.2,
+          11.25,
+          "轮端球笼 · 教学模型"
+        ]
+      ]
+    },
+    {
+      "id": "ball-path",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 395,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.2,
+          12.916666666666666,
+          "滚道传力 · 示意"
+        ]
+      ]
+    },
+    {
+      "id": "bisect",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 560,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.2,
+          18.416666666666668,
+          "俯视 · 角平分线"
+        ]
+      ]
+    },
+    {
+      "id": "compare",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 355,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.2,
+          11.583333333333334,
+          "上方球笼 · 下方十字轴"
+        ]
+      ]
+    },
+    {
+      "id": "boot",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 295,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.2,
+          9.583333333333334,
+          "橡胶防尘套"
+        ]
+      ]
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "frames": 210,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": []
+    }
+  ]
+}

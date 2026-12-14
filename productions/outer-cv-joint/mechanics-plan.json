@@ -1,0 +1,137 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "5b690534b9ca191ab9756c1747b153c252abf9c165c320f451245d07e1358467"
+  },
+  "claims": {
+    "cv": {
+      "source": "https://doi.org/10.4271/2016-01-1135",
+      "quote": "球心在两轴的角平分面内，转轴两侧的半角相同。",
+      "expectation": "轴端相位相同，六个球心在两轴角平分面内。"
+    },
+    "cross": {
+      "source": "https://www.mathworks.com/help/sm/ref/universaljoint.html",
+      "quote": "The fluctuation increases as the bend angle increases.",
+      "expectation": "十字销与各自轴垂直，输出相位遵循单十字轴关系。"
+    },
+    "compare": {
+      "source": "https://www.mathworks.com/help/sm/ref/universaljoint.html",
+      "quote": "两套台架以相同输入速度和相同的固定夹角做比较。",
+      "expectation": "同帧输入相位及偏折角度在两台模型上相等。"
+    }
+  },
+  "shots": {
+    "d2d0a7709eaf414670f23549b5bb2db39601292a8f8b3fb183a0b9d0bbf056a6": {
+      "kind": "core",
+      "relations": {
+        "cv": {
+          "channels": [
+            "input",
+            "output",
+            "bend"
+          ]
+        }
+      }
+    },
+    "dd962f9732cb2597f766fbb5b3e1da65be5728fe85d7d4b5963ba3ae17a0aa48": {
+      "kind": "core",
+      "relations": {
+        "cross": {
+          "channels": [
+            "input",
+            "output",
+            "bend"
+          ]
+        }
+      }
+    },
+    "78c0ba70b7e73dbdc221fb44355e91a21891b8efe5ca41e929c8e1687179b930": {
+      "kind": "core",
+      "relations": {
+        "cv": {
+          "channels": [
+            "input",
+            "output",
+            "bend"
+          ]
+        }
+      }
+    },
+    "197872836b94fc8e20499f1dc9df81fad38012d8058af647562e1aaff761e554": {
+      "kind": "core",
+      "relations": {
+        "cv": {
+          "channels": [
+            "input",
+            "output",
+            "bend"
+          ]
+        }
+      }
+    },
+    "b33a9589cfcd0735f8e66058f3fda5d5253d7093c9b7817aa7d25b03af25521a": {
+      "kind": "core",
+      "relations": {
+        "cv": {
+          "channels": [
+            "input",
+            "output",
+            "bend"
+          ]
+        }
+      }
+    },
+    "6d50a327104ddc78bb0126532ae6f555f4c3a7cd9eb6b54dc8780dc79d680f70": {
+      "kind": "core",
+      "relations": {
+        "cv": {
+          "channels": [
+            "input",
+            "output",
+            "bend"
+          ]
+        },
+        "cross": {
+          "channels": [
+            "input",
+            "output",
+            "bend"
+          ]
+        },
+        "compare": {
+          "channels": [
+            "cv_input",
+            "cardan_input",
+            "cv_bend",
+            "cardan_bend"
+          ]
+        }
+      }
+    },
+    "bf11e0247a9e478f249e68edafb58b5cd330510a4fcff7a76f3e0c819a6eb69d": {
+      "kind": "core",
+      "relations": {
+        "cv": {
+          "channels": [
+            "input",
+            "output",
+            "bend"
+          ]
+        }
+      }
+    },
+    "5dd911f484e13adefea5c69f63d54dafb9d6921dfab465446e9b8ce67424f073": {
+      "kind": "core",
+      "relations": {
+        "cv": {
+          "channels": [
+            "input",
+            "output",
+            "bend"
+          ]
+        }
+      }
+    }
+  },
+  "verifier_sha256": "fbe2435a4a65ab915d8604072ee54f1a94ec15e7b151d0f1d28835e2edccf486"
+}

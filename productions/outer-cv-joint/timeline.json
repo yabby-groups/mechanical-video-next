@@ -1,0 +1,840 @@
+{
+  "plan": {
+    "frame_count": 2855,
+    "shots": [
+      {
+        "id": "steering",
+        "start_frame": 0,
+        "end_frame": 255,
+        "source_start_frame": 0,
+        "action_views": {
+          "steering": 0
+        }
+      },
+      {
+        "id": "cross",
+        "start_frame": 255,
+        "end_frame": 695,
+        "source_start_frame": 0,
+        "action_views": {
+          "cross": 0
+        }
+      },
+      {
+        "id": "locate",
+        "start_frame": 695,
+        "end_frame": 1040,
+        "source_start_frame": 0,
+        "action_views": {
+          "locate": 0
+        }
+      },
+      {
+        "id": "ball-path",
+        "start_frame": 1040,
+        "end_frame": 1435,
+        "source_start_frame": 0,
+        "action_views": {
+          "ball-path": 0
+        }
+      },
+      {
+        "id": "bisect",
+        "start_frame": 1435,
+        "end_frame": 1995,
+        "source_start_frame": 0,
+        "action_views": {
+          "bisect": 0
+        }
+      },
+      {
+        "id": "compare",
+        "start_frame": 1995,
+        "end_frame": 2350,
+        "source_start_frame": 0,
+        "action_views": {
+          "compare": 0
+        }
+      },
+      {
+        "id": "boot",
+        "start_frame": 2350,
+        "end_frame": 2645,
+        "source_start_frame": 0,
+        "action_views": {
+          "boot": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 2645,
+        "end_frame": 2855,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "steering",
+        "start_frame": 0,
+        "end_frame": 255,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "47fdba8e05ff198fbfabbf4e81c5cb3d385aa6c5a99004ab020495f6d915b381"
+        },
+        "start_state": "画面显示当前机构的朝向和相位",
+        "end_state": "轮胎自转时轮端轴改变指向",
+        "curve": "用三维求值验证画面中的轴和球心",
+        "constraints": "教学模型使用示意尺寸与固定输入速度"
+      },
+      {
+        "id": "cross",
+        "start_frame": 255,
+        "end_frame": 695,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "47fdba8e05ff198fbfabbf4e81c5cb3d385aa6c5a99004ab020495f6d915b381"
+        },
+        "start_state": "画面显示当前机构的朝向和相位",
+        "end_state": "蓝轴匀速时橙轴一圈内有两次速度波动",
+        "curve": "用三维求值验证画面中的轴和球心",
+        "constraints": "教学模型使用示意尺寸与固定输入速度"
+      },
+      {
+        "id": "locate",
+        "start_frame": 695,
+        "end_frame": 1040,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "47fdba8e05ff198fbfabbf4e81c5cb3d385aa6c5a99004ab020495f6d915b381"
+        },
+        "start_state": "画面显示当前机构的朝向和相位",
+        "end_state": "收起防尘套后露出一圈钢球",
+        "curve": "用三维求值验证画面中的轴和球心",
+        "constraints": "教学模型使用示意尺寸与固定输入速度"
+      },
+      {
+        "id": "ball-path",
+        "start_frame": 1040,
+        "end_frame": 1435,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "47fdba8e05ff198fbfabbf4e81c5cb3d385aa6c5a99004ab020495f6d915b381"
+        },
+        "start_state": "画面显示当前机构的朝向和相位",
+        "end_state": "用金球指示内滚道到外滚道的传力路径",
+        "curve": "用三维求值验证画面中的轴和球心",
+        "constraints": "教学模型使用示意尺寸与固定输入速度"
+      },
+      {
+        "id": "bisect",
+        "start_frame": 1435,
+        "end_frame": 1995,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "47fdba8e05ff198fbfabbf4e81c5cb3d385aa6c5a99004ab020495f6d915b381"
+        },
+        "start_state": "画面显示当前机构的朝向和相位",
+        "end_state": "轴夹角变化时白线保持两边半角相同",
+        "curve": "用三维求值验证画面中的轴和球心",
+        "constraints": "教学模型使用示意尺寸与固定输入速度"
+      },
+      {
+        "id": "compare",
+        "start_frame": 1995,
+        "end_frame": 2350,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "47fdba8e05ff198fbfabbf4e81c5cb3d385aa6c5a99004ab020495f6d915b381"
+        },
+        "start_state": "画面显示当前机构的朝向和相位",
+        "end_state": "同一输入速度和夹角下观察橙色输出标记",
+        "curve": "用三维求值验证画面中的轴和球心",
+        "constraints": "教学模型使用示意尺寸与固定输入速度"
+      },
+      {
+        "id": "boot",
+        "start_frame": 2350,
+        "end_frame": 2645,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "47fdba8e05ff198fbfabbf4e81c5cb3d385aa6c5a99004ab020495f6d915b381"
+        },
+        "start_state": "画面显示当前机构的朝向和相位",
+        "end_state": "褶皱防尘套包住轮端接头",
+        "curve": "用三维求值验证画面中的轴和球心",
+        "constraints": "教学模型使用示意尺寸与固定输入速度"
+      },
+      {
+        "id": "return",
+        "start_frame": 2645,
+        "end_frame": 2855,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "47fdba8e05ff198fbfabbf4e81c5cb3d385aa6c5a99004ab020495f6d915b381"
+        },
+        "start_state": "画面显示当前机构的朝向和相位",
+        "end_state": "一边转向一边继续驱动前轮",
+        "curve": "用三维求值验证画面中的轴和球心",
+        "constraints": "教学模型使用示意尺寸与固定输入速度"
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "你看，车轮一边往前滚，一边往旁边拐。",
+        "start_frame": 16,
+        "deadline_frame": 120,
+        "knowledge_ids": [
+          "steering"
+        ],
+        "subtitles": [
+          {
+            "text": "你看，车轮一边往前滚，一边往旁边拐。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "轮子背后的半轴，也得拐着弯把力送过去。",
+        "start_frame": 125,
+        "deadline_frame": 219,
+        "knowledge_ids": [
+          "steering"
+        ],
+        "subtitles": [
+          {
+            "text": "轮子背后的半轴，也得拐着弯把力送过去。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "光能拐弯还不够。换上常见的十字轴，麻烦马上就来了。",
+        "start_frame": 221,
+        "deadline_frame": 373,
+        "knowledge_ids": [
+          "cross"
+        ],
+        "subtitles": [
+          {
+            "text": "光能拐弯还不够。",
+            "offset_samples": 0
+          },
+          {
+            "text": "换上常见的十字轴，麻烦马上就来了。",
+            "offset_samples": 86400
+          }
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "蓝轴一直匀速转。看橙色标记，它在一圈里会快两次，也会慢两次。",
+        "start_frame": 374,
+        "deadline_frame": 562,
+        "knowledge_ids": [
+          "cross"
+        ],
+        "subtitles": [
+          {
+            "text": "蓝轴一直匀速转。看橙色标记，它在一圈里会快两次，",
+            "offset_samples": 0
+          },
+          {
+            "text": "也会慢两次。",
+            "offset_samples": 244800
+          }
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "角度越大，这种快一下、慢一下的变化越明显。",
+        "start_frame": 563,
+        "deadline_frame": 692,
+        "knowledge_ids": [
+          "cross"
+        ],
+        "subtitles": [
+          {
+            "text": "角度越大，这种快一下、慢一下的变化越明显。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-06",
+        "text": "前驱车常把另一种接头装在轮子里面。先把这只橡胶套拉开。",
+        "start_frame": 705,
+        "deadline_frame": 862,
+        "knowledge_ids": [
+          "locate"
+        ],
+        "subtitles": [
+          {
+            "text": "前驱车常把另一种接头装在轮子里面。",
+            "offset_samples": 0
+          },
+          {
+            "text": "先把这只橡胶套拉开。",
+            "offset_samples": 158400
+          }
+        ]
+      },
+      {
+        "id": "line-07",
+        "text": "里面这一圈，是六颗钢球。这个接头叫球笼式等速万向节。",
+        "start_frame": 864,
+        "deadline_frame": 1035,
+        "knowledge_ids": [
+          "locate"
+        ],
+        "subtitles": [
+          {
+            "text": "里面这一圈，是六颗钢球。",
+            "offset_samples": 0
+          },
+          {
+            "text": "这个接头叫球笼式等速万向节。",
+            "offset_samples": 129600
+          }
+        ]
+      },
+      {
+        "id": "line-08",
+        "text": "只盯住这颗涂成金色的球。真零件里，它夹在内滚道和外滚道之间。",
+        "start_frame": 1046,
+        "deadline_frame": 1231,
+        "knowledge_ids": [
+          "ball-path"
+        ],
+        "subtitles": [
+          {
+            "text": "只盯住这颗涂成金色的球。真零件里，",
+            "offset_samples": 0
+          },
+          {
+            "text": "它夹在内滚道和外滚道之间。",
+            "offset_samples": 178560
+          }
+        ]
+      },
+      {
+        "id": "line-09",
+        "text": "半轴转起来，内槽推钢球，钢球再推外槽，轮子就被带着转了。",
+        "start_frame": 1231,
+        "deadline_frame": 1427,
+        "knowledge_ids": [
+          "ball-path"
+        ],
+        "subtitles": [
+          {
+            "text": "半轴转起来，内槽推钢球，钢球再推外槽，",
+            "offset_samples": 0
+          },
+          {
+            "text": "轮子就被带着转了。",
+            "offset_samples": 239040
+          }
+        ]
+      },
+      {
+        "id": "line-10",
+        "text": "从上面看，两根轴一拐，球心所在的平面也跟着转。",
+        "start_frame": 1447,
+        "deadline_frame": 1588,
+        "knowledge_ids": [
+          "bisect"
+        ],
+        "subtitles": [
+          {
+            "text": "从上面看，两根轴一拐，球心所在的平面也跟着转。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-11",
+        "text": "这根白线平分两轴的夹角，球心平面跟它垂直。",
+        "start_frame": 1593,
+        "deadline_frame": 1715,
+        "knowledge_ids": [
+          "bisect"
+        ],
+        "subtitles": [
+          {
+            "text": "这根白线平分两轴的夹角，球心平面跟它垂直。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-12",
+        "text": "从球心平面看，两边对称。半轴转多少，轮端就转多少。",
+        "start_frame": 1720,
+        "deadline_frame": 1874,
+        "knowledge_ids": [
+          "bisect"
+        ],
+        "subtitles": [
+          {
+            "text": "从球心平面看，两边对称。半轴转多少，",
+            "offset_samples": 0
+          },
+          {
+            "text": "轮端就转多少。",
+            "offset_samples": 184320
+          }
+        ]
+      },
+      {
+        "id": "line-13",
+        "text": "现在给两种接头相同的夹角和转速，再看一遍输出端。",
+        "start_frame": 2003,
+        "deadline_frame": 2139,
+        "knowledge_ids": [
+          "compare"
+        ],
+        "subtitles": [
+          {
+            "text": "现在给两种接头相同的夹角和转速，再看一遍输出端。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-14",
+        "text": "十字轴的标记来回追赶。球笼这边，两头在同样的时间里转过同样的角度。",
+        "start_frame": 2144,
+        "deadline_frame": 2339,
+        "knowledge_ids": [
+          "compare"
+        ],
+        "subtitles": [
+          {
+            "text": "十字轴的标记来回追赶。球笼这边，",
+            "offset_samples": 0
+          },
+          {
+            "text": "两头在同样的时间里转过同样的角度。",
+            "offset_samples": 164160
+          }
+        ]
+      },
+      {
+        "id": "line-15",
+        "text": "外面的橡胶套跟着弯，把润滑脂留在里面，也挡住泥水和砂粒。",
+        "start_frame": 2362,
+        "deadline_frame": 2508,
+        "knowledge_ids": [
+          "boot"
+        ],
+        "subtitles": [
+          {
+            "text": "外面的橡胶套跟着弯，把润滑脂留在里面，",
+            "offset_samples": 0
+          },
+          {
+            "text": "也挡住泥水和砂粒。",
+            "offset_samples": 161280
+          }
+        ]
+      },
+      {
+        "id": "line-16",
+        "text": "这些细槽每天都在传力，得靠它护着。",
+        "start_frame": 2513,
+        "deadline_frame": 2610,
+        "knowledge_ids": [
+          "boot"
+        ],
+        "subtitles": [
+          {
+            "text": "这些细槽每天都在传力，得靠它护着。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-17",
+        "text": "方向继续往里打。动力还顺着这圈钢球，往轮子上走。",
+        "start_frame": 2657,
+        "deadline_frame": 2769,
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "方向继续往里打。动力还顺着这圈钢球，往轮子上走。",
+            "offset_samples": 0
+          }
+        ]
+      }
+    ]
+  },
+  "creative": {
+    "phenomenon": "前轮边滚边转向，轮端持续受驱动",
+    "question": "车轮拐着弯，半轴怎么传动力？",
+    "decision": "沿轮端追到钢球，再用同条件台架对照速度变化",
+    "research": {
+      "path": "research.md",
+      "sha256": "5b690534b9ca191ab9756c1747b153c252abf9c165c320f451245d07e1358467"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "8e6f98d973f02bacb0d1af75041cff2af08d7c452416efdb94101ff2d4cb7b68"
+    },
+    "discoveries": [
+      {
+        "id": "steering",
+        "discovery": "轮胎自转时轮端轴改变指向",
+        "relevance": "轮胎自转时轮端轴改变指向",
+        "limitations": "轴与球心的理想运动，真实滚道接触待核。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "5b690534b9ca191ab9756c1747b153c252abf9c165c320f451245d07e1358467",
+            "source": "https://doi.org/10.4271/2016-01-1135",
+            "position": "来源与观察边界"
+          }
+        ]
+      },
+      {
+        "id": "cross",
+        "discovery": "蓝轴匀速时橙轴一圈内有两次速度波动",
+        "relevance": "单十字轴 · 蓝轴匀速",
+        "limitations": "轴与球心的理想运动，真实滚道接触待核。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "5b690534b9ca191ab9756c1747b153c252abf9c165c320f451245d07e1358467",
+            "source": "https://www.mathworks.com/help/sm/ref/universaljoint.html",
+            "position": "来源与观察边界"
+          }
+        ]
+      },
+      {
+        "id": "locate",
+        "discovery": "收起防尘套后露出一圈钢球",
+        "relevance": "轮端球笼 · 教学模型",
+        "limitations": "轴与球心的理想运动，真实滚道接触待核。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "5b690534b9ca191ab9756c1747b153c252abf9c165c320f451245d07e1358467",
+            "source": "https://doi.org/10.4271/2016-01-1135",
+            "position": "来源与观察边界"
+          }
+        ]
+      },
+      {
+        "id": "ball-path",
+        "discovery": "用金球指示内滚道到外滚道的传力路径",
+        "relevance": "滚道传力 · 示意",
+        "limitations": "轴与球心的理想运动，真实滚道接触待核。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "5b690534b9ca191ab9756c1747b153c252abf9c165c320f451245d07e1358467",
+            "source": "https://doi.org/10.1299/transjsme.18-00381",
+            "position": "来源与观察边界"
+          }
+        ]
+      },
+      {
+        "id": "bisect",
+        "discovery": "轴夹角变化时白线保持两边半角相同",
+        "relevance": "俯视 · 角平分线",
+        "limitations": "轴与球心的理想运动，真实滚道接触待核。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "5b690534b9ca191ab9756c1747b153c252abf9c165c320f451245d07e1358467",
+            "source": "https://doi.org/10.4271/2016-01-1135",
+            "position": "来源与观察边界"
+          }
+        ]
+      },
+      {
+        "id": "compare",
+        "discovery": "同一输入速度和夹角下观察橙色输出标记",
+        "relevance": "上方球笼 · 下方十字轴",
+        "limitations": "轴与球心的理想运动，真实滚道接触待核。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "5b690534b9ca191ab9756c1747b153c252abf9c165c320f451245d07e1358467",
+            "source": "https://www.mathworks.com/help/sm/ref/universaljoint.html",
+            "position": "来源与观察边界"
+          }
+        ]
+      },
+      {
+        "id": "boot",
+        "discovery": "褶皱防尘套包住轮端接头",
+        "relevance": "橡胶防尘套",
+        "limitations": "轴与球心的理想运动，真实滚道接触待核。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "5b690534b9ca191ab9756c1747b153c252abf9c165c320f451245d07e1358467",
+            "source": "https://www.aa1car.com/library/cvjoint2.htm",
+            "position": "来源与观察边界"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "一边转向一边继续驱动前轮",
+        "relevance": "一边转向一边继续驱动前轮",
+        "limitations": "轴与球心的理想运动，真实滚道接触待核。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "5b690534b9ca191ab9756c1747b153c252abf9c165c320f451245d07e1358467",
+            "source": "https://doi.org/10.4271/2016-01-1135",
+            "position": "来源与观察边界"
+          }
+        ]
+      }
+    ],
+    "operations": {
+      "observations": [],
+      "uncertainty": "本题实发反馈和独立观众理解 UNKNOWN。",
+      "hypothesis": "先看前轮运动，容易找到轮端接头。",
+      "verification": "检查第一镜静音时的辨认与动作。",
+      "shot_ids": [
+        "steering",
+        "cross",
+        "locate",
+        "ball-path",
+        "bisect",
+        "compare",
+        "boot",
+        "return"
+      ]
+    }
+  },
+  "pacing": {
+    "steering": {
+      "watch_task": "轮胎自转时轮端轴改变指向",
+      "camera_reason": "回到开头的观察位置",
+      "exit_condition": "轮胎自转时轮端轴改变指向",
+      "mechanical_event": "轮胎自转时轮端轴改变指向",
+      "increments": [
+        {
+          "id": "steering-view",
+          "discovery": "轮胎自转时轮端轴改变指向",
+          "evidence": "research.md",
+          "knowledge_id": "steering",
+          "frames": [
+            0,
+            255
+          ],
+          "visual": {
+            "target": "前轮",
+            "action": "轮胎自转时轮端轴改变指向",
+            "payoff": "轮胎自转时轮端轴改变指向",
+            "action_id": "steering"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "cross": {
+      "watch_task": "蓝轴匀速时橙轴一圈内有两次速度波动",
+      "camera_reason": "单十字轴 · 蓝轴匀速",
+      "exit_condition": "蓝轴匀速时橙轴一圈内有两次速度波动",
+      "mechanical_event": "蓝轴匀速时橙轴一圈内有两次速度波动",
+      "increments": [
+        {
+          "id": "cross-view",
+          "discovery": "蓝轴匀速时橙轴一圈内有两次速度波动",
+          "evidence": "research.md",
+          "knowledge_id": "cross",
+          "frames": [
+            255,
+            695
+          ],
+          "visual": {
+            "target": "单十字轴 · 蓝轴匀速",
+            "action": "蓝轴匀速时橙轴一圈内有两次速度波动",
+            "payoff": "蓝轴匀速时橙轴一圈内有两次速度波动",
+            "action_id": "cross"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "locate": {
+      "watch_task": "收起防尘套后露出一圈钢球",
+      "camera_reason": "轮端球笼 · 教学模型",
+      "exit_condition": "收起防尘套后露出一圈钢球",
+      "mechanical_event": "收起防尘套后露出一圈钢球",
+      "increments": [
+        {
+          "id": "locate-view",
+          "discovery": "收起防尘套后露出一圈钢球",
+          "evidence": "research.md",
+          "knowledge_id": "locate",
+          "frames": [
+            695,
+            1040
+          ],
+          "visual": {
+            "target": "轮端球笼 · 教学模型",
+            "action": "收起防尘套后露出一圈钢球",
+            "payoff": "收起防尘套后露出一圈钢球",
+            "action_id": "locate"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "ball-path": {
+      "watch_task": "用金球指示内滚道到外滚道的传力路径",
+      "camera_reason": "滚道传力 · 示意",
+      "exit_condition": "用金球指示内滚道到外滚道的传力路径",
+      "mechanical_event": "用金球指示内滚道到外滚道的传力路径",
+      "increments": [
+        {
+          "id": "ball-path-view",
+          "discovery": "用金球指示内滚道到外滚道的传力路径",
+          "evidence": "research.md",
+          "knowledge_id": "ball-path",
+          "frames": [
+            1040,
+            1435
+          ],
+          "visual": {
+            "target": "滚道传力 · 示意",
+            "action": "用金球指示内滚道到外滚道的传力路径",
+            "payoff": "用金球指示内滚道到外滚道的传力路径",
+            "action_id": "ball-path"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "bisect": {
+      "watch_task": "轴夹角变化时白线保持两边半角相同",
+      "camera_reason": "俯视 · 角平分线",
+      "exit_condition": "轴夹角变化时白线保持两边半角相同",
+      "mechanical_event": "轴夹角变化时白线保持两边半角相同",
+      "increments": [
+        {
+          "id": "bisect-view",
+          "discovery": "轴夹角变化时白线保持两边半角相同",
+          "evidence": "research.md",
+          "knowledge_id": "bisect",
+          "frames": [
+            1435,
+            1995
+          ],
+          "visual": {
+            "target": "俯视 · 角平分线",
+            "action": "轴夹角变化时白线保持两边半角相同",
+            "payoff": "轴夹角变化时白线保持两边半角相同",
+            "action_id": "bisect"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "compare": {
+      "watch_task": "同一输入速度和夹角下观察橙色输出标记",
+      "camera_reason": "上方球笼 · 下方十字轴",
+      "exit_condition": "同一输入速度和夹角下观察橙色输出标记",
+      "mechanical_event": "同一输入速度和夹角下观察橙色输出标记",
+      "increments": [
+        {
+          "id": "compare-view",
+          "discovery": "同一输入速度和夹角下观察橙色输出标记",
+          "evidence": "research.md",
+          "knowledge_id": "compare",
+          "frames": [
+            1995,
+            2350
+          ],
+          "visual": {
+            "target": "上方球笼 · 下方十字轴",
+            "action": "同一输入速度和夹角下观察橙色输出标记",
+            "payoff": "同一输入速度和夹角下观察橙色输出标记",
+            "action_id": "compare"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "boot": {
+      "watch_task": "褶皱防尘套包住轮端接头",
+      "camera_reason": "橡胶防尘套",
+      "exit_condition": "褶皱防尘套包住轮端接头",
+      "mechanical_event": "褶皱防尘套包住轮端接头",
+      "increments": [
+        {
+          "id": "boot-view",
+          "discovery": "褶皱防尘套包住轮端接头",
+          "evidence": "research.md",
+          "knowledge_id": "boot",
+          "frames": [
+            2350,
+            2645
+          ],
+          "visual": {
+            "target": "橡胶防尘套",
+            "action": "褶皱防尘套包住轮端接头",
+            "payoff": "褶皱防尘套包住轮端接头",
+            "action_id": "boot"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "return": {
+      "watch_task": "一边转向一边继续驱动前轮",
+      "camera_reason": "回到开头的观察位置",
+      "exit_condition": "一边转向一边继续驱动前轮",
+      "mechanical_event": "一边转向一边继续驱动前轮",
+      "increments": [
+        {
+          "id": "return-view",
+          "discovery": "一边转向一边继续驱动前轮",
+          "evidence": "research.md",
+          "knowledge_id": "return",
+          "frames": [
+            2645,
+            2855
+          ],
+          "visual": {
+            "target": "前轮",
+            "action": "一边转向一边继续驱动前轮",
+            "payoff": "一边转向一边继续驱动前轮",
+            "action_id": "return"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    }
+  },
+  "speech_clock": "measured"
+}
