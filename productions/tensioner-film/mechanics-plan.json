@@ -1,0 +1,60 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "38b87b8303a0c6c622e1ce71e653aa6f21a6314b5bdf42afb6cb531093cc749e"
+  },
+  "verifier_sha256": "fa72076a1c9c38d55aaafcfc0c759e8d405468419d29e5b05aeceec452f2b6fc",
+  "claims": {
+    "pivot": {
+      "source": "https://www.gates.com/us/en/products/automotive-on-highway/belt-drive-components/belt-drive-pulleys-and-tensioners/drivealign-automatic-belt-tensioners/p/7808-000000-000000.html",
+      "quote": "弹簧使摆臂返回并对皮带背面施加张力",
+      "expectation": "摆臂和支点共轴，带轮中心保持恒定半径，带背不穿透。"
+    }
+  },
+  "shots": {
+    "225ae854539bbe16d067d91d8b7f296103f3792530d6bea1a687bd7185688adc": {
+      "kind": "core",
+      "relations": {
+        "pivot": {
+          "channels": [
+            "gap",
+            "height"
+          ]
+        }
+      }
+    },
+    "d73be48219a8b3b091c4606df5b71221fa7ee72bda2fe4eae143f0dbd205db3f": {
+      "kind": "core",
+      "relations": {
+        "pivot": {
+          "channels": [
+            "gap",
+            "height"
+          ]
+        }
+      }
+    },
+    "076052fb631cff16a00fa0c39a66bd277f3509f6985aeb360aa392fbd99b1926": {
+      "kind": "core",
+      "relations": {
+        "pivot": {
+          "channels": [
+            "gap",
+            "height"
+          ]
+        }
+      }
+    },
+    "2167ebec27031788fc64d28edede632c2c28e7324e0d962f122e2824d368c054": {
+      "kind": "core",
+      "relations": {
+        "pivot": {
+          "channels": [
+            "gap",
+            "height"
+          ]
+        }
+      }
+    }
+  }
+}
