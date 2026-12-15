@@ -1,0 +1,428 @@
+{
+  "plan": {
+    "frame_count": 2485,
+    "shots": [
+      {
+        "id": "pickup",
+        "start_frame": 0,
+        "end_frame": 154,
+        "source_start_frame": 0
+      },
+      {
+        "id": "workshop",
+        "start_frame": 154,
+        "end_frame": 510,
+        "source_start_frame": 0
+      },
+      {
+        "id": "tangent",
+        "start_frame": 510,
+        "end_frame": 677,
+        "source_start_frame": 0,
+        "action_views": {
+          "tangent": 0
+        }
+      },
+      {
+        "id": "vortex",
+        "start_frame": 677,
+        "end_frame": 986,
+        "source_start_frame": 0,
+        "action_views": {
+          "vortex": 0
+        }
+      },
+      {
+        "id": "coarse",
+        "start_frame": 986,
+        "end_frame": 1188,
+        "source_start_frame": 0,
+        "action_views": {
+          "coarse": 0
+        }
+      },
+      {
+        "id": "drop",
+        "start_frame": 1188,
+        "end_frame": 1330,
+        "source_start_frame": 0,
+        "action_views": {
+          "drop": 0
+        }
+      },
+      {
+        "id": "fine",
+        "start_frame": 1330,
+        "end_frame": 1547,
+        "source_start_frame": 0,
+        "action_views": {
+          "fine": 0
+        }
+      },
+      {
+        "id": "filter",
+        "start_frame": 1547,
+        "end_frame": 1685,
+        "source_start_frame": 0,
+        "action_views": {
+          "filter": 0
+        }
+      },
+      {
+        "id": "fibers",
+        "start_frame": 1685,
+        "end_frame": 1947,
+        "source_start_frame": 0
+      },
+      {
+        "id": "workshop-return",
+        "start_frame": 1947,
+        "end_frame": 2215,
+        "source_start_frame": 0
+      },
+      {
+        "id": "open-drum",
+        "start_frame": 2215,
+        "end_frame": 2485,
+        "source_start_frame": 0
+      }
+    ],
+    "actions": [
+      {
+        "id": "tangent",
+        "start_frame": 510,
+        "end_frame": 677,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "81ba5db6ea619d17e5081b6e24e2fcbc22da1a1685d833ebd725da187c1c28e5"
+        },
+        "start_state": "本镜的教学工况",
+        "end_state": "侧面切向入口和中心排气",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "vortex",
+        "start_frame": 677,
+        "end_frame": 986,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "81ba5db6ea619d17e5081b6e24e2fcbc22da1a1685d833ebd725da187c1c28e5"
+        },
+        "start_state": "本镜的教学工况",
+        "end_state": "近壁下行与轴线上返",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "coarse",
+        "start_frame": 986,
+        "end_frame": 1188,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "81ba5db6ea619d17e5081b6e24e2fcbc22da1a1685d833ebd725da187c1c28e5"
+        },
+        "start_state": "本镜的教学工况",
+        "end_state": "木屑离开入口后接近外壁",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "drop",
+        "start_frame": 1188,
+        "end_frame": 1330,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "81ba5db6ea619d17e5081b6e24e2fcbc22da1a1685d833ebd725da187c1c28e5"
+        },
+        "start_state": "本镜的教学工况",
+        "end_state": "木屑穿过落屑口进入桶",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "fine",
+        "start_frame": 1330,
+        "end_frame": 1547,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "81ba5db6ea619d17e5081b6e24e2fcbc22da1a1685d833ebd725da187c1c28e5"
+        },
+        "start_state": "本镜的教学工况",
+        "end_state": "中心回流可能携带细粉",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "filter",
+        "start_frame": 1547,
+        "end_frame": 1685,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "81ba5db6ea619d17e5081b6e24e2fcbc22da1a1685d833ebd725da187c1c28e5"
+        },
+        "start_state": "本镜的教学工况",
+        "end_state": "部分细灰留在滤芯的含尘面",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      }
+    ],
+    "narration": [
+      {
+        "id": "v2-01",
+        "text": "吸尘器在那头抽，木屑到了半路，怎么掉进了这只桶？",
+        "start_frame": 28,
+        "deadline_frame": 297,
+        "knowledge_ids": [
+          "v2-01"
+        ],
+        "subtitles": [
+          {
+            "text": "吸尘器在那头抽，木屑到了半路，",
+            "offset_samples": 0
+          },
+          {
+            "text": "怎么掉进了这只桶？",
+            "offset_samples": 266062
+          }
+        ]
+      },
+      {
+        "id": "v2-02",
+        "text": "顺着软管看，带木屑的空气从旁边进。排气管在中间，还往里伸了一截。",
+        "start_frame": 306,
+        "deadline_frame": 581,
+        "knowledge_ids": [
+          "v2-02"
+        ],
+        "subtitles": [
+          {
+            "text": "顺着软管看，带木屑的空气从旁边进。",
+            "offset_samples": 0
+          },
+          {
+            "text": "排气管在中间，还往里伸了一截。",
+            "offset_samples": 231384
+          }
+        ]
+      },
+      {
+        "id": "v2-03",
+        "text": "把顶盖剖开。入口贴着筒壁，气流一进来，就沿着壁转了个弯。",
+        "start_frame": 587,
+        "deadline_frame": 728,
+        "knowledge_ids": [
+          "v2-03"
+        ],
+        "subtitles": [
+          {
+            "text": "把顶盖剖开。入口贴着筒壁，气流一进来，",
+            "offset_samples": 0
+          },
+          {
+            "text": "就沿着壁转了个弯。",
+            "offset_samples": 150861
+          }
+        ]
+      },
+      {
+        "id": "v2-04",
+        "text": "再从侧面看。外面这股往下绕，到了锥筒下部，气流折回中心，往上钻进排气管。",
+        "start_frame": 735,
+        "deadline_frame": 1107,
+        "knowledge_ids": [
+          "v2-04"
+        ],
+        "subtitles": [
+          {
+            "text": "再从侧面看。外面这股往下绕，到了锥筒下部，",
+            "offset_samples": 0
+          },
+          {
+            "text": "气流折回中心，往上钻进排气管。",
+            "offset_samples": 345118
+          }
+        ]
+      },
+      {
+        "id": "v2-05",
+        "text": "粗木屑也被风推着转。可它更难跟上急转弯，容易撞上外壁，最后从锥筒底下掉出去。",
+        "start_frame": 1112,
+        "deadline_frame": 1372,
+        "knowledge_ids": [
+          "v2-05"
+        ],
+        "subtitles": [
+          {
+            "text": "粗木屑也被风推着转。可它更难跟上急转弯，",
+            "offset_samples": 0
+          },
+          {
+            "text": "容易撞上外壁，最后从锥筒底下掉出去。",
+            "offset_samples": 216447
+          }
+        ]
+      },
+      {
+        "id": "v2-06",
+        "text": "桶接住了粗屑。另一条路还在走。有些细粉能跟上回流，顺着中间的管子去了吸尘器。",
+        "start_frame": 1411,
+        "deadline_frame": 1701,
+        "knowledge_ids": [
+          "v2-06"
+        ],
+        "subtitles": [
+          {
+            "text": "桶接住了粗屑。另一条路还在走。",
+            "offset_samples": 0
+          },
+          {
+            "text": "有些细粉能跟上回流，",
+            "offset_samples": 181516
+          },
+          {
+            "text": "顺着中间的管子去了吸尘器。",
+            "offset_samples": 302526
+          }
+        ]
+      },
+      {
+        "id": "v2-07",
+        "text": "把滤芯放大看。空气穿过滤材，细灰留在纤维之间。倒出来的木屑再多，这一层也还有事做。",
+        "start_frame": 1706,
+        "deadline_frame": 2046,
+        "knowledge_ids": [
+          "v2-07"
+        ],
+        "subtitles": [
+          {
+            "text": "把滤芯放大看。空气穿过滤材，",
+            "offset_samples": 0
+          },
+          {
+            "text": "细灰留在纤维之间。倒出来的木屑再多，",
+            "offset_samples": 184185
+          },
+          {
+            "text": "这一层也还有事做。",
+            "offset_samples": 420994
+          }
+        ]
+      },
+      {
+        "id": "v2-08",
+        "text": "接上旋风桶，气路的阻力会增加。但粗屑提前落桶，留给滤芯处理的粉尘就少了一些。",
+        "start_frame": 2050,
+        "deadline_frame": 2233,
+        "knowledge_ids": [
+          "v2-08"
+        ],
+        "subtitles": [
+          {
+            "text": "接上旋风桶，气路的阻力会增加。",
+            "offset_samples": 0
+          },
+          {
+            "text": "但粗屑提前落桶，",
+            "offset_samples": 114063
+          },
+          {
+            "text": "留给滤芯处理的粉尘就少了一些。",
+            "offset_samples": 174897
+          }
+        ]
+      },
+      {
+        "id": "v2-09",
+        "text": "桌上吸走的是一堆混合物。清理时，它已经变成了两处。桶里是粗屑，滤芯上还有细灰。",
+        "start_frame": 2240,
+        "deadline_frame": 2456,
+        "knowledge_ids": [
+          "v2-09"
+        ],
+        "subtitles": [
+          {
+            "text": "桌上吸走的是一堆混合物。清理时，",
+            "offset_samples": 0
+          },
+          {
+            "text": "它已经变成了两处。桶里是粗屑，",
+            "offset_samples": 140209
+          },
+          {
+            "text": "滤芯上还有细灰。",
+            "offset_samples": 271655
+          }
+        ]
+      }
+    ]
+  },
+  "creative": {
+    "phenomenon": "一条吸尘气路把桌面的混合物留在两处。",
+    "question": "两根管怎样把木屑留在桶里？",
+    "decision": "跟随木屑和细粉，沿机器内外各看一次它们走过的路。",
+    "research": {
+      "path": "research.md",
+      "sha256": "54cd99f7557844fbf751576de50a54b7c1b7e96ddad1bd62479135f062746719"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "ae4ff110cc4aeddcf3fc25136630ce5b425fae88398b946ff28d5a2c52b5c3bb"
+    }
+  },
+  "speech_clock": "measured",
+  "sounds": [
+    {
+      "id": "wood-on-cone",
+      "action_id": "coarse",
+      "start_frame": 1082,
+      "end_frame": 1093,
+      "kind": "impact",
+      "event": "代表性粗屑接触筒壁",
+      "sample": {
+        "path": "productions/cyclone-dust-separator/v2/wood-on-cone.wav",
+        "sha256": "2d7fcd74f515f889a6345c91ac54623948f814c9cbbec7d64864c52bb1ab7d6e"
+      },
+      "witness": {
+        "channel": "review.chips.at_wall",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "wood-in-drum",
+      "action_id": "drop",
+      "start_frame": 1283,
+      "end_frame": 1302,
+      "kind": "impact",
+      "event": "代表性粗屑落入桶底",
+      "sample": {
+        "path": "productions/cyclone-dust-separator/v2/wood-in-drum.wav",
+        "sha256": "bf1a22e425c0d0d7e1ede8a972fcb5b61571a68b0e7e46ac4247b00445573af2"
+      },
+      "witness": {
+        "channel": "review.chips.landed",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    }
+  ]
+}

@@ -296,10 +296,11 @@ class VoiceDirectorTests(unittest.TestCase):
         edit = {'output': 'test.mp4', 'shots': [{}, {}]}
         writejson(edit_path, dict(edit, directed_timeline='timeline.json'))
 
-        def inspect_picture(directory, speech, work, *, shots, preview_step, coverage):
+        def inspect_picture(directory, speech, work, *, shots, preview_step, coverage, visual_quality):
             self.assertEqual(directory, self.root.resolve())
             self.assertEqual(shots, edit['shots'])
             self.assertIsNone(preview_step)
+            self.assertIn(episode.VISUAL_DEFAULTS_SCRIPT.name, visual_quality)
             self.assertEqual([frames for _, _, frames in speech], [60, 60])
             self.assertAlmostEqual(speech[0][1][0]['start'], .1)
             self.assertAlmostEqual(speech[1][1][0]['start'], 1 / 30)

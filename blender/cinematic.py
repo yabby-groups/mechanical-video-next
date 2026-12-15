@@ -203,16 +203,23 @@ QUALITY_SAMPLES = {'draft': 6, 'standard': 32, 'premium': 64, 'hero': 128}
 
 
 def episode_quality(scene, quality):
-    """Apply a native EEVEE tier after the episode sets its dimensions."""
-    if quality not in QUALITY_SAMPLES:
-        raise ValueError(f'Unknown episode render quality: {quality}')
-    if scene.render.engine != 'BLENDER_EEVEE' or not hasattr(scene.eevee, 'taa_render_samples'):
-        raise ValueError('Episode quality tiers require Blender EEVEE render sampling')
-    scene.eevee.taa_render_samples = QUALITY_SAMPLES[quality]
-    scene.view_settings.view_transform = 'AgX'
+    """Keep the authored engine and apply its production settings."""
+    engine = scene.render.engine
+    samples = QUALITY_SAMPLES.get(quality)
+    if engine == 'BLENDER_WORKBENCH' and quality in {'draft', 'technical'}:
+        samples = None
+    elif samples is not None and engine in {'BLENDER_EEVEE', 'CYCLES'}:
+        if engine == 'BLENDER_EEVEE':
+            scene.eevee.taa_render_samples = samples
+        else:
+            scene.cycles.samples = samples
+            scene.cycles.use_denoising = True
+        scene.view_settings.view_transform = 'AgX'
+    else:
+        raise ValueError(f'{engine} cannot render the {quality} tier. Use EEVEE or Cycles for lit production, '
+                         'or explicitly choose the technical tier for Workbench.')
     scene.render.image_settings.quality = 97 if quality != 'draft' else 91
-    return {'engine': scene.render.engine, 'quality': quality,
-            'samples': scene.eevee.taa_render_samples,
+    return {'engine': engine, 'quality': quality, 'samples': samples,
             'image_quality': scene.render.image_settings.quality,
             'view_transform': scene.view_settings.view_transform}
 

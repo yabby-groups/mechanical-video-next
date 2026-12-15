@@ -32,15 +32,64 @@ QUALITY_SCRIPT = ROOT / 'blender/episode_quality.py'
 VISUAL_DEFAULTS_SCRIPT = ROOT / 'blender/episode_visual_defaults.py'
 V7_CATALOG = ROOT / 'assets/audio/metadata/junge-theme-v7.json'
 
-# Preserve historical authored scenes and cache identities for additional edits.
-HISTORICAL_JOINT_EPISODES = frozenset({
-    'adjustable-wrench', 'crane-riten', 'drawer-slide', 'dt350-freehub', 'fill-valve',
-    'hard-drive', 'jotter', 'locknlock-hpl816', 'm185-wheel', 'multi-filament',
-    'mx-blue-switch', 'ntx-blind-rivet', 'oxo-swivel-peeler', 'paper-feed',
-    'paris-pepper', 'pop-up-toaster', 'quarter-turn-faucet',
-})
 CINEMATIC_SCRIPT = ROOT / 'blender/cinematic.py'
 FORMAL_QUALITY = {'standard', 'premium', 'hero'}
+# These authored edits predate the automatic quality path.
+LEGACY_NATIVE_EDITS = frozenset({
+    'adjustable-wrench/edit.json',
+    'adjustable-wrench/visual-edit.json',
+    'braided-cable-grip/edit.json',
+    'candy-glass/edit.json',
+    'concrete-mixer-truck/edit.json',
+    'crane-riten/edit.json',
+    'cyclone-dust-separator/edit.json',
+    'drawer-slide/audience-edit.json',
+    'drawer-slide/edit.json',
+    'drawer-slide/extended-edit.json',
+    'drawer-slide/formal-edit.json',
+    'drawer-slide/growth-edit.json',
+    'drawer-slide/support-edit.json',
+    'drawer-slide/value-edit.json',
+    'drinking-bird/edit.json',
+    'dt350-freehub/edit.json',
+    'elevator-counterweight/edit.json',
+    'fan-rollbag/edit.json',
+    'fill-valve/edit-opening-line.json',
+    'fill-valve/edit.json',
+    'freight-train-air-brake/edit.json',
+    'fuel-nozzle-autostop/edit.json',
+    'glass-wheel-scoring/edit.json',
+    'hard-drive/edit-neil.json',
+    'hard-drive/edit-optimized.json',
+    'hard-drive/edit.json',
+    'jotter/edit.json',
+    'kettle-steam-cutoff/edit.json',
+    'light-in-water/edit.json',
+    'locknlock-hpl816/edit.json',
+    'm185-wheel/edit.json',
+    'm185-wheel/recut-edit.json',
+    'm185-wheel/value-edit.json',
+    'multi-filament/edit-idler-detail.json',
+    'multi-filament/edit.json',
+    'mx-blue-switch/edit.json',
+    'offshore-wind-pitch/edit.json',
+    'oxo-swivel-peeler/contact-preview.json',
+    'oxo-swivel-peeler/edit.json',
+    'paper-feed/edit-optimized.json',
+    'paper-feed/edit.json',
+    'paris-pepper/detail-edit.json',
+    'paris-pepper/edit.json',
+    'paris-pepper/optimized-edit.json',
+    'polarized-lcd/edit.json',
+    'pop-up-toaster/edit.json',
+    'pop-up-toaster/visual-edit.json',
+    'prince-ruperts-drop/edit.json',
+    'quarter-turn-faucet/edit.json',
+    'scissor-jack/edit.json',
+    'scissor-jack/revision-edit.json',
+    'swashplate/edit-audience.json',
+    'swashplate/edit.json',
+})
 FOLEY = {
     'press': (680, 72, .086),
     'mesh': (1850, 115, .066),
@@ -246,7 +295,7 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
         filename = f'shot-{shot}.mp4'
         path = work / digest(key) / filename
         draft_step = None
-        if preview_step is not None and not path.is_file():
+        if preview_step is not None and not quality_cache_current(path, quality):
             draft_step = cut.get('preview_step', preview_step)
             if type(draft_step) is not int or draft_step < 1:
                 raise ValueError('preview_step must be a positive integer')
@@ -255,7 +304,7 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
                 draft_key['quality'] = dict(key['quality'], tier='draft')
             path = work / digest(draft_key) / filename
         paths.append(path)
-        if path.is_file() and mechanics is None:
+        if quality_cache_current(path, 'draft' if draft_step is not None and quality else quality) and mechanics is None:
             continue
         picture = path.parent
         picture.mkdir(exist_ok=True)
@@ -309,10 +358,13 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
     for (path, scene, args, timing, scene_counts, shot, count, draft_step, motion,
          verification, key, reviewer) in renders:
         with lock(ROOT / 'work/production.lock', wait=True):
+            quality = key.get('quality', {}).get('tier')
+            tier = 'draft' if draft_step is not None and quality else quality
+            current = quality_cache_current(path, tier)
             bound = picture_motion(path, current=True, draft=draft_step is not None) if motion else None
-            if path.is_file() and (motion is None or bound == motion):
+            if current and (motion is None or bound == motion):
                 continue
-            prior = picture_motion(path) if reviewer and draft_step is None else None
+            prior = picture_motion(path) if current and reviewer and draft_step is None else None
             previous_binding = (prior or {}).get('binding', {})
             previous_inputs = previous_binding.get('mechanics', {}).get('inputs', {})
             if (previous_binding and all(previous_binding.get(name) == value
@@ -332,23 +384,20 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
                     continue
             picture = path.parent
             frames = picture / f'shot-{shot}'
-            if motion and (frames.exists() or path.exists()):
+            quality_receipt = picture / 'render-quality.json'
+            if (motion or tier and not current) and (frames.exists() or path.exists()):
                 # Retry once from the verified scene. Preserve the bad cache and partial evidence.
                 quarantine = picture / f'unverified-{uuid4().hex}'
                 quarantine.mkdir()
-                for item in (frames, path, path.with_suffix('.motion.json')):
+                for item in (frames, path, path.with_suffix('.motion.json'), quality_receipt):
                     if item.exists():
                         item.replace(quarantine / item.name)
             if draft_step is not None:
                 args = [*args, '--preview']
             step = draft_step or 1
-            quality = key.get('quality', {}).get('tier')
-            tier = 'draft' if draft_step is not None and quality else quality
             launcher = VISUAL_DEFAULTS_SCRIPT if key.get('quality', {}).get('automatic') else QUALITY_SCRIPT
             prefix, operands = quality_command(tier, args, launcher=launcher)
-            quality_receipt = picture / 'render-quality.json'
-            if tier and frames.exists() and not quality_receipt.is_file():
-                frames.rename(picture / f'pending-render-{uuid4().hex}')
+            observed = None
             if not all((frames / f'{frame:05}.jpg').is_file() for frame in range(0, count, step)):
                 writejson(timing, scene_counts)
                 if motion:
@@ -360,10 +409,10 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
                                          name=f'episode-{shot}',
                                          directory=picture / f'blender-{shot}-{uuid4().hex}', timeout=1800)
                     observed = verify_render_tier(result, tier)
-                if observed:
-                    writejson(quality_receipt, observed)
             encode_shot(frames, count, path, preview_step=draft_step,
                         crf=14 if quality and draft_step is None else 16)
+            if observed:
+                writejson(quality_receipt, dict(observed, picture_sha256=filehash(path)))
             if motion and draft_step is None:
                 first, last = motion['preview_range']
                 findings = video_review.pixel_findings(
@@ -417,10 +466,34 @@ def quality_command(tier, args, *, launcher=QUALITY_SCRIPT):
 def verify_render_tier(result, tier):
     if tier is None:
         return
+    for row in result['events']:
+        if row.get('phase') == 'episode_quality_error':
+            raise ValueError(row['error'])
     matches = [row for row in result['events'] if row.get('phase') == 'episode_quality']
-    if len(matches) != 1 or matches[0].get('quality') != tier:
+    if len(matches) != 1 or not quality_matches(matches[0], tier):
         raise ValueError(f'Blender scene did not apply the requested {tier} quality tier')
     return matches[0]
+
+
+def quality_matches(receipt, tier):
+    engine = receipt.get('engine')
+    permitted = {'BLENDER_WORKBENCH'} if tier == 'technical' else {'BLENDER_EEVEE', 'CYCLES'}
+    if tier == 'draft':
+        permitted.add('BLENDER_WORKBENCH')
+    return (receipt.get('quality') == tier and engine in permitted
+            and (engine == 'BLENDER_WORKBENCH' or receipt.get('view_transform') == 'AgX'))
+
+
+def quality_cache_current(path, tier):
+    if not path.is_file():
+        return False
+    if tier is None:
+        return True
+    try:
+        receipt = json.loads((path.parent / 'render-quality.json').read_text())
+        return quality_matches(receipt, tier) and receipt['picture_sha256'] == filehash(path)
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return False
 
 
 def run_checked_scene(scene, phase, receipt, args, picture, *, timeout, reviewer=None, tier=None,
@@ -974,15 +1047,18 @@ def assemble(episode, edit, pictures, speech, work, *, preview_shots=None, durat
     return output
 
 
-def select_visual_pipeline(episode, edit, *, joint_edit):
+def select_visual_pipeline(episode, edit, *, edit_file='edit.json'):
     if 'visual_pipeline' in edit:
         version = edit['visual_pipeline']
         if type(version) is not int or version not in (1, 2, 3):
             raise ValueError('Unsupported episode visual_pipeline')
-        return version
-    if joint_edit and episode.name not in HISTORICAL_JOINT_EPISODES:
-        return 3
-    return 1
+        if version != 1:
+            return version
+    productions = ROOT / 'productions'
+    authored_edit = (episode / edit_file).resolve()
+    if authored_edit.is_relative_to(productions) and authored_edit.relative_to(productions).as_posix() in LEGACY_NATIVE_EDITS:
+        return 1
+    return 3
 
 
 def reference_learning(episode, document):
@@ -1043,7 +1119,7 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
     if ending_start is not None and (document is None or type(ending_start) is not int
                                      or not 0 <= ending_start < document['plan']['frame_count']):
         raise ValueError('ending_start_frame must locate the final observation on the joint timeline')
-    visual_pipeline = select_visual_pipeline(episode, edit, joint_edit=document is not None)
+    visual_pipeline = select_visual_pipeline(episode, edit, edit_file=edit_file or 'edit.json')
     visual_quality = None
     if visual_pipeline in (2, 3):
         launcher = VISUAL_DEFAULTS_SCRIPT if visual_pipeline == 3 else QUALITY_SCRIPT
@@ -1052,9 +1128,10 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
     for cut in cuts:
         if shot_records(cut) and ('graphic' in cut or 'picture' in cut):
             raise ValueError('Asset records apply to Blender scene shots')
-        if 'render_quality' in cut and (not visual_quality or not isinstance(cut['render_quality'], str)
-                                        or cut['render_quality'] not in FORMAL_QUALITY):
-            raise ValueError('A formal tier must be standard, premium or hero on a shared visual pipeline')
+        if 'render_quality' in cut:
+            tiers = FORMAL_QUALITY | {'technical'} if visual_pipeline == 3 else FORMAL_QUALITY
+            if not visual_quality or not isinstance(cut['render_quality'], str) or cut['render_quality'] not in tiers:
+                raise ValueError('Unsupported render_quality for this visual pipeline')
         if 'mechanics' in cut:
             mechanical = cut['mechanics']
             if not isinstance(mechanical, dict) or not isinstance(mechanical.get('evidence'), str):
