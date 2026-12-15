@@ -1,6 +1,6 @@
 {
   "title": "货运列车为什么一放气就刹车？",
-  "output": "freight-train-air-brake.mp4",
+  "output": "freight-train-air-brake-viewing-candidate.mp4",
   "composition": "ffmpeg",
   "visual_pipeline": 1,
   "shots": [
@@ -8,17 +8,20 @@
       "id": "opening",
       "scene": "scene.py",
       "scene_shot": 0,
-      "frames": 192,
+      "frames": 109,
       "scene_inputs": [
         "../../blender/cinematic.py",
         "rail.py"
-      ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
     },
     {
       "id": "separation",
       "scene": "scene.py",
       "scene_shot": 1,
-      "frames": 223,
+      "frames": 214,
       "scene_inputs": [
         "../../blender/cinematic.py",
         "rail.py"
@@ -31,7 +34,7 @@
       "id": "direct",
       "scene": "scene.py",
       "scene_shot": 2,
-      "frames": 325,
+      "frames": 314,
       "scene_inputs": [
         "../../blender/cinematic.py",
         "rail.py"
@@ -83,7 +86,7 @@
       "id": "emergency",
       "scene": "scene.py",
       "scene_shot": 6,
-      "frames": 384,
+      "frames": 379,
       "scene_inputs": [
         "../../blender/cinematic.py",
         "rail.py"
@@ -96,7 +99,7 @@
       "id": "delay",
       "scene": "scene.py",
       "scene_shot": 7,
-      "frames": 275,
+      "frames": 252,
       "scene_inputs": [
         "../../blender/cinematic.py",
         "rail.py"
@@ -109,7 +112,7 @@
       "id": "coupler",
       "scene": "scene.py",
       "scene_shot": 8,
-      "frames": 291,
+      "frames": 281,
       "scene_inputs": [
         "../../blender/cinematic.py",
         "rail.py"
@@ -174,7 +177,7 @@
       "id": "ending",
       "scene": "scene.py",
       "scene_shot": 13,
-      "frames": 407,
+      "frames": 308,
       "scene_inputs": [
         "../../blender/cinematic.py",
         "rail.py"
@@ -187,6 +190,6 @@
   "timeline": "timeline.json",
   "voice_direction": "voice_direction.json",
   "preview_step": 5,
-  "ending_start_frame": 3836,
+  "ending_start_frame": 3695,
   "bgm": "assets/audio/bgm/君哥拆机器-V7.wav"
 }

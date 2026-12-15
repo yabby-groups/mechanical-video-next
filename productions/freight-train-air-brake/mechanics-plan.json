@@ -1,7 +1,7 @@
 {
   "evidence": {
     "path": "research.md",
-    "sha256": "679df7796edbd1e34199dda94256bda77588bba0683ac2ebaa7d348edf7936ba"
+    "sha256": "79f199b14f48bceff8d41e5d8fd9b4614880391bfa30df9eb443aa9c79ac05b3"
   },
   "claims": {
     "train": {
@@ -26,11 +26,7 @@
     }
   },
   "shots": {
-    "9e236a0772fd58e25259f63dee03a4a137d9c6b0fc0da0494ec242e58cb60bf0": {
-      "kind": "exterior",
-      "basis": "列车外观建立尺度，未展示机械动作或机械结构细节。"
-    },
-    "8242c7484643df04c18739ac17f3032b69307bef0ce316c99e2db7d6e2f8e0b9": {
+    "3b37a3f9a07a83b9b1c32e0e3b818aafdc4f7772ec3983e09339df3a6f7a5517": {
       "kind": "core",
       "relations": {
         "train": {
@@ -52,6 +48,18 @@
                 "second_gap": [
                   -0.01,
                   0.01
+                ],
+                "rear_brake": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "vent_count": [
+                  10,
+                  10
                 ]
               }
             },
@@ -61,9 +69,13 @@
                   1.4,
                   1.5
                 ],
-                "vent_count": [
-                  9,
-                  11
+                "front_brake": [
+                  1,
+                  1
+                ],
+                "rear_brake": [
+                  1,
+                  1
                 ]
               }
             }
@@ -71,7 +83,48 @@
         }
       }
     },
-    "4273239e0deabc8112df6f1d8f590fbbffdc466e38f44d3d771662b65d796677": {
+    "9b5eb1eb8e7b6fb55d00030f5753a452673f59f9e21bdaa4947a2c214d94fb55": {
+      "kind": "core",
+      "relations": {
+        "train": {
+          "channels": [
+            "first_gap",
+            "second_gap",
+            "front_shoe",
+            "rear_shoe",
+            "front_brake",
+            "rear_brake",
+            "vent_count",
+            "charging_count",
+            "command_visible",
+            "command_relative"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "second_gap": [
+                  1.4,
+                  1.5
+                ],
+                "vent_count": [
+                  10,
+                  10
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "vent_count": [
+                  0,
+                  0
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "8b9042276d815afb76cbdc1fe81c699efda1f7278d98913cd812c6f6e3da8018": {
       "kind": "core",
       "relations": {
         "direct": {
@@ -118,7 +171,7 @@
         }
       }
     },
-    "c2a48da8aed750603ef2696feb29049b906ef3b2c15137ce07df3a78151f43de": {
+    "058295c3126d006e616801b8cc856db1be7d6f2ac7e54fef8ef2ebdd50114762": {
       "kind": "core",
       "relations": {
         "train": {
@@ -147,7 +200,7 @@
         }
       }
     },
-    "4d4f979310688d1f98e834f342373f7acbd50dc265f4f115ab5bbbc7724161c9": {
+    "666308c449c3e3ad43f17426b5d64c97992b926035c05062ecd89807d5cd07f7": {
       "kind": "core",
       "relations": {
         "valve": {
@@ -187,7 +240,7 @@
         }
       }
     },
-    "d099b46ccf99e5188de8fa25f1c8989dc2de563437de6495efd3f8132a0ea829": {
+    "8471167689e9ab01742a8b1982433d78e5fcb9e7c2a38073ae266466f8ed1d10": {
       "kind": "core",
       "relations": {
         "gear": {
@@ -218,7 +271,7 @@
         }
       }
     },
-    "c8cbd7c41ec0a2e9e66eb50f2c6b495d1c3ce3d109115a1483cd37bded5fa5f2": {
+    "4a39116616d36b2f97ecc02e41273329bb7fd67e8b55bf0a1f49de09e2f5d4b3": {
       "kind": "core",
       "relations": {
         "train": {
@@ -259,7 +312,7 @@
         }
       }
     },
-    "45cafb51f16665c1cd96c3900bd27140daacd5be3f528452d03eaf68d58733fc": {
+    "2f1e101684f50469ca1a5adc71754f990e83dac725f999fcb50f2ed2b9cbb1de": {
       "kind": "core",
       "relations": {
         "train": {
@@ -304,7 +357,7 @@
         }
       }
     },
-    "7a6038c7c990dab12ff553134659a60dd7336f5305e80c23e4381cb513f6b330": {
+    "cb404ff8d2df7b70130ea99ce591950820d93df73a303b621161e4714d365936": {
       "kind": "core",
       "relations": {
         "train": {
@@ -341,7 +394,7 @@
         }
       }
     },
-    "82d854b7d0660c0634a2d66280739a73638dbee53fc03a8114b864ca14c0203d": {
+    "0c09c1a4c9ad9be7f1d32e365ea5a2dd3f66473ed2ba1e87105f4710368797d4": {
       "kind": "core",
       "relations": {
         "train": {
@@ -386,7 +439,7 @@
         }
       }
     },
-    "926b6af61f52a3c2c1730d65fb2a7bbc725e0a2e30ac006639b52d9908a6425e": {
+    "8dd22731a634a7409537907d66a53bf4cab8d7c1ef2b882b025b084244575f40": {
       "kind": "core",
       "relations": {
         "valve": {
@@ -430,7 +483,7 @@
         }
       }
     },
-    "9889d2dfeb17e16c5e65595885322c6adfb3a59bcd2e3b1742a524b73c0336a1": {
+    "c7154f7c6e33583d0da8bd23d4913603aabc7677f8fc1320ee44b2d5a477df1b": {
       "kind": "core",
       "relations": {
         "train": {
@@ -471,7 +524,7 @@
         }
       }
     },
-    "aec3b0f535034fdb16e31e68d34ae72824f1125054eab28959dd5a2b5fa9a2b7": {
+    "ad2f67779cbf6992ec7c380e454e3913dda873dd05a0cc04d98b11bad50b3d9a": {
       "kind": "core",
       "relations": {
         "valve": {
@@ -519,7 +572,7 @@
         }
       }
     },
-    "69c5d6ea968f71da1ee20806b3aa8cd2dad32f2ea1059cbdec887fa495a04a0e": {
+    "f6a18ffce65c1f952875ad1b9343d563e690bdc42dfcedbddb982a17e7be1750": {
       "kind": "core",
       "relations": {
         "train": {

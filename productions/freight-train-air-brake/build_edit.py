@@ -13,8 +13,8 @@ from measure import lines, voice_spec
 HERE = Path(__file__).resolve().parent
 TITLE = "货运列车为什么一放气就刹车？"
 SHOTS = (
-    ("opening", 1, 1, "长货列与车厢分离的问题"),
-    ("separation", 2, 3, "软管脱开和压力降低"),
+    ("opening", 1, 1, "货运列车断开、两边失压并自动制动"),
+    ("separation", 2, 3, "辨认放气的软管和提供制动力的储气筒"),
     ("direct", 4, 5, "直通式制动失去机车供气"),
     ("charge", 6, 7, "列车管为各车储气筒充气"),
     ("valve", 8, 9, "制动管与储气筒的压差改变阀位"),
@@ -52,7 +52,7 @@ def main():
     cuts, shots, actions, narration, segments = [], [], [], [], []
     elapsed = 0
     for shot_index, (name, first, last, discovery) in enumerate(SHOTS):
-        cursor = elapsed + (10 if shot_index == 0 else 6)
+        cursor = elapsed + (3 if shot_index == 0 else 6)
         for index in range(first, last + 1):
             line = narration_lines[index - 1]
             segment = voice_spec(index, line)
@@ -74,28 +74,26 @@ def main():
         frames = stop - elapsed
         cut = dict(id=name, scene="scene.py", scene_shot=shot_index, frames=frames,
                    scene_inputs=["../../blender/cinematic.py", "rail.py"])
-        if shot_index:
-            cut["mechanics"] = {"evidence": "research.md"}
+        cut["mechanics"] = {"evidence": "research.md"}
         cuts.append(cut)
         shots.append(dict(id=name, start_frame=elapsed, end_frame=stop,
-                          source_start_frame=0, action_views={name: 0} if shot_index else {}))
-        if shot_index:
-            actions.append(dict(id=name, start_frame=elapsed, end_frame=stop, source_start_frame=0,
-                                source=scene, start_state="本镜初始工况", end_state=discovery,
-                                curve="逐帧求值", constraints="教学简化和资料依据见 research.md"))
+                          source_start_frame=0, action_views={name: 0}))
+        actions.append(dict(id=name, start_frame=elapsed, end_frame=stop, source_start_frame=0,
+                            source=scene, start_state="本镜初始工况", end_state=discovery,
+                            curve="逐帧求值", constraints="教学简化和资料依据见 research.md"))
         elapsed = stop
 
-    edit = dict(title=TITLE, output="freight-train-air-brake.mp4", composition="ffmpeg", visual_pipeline=1, shots=cuts,
+    edit = dict(title=TITLE, output="freight-train-air-brake-viewing-candidate.mp4", composition="ffmpeg", visual_pipeline=1, shots=cuts,
                 timeline="timeline.json", voice_direction="voice_direction.json", preview_step=5,
                 ending_start_frame=shots[-1]["start_frame"], bgm="assets/audio/bgm/君哥拆机器-V7.wav")
     creative = dict(phenomenon=SHOTS[0][3], question=TITLE,
                     decision="从列车断连切入，追踪各车储气和压力命令，再观察全列协同及电控。",
                     research=bound("research.md"), treatment=bound("treatment.md"))
-    separation = shots[1]["start_frame"]
+    exhaust_frame = math.floor(.20 * (cuts[0]["frames"] - 1)) + 1
     air = bound("air-foley.flac")
     air["path"] = f"productions/{HERE.name}/{air['path']}"
-    sounds = [dict(action_id="separation", kind="release", event="两侧软管管口开始排气",
-                   start_frame=separation + 54, end_frame=separation + 87, sample=air,
+    sounds = [dict(action_id="opening", kind="release", event="两侧软管管口开始排气",
+                   start_frame=exhaust_frame, end_frame=exhaust_frame + 33, sample=air,
                    witness=dict(channel="review.train.vent_count", previous_range=[0, 0], range=[10, 10]))]
     timeline = dict(plan=dict(frame_count=elapsed, shots=shots, actions=actions, narration=narration),
                     creative=creative, speech_clock="measured", sounds=sounds)

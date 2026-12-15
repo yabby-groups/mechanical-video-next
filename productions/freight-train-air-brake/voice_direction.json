@@ -4,30 +4,30 @@
   "segments": [
     {
       "segment_id": "line-01",
-      "text": "两公里长的货运列车，要是在中间断开，脱离机车的车厢怎么停下来？",
+      "text": "货运列车断开，后半截却能自己刹车。",
       "emotion": "explanatory",
       "emotion_intensity": 0.2,
       "emphasis_words": [],
       "speaking_rate": 1.0,
       "delivery_style": "用自然清楚的普通话讲述，像和朋友一起了解一列货车的刹车，语气平实而有好奇心",
-      "story_purpose": "长货列与车厢分离的问题",
+      "story_purpose": "货运列车断开、两边失压并自动制动",
       "voice_id": "junge-mandarin-v1",
       "scene_id": "opening",
       "pause_before_ms": 0,
       "pause_after_ms": 0,
-      "target_duration_ms": 5570,
+      "target_duration_ms": 3040,
       "selected_tts": "cosyvoice3",
       "review_required": true
     },
     {
       "segment_id": "line-02",
-      "text": "软管一分开，里面的空气就往外跑。",
+      "text": "软管放掉的是制动管里的气。",
       "emotion": "explanatory",
       "emotion_intensity": 0.2,
       "emphasis_words": [],
       "speaking_rate": 1.0,
       "delivery_style": "用自然清楚的普通话讲述，像和朋友一起了解一列货车的刹车，语气平实而有好奇心",
-      "story_purpose": "软管脱开和压力降低",
+      "story_purpose": "辨认放气的软管和提供制动力的储气筒",
       "voice_id": "junge-mandarin-v1",
       "scene_id": "separation",
       "pause_before_ms": 0,
@@ -38,24 +38,24 @@
     },
     {
       "segment_id": "line-03",
-      "text": "今天北美许多货车，正是靠这一下失压自动刹车。",
+      "text": "刹车用的气，每节车都提前存了一筒。",
       "emotion": "explanatory",
       "emotion_intensity": 0.2,
       "emphasis_words": [],
       "speaking_rate": 1.0,
       "delivery_style": "用自然清楚的普通话讲述，像和朋友一起了解一列货车的刹车，语气平实而有好奇心",
-      "story_purpose": "软管脱开和压力降低",
+      "story_purpose": "辨认放气的软管和提供制动力的储气筒",
       "voice_id": "junge-mandarin-v1",
       "scene_id": "separation",
       "pause_before_ms": 0,
       "pause_after_ms": 0,
-      "target_duration_ms": 3880,
+      "target_duration_ms": 3595,
       "selected_tts": "cosyvoice3",
       "review_required": true
     },
     {
       "segment_id": "line-04",
-      "text": "十九世纪有一种直通式空气制动。机车往后送气，闸瓦才会压住车轮。",
+      "text": "早期有种直通式空气制动，机车得往后送气，车厢才刹得住。",
       "emotion": "explanatory",
       "emotion_intensity": 0.2,
       "emphasis_words": [],
@@ -66,10 +66,9 @@
       "scene_id": "direct",
       "pause_before_ms": 0,
       "pause_after_ms": 0,
-      "target_duration_ms": 5880,
+      "target_duration_ms": 5520,
       "selected_tts": "cosyvoice3",
-      "review_required": true,
-      "take": "cv-1"
+      "review_required": true
     },
     {
       "segment_id": "line-05",
@@ -209,7 +208,7 @@
     },
     {
       "segment_id": "line-13",
-      "text": "那么，软管如果突然断开呢？",
+      "text": "现在再看刚才断开的软管。",
       "emotion": "explanatory",
       "emotion_intensity": 0.2,
       "emphasis_words": [],
@@ -220,7 +219,7 @@
       "scene_id": "emergency",
       "pause_before_ms": 0,
       "pause_after_ms": 0,
-      "target_duration_ms": 2400,
+      "target_duration_ms": 2205,
       "selected_tts": "cosyvoice3",
       "review_required": true
     },
@@ -261,7 +260,7 @@
     },
     {
       "segment_id": "line-16",
-      "text": "可把这个办法用在一列很长的货车上，又有一个难题。",
+      "text": "可一节车自己会刹，整列车就能一起刹吗？",
       "emotion": "explanatory",
       "emotion_intensity": 0.2,
       "emphasis_words": [],
@@ -272,7 +271,7 @@
       "scene_id": "delay",
       "pause_before_ms": 0,
       "pause_after_ms": 0,
-      "target_duration_ms": 4074,
+      "target_duration_ms": 3334,
       "selected_tts": "cosyvoice3",
       "review_required": true
     },
@@ -312,7 +311,7 @@
     },
     {
       "segment_id": "line-19",
-      "text": "每节车的刹车都好好的，车厢之间还是会挤出一阵冲击。",
+      "text": "每节车的刹车都正常，车钩却会从受拉变成受压。",
       "emotion": "explanatory",
       "emotion_intensity": 0.2,
       "emphasis_words": [],
@@ -323,7 +322,7 @@
       "scene_id": "coupler",
       "pause_before_ms": 0,
       "pause_after_ms": 0,
-      "target_duration_ms": 4280,
+      "target_duration_ms": 3960,
       "selected_tts": "cosyvoice3",
       "review_required": true
     },
@@ -466,7 +465,7 @@
     },
     {
       "segment_id": "line-28",
-      "text": "从这里往车尾看，长长一列车几乎同时压上闸瓦。",
+      "text": "从车头往后，闸瓦几乎同时压上车轮。",
       "emotion": "explanatory",
       "emotion_intensity": 0.2,
       "emphasis_words": [],
@@ -477,13 +476,13 @@
       "scene_id": "ending",
       "pause_before_ms": 0,
       "pause_after_ms": 0,
-      "target_duration_ms": 4786,
+      "target_duration_ms": 3360,
       "selected_tts": "cosyvoice3",
       "review_required": true
     },
     {
       "segment_id": "line-29",
-      "text": "车轮还在减速，各节车底下，下一次刹车用的气已经在往里存了。",
+      "text": "车还没停，各节车底下已经在存下一次刹车用的气了。",
       "emotion": "explanatory",
       "emotion_intensity": 0.2,
       "emphasis_words": [],
@@ -494,7 +493,7 @@
       "scene_id": "ending",
       "pause_before_ms": 0,
       "pause_after_ms": 0,
-      "target_duration_ms": 6320,
+      "target_duration_ms": 4445,
       "selected_tts": "cosyvoice3",
       "review_required": true
     }

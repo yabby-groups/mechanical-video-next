@@ -12,7 +12,7 @@
 
 - **车上的气先存起来。** 早期直通式制动由机车送气使车厢刹车。软管分离后，后部车辆失去这一路供气。韦斯汀豪斯的自动空气制动把储气放在每节车上，并用列车管压力下降触发制动。这样，软管分离引起的快速失压也会触发紧急制动。 [ASME 工程地标资料](https://www.asme.org/about-asme/engineering-history/landmarks/273-westinghouse-automatic-air-brake) · [加拿大运输安全委员会调查，第 1.16 节及附录 B](https://www.tsb.gc.ca/eng/rapports-reports/rail/2019/r19c0015/r19c0015.html)
 - **哪儿的压力在变，决定车轮上发生什么。** 典型货车的控制阀根据列车管与辅助储气筒的压差换位。施加制动时，储气进入制动缸，通过活塞和杠杆把闸瓦压向车轮。缓解时，制动缸向外排气，辅助储气筒补气。传统直接缓解制动在松闸后才能恢复耗掉的辅助储气。 [美国联邦铁路管理局技术说明，第 II 节和 V.B](https://www.govinfo.gov/content/pkg/FR-2008-10-16/html/E8-22549.htm) · [加拿大运输安全委员会调查，附录 B](https://www.tsb.gc.ca/eng/rapports-reports/rail/2019/r19c0015/r19c0015.html)
-- **单车能刹住与整列如何减速是两个工程问题。** 气压变化沿长管传播需要时间，前后制动时差会造成车钩由拉向压的纵向冲动。紧急制动时，沿途车阀就地排放列车管的空气，加快紧急信号传播。文案用两公里给出尺度，FRA 的说明举例长列车的管路可达约 1.5 英里。 [美国联邦铁路管理局技术说明，第 II 节和 V.A](https://www.govinfo.gov/content/pkg/FR-2008-10-16/html/E8-22549.htm) · [圣迭戈铁路博物馆 Quick Action 段](https://www.sdrm.info/faqs/brakes/history/)
+- **单车能刹住与整列如何减速是两个工程问题。** 气压变化沿长管传播需要时间，前后制动时差会造成车钩由拉向压的纵向冲动。紧急制动时，沿途车阀就地排放列车管的空气，加快紧急信号传播。FRA 的说明举例长列车的管路可达约 1.5 英里。新版开头直接进入断连场景，后面用定性示意比较车头和车尾的响应。 [美国联邦铁路管理局技术说明，第 II 节和 V.A](https://www.govinfo.gov/content/pkg/FR-2008-10-16/html/E8-22549.htm) · [圣迭戈铁路博物馆 Quick Action 段](https://www.sdrm.info/faqs/brakes/history/)
 - **电控改变了命令走的路。** 电控空气制动用电信号让各节车近同步响应，制动缸仍由各车储气驱动。列车管可以保持供气压力，储气筒能在制动过程中继续补气。 [美国联邦铁路管理局技术说明，第 III 节和 V.A–B](https://www.govinfo.gov/content/pkg/FR-2008-10-16/html/E8-22549.htm) · [Wabtec ECP‑4200 原厂资料](https://www.wabteccorp.com/digital-intelligence/electronics-and-components/ecp-4200)
 
 ## 观众能带走什么

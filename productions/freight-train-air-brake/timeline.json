@@ -1,18 +1,20 @@
 {
   "plan": {
-    "frame_count": 4243,
+    "frame_count": 4003,
     "shots": [
       {
         "id": "opening",
         "start_frame": 0,
-        "end_frame": 192,
+        "end_frame": 109,
         "source_start_frame": 0,
-        "action_views": {}
+        "action_views": {
+          "opening": 0
+        }
       },
       {
         "id": "separation",
-        "start_frame": 192,
-        "end_frame": 415,
+        "start_frame": 109,
+        "end_frame": 323,
         "source_start_frame": 0,
         "action_views": {
           "separation": 0
@@ -20,8 +22,8 @@
       },
       {
         "id": "direct",
-        "start_frame": 415,
-        "end_frame": 740,
+        "start_frame": 323,
+        "end_frame": 637,
         "source_start_frame": 0,
         "action_views": {
           "direct": 0
@@ -29,8 +31,8 @@
       },
       {
         "id": "charge",
-        "start_frame": 740,
-        "end_frame": 1016,
+        "start_frame": 637,
+        "end_frame": 913,
         "source_start_frame": 0,
         "action_views": {
           "charge": 0
@@ -38,8 +40,8 @@
       },
       {
         "id": "valve",
-        "start_frame": 1016,
-        "end_frame": 1276,
+        "start_frame": 913,
+        "end_frame": 1173,
         "source_start_frame": 0,
         "action_views": {
           "valve": 0
@@ -47,8 +49,8 @@
       },
       {
         "id": "brake",
-        "start_frame": 1276,
-        "end_frame": 1691,
+        "start_frame": 1173,
+        "end_frame": 1588,
         "source_start_frame": 0,
         "action_views": {
           "brake": 0
@@ -56,8 +58,8 @@
       },
       {
         "id": "emergency",
-        "start_frame": 1691,
-        "end_frame": 2075,
+        "start_frame": 1588,
+        "end_frame": 1967,
         "source_start_frame": 0,
         "action_views": {
           "emergency": 0
@@ -65,8 +67,8 @@
       },
       {
         "id": "delay",
-        "start_frame": 2075,
-        "end_frame": 2350,
+        "start_frame": 1967,
+        "end_frame": 2219,
         "source_start_frame": 0,
         "action_views": {
           "delay": 0
@@ -74,8 +76,8 @@
       },
       {
         "id": "coupler",
-        "start_frame": 2350,
-        "end_frame": 2641,
+        "start_frame": 2219,
+        "end_frame": 2500,
         "source_start_frame": 0,
         "action_views": {
           "coupler": 0
@@ -83,8 +85,8 @@
       },
       {
         "id": "relay",
-        "start_frame": 2641,
-        "end_frame": 2922,
+        "start_frame": 2500,
+        "end_frame": 2781,
         "source_start_frame": 0,
         "action_views": {
           "relay": 0
@@ -92,8 +94,8 @@
       },
       {
         "id": "release",
-        "start_frame": 2922,
-        "end_frame": 3342,
+        "start_frame": 2781,
+        "end_frame": 3201,
         "source_start_frame": 0,
         "action_views": {
           "release": 0
@@ -101,8 +103,8 @@
       },
       {
         "id": "electric",
-        "start_frame": 3342,
-        "end_frame": 3674,
+        "start_frame": 3201,
+        "end_frame": 3533,
         "source_start_frame": 0,
         "action_views": {
           "electric": 0
@@ -110,8 +112,8 @@
       },
       {
         "id": "recharge",
-        "start_frame": 3674,
-        "end_frame": 3836,
+        "start_frame": 3533,
+        "end_frame": 3695,
         "source_start_frame": 0,
         "action_views": {
           "recharge": 0
@@ -119,8 +121,8 @@
       },
       {
         "id": "ending",
-        "start_frame": 3836,
-        "end_frame": 4243,
+        "start_frame": 3695,
+        "end_frame": 4003,
         "source_start_frame": 0,
         "action_views": {
           "ending": 0
@@ -129,27 +131,41 @@
     ],
     "actions": [
       {
-        "id": "separation",
-        "start_frame": 192,
-        "end_frame": 415,
+        "id": "opening",
+        "start_frame": 0,
+        "end_frame": 109,
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+          "sha256": "6a5c4d437e22289a55d5d5c358adf7cc19fa43c3f9eaeca4f0d9e5f115148b4c"
         },
         "start_state": "本镜初始工况",
-        "end_state": "软管脱开和压力降低",
+        "end_state": "货运列车断开、两边失压并自动制动",
+        "curve": "逐帧求值",
+        "constraints": "教学简化和资料依据见 research.md"
+      },
+      {
+        "id": "separation",
+        "start_frame": 109,
+        "end_frame": 323,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "6a5c4d437e22289a55d5d5c358adf7cc19fa43c3f9eaeca4f0d9e5f115148b4c"
+        },
+        "start_state": "本镜初始工况",
+        "end_state": "辨认放气的软管和提供制动力的储气筒",
         "curve": "逐帧求值",
         "constraints": "教学简化和资料依据见 research.md"
       },
       {
         "id": "direct",
-        "start_frame": 415,
-        "end_frame": 740,
+        "start_frame": 323,
+        "end_frame": 637,
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+          "sha256": "6a5c4d437e22289a55d5d5c358adf7cc19fa43c3f9eaeca4f0d9e5f115148b4c"
         },
         "start_state": "本镜初始工况",
         "end_state": "直通式制动失去机车供气",
@@ -158,12 +174,12 @@
       },
       {
         "id": "charge",
-        "start_frame": 740,
-        "end_frame": 1016,
+        "start_frame": 637,
+        "end_frame": 913,
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+          "sha256": "6a5c4d437e22289a55d5d5c358adf7cc19fa43c3f9eaeca4f0d9e5f115148b4c"
         },
         "start_state": "本镜初始工况",
         "end_state": "列车管为各车储气筒充气",
@@ -172,12 +188,12 @@
       },
       {
         "id": "valve",
-        "start_frame": 1016,
-        "end_frame": 1276,
+        "start_frame": 913,
+        "end_frame": 1173,
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+          "sha256": "6a5c4d437e22289a55d5d5c358adf7cc19fa43c3f9eaeca4f0d9e5f115148b4c"
         },
         "start_state": "本镜初始工况",
         "end_state": "制动管与储气筒的压差改变阀位",
@@ -186,12 +202,12 @@
       },
       {
         "id": "brake",
-        "start_frame": 1276,
-        "end_frame": 1691,
+        "start_frame": 1173,
+        "end_frame": 1588,
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+          "sha256": "6a5c4d437e22289a55d5d5c358adf7cc19fa43c3f9eaeca4f0d9e5f115148b4c"
         },
         "start_state": "本镜初始工况",
         "end_state": "储气进入制动缸、杠杆将闸瓦压向轮面",
@@ -200,12 +216,12 @@
       },
       {
         "id": "emergency",
-        "start_frame": 1691,
-        "end_frame": 2075,
+        "start_frame": 1588,
+        "end_frame": 1967,
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+          "sha256": "6a5c4d437e22289a55d5d5c358adf7cc19fa43c3f9eaeca4f0d9e5f115148b4c"
         },
         "start_state": "本镜初始工况",
         "end_state": "软管分离使两侧列车管失压并启动制动",
@@ -214,12 +230,12 @@
       },
       {
         "id": "delay",
-        "start_frame": 2075,
-        "end_frame": 2350,
+        "start_frame": 1967,
+        "end_frame": 2219,
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+          "sha256": "6a5c4d437e22289a55d5d5c358adf7cc19fa43c3f9eaeca4f0d9e5f115148b4c"
         },
         "start_state": "本镜初始工况",
         "end_state": "压力变化从车头向车尾传播",
@@ -228,12 +244,12 @@
       },
       {
         "id": "coupler",
-        "start_frame": 2350,
-        "end_frame": 2641,
+        "start_frame": 2219,
+        "end_frame": 2500,
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+          "sha256": "6a5c4d437e22289a55d5d5c358adf7cc19fa43c3f9eaeca4f0d9e5f115148b4c"
         },
         "start_state": "本镜初始工况",
         "end_state": "车钩间隙依次收紧",
@@ -242,12 +258,12 @@
       },
       {
         "id": "relay",
-        "start_frame": 2641,
-        "end_frame": 2922,
+        "start_frame": 2500,
+        "end_frame": 2781,
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+          "sha256": "6a5c4d437e22289a55d5d5c358adf7cc19fa43c3f9eaeca4f0d9e5f115148b4c"
         },
         "start_state": "本镜初始工况",
         "end_state": "沿途车辆接力排气传递紧急制动",
@@ -256,12 +272,12 @@
       },
       {
         "id": "release",
-        "start_frame": 2922,
-        "end_frame": 3342,
+        "start_frame": 2781,
+        "end_frame": 3201,
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+          "sha256": "6a5c4d437e22289a55d5d5c358adf7cc19fa43c3f9eaeca4f0d9e5f115148b4c"
         },
         "start_state": "本镜初始工况",
         "end_state": "制动缸排气松闸、储气筒重新充气",
@@ -270,12 +286,12 @@
       },
       {
         "id": "electric",
-        "start_frame": 3342,
-        "end_frame": 3674,
+        "start_frame": 3201,
+        "end_frame": 3533,
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+          "sha256": "6a5c4d437e22289a55d5d5c358adf7cc19fa43c3f9eaeca4f0d9e5f115148b4c"
         },
         "start_state": "本镜初始工况",
         "end_state": "电控命令与气动执行的分工",
@@ -284,12 +300,12 @@
       },
       {
         "id": "recharge",
-        "start_frame": 3674,
-        "end_frame": 3836,
+        "start_frame": 3533,
+        "end_frame": 3695,
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+          "sha256": "6a5c4d437e22289a55d5d5c358adf7cc19fa43c3f9eaeca4f0d9e5f115148b4c"
         },
         "start_state": "本镜初始工况",
         "end_state": "制动时供气管继续补充各车储气",
@@ -298,12 +314,12 @@
       },
       {
         "id": "ending",
-        "start_frame": 3836,
-        "end_frame": 4243,
+        "start_frame": 3695,
+        "end_frame": 4003,
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+          "sha256": "6a5c4d437e22289a55d5d5c358adf7cc19fa43c3f9eaeca4f0d9e5f115148b4c"
         },
         "start_state": "本镜初始工况",
         "end_state": "整列近同步制动并继续补气",
@@ -314,81 +330,73 @@
     "narration": [
       {
         "id": "line-01",
-        "text": "两公里长的货运列车，要是在中间断开，脱离机车的车厢怎么停下来？",
-        "start_frame": 10,
-        "deadline_frame": 182,
+        "text": "货运列车断开，后半截却能自己刹车。",
+        "start_frame": 3,
+        "deadline_frame": 99,
         "knowledge_ids": [
           "opening"
         ],
         "subtitles": [
           {
-            "text": "两公里长的货运列车，要是在中间断开，",
+            "text": "货运列车断开，后半截却能自己刹车。",
             "offset_samples": 0
-          },
-          {
-            "text": "脱离机车的车厢怎么停下来？",
-            "offset_samples": 155218
           }
         ]
       },
       {
         "id": "line-02",
-        "text": "软管一分开，里面的空气就往外跑。",
-        "start_frame": 198,
-        "deadline_frame": 282,
+        "text": "软管放掉的是制动管里的气。",
+        "start_frame": 115,
+        "deadline_frame": 199,
         "knowledge_ids": [
           "separation"
         ],
         "subtitles": [
           {
-            "text": "软管一分开，里面的空气就往外跑。",
+            "text": "软管放掉的是制动管里的气。",
             "offset_samples": 0
           }
         ]
       },
       {
         "id": "line-03",
-        "text": "今天北美许多货车，正是靠这一下失压自动刹车。",
-        "start_frame": 284,
-        "deadline_frame": 405,
+        "text": "刹车用的气，每节车都提前存了一筒。",
+        "start_frame": 201,
+        "deadline_frame": 313,
         "knowledge_ids": [
           "separation"
         ],
         "subtitles": [
           {
-            "text": "今天北美许多货车，",
+            "text": "刹车用的气，每节车都提前存了一筒。",
             "offset_samples": 0
-          },
-          {
-            "text": "正是靠这一下失压自动刹车。",
-            "offset_samples": 76189
           }
         ]
       },
       {
         "id": "line-04",
-        "text": "十九世纪有一种直通式空气制动。机车往后送气，闸瓦才会压住车轮。",
-        "start_frame": 421,
-        "deadline_frame": 602,
+        "text": "早期有种直通式空气制动，机车得往后送气，车厢才刹得住。",
+        "start_frame": 329,
+        "deadline_frame": 499,
         "knowledge_ids": [
           "direct"
         ],
         "subtitles": [
           {
-            "text": "十九世纪有一种直通式空气制动。",
+            "text": "早期有种直通式空气制动，机车得往后送气，",
             "offset_samples": 0
           },
           {
-            "text": "机车往后送气，闸瓦才会压住车轮。",
-            "offset_samples": 136568
+            "text": "车厢才刹得住。",
+            "offset_samples": 196267
           }
         ]
       },
       {
         "id": "line-05",
         "text": "麻烦在于，车厢一脱开，刹车用的气也送不过去了。",
-        "start_frame": 604,
-        "deadline_frame": 730,
+        "start_frame": 501,
+        "deadline_frame": 627,
         "knowledge_ids": [
           "direct"
         ],
@@ -406,8 +414,8 @@
       {
         "id": "line-06",
         "text": "韦斯汀豪斯换了个办法，把刹车用的气提前送过去。",
-        "start_frame": 746,
-        "deadline_frame": 854,
+        "start_frame": 643,
+        "deadline_frame": 751,
         "knowledge_ids": [
           "charge"
         ],
@@ -425,8 +433,8 @@
       {
         "id": "line-07",
         "text": "机车通过贯通全列的制动管，给每节车底下的储气筒充气。",
-        "start_frame": 856,
-        "deadline_frame": 1006,
+        "start_frame": 753,
+        "deadline_frame": 903,
         "knowledge_ids": [
           "charge"
         ],
@@ -444,8 +452,8 @@
       {
         "id": "line-08",
         "text": "真正要刹车时，司机让制动管里的压力降一点。",
-        "start_frame": 1022,
-        "deadline_frame": 1122,
+        "start_frame": 919,
+        "deadline_frame": 1019,
         "knowledge_ids": [
           "valve"
         ],
@@ -459,8 +467,8 @@
       {
         "id": "line-09",
         "text": "这时储气筒的压力还更高，两边的压差让控制阀换了一条气路。",
-        "start_frame": 1124,
-        "deadline_frame": 1266,
+        "start_frame": 1021,
+        "deadline_frame": 1163,
         "knowledge_ids": [
           "valve"
         ],
@@ -478,8 +486,8 @@
       {
         "id": "line-10",
         "text": "储气筒里的气流进制动缸，缸里的压力反而升高。",
-        "start_frame": 1282,
-        "deadline_frame": 1424,
+        "start_frame": 1179,
+        "deadline_frame": 1321,
         "knowledge_ids": [
           "brake"
         ],
@@ -497,8 +505,8 @@
       {
         "id": "line-11",
         "text": "活塞推出去，拉杆和杠杆把力传到闸瓦，压住轮面。",
-        "start_frame": 1426,
-        "deadline_frame": 1543,
+        "start_frame": 1323,
+        "deadline_frame": 1440,
         "knowledge_ids": [
           "brake"
         ],
@@ -516,8 +524,8 @@
       {
         "id": "line-12",
         "text": "制动管的气压是在发命令，推活塞的力来自各车自己的储气。",
-        "start_frame": 1545,
-        "deadline_frame": 1681,
+        "start_frame": 1442,
+        "deadline_frame": 1578,
         "knowledge_ids": [
           "brake"
         ],
@@ -534,15 +542,15 @@
       },
       {
         "id": "line-13",
-        "text": "那么，软管如果突然断开呢？",
-        "start_frame": 1697,
-        "deadline_frame": 1773,
+        "text": "现在再看刚才断开的软管。",
+        "start_frame": 1594,
+        "deadline_frame": 1665,
         "knowledge_ids": [
           "emergency"
         ],
         "subtitles": [
           {
-            "text": "那么，软管如果突然断开呢？",
+            "text": "现在再看刚才断开的软管。",
             "offset_samples": 0
           }
         ]
@@ -550,8 +558,8 @@
       {
         "id": "line-14",
         "text": "断口两边的管压都很快降下去，车底的阀转入紧急制动。",
-        "start_frame": 1775,
-        "deadline_frame": 1913,
+        "start_frame": 1667,
+        "deadline_frame": 1805,
         "knowledge_ids": [
           "emergency"
         ],
@@ -569,8 +577,8 @@
       {
         "id": "line-15",
         "text": "脱离机车的车厢还有自己的储气，照样可以推紧闸瓦。",
-        "start_frame": 1915,
-        "deadline_frame": 2065,
+        "start_frame": 1807,
+        "deadline_frame": 1957,
         "knowledge_ids": [
           "emergency"
         ],
@@ -587,28 +595,24 @@
       },
       {
         "id": "line-16",
-        "text": "可把这个办法用在一列很长的货车上，又有一个难题。",
-        "start_frame": 2081,
-        "deadline_frame": 2208,
+        "text": "可一节车自己会刹，整列车就能一起刹吗？",
+        "start_frame": 1973,
+        "deadline_frame": 2077,
         "knowledge_ids": [
           "delay"
         ],
         "subtitles": [
           {
-            "text": "可把这个办法用在一列很长的货车上，",
+            "text": "可一节车自己会刹，整列车就能一起刹吗？",
             "offset_samples": 0
-          },
-          {
-            "text": "又有一个难题。",
-            "offset_samples": 138490
           }
         ]
       },
       {
         "id": "line-17",
         "text": "车头开始减速时，车尾可能连管压下降都还没等到。",
-        "start_frame": 2210,
-        "deadline_frame": 2340,
+        "start_frame": 2079,
+        "deadline_frame": 2209,
         "knowledge_ids": [
           "delay"
         ],
@@ -626,8 +630,8 @@
       {
         "id": "line-18",
         "text": "原本被拉开一点的车钩间隙，会被追上来的车一节一节顶紧。",
-        "start_frame": 2356,
-        "deadline_frame": 2496,
+        "start_frame": 2225,
+        "deadline_frame": 2365,
         "knowledge_ids": [
           "coupler"
         ],
@@ -644,28 +648,28 @@
       },
       {
         "id": "line-19",
-        "text": "每节车的刹车都好好的，车厢之间还是会挤出一阵冲击。",
-        "start_frame": 2498,
-        "deadline_frame": 2631,
+        "text": "每节车的刹车都正常，车钩却会从受拉变成受压。",
+        "start_frame": 2367,
+        "deadline_frame": 2490,
         "knowledge_ids": [
           "coupler"
         ],
         "subtitles": [
           {
-            "text": "每节车的刹车都好好的，",
+            "text": "每节车的刹车都正常，",
             "offset_samples": 0
           },
           {
-            "text": "车厢之间还是会挤出一阵冲击。",
-            "offset_samples": 90394
+            "text": "车钩却会从受拉变成受压。",
+            "offset_samples": 86400
           }
         ]
       },
       {
         "id": "line-20",
         "text": "紧急制动时，车阀收到压力骤降，也会在本车排放制动管里的气。",
-        "start_frame": 2647,
-        "deadline_frame": 2790,
+        "start_frame": 2506,
+        "deadline_frame": 2649,
         "knowledge_ids": [
           "relay"
         ],
@@ -683,8 +687,8 @@
       {
         "id": "line-21",
         "text": "沿途的车接力放气，后面的车就能更快收到命令。",
-        "start_frame": 2792,
-        "deadline_frame": 2912,
+        "start_frame": 2651,
+        "deadline_frame": 2771,
         "knowledge_ids": [
           "relay"
         ],
@@ -702,8 +706,8 @@
       {
         "id": "line-22",
         "text": "这根制动管还要负责补气。",
-        "start_frame": 2928,
-        "deadline_frame": 2997,
+        "start_frame": 2787,
+        "deadline_frame": 2856,
         "knowledge_ids": [
           "release"
         ],
@@ -717,8 +721,8 @@
       {
         "id": "line-23",
         "text": "对北美常见的传统货车，管压升回去，制动缸排气、闸瓦松开，储气筒才开始补气。",
-        "start_frame": 2999,
-        "deadline_frame": 3216,
+        "start_frame": 2858,
+        "deadline_frame": 3075,
         "knowledge_ids": [
           "release"
         ],
@@ -736,8 +740,8 @@
       {
         "id": "line-24",
         "text": "要是刚松开就又得刹，气筒可能还没补满。",
-        "start_frame": 3218,
-        "deadline_frame": 3332,
+        "start_frame": 3077,
+        "deadline_frame": 3191,
         "knowledge_ids": [
           "release"
         ],
@@ -751,8 +755,8 @@
       {
         "id": "line-25",
         "text": "后来有了电控空气制动。车头沿电缆发命令，各节车几乎同时收到。",
-        "start_frame": 3348,
-        "deadline_frame": 3529,
+        "start_frame": 3207,
+        "deadline_frame": 3388,
         "knowledge_ids": [
           "electric"
         ],
@@ -770,8 +774,8 @@
       {
         "id": "line-26",
         "text": "电信号开阀，推闸瓦的还是各车的压缩空气。",
-        "start_frame": 3531,
-        "deadline_frame": 3664,
+        "start_frame": 3390,
+        "deadline_frame": 3523,
         "knowledge_ids": [
           "electric"
         ],
@@ -785,8 +789,8 @@
       {
         "id": "line-27",
         "text": "制动管可以一直保持供气压力，边刹边给储气筒补气。",
-        "start_frame": 3680,
-        "deadline_frame": 3826,
+        "start_frame": 3539,
+        "deadline_frame": 3685,
         "knowledge_ids": [
           "recharge"
         ],
@@ -803,46 +807,42 @@
       },
       {
         "id": "line-28",
-        "text": "从这里往车尾看，长长一列车几乎同时压上闸瓦。",
-        "start_frame": 3842,
-        "deadline_frame": 3990,
+        "text": "从车头往后，闸瓦几乎同时压上车轮。",
+        "start_frame": 3701,
+        "deadline_frame": 3806,
         "knowledge_ids": [
           "ending"
         ],
         "subtitles": [
           {
-            "text": "从这里往车尾看，",
+            "text": "从车头往后，闸瓦几乎同时压上车轮。",
             "offset_samples": 0
-          },
-          {
-            "text": "长长一列车几乎同时压上闸瓦。",
-            "offset_samples": 83527
           }
         ]
       },
       {
         "id": "line-29",
-        "text": "车轮还在减速，各节车底下，下一次刹车用的气已经在往里存了。",
-        "start_frame": 3992,
-        "deadline_frame": 4186,
+        "text": "车还没停，各节车底下已经在存下一次刹车用的气了。",
+        "start_frame": 3808,
+        "deadline_frame": 3946,
         "knowledge_ids": [
           "ending"
         ],
         "subtitles": [
           {
-            "text": "车轮还在减速，各节车底下，",
+            "text": "车还没停，",
             "offset_samples": 0
           },
           {
-            "text": "下一次刹车用的气已经在往里存了。",
-            "offset_samples": 135989
+            "text": "各节车底下已经在存下一次刹车用的气了。",
+            "offset_samples": 44446
           }
         ]
       }
     ]
   },
   "creative": {
-    "phenomenon": "长货列与车厢分离的问题",
+    "phenomenon": "货运列车断开、两边失压并自动制动",
     "question": "货运列车为什么一放气就刹车？",
     "decision": "从列车断连切入，追踪各车储气和压力命令，再观察全列协同及电控。",
     "research": {
@@ -851,17 +851,17 @@
     },
     "treatment": {
       "path": "treatment.md",
-      "sha256": "4c6610eda530e7c5333e8848d759261c7066b499c74f2925b9958151cc15de7b"
+      "sha256": "d2e0cc0a8523116230cec82ecd174213e19b298b9a80ce86731fc437d92c92ed"
     }
   },
   "speech_clock": "measured",
   "sounds": [
     {
-      "action_id": "separation",
+      "action_id": "opening",
       "kind": "release",
       "event": "两侧软管管口开始排气",
-      "start_frame": 246,
-      "end_frame": 279,
+      "start_frame": 22,
+      "end_frame": 55,
       "sample": {
         "path": "productions/freight-train-air-brake/air-foley.flac",
         "sha256": "d16176f9633e728cdc3ee81d8942f3b3f339f72a2e9eb79f86c2017079bd65e6"
