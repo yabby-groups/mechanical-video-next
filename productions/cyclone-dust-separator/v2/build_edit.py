@@ -14,7 +14,7 @@ HERE = Path(__file__).resolve().parent
 TITLE = "两根管怎样把木屑留在桶里？"
 EPA = "https://www3.epa.gov/ttncatc1/dir1/fcyclon.pdf"
 FILTER = "https://www3.epa.gov/ttncatc1/dir1/ff-pulse.pdf"
-INPUTS = ["../scene.py", *(
+INPUTS = ["../scene.py", "assembly.py", *(
     f"../../../blender/{name}.py"
     for name in ("cinematic", "observation_path", "product_visuals")
 )]
@@ -42,7 +42,7 @@ QUOTES = {
     "filter": "有些细粉留在褶皱滤材的含尘侧",
 }
 LABELS = {
-    "tangent": [[.5, 4.8, "切向进气"]],
+    "tangent": [[.5, 4.8, "隐去顶盖 · 切向进气"]],
     "vortex": [[1.2, 8.7, "气流路径示意 · 外涡下行 / 内涡上返"]],
     "coarse": [[.35, 3.1, "颗粒运动示意"]],
     "filter": [[.3, 3.7, "褶皱滤材 · 含尘侧"]],
@@ -122,7 +122,7 @@ def main():
         cuts.append(cut)
         slots.append(slot)
 
-    edit = dict(title=TITLE, output="cyclone-dust-separator-v2-voice-paced.mp4", composition="ffmpeg",
+    edit = dict(title=TITLE, output="cyclone-dust-separator-v2-1.mp4", composition="ffmpeg",
                 shots=cuts, timeline="timeline.json", voice_direction="voice_direction.json",
                 preview_step=3, ending_start_frame=SHOTS[-1][0], bgm="assets/audio/bgm/君哥拆机器-V7.wav")
     creative = dict(phenomenon="一条吸尘气路把桌面的混合物留在两处。", question=TITLE,

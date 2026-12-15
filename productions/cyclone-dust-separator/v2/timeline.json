@@ -95,7 +95,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "81ba5db6ea619d17e5081b6e24e2fcbc22da1a1685d833ebd725da187c1c28e5"
+          "sha256": "1b346d3d21c58824c42d4a193f26e0776046508421c22fa5184136ac93aa735e"
         },
         "start_state": "本镜的教学工况",
         "end_state": "侧面切向入口和中心排气",
@@ -109,7 +109,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "81ba5db6ea619d17e5081b6e24e2fcbc22da1a1685d833ebd725da187c1c28e5"
+          "sha256": "1b346d3d21c58824c42d4a193f26e0776046508421c22fa5184136ac93aa735e"
         },
         "start_state": "本镜的教学工况",
         "end_state": "近壁下行与轴线上返",
@@ -123,7 +123,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "81ba5db6ea619d17e5081b6e24e2fcbc22da1a1685d833ebd725da187c1c28e5"
+          "sha256": "1b346d3d21c58824c42d4a193f26e0776046508421c22fa5184136ac93aa735e"
         },
         "start_state": "本镜的教学工况",
         "end_state": "木屑离开入口后接近外壁",
@@ -137,7 +137,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "81ba5db6ea619d17e5081b6e24e2fcbc22da1a1685d833ebd725da187c1c28e5"
+          "sha256": "1b346d3d21c58824c42d4a193f26e0776046508421c22fa5184136ac93aa735e"
         },
         "start_state": "本镜的教学工况",
         "end_state": "木屑穿过落屑口进入桶",
@@ -151,7 +151,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "81ba5db6ea619d17e5081b6e24e2fcbc22da1a1685d833ebd725da187c1c28e5"
+          "sha256": "1b346d3d21c58824c42d4a193f26e0776046508421c22fa5184136ac93aa735e"
         },
         "start_state": "本镜的教学工况",
         "end_state": "中心回流可能携带细粉",
@@ -165,7 +165,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "81ba5db6ea619d17e5081b6e24e2fcbc22da1a1685d833ebd725da187c1c28e5"
+          "sha256": "1b346d3d21c58824c42d4a193f26e0776046508421c22fa5184136ac93aa735e"
         },
         "start_state": "本镜的教学工况",
         "end_state": "部分细灰留在滤芯的含尘面",
@@ -382,7 +382,7 @@
     "decision": "跟随木屑和细粉，沿机器内外各看一次它们走过的路。",
     "research": {
       "path": "research.md",
-      "sha256": "54cd99f7557844fbf751576de50a54b7c1b7e96ddad1bd62479135f062746719"
+      "sha256": "3cf5f8b1827363a9bda4fe98f811644b834403e45afe88e40338bfe844ceaaa1"
     },
     "treatment": {
       "path": "treatment.md",

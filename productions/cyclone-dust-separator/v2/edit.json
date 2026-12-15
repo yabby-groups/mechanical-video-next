@@ -1,6 +1,6 @@
 {
   "title": "两根管怎样把木屑留在桶里？",
-  "output": "cyclone-dust-separator-v2-voice-paced.mp4",
+  "output": "cyclone-dust-separator-v2-1.mp4",
   "composition": "ffmpeg",
   "shots": [
     {
@@ -9,6 +9,7 @@
       "scene_shot": 0,
       "scene_inputs": [
         "../scene.py",
+        "assembly.py",
         "../../../blender/cinematic.py",
         "../../../blender/observation_path.py",
         "../../../blender/product_visuals.py"
@@ -21,6 +22,7 @@
       "scene_shot": 1,
       "scene_inputs": [
         "../scene.py",
+        "assembly.py",
         "../../../blender/cinematic.py",
         "../../../blender/observation_path.py",
         "../../../blender/product_visuals.py"
@@ -33,6 +35,7 @@
       "scene_shot": 2,
       "scene_inputs": [
         "../scene.py",
+        "assembly.py",
         "../../../blender/cinematic.py",
         "../../../blender/observation_path.py",
         "../../../blender/product_visuals.py"
@@ -42,7 +45,7 @@
         [
           0.5,
           4.8,
-          "切向进气"
+          "隐去顶盖 · 切向进气"
         ]
       ],
       "mechanics": {
@@ -55,6 +58,7 @@
       "scene_shot": 3,
       "scene_inputs": [
         "../scene.py",
+        "assembly.py",
         "../../../blender/cinematic.py",
         "../../../blender/observation_path.py",
         "../../../blender/product_visuals.py"
@@ -77,6 +81,7 @@
       "scene_shot": 4,
       "scene_inputs": [
         "../scene.py",
+        "assembly.py",
         "../../../blender/cinematic.py",
         "../../../blender/observation_path.py",
         "../../../blender/product_visuals.py"
@@ -99,6 +104,7 @@
       "scene_shot": 5,
       "scene_inputs": [
         "../scene.py",
+        "assembly.py",
         "../../../blender/cinematic.py",
         "../../../blender/observation_path.py",
         "../../../blender/product_visuals.py"
@@ -114,6 +120,7 @@
       "scene_shot": 6,
       "scene_inputs": [
         "../scene.py",
+        "assembly.py",
         "../../../blender/cinematic.py",
         "../../../blender/observation_path.py",
         "../../../blender/product_visuals.py"
@@ -129,6 +136,7 @@
       "scene_shot": 7,
       "scene_inputs": [
         "../scene.py",
+        "assembly.py",
         "../../../blender/cinematic.py",
         "../../../blender/observation_path.py",
         "../../../blender/product_visuals.py"
@@ -151,6 +159,7 @@
       "scene_shot": 8,
       "scene_inputs": [
         "../scene.py",
+        "assembly.py",
         "../../../blender/cinematic.py",
         "../../../blender/observation_path.py",
         "../../../blender/product_visuals.py"
@@ -170,6 +179,7 @@
       "scene_shot": 9,
       "scene_inputs": [
         "../scene.py",
+        "assembly.py",
         "../../../blender/cinematic.py",
         "../../../blender/observation_path.py",
         "../../../blender/product_visuals.py"
@@ -182,6 +192,7 @@
       "scene_shot": 10,
       "scene_inputs": [
         "../scene.py",
+        "assembly.py",
         "../../../blender/cinematic.py",
         "../../../blender/observation_path.py",
         "../../../blender/product_visuals.py"

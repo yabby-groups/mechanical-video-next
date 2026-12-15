@@ -64,13 +64,14 @@ def fine(scene, _graph):
     return measure
 
 
-def filter_media(scene, _graph):
+def filter_media(scene, graph):
     dust = scene.objects["Wood shaving 17-0"]
     media = scene.objects["Continuous accordion-folded filter media"]
+    edge = max(v.co.xy.length for v in media.evaluated_get(graph).data.vertices)
 
     def measure(graph):
         relative = position(dust, graph) - position(media, graph)
-        require_range("Retained sample stays on the upstream side of the pleats", relative.xy.length, .57, 1.77)
+        require_range("Retained sample stays on the upstream side of the pleats", relative.xy.length, edge, .92)
         return {"x": relative.x}
 
     return measure
