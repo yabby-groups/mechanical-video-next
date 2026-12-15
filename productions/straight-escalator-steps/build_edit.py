@@ -14,8 +14,8 @@ SOURCE = "https://en.wikipedia.org/wiki/Escalator#Components"
 INPUTS = ["../../blender/cinematic.py", "../quarter-turn-faucet/scene.py"]
 SHOTS = (
     ("exit", 8.4, "", "扶梯坡顶的相邻梯级变成同一高度"),
-    ("cutaway", 12, "青色 · 梯级链滚轮　橙色 · 从动滚轮", "两只轮子各走一条轨道"),
-    ("slope", 11.5, "同一级的两个滚轮", "斜坡上同一级的两只轮子保持齐平"),
+    ("cutaway", 12, "", "两只轮子各走一条轨道"),
+    ("slope", 11.5, "", "斜坡上同一级的两只轮子保持齐平"),
     ("flatten", 10.8, "", "领先的梯级先上平段，落后的梯级追平"),
     ("comb", 13, "出口梳齿", "固定梳齿与移动踏板的槽交错"),
     ("return", 11, "", "金色梯级翻到地板下，踏面向下往回走"),
@@ -45,7 +45,7 @@ def captions(line, samples):
 
 def main():
     measured = json.loads((HERE / "speech-measurements.json").read_text())
-    evidence, scene = bound("research.md"), bound("scene.py")
+    evidence = bound("research.md")
     voice_id = load_profile()["id"]
     cuts, shots, actions, narration, segments, discoveries = [], [], [], [], [], []
     mechanics, pacing = {}, {}
@@ -72,14 +72,20 @@ def main():
             cursor = deadline + 3
         frames = max(round(seconds*30), cursor-elapsed+(20 if name in ("exit","entry") else 10))
         stop = elapsed + frames
-        cut = dict(id=name, scene="scene.py", scene_shot=shot_index, frames=frames,
-                   mechanics={"evidence": "research.md"}, scene_inputs=INPUTS,
+        scene = {"exit": "scene-landing.py", "slope": "scene-retake.py"}.get(name, "scene.py")
+        scene_inputs = [*INPUTS]
+        if scene != "scene.py":
+            scene_inputs.append("scene.py")
+        if name == "exit":
+            scene_inputs.append("scene-retake.py")
+        cut = dict(id=name, scene=scene, scene_shot=shot_index, frames=frames,
+                   mechanics={"evidence": "research.md"}, scene_inputs=scene_inputs,
                    labels=[[.35, min(frames/30-.45, 4.9), label]] if label else [])
         cuts.append(cut)
         shots.append(dict(id=name, start_frame=elapsed, end_frame=stop,
                           source_start_frame=0, action_views={name: 0}))
         actions.append(dict(id=name, start_frame=elapsed, end_frame=stop, source_start_frame=0,
-                            source=scene, start_state="梯级链向前运动，沿金色梯级追踪", end_state=discovery,
+                            source=bound(scene), start_state="梯级链向前运动，沿金色梯级追踪", end_state=discovery,
                             curve="沿封闭导轨运行", constraints="同一梯级的两个轮轴固定于梯级"))
         discoveries.append(dict(id=name, discovery=discovery, relevance=discovery,
                                 limitations="常见直线式扶梯的示意模型。",
@@ -97,7 +103,7 @@ def main():
         elapsed = stop
 
     title = "扶梯一边爬坡，为什么还能把台阶铺平？"
-    edit = dict(title=title, output="straight-escalator-steps.mp4", composition="ffmpeg", shots=cuts,
+    edit = dict(title=title, output="straight-escalator-steps-v2.mp4", composition="ffmpeg", shots=cuts,
                 timeline="timeline.json", voice_direction="voice_direction.json", preview_step=5,
                 ending_start_frame=shots[-1]["start_frame"], bgm="assets/audio/bgm/君哥拆机器-V7.wav")
     creative = dict(phenomenon="扶梯出口的梯级由高低错开逐渐连成平面", question=title,

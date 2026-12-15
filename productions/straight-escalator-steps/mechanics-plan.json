@@ -16,7 +16,7 @@
     }
   },
   "shots": {
-    "94aa289742b5e51f127946ec84c4921f71266101ac4691952d8adefb4edf16e2": {
+    "5957f6c7c7ac433c100da557dbf97887dcf60c60516f94f530ed9c292b1d5d89": {
       "kind": "core",
       "relations": {
         "band": {
@@ -30,7 +30,7 @@
         }
       }
     },
-    "4a1ce5081de78b78505958a856466f81ce559a56520be862b410d6fd23b19aee": {
+    "9d767c03e6571b774e18d9435d92d60735c88e3faad4579cd87dc789cad8fa84": {
       "kind": "core",
       "relations": {
         "band": {
@@ -44,7 +44,7 @@
         }
       }
     },
-    "a1eda13ae4679eafa44654d09de5a73a8a57b77fd151ac3818e11d98212a063f": {
+    "b719df682a5e9d3d1aaec01f6507e2ae00fe1201a237f0265f158f7647fa3cf7": {
       "kind": "core",
       "relations": {
         "band": {

@@ -73,8 +73,8 @@
         "end_frame": 269,
         "source_start_frame": 0,
         "source": {
-          "path": "scene.py",
-          "sha256": "fabdedcd11cc90fcdc10d23ffe72c65d53998a6399ed0d5c7fec74e26f747fb1"
+          "path": "scene-landing.py",
+          "sha256": "f154cfab1ef3b02f0a4c4af01e91b910120222edf6b9aef3c9c383a213786642"
         },
         "start_state": "梯级链向前运动，沿金色梯级追踪",
         "end_state": "扶梯坡顶的相邻梯级变成同一高度",
@@ -101,8 +101,8 @@
         "end_frame": 974,
         "source_start_frame": 0,
         "source": {
-          "path": "scene.py",
-          "sha256": "fabdedcd11cc90fcdc10d23ffe72c65d53998a6399ed0d5c7fec74e26f747fb1"
+          "path": "scene-retake.py",
+          "sha256": "e707316ec89b74971cbd71393ee0fb0b7318e25146b9eef0bdafb857e2dc916e"
         },
         "start_state": "梯级链向前运动，沿金色梯级追踪",
         "end_state": "斜坡上同一级的两只轮子保持齐平",
@@ -425,7 +425,7 @@
     },
     "treatment": {
       "path": "treatment.md",
-      "sha256": "f6c434cc201decb71c71d8b5231578beb561375b818444797c9336a00659b12b"
+      "sha256": "166fba268ba5b590b6afcf74bf02a1a909bd6c2f2816f88315f9975e6c5d98ce"
     },
     "discoveries": [
       {
@@ -586,7 +586,7 @@
             629
           ],
           "visual": {
-            "target": "青色 · 梯级链滚轮　橙色 · 从动滚轮",
+            "target": "金色梯级",
             "action": "两只轮子各走一条轨道",
             "payoff": "两只轮子各走一条轨道",
             "action_id": "cutaway"
@@ -612,7 +612,7 @@
             974
           ],
           "visual": {
-            "target": "同一级的两个滚轮",
+            "target": "金色梯级",
             "action": "斜坡上同一级的两只轮子保持齐平",
             "payoff": "斜坡上同一级的两只轮子保持齐平",
             "action_id": "slope"
