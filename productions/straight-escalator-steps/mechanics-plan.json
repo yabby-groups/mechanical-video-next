@@ -1,0 +1,125 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "7e8129cfee6e6c9d78d07baa2930950247fc29c83d95d8120ac0c0a227c93c31"
+  },
+  "claims": {
+    "band": {
+      "source": "https://en.wikipedia.org/wiki/Escalator#Components",
+      "quote": "One track guides the front wheels of the steps",
+      "expectation": "同一级双滚轮轴距固定，乘客侧同高，回程踏面翻转。"
+    },
+    "comb": {
+      "source": "https://en.wikipedia.org/wiki/Escalator#Components",
+      "quote": "cleats on its edge which mesh with the matching cleats on each step",
+      "expectation": "梳齿交错伸入踏板的纵向间隙。"
+    }
+  },
+  "shots": {
+    "94aa289742b5e51f127946ec84c4921f71266101ac4691952d8adefb4edf16e2": {
+      "kind": "core",
+      "relations": {
+        "band": {
+          "channels": [
+            "x",
+            "z",
+            "tread_normal",
+            "wheel_height_difference",
+            "next_step_height"
+          ]
+        }
+      }
+    },
+    "4a1ce5081de78b78505958a856466f81ce559a56520be862b410d6fd23b19aee": {
+      "kind": "core",
+      "relations": {
+        "band": {
+          "channels": [
+            "x",
+            "z",
+            "tread_normal",
+            "wheel_height_difference",
+            "next_step_height"
+          ]
+        }
+      }
+    },
+    "a1eda13ae4679eafa44654d09de5a73a8a57b77fd151ac3818e11d98212a063f": {
+      "kind": "core",
+      "relations": {
+        "band": {
+          "channels": [
+            "x",
+            "z",
+            "tread_normal",
+            "wheel_height_difference",
+            "next_step_height"
+          ]
+        }
+      }
+    },
+    "8c5f21831b797de82051c98fdd1e5aae435e5986f1e2911c4b9b1e783b21833a": {
+      "kind": "core",
+      "relations": {
+        "band": {
+          "channels": [
+            "x",
+            "z",
+            "tread_normal",
+            "wheel_height_difference",
+            "next_step_height"
+          ]
+        }
+      }
+    },
+    "d49ca8dceda9b24a0582de45d26dce9e64758db9d09a229de5b05010a283fd44": {
+      "kind": "core",
+      "relations": {
+        "band": {
+          "channels": [
+            "x",
+            "z",
+            "tread_normal",
+            "wheel_height_difference",
+            "next_step_height"
+          ]
+        },
+        "comb": {
+          "channels": [
+            "relative_position",
+            "tread_normal"
+          ]
+        }
+      }
+    },
+    "2a3a98fac99c4de4eb8736eb8d9eea6d2980841cfc63f67e4941ca6ffc6167c7": {
+      "kind": "core",
+      "relations": {
+        "band": {
+          "channels": [
+            "x",
+            "z",
+            "tread_normal",
+            "wheel_height_difference",
+            "next_step_height"
+          ]
+        }
+      }
+    },
+    "11c9174bb39127ab1d582c48f206e7aaad5f221b79662d9e1f5a5ab23ad1474a": {
+      "kind": "core",
+      "relations": {
+        "band": {
+          "channels": [
+            "x",
+            "z",
+            "tread_normal",
+            "wheel_height_difference",
+            "next_step_height"
+          ]
+        }
+      }
+    }
+  },
+  "verifier_sha256": "6755f2bce6e765cd0df4f7f8d17c841ceeaa7d7de6d07da0e4c3e910b915a38c"
+}

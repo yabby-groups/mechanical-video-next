@@ -1,0 +1,731 @@
+{
+  "plan": {
+    "frame_count": 2401,
+    "shots": [
+      {
+        "id": "exit",
+        "start_frame": 0,
+        "end_frame": 269,
+        "source_start_frame": 0,
+        "action_views": {
+          "exit": 0
+        }
+      },
+      {
+        "id": "cutaway",
+        "start_frame": 269,
+        "end_frame": 629,
+        "source_start_frame": 0,
+        "action_views": {
+          "cutaway": 0
+        }
+      },
+      {
+        "id": "slope",
+        "start_frame": 629,
+        "end_frame": 974,
+        "source_start_frame": 0,
+        "action_views": {
+          "slope": 0
+        }
+      },
+      {
+        "id": "flatten",
+        "start_frame": 974,
+        "end_frame": 1321,
+        "source_start_frame": 0,
+        "action_views": {
+          "flatten": 0
+        }
+      },
+      {
+        "id": "comb",
+        "start_frame": 1321,
+        "end_frame": 1711,
+        "source_start_frame": 0,
+        "action_views": {
+          "comb": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 1711,
+        "end_frame": 2041,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      },
+      {
+        "id": "entry",
+        "start_frame": 2041,
+        "end_frame": 2401,
+        "source_start_frame": 0,
+        "action_views": {
+          "entry": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "exit",
+        "start_frame": 0,
+        "end_frame": 269,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "fabdedcd11cc90fcdc10d23ffe72c65d53998a6399ed0d5c7fec74e26f747fb1"
+        },
+        "start_state": "梯级链向前运动，沿金色梯级追踪",
+        "end_state": "扶梯坡顶的相邻梯级变成同一高度",
+        "curve": "沿封闭导轨运行",
+        "constraints": "同一梯级的两个轮轴固定于梯级"
+      },
+      {
+        "id": "cutaway",
+        "start_frame": 269,
+        "end_frame": 629,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "fabdedcd11cc90fcdc10d23ffe72c65d53998a6399ed0d5c7fec74e26f747fb1"
+        },
+        "start_state": "梯级链向前运动，沿金色梯级追踪",
+        "end_state": "两只轮子各走一条轨道",
+        "curve": "沿封闭导轨运行",
+        "constraints": "同一梯级的两个轮轴固定于梯级"
+      },
+      {
+        "id": "slope",
+        "start_frame": 629,
+        "end_frame": 974,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "fabdedcd11cc90fcdc10d23ffe72c65d53998a6399ed0d5c7fec74e26f747fb1"
+        },
+        "start_state": "梯级链向前运动，沿金色梯级追踪",
+        "end_state": "斜坡上同一级的两只轮子保持齐平",
+        "curve": "沿封闭导轨运行",
+        "constraints": "同一梯级的两个轮轴固定于梯级"
+      },
+      {
+        "id": "flatten",
+        "start_frame": 974,
+        "end_frame": 1321,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "fabdedcd11cc90fcdc10d23ffe72c65d53998a6399ed0d5c7fec74e26f747fb1"
+        },
+        "start_state": "梯级链向前运动，沿金色梯级追踪",
+        "end_state": "领先的梯级先上平段，落后的梯级追平",
+        "curve": "沿封闭导轨运行",
+        "constraints": "同一梯级的两个轮轴固定于梯级"
+      },
+      {
+        "id": "comb",
+        "start_frame": 1321,
+        "end_frame": 1711,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "fabdedcd11cc90fcdc10d23ffe72c65d53998a6399ed0d5c7fec74e26f747fb1"
+        },
+        "start_state": "梯级链向前运动，沿金色梯级追踪",
+        "end_state": "固定梳齿与移动踏板的槽交错",
+        "curve": "沿封闭导轨运行",
+        "constraints": "同一梯级的两个轮轴固定于梯级"
+      },
+      {
+        "id": "return",
+        "start_frame": 1711,
+        "end_frame": 2041,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "fabdedcd11cc90fcdc10d23ffe72c65d53998a6399ed0d5c7fec74e26f747fb1"
+        },
+        "start_state": "梯级链向前运动，沿金色梯级追踪",
+        "end_state": "金色梯级翻到地板下，踏面向下往回走",
+        "curve": "沿封闭导轨运行",
+        "constraints": "同一梯级的两个轮轴固定于梯级"
+      },
+      {
+        "id": "entry",
+        "start_frame": 2041,
+        "end_frame": 2401,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "fabdedcd11cc90fcdc10d23ffe72c65d53998a6399ed0d5c7fec74e26f747fb1"
+        },
+        "start_state": "梯级链向前运动，沿金色梯级追踪",
+        "end_state": "入口处相邻梯级逐渐拉开高度",
+        "curve": "沿封闭导轨运行",
+        "constraints": "同一梯级的两个轮轴固定于梯级"
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "快到楼上，前面那一级突然矮了下去。",
+        "start_frame": 8,
+        "deadline_frame": 88,
+        "knowledge_ids": [
+          "exit"
+        ],
+        "subtitles": [
+          {
+            "text": "快到楼上，前面那一级突然矮了下去。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "你脚下这一级，还平平稳稳的。扶梯是怎么一边爬坡，一边把台阶铺平的？",
+        "start_frame": 91,
+        "deadline_frame": 246,
+        "knowledge_ids": [
+          "exit"
+        ],
+        "subtitles": [
+          {
+            "text": "你脚下这一级，还平平稳稳的。",
+            "offset_samples": 0
+          },
+          {
+            "text": "扶梯是怎么一边爬坡，一边把台阶铺平的？",
+            "offset_samples": 101818
+          }
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "把侧面的挡板拿掉，跟住这一级。",
+        "start_frame": 277,
+        "deadline_frame": 360,
+        "knowledge_ids": [
+          "cutaway"
+        ],
+        "subtitles": [
+          {
+            "text": "把侧面的挡板拿掉，跟住这一级。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "台阶两边都有滚轮。我们只看这一侧，前面这只跟着链条走，后面还有一只轮子，走另一条轨道。",
+        "start_frame": 363,
+        "deadline_frame": 598,
+        "knowledge_ids": [
+          "cutaway"
+        ],
+        "subtitles": [
+          {
+            "text": "台阶两边都有滚轮。我们只看这一侧，",
+            "offset_samples": 0
+          },
+          {
+            "text": "前面这只跟着链条走，后面还有一只轮子，",
+            "offset_samples": 144982
+          },
+          {
+            "text": "走另一条轨道。",
+            "offset_samples": 307021
+          }
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "在斜坡上，前轮比后轮更靠近楼上。",
+        "start_frame": 637,
+        "deadline_frame": 728,
+        "knowledge_ids": [
+          "slope"
+        ],
+        "subtitles": [
+          {
+            "text": "在斜坡上，前轮比后轮更靠近楼上。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-06",
+        "text": "可后轮这条轨道，把它托到跟前轮一样高。你脚下这一级，就一直是平的。",
+        "start_frame": 731,
+        "deadline_frame": 913,
+        "knowledge_ids": [
+          "slope"
+        ],
+        "subtitles": [
+          {
+            "text": "可后轮这条轨道，把它托到跟前轮一样高。",
+            "offset_samples": 0
+          },
+          {
+            "text": "你脚下这一级，就一直是平的。",
+            "offset_samples": 162889
+          }
+        ]
+      },
+      {
+        "id": "line-07",
+        "text": "快到出口，两条轨道各自弯过来。",
+        "start_frame": 982,
+        "deadline_frame": 1062,
+        "knowledge_ids": [
+          "flatten"
+        ],
+        "subtitles": [
+          {
+            "text": "快到出口，两条轨道各自弯过来。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-08",
+        "text": "看前后两级。前面那个先走上平段，后面这个还在升。原来的高度差，就这样一点点追平了。",
+        "start_frame": 1065,
+        "deadline_frame": 1308,
+        "knowledge_ids": [
+          "flatten"
+        ],
+        "subtitles": [
+          {
+            "text": "看前后两级。前面那个先走上平段，",
+            "offset_samples": 0
+          },
+          {
+            "text": "后面这个还在升。原来的高度差，",
+            "offset_samples": 148199
+          },
+          {
+            "text": "就这样一点点追平了。",
+            "offset_samples": 287136
+          }
+        ]
+      },
+      {
+        "id": "line-09",
+        "text": "看出口这排梳齿，齿尖正好伸进踏板的槽里。",
+        "start_frame": 1329,
+        "deadline_frame": 1441,
+        "knowledge_ids": [
+          "comb"
+        ],
+        "subtitles": [
+          {
+            "text": "看出口这排梳齿，齿尖正好伸进踏板的槽里。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-10",
+        "text": "梳齿固定在地面上，台阶从它下面继续走。",
+        "start_frame": 1444,
+        "deadline_frame": 1552,
+        "knowledge_ids": [
+          "comb"
+        ],
+        "subtitles": [
+          {
+            "text": "梳齿固定在地面上，台阶从它下面继续走。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-11",
+        "text": "刚才那一级也没停。它绕到地板下面，翻了过来。",
+        "start_frame": 1719,
+        "deadline_frame": 1827,
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "刚才那一级也没停。它绕到地板下面，翻了过来。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-12",
+        "text": "我们往楼上走的时候，底下还有一整排空台阶，正往楼下走。",
+        "start_frame": 1830,
+        "deadline_frame": 1972,
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "我们往楼上走的时候，底下还有一整排空台阶，",
+            "offset_samples": 0
+          },
+          {
+            "text": "正往楼下走。",
+            "offset_samples": 170240
+          }
+        ]
+      },
+      {
+        "id": "line-13",
+        "text": "等它绕回入口，两条轨道又把踏面托平。",
+        "start_frame": 2049,
+        "deadline_frame": 2151,
+        "knowledge_ids": [
+          "entry"
+        ],
+        "subtitles": [
+          {
+            "text": "等它绕回入口，两条轨道又把踏面托平。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-14",
+        "text": "你下次走近扶梯，看看最先露出来的那几级。明明是一排平板，过了那道弯，台阶就一个个长出来了。",
+        "start_frame": 2154,
+        "deadline_frame": 2364,
+        "knowledge_ids": [
+          "entry"
+        ],
+        "subtitles": [
+          {
+            "text": "你下次走近扶梯，看看最先露出来的那几级。",
+            "offset_samples": 0
+          },
+          {
+            "text": "明明是一排平板，过了那道弯，",
+            "offset_samples": 145457
+          },
+          {
+            "text": "台阶就一个个长出来了。",
+            "offset_samples": 247277
+          }
+        ]
+      }
+    ]
+  },
+  "creative": {
+    "phenomenon": "扶梯出口的梯级由高低错开逐渐连成平面",
+    "question": "扶梯一边爬坡，为什么还能把台阶铺平？",
+    "decision": "跟随同一金色梯级，先看平段，再走一圈闭环",
+    "research": {
+      "path": "research.md",
+      "sha256": "7e8129cfee6e6c9d78d07baa2930950247fc29c83d95d8120ac0c0a227c93c31"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "f6c434cc201decb71c71d8b5231578beb561375b818444797c9336a00659b12b"
+    },
+    "discoveries": [
+      {
+        "id": "exit",
+        "discovery": "扶梯坡顶的相邻梯级变成同一高度",
+        "relevance": "扶梯坡顶的相邻梯级变成同一高度",
+        "limitations": "常见直线式扶梯的示意模型。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "7e8129cfee6e6c9d78d07baa2930950247fc29c83d95d8120ac0c0a227c93c31",
+            "source": "https://en.wikipedia.org/wiki/Escalator#Components",
+            "position": "梯级和闭环轨道"
+          }
+        ]
+      },
+      {
+        "id": "cutaway",
+        "discovery": "两只轮子各走一条轨道",
+        "relevance": "两只轮子各走一条轨道",
+        "limitations": "常见直线式扶梯的示意模型。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "7e8129cfee6e6c9d78d07baa2930950247fc29c83d95d8120ac0c0a227c93c31",
+            "source": "https://en.wikipedia.org/wiki/Escalator#Components",
+            "position": "梯级和闭环轨道"
+          }
+        ]
+      },
+      {
+        "id": "slope",
+        "discovery": "斜坡上同一级的两只轮子保持齐平",
+        "relevance": "斜坡上同一级的两只轮子保持齐平",
+        "limitations": "常见直线式扶梯的示意模型。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "7e8129cfee6e6c9d78d07baa2930950247fc29c83d95d8120ac0c0a227c93c31",
+            "source": "https://en.wikipedia.org/wiki/Escalator#Components",
+            "position": "梯级和闭环轨道"
+          }
+        ]
+      },
+      {
+        "id": "flatten",
+        "discovery": "领先的梯级先上平段，落后的梯级追平",
+        "relevance": "领先的梯级先上平段，落后的梯级追平",
+        "limitations": "常见直线式扶梯的示意模型。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "7e8129cfee6e6c9d78d07baa2930950247fc29c83d95d8120ac0c0a227c93c31",
+            "source": "https://en.wikipedia.org/wiki/Escalator#Components",
+            "position": "梯级和闭环轨道"
+          }
+        ]
+      },
+      {
+        "id": "comb",
+        "discovery": "固定梳齿与移动踏板的槽交错",
+        "relevance": "固定梳齿与移动踏板的槽交错",
+        "limitations": "常见直线式扶梯的示意模型。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "7e8129cfee6e6c9d78d07baa2930950247fc29c83d95d8120ac0c0a227c93c31",
+            "source": "https://en.wikipedia.org/wiki/Escalator#Components",
+            "position": "梯级和闭环轨道"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "金色梯级翻到地板下，踏面向下往回走",
+        "relevance": "金色梯级翻到地板下，踏面向下往回走",
+        "limitations": "常见直线式扶梯的示意模型。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "7e8129cfee6e6c9d78d07baa2930950247fc29c83d95d8120ac0c0a227c93c31",
+            "source": "https://en.wikipedia.org/wiki/Escalator#Components",
+            "position": "梯级和闭环轨道"
+          }
+        ]
+      },
+      {
+        "id": "entry",
+        "discovery": "入口处相邻梯级逐渐拉开高度",
+        "relevance": "入口处相邻梯级逐渐拉开高度",
+        "limitations": "常见直线式扶梯的示意模型。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "7e8129cfee6e6c9d78d07baa2930950247fc29c83d95d8120ac0c0a227c93c31",
+            "source": "https://en.wikipedia.org/wiki/Escalator#Components",
+            "position": "梯级和闭环轨道"
+          }
+        ]
+      }
+    ],
+    "operations": {
+      "observations": [],
+      "uncertainty": "抖音同题转化和独立观众理解待核。",
+      "hypothesis": "常乘扶梯的人可以从坡顶的高差立即理解问题。",
+      "verification": "复查首镜和坡顶追平动作，发布后核同龄归因关注。",
+      "shot_ids": [
+        "exit",
+        "cutaway",
+        "slope",
+        "flatten",
+        "comb",
+        "return",
+        "entry"
+      ]
+    }
+  },
+  "pacing": {
+    "exit": {
+      "watch_task": "扶梯坡顶的相邻梯级变成同一高度",
+      "camera_reason": "扶梯坡顶的相邻梯级变成同一高度",
+      "exit_condition": "扶梯坡顶的相邻梯级变成同一高度",
+      "mechanical_event": "扶梯坡顶的相邻梯级变成同一高度",
+      "increments": [
+        {
+          "id": "exit-view",
+          "discovery": "扶梯坡顶的相邻梯级变成同一高度",
+          "evidence": "research.md",
+          "knowledge_id": "exit",
+          "frames": [
+            0,
+            269
+          ],
+          "visual": {
+            "target": "金色梯级",
+            "action": "扶梯坡顶的相邻梯级变成同一高度",
+            "payoff": "扶梯坡顶的相邻梯级变成同一高度",
+            "action_id": "exit"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "cutaway": {
+      "watch_task": "两只轮子各走一条轨道",
+      "camera_reason": "两只轮子各走一条轨道",
+      "exit_condition": "两只轮子各走一条轨道",
+      "mechanical_event": "两只轮子各走一条轨道",
+      "increments": [
+        {
+          "id": "cutaway-view",
+          "discovery": "两只轮子各走一条轨道",
+          "evidence": "research.md",
+          "knowledge_id": "cutaway",
+          "frames": [
+            269,
+            629
+          ],
+          "visual": {
+            "target": "青色 · 梯级链滚轮　橙色 · 从动滚轮",
+            "action": "两只轮子各走一条轨道",
+            "payoff": "两只轮子各走一条轨道",
+            "action_id": "cutaway"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "slope": {
+      "watch_task": "斜坡上同一级的两只轮子保持齐平",
+      "camera_reason": "斜坡上同一级的两只轮子保持齐平",
+      "exit_condition": "斜坡上同一级的两只轮子保持齐平",
+      "mechanical_event": "斜坡上同一级的两只轮子保持齐平",
+      "increments": [
+        {
+          "id": "slope-view",
+          "discovery": "斜坡上同一级的两只轮子保持齐平",
+          "evidence": "research.md",
+          "knowledge_id": "slope",
+          "frames": [
+            629,
+            974
+          ],
+          "visual": {
+            "target": "同一级的两个滚轮",
+            "action": "斜坡上同一级的两只轮子保持齐平",
+            "payoff": "斜坡上同一级的两只轮子保持齐平",
+            "action_id": "slope"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "flatten": {
+      "watch_task": "领先的梯级先上平段，落后的梯级追平",
+      "camera_reason": "领先的梯级先上平段，落后的梯级追平",
+      "exit_condition": "领先的梯级先上平段，落后的梯级追平",
+      "mechanical_event": "领先的梯级先上平段，落后的梯级追平",
+      "increments": [
+        {
+          "id": "flatten-view",
+          "discovery": "领先的梯级先上平段，落后的梯级追平",
+          "evidence": "research.md",
+          "knowledge_id": "flatten",
+          "frames": [
+            974,
+            1321
+          ],
+          "visual": {
+            "target": "金色梯级",
+            "action": "领先的梯级先上平段，落后的梯级追平",
+            "payoff": "领先的梯级先上平段，落后的梯级追平",
+            "action_id": "flatten"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "comb": {
+      "watch_task": "固定梳齿与移动踏板的槽交错",
+      "camera_reason": "固定梳齿与移动踏板的槽交错",
+      "exit_condition": "固定梳齿与移动踏板的槽交错",
+      "mechanical_event": "固定梳齿与移动踏板的槽交错",
+      "increments": [
+        {
+          "id": "comb-view",
+          "discovery": "固定梳齿与移动踏板的槽交错",
+          "evidence": "research.md",
+          "knowledge_id": "comb",
+          "frames": [
+            1321,
+            1711
+          ],
+          "visual": {
+            "target": "出口梳齿",
+            "action": "固定梳齿与移动踏板的槽交错",
+            "payoff": "固定梳齿与移动踏板的槽交错",
+            "action_id": "comb"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "return": {
+      "watch_task": "金色梯级翻到地板下，踏面向下往回走",
+      "camera_reason": "金色梯级翻到地板下，踏面向下往回走",
+      "exit_condition": "金色梯级翻到地板下，踏面向下往回走",
+      "mechanical_event": "金色梯级翻到地板下，踏面向下往回走",
+      "increments": [
+        {
+          "id": "return-view",
+          "discovery": "金色梯级翻到地板下，踏面向下往回走",
+          "evidence": "research.md",
+          "knowledge_id": "return",
+          "frames": [
+            1711,
+            2041
+          ],
+          "visual": {
+            "target": "金色梯级",
+            "action": "金色梯级翻到地板下，踏面向下往回走",
+            "payoff": "金色梯级翻到地板下，踏面向下往回走",
+            "action_id": "return"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    },
+    "entry": {
+      "watch_task": "入口处相邻梯级逐渐拉开高度",
+      "camera_reason": "入口处相邻梯级逐渐拉开高度",
+      "exit_condition": "入口处相邻梯级逐渐拉开高度",
+      "mechanical_event": "入口处相邻梯级逐渐拉开高度",
+      "increments": [
+        {
+          "id": "entry-view",
+          "discovery": "入口处相邻梯级逐渐拉开高度",
+          "evidence": "research.md",
+          "knowledge_id": "entry",
+          "frames": [
+            2041,
+            2401
+          ],
+          "visual": {
+            "target": "金色梯级",
+            "action": "入口处相邻梯级逐渐拉开高度",
+            "payoff": "入口处相邻梯级逐渐拉开高度",
+            "action_id": "entry"
+          }
+        }
+      ],
+      "events": [],
+      "observation": []
+    }
+  },
+  "speech_clock": "measured"
+}

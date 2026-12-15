@@ -1,0 +1,128 @@
+{
+  "title": "扶梯一边爬坡，为什么还能把台阶铺平？",
+  "output": "straight-escalator-steps.mp4",
+  "composition": "ffmpeg",
+  "shots": [
+    {
+      "id": "exit",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 269,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": []
+    },
+    {
+      "id": "cutaway",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 360,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.35,
+          4.9,
+          "青色 · 梯级链滚轮　橙色 · 从动滚轮"
+        ]
+      ]
+    },
+    {
+      "id": "slope",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 345,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.35,
+          4.9,
+          "同一级的两个滚轮"
+        ]
+      ]
+    },
+    {
+      "id": "flatten",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 347,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": []
+    },
+    {
+      "id": "comb",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 390,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": [
+        [
+          0.35,
+          4.9,
+          "出口梳齿"
+        ]
+      ]
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 330,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": []
+    },
+    {
+      "id": "entry",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 360,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "labels": []
+    }
+  ],
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 5,
+  "ending_start_frame": 2041,
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav"
+}
