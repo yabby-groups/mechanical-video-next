@@ -1,7 +1,7 @@
 {
   "evidence": {
     "path": "research.md",
-    "sha256": "54cd99f7557844fbf751576de50a54b7c1b7e96ddad1bd62479135f062746719"
+    "sha256": "3cf5f8b1827363a9bda4fe98f811644b834403e45afe88e40338bfe844ceaaa1"
   },
   "claims": {
     "inlet": {
@@ -31,15 +31,15 @@
     }
   },
   "shots": {
-    "12812fde63e8315118a546ad1b0abf13c9e44f7400ee56d3d6888ca6fe6f01d3": {
+    "5497f74c4d425d6f6a58714f3fcf4358554abbf9d241bfd8a0c697a54ab1b103": {
       "kind": "exterior",
       "basis": "观察设备、使用动作与桶内收集到的木屑。"
     },
-    "d77a8e33fb006d79649245a694240f6d5de2a37213845f69e5cfeb1c6a9054df": {
+    "6f24caa3200f37c81a005caa2ae9ed2d1f78fb1546c3b341eed909a10b52c41e": {
       "kind": "exterior",
       "basis": "观察设备、使用动作与桶内收集到的木屑。"
     },
-    "36e78f404b68b20d88cbec53b1af5dcf8743bb08077e77ca9184392bf83e6734": {
+    "f5dd8f161701366f024809cbf7cca8525a88d035527a0ccc95f89896d347b00a": {
       "kind": "core",
       "relations": {
         "inlet": {
@@ -51,7 +51,7 @@
         }
       }
     },
-    "ff82469b8ec463452477f549ca9503551b4f13b6f1f3b735ca091990c7696f20": {
+    "84cf4a8674367e285f8f2d3619b125b2831f28fb55cd2132715049b729c392e1": {
       "kind": "core",
       "relations": {
         "vortex": {
@@ -88,7 +88,7 @@
         }
       }
     },
-    "1040efe8a01ee197c86a7cdeea8e7ba1cfc315e16e7ab8590316cea9ef50e1ed": {
+    "967bf2943c3b8ac78a1662a4f37b98e80df132a70c7b32fa9a20c5fd76f3ca36": {
       "kind": "core",
       "relations": {
         "chips": {
@@ -100,7 +100,7 @@
         }
       }
     },
-    "a067b6b272b5003381a419f8f7d20832dcd4a6d7ab48cc357892a35882ff7dcc": {
+    "a405471d1b991a238c9558e7a8177a722f66c27ccaa8f8c3466e7e14b02dfa57": {
       "kind": "core",
       "relations": {
         "chips": {
@@ -112,7 +112,7 @@
         }
       }
     },
-    "24ec1839d8d0cb4ebc74afffd80f2be84deeadf2a711ac198eafa62f2723814f": {
+    "c9926fceefe5fe66591cb8bbd5937e2093f088c157598554841a80718e9c0aa8": {
       "kind": "core",
       "relations": {
         "fine": {
@@ -123,7 +123,7 @@
         }
       }
     },
-    "8d8719c14a0a4537bc9efc5bfe3231ea2e76f5cd90f80d7391ca0d8eb7a3081f": {
+    "8fbe0f8cc441e5473f0fa3c63a6606b2467ace4ad9cb1724fa9d385d66c5e54c": {
       "kind": "core",
       "relations": {
         "filter": {
@@ -133,18 +133,18 @@
         }
       }
     },
-    "927df8a7a302a8fb007673aa412bf7a4a5f91e28c2740f9f47c133f8ff3a2f72": {
+    "d419f8e780439ebeb98c27b0f82ffc320c93b5f0645044ca4ab986160d3faaa9": {
       "kind": "auxiliary",
       "basis": "概念放大图，展示滤材含尘侧的纤维与截留。"
     },
-    "ff6d5a88a1cce9bb76a973ed7f81130be02187d52296582c774613d5f03d168c": {
+    "340e11290befb1498c8dd25314fb7042d8c781a448c7148087528bdf186a5600": {
       "kind": "exterior",
       "basis": "观察设备、使用动作与桶内收集到的木屑。"
     },
-    "72deed513f50d911e71a78bb515f362e51a17fa522074585bdad433026613f88": {
+    "eae7671313a8b046370359d3326e606c6fc9706409b71f5c83356e7086776535": {
       "kind": "exterior",
       "basis": "观察设备、使用动作与桶内收集到的木屑。"
     }
   },
-  "verifier_sha256": "b8522de3407086c3f811b8f57b81bab16472f26b402d64e42352b2953ce5148f"
+  "verifier_sha256": "2983c50cfdf85a4d65d5532846d20b89471f3ee65a16e1e10e7817bc72e8b13c"
 }

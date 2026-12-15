@@ -12,18 +12,15 @@ import bpy
 from mathutils import Vector
 
 HERE = Path(__file__).resolve().parent
-sys.path[:0] = [str(HERE.parents[2] / "blender"), str(HERE.parent)]
+sys.path[:0] = [str(HERE.parents[2] / "blender"), str(HERE), str(HERE.parent)]
+
+import assembly
 
 geometry_spec = importlib.util.spec_from_file_location("cyclone_v1_geometry", HERE.parent / "scene.py")
 geometry = importlib.util.module_from_spec(geometry_spec)
 geometry_spec.loader.exec_module(geometry)
 from cinematic import area, finish, render_settings, studio_world, surface
 from observation_path import observation_path
-
-INLET = (-1.30, .77, 2.60)
-HOPPER = (0, 0, 1.38)
-INLET_HOSE = [(-3.55, -.21, 1.52), (-3.4, 1.60, 2.9), (-2.45, .77, 2.60), INLET]
-EXHAUST_HOSE = [(0, 0, 3.15), (.14, 0, 4.33), (2.50, .03, 4.16), (2.50, .03, 2.22)]
 
 
 def eased(t):
@@ -91,10 +88,6 @@ def painted_shape(palette):
     geometry.finish = apply
 
 
-def disk(name, z, r, depth, material, *, half=False):
-    return geometry.sleeve(name, r, r - .001, z - depth / 2, z + depth / 2, material, half)
-
-
 def chip_patterns(mat):
     variants = []
     for n in range(5):
@@ -158,88 +151,31 @@ def pile(meshes, count, center, spread, *, seed=12):
     return chips
 
 
-def hose(name, controls):
-    points = geometry.cubic(controls, 65)
-    geometry.tube(name, points, .130, "dark")
-    for index, point in enumerate(points[2:-2], 2):
-        tangent = Vector(points[index+1]) - Vector(points[index-1])
-        collar = geometry.wall(name + " moulded rib", [(.122,-.012),(.145,-.012),
-                               (.145,.012),(.122,.012)], "dark", sides=20)
-        collar.location = point
-        collar.rotation_euler = tangent.to_track_quat("Z", "Y").to_euler()
-
-
-def cyclone(section=False, roof=True):
-    geometry.chamber(section, roof=roof)
-    bpy.data.objects.remove(bpy.data.objects["Drum floor"], do_unlink=True)
-    disk("Circular drum floor", .11, .674, .075, "plastic", half=section)
-    edge = bpy.data.objects["Cyclone shell"].modifiers.new("Cast edge highlight", "BEVEL")
-    edge.width, edge.segments = .009, 3
-
-
 def workshop():
-    cyclone()
-    hose("Dust hose from bench", INLET_HOSE)
-    hose("Exhaust hose to vacuum", EXHAUST_HOSE)
-    for name, z, radius, depth, mat in (
-        ("Vacuum canister", .96, .66, 1.39, "plastic"),
-        ("Vacuum bottom bumper", .26, .68, .16, "seal"),
-        ("Vacuum motor head", 1.74, .66, .29, "dark"),
-        ("Vacuum motor dome", 1.91, .53, .16, "plastic"),
-        ("Centrally fitted vacuum hose", 2.08, .183, .29, "lip"),
-    ):
-        part = disk(name, z, radius, depth, mat)
-        part.location.x = 2.50
-        edge = part.modifiers.new("Moulded edge", "BEVEL")
-        edge.width, edge.segments = .032, 2
-    for x in (2.05, 2.94):
-        for y in (-.31, .34):
-            wheel = disk("Cart wheel", 0, .123, .085, "seal")
-            wheel.location = (x, y, .145)
-            wheel.rotation_euler.x = pi/2
+    assembly.cyclone(geometry)
+    assembly.pickup(geometry)
+    assembly.hose(geometry, "Bench suction hose", assembly.inlet_center)
+    assembly.hose(geometry, "Exhaust hose to extractor", assembly.exhaust_center)
+    assembly.vacuum(geometry, assembly.VACUUM)
     for x in (-5.16, -3.35):
         for y in (-.50, .60):
             geometry.box("Workbench leg", (x, y, .70), (.18, .20, 1.4), "plywood", .018)
     geometry.box("Hardwood work top", (-4.26, .20, 1.42), (2.22, 1.55, .17), "plywood", .022)
     geometry.box("Board with exposed end grain", (-4.26, -.18, 1.526), (1.32, .52, .048), "plywood", .013)
-    nozzle = geometry.sleeve("Workshop pickup nozzle", .127, .022, 0, .39, "dark")
-    nozzle.location = INLET_HOSE[0]
-    nozzle.rotation_euler.y = -pi / 2
     geometry.box("Shop wall", (-1.8, 3.24, 2.55), (12, .18, 5.2), "floor", .025)
     for x in (-5.5, -3.1, -.7, 1.7, 4.1):
         geometry.box("Vertical shop wall seam", (x, 3.136, 2.52), (.026, .035, 5), "seal", .005)
     geometry.box("Workbench riser", (-4.25, .94, 1.69), (2.16, .10, .38), "plywood", .015)
 
 
-def exhaust_center(t):
-    a, b, c, d = map(Vector, EXHAUST_HOSE)
-    return (1-t)**3*a + 3*t*(1-t)**2*b + 3*t*t*(1-t)*c + t**3*d
-
-
-def sectioned_exhaust(palette):
-    vertices, faces = [], []
-    for i in range(81):
-        u = i/80
-        center = exhaust_center(u)
-        axis = exhaust_center(min(1, u+.001)) - exhaust_center(max(0, u-.001))
-        normal = axis.normalized().cross(Vector((0, 1, 0)))
-        radius = .151 + .008*cos(u*50*tau)
-        for j in range(13):
-            theta = pi*j/12
-            vertices.append(center + radius*(cos(theta)*normal + sin(theta)*Vector((0, 1, 0))))
-            if i and j:
-                a = i*13+j
-                faces.append((a, a-1, a-14, a-13))
-    shell = link_mesh("Half-section of exhaust hose", vertices, faces, palette["dark"])
-    shell.modifiers.new("Rubber wall thickness", "SOLIDIFY").thickness = .025
-
-
 def fine_path(t):
-    if t < .79:
-        point = Vector(geometry.inner_point(t / .79))
-        point.xy *= 1 - eased((t-.70)/.09)
+    if t < .71:
+        point = Vector(geometry.inner_point(t / .71))
+        flatten = eased((t-.63)/.08)
+        point.xy *= 1 - flatten
+        point.z += .14*flatten
         return point
-    return exhaust_center((t-.79)/.21)
+    return assembly.exhaust_center((t-.71)/.29)
 
 
 def coarse_path(t):
@@ -343,7 +279,7 @@ def build(index):
         origins = [chip.location.copy() for chip in chips]
 
         def pickup(t):
-            target = Vector((-3.91, -.21, 1.54))
+            target = Vector((-3.95, -.21, 1.59))
             for i, (chip, start) in enumerate(zip(chips, origins, strict=True)):
                 u = eased((t - 1.4 - i*.018) / .47)
                 chip.location = start.lerp(target, u)
@@ -351,29 +287,34 @@ def build(index):
                 chip.rotation_euler.z = i + u*3
                 chip.hide_render = u >= 1 and i % 11 != 0
         moves.append(pickup)
-        cam = frame(scene, [view(0, (-4.18,-.21,1.57), (-.85,-1,.33), 1.78, 61),
-                            view(1.35, (-4.15,-.19,1.56), (-.70,-1,.21), 1.64, 61),
-                            view(4.8, (-3.87,-.18,1.62), (-.52,-1,.28), 1.52, 60)])
+        # Product photography: near table level, with the nose, socket and
+        # the bend into the room visible at different depths.
+        cam = frame(scene, [view(0, (-4.03,-.19,1.61), (-.67,-1,.30), 1.84, 49),
+                            view(1.35, (-4.02,-.19,1.62), (-.59,-1,.25), 1.72, 48),
+                            view(4.8, (-3.72,-.16,1.66), (-.32,-1,.28), 1.67, 49)])
         witnesses["pickup"] = (chips[12],)
     elif index == 1:
-        cam = frame(scene, [view(0, (-1.24,.11,1.88), (-.66,-1,.35), 10.5, 38),
-                            view(3.6, (-.62,.20,2.14), (-.42,-1,.33), 9.10, 39),
-                            view(7.1, (-1.08,.54,2.34), (-.49,-1,.51), 5.80, 46),
-                            view(11.5, (-.07,.11,2.78), (-.16,-1,.91), 4.8, 46),
-                            view(14.4, (-.16,.21,2.79), (-.27,-.64,1.55), 4.9, 46)])
+        # Real-space establishing move. Approach on a diagonal and then
+        # track up to the two mounted fittings rather than flattening the room.
+        cam = frame(scene, [view(0, (-1.43,.18,1.82), (-.85,-1,.20), 9.1, 36),
+                            view(3.6, (-.79,.16,1.91), (-.62,-1,.22), 8.10, 36),
+                            view(7.1, (-.72,.33,2.43), (-.70,-1,.44), 5.12, 40),
+                            view(11.5, (-.31,.31,2.84), (-.83,-1,.58), 4.15, 44),
+                            view(14.4, (-.22,.23,2.81), (-.62,-1,.81), 4.13, 44)])
     elif index == 2:
-        cyclone(roof=False)
+        assembly.cyclone(geometry, roof=False)
         for slot in range(3):
             moves.append(ribbon("Entry pulse", geometry.inlet_point, "air", .14 + slot*.39, 2.35, .021))
-        cam = frame(scene, [view(0, (-.27,.19,2.59), (-.90,-.42,1.76), 4.72, 43),
-                            view(2.5, (-.25,.17,2.61), (-.32,-.39,2.4), 4.40, 44),
-                            view(6, (-.22,.21,2.61), (.08,-.57,2.0), 4.40, 44)])
+        # Weak perspective on purpose: plan-like observation of the offset bore.
+        cam = frame(scene, [view(0, (-.32,.22,2.62), (-.83,-.61,1.87), 6.55, 65),
+                            view(2.5, (-.26,.21,2.63), (-.50,-.42,2.4), 6.38, 65),
+                            view(6, (-.22,.20,2.62), (.08,-.52,2.0), 6.35, 64)])
         guide = bpy.data.objects.new("Inlet witness", None)
         scene.collection.objects.link(guide)
         moves.append(lambda t: setattr(guide, "location", geometry.inlet_point(eased((t-.14)/2.35))))
         witnesses["inlet"] = (guide,)
     elif index == 3:
-        cyclone(section=True)
+        assembly.cyclone(geometry, section=True)
         moves.extend(routes())
         cam = frame(scene, [view(0, (0,.03,2.07), (-.39,-1,.19), 6.61, 56),
                             view(3.6, (0,.02,1.94), (-.10,-1,.045), 6.45, 55),
@@ -385,7 +326,7 @@ def build(index):
             moves.append(lambda t, marker=marker, route=route: setattr(marker, "location", route(eased((t-.2)/4.8))))
         witnesses["vortex"] = (scene.objects["outer"], scene.objects["inner"])
     elif index in (4, 5):
-        cyclone(section=True, roof=index == 5)
+        assembly.cyclone(geometry, section=True, roof=index == 5)
         if index == 5:
             pile(meshes, 95, (0, .12, .166), .48)
             path = lambda t: coarse_path(.72 + .28*t)
@@ -406,8 +347,9 @@ def build(index):
         moves.append(move)
         witnesses["coarse" if index == 4 else "drop"] = (chip,)
     elif index == 6:
-        cyclone(section=True)
-        sectioned_exhaust(palette)
+        assembly.cyclone(geometry, section=True)
+        assembly.hose(geometry, "Exhaust hose to extractor (section)", assembly.exhaust_center, section=True)
+        assembly.vacuum(geometry, assembly.VACUUM, section=True)
         moves.append(ribbon("Fine fraction travels with the inner flow", geometry.inner_point,
                             "return", .25, 2.7, .015, long=.32))
         move, dust = cloud(powder_meshes(palette["fine"]), fine_path, duration=5.9, amount=50, seed=41, start=.21,
@@ -420,26 +362,24 @@ def build(index):
         witnesses["fine"] = (dust,)
     elif index in (7, 8):
         if index == 7:
-            filter_pleats(palette)
+            assembly.vacuum(geometry, section=True)
             move, dust = filter_dust(palette)
             moves.append(move)
-            cam = frame(scene, [view(0, (-.22,0,1.35), (-.30,-1,.14), 4.72, 49),
-                                view(1.9, (-.37,0,1.48), (-.24,-1,.27), 4.1, 58),
-                                view(3.2, (-.37,0,1.48), (-.24,-1,.27), 4.1, 58)])
+            cam = frame(scene, [view(0, (-.12,.08,1.10), (-.25,-1,.20), 4.28, 56),
+                                view(1.9, (-.08,.10,1.11), (-.12,-1,.19), 4.19, 57),
+                                view(3.2, (.06,.09,1.12), (.10,-1,.15), 4.20, 57)])
             witnesses["filter"] = (dust,)
         else:
             moves.extend(fiber_detail(palette))
             cam = frame(scene, [view(0, (0,0,1.70), (-.36,-1,.54), 3.30, 57),
                                 view(4.0, (.09,0,1.70), (-.06,-1,.39), 2.80, 56)])
     elif index == 9:
-        cam = frame(scene, [view(0, (-.55,.03,1.89), (-.45,-1,.52), 9.5, 39),
-                            view(4, (-.42,.03,2.15), (-.26,-1,.58), 8.7, 42),
-                            view(8.5, (.68,.03,2.06), (-.02,-1,.29), 7.3, 41),
-                            view(14, (.48,.03,1.82), (.25,-1,.35), 7.9, 42)])
+        cam = frame(scene, [view(0, (-.63,.10,1.72), (.71,-1,.18), 8.78, 34),
+                            view(4, (-.22,.12,1.84), (.57,-1,.25), 7.93, 35),
+                            view(8.5, (.73,.12,1.70), (.25,-1,.20), 6.85, 37),
+                            view(14, (.45,.12,1.59), (-.20,-1,.32), 7.20, 37)])
     else:
-        geometry.wall("Open collection drum", [(.66,.08),(.74,.08),(.845,1.29),(.79,1.29)], "plastic")
-        disk("Inside floor", .105, .68, .073, "plastic")
-        geometry.sleeve("Rim on the opened drum", .85, .051, 1.25, 1.31, "lip")
+        assembly.drum(geometry, closed=False)
         pile(meshes, 272, (0,.08,.19), .58)
         # Show the real deposit in the open bucket with a descending inspection.
         cam = frame(scene, [view(0, (0,0,.97), (.25,-1,1.45), 4.14, 49),
@@ -453,27 +393,11 @@ def build(index):
     return scene, pose, witnesses
 
 
-def filter_pleats(palette):
-    vertices, faces = [], []
-    for i in range(121):
-        angle = (i/120)*tau
-        radius = .56 if i%2==0 else .49
-        vertices.extend([(radius*cos(angle), radius*sin(angle), z) for z in (.70, 1.93)])
-        if i:
-            a = i*2
-            faces.append((a-2, a, a+1, a-1))
-    media = link_mesh("Continuous accordion-folded filter media", vertices, faces, palette["paper"])
-    media.modifiers.new("Actual sheet thickness", "SOLIDIFY").thickness = .009
-    edge = media.modifiers.new("Light on the fold edges", "BEVEL")
-    edge.width, edge.segments = .007, 2
-    for z in (.67, 1.96):
-        disk("Moulded filter end cap", z, .61, .09, "seal")
-    geometry.sleeve("Filter exhaust flange", .23, .046, 1.98, 2.21, "lip")
-
-
 def filter_dust(palette):
     mesh = powder_meshes(palette["fine"])
-    path = lambda t: Vector((-1.73 + 1.20*t, -.225 + .03*sin(t*pi), 1.55 - .18*t))
+    # From the side socket to the outer paper fold. The motor draws air
+    # through the paper into the open core above the blind lower cap.
+    path = lambda t: Vector((-.89 + .495*t, .21+.012*sin(pi*t), 1.26 - .14*t*t))
     return cloud(mesh, path, duration=1.75, amount=47, seed=17, start=.10, spread=.038, settle=True, fine=True)
 
 
