@@ -1,0 +1,882 @@
+{
+  "plan": {
+    "frame_count": 4243,
+    "shots": [
+      {
+        "id": "opening",
+        "start_frame": 0,
+        "end_frame": 192,
+        "source_start_frame": 0,
+        "action_views": {}
+      },
+      {
+        "id": "separation",
+        "start_frame": 192,
+        "end_frame": 415,
+        "source_start_frame": 0,
+        "action_views": {
+          "separation": 0
+        }
+      },
+      {
+        "id": "direct",
+        "start_frame": 415,
+        "end_frame": 740,
+        "source_start_frame": 0,
+        "action_views": {
+          "direct": 0
+        }
+      },
+      {
+        "id": "charge",
+        "start_frame": 740,
+        "end_frame": 1016,
+        "source_start_frame": 0,
+        "action_views": {
+          "charge": 0
+        }
+      },
+      {
+        "id": "valve",
+        "start_frame": 1016,
+        "end_frame": 1276,
+        "source_start_frame": 0,
+        "action_views": {
+          "valve": 0
+        }
+      },
+      {
+        "id": "brake",
+        "start_frame": 1276,
+        "end_frame": 1691,
+        "source_start_frame": 0,
+        "action_views": {
+          "brake": 0
+        }
+      },
+      {
+        "id": "emergency",
+        "start_frame": 1691,
+        "end_frame": 2075,
+        "source_start_frame": 0,
+        "action_views": {
+          "emergency": 0
+        }
+      },
+      {
+        "id": "delay",
+        "start_frame": 2075,
+        "end_frame": 2350,
+        "source_start_frame": 0,
+        "action_views": {
+          "delay": 0
+        }
+      },
+      {
+        "id": "coupler",
+        "start_frame": 2350,
+        "end_frame": 2641,
+        "source_start_frame": 0,
+        "action_views": {
+          "coupler": 0
+        }
+      },
+      {
+        "id": "relay",
+        "start_frame": 2641,
+        "end_frame": 2922,
+        "source_start_frame": 0,
+        "action_views": {
+          "relay": 0
+        }
+      },
+      {
+        "id": "release",
+        "start_frame": 2922,
+        "end_frame": 3342,
+        "source_start_frame": 0,
+        "action_views": {
+          "release": 0
+        }
+      },
+      {
+        "id": "electric",
+        "start_frame": 3342,
+        "end_frame": 3674,
+        "source_start_frame": 0,
+        "action_views": {
+          "electric": 0
+        }
+      },
+      {
+        "id": "recharge",
+        "start_frame": 3674,
+        "end_frame": 3836,
+        "source_start_frame": 0,
+        "action_views": {
+          "recharge": 0
+        }
+      },
+      {
+        "id": "ending",
+        "start_frame": 3836,
+        "end_frame": 4243,
+        "source_start_frame": 0,
+        "action_views": {
+          "ending": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "separation",
+        "start_frame": 192,
+        "end_frame": 415,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+        },
+        "start_state": "本镜初始工况",
+        "end_state": "软管脱开和压力降低",
+        "curve": "逐帧求值",
+        "constraints": "教学简化和资料依据见 research.md"
+      },
+      {
+        "id": "direct",
+        "start_frame": 415,
+        "end_frame": 740,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+        },
+        "start_state": "本镜初始工况",
+        "end_state": "直通式制动失去机车供气",
+        "curve": "逐帧求值",
+        "constraints": "教学简化和资料依据见 research.md"
+      },
+      {
+        "id": "charge",
+        "start_frame": 740,
+        "end_frame": 1016,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+        },
+        "start_state": "本镜初始工况",
+        "end_state": "列车管为各车储气筒充气",
+        "curve": "逐帧求值",
+        "constraints": "教学简化和资料依据见 research.md"
+      },
+      {
+        "id": "valve",
+        "start_frame": 1016,
+        "end_frame": 1276,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+        },
+        "start_state": "本镜初始工况",
+        "end_state": "制动管与储气筒的压差改变阀位",
+        "curve": "逐帧求值",
+        "constraints": "教学简化和资料依据见 research.md"
+      },
+      {
+        "id": "brake",
+        "start_frame": 1276,
+        "end_frame": 1691,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+        },
+        "start_state": "本镜初始工况",
+        "end_state": "储气进入制动缸、杠杆将闸瓦压向轮面",
+        "curve": "逐帧求值",
+        "constraints": "教学简化和资料依据见 research.md"
+      },
+      {
+        "id": "emergency",
+        "start_frame": 1691,
+        "end_frame": 2075,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+        },
+        "start_state": "本镜初始工况",
+        "end_state": "软管分离使两侧列车管失压并启动制动",
+        "curve": "逐帧求值",
+        "constraints": "教学简化和资料依据见 research.md"
+      },
+      {
+        "id": "delay",
+        "start_frame": 2075,
+        "end_frame": 2350,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+        },
+        "start_state": "本镜初始工况",
+        "end_state": "压力变化从车头向车尾传播",
+        "curve": "逐帧求值",
+        "constraints": "教学简化和资料依据见 research.md"
+      },
+      {
+        "id": "coupler",
+        "start_frame": 2350,
+        "end_frame": 2641,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+        },
+        "start_state": "本镜初始工况",
+        "end_state": "车钩间隙依次收紧",
+        "curve": "逐帧求值",
+        "constraints": "教学简化和资料依据见 research.md"
+      },
+      {
+        "id": "relay",
+        "start_frame": 2641,
+        "end_frame": 2922,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+        },
+        "start_state": "本镜初始工况",
+        "end_state": "沿途车辆接力排气传递紧急制动",
+        "curve": "逐帧求值",
+        "constraints": "教学简化和资料依据见 research.md"
+      },
+      {
+        "id": "release",
+        "start_frame": 2922,
+        "end_frame": 3342,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+        },
+        "start_state": "本镜初始工况",
+        "end_state": "制动缸排气松闸、储气筒重新充气",
+        "curve": "逐帧求值",
+        "constraints": "教学简化和资料依据见 research.md"
+      },
+      {
+        "id": "electric",
+        "start_frame": 3342,
+        "end_frame": 3674,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+        },
+        "start_state": "本镜初始工况",
+        "end_state": "电控命令与气动执行的分工",
+        "curve": "逐帧求值",
+        "constraints": "教学简化和资料依据见 research.md"
+      },
+      {
+        "id": "recharge",
+        "start_frame": 3674,
+        "end_frame": 3836,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+        },
+        "start_state": "本镜初始工况",
+        "end_state": "制动时供气管继续补充各车储气",
+        "curve": "逐帧求值",
+        "constraints": "教学简化和资料依据见 research.md"
+      },
+      {
+        "id": "ending",
+        "start_frame": 3836,
+        "end_frame": 4243,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "e2ad2fe8b4c1f593d8d809d683e1d85f205b5e05c49b4781bccea0c72264382a"
+        },
+        "start_state": "本镜初始工况",
+        "end_state": "整列近同步制动并继续补气",
+        "curve": "逐帧求值",
+        "constraints": "教学简化和资料依据见 research.md"
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "两公里长的货运列车，要是在中间断开，脱离机车的车厢怎么停下来？",
+        "start_frame": 10,
+        "deadline_frame": 182,
+        "knowledge_ids": [
+          "opening"
+        ],
+        "subtitles": [
+          {
+            "text": "两公里长的货运列车，要是在中间断开，",
+            "offset_samples": 0
+          },
+          {
+            "text": "脱离机车的车厢怎么停下来？",
+            "offset_samples": 155218
+          }
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "软管一分开，里面的空气就往外跑。",
+        "start_frame": 198,
+        "deadline_frame": 282,
+        "knowledge_ids": [
+          "separation"
+        ],
+        "subtitles": [
+          {
+            "text": "软管一分开，里面的空气就往外跑。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "今天北美许多货车，正是靠这一下失压自动刹车。",
+        "start_frame": 284,
+        "deadline_frame": 405,
+        "knowledge_ids": [
+          "separation"
+        ],
+        "subtitles": [
+          {
+            "text": "今天北美许多货车，",
+            "offset_samples": 0
+          },
+          {
+            "text": "正是靠这一下失压自动刹车。",
+            "offset_samples": 76189
+          }
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "十九世纪有一种直通式空气制动。机车往后送气，闸瓦才会压住车轮。",
+        "start_frame": 421,
+        "deadline_frame": 602,
+        "knowledge_ids": [
+          "direct"
+        ],
+        "subtitles": [
+          {
+            "text": "十九世纪有一种直通式空气制动。",
+            "offset_samples": 0
+          },
+          {
+            "text": "机车往后送气，闸瓦才会压住车轮。",
+            "offset_samples": 136568
+          }
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "麻烦在于，车厢一脱开，刹车用的气也送不过去了。",
+        "start_frame": 604,
+        "deadline_frame": 730,
+        "knowledge_ids": [
+          "direct"
+        ],
+        "subtitles": [
+          {
+            "text": "麻烦在于，车厢一脱开，",
+            "offset_samples": 0
+          },
+          {
+            "text": "刹车用的气也送不过去了。",
+            "offset_samples": 92744
+          }
+        ]
+      },
+      {
+        "id": "line-06",
+        "text": "韦斯汀豪斯换了个办法，把刹车用的气提前送过去。",
+        "start_frame": 746,
+        "deadline_frame": 854,
+        "knowledge_ids": [
+          "charge"
+        ],
+        "subtitles": [
+          {
+            "text": "韦斯汀豪斯换了个办法，",
+            "offset_samples": 0
+          },
+          {
+            "text": "把刹车用的气提前送过去。",
+            "offset_samples": 78970
+          }
+        ]
+      },
+      {
+        "id": "line-07",
+        "text": "机车通过贯通全列的制动管，给每节车底下的储气筒充气。",
+        "start_frame": 856,
+        "deadline_frame": 1006,
+        "knowledge_ids": [
+          "charge"
+        ],
+        "subtitles": [
+          {
+            "text": "机车通过贯通全列的制动管，",
+            "offset_samples": 0
+          },
+          {
+            "text": "给每节车底下的储气筒充气。",
+            "offset_samples": 116160
+          }
+        ]
+      },
+      {
+        "id": "line-08",
+        "text": "真正要刹车时，司机让制动管里的压力降一点。",
+        "start_frame": 1022,
+        "deadline_frame": 1122,
+        "knowledge_ids": [
+          "valve"
+        ],
+        "subtitles": [
+          {
+            "text": "真正要刹车时，司机让制动管里的压力降一点。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-09",
+        "text": "这时储气筒的压力还更高，两边的压差让控制阀换了一条气路。",
+        "start_frame": 1124,
+        "deadline_frame": 1266,
+        "knowledge_ids": [
+          "valve"
+        ],
+        "subtitles": [
+          {
+            "text": "这时储气筒的压力还更高，",
+            "offset_samples": 0
+          },
+          {
+            "text": "两边的压差让控制阀换了一条气路。",
+            "offset_samples": 94629
+          }
+        ]
+      },
+      {
+        "id": "line-10",
+        "text": "储气筒里的气流进制动缸，缸里的压力反而升高。",
+        "start_frame": 1282,
+        "deadline_frame": 1424,
+        "knowledge_ids": [
+          "brake"
+        ],
+        "subtitles": [
+          {
+            "text": "储气筒里的气流进制动缸，",
+            "offset_samples": 0
+          },
+          {
+            "text": "缸里的压力反而升高。",
+            "offset_samples": 120255
+          }
+        ]
+      },
+      {
+        "id": "line-11",
+        "text": "活塞推出去，拉杆和杠杆把力传到闸瓦，压住轮面。",
+        "start_frame": 1426,
+        "deadline_frame": 1543,
+        "knowledge_ids": [
+          "brake"
+        ],
+        "subtitles": [
+          {
+            "text": "活塞推出去，拉杆和杠杆把力传到闸瓦，",
+            "offset_samples": 0
+          },
+          {
+            "text": "压住轮面。",
+            "offset_samples": 141245
+          }
+        ]
+      },
+      {
+        "id": "line-12",
+        "text": "制动管的气压是在发命令，推活塞的力来自各车自己的储气。",
+        "start_frame": 1545,
+        "deadline_frame": 1681,
+        "knowledge_ids": [
+          "brake"
+        ],
+        "subtitles": [
+          {
+            "text": "制动管的气压是在发命令，",
+            "offset_samples": 0
+          },
+          {
+            "text": "推活塞的力来自各车自己的储气。",
+            "offset_samples": 93867
+          }
+        ]
+      },
+      {
+        "id": "line-13",
+        "text": "那么，软管如果突然断开呢？",
+        "start_frame": 1697,
+        "deadline_frame": 1773,
+        "knowledge_ids": [
+          "emergency"
+        ],
+        "subtitles": [
+          {
+            "text": "那么，软管如果突然断开呢？",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-14",
+        "text": "断口两边的管压都很快降下去，车底的阀转入紧急制动。",
+        "start_frame": 1775,
+        "deadline_frame": 1913,
+        "knowledge_ids": [
+          "emergency"
+        ],
+        "subtitles": [
+          {
+            "text": "断口两边的管压都很快降下去，",
+            "offset_samples": 0
+          },
+          {
+            "text": "车底的阀转入紧急制动。",
+            "offset_samples": 119347
+          }
+        ]
+      },
+      {
+        "id": "line-15",
+        "text": "脱离机车的车厢还有自己的储气，照样可以推紧闸瓦。",
+        "start_frame": 1915,
+        "deadline_frame": 2065,
+        "knowledge_ids": [
+          "emergency"
+        ],
+        "subtitles": [
+          {
+            "text": "脱离机车的车厢还有自己的储气，",
+            "offset_samples": 0
+          },
+          {
+            "text": "照样可以推紧闸瓦。",
+            "offset_samples": 145200
+          }
+        ]
+      },
+      {
+        "id": "line-16",
+        "text": "可把这个办法用在一列很长的货车上，又有一个难题。",
+        "start_frame": 2081,
+        "deadline_frame": 2208,
+        "knowledge_ids": [
+          "delay"
+        ],
+        "subtitles": [
+          {
+            "text": "可把这个办法用在一列很长的货车上，",
+            "offset_samples": 0
+          },
+          {
+            "text": "又有一个难题。",
+            "offset_samples": 138490
+          }
+        ]
+      },
+      {
+        "id": "line-17",
+        "text": "车头开始减速时，车尾可能连管压下降都还没等到。",
+        "start_frame": 2210,
+        "deadline_frame": 2340,
+        "knowledge_ids": [
+          "delay"
+        ],
+        "subtitles": [
+          {
+            "text": "车头开始减速时，",
+            "offset_samples": 0
+          },
+          {
+            "text": "车尾可能连管压下降都还没等到。",
+            "offset_samples": 70079
+          }
+        ]
+      },
+      {
+        "id": "line-18",
+        "text": "原本被拉开一点的车钩间隙，会被追上来的车一节一节顶紧。",
+        "start_frame": 2356,
+        "deadline_frame": 2496,
+        "knowledge_ids": [
+          "coupler"
+        ],
+        "subtitles": [
+          {
+            "text": "原本被拉开一点的车钩间隙，",
+            "offset_samples": 0
+          },
+          {
+            "text": "会被追上来的车一节一节顶紧。",
+            "offset_samples": 104462
+          }
+        ]
+      },
+      {
+        "id": "line-19",
+        "text": "每节车的刹车都好好的，车厢之间还是会挤出一阵冲击。",
+        "start_frame": 2498,
+        "deadline_frame": 2631,
+        "knowledge_ids": [
+          "coupler"
+        ],
+        "subtitles": [
+          {
+            "text": "每节车的刹车都好好的，",
+            "offset_samples": 0
+          },
+          {
+            "text": "车厢之间还是会挤出一阵冲击。",
+            "offset_samples": 90394
+          }
+        ]
+      },
+      {
+        "id": "line-20",
+        "text": "紧急制动时，车阀收到压力骤降，也会在本车排放制动管里的气。",
+        "start_frame": 2647,
+        "deadline_frame": 2790,
+        "knowledge_ids": [
+          "relay"
+        ],
+        "subtitles": [
+          {
+            "text": "紧急制动时，车阀收到压力骤降，",
+            "offset_samples": 0
+          },
+          {
+            "text": "也会在本车排放制动管里的气。",
+            "offset_samples": 114872
+          }
+        ]
+      },
+      {
+        "id": "line-21",
+        "text": "沿途的车接力放气，后面的车就能更快收到命令。",
+        "start_frame": 2792,
+        "deadline_frame": 2912,
+        "knowledge_ids": [
+          "relay"
+        ],
+        "subtitles": [
+          {
+            "text": "沿途的车接力放气，",
+            "offset_samples": 0
+          },
+          {
+            "text": "后面的车就能更快收到命令。",
+            "offset_samples": 75404
+          }
+        ]
+      },
+      {
+        "id": "line-22",
+        "text": "这根制动管还要负责补气。",
+        "start_frame": 2928,
+        "deadline_frame": 2997,
+        "knowledge_ids": [
+          "release"
+        ],
+        "subtitles": [
+          {
+            "text": "这根制动管还要负责补气。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-23",
+        "text": "对北美常见的传统货车，管压升回去，制动缸排气、闸瓦松开，储气筒才开始补气。",
+        "start_frame": 2999,
+        "deadline_frame": 3216,
+        "knowledge_ids": [
+          "release"
+        ],
+        "subtitles": [
+          {
+            "text": "对北美常见的传统货车，管压升回去，",
+            "offset_samples": 0
+          },
+          {
+            "text": "制动缸排气、闸瓦松开，储气筒才开始补气。",
+            "offset_samples": 156143
+          }
+        ]
+      },
+      {
+        "id": "line-24",
+        "text": "要是刚松开就又得刹，气筒可能还没补满。",
+        "start_frame": 3218,
+        "deadline_frame": 3332,
+        "knowledge_ids": [
+          "release"
+        ],
+        "subtitles": [
+          {
+            "text": "要是刚松开就又得刹，气筒可能还没补满。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-25",
+        "text": "后来有了电控空气制动。车头沿电缆发命令，各节车几乎同时收到。",
+        "start_frame": 3348,
+        "deadline_frame": 3529,
+        "knowledge_ids": [
+          "electric"
+        ],
+        "subtitles": [
+          {
+            "text": "后来有了电控空气制动。车头沿电缆发命令，",
+            "offset_samples": 0
+          },
+          {
+            "text": "各节车几乎同时收到。",
+            "offset_samples": 188493
+          }
+        ]
+      },
+      {
+        "id": "line-26",
+        "text": "电信号开阀，推闸瓦的还是各车的压缩空气。",
+        "start_frame": 3531,
+        "deadline_frame": 3664,
+        "knowledge_ids": [
+          "electric"
+        ],
+        "subtitles": [
+          {
+            "text": "电信号开阀，推闸瓦的还是各车的压缩空气。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-27",
+        "text": "制动管可以一直保持供气压力，边刹边给储气筒补气。",
+        "start_frame": 3680,
+        "deadline_frame": 3826,
+        "knowledge_ids": [
+          "recharge"
+        ],
+        "subtitles": [
+          {
+            "text": "制动管可以一直保持供气压力，",
+            "offset_samples": 0
+          },
+          {
+            "text": "边刹边给储气筒补气。",
+            "offset_samples": 132474
+          }
+        ]
+      },
+      {
+        "id": "line-28",
+        "text": "从这里往车尾看，长长一列车几乎同时压上闸瓦。",
+        "start_frame": 3842,
+        "deadline_frame": 3990,
+        "knowledge_ids": [
+          "ending"
+        ],
+        "subtitles": [
+          {
+            "text": "从这里往车尾看，",
+            "offset_samples": 0
+          },
+          {
+            "text": "长长一列车几乎同时压上闸瓦。",
+            "offset_samples": 83527
+          }
+        ]
+      },
+      {
+        "id": "line-29",
+        "text": "车轮还在减速，各节车底下，下一次刹车用的气已经在往里存了。",
+        "start_frame": 3992,
+        "deadline_frame": 4186,
+        "knowledge_ids": [
+          "ending"
+        ],
+        "subtitles": [
+          {
+            "text": "车轮还在减速，各节车底下，",
+            "offset_samples": 0
+          },
+          {
+            "text": "下一次刹车用的气已经在往里存了。",
+            "offset_samples": 135989
+          }
+        ]
+      }
+    ]
+  },
+  "creative": {
+    "phenomenon": "长货列与车厢分离的问题",
+    "question": "货运列车为什么一放气就刹车？",
+    "decision": "从列车断连切入，追踪各车储气和压力命令，再观察全列协同及电控。",
+    "research": {
+      "path": "research.md",
+      "sha256": "679df7796edbd1e34199dda94256bda77588bba0683ac2ebaa7d348edf7936ba"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "4c6610eda530e7c5333e8848d759261c7066b499c74f2925b9958151cc15de7b"
+    }
+  },
+  "speech_clock": "measured",
+  "sounds": [
+    {
+      "action_id": "separation",
+      "kind": "release",
+      "event": "两侧软管管口开始排气",
+      "start_frame": 246,
+      "end_frame": 279,
+      "sample": {
+        "path": "productions/freight-train-air-brake/air-foley.flac",
+        "sha256": "d16176f9633e728cdc3ee81d8942f3b3f339f72a2e9eb79f86c2017079bd65e6"
+      },
+      "witness": {
+        "channel": "review.train.vent_count",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          10,
+          10
+        ]
+      }
+    }
+  ]
+}
