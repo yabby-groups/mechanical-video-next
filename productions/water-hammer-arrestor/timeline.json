@@ -1,0 +1,475 @@
+{
+  "plan": {
+    "frame_count": 2565,
+    "shots": [
+      {
+        "id": "laundry",
+        "start_frame": 0,
+        "end_frame": 276,
+        "source_start_frame": 0,
+        "action_views": {
+          "laundry": 0
+        }
+      },
+      {
+        "id": "closure",
+        "start_frame": 276,
+        "end_frame": 606,
+        "source_start_frame": 0,
+        "action_views": {
+          "closure": 0
+        }
+      },
+      {
+        "id": "wave",
+        "start_frame": 606,
+        "end_frame": 1056,
+        "source_start_frame": 0,
+        "action_views": {
+          "wave": 0
+        }
+      },
+      {
+        "id": "pipe",
+        "start_frame": 1056,
+        "end_frame": 1443,
+        "source_start_frame": 0,
+        "action_views": {
+          "pipe": 0
+        }
+      },
+      {
+        "id": "install",
+        "start_frame": 1443,
+        "end_frame": 1743,
+        "source_start_frame": 0,
+        "action_views": {
+          "install": 0
+        }
+      },
+      {
+        "id": "piston",
+        "start_frame": 1743,
+        "end_frame": 2223,
+        "source_start_frame": 0,
+        "action_views": {
+          "piston": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 2223,
+        "end_frame": 2565,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "laundry",
+        "start_frame": 0,
+        "end_frame": 276,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a7cb86e97a5ff7ae65eded2cba7306703c6a52af4bf5acb360a9fc8c3a35220b"
+        },
+        "start_state": "本镜建立的现象或教学工况",
+        "end_state": "停进水与墙内敲击在时间上相遇",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "closure",
+        "start_frame": 276,
+        "end_frame": 606,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a7cb86e97a5ff7ae65eded2cba7306703c6a52af4bf5acb360a9fc8c3a35220b"
+        },
+        "start_state": "本镜建立的现象或教学工况",
+        "end_state": "阀前先减速，压力从关阀处升高",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "wave",
+        "start_frame": 606,
+        "end_frame": 1056,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a7cb86e97a5ff7ae65eded2cba7306703c6a52af4bf5acb360a9fc8c3a35220b"
+        },
+        "start_state": "本镜建立的现象或教学工况",
+        "end_state": "水原先向右流，压力变化向左越过两个观察点",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "pipe",
+        "start_frame": 1056,
+        "end_frame": 1443,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a7cb86e97a5ff7ae65eded2cba7306703c6a52af4bf5acb360a9fc8c3a35220b"
+        },
+        "start_state": "本镜建立的现象或教学工况",
+        "end_state": "压力变化传过弯头，管子可能抖动",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "install",
+        "start_frame": 1443,
+        "end_frame": 1743,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a7cb86e97a5ff7ae65eded2cba7306703c6a52af4bf5acb360a9fc8c3a35220b"
+        },
+        "start_state": "本镜建立的现象或教学工况",
+        "end_state": "洗衣机水路旁有一间密封的空气室",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "piston",
+        "start_frame": 1743,
+        "end_frame": 2223,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a7cb86e97a5ff7ae65eded2cba7306703c6a52af4bf5acb360a9fc8c3a35220b"
+        },
+        "start_state": "本镜建立的现象或教学工况",
+        "end_state": "活塞上移腾出容积，气室压缩后将活塞推回",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "return",
+        "start_frame": 2223,
+        "end_frame": 2565,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a7cb86e97a5ff7ae65eded2cba7306703c6a52af4bf5acb360a9fc8c3a35220b"
+        },
+        "start_state": "本镜建立的现象或教学工况",
+        "end_state": "用响声和停进水的时间关系开始排查",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "洗衣机刚停了进水，墙里却砰地响了一声。",
+        "start_frame": 29,
+        "deadline_frame": 131,
+        "knowledge_ids": [
+          "laundry"
+        ],
+        "subtitles": [
+          {
+            "text": "洗衣机刚停了进水，墙里却砰地响了一声。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "关水的明明是洗衣机，墙那头怎么也跟着响？",
+        "start_frame": 133,
+        "deadline_frame": 266,
+        "knowledge_ids": [
+          "laundry"
+        ],
+        "subtitles": [
+          {
+            "text": "关水的明明是洗衣机，墙那头怎么也跟着响？",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "进水阀一合，贴着阀门的水先被迫减速。",
+        "start_frame": 284,
+        "deadline_frame": 382,
+        "knowledge_ids": [
+          "closure"
+        ],
+        "subtitles": [
+          {
+            "text": "进水阀一合，贴着阀门的水先被迫减速。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "后面的水还在往前推，阀门附近的压力一下就高了。这叫水锤。",
+        "start_frame": 384,
+        "deadline_frame": 557,
+        "knowledge_ids": [
+          "closure"
+        ],
+        "subtitles": [
+          {
+            "text": "后面的水还在往前推，",
+            "offset_samples": 0
+          },
+          {
+            "text": "阀门附近的压力一下就高了。这叫水锤。",
+            "offset_samples": 96466
+          }
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "橙色标的是压力突然升高的位置。它先经过靠近阀门的这一点，再传到更远的一点。",
+        "start_frame": 614,
+        "deadline_frame": 803,
+        "knowledge_ids": [
+          "wave"
+        ],
+        "subtitles": [
+          {
+            "text": "橙色标的是压力突然升高的位置。",
+            "offset_samples": 0
+          },
+          {
+            "text": "它先经过靠近阀门的这一点，再传到更远的一点。",
+            "offset_samples": 119870
+          }
+        ]
+      },
+      {
+        "id": "line-06",
+        "text": "刚才水是往阀门流的。现在往回传的是压力变化，就像有人从一端推了一下长弹簧。",
+        "start_frame": 805,
+        "deadline_frame": 1018,
+        "knowledge_ids": [
+          "wave"
+        ],
+        "subtitles": [
+          {
+            "text": "刚才水是往阀门流的。现在往回传的是压力变化，",
+            "offset_samples": 0
+          },
+          {
+            "text": "就像有人从一端推了一下长弹簧。",
+            "offset_samples": 198642
+          }
+        ]
+      },
+      {
+        "id": "line-07",
+        "text": "这一路传得过去，是因为水能被压缩一点，管壁也能撑开一点。",
+        "start_frame": 1064,
+        "deadline_frame": 1235,
+        "knowledge_ids": [
+          "pipe"
+        ],
+        "subtitles": [
+          {
+            "text": "这一路传得过去，是因为水能被压缩一点，",
+            "offset_samples": 0
+          },
+          {
+            "text": "管壁也能撑开一点。",
+            "offset_samples": 181009
+          }
+        ]
+      },
+      {
+        "id": "line-08",
+        "text": "压力波跑过弯头和接头，管子可能跟着抖。你听见的那声响，可以离关水的地方很远。",
+        "start_frame": 1237,
+        "deadline_frame": 1433,
+        "knowledge_ids": [
+          "pipe"
+        ],
+        "subtitles": [
+          {
+            "text": "压力波跑过弯头和接头，管子可能跟着抖。",
+            "offset_samples": 0
+          },
+          {
+            "text": "你听见的那声响，可以离关水的地方很远。",
+            "offset_samples": 153600
+          }
+        ]
+      },
+      {
+        "id": "line-09",
+        "text": "有一种专给洗衣机装的水锤吸收器，侧面多出一个小筒。",
+        "start_frame": 1451,
+        "deadline_frame": 1580,
+        "knowledge_ids": [
+          "install"
+        ],
+        "subtitles": [
+          {
+            "text": "有一种专给洗衣机装的水锤吸收器，",
+            "offset_samples": 0
+          },
+          {
+            "text": "侧面多出一个小筒。",
+            "offset_samples": 127795
+          }
+        ]
+      },
+      {
+        "id": "line-10",
+        "text": "平时水从接口进洗衣机，筒里留着一团预先充进去的空气。",
+        "start_frame": 1582,
+        "deadline_frame": 1723,
+        "knowledge_ids": [
+          "install"
+        ],
+        "subtitles": [
+          {
+            "text": "平时水从接口进洗衣机，",
+            "offset_samples": 0
+          },
+          {
+            "text": "筒里留着一团预先充进去的空气。",
+            "offset_samples": 92603
+          }
+        ]
+      },
+      {
+        "id": "line-11",
+        "text": "阀门快关时，管里压力一升高，就把活塞往里推，压小了封住的空气。",
+        "start_frame": 1751,
+        "deadline_frame": 1931,
+        "knowledge_ids": [
+          "piston"
+        ],
+        "subtitles": [
+          {
+            "text": "阀门快关时，管里压力一升高，就把活塞往里推，",
+            "offset_samples": 0
+          },
+          {
+            "text": "压小了封住的空气。",
+            "offset_samples": 198937
+          }
+        ]
+      },
+      {
+        "id": "line-12",
+        "text": "多出来的这一点空间，让水流能多减速一会儿，压力就不必一下冲得那么高。",
+        "start_frame": 1933,
+        "deadline_frame": 2119,
+        "knowledge_ids": [
+          "piston"
+        ],
+        "subtitles": [
+          {
+            "text": "多出来的这一点空间，让水流能多减速一会儿，",
+            "offset_samples": 0
+          },
+          {
+            "text": "压力就不必一下冲得那么高。",
+            "offset_samples": 179739
+          }
+        ]
+      },
+      {
+        "id": "line-13",
+        "text": "等压力回落，空气再把活塞推回去。",
+        "start_frame": 2121,
+        "deadline_frame": 2211,
+        "knowledge_ids": [
+          "piston"
+        ],
+        "subtitles": [
+          {
+            "text": "等压力回落，空气再把活塞推回去。",
+            "offset_samples": 0
+          }
+        ]
+      },
+      {
+        "id": "line-14",
+        "text": "所以如果那一声总是卡在停止进水的瞬间，值得把水锤列入排查。",
+        "start_frame": 2231,
+        "deadline_frame": 2400,
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "所以如果那一声总是卡在停止进水的瞬间，",
+            "offset_samples": 0
+          },
+          {
+            "text": "值得把水锤列入排查。",
+            "offset_samples": 171978
+          }
+        ]
+      },
+      {
+        "id": "line-15",
+        "text": "那根管子甩过来的一声，起点可能是墙外一只小小的阀门。",
+        "start_frame": 2402,
+        "deadline_frame": 2555,
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "那根管子甩过来的一声，",
+            "offset_samples": 0
+          },
+          {
+            "text": "起点可能是墙外一只小小的阀门。",
+            "offset_samples": 100726
+          }
+        ]
+      }
+    ]
+  },
+  "creative": {
+    "phenomenon": "停进水与墙内敲击在时间上相遇",
+    "question": "洗衣机停了进水，墙里为什么会响？",
+    "decision": "追踪同一次快关阀造成的压力变化，再给这股来势寻找容积。",
+    "research": {
+      "path": "research.md",
+      "sha256": "747c6d748ee848828524c048ee1e8ead5136cdfe8895c749cfee9797c9399b9c"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "76f1ec1df88808004535c6fee3dc6f9dc1957e59041f302e5fd70fcb802c99fe"
+    }
+  },
+  "speech_clock": "measured",
+  "sounds": [
+    {
+      "kind": "vibration",
+      "action_id": "laundry",
+      "start_frame": 25,
+      "end_frame": 33,
+      "event": "供水铜管开始振动",
+      "witness": {
+        "channel": "review.laundry.pipe_shudder",
+        "previous_range": [
+          -1e-06,
+          1e-06
+        ],
+        "range": [
+          1.1e-06,
+          0.019
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "747c6d748ee848828524c048ee1e8ead5136cdfe8895c749cfee9797c9399b9c"
+  },
+  "claims": {
+    "laundry": {
+      "source": "https://cdn.siouxchief.com/prodscmwebsite/WhitePapers/WATER%20HAMMER%20CONTROL%20-%20WHITE%20PAPER.PDF",
+      "quote": "管壁振动或管子碰到周围构件，都可能发出声音",
+      "expectation": "供水管可发生小幅衰减振动。"
+    },
+    "pipe_wave": {
+      "source": "https://cdn.siouxchief.com/prodscmwebsite/WhitePapers/WATER%20HAMMER%20CONTROL%20-%20WHITE%20PAPER.PDF",
+      "quote": "压力升高的前沿继续往上游传",
+      "expectation": "关阀后压力变化远离阀门，依次越过标记。"
+    },
+    "bend": {
+      "source": "https://cdn.siouxchief.com/prodscmwebsite/WhitePapers/WATER%20HAMMER%20CONTROL%20-%20WHITE%20PAPER.PDF",
+      "quote": "会改变弯头、接头及支撑位置的受力",
+      "expectation": "传播前沿沿弯头运动，弯头可发生小幅衰减振动。"
+    },
+    "piston": {
+      "source": "https://cdn.siouxchief.com/prodscmwebsite/SpecSheets/660-HB%20-%20MINIRESTER%20WATER%20HAMMER%20ARRESTER%20-%20SPEC%20SHEET.PDF",
+      "quote": "一小部分水暂时进入支筒水侧，空气体积减小、压力升高",
+      "expectation": "水和封闭空气分居活塞两侧，压缩后回位。"
+    }
+  },
+  "shots": {
+    "03a8066b8583b768b3054e2ba1d27b4fd3b77f02d8d42ab303147443caee9857": {
+      "kind": "core",
+      "relations": {
+        "laundry": {
+          "channels": [
+            "pipe_shudder"
+          ]
+        }
+      }
+    },
+    "45702d18e71f157984dc271dc155c912b2edb4f71f7f2f73dcb63c80d258aa02": {
+      "kind": "core",
+      "relations": {
+        "pipe_wave": {
+          "channels": [
+            "gate_z",
+            "front_x",
+            "front_visible"
+          ]
+        }
+      }
+    },
+    "72283f779bf06ade70aa60b39478d84fd43fb6edaa463690aede74feacd7d58c": {
+      "kind": "core",
+      "relations": {
+        "pipe_wave": {
+          "channels": [
+            "gate_z",
+            "front_x",
+            "front_visible"
+          ]
+        }
+      }
+    },
+    "d13f60ccb518a6bcb6ccc0a9fb08c50831b9d3cb24f9c55ae47c30147a3448c0": {
+      "kind": "core",
+      "relations": {
+        "bend": {
+          "channels": [
+            "elbow_z",
+            "front_x",
+            "front_z"
+          ]
+        }
+      }
+    },
+    "2b3eec1d96678c9022f7fb49cc28926e0aa2bbdac45995a470ab551436e54813": {
+      "kind": "core",
+      "relations": {
+        "laundry": {
+          "channels": [
+            "pipe_shudder"
+          ]
+        }
+      }
+    },
+    "d1d8d3be0ce9d5c8fe86c4b8ec4a413fba7dfbe9f1c2bae5048831b0f923db8a": {
+      "kind": "core",
+      "relations": {
+        "piston": {
+          "channels": [
+            "piston_z",
+            "water_top",
+            "air_bottom",
+            "air_height",
+            "water_bottom"
+          ]
+        }
+      }
+    },
+    "78549f280537953af49f4956e2897f39ecb798fdfd67cc2c6cef1969c482b310": {
+      "kind": "core",
+      "relations": {
+        "laundry": {
+          "channels": [
+            "pipe_shudder"
+          ]
+        }
+      }
+    }
+  },
+  "verifier_sha256": "c3dde93a1a900d97fe73d7d82b90d73e6bc6d31ae89c36761d33f3e3ae31627a"
+}
