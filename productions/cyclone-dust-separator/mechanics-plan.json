@@ -1,0 +1,179 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "e0534a3bae64c4a301dfa8e24f8e869532b31e596251442dd964c5dbb7db69b5"
+  },
+  "claims": {
+    "inlet": {
+      "source": "https://en.wikipedia.org/wiki/Cyclonic_separation",
+      "quote": "侧面切向入口、近外壁下降的主旋流",
+      "expectation": "侧向进气绕开中心，顶端排气在中心。"
+    },
+    "vortex": {
+      "source": "https://en.wikipedia.org/wiki/Cyclonic_separation",
+      "quote": "两股涡旋的轴向方向相反",
+      "expectation": "近壁气流沿锥筒下行，中心气流沿轴线上返。"
+    },
+    "chips": {
+      "source": "https://en.wikipedia.org/wiki/Cyclonic_separation",
+      "quote": "可能移至筒壁后沿壁下落",
+      "expectation": "代表性粗颗粒沿外壁下行并穿过落料口。"
+    },
+    "dust": {
+      "source": "https://en.wikipedia.org/wiki/Cyclonic_separation",
+      "quote": "中心回流仍可能携带细粉",
+      "expectation": "细颗粒从中心排气去往后级滤芯的含尘侧。"
+    }
+  },
+  "shots": {
+    "e116e20eb002913a1f2cada89cabccd304b93009b689e10b52990755d5b01d87": {
+      "kind": "exterior",
+      "basis": "完整设备使用场景，画面不展示内部动作。"
+    },
+    "a9290f91d384e19f33d0f6dbaa5ef59610d232843435cdc8ce648c17b635e202": {
+      "kind": "core",
+      "relations": {
+        "inlet": {
+          "channels": [
+            "x",
+            "y",
+            "inlet_offset"
+          ]
+        }
+      }
+    },
+    "b51b6d617bf800c2ac886523b991d40de30114054047055f5f5151dedc8a18d3": {
+      "kind": "core",
+      "relations": {
+        "vortex": {
+          "channels": [
+            "outer_z",
+            "inner_z"
+          ]
+        }
+      }
+    },
+    "ab554988f01f760a7102d389a9e29d7091b3ec5a15c3898d91e3c9de86d2e09b": {
+      "kind": "core",
+      "relations": {
+        "inlet": {
+          "channels": [
+            "x",
+            "y"
+          ]
+        }
+      }
+    },
+    "78c725b0f49d1a830d31f3801733b7c98161cf29dfb14925dfca48d9691b78c5": {
+      "kind": "auxiliary",
+      "basis": "推车轨迹说明横向施力，运动为定性示意。"
+    },
+    "8ee6f24a66513cabf266a9504ef452393e428aa4d0f0f6efb3fdd75b65b998b0": {
+      "kind": "core",
+      "relations": {
+        "chips": {
+          "channels": [
+            "z",
+            "radius"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "z": [
+                  2.44,
+                  2.5
+                ],
+                "radius": [
+                  0.86,
+                  0.93
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "z": [
+                  0.25,
+                  1.26
+                ],
+                "radius": [
+                  0,
+                  0.091
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "6adf5b3076d79d8413df8adbcc0ce4b6d1c1de768c44921c3d666f8f6114b490": {
+      "kind": "core",
+      "relations": {
+        "dust": {
+          "channels": [
+            "x",
+            "z"
+          ]
+        }
+      }
+    },
+    "2ff5f52d6ab0df1453e88846f06f798d74dff6bdf1dbe9c0d220bcdbeea18d1f": {
+      "kind": "core",
+      "relations": {
+        "dust": {
+          "channels": [
+            "x",
+            "z"
+          ]
+        }
+      }
+    },
+    "2edb6e031d04fd913e886f77a334379409e8003b2b7a5f43884bb52a89c7a5ff": {
+      "kind": "core",
+      "relations": {
+        "vortex": {
+          "channels": [
+            "outer_z",
+            "inner_z"
+          ]
+        },
+        "chips": {
+          "channels": [
+            "z",
+            "radius"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "z": [
+                  2.44,
+                  2.5
+                ],
+                "radius": [
+                  0.86,
+                  0.93
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "z": [
+                  0.25,
+                  1.26
+                ],
+                "radius": [
+                  0,
+                  0.091
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "7f3abc9edc44efd7f72f6a55d44216b829a49cc096bdda69461b432ae073af25": {
+      "kind": "exterior",
+      "basis": "完整设备使用场景，画面不展示内部动作。"
+    }
+  },
+  "verifier_sha256": "71c2e41dd6a9b27cbd54c62c5cb754beccebe0ccd816b798ccbc409db9fa6338"
+}
