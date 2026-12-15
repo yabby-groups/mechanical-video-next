@@ -61,7 +61,8 @@ def production_basis(topic):
                                'hybrid reconstruction', 'reference-driven reconstruction'],
         'visual_discoveries': topic.get('depth', []),
         'research_questions': RESEARCH_QUESTIONS,
-        'develop': ['按创作纲领先展开内容研究和完整文案，可修订台账里的暂定问题。',
+        'develop': ['把台账问题和下列询问当作线索。先查观众已经知道什么以及什么发现能改变他们的理解，'
+                    '再沿可靠依据确定角度和完整文案。',
                     '用所选知识和文案决定观众需要看到的实际场景，再检查可用资产。',
                     '型号核证负责片中涉及的实际产品、装配和接触，其他内容各查相应的一手资料。'],
     }

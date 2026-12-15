@@ -488,12 +488,16 @@ def review(args):
             'Check the latest dated operations reviews in docs/plans/ alongside the loaded observations. '
             'For open selection, compare original questions about real machines or engineered systems using '
             'same-age platform results, audience questions and published work. Honor a user-specified topic. '
-            'Research the knowledge worth sharing, following relevant science, history, use and design. '
+            'Start from what viewers already know and find a question whose answer changes what they understand. '
+            'Use market evidence to identify curiosity. Seek original answers in reliable sources. '
+            'Follow the facts into relevant science, history, use or design, even after you have enough '
+            'evidence to model the machine. Revise the starting question when the research uncovers something better. '
             'Write the complete original narration and research in the episode directory. Read and revise the script '
             'for what a first-time audience learns, why they keep listening and what they may pass on or return for. '
             'For a content-only request, deliver narration.txt and research.md and stop. When asked to continue, '
             'reuse the same directory and confirmed script. For a full-video request, make that content decision '
-            'yourself before starting modeling, animation or formal voice production. '
+            'yourself before starting formal visual design or voice production. Use early visual feasibility '
+            'checks as needed and choose assets after deciding what viewers need to see. '
             'Use the existing account evidence and episode handoff when preparing production.'
         ),
     )
