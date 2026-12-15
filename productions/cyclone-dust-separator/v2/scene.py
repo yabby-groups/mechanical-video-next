@@ -69,6 +69,7 @@ def materials():
     }
     for name, color, power in (
         ("air", (.04, .56, 1), 2.0), ("return", (.15, 1, .64), 1.75),
+        ("outer-tracer", (.015, .34, .95), 1.25), ("inner-tracer", (.09, .79, .34), 1.45),
         ("dim-air", (.018, .19, .28), .30), ("dim-return", (.035, .30, .20), .35),
     ):
         material = surface(name, color, 0, .40)
@@ -211,7 +212,7 @@ def cloud(meshes, path, *, duration, amount, seed, start=0, spread=.036, settle=
     return update, witness
 
 
-def ribbon(name, path, material, delay, duration, width, *, long=.19):
+def ribbon(name, path, material, delay, duration, width, *, long=.19, repeat=True):
     obj = geometry.tube(name, [path(i/127) for i in range(128)], width, material)
     curve = obj.data
     curve.bevel_resolution = 1
@@ -221,28 +222,37 @@ def ribbon(name, path, material, delay, duration, width, *, long=.19):
 
     def animate(seconds):
         time = (seconds - delay) / duration
-        front = time % (1 + long + .32)
+        front = time % (1 + long + .32) if repeat else time
         curve.bevel_factor_start = min(1, max(0, front - long))
         curve.bevel_factor_end = min(1, front)
         obj.hide_render = time < 0 or front > 1 + long or front < .008
     return animate
 
 
-def routes():
+def routes(scene):
     moves = []
-    for family, route, light, idle, lag, transit in (
-        ("Descending outer air", geometry.outer_point, "air", "dim-air", 0, 2.15),
-        ("Rising central air", geometry.inner_point, "return", "dim-return", 1.38, 1.75),
+    markers = []
+    # The endpoints meet at the cone. Reveal that turn before drawing the
+    # eye up the center, with each completed path left as a dim reference.
+    for name, family, route, light, idle, lag, transit in (
+        ("outer", "Descending outer air", geometry.outer_point, "outer-tracer", "dim-air", 2.42, 3.82),
+        ("inner", "Rising central air", geometry.inner_point, "inner-tracer", "dim-return", 6.24, 3.55),
     ):
-        for j in range(3):
-            angle = (j-1)*.44
-            def path(t, route=route, angle=angle):
-                x, y, z = route(t)
-                return (x*cos(angle)-y*sin(angle), x*sin(angle)+y*cos(angle), z)
-            moves.append(ribbon(family, path, light, lag+j*.43, transit, .017 if j == 1 else .010))
-            if j == 1:
-                geometry.tube("Dim routing guide", [path(i/127) for i in range(128)], .005, idle)
-    return moves
+        moves.append(ribbon(family, route, light, lag, transit, .020, long=.38, repeat=False))
+        trail = geometry.tube(f"{family} afterglow", [route(i/127) for i in range(128)], .008, idle)
+        trail.data.bevel_factor_mapping_end = "SPLINE"
+        marker = bpy.data.objects.new(name, None)
+        scene.collection.objects.link(marker)
+        markers.append(marker)
+
+        def reveal(seconds, trail=trail, lag=lag, transit=transit, marker=marker, route=route):
+            progress = max(0, min(1, (seconds - lag) / transit))
+            trail.hide_render = progress <= .01
+            trail.data.bevel_factor_end = progress
+            marker.location = route(progress)
+
+        moves.append(reveal)
+    return moves, tuple(markers)
 
 
 def frame(scene, keys):
@@ -271,12 +281,20 @@ def build(index):
     moves = []
     shop = index in (0, 1, 9)
     lamp_stage(scene, shop)
-    geometry.box("Floor", (0, 0, -.07), (24, 24, .11), "floor")
+    geometry.box("Floor", (0, 0, assembly.FLOOR_Z - .055), (24, 24, .11), "floor")
     if shop:
         workshop()
     if index == 0:
         chips = pile(meshes, 108, (-4.20, -.20, 1.561), .36)
         origins = [chip.location.copy() for chip in chips]
+        powder = chip_set(powder_meshes(palette["fine"]), 360, 29, (.014, .048))
+        rng = random.Random(29)
+        for grain in powder:
+            radius = sqrt(rng.random())
+            angle = rng.random() * tau
+            grain.location = (-4.52 + .25*radius*cos(angle),
+                              -.30 + .115*radius*sin(angle), 1.554 + rng.uniform(0, .014))
+        grain_origins = [grain.location.copy() for grain in powder]
 
         def pickup(t):
             target = Vector((-3.95, -.21, 1.59))
@@ -286,6 +304,11 @@ def build(index):
                 chip.location.z += sin(pi*u) * (.03 + .08 * (i%5)/4)
                 chip.rotation_euler.z = i + u*3
                 chip.hide_render = u >= 1 and i % 11 != 0
+            for i, (grain, start) in enumerate(zip(powder, grain_origins, strict=True)):
+                u = eased((t - 1.43 - i*.0044) / .50)
+                grain.location = start.lerp(target, u)
+                grain.location.z += sin(pi*u) * (.035 + .06 * (i%6)/5)
+                grain.hide_render = u >= 1
         moves.append(pickup)
         # Product photography: near table level, with the nose, socket and
         # the bend into the room visible at different depths.
@@ -315,16 +338,12 @@ def build(index):
         witnesses["inlet"] = (guide,)
     elif index == 3:
         assembly.cyclone(geometry, section=True)
-        moves.extend(routes())
+        flow, witnesses["vortex"] = routes(scene)
+        moves.extend(flow)
         cam = frame(scene, [view(0, (0,.03,2.07), (-.39,-1,.19), 6.61, 56),
                             view(3.6, (0,.02,1.94), (-.10,-1,.045), 6.45, 55),
                             view(7.2, (0,.02,2.12), (.16,-1,.10), 6.51, 57),
                             view(9.8, (0,0,2.28), (.24,-1,.16), 6.15, 57)])
-        for name, route in (("outer", geometry.outer_point), ("inner", geometry.inner_point)):
-            marker = bpy.data.objects.new(name, None)
-            scene.collection.objects.link(marker)
-            moves.append(lambda t, marker=marker, route=route: setattr(marker, "location", route(eased((t-.2)/4.8))))
-        witnesses["vortex"] = (scene.objects["outer"], scene.objects["inner"])
     elif index in (4, 5):
         assembly.cyclone(geometry, section=True, roof=index == 5)
         if index == 5:
@@ -378,13 +397,21 @@ def build(index):
                             view(4, (-.22,.12,1.84), (.57,-1,.25), 7.93, 35),
                             view(8.5, (.73,.12,1.70), (.25,-1,.20), 6.85, 37),
                             view(14, (.45,.12,1.59), (-.20,-1,.32), 7.20, 37)])
-    else:
+    elif index == 10:
         assembly.drum(geometry, closed=False)
         pile(meshes, 272, (0,.08,.19), .58)
         # Show the real deposit in the open bucket with a descending inspection.
         cam = frame(scene, [view(0, (0,0,.97), (.25,-1,1.45), 4.14, 49),
                             view(2.5, (0,0,.67), (.10,-.55,2.4), 3.07, 51),
                             view(5, (0,0,.67), (.10,-.55,2.4), 3.07, 51)])
+    elif index == 11:
+        assembly.vacuum(geometry, section=True, intact_cartridge=True)
+        filter_deposit()
+        cam = frame(scene, [view(0, (-.29,.11,1.08), (-.24,-1,.16), 3.45, 57),
+                            view(2.1, (-.34,.17,1.09), (-.18,-1,.14), 2.94, 60),
+                            view(3.5, (-.34,.17,1.09), (-.18,-1,.14), 2.94, 60)])
+    else:
+        raise ValueError(f"Unknown cyclone shot {index}")
 
     def pose(seconds):
         for move in moves:
@@ -399,6 +426,50 @@ def filter_dust(palette):
     # through the paper into the open core above the blind lower cap.
     path = lambda t: Vector((-.89 + .495*t, .21+.012*sin(pi*t), 1.26 - .14*t*t))
     return cloud(mesh, path, duration=1.75, amount=47, seed=17, start=.10, spread=.038, settle=True, fine=True)
+
+
+def filter_deposit():
+    """Put settled dust on the upstream faces of the existing paper folds."""
+    rng = random.Random(27)
+    media = bpy.data.objects["Continuous accordion-folded filter media"]
+    vertices = media.data.vertices
+    paper = media.data.materials[0].copy()
+    paper.name = "Pleated paper with settled dust"
+    media.data.materials[0] = paper
+    nodes, links = paper.node_tree.nodes, paper.node_tree.links
+    coordinates = nodes.new("ShaderNodeTexCoord").outputs["Object"]
+    distance = nodes.new("ShaderNodeVectorMath")
+    distance.operation = "DISTANCE"
+    distance.inputs[1].default_value = (-.18, -.38, 1.10)
+    links.new(coordinates, distance.inputs[0])
+    noise = nodes.new("ShaderNodeTexNoise")
+    noise.inputs["Scale"].default_value = 85
+    links.new(coordinates, noise.inputs["Vector"])
+    patch = nodes.new("ShaderNodeMath")
+    patch.operation = "MULTIPLY_ADD"
+    links.new(noise.outputs["Fac"], patch.inputs[0])
+    patch.inputs[1].default_value = .19
+    links.new(distance.outputs["Value"], patch.inputs[2])
+    tint = nodes.new("ShaderNodeValToRGB")
+    tint.color_ramp.elements[0].position = .11
+    tint.color_ramp.elements[0].color = (.45, .265, .124, 1)
+    tint.color_ramp.elements[1].position = .36
+    base = nodes["Principled BSDF"].inputs["Base Color"]
+    tint.color_ramp.elements[1].color = base.default_value
+    links.new(patch.outputs[0], tint.inputs["Fac"])
+    links.new(tint.outputs["Color"], base)
+
+    deposit = surface("Accumulated wood powder", (.42, .20, .060), 0, .90)
+    grains = chip_set(powder_meshes(deposit), 900, 27, (.008, .019))
+    for grain in grains:
+        fold = rng.randrange(87, 129)
+        edge = vertices[2 * fold].co
+        next_edge = vertices[2 * fold + 2].co
+        point = edge.lerp(next_edge, rng.uniform(.12, .88))
+        tangent = next_edge - edge
+        outward = Vector((tangent.y, -tangent.x, 0)).normalized()
+        grain.location = point + outward * .003
+        grain.location.z = rng.triangular(.70, 1.39, 1.14)
 
 
 def fiber_detail(palette):

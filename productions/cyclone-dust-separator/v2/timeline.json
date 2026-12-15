@@ -5,12 +5,12 @@
       {
         "id": "pickup",
         "start_frame": 0,
-        "end_frame": 154,
+        "end_frame": 119,
         "source_start_frame": 0
       },
       {
         "id": "workshop",
-        "start_frame": 154,
+        "start_frame": 119,
         "end_frame": 510,
         "source_start_frame": 0
       },
@@ -83,6 +83,12 @@
       {
         "id": "open-drum",
         "start_frame": 2215,
+        "end_frame": 2383,
+        "source_start_frame": 0
+      },
+      {
+        "id": "filter-result",
+        "start_frame": 2383,
         "end_frame": 2485,
         "source_start_frame": 0
       }
@@ -95,7 +101,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "1b346d3d21c58824c42d4a193f26e0776046508421c22fa5184136ac93aa735e"
+          "sha256": "a07f7a7fdab5cb95bdeaed7b38ad3b4cb8bda4ae24c2a80a69e603897feb0b56"
         },
         "start_state": "本镜的教学工况",
         "end_state": "侧面切向入口和中心排气",
@@ -109,7 +115,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "1b346d3d21c58824c42d4a193f26e0776046508421c22fa5184136ac93aa735e"
+          "sha256": "a07f7a7fdab5cb95bdeaed7b38ad3b4cb8bda4ae24c2a80a69e603897feb0b56"
         },
         "start_state": "本镜的教学工况",
         "end_state": "近壁下行与轴线上返",
@@ -123,7 +129,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "1b346d3d21c58824c42d4a193f26e0776046508421c22fa5184136ac93aa735e"
+          "sha256": "a07f7a7fdab5cb95bdeaed7b38ad3b4cb8bda4ae24c2a80a69e603897feb0b56"
         },
         "start_state": "本镜的教学工况",
         "end_state": "木屑离开入口后接近外壁",
@@ -137,7 +143,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "1b346d3d21c58824c42d4a193f26e0776046508421c22fa5184136ac93aa735e"
+          "sha256": "a07f7a7fdab5cb95bdeaed7b38ad3b4cb8bda4ae24c2a80a69e603897feb0b56"
         },
         "start_state": "本镜的教学工况",
         "end_state": "木屑穿过落屑口进入桶",
@@ -151,7 +157,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "1b346d3d21c58824c42d4a193f26e0776046508421c22fa5184136ac93aa735e"
+          "sha256": "a07f7a7fdab5cb95bdeaed7b38ad3b4cb8bda4ae24c2a80a69e603897feb0b56"
         },
         "start_state": "本镜的教学工况",
         "end_state": "中心回流可能携带细粉",
@@ -165,7 +171,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "1b346d3d21c58824c42d4a193f26e0776046508421c22fa5184136ac93aa735e"
+          "sha256": "a07f7a7fdab5cb95bdeaed7b38ad3b4cb8bda4ae24c2a80a69e603897feb0b56"
         },
         "start_state": "本镜的教学工况",
         "end_state": "部分细灰留在滤芯的含尘面",
@@ -386,7 +392,7 @@
     },
     "treatment": {
       "path": "treatment.md",
-      "sha256": "ae4ff110cc4aeddcf3fc25136630ce5b425fae88398b946ff28d5a2c52b5c3bb"
+      "sha256": "943be1de396c5422570d4ee2567bf0aaca2f222b1a505c5193a3e28d80952aec"
     }
   },
   "speech_clock": "measured",

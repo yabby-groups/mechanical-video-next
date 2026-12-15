@@ -31,15 +31,15 @@
     }
   },
   "shots": {
-    "5497f74c4d425d6f6a58714f3fcf4358554abbf9d241bfd8a0c697a54ab1b103": {
+    "f46fbca55e93baabe047f29b1e5ca384749e5c0e9902be9a3b1d9f62ac680651": {
       "kind": "exterior",
       "basis": "观察设备、使用动作与桶内收集到的木屑。"
     },
-    "6f24caa3200f37c81a005caa2ae9ed2d1f78fb1546c3b341eed909a10b52c41e": {
+    "2ad90cc6a9a23bdfd8e14ccf2abeefbdd7cf3d5558b3d96eb5bbcaace1bfcb21": {
       "kind": "exterior",
       "basis": "观察设备、使用动作与桶内收集到的木屑。"
     },
-    "f5dd8f161701366f024809cbf7cca8525a88d035527a0ccc95f89896d347b00a": {
+    "471cad339ed0058501924ddb290bb19f37998f1d8bca4fbe3506bef0c8b56486": {
       "kind": "core",
       "relations": {
         "inlet": {
@@ -51,7 +51,7 @@
         }
       }
     },
-    "84cf4a8674367e285f8f2d3619b125b2831f28fb55cd2132715049b729c392e1": {
+    "a76cc892235ce80ce95d06a6690c0567ea9034c946030d8150ea0a20f6ef4319": {
       "kind": "core",
       "relations": {
         "vortex": {
@@ -88,7 +88,7 @@
         }
       }
     },
-    "967bf2943c3b8ac78a1662a4f37b98e80df132a70c7b32fa9a20c5fd76f3ca36": {
+    "324b4844903e74a54250163eb3708debb78e739b0ba410eb981309ca1433b55e": {
       "kind": "core",
       "relations": {
         "chips": {
@@ -100,7 +100,7 @@
         }
       }
     },
-    "a405471d1b991a238c9558e7a8177a722f66c27ccaa8f8c3466e7e14b02dfa57": {
+    "bfc6c2926a2b56dfb8602529f3a8b54b7dcbc8e0bb57c31dc85e777e61da951e": {
       "kind": "core",
       "relations": {
         "chips": {
@@ -112,7 +112,7 @@
         }
       }
     },
-    "c9926fceefe5fe66591cb8bbd5937e2093f088c157598554841a80718e9c0aa8": {
+    "c1f035461c7a3ad8bb01e222c0d314c4c8e3ffb6172b2187b4b605f1b383a00f": {
       "kind": "core",
       "relations": {
         "fine": {
@@ -123,7 +123,7 @@
         }
       }
     },
-    "8fbe0f8cc441e5473f0fa3c63a6606b2467ace4ad9cb1724fa9d385d66c5e54c": {
+    "9beab936902453c7383e8c069f003092c08bf77160bd7a56c285811fc07b1129": {
       "kind": "core",
       "relations": {
         "filter": {
@@ -133,17 +133,21 @@
         }
       }
     },
-    "d419f8e780439ebeb98c27b0f82ffc320c93b5f0645044ca4ab986160d3faaa9": {
+    "27ec5d3ee9d9b399338a97ddac7a5d05679bd9c324ad194542a36c00b033045a": {
       "kind": "auxiliary",
       "basis": "概念放大图，展示滤材含尘侧的纤维与截留。"
     },
-    "340e11290befb1498c8dd25314fb7042d8c781a448c7148087528bdf186a5600": {
+    "829f0f824357b01f948caf32774f9d1a7e449f2f5492acb6cbbd079ebed72d60": {
       "kind": "exterior",
       "basis": "观察设备、使用动作与桶内收集到的木屑。"
     },
-    "eae7671313a8b046370359d3326e606c6fc9706409b71f5c83356e7086776535": {
+    "e6dbacda4fb4b31121c8292b12d2a3e69490605fbb1732743d8b57e19afb98c4": {
       "kind": "exterior",
       "basis": "观察设备、使用动作与桶内收集到的木屑。"
+    },
+    "355e486462894564bac34ae628f560515db12a0f8596d4aa43a1e19222cad28c": {
+      "kind": "auxiliary",
+      "basis": "同一滤芯含尘侧的滞留细粉，作为定性结果展示。"
     }
   },
   "verifier_sha256": "2983c50cfdf85a4d65d5532846d20b89471f3ee65a16e1e10e7817bc72e8b13c"
