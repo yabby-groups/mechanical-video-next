@@ -1,0 +1,150 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "54cd99f7557844fbf751576de50a54b7c1b7e96ddad1bd62479135f062746719"
+  },
+  "claims": {
+    "inlet": {
+      "source": "https://www3.epa.gov/ttncatc1/dir1/fcyclon.pdf",
+      "quote": "入口贴近筒壁偏置，排气管位于轴线上并向筒内伸入",
+      "expectation": "侧面切向入口和中心排气"
+    },
+    "vortex": {
+      "source": "https://www3.epa.gov/ttncatc1/dir1/fcyclon.pdf",
+      "quote": "典型逆流旋风的近壁气流沿锥筒下行，中心气流从排气管上返",
+      "expectation": "近壁下行与轴线上返"
+    },
+    "chips": {
+      "source": "https://www3.epa.gov/ttncatc1/dir1/fcyclon.pdf",
+      "quote": "较粗的同类颗粒更难跟随急弯，可以移至外壁，沿壁进入集屑桶",
+      "expectation": "木屑离开入口后接近外壁"
+    },
+    "fine": {
+      "source": "https://www3.epa.gov/ttncatc1/dir1/fcyclon.pdf",
+      "quote": "中心回流仍可能携带细粉",
+      "expectation": "中心回流可能携带细粉"
+    },
+    "filter": {
+      "source": "https://www3.epa.gov/ttncatc1/dir1/ff-pulse.pdf",
+      "quote": "有些细粉留在褶皱滤材的含尘侧",
+      "expectation": "部分细灰留在滤芯的含尘面"
+    }
+  },
+  "shots": {
+    "12812fde63e8315118a546ad1b0abf13c9e44f7400ee56d3d6888ca6fe6f01d3": {
+      "kind": "exterior",
+      "basis": "观察设备、使用动作与桶内收集到的木屑。"
+    },
+    "d77a8e33fb006d79649245a694240f6d5de2a37213845f69e5cfeb1c6a9054df": {
+      "kind": "exterior",
+      "basis": "观察设备、使用动作与桶内收集到的木屑。"
+    },
+    "909a4adfd3df6a97a361abb0c6d9488cb3ff510c4f1a6f1e9e8f91b86bde67a6": {
+      "kind": "core",
+      "relations": {
+        "inlet": {
+          "channels": [
+            "x",
+            "y",
+            "offset"
+          ]
+        }
+      }
+    },
+    "ff82469b8ec463452477f549ca9503551b4f13b6f1f3b735ca091990c7696f20": {
+      "kind": "core",
+      "relations": {
+        "vortex": {
+          "channels": [
+            "outer_z",
+            "inner_z"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "outer_z": [
+                  2.5,
+                  2.65
+                ],
+                "inner_z": [
+                  1.26,
+                  1.6
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "outer_z": [
+                  1.25,
+                  1.58
+                ],
+                "inner_z": [
+                  2.8,
+                  3.2
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "1040efe8a01ee197c86a7cdeea8e7ba1cfc315e16e7ab8590316cea9ef50e1ed": {
+      "kind": "core",
+      "relations": {
+        "chips": {
+          "channels": [
+            "z",
+            "radius",
+            "at_wall"
+          ]
+        }
+      }
+    },
+    "3a7c5af8d54fc5afefd6ff46e592a16590d7024c8ba0b6cd7a735bf330ad051f": {
+      "kind": "core",
+      "relations": {
+        "chips": {
+          "channels": [
+            "z",
+            "radius",
+            "landed"
+          ]
+        }
+      }
+    },
+    "23773ae958beb955592626b6ed9bb2ec18ae175739d3d1443bdfc29d19dccf3a": {
+      "kind": "core",
+      "relations": {
+        "fine": {
+          "channels": [
+            "x",
+            "z"
+          ]
+        }
+      }
+    },
+    "eece0c688e66e76de9604e024210ca059cc9a6788f96876ec87b848aa2e08c20": {
+      "kind": "core",
+      "relations": {
+        "filter": {
+          "channels": [
+            "x"
+          ]
+        }
+      }
+    },
+    "5aeb1671040dce474f2efe2c2291f234f5318f39ab90a002eb198964f2b2bc12": {
+      "kind": "auxiliary",
+      "basis": "概念放大图，展示滤材含尘侧的纤维与截留。"
+    },
+    "039cf4e63c43b385ffddb65e3f68c831dc097e2f948ba800f764e3e5e244b02c": {
+      "kind": "exterior",
+      "basis": "观察设备、使用动作与桶内收集到的木屑。"
+    },
+    "44bb1eb46e59b24efb2aedfa2f2683d607d066ec93563fb0d3fd3363fa9137a7": {
+      "kind": "exterior",
+      "basis": "观察设备、使用动作与桶内收集到的木屑。"
+    }
+  },
+  "verifier_sha256": "b8522de3407086c3f811b8f57b81bab16472f26b402d64e42352b2953ce5148f"
+}

@@ -1,0 +1,197 @@
+{
+  "title": "两根管怎样把木屑留在桶里？",
+  "output": "cyclone-dust-separator-v2.mp4",
+  "composition": "ffmpeg",
+  "shots": [
+    {
+      "id": "pickup",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "scene_inputs": [
+        "../scene.py",
+        "../../../blender/cinematic.py",
+        "../../../blender/observation_path.py",
+        "../../../blender/product_visuals.py"
+      ],
+      "frames": 154
+    },
+    {
+      "id": "workshop",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../scene.py",
+        "../../../blender/cinematic.py",
+        "../../../blender/observation_path.py",
+        "../../../blender/product_visuals.py"
+      ],
+      "frames": 356
+    },
+    {
+      "id": "tangent",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "scene_inputs": [
+        "../scene.py",
+        "../../../blender/cinematic.py",
+        "../../../blender/observation_path.py",
+        "../../../blender/product_visuals.py"
+      ],
+      "frames": 167,
+      "labels": [
+        [
+          0.5,
+          4.8,
+          "切向进气"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "vortex",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "scene_inputs": [
+        "../scene.py",
+        "../../../blender/cinematic.py",
+        "../../../blender/observation_path.py",
+        "../../../blender/product_visuals.py"
+      ],
+      "frames": 309,
+      "labels": [
+        [
+          1.2,
+          8.7,
+          "气流路径示意 · 外涡下行 / 内涡上返"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "coarse",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "scene_inputs": [
+        "../scene.py",
+        "../../../blender/cinematic.py",
+        "../../../blender/observation_path.py",
+        "../../../blender/product_visuals.py"
+      ],
+      "frames": 202,
+      "labels": [
+        [
+          0.35,
+          3.1,
+          "颗粒运动示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "drop",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "scene_inputs": [
+        "../scene.py",
+        "../../../blender/cinematic.py",
+        "../../../blender/observation_path.py",
+        "../../../blender/product_visuals.py"
+      ],
+      "frames": 142,
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "fine",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "scene_inputs": [
+        "../scene.py",
+        "../../../blender/cinematic.py",
+        "../../../blender/observation_path.py",
+        "../../../blender/product_visuals.py"
+      ],
+      "frames": 217,
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "filter",
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "scene_inputs": [
+        "../scene.py",
+        "../../../blender/cinematic.py",
+        "../../../blender/observation_path.py",
+        "../../../blender/product_visuals.py"
+      ],
+      "frames": 138,
+      "labels": [
+        [
+          0.3,
+          3.7,
+          "褶皱滤材 · 含尘侧"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "fibers",
+      "scene": "scene.py",
+      "scene_shot": 8,
+      "scene_inputs": [
+        "../scene.py",
+        "../../../blender/cinematic.py",
+        "../../../blender/observation_path.py",
+        "../../../blender/product_visuals.py"
+      ],
+      "frames": 262,
+      "labels": [
+        [
+          0.4,
+          4.3,
+          "滤材纤维 · 放大示意"
+        ]
+      ]
+    },
+    {
+      "id": "workshop-return",
+      "scene": "scene.py",
+      "scene_shot": 9,
+      "scene_inputs": [
+        "../scene.py",
+        "../../../blender/cinematic.py",
+        "../../../blender/observation_path.py",
+        "../../../blender/product_visuals.py"
+      ],
+      "frames": 268
+    },
+    {
+      "id": "open-drum",
+      "scene": "scene.py",
+      "scene_shot": 10,
+      "scene_inputs": [
+        "../scene.py",
+        "../../../blender/cinematic.py",
+        "../../../blender/observation_path.py",
+        "../../../blender/product_visuals.py"
+      ],
+      "frames": 270
+    }
+  ],
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 3,
+  "ending_start_frame": 2215,
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav"
+}

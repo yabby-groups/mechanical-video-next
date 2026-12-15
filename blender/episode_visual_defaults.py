@@ -12,20 +12,24 @@ from render_preflight import event, render_preflight
 
 
 def install(tier):
-    if tier not in QUALITY_SAMPLES:
+    if tier not in QUALITY_SAMPLES and tier != 'technical':
         raise ValueError(f'Unknown quality tier: {tier}')
 
     # Episode builders may reset Blender before creating their scene.
     @persistent
     def prepare(scene):
-        if applied:
-            # Authored scenes may change render settings as they seek a new pose.
-            episode_quality(scene, tier)
-            return
-        settings = episode_quality(scene, tier)
-        render_preflight(scene)
-        event('episode_quality', **settings)
-        applied.append(True)
+        try:
+            settings = episode_quality(scene, tier)
+            if not applied:
+                render_preflight(scene)
+                event('episode_quality', **settings)
+                applied.append(settings)
+            elif settings != applied[0]:
+                raise ValueError('The scene changed render quality or engine during this shot')
+        except (ValueError, RuntimeError) as error:
+            # Blender logs handler exceptions and can still write a frame.
+            event('episode_quality_error', error=str(error))
+            raise
 
     applied = []
     bpy.app.handlers.render_init.append(prepare)

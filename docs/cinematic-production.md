@@ -40,7 +40,9 @@ PYTHONPATH=. uv run python examples/door-handle-return/cinematic_edit.py \
 
 ## 单集制作
 
-新建联合时间轴单集直接使用 `produce --episode`。正式入口在 Blender 开始出图时应用场景画质，默认 Draft 6 预演及 Standard 32 正式渲染。真实片段显示收益时，可选 Premium 64 或 Hero 128。正式 FFmpeg 源片用 CRF 14，合成用 CRF 15。历史单集保留旧默认值和逐镜缓存。已有的 `visual_pipeline: 2` 仍使用原 `configure(scene)`。有特殊复现需要时，可显式固定 1、2 或 3。Remotion 图解继续用既有渲染器。
+新建单集直接使用 `produce --episode`。正式入口在 Blender 开始出图时应用场景画质。原生镜头正式渲染默认 Standard 32，沿用作者选择的 EEVEE 或 Cycles 和 AgX。预演使用 Draft 6。真实片段显示收益时，可选 Premium 64 或 Hero 128。正式 FFmpeg 源片用 CRF 14，合成用 CRF 15。历史剪辑可沿用原生场景。已有的 `visual_pipeline: 2` 继续由 `configure(scene)` 设置画质。Workbench 可用于预演，正式技术示意可以在具体镜头上选择 `render_quality: technical`。正式片段复用时核对实际渲染器、色彩变换及片段哈希。Remotion 图解继续用既有渲染器。
+
+原生场景可直接用 `cinematic.surface`、`finish`、`area` 和 `studio_world` 构建材质与布光。用 `observation_path` 复用透视镜头、缓动和逐帧锚点，也可以直接调用 `product_visuals.observe`。配置驱动场景可在已有 `camera_path` 中选择跟踪部件或 `camera_rig`。本次旋风分离器的透视跟拍、剖视与定性流线见 [V2 场景](../productions/cyclone-dust-separator/v2/scene.py)。
 
 `blender/cinematic.py` 提供按材料族选择的 PBR 表面、可复位的对象级材质槽替换、仅参与渲染的倒角、矩形面积灯和跟踪目标相机。材质族由型号证据和镜头用途决定。表面尺度用 `mm_per_unit` 与局部毫米方向传入。未知材质用 `illustrative=True`，技术高亮留给材质槽或已有图解。关键接触、孔轴配合和装配缝的真实尺度保留在受证据约束的模型中。
 

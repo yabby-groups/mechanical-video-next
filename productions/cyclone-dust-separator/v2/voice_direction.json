@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "script_feedback": [],
+  "segments": [
+    {
+      "segment_id": "v2-01",
+      "text": "吸尘器在那头抽，木屑到了半路，怎么掉进了这只桶？",
+      "emotion": "curious",
+      "emotion_intensity": 0.36,
+      "emphasis_words": [
+        "半路",
+        "这只桶"
+      ],
+      "speaking_rate": 1.0,
+      "delivery_style": "自然口语的普通话，克制，像在木工间向朋友介绍。 跟着木屑走到一半突然发现不对，提问留一点空气。",
+      "story_purpose": "吸尘器在那头抽，木屑到了半路，怎么掉进了这只桶？",
+      "voice_id": "junge-mandarin-v1",
+      "scene_id": "pickup",
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 8869,
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "v2-02",
+      "text": "顺着软管看，带木屑的空气从旁边进。排气管在中间，还往里伸了一截。",
+      "emotion": "neutral",
+      "emotion_intensity": 0.24,
+      "emphasis_words": [
+        "旁边",
+        "中间"
+      ],
+      "speaking_rate": 1.03,
+      "delivery_style": "自然口语的普通话，克制，像在木工间向朋友介绍。 像指给身边的人看，前后两根管分清楚。",
+      "story_purpose": "顺着软管看，带木屑的空气从旁边进。排气管在中间，还往里伸了一截。",
+      "voice_id": "junge-mandarin-v1",
+      "scene_id": "workshop",
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 9074,
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "v2-03",
+      "text": "把顶盖剖开。入口贴着筒壁，气流一进来，就沿着壁转了个弯。",
+      "emotion": "confident",
+      "emotion_intensity": 0.24,
+      "emphasis_words": [
+        "贴着筒壁",
+        "转了个弯"
+      ],
+      "speaking_rate": 1.01,
+      "delivery_style": "自然口语的普通话，克制，像在木工间向朋友介绍。 轻声引导视线，转弯处自然加一点力。",
+      "story_purpose": "把顶盖剖开。入口贴着筒壁，气流一进来，就沿着壁转了个弯。",
+      "voice_id": "junge-mandarin-v1",
+      "scene_id": "tangent",
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 4632,
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "v2-04",
+      "text": "再从侧面看。外面这股往下绕，到了锥筒下部，气流折回中心，往上钻进排气管。",
+      "emotion": "excited",
+      "emotion_intensity": 0.37,
+      "emphasis_words": [
+        "往下绕",
+        "折回中心"
+      ],
+      "speaking_rate": 1.04,
+      "delivery_style": "自然口语的普通话，克制，像在木工间向朋友介绍。 先下后上，在折回之前轻微停顿，让变方向听得出来。",
+      "story_purpose": "再从侧面看。外面这股往下绕，到了锥筒下部，气流折回中心，往上钻进排气管。",
+      "voice_id": "junge-mandarin-v1",
+      "scene_id": "vortex",
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 12326,
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "v2-05",
+      "text": "粗木屑也被风推着转。可它更难跟上急转弯，容易撞上外壁，最后从锥筒底下掉出去。",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.32,
+      "emphasis_words": [
+        "急转弯",
+        "外壁"
+      ],
+      "speaking_rate": 1.05,
+      "delivery_style": "自然口语的普通话，克制，像在木工间向朋友介绍。 给撞壁一个轻重心，最后一句顺着木屑落下。",
+      "story_purpose": "粗木屑也被风推着转。可它更难跟上急转弯，容易撞上外壁，最后从锥筒底下掉出去。",
+      "voice_id": "junge-mandarin-v1",
+      "scene_id": "coarse",
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 8568,
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "v2-06",
+      "text": "桶接住了粗屑。另一条路还在走。有些细粉能跟上回流，顺着中间的管子去了吸尘器。",
+      "emotion": "curious",
+      "emotion_intensity": 0.35,
+      "emphasis_words": [
+        "另一条路",
+        "细粉"
+      ],
+      "speaking_rate": 1.03,
+      "delivery_style": "自然口语的普通话，克制，像在木工间向朋友介绍。 桶里先落定，中间转出新的发现，细粉往哪走说清楚。",
+      "story_purpose": "桶接住了粗屑。另一条路还在走。有些细粉能跟上回流，顺着中间的管子去了吸尘器。",
+      "voice_id": "junge-mandarin-v1",
+      "scene_id": "fine",
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 9580,
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "v2-07",
+      "text": "把滤芯放大看。空气穿过滤材，细灰留在纤维之间。倒出来的木屑再多，这一层也还有事做。",
+      "emotion": "confident",
+      "emotion_intensity": 0.23,
+      "emphasis_words": [
+        "纤维之间",
+        "还有事做"
+      ],
+      "speaking_rate": 1.04,
+      "delivery_style": "自然口语的普通话，克制，像在木工间向朋友介绍。 像在近处仔细观察，结尾稍带生活化的笑意。",
+      "story_purpose": "把滤芯放大看。空气穿过滤材，细灰留在纤维之间。倒出来的木屑再多，这一层也还有事做。",
+      "voice_id": "junge-mandarin-v1",
+      "scene_id": "fibers",
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 11238,
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "v2-08",
+      "text": "接上旋风桶，气路的阻力会增加。但粗屑提前落桶，留给滤芯处理的粉尘就少了一些。",
+      "emotion": "explanatory",
+      "emotion_intensity": 0.24,
+      "emphasis_words": [
+        "阻力会增加",
+        "提前落桶"
+      ],
+      "speaking_rate": 1.06,
+      "delivery_style": "自然口语的普通话，克制，像在木工间向朋友介绍。 平实地说出使用中的取舍，两半句各有重点。",
+      "story_purpose": "接上旋风桶，气路的阻力会增加。但粗屑提前落桶，留给滤芯处理的粉尘就少了一些。",
+      "voice_id": "junge-mandarin-v1",
+      "scene_id": "workshop-return",
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 6020,
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    },
+    {
+      "segment_id": "v2-09",
+      "text": "桌上吸走的是一堆混合物。清理时，它已经变成了两处。桶里是粗屑，滤芯上还有细灰。",
+      "emotion": "reflective",
+      "emotion_intensity": 0.26,
+      "emphasis_words": [
+        "两处",
+        "细灰"
+      ],
+      "speaking_rate": 1.02,
+      "delivery_style": "自然口语的普通话，克制，像在木工间向朋友介绍。 回到手边的木工活，列出两处结果，最后轻轻落下来。",
+      "story_purpose": "桌上吸走的是一堆混合物。清理时，它已经变成了两处。桶里是粗屑，滤芯上还有细灰。",
+      "voice_id": "junge-mandarin-v1",
+      "scene_id": "open-drum",
+      "pause_before_ms": 0,
+      "pause_after_ms": 0,
+      "target_duration_ms": 7120,
+      "selected_tts": "cosyvoice3",
+      "review_required": true
+    }
+  ]
+}
