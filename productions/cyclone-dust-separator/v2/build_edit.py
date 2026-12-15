@@ -19,9 +19,9 @@ INPUTS = ["../scene.py", "assembly.py", *(
     for name in ("cinematic", "observation_path", "product_visuals")
 )]
 SHOTS = [
-    (0, "pickup"), (154, "workshop"), (510, "tangent"), (677, "vortex"),
+    (0, "pickup"), (119, "workshop"), (510, "tangent"), (677, "vortex"),
     (986, "coarse"), (1188, "drop"), (1330, "fine"), (1547, "filter"),
-    (1685, "fibers"), (1947, "workshop-return"), (2215, "open-drum"),
+    (1685, "fibers"), (1947, "workshop-return"), (2215, "open-drum"), (2383, "filter-result"),
 ]
 END = 2485
 # The final take leads into the open-drum reveal.
@@ -43,7 +43,7 @@ QUOTES = {
 }
 LABELS = {
     "tangent": [[.5, 4.8, "隐去顶盖 · 切向进气"]],
-    "vortex": [[1.2, 8.7, "气流路径示意 · 外涡下行 / 内涡上返"]],
+    "vortex": [[1.2, 8.7, "示意"]],
     "coarse": [[.35, 3.1, "颗粒运动示意"]],
     "filter": [[.3, 3.7, "褶皱滤材 · 含尘侧"]],
     "fibers": [[.4, 4.3, "滤材纤维 · 放大示意"]],
@@ -114,6 +114,8 @@ def main():
             review = dict(kind="core", relations={relation: observations})
         elif name == "fibers":
             review = dict(kind="auxiliary", basis="概念放大图，展示滤材含尘侧的纤维与截留。")
+        elif name == "filter-result":
+            review = dict(kind="auxiliary", basis="同一滤芯含尘侧的滞留细粉，作为定性结果展示。")
         else:
             review = dict(kind="exterior", basis="观察设备、使用动作与桶内收集到的木屑。")
         words = "\n".join(row["text"] for row in narration if row["start_frame"] < end
@@ -122,9 +124,10 @@ def main():
         cuts.append(cut)
         slots.append(slot)
 
-    edit = dict(title=TITLE, output="cyclone-dust-separator-v2-1.mp4", composition="ffmpeg",
+    edit = dict(title=TITLE, output="cyclone-dust-separator-final.mp4", composition="ffmpeg",
                 shots=cuts, timeline="timeline.json", voice_direction="voice_direction.json",
-                preview_step=3, ending_start_frame=SHOTS[-1][0], bgm="assets/audio/bgm/君哥拆机器-V7.wav")
+                preview_step=3, ending_start_frame=dict((name, start) for start, name in SHOTS)["open-drum"],
+                bgm="assets/audio/bgm/君哥拆机器-V7.wav")
     creative = dict(phenomenon="一条吸尘气路把桌面的混合物留在两处。", question=TITLE,
                     decision="跟随木屑和细粉，沿机器内外各看一次它们走过的路。",
                     research=bound("research.md"), treatment=bound("treatment.md"))

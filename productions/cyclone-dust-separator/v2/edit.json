@@ -1,6 +1,6 @@
 {
   "title": "两根管怎样把木屑留在桶里？",
-  "output": "cyclone-dust-separator-v2-1.mp4",
+  "output": "cyclone-dust-separator-final.mp4",
   "composition": "ffmpeg",
   "shots": [
     {
@@ -14,7 +14,7 @@
         "../../../blender/observation_path.py",
         "../../../blender/product_visuals.py"
       ],
-      "frames": 154
+      "frames": 119
     },
     {
       "id": "workshop",
@@ -27,7 +27,7 @@
         "../../../blender/observation_path.py",
         "../../../blender/product_visuals.py"
       ],
-      "frames": 356
+      "frames": 391
     },
     {
       "id": "tangent",
@@ -68,7 +68,7 @@
         [
           1.2,
           8.7,
-          "气流路径示意 · 外涡下行 / 内涡上返"
+          "示意"
         ]
       ],
       "mechanics": {
@@ -197,7 +197,20 @@
         "../../../blender/observation_path.py",
         "../../../blender/product_visuals.py"
       ],
-      "frames": 270
+      "frames": 168
+    },
+    {
+      "id": "filter-result",
+      "scene": "scene.py",
+      "scene_shot": 11,
+      "scene_inputs": [
+        "../scene.py",
+        "assembly.py",
+        "../../../blender/cinematic.py",
+        "../../../blender/observation_path.py",
+        "../../../blender/product_visuals.py"
+      ],
+      "frames": 102
     }
   ],
   "timeline": "timeline.json",

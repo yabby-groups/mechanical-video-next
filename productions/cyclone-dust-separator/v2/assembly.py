@@ -15,6 +15,7 @@ EXHAUST_ARCH = ((0, 0, 3.29), (0, 0, 3.603), (.257, .10, 3.86), EXHAUST_CREST)
 EXHAUST_DESCENT = (EXHAUST_CREST, (1.72, .10, 3.86), (.82, .34, 1.26),
                    tuple(a + b for a, b in zip(VACUUM, VACUUM_PORT, strict=True)))
 FILTER_RADIUS = .445
+FLOOR_Z = -.015
 
 
 def centerline(controls, t):
@@ -159,7 +160,8 @@ def saddle(geometry, shell, *, name, center, wall_radius, inner_radius, tube_sta
 
 def drum(geometry, section=False, closed=True):
     geometry.wall("Deep drawn collector with rolled rim", [
-        (.001,.077), (.728,.077), (.832,1.190), (.868,1.224),
+        (.001,.077), (.635,.077), (.651,.067), (.658,FLOOR_Z),
+        (.721,FLOOR_Z), (.735,.077), (.832,1.190), (.868,1.224),
         (.871,1.259), (.847,1.285), (.795,1.285), (.787,1.250),
         (.773,1.212), (.676,.159), (.001,.159),
     ], "plastic", section)
@@ -222,7 +224,7 @@ def pickup(geometry):
     ], "lip", PICKUP)
 
 
-def vacuum(geometry, center=(0,0,0), section=False):
+def vacuum(geometry, center=(0,0,0), section=False, *, intact_cartridge=False):
     x, y, z = center
     before = set(bpy.context.collection.objects)
     canister = geometry.wall("Extractor canister", [
@@ -265,19 +267,23 @@ def vacuum(geometry, center=(0,0,0), section=False):
                                                (.318,1.493),(.318,1.536),(.265,1.536)], "seal"),
             ("Clean core compression seal", [(.265,1.536),(.318,1.536),(.318,1.551),(.265,1.551)], "lip"),
         ):
-            geometry.wall(name, profile, mat, True)
+            geometry.wall(name, profile, mat, not intact_cartridge)
         verts, faces = [], []
-        for i in range(81):
+        # The result shot opens the housing but leaves the cartridge intact
+        # so its dust-bearing exterior stays visible.
+        fold_faces = 160 if intact_cartridge else 80
+        rings = fold_faces if intact_cartridge else fold_faces + 1
+        for i in range(rings):
             angle = pi*i/80
             radius = FILTER_RADIUS if i%2 == 0 else .376
             verts.extend((radius*cos(angle), radius*sin(angle), h) for h in (.538, 1.453))
-            if i:
-                a = i*2
-                faces.append((a-2, a, a+1, a-1))
+        for i in range(fold_faces):
+            edge, next_edge = i * 2, ((i + 1) % rings) * 2
+            faces.append((edge, next_edge, next_edge + 1, edge + 1))
         media = geometry.finish(mesh_object("Continuous accordion-folded filter media", verts, faces), "paper")
         media.modifiers.new("Filter paper thickness", "SOLIDIFY").thickness = .008
         bevel(media, .004)
-        for j in range(21):
+        for j in range(40 if intact_cartridge else 21):
             angle = pi*j/20
             bx, by = .344*cos(angle), .344*sin(angle)
             geometry.tube("Cartridge clean-core cage rib", [(bx,by,.548), (bx,by,1.445)], .012, "lip")
