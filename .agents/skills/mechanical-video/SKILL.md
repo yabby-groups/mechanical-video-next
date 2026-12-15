@@ -1,11 +1,11 @@
 ---
 name: mechanical-video
-description: 为「君哥拆机器」从选题制作完整机械科普视频，使用 Blender、CosyVoice 3.0、Remotion 和 FFmpeg。
+description: 为「君哥拆机器」从选题研究和原创文案到完整机械科普视频，使用 Blender、CosyVoice 3.0、Remotion 和 FFmpeg。
 ---
 
 新片完整读取 [创作纲领](../../../CREATIVE_MANIFESTO.md) 与 [制作契约](../../../docs/production-contract.md)。
 
-把机器当作进入问题的入口。沿实物、使用情境和可靠资料追问现象的原因，找到理解后能解释其他事情的发现，再写完整文案。参考作品可启发知识联想、叙事和画面。
+沿具体机器和使用情境追查值得传播的知识，写成可独立读听的完整稿。按制作契约通读和修订。内容请求到研究与文案交付为止，续制沿用原稿。完整视频请求由 Producer 确认内容后转入制作。
 
 抖音与小红书分发同一原创成片，抖音为主运营。可使用运营数据观察传播与涨粉。
 

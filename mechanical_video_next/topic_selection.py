@@ -483,13 +483,19 @@ def review(args):
     result['discovery'] = dict(
         capture=capture, mobile=mobile, signals=signals, research=research, errors=discovery_errors,
         productions=productions, outcomes=outcomes, source_cohorts=topic_discovery.compare_outcomes(outcomes),
-        producer_next='Read the current channel strategy in docs/topics/README.md and the latest per-platform operations. '
-                      'Compare several original ideas around real machines, tools or engineered products. '
-                      'Name the hidden event viewers can see, the previous work they may return for and the reason to share. '
-                      'Use trends and outside works to find questions. Compare several high-reach and ordinary examples. '
-                      'Compare reach and attributed follows within each platform and age window. '
-                      'Use relevant science, history and design to deepen the subject and mark gaps UNKNOWN. '
-                      'Import creative conversions and record the comparative decision in account evidence.',
+        producer_next=(
+            'Follow the content design and production scope in docs/production-contract.md. '
+            'Check the latest dated operations reviews in docs/plans/ alongside the loaded observations. '
+            'For open selection, compare original questions about real machines or engineered systems using '
+            'same-age platform results, audience questions and published work. Honor a user-specified topic. '
+            'Research the knowledge worth sharing, following relevant science, history, use and design. '
+            'Write the complete original narration and research in the episode directory. Read and revise the script '
+            'for what a first-time audience learns, why they keep listening and what they may pass on or return for. '
+            'For a content-only request, deliver narration.txt and research.md and stop. When asked to continue, '
+            'reuse the same directory and confirmed script. For a full-video request, make that content decision '
+            'yourself before starting modeling, animation or formal voice production. '
+            'Use the existing account evidence and episode handoff when preparing production.'
+        ),
     )
     if args.next_topic:
         matches = name_matches(args.next_topic, names_for(topics))

@@ -64,8 +64,6 @@ def production_basis(topic):
         'develop': ['按创作纲领先展开内容研究和完整文案，可修订台账里的暂定问题。',
                     '用所选知识和文案决定观众需要看到的实际场景，再检查可用资产。',
                     '型号核证负责片中涉及的实际产品、装配和接触，其他内容各查相应的一手资料。'],
-        'duration_guidance_seconds': {'regular': [60, 180], 'deep': [120, 300]},
-        'short_format': 'Single visible finding, explicit short request or supported experiment',
     }
 
 
