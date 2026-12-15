@@ -18,7 +18,7 @@
       "scene_id": "pickup",
       "pause_before_ms": 0,
       "pause_after_ms": 0,
-      "target_duration_ms": 8869,
+      "target_duration_ms": 4491,
       "selected_tts": "cosyvoice3",
       "review_required": true
     },
@@ -38,7 +38,7 @@
       "scene_id": "workshop",
       "pause_before_ms": 0,
       "pause_after_ms": 0,
-      "target_duration_ms": 9074,
+      "target_duration_ms": 9240,
       "selected_tts": "cosyvoice3",
       "review_required": true
     },
@@ -58,7 +58,7 @@
       "scene_id": "tangent",
       "pause_before_ms": 0,
       "pause_after_ms": 0,
-      "target_duration_ms": 4632,
+      "target_duration_ms": 9685,
       "selected_tts": "cosyvoice3",
       "review_required": true
     },
@@ -78,7 +78,7 @@
       "scene_id": "vortex",
       "pause_before_ms": 0,
       "pause_after_ms": 0,
-      "target_duration_ms": 12326,
+      "target_duration_ms": 5858,
       "selected_tts": "cosyvoice3",
       "review_required": true
     },
@@ -98,7 +98,7 @@
       "scene_id": "coarse",
       "pause_before_ms": 0,
       "pause_after_ms": 0,
-      "target_duration_ms": 8568,
+      "target_duration_ms": 8679,
       "selected_tts": "cosyvoice3",
       "review_required": true
     },
@@ -115,10 +115,10 @@
       "delivery_style": "自然口语的普通话，克制，像在木工间向朋友介绍。 桶里先落定，中间转出新的发现，细粉往哪走说清楚。",
       "story_purpose": "桶接住了粗屑。另一条路还在走。有些细粉能跟上回流，顺着中间的管子去了吸尘器。",
       "voice_id": "junge-mandarin-v1",
-      "scene_id": "fine",
+      "scene_id": "drop",
       "pause_before_ms": 0,
       "pause_after_ms": 0,
-      "target_duration_ms": 9580,
+      "target_duration_ms": 7957,
       "selected_tts": "cosyvoice3",
       "review_required": true
     },
@@ -135,10 +135,10 @@
       "delivery_style": "自然口语的普通话，克制，像在木工间向朋友介绍。 像在近处仔细观察，结尾稍带生活化的笑意。",
       "story_purpose": "把滤芯放大看。空气穿过滤材，细灰留在纤维之间。倒出来的木屑再多，这一层也还有事做。",
       "voice_id": "junge-mandarin-v1",
-      "scene_id": "fibers",
+      "scene_id": "filter",
       "pause_before_ms": 0,
       "pause_after_ms": 0,
-      "target_duration_ms": 11238,
+      "target_duration_ms": 9838,
       "selected_tts": "cosyvoice3",
       "review_required": true
     },
@@ -155,10 +155,10 @@
       "delivery_style": "自然口语的普通话，克制，像在木工间向朋友介绍。 平实地说出使用中的取舍，两半句各有重点。",
       "story_purpose": "接上旋风桶，气路的阻力会增加。但粗屑提前落桶，留给滤芯处理的粉尘就少了一些。",
       "voice_id": "junge-mandarin-v1",
-      "scene_id": "workshop-return",
+      "scene_id": "fibers",
       "pause_before_ms": 0,
       "pause_after_ms": 0,
-      "target_duration_ms": 6020,
+      "target_duration_ms": 8761,
       "selected_tts": "cosyvoice3",
       "review_required": true
     },
@@ -175,10 +175,10 @@
       "delivery_style": "自然口语的普通话，克制，像在木工间向朋友介绍。 回到手边的木工活，列出两处结果，最后轻轻落下来。",
       "story_purpose": "桌上吸走的是一堆混合物。清理时，它已经变成了两处。桶里是粗屑，滤芯上还有细灰。",
       "voice_id": "junge-mandarin-v1",
-      "scene_id": "open-drum",
+      "scene_id": "workshop-return",
       "pause_before_ms": 0,
       "pause_after_ms": 0,
-      "target_duration_ms": 7120,
+      "target_duration_ms": 9306,
       "selected_tts": "cosyvoice3",
       "review_required": true
     }

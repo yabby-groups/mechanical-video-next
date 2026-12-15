@@ -152,12 +152,11 @@ class VoiceDirectorTests(unittest.TestCase):
         row = self.direction()['segments'][0]
         row['pronunciations'] = {'正': 'ZHENG4'}
         cosy, unsupported = voice_engines.controls(row, 'cosyvoice3')
-        self.assertIn('好奇', cosy['instruction'])
-        self.assertIn('门把手', cosy['instruction'])
-        self.assertTrue(cosy['instruction'].endswith('<|endofprompt|>'))
+        self.assertEqual(cosy['instruction'], 'You are a helpful assistant.<|endofprompt|>')
         self.assertEqual(cosy['text'], row['text'])
         self.assertEqual(cosy['speed'], 1.05)
         self.assertIn('pronunciation_override_not_mapped_for_cosyvoice3', unsupported)
+        self.assertIn('performance_instruction_not_applied', unsupported)
         with self.assertRaisesRegex(ValueError, 'Neil is archived'):
             voice_engines.controls(row, 'neil')
 

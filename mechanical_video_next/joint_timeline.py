@@ -239,8 +239,11 @@ def measure(plan, sentence, output, *, directed_sentence=None, voice='Neil', sou
             raise ValueError('Subtitle split leaves the measured utterance: ' + row['id'])
         if 'subtitles' in row and ''.join(item['text'] for item in subtitles) != row['text']:
             raise ValueError('Split subtitles must match the spoken wording: ' + row['id'])
+        audio = binding(wav)
+        if row.get('subtitle_audio_sha256', audio['sha256']) != audio['sha256']:
+            raise ValueError('Subtitle timing belongs to a different recording: ' + row['id'])
         measured.append(dict(id=row['id'], text=row['text'], subtitle=subtitle, subtitles=subtitles, start_sample=start,
-                             end_sample=stop, audio=binding(wav), cache=cache))
+                             end_sample=stop, audio=audio, cache=cache))
     output = Path(output)
     output.parent.mkdir(parents=True, exist_ok=True)
     with wave.open(str(output.with_suffix('.tmp.wav')), 'wb') as master:
@@ -294,6 +297,7 @@ def receipt(plan, ref, *, directed=False):
                     or clip['subtitle'] != spec.get('subtitle', spec['text'])
                     or clip.get('subtitles', [{'text': clip['subtitle'], 'offset_samples': 0}])
                     != spec.get('subtitles', [{'text': spec.get('subtitle', spec['text']), 'offset_samples': 0}])
+                    or spec.get('subtitle_audio_sha256', clip['audio']['sha256']) != clip['audio']['sha256']
                     or clip['start_sample'] != start or clip['end_sample'] != stop
                     or start < cursor or min(before, after) < 0
                     or stop + after > spec['deadline_frame'] * SAMPLES_PER_FRAME):

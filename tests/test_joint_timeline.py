@@ -180,6 +180,19 @@ class JointTimelineTests(unittest.TestCase):
         self.assertEqual(result['plan']['actions'], edited['plan']['actions'])
         self.assertNotEqual(joint.cues(result), joint.cues(edited))
 
+    def test_subtitle_timing_rejects_a_different_recording_of_the_same_length(self):
+        segment = self.plan['narration'][0]
+        audio = self.files[segment['text']]
+        segment['subtitles'] = [{'text': 'Observe the ', 'offset_samples': 0},
+                                {'text': 'valve', 'offset_samples': 8400}]
+        segment['subtitle_audio_sha256'] = joint.binding(audio)['sha256']
+        self.measure()
+        with wave.open(str(audio), 'wb') as take:
+            take.setparams((1, 2, 48000, 0, 'NONE', 'not compressed'))
+            take.writeframes(b'\x01\x01' * 12001)
+        with self.assertRaisesRegex(ValueError, 'Subtitle timing belongs to a different recording'):
+            self.measure()
+
     def test_blueprint_compiles_two_distinct_cuts_to_one_cached_source_program(self):
         rows = []
         for cut in self.plan['shots']:
