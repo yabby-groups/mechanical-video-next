@@ -1,0 +1,480 @@
+{
+  "plan": {
+    "frame_count": 3339,
+    "shots": [
+      {
+        "id": "workshop",
+        "start_frame": 0,
+        "end_frame": 407,
+        "source_start_frame": 0
+      },
+      {
+        "id": "tangent",
+        "start_frame": 407,
+        "end_frame": 762,
+        "source_start_frame": 0,
+        "action_views": {
+          "tangent": 0
+        }
+      },
+      {
+        "id": "return-flow",
+        "start_frame": 762,
+        "end_frame": 1140,
+        "source_start_frame": 0,
+        "action_views": {
+          "return-flow": 0
+        }
+      },
+      {
+        "id": "turn",
+        "start_frame": 1140,
+        "end_frame": 1329,
+        "source_start_frame": 0,
+        "action_views": {
+          "turn": 0
+        }
+      },
+      {
+        "id": "cart",
+        "start_frame": 1329,
+        "end_frame": 1469,
+        "source_start_frame": 0
+      },
+      {
+        "id": "drop",
+        "start_frame": 1469,
+        "end_frame": 1916,
+        "source_start_frame": 0,
+        "action_views": {
+          "drop": 0
+        }
+      },
+      {
+        "id": "fine",
+        "start_frame": 1916,
+        "end_frame": 2165,
+        "source_start_frame": 0,
+        "action_views": {
+          "fine": 0
+        }
+      },
+      {
+        "id": "filter",
+        "start_frame": 2165,
+        "end_frame": 2417,
+        "source_start_frame": 0,
+        "action_views": {
+          "filter": 0
+        }
+      },
+      {
+        "id": "two-stages",
+        "start_frame": 2417,
+        "end_frame": 3103,
+        "source_start_frame": 0,
+        "action_views": {
+          "two-stages": 0
+        }
+      },
+      {
+        "id": "back-to-shop",
+        "start_frame": 3103,
+        "end_frame": 3339,
+        "source_start_frame": 0
+      }
+    ],
+    "actions": [
+      {
+        "id": "tangent",
+        "start_frame": 407,
+        "end_frame": 762,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a836a831892fc516e1861d608103f8a47491966b4f7e24ea3a41a14a26dfbca2"
+        },
+        "start_state": "本镜的教学工况",
+        "end_state": "俯视切向入口和居中的排气管",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "return-flow",
+        "start_frame": 762,
+        "end_frame": 1140,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a836a831892fc516e1861d608103f8a47491966b4f7e24ea3a41a14a26dfbca2"
+        },
+        "start_state": "本镜的教学工况",
+        "end_state": "建立同一锥筒中的两股相反流向",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "turn",
+        "start_frame": 1140,
+        "end_frame": 1329,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a836a831892fc516e1861d608103f8a47491966b4f7e24ea3a41a14a26dfbca2"
+        },
+        "start_state": "本镜的教学工况",
+        "end_state": "粗木屑在弯道上靠向外壁",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "drop",
+        "start_frame": 1469,
+        "end_frame": 1916,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a836a831892fc516e1861d608103f8a47491966b4f7e24ea3a41a14a26dfbca2"
+        },
+        "start_state": "本镜的教学工况",
+        "end_state": "木屑穿过落屑口，排气仍走上方",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "fine",
+        "start_frame": 1916,
+        "end_frame": 2165,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a836a831892fc516e1861d608103f8a47491966b4f7e24ea3a41a14a26dfbca2"
+        },
+        "start_state": "本镜的教学工况",
+        "end_state": "细粉随回流去往滤芯",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "filter",
+        "start_frame": 2165,
+        "end_frame": 2417,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a836a831892fc516e1861d608103f8a47491966b4f7e24ea3a41a14a26dfbca2"
+        },
+        "start_state": "本镜的教学工况",
+        "end_state": "细粉走到滤材外侧，洁净侧空气另有出口",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "two-stages",
+        "start_frame": 2417,
+        "end_frame": 3103,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a836a831892fc516e1861d608103f8a47491966b4f7e24ea3a41a14a26dfbca2"
+        },
+        "start_state": "本镜的教学工况",
+        "end_state": "保留两个分离级的空间关系，交代风量和积灰取舍",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "木工吸尘器前面，有时会接这么一只桶。桶盖上两根管，一根吸进木屑，另一根通往吸尘器。",
+        "start_frame": 13,
+        "deadline_frame": 279,
+        "knowledge_ids": [
+          "line-01"
+        ],
+        "subtitles": [
+          {
+            "text": "木工吸尘器前面，有时会接这么一只桶。",
+            "offset_samples": 0
+          },
+          {
+            "text": "桶盖上两根管，一根吸进木屑，",
+            "offset_samples": 184601
+          },
+          {
+            "text": "另一根通往吸尘器。",
+            "offset_samples": 328180
+          }
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "吸尘器一直在抽，木屑怎么会留在桶里？两根管的位置，就藏着答案。",
+        "start_frame": 283,
+        "deadline_frame": 487,
+        "knowledge_ids": [
+          "line-02"
+        ],
+        "subtitles": [
+          {
+            "text": "吸尘器一直在抽，木屑怎么会留在桶里？",
+            "offset_samples": 0
+          },
+          {
+            "text": "两根管的位置，就藏着答案。",
+            "offset_samples": 186178
+          }
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "含尘空气从侧面贴着筒壁进来。你从上面看，它一进去就在绕圈，而出气口却伸在正中间。",
+        "start_frame": 491,
+        "deadline_frame": 709,
+        "knowledge_ids": [
+          "line-03"
+        ],
+        "subtitles": [
+          {
+            "text": "含尘空气从侧面贴着筒壁进来。你从上面看，",
+            "offset_samples": 0
+          },
+          {
+            "text": "它一进去就在绕圈，而出气口却伸在正中间。",
+            "offset_samples": 171840
+          }
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "空气贴着外壁一路往下，在里面折回来，再从中心旋着往上走。",
+        "start_frame": 713,
+        "deadline_frame": 905,
+        "knowledge_ids": [
+          "line-04"
+        ],
+        "subtitles": [
+          {
+            "text": "空气贴着外壁一路往下，在里面折回来，",
+            "offset_samples": 0
+          },
+          {
+            "text": "再从中心旋着往上走。",
+            "offset_samples": 193783
+          }
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "同一个锥筒里，外边在往下，里边却在往上。空气就这样回到了上面的管口。",
+        "start_frame": 909,
+        "deadline_frame": 1124,
+        "knowledge_ids": [
+          "line-05"
+        ],
+        "subtitles": [
+          {
+            "text": "同一个锥筒里，外边在往下，里边却在往上。",
+            "offset_samples": 0
+          },
+          {
+            "text": "空气就这样回到了上面的管口。",
+            "offset_samples": 198776
+          }
+        ]
+      },
+      {
+        "id": "line-06",
+        "text": "木屑能跟着转，但气流一转弯，较粗的木屑没那么容易跟过去。",
+        "start_frame": 1128,
+        "deadline_frame": 1287,
+        "knowledge_ids": [
+          "line-06"
+        ],
+        "subtitles": [
+          {
+            "text": "木屑能跟着转，但气流一转弯，",
+            "offset_samples": 0
+          },
+          {
+            "text": "较粗的木屑没那么容易跟过去。",
+            "offset_samples": 124800
+          }
+        ]
+      },
+      {
+        "id": "line-07",
+        "text": "像你把带轮的推车往前推，突然想拐弯，得给它一个横向的力。空气也在推木屑转弯，只是粗木屑常常跟不上。",
+        "start_frame": 1291,
+        "deadline_frame": 1586,
+        "knowledge_ids": [
+          "line-07"
+        ],
+        "subtitles": [
+          {
+            "text": "像你把带轮的推车往前推，突然想拐弯，",
+            "offset_samples": 0
+          },
+          {
+            "text": "得给它一个横向的力。空气也在推木屑转弯，",
+            "offset_samples": 171306
+          },
+          {
+            "text": "只是粗木屑常常跟不上。",
+            "offset_samples": 361645
+          }
+        ]
+      },
+      {
+        "id": "line-08",
+        "text": "有的木屑先撞上筒壁，再沿着壁往下，最后掉到桶里。拆开看，底下那个口通向集屑桶，排气还在上面。",
+        "start_frame": 1590,
+        "deadline_frame": 1875,
+        "knowledge_ids": [
+          "line-08"
+        ],
+        "subtitles": [
+          {
+            "text": "有的木屑先撞上筒壁，再沿着壁往下，",
+            "offset_samples": 0
+          },
+          {
+            "text": "最后掉到桶里。拆开看，底下那个口通向集屑桶，",
+            "offset_samples": 166521
+          },
+          {
+            "text": "排气还在上面。",
+            "offset_samples": 382019
+          }
+        ]
+      },
+      {
+        "id": "line-09",
+        "text": "细木粉就不一样了。小颗粒容易被气流带着转，能跟着中间那股气往上，跑到后面的滤芯上。",
+        "start_frame": 1879,
+        "deadline_frame": 2090,
+        "knowledge_ids": [
+          "line-09"
+        ],
+        "subtitles": [
+          {
+            "text": "细木粉就不一样了。小颗粒容易被气流带着转，",
+            "offset_samples": 0
+          },
+          {
+            "text": "能跟着中间那股气往上，跑到后面的滤芯上。",
+            "offset_samples": 170131
+          }
+        ]
+      },
+      {
+        "id": "line-10",
+        "text": "所以倒桶时看到满满一桶刨花，也别急着把滤芯拿掉。桶分走了大头，滤芯还要对付漏过去的细灰。",
+        "start_frame": 2094,
+        "deadline_frame": 2360,
+        "knowledge_ids": [
+          "line-10"
+        ],
+        "subtitles": [
+          {
+            "text": "所以倒桶时看到满满一桶刨花，",
+            "offset_samples": 0
+          },
+          {
+            "text": "也别急着把滤芯拿掉。桶分走了大头，",
+            "offset_samples": 133416
+          },
+          {
+            "text": "滤芯还要对付漏过去的细灰。",
+            "offset_samples": 295420
+          }
+        ]
+      },
+      {
+        "id": "line-11",
+        "text": "多接一个旋风桶，也要付一点代价。让空气经过入口、绕筒壁再出去，这一路会损失一部分压力。",
+        "start_frame": 2364,
+        "deadline_frame": 2660,
+        "knowledge_ids": [
+          "line-11"
+        ],
+        "subtitles": [
+          {
+            "text": "多接一个旋风桶，也要付一点代价。",
+            "offset_samples": 0
+          },
+          {
+            "text": "让空气经过入口、绕筒壁再出去，",
+            "offset_samples": 174318
+          },
+          {
+            "text": "这一路会损失一部分压力。",
+            "offset_samples": 337741
+          }
+        ]
+      },
+      {
+        "id": "line-12",
+        "text": "不过粗屑先落桶，滤芯就少吃一截灰。你给同一台机器接上旋风桶，风量可能先掉一点，滤芯积灰的速度却能慢下来。",
+        "start_frame": 2664,
+        "deadline_frame": 2989,
+        "knowledge_ids": [
+          "line-12"
+        ],
+        "subtitles": [
+          {
+            "text": "不过粗屑先落桶，滤芯就少吃一截灰。",
+            "offset_samples": 0
+          },
+          {
+            "text": "你给同一台机器接上旋风桶，风量可能先掉一点，",
+            "offset_samples": 168222
+          },
+          {
+            "text": "滤芯积灰的速度却能慢下来。",
+            "offset_samples": 385920
+          }
+        ]
+      },
+      {
+        "id": "line-13",
+        "text": "下回再看到两根管，顺着它们看一遍。侧面借空气转弯把粗屑留下，中间把空气交给滤芯。一趟气流，做了两道分工。",
+        "start_frame": 2993,
+        "deadline_frame": 3310,
+        "knowledge_ids": [
+          "line-13"
+        ],
+        "subtitles": [
+          {
+            "text": "下回再看到两根管，顺着它们看一遍。",
+            "offset_samples": 0
+          },
+          {
+            "text": "侧面借空气转弯把粗屑留下，",
+            "offset_samples": 163828
+          },
+          {
+            "text": "中间把空气交给滤芯。一趟气流，做了两道分工。",
+            "offset_samples": 289108
+          }
+        ]
+      }
+    ]
+  },
+  "creative": {
+    "phenomenon": "转弯的空气仍然往上走，粗木屑却留在桶里。",
+    "question": "两根管怎样把木屑留在桶里？",
+    "decision": "从气流的两条轴向路径解释粒径分离和后级滤芯。",
+    "research": {
+      "path": "research.md",
+      "sha256": "e0534a3bae64c4a301dfa8e24f8e869532b31e596251442dd964c5dbb7db69b5"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "9d2e850cd4ba3e0a66e5b8e4c6cfc6f7dcc743fc3119fd2a8b45160ce9e5ef6b"
+    }
+  },
+  "speech_clock": "measured",
+  "sounds": []
+}
