@@ -1,0 +1,569 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "679df7796edbd1e34199dda94256bda77588bba0683ac2ebaa7d348edf7936ba"
+  },
+  "claims": {
+    "train": {
+      "source": "https://www.govinfo.gov/content/pkg/FR-2008-10-16/html/E8-22549.htm",
+      "quote": "气压变化沿长管传播需要时间，前后制动时差会造成车钩由拉向压的纵向冲动。",
+      "expectation": "检查相邻车间距、各车制动指示、排气和命令的示意状态；距离和时差不是实测值。"
+    },
+    "direct": {
+      "source": "https://www.asme.org/about-asme/engineering-history/landmarks/273-westinghouse-automatic-air-brake",
+      "quote": "早期直通式制动由机车送气使车厢刹车。软管分离后，后部车辆失去这一路供气。",
+      "expectation": "检查车厢相对位移、闸瓦运动、连接及送气状态。"
+    },
+    "valve": {
+      "source": "https://www.tsb.gc.ca/eng/rapports-reports/rail/2019/r19c0015/r19c0015.html",
+      "quote": "典型货车的控制阀根据列车管与辅助储气筒的压差换位。",
+      "expectation": "核对功能示意压力条与活塞、阀位；压力条不代表真实压强。"
+    },
+    "gear": {
+      "source": "https://www.tsb.gc.ca/eng/rapports-reports/rail/2019/r19c0015/r19c0015.html",
+      "quote": "施加制动时，储气进入制动缸，通过活塞和杠杆把闸瓦压向车轮。",
+      "expectation": "核对活塞杆和杠杆的铰接、固定支点与闸瓦接近轮面。"
+    }
+  },
+  "shots": {
+    "9e236a0772fd58e25259f63dee03a4a137d9c6b0fc0da0494ec242e58cb60bf0": {
+      "kind": "exterior",
+      "basis": "列车外观建立尺度，未展示机械动作或机械结构细节。"
+    },
+    "8242c7484643df04c18739ac17f3032b69307bef0ce316c99e2db7d6e2f8e0b9": {
+      "kind": "core",
+      "relations": {
+        "train": {
+          "channels": [
+            "first_gap",
+            "second_gap",
+            "front_shoe",
+            "rear_shoe",
+            "front_brake",
+            "rear_brake",
+            "vent_count",
+            "charging_count",
+            "command_visible",
+            "command_relative"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "second_gap": [
+                  -0.01,
+                  0.01
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "second_gap": [
+                  1.4,
+                  1.5
+                ],
+                "vent_count": [
+                  9,
+                  11
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "4273239e0deabc8112df6f1d8f590fbbffdc466e38f44d3d771662b65d796677": {
+      "kind": "core",
+      "relations": {
+        "direct": {
+          "channels": [
+            "gap",
+            "shoe_relative",
+            "hose_connected",
+            "air_visible"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "shoe_relative": [
+                  -1.725,
+                  -1.715
+                ],
+                "air_visible": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "gap": [
+                  1.25,
+                  1.31
+                ],
+                "shoe_relative": [
+                  -1.785,
+                  -1.775
+                ],
+                "hose_connected": [
+                  0,
+                  0
+                ],
+                "air_visible": [
+                  0,
+                  0
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "c2a48da8aed750603ef2696feb29049b906ef3b2c15137ce07df3a78151f43de": {
+      "kind": "core",
+      "relations": {
+        "train": {
+          "channels": [
+            "first_gap",
+            "second_gap",
+            "front_shoe",
+            "rear_shoe",
+            "front_brake",
+            "rear_brake",
+            "vent_count",
+            "charging_count",
+            "command_visible",
+            "command_relative"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "charging_count": [
+                  1,
+                  100
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "4d4f979310688d1f98e834f342373f7acbd50dc265f4f115ab5bbbc7724161c9": {
+      "kind": "core",
+      "relations": {
+        "valve": {
+          "channels": [
+            "pipe",
+            "tank",
+            "cylinder",
+            "rod",
+            "slide"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "pipe": [
+                  1.79,
+                  1.82
+                ],
+                "cylinder": [
+                  0.007,
+                  0.02
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "pipe": [
+                  0.92,
+                  0.95
+                ],
+                "cylinder": [
+                  1.29,
+                  1.33
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "d099b46ccf99e5188de8fa25f1c8989dc2de563437de6495efd3f8132a0ea829": {
+      "kind": "core",
+      "relations": {
+        "gear": {
+          "channels": [
+            "piston",
+            "shoe_gap",
+            "rod_length",
+            "link_length"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "shoe_gap": [
+                  0.2,
+                  0.24
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "shoe_gap": [
+                  -0.001,
+                  0.005
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "c8cbd7c41ec0a2e9e66eb50f2c6b495d1c3ce3d109115a1483cd37bded5fa5f2": {
+      "kind": "core",
+      "relations": {
+        "train": {
+          "channels": [
+            "first_gap",
+            "second_gap",
+            "front_shoe",
+            "rear_shoe",
+            "front_brake",
+            "rear_brake",
+            "vent_count",
+            "charging_count",
+            "command_visible",
+            "command_relative"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "second_gap": [
+                  -0.01,
+                  0.01
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "second_gap": [
+                  2.7,
+                  2.8
+                ],
+                "rear_brake": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "45cafb51f16665c1cd96c3900bd27140daacd5be3f528452d03eaf68d58733fc": {
+      "kind": "core",
+      "relations": {
+        "train": {
+          "channels": [
+            "first_gap",
+            "second_gap",
+            "front_shoe",
+            "rear_shoe",
+            "front_brake",
+            "rear_brake",
+            "vent_count",
+            "charging_count",
+            "command_visible",
+            "command_relative"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "front_brake": [
+                  1,
+                  1
+                ],
+                "rear_brake": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "front_brake": [
+                  1,
+                  1
+                ],
+                "rear_brake": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "7a6038c7c990dab12ff553134659a60dd7336f5305e80c23e4381cb513f6b330": {
+      "kind": "core",
+      "relations": {
+        "train": {
+          "channels": [
+            "first_gap",
+            "second_gap",
+            "front_shoe",
+            "rear_shoe",
+            "front_brake",
+            "rear_brake",
+            "vent_count",
+            "charging_count",
+            "command_visible",
+            "command_relative"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "first_gap": [
+                  -0.01,
+                  0.01
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "first_gap": [
+                  -0.201,
+                  -0.19
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "82d854b7d0660c0634a2d66280739a73638dbee53fc03a8114b864ca14c0203d": {
+      "kind": "core",
+      "relations": {
+        "train": {
+          "channels": [
+            "first_gap",
+            "second_gap",
+            "front_shoe",
+            "rear_shoe",
+            "front_brake",
+            "rear_brake",
+            "vent_count",
+            "charging_count",
+            "command_visible",
+            "command_relative"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "vent_count": [
+                  5,
+                  20
+                ],
+                "front_brake": [
+                  1,
+                  1
+                ],
+                "rear_brake": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "rear_brake": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "926b6af61f52a3c2c1730d65fb2a7bbc725e0a2e30ac006639b52d9908a6425e": {
+      "kind": "core",
+      "relations": {
+        "valve": {
+          "channels": [
+            "pipe",
+            "tank",
+            "cylinder",
+            "rod",
+            "slide"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "pipe": [
+                  0.92,
+                  0.95
+                ],
+                "cylinder": [
+                  1.31,
+                  1.35
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "pipe": [
+                  1.79,
+                  1.82
+                ],
+                "cylinder": [
+                  0.007,
+                  0.02
+                ],
+                "tank": [
+                  1.64,
+                  1.72
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "9889d2dfeb17e16c5e65595885322c6adfb3a59bcd2e3b1742a524b73c0336a1": {
+      "kind": "core",
+      "relations": {
+        "train": {
+          "channels": [
+            "first_gap",
+            "second_gap",
+            "front_shoe",
+            "rear_shoe",
+            "front_brake",
+            "rear_brake",
+            "vent_count",
+            "charging_count",
+            "command_visible",
+            "command_relative"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "command_visible": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "front_brake": [
+                  1,
+                  1
+                ],
+                "rear_brake": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "aec3b0f535034fdb16e31e68d34ae72824f1125054eab28959dd5a2b5fa9a2b7": {
+      "kind": "core",
+      "relations": {
+        "valve": {
+          "channels": [
+            "pipe",
+            "tank",
+            "cylinder",
+            "rod",
+            "slide"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "pipe": [
+                  1.77,
+                  1.8
+                ],
+                "cylinder": [
+                  1.4,
+                  1.45
+                ],
+                "tank": [
+                  1.26,
+                  1.29
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "pipe": [
+                  1.77,
+                  1.8
+                ],
+                "cylinder": [
+                  1.4,
+                  1.45
+                ],
+                "tank": [
+                  1.73,
+                  1.76
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "69c5d6ea968f71da1ee20806b3aa8cd2dad32f2ea1059cbdec887fa495a04a0e": {
+      "kind": "core",
+      "relations": {
+        "train": {
+          "channels": [
+            "first_gap",
+            "second_gap",
+            "front_shoe",
+            "rear_shoe",
+            "front_brake",
+            "rear_brake",
+            "vent_count",
+            "charging_count",
+            "command_visible",
+            "command_relative"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "command_visible": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "ranges": {
+                "front_brake": [
+                  1,
+                  1
+                ],
+                "rear_brake": [
+                  1,
+                  1
+                ],
+                "charging_count": [
+                  1,
+                  200
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "verifier_sha256": "45832af2a0862f5b4fe980fbf56a8cf52c63dbf889edb07eec31a8a68d24b818"
+}

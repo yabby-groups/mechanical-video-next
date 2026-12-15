@@ -1,0 +1,192 @@
+{
+  "title": "货运列车为什么一放气就刹车？",
+  "output": "freight-train-air-brake.mp4",
+  "composition": "ffmpeg",
+  "visual_pipeline": 1,
+  "shots": [
+    {
+      "id": "opening",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 192,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "rail.py"
+      ]
+    },
+    {
+      "id": "separation",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 223,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "rail.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "direct",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 325,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "rail.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "charge",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 276,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "rail.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "valve",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 260,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "rail.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "brake",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 415,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "rail.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "emergency",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 384,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "rail.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "delay",
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "frames": 275,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "rail.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "coupler",
+      "scene": "scene.py",
+      "scene_shot": 8,
+      "frames": 291,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "rail.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "relay",
+      "scene": "scene.py",
+      "scene_shot": 9,
+      "frames": 281,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "rail.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "release",
+      "scene": "scene.py",
+      "scene_shot": 10,
+      "frames": 420,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "rail.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "electric",
+      "scene": "scene.py",
+      "scene_shot": 11,
+      "frames": 332,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "rail.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "recharge",
+      "scene": "scene.py",
+      "scene_shot": 12,
+      "frames": 162,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "rail.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "ending",
+      "scene": "scene.py",
+      "scene_shot": 13,
+      "frames": 407,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "rail.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ],
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 5,
+  "ending_start_frame": 3836,
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav"
+}
