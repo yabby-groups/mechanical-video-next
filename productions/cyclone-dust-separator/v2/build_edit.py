@@ -2,7 +2,6 @@
 
 import json
 import math
-import re
 from pathlib import Path
 
 from mechanical_video_next.episode_evidence import shot_signature
@@ -25,8 +24,8 @@ SHOTS = [
     (1685, "fibers"), (1947, "workshop-return"), (2215, "open-drum"),
 ]
 END = 2485
-VOICE_STARTS = (28, 306, 587, 735, 1112, 1411, 1706, 2050, 2240)
-# Leave the open-drum reveal ahead of the last take.
+# The final take leads into the open-drum reveal.
+VOICE_STARTS = (28, 246, 532, 832, 1024, 1321, 1569, 1920, 2195)
 RELATIONS = {
     "tangent": ("inlet", ("x", "y", "offset"), EPA, "侧面切向入口和中心排气"),
     "vortex": ("vortex", ("outer_z", "inner_z"), EPA, "近壁下行与轴线上返"),
@@ -67,21 +66,23 @@ def cue(shot, frame, channel, file, length, description):
 def main():
 
     samples = json.loads((HERE / "speech-measurements.json").read_text())
+    subtitle_timing = json.loads((HERE / "subtitle-timing.json").read_text())
     voice_id = load_profile()["id"]
     narration, directions = [], []
     for start, row in zip(VOICE_STARTS, segments(), strict=True):
         name, line = row["segment_id"], row["text"]
         count = samples[name]
-        parts, consumed = [], 0
-        for phrase in re.findall(r"[^，。！？、]+[，。！？、]?", line):
-            if parts and len(parts[-1]["text"] + phrase) <= 22:
-                parts[-1]["text"] += phrase
-            else:
-                parts.append({"text": phrase, "offset_samples": round(count * consumed / len(line))})
-            consumed += len(phrase)
+        timing = subtitle_timing[name]
+        parts = timing["parts"]
+        if "".join(part["text"] for part in parts) != line:
+            raise ValueError(f"{name}: update subtitle timing against the new recording.")
+        offsets = [part["offset_samples"] for part in parts]
+        if not offsets or offsets[0] != 0 or offsets != sorted(set(offsets)) or offsets[-1] >= count:
+            raise ValueError(f"{name}: subtitle cuts fall outside the measured recording.")
         narration.append(dict(id=name, text=line, start_frame=start,
                               deadline_frame=start + math.ceil(count / 1600) + 2,
-                              knowledge_ids=[name], subtitles=parts))
+                              knowledge_ids=[name], subtitles=parts,
+                              subtitle_audio_sha256=timing["audio_sha256"]))
         scene = next(shot for at, shot in reversed(SHOTS) if at <= start)
         directions.append(dict(row, story_purpose=line, voice_id=voice_id, scene_id=scene,
                                pause_before_ms=0, pause_after_ms=0, target_duration_ms=math.ceil(count / 48),

@@ -1,0 +1,139 @@
+{
+  "v2-01": {
+    "audio_sha256": "5bfadc1339c154b927530c7d4538cfd1a84721faed0566d075cb1b9dc1b90af3",
+    "parts": [
+      {
+        "text": "吸尘器在那头抽，木屑到了半路，",
+        "offset_samples": 0
+      },
+      {
+        "text": "怎么掉进了这只桶？",
+        "offset_samples": 146880
+      }
+    ]
+  },
+  "v2-02": {
+    "audio_sha256": "0b4675a5feb5a70957829033f6a4afe8563c538526643cb4ddb6ec93400e7318",
+    "parts": [
+      {
+        "text": "顺着软管看，带木屑的空气从旁边进。",
+        "offset_samples": 0
+      },
+      {
+        "text": "排气管在中间，还往里伸了一截。",
+        "offset_samples": 250560
+      }
+    ]
+  },
+  "v2-03": {
+    "audio_sha256": "f5f6273dbd93f1ab1542fa80ee836cf7d376be6df82d1bb7d83ff5b3332cc2bd",
+    "parts": [
+      {
+        "text": "把顶盖剖开。",
+        "offset_samples": 0
+      },
+      {
+        "text": "入口贴着筒壁，气流一进来，",
+        "offset_samples": 118080
+      },
+      {
+        "text": "就沿着壁转了个弯。",
+        "offset_samples": 331200
+      }
+    ]
+  },
+  "v2-04": {
+    "audio_sha256": "0aaad7d5e106721b17a52f4c734f9c70114e0e5b1617707e1df5c037ae0a5876",
+    "parts": [
+      {
+        "text": "再从侧面看。外面这股往下绕，到了锥筒下部，",
+        "offset_samples": 0
+      },
+      {
+        "text": "气流折回中心，往上钻进排气管。",
+        "offset_samples": 158400
+      }
+    ]
+  },
+  "v2-05": {
+    "audio_sha256": "e14f87d90ab26a47bc450f1dbde59694d285f38517bd43f79fe69c37579cd253",
+    "parts": [
+      {
+        "text": "粗木屑也被风推着转。可它更难跟上急转弯，",
+        "offset_samples": 0
+      },
+      {
+        "text": "容易撞上外壁，最后从锥筒底下掉出去。",
+        "offset_samples": 216000
+      }
+    ]
+  },
+  "v2-06": {
+    "audio_sha256": "d9b86fa9047fde4362fb46836a77d48194f2fd60527f0ca6571aa02b70469029",
+    "parts": [
+      {
+        "text": "桶接住了粗屑。另一条路还在走。",
+        "offset_samples": 0
+      },
+      {
+        "text": "有些细粉能跟上回流，",
+        "offset_samples": 175680
+      },
+      {
+        "text": "顺着中间的管子去了吸尘器。",
+        "offset_samples": 267840
+      }
+    ]
+  },
+  "v2-07": {
+    "audio_sha256": "fd5aaacaaf6108f19000735d4fb8e11e46bfeb0d27ca8df0c04a7d019dc0e994",
+    "parts": [
+      {
+        "text": "把滤芯放大看。空气穿过滤材，",
+        "offset_samples": 0
+      },
+      {
+        "text": "细灰留在纤维之间。倒出来的木屑再多，",
+        "offset_samples": 187200
+      },
+      {
+        "text": "这一层也还有事做。",
+        "offset_samples": 383040
+      }
+    ]
+  },
+  "v2-08": {
+    "audio_sha256": "221b6b4b3d132693d6972e07668cc16795e1a00618b403ed378c63ce1e302a78",
+    "parts": [
+      {
+        "text": "接上旋风桶，气路的阻力会增加。",
+        "offset_samples": 0
+      },
+      {
+        "text": "但粗屑提前落桶，",
+        "offset_samples": 158400
+      },
+      {
+        "text": "留给滤芯处理的粉尘就少了一些。",
+        "offset_samples": 256320
+      }
+    ]
+  },
+  "v2-09": {
+    "audio_sha256": "7a70a935a99d8ce0c502bdceb1d7ad88acf86e27ebf8c34ce57b5214fe74bfd2",
+    "parts": [
+      {
+        "text": "桌上吸走的是一堆混合物。清理时，",
+        "offset_samples": 0
+      },
+      {
+        "text": "它已经变成了两处。桶里是粗屑，",
+        "offset_samples": 172800
+      },
+      {
+        "text": "滤芯上还有细灰。",
+        "offset_samples": 380160
+      }
+    ]
+  }
+}

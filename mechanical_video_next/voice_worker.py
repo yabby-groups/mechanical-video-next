@@ -10,13 +10,51 @@ import traceback
 
 def initialize(model, device):
     import torch
-    from cosyvoice.cli.cosyvoice import CosyVoice3
+    from cosyvoice.cli import cosyvoice
 
-    if device != ('cuda' if torch.cuda.is_available() else 'cpu'):
+    if device != 'mps' and device != ('cuda' if torch.cuda.is_available() else 'cpu'):
         raise RuntimeError('CosyVoice 3 upstream selects CUDA or CPU automatically')
-    if device == 'cpu':
-        torch.set_num_threads(min(4, torch.get_num_threads()))
-    return CosyVoice3(model_dir=model, load_trt=False, load_vllm=False, fp16=False)
+    if device != 'mps':
+        return cosyvoice.CosyVoice3(model_dir=model, load_trt=False, load_vllm=False, fp16=False)
+    if not torch.backends.mps.is_available():
+        raise RuntimeError('Apple GPU is unavailable to this CosyVoice 3 process')
+
+    from unittest.mock import patch
+
+    torch.set_num_threads(min(4, torch.get_num_threads()))
+
+    class MappedCosyVoice3Model(cosyvoice.CosyVoice3Model):
+        def load(self, llm_model, flow_model, hift_model):
+            # Keep CPU weights file-backed so macOS can reclaim them without
+            # first writing another full copy of the checkpoint into swap.
+            for module, path in ((self.llm, llm_model), (self.flow, flow_model), (self.hift, hift_model)):
+                weights = torch.load(path, map_location=self.device, weights_only=True, mmap=True)
+                if module is self.hift:
+                    weights = {key.replace('generator.', ''): value for key, value in weights.items()}
+                module.load_state_dict(weights, strict=True, assign=True)
+                module.eval()
+
+    with patch.object(cosyvoice, 'CosyVoice3Model', MappedCosyVoice3Model), patch.object(
+        cosyvoice, 'get_model_type', return_value=MappedCosyVoice3Model
+    ):
+        tts = cosyvoice.CosyVoice3(model_dir=model, load_trt=False, load_vllm=False, fp16=False)
+
+    # The language model yields integer speech tokens. Keep the upstream
+    # acoustic models and sampling on CPU and run only the decoder on Metal.
+    llm = tts.model.llm.to(device='mps', dtype=torch.float16)
+    infer_tokens = llm.inference
+    sample = llm.sampling_ids
+
+    def sample_on_cpu(scores, *args, **kwargs):
+        return sample(scores.float().cpu(), *args, **kwargs)
+
+    def infer_on_mps(**inputs):
+        return infer_tokens(**{key: value.to('mps') if isinstance(value, torch.Tensor) else value
+                               for key, value in inputs.items()})
+
+    llm.sampling_ids = sample_on_cpu
+    llm.inference = infer_on_mps
+    return tts
 
 
 def infer(tts, request):
@@ -33,8 +71,11 @@ def infer(tts, request):
         raise RuntimeError(f'Unexpected model sample rate {tts.sample_rate}')
     args = request['args']
     with torch.inference_mode():
+        speaker = (request['reference'], args['instruction'])
+        if speaker not in tts.frontend.spk2info:
+            tts.add_zero_shot_spk(args['instruction'], request['reference'], speaker)
         chunks = [row['tts_speech'] for row in tts.inference_instruct2(
-            args['text'], args['instruction'], request['reference'], stream=False, speed=args['speed']
+            args['text'], args['instruction'], request['reference'], zero_shot_spk_id=speaker, stream=False, speed=args['speed']
         )]
         if not chunks:
             raise RuntimeError('CosyVoice 3 returned no speech')
@@ -44,7 +85,7 @@ def infer(tts, request):
             raise RuntimeError('CosyVoice returned silent or invalid samples')
         gain = min(1.0, .92 / peak)
         torchaudio.save(request['output'], waveform * gain, tts.sample_rate)
-        reference = tts.frontend._extract_spk_embedding(request['reference'])
+        reference = tts.frontend.spk2info[speaker]['flow_embedding']
         generated = tts.frontend._extract_spk_embedding(request['output'])
         return {'speaker_reference_cosine': torch.nn.functional.cosine_similarity(reference, generated).item(),
                 'model_sample_peak': peak, 'pre_quantization_gain': gain}

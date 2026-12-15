@@ -13,7 +13,7 @@ import wave
 from scripts import narration
 from scripts.common import ROOT, digest, filehash, writejson
 from . import joint_timeline as joint
-from .voice_direction import DELIVERY, EMOTIONS, finite, require_engine
+from .voice_direction import EMOTIONS, finite, require_engine
 from .workflow import lock
 
 ENGINE = 'cosyvoice3'
@@ -40,6 +40,9 @@ def load_profile(path=PROFILE):
         require_engine(name)
     if set(engines) != {ENGINE} or 'fallback_engine' in profile:
         raise ValueError('Migrate the voice profile to the single CosyVoice 3 production route')
+    device = os.getenv('MECHANICAL_VOICE_DEVICE')
+    if device:
+        engines[ENGINE]['device'] = device
     if (type(profile.get('schema_version')) is not int or profile['schema_version'] != 1
             or not all(isinstance(profile[k], str) and profile[k].strip() for k in ('id', 'description'))
             or not engines
@@ -57,27 +60,15 @@ def load_profile(path=PROFILE):
 
 def controls(segment, engine):
     require_engine(engine)
-    text = segment['text']
-    words = segment['emphasis_words']
-    pronunciations = segment.get('pronunciations', {})
-    rate = segment['speaking_rate']
-    intensity = segment['emotion_intensity']
-    emotion = segment['emotion']
-    unsupported = []
-    # CosyVoice takes a performance instruction. Emotion intensity only affects its wording.
-    instruction = f'用标准普通话讲解。{DELIVERY[emotion]}。'
-    if intensity < .24:
-        instruction += '语气轻一点，沿着句意说。'
-    elif intensity >= .55:
-        instruction += '让语气变化清楚一些，保持正常说话的音量。'
-    if segment['delivery_style'] != DELIVERY[emotion]:
-        instruction += segment['delivery_style'].rstrip('。！？') + '。'
-    if words:
-        instruction += '把' + '、'.join(f'“{word}”' for word in words) + '说清楚，稍作强调。'
-    if pronunciations:
+    # Free-form performance notes can be spoken in place of scripted words.
+    unsupported = ['performance_instruction_not_applied']
+    if segment.get('pronunciations'):
         unsupported.append('pronunciation_override_not_mapped_for_cosyvoice3')
-    return {'text': text, 'instruction': 'You are a helpful assistant. ' + instruction + '<|endofprompt|>',
-            'speed': rate}, unsupported
+    return {
+        'text': segment['text'],
+        'instruction': 'You are a helpful assistant.<|endofprompt|>',
+        'speed': segment['speaking_rate'],
+    }, unsupported
 
 
 class LocalWorker:
@@ -93,13 +84,15 @@ class LocalWorker:
         self.log.parent.mkdir(parents=True, exist_ok=True)
         self.responses = Queue()
         self.device = config.get('device', 'cpu')
-        if self.device not in ('cpu', 'cuda'):
-            raise EngineError('The configured upstream runtime has no supported device path: ' + self.device)
+        if self.device not in ('cpu', 'cuda', 'mps'):
+            raise EngineError('Unsupported CosyVoice 3 device: ' + self.device)
         command = [str(runtime), '-u', str(WORKER), 'cosyvoice3', str(model), self.device]
         env = dict(os.environ, PYTHONPATH=os.pathsep.join(str(p) for p in
                     (source, source / 'third_party/Matcha-TTS')),
                    HF_HUB_OFFLINE='1', TRANSFORMERS_OFFLINE='1')
         env.setdefault('MPLCONFIGDIR', str(self.log.parent / 'matplotlib'))
+        if self.device == 'mps':
+            env.setdefault('PYTORCH_ENABLE_MPS_FALLBACK', '1')
         with self.log.open('ab') as diagnostic:
             self.process = subprocess.Popen(command, cwd=source, env=env, stdin=subprocess.PIPE,
                                             stdout=subprocess.PIPE, stderr=diagnostic, text=True,
