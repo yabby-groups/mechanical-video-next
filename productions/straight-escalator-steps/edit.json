@@ -1,11 +1,11 @@
 {
   "title": "扶梯一边爬坡，为什么还能把台阶铺平？",
-  "output": "straight-escalator-steps.mp4",
+  "output": "straight-escalator-steps-v2.mp4",
   "composition": "ffmpeg",
   "shots": [
     {
       "id": "exit",
-      "scene": "scene.py",
+      "scene": "scene-landing.py",
       "scene_shot": 0,
       "frames": 269,
       "mechanics": {
@@ -13,7 +13,9 @@
       },
       "scene_inputs": [
         "../../blender/cinematic.py",
-        "../quarter-turn-faucet/scene.py"
+        "../quarter-turn-faucet/scene.py",
+        "scene.py",
+        "scene-retake.py"
       ],
       "labels": []
     },
@@ -29,17 +31,11 @@
         "../../blender/cinematic.py",
         "../quarter-turn-faucet/scene.py"
       ],
-      "labels": [
-        [
-          0.35,
-          4.9,
-          "青色 · 梯级链滚轮　橙色 · 从动滚轮"
-        ]
-      ]
+      "labels": []
     },
     {
       "id": "slope",
-      "scene": "scene.py",
+      "scene": "scene-retake.py",
       "scene_shot": 2,
       "frames": 345,
       "mechanics": {
@@ -47,15 +43,10 @@
       },
       "scene_inputs": [
         "../../blender/cinematic.py",
-        "../quarter-turn-faucet/scene.py"
+        "../quarter-turn-faucet/scene.py",
+        "scene.py"
       ],
-      "labels": [
-        [
-          0.35,
-          4.9,
-          "同一级的两个滚轮"
-        ]
-      ]
+      "labels": []
     },
     {
       "id": "flatten",
