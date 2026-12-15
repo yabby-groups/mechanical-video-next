@@ -25,7 +25,9 @@ CHANNELS = {
 }
 # Each list describes ordered states that must occur in the evaluated shot.
 STATES = {
- 1: ('train', [{'second_gap': [-.01,.01]}, {'second_gap': [1.4,1.5], 'vent_count':[9,11]}]),
+ 0: ('train', [{'second_gap': [-.01,.01], 'rear_brake':[0,0]}, {'vent_count':[10,10]},
+               {'second_gap':[1.4,1.5], 'front_brake':[1,1], 'rear_brake':[1,1]}]),
+ 1: ('train', [{'second_gap':[1.4,1.5], 'vent_count':[10,10]}, {'vent_count':[0,0]}]),
  2: ('direct', [{'shoe_relative':[-1.725,-1.715], 'air_visible':[1,1]}, {'gap':[1.25,1.31], 'shoe_relative':[-1.785,-1.775], 'hose_connected':[0,0], 'air_visible':[0,0]}]),
  3: ('train', [{'charging_count':[1,100]}]),
  4: ('valve', [{'pipe':[1.79,1.82], 'cylinder':[.007,.02]}, {'pipe':[.92,.95], 'cylinder':[1.29,1.33]}]),
@@ -54,12 +56,9 @@ def main():
     for index, (cut, (_, first, last, _)) in enumerate(zip(edit['shots'], SHOTS, strict=True)):
         signature = shot_signature(HERE, dict(cut, source_start_frame=0), index,
                                    '\n'.join(narration[first-1:last]))
-        if index == 0:
-            shots[signature] = dict(kind='exterior', basis='列车外观建立尺度，未展示机械动作或机械结构细节。')
-        else:
-            name, events = STATES[index]
-            shots[signature] = dict(kind='core', relations={name: dict(
-                channels=CHANNELS[name], events=[dict(ranges=event) for event in events])})
+        name, events = STATES[index]
+        shots[signature] = dict(kind='core', relations={name: dict(
+            channels=CHANNELS[name], events=[dict(ranges=event) for event in events])})
     writejson(HERE/'mechanics-plan.json', dict(evidence=dict(path='research.md', sha256=filehash(HERE/'research.md')),
               claims=claims, shots=shots, verifier_sha256=filehash(HERE/'mechanics_review.py')))
     print(f'Bound {len(shots)} shots to current research, scene and narration')

@@ -460,6 +460,8 @@ def rail_land(shot, length, center):
     box("Valley ground", (center, 0, -.67), (max(450, length+140), 430, .14), ground)
     ridge_material = surface("Low valley brush", (.16, .18, .105), 0, .91)
     for side in (-1, 1):
+        if side < 0 and shot.index in (0, 1):
+            continue
         for i in range(6):
             ob = marker("Valley slope", (center + (i - 2.5)*74, side*(33+i*4), -7.7),
                         1, ridge_material)
@@ -472,20 +474,20 @@ def running_shot(shot):
     opening, break_close, charging, emergency = index in (0,), index == 1, index == 3, index == 6
     delayed, compression, relay, ecp = index == 7, index == 8, index == 9, index == 11
     ending = index == 13
-    wide = opening or delayed or ending
-    gap_shot = break_close or emergency or compression
-    car_count = 16 if opening or ending else 10 if delayed else 4 if relay or ecp or emergency else 2
+    wide = delayed or ending
+    gap_shot = opening or break_close or emergency or compression
+    car_count = 16 if ending else 10 if delayed else 4 if opening or relay or ecp or emergency else 2
     distance = (car_count+1)*11.4
     shot.light(exterior=True)
     rail = rail_land(shot, 360 if wide else 195, -distance*.36)
     cars = rail.consist(car_count)
     bases = [car["root"].location.x for car in cars]
     wheel_offsets = [[(shoe, shoe.location.x) for shoe in car["shoes"]] for car in cars]
-    boundary = 2 if break_close or emergency else 1
+    boundary = 2 if opening or break_close or emergency else 1
     interface = -11.4 * (boundary - .5)
     range_title = {
-        0: "货运列车为什么一放气就刹车？",
-        1: "列车分离  /  制动软管脱开",
+        0: "货运列车 · 车厢分离示意",
+        1: "制动软管和车底的储气筒",
         3: "自动空气制动  /  各车先储气",
         6: "断口两端  /  紧急制动",
         7: "常用制动  /  命令从车头向车尾传递",
@@ -500,7 +502,17 @@ def running_shot(shot):
         eye = (-distance*.08, -distance*.65, distance*.36)
         width = distance * .99
         lens = 35
-    elif break_close or compression:
+    elif opening:
+        focus = (interface-.8, 0, 1.50)
+        eye = (interface+3.2, -17, 5.1)
+        width = 32
+        lens = 40
+    elif break_close:
+        focus = (interface-4.1, -.36, .86)
+        eye = (interface-3.1, -11.2, 2.9)
+        width = 17
+        lens = 46
+    elif compression:
         focus = (interface, -.05, .78)
         eye = (interface+.78, -7.3, 2.46)
         lens = 55
@@ -517,15 +529,19 @@ def running_shot(shot):
         eye = (-18, -48, 26)
         lens = 32
     shot.view(eye, focus, width, lens)
-    title = shot.caption(range_title[index], y=.221, size=.033 if opening else .024)
+    shot.caption(range_title[index], y=.221, size=.031 if opening else .024)
     if opening:
-        shot.caption("从一截脱开的车厢说起", y=.172, size=.021, mat=shot.ochre)
+        loss = shot.caption("制动管失压", y=.166, size=.028, mat=shot.cyan)
+        applied = shot.caption("各车用自己的储气制动", y=.119, size=.027, mat=shot.ochre)
     if delayed or relay or ending:
         shot.caption("时间与距离为定性示意", y=.18, size=.018)
     if charging:
         shot.caption("青色  制动管     琥珀色  储气筒", y=.181, size=.020)
-    if break_close or compression:
-        shot.caption("软管" if break_close else "车钩间隙", y=.177, size=.02, mat=shot.ochre)
+    if break_close:
+        shot.caption("青色  制动软管", y=.177, size=.024, mat=shot.cyan)
+        stored = shot.caption("琥珀色  储气筒", y=.136, size=.024, mat=shot.ochre)
+    if compression:
+        shot.caption("车钩间隙", y=.177, size=.02, mat=shot.ochre)
     if emergency:
         shot.caption("两边都失压  /  后车用自己的储气制动", y=.177, size=.018)
     if ecp or ending:
@@ -536,9 +552,9 @@ def running_shot(shot):
     stamps, paths, cable = [], [], []
     for i, car in enumerate(cars):
         root = car["root"]
-        if delayed or relay or ecp or ending or emergency:
+        if opening or delayed or relay or ecp or ending or emergency:
             stamp = box("Local brake application marker", (0, -1.54, .21),
-                        (3.1 if wide else 1.7, .34, .055), shot.ochre, .02)
+                        (3.1 if wide or opening else 1.7, .47, .055), shot.ochre, .02)
             stamp.parent = root
             stamps.append(stamp)
         if ecp:
@@ -546,6 +562,15 @@ def running_shot(shot):
                        (5.69, -1.43, .67)), .08, shot.electric)
             wire.parent = root
             cable.append(wire)
+        if break_close and i != 0:
+            pipe = car["brake_pipe"]
+            pipe.data.materials[0] = shot.cyan
+            for hose in car["hoses"]:
+                hose.data.materials[0] = shot.cyan
+            if i == boundary:
+                reservoir = car["reservoir"]
+                reservoir.location.y = -1.23
+                reservoir.data.materials[0] = shot.ochre
         if (charging or ending) and i != 0:
             colored = cylinder("Auxiliary reservoir highlighted", (.6, -1.18, .87),
                                .245, 1.65, shot.copper)
@@ -566,11 +591,11 @@ def running_shot(shot):
         trace = marker("Travelling brake command", (0, -1.55, .73),
                        .53 if wide else .32, shot.electric if ecp or ending else shot.cyan)
     vents = []
-    if relay or break_close or emergency:
+    if relay or opening or break_close or emergency:
         stations = [interface-.22, interface+.22] if gap_shot else bases[1:]
         for s in stations:
             vents.append([
-                marker("Exhaust air tracer", (s, -.68, .52), .045, shot.cyan)
+                marker("Exhaust air tracer", (s, -.68, .52), .13 if relay or opening else .064, shot.cyan)
                 for _ in range(5)
             ])
 
@@ -580,11 +605,16 @@ def running_shot(shot):
             apply_at = .31 if delayed else .27
             elapsed = max(0, t - apply_at)
             drift = (18 if wide else 9) * (t - .53 * elapsed ** 2 / (1 - apply_at))
-        if compression or break_close:
+        if compression or opening or break_close:
             drift = 1.55*t
         gap = 0.0
+        if opening:
+            gap = 1.45*smooth(t, .09, .49)
+            visible(loss, .20 < t)
+            visible(applied, .47 < t)
         if break_close:
-            gap = 1.45*smooth(t, .13, .38)
+            gap = 1.45
+            visible(stored, t > .34)
         if emergency:
             gap = 2.75*smooth(t, .19, .61)
         if compression:
@@ -605,6 +635,10 @@ def running_shot(shot):
                 brake = smooth(t, .19+i*.13, .30+i*.13)
             elif ecp or ending:
                 brake = smooth(t, .25+i*.0015, .39+i*.0015)
+            elif opening:
+                brake = smooth(t, .36+.019*i, .57+.019*i)
+            elif break_close:
+                brake = 1.0
             elif emergency:
                 brake = smooth(t, .40+.019*i, .51+.019*i)
             else:
@@ -622,20 +656,21 @@ def running_shot(shot):
             visible(wire, .22 + .018*i <= t <= .43)
         for i, beads in enumerate(vents):
             if gap_shot:
-                active = .24 < t < .67
+                active = (.20 < t < .91 if opening else t < .32 if break_close else .24 < t < .67)
                 base_x = interface + drift + (.02 if i else -.02 - gap)
             else:
-                active = .31+.13*i < t < .47+.13*i
+                active = .31+.13*i < t < .49+.13*i
                 base_x = stations[i]+drift
             for j, bead in enumerate(beads):
                 offset = ((t*2.1 + j*.2) % 1)
-                bead.location = (base_x+(-.08 if j%2 else .08)*offset,
-                                 -.60-.7*offset, .53-.32*offset)
+                spread = .54 if relay or opening else .14
+                bead.location = (base_x+(-spread if j%2 else spread)*offset,
+                                 -.60-1.3*offset, .59-.49*offset)
                 visible(bead, active)
         for i, animate in paths:
             animate(t, t > (.36 if ending else .08), origin=(cars[i]["root"].location.x, 0, 0))
         if opening:
-            camera_move = Vector((drift + 4*t, -4*t, 1.8*t))
+            camera_move = Vector((drift - .26*gap, 0, 0))
         elif wide:
             camera_move = Vector((drift+2.5*t, -2.6*t, 1.2*t))
         elif charging:
