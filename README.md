@@ -11,7 +11,9 @@ uv run python -m mechanical_video_next produce --next-topic
 uv run python -m mechanical_video_next produce --next-topic '咔嗒式扭矩扳手'
 ```
 
-第一条命令把创作纲领、用户原作和项目成片案例的正文交给当前会话，同时读取候选、历史比较、上次取舍和双平台选题组合。Producer 用近期运营和外部研究更新证据，完成本轮比较后定题并开展内容研究，撰写完整文案后再编排分镜。第二条用于用户已点题的情况。 [创作纲领](CREATIVE_MANIFESTO.md) · [创作案例](references/creative-cases.md) · [选题台账](docs/topics/README.md)
+第一条命令向当前 Producer 提供纲领、案例、候选、历史比较和运营证据。第二条查询用户点题的相关记录。由当前会话开展知识研究、原创写作与内容判断。 [创作纲领](CREATIVE_MANIFESTO.md) · [创作案例](references/creative-cases.md) · [选题台账](docs/topics/README.md)
+
+在对话里说「选下一题，完成研究和文案后停下」，即可只交付 `productions/<本集目录>/narration.txt` 与 `research.md`。说「沿用这个目录的文案继续制作」即可接着安排画面。说「直接做下一条完整视频」时，Producer 自行确认完整文案的创作价值，再启动制作。 [制作契约](docs/production-contract.md#内容设计)
 
 ## 生产一集
 
