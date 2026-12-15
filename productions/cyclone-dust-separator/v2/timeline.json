@@ -197,8 +197,8 @@
       {
         "id": "v2-02",
         "text": "顺着软管看，带木屑的空气从旁边进。排气管在中间，还往里伸了一截。",
-        "start_frame": 246,
-        "deadline_frame": 526,
+        "start_frame": 280,
+        "deadline_frame": 484,
         "knowledge_ids": [
           "v2-02"
         ],
@@ -209,16 +209,16 @@
           },
           {
             "text": "排气管在中间，还往里伸了一截。",
-            "offset_samples": 250560
+            "offset_samples": 184320
           }
         ],
-        "subtitle_audio_sha256": "0b4675a5feb5a70957829033f6a4afe8563c538526643cb4ddb6ec93400e7318"
+        "subtitle_audio_sha256": "7dcde7c8491a2aa65d40be5e5cd88ddcc308967cd087741257f5cb8ee6e658be"
       },
       {
         "id": "v2-03",
         "text": "把顶盖剖开。入口贴着筒壁，气流一进来，就沿着壁转了个弯。",
-        "start_frame": 532,
-        "deadline_frame": 825,
+        "start_frame": 514,
+        "deadline_frame": 680,
         "knowledge_ids": [
           "v2-03"
         ],
@@ -229,20 +229,20 @@
           },
           {
             "text": "入口贴着筒壁，气流一进来，",
-            "offset_samples": 118080
+            "offset_samples": 69120
           },
           {
             "text": "就沿着壁转了个弯。",
-            "offset_samples": 331200
+            "offset_samples": 192960
           }
         ],
-        "subtitle_audio_sha256": "f5f6273dbd93f1ab1542fa80ee836cf7d376be6df82d1bb7d83ff5b3332cc2bd"
+        "subtitle_audio_sha256": "6cd6e8c14bdb51eb901a27379c0a65192109b80a50fcee6baf837f59e06a7550"
       },
       {
         "id": "v2-04",
         "text": "再从侧面看。外面这股往下绕，到了锥筒下部，气流折回中心，往上钻进排气管。",
-        "start_frame": 832,
-        "deadline_frame": 1010,
+        "start_frame": 751,
+        "deadline_frame": 990,
         "knowledge_ids": [
           "v2-04"
         ],
@@ -253,10 +253,10 @@
           },
           {
             "text": "气流折回中心，往上钻进排气管。",
-            "offset_samples": 158400
+            "offset_samples": 221760
           }
         ],
-        "subtitle_audio_sha256": "0aaad7d5e106721b17a52f4c734f9c70114e0e5b1617707e1df5c037ae0a5876"
+        "subtitle_audio_sha256": "44a4605c8b385b5a7c2d8cf7ba98888405a80d6d7f2441f1098212b3a49ffb29"
       },
       {
         "id": "v2-05",
@@ -305,8 +305,8 @@
       {
         "id": "v2-07",
         "text": "把滤芯放大看。空气穿过滤材，细灰留在纤维之间。倒出来的木屑再多，这一层也还有事做。",
-        "start_frame": 1569,
-        "deadline_frame": 1867,
+        "start_frame": 1580,
+        "deadline_frame": 1851,
         "knowledge_ids": [
           "v2-07"
         ],
@@ -317,14 +317,14 @@
           },
           {
             "text": "细灰留在纤维之间。倒出来的木屑再多，",
-            "offset_samples": 187200
+            "offset_samples": 167040
           },
           {
             "text": "这一层也还有事做。",
-            "offset_samples": 383040
+            "offset_samples": 342720
           }
         ],
-        "subtitle_audio_sha256": "fd5aaacaaf6108f19000735d4fb8e11e46bfeb0d27ca8df0c04a7d019dc0e994"
+        "subtitle_audio_sha256": "500caf75e5b752f5724d41133b1ae59a1f0a1a5b902111b8f96844f9364b1f56"
       },
       {
         "id": "v2-08",
@@ -354,7 +354,7 @@
         "id": "v2-09",
         "text": "桌上吸走的是一堆混合物。清理时，它已经变成了两处。桶里是粗屑，滤芯上还有细灰。",
         "start_frame": 2195,
-        "deadline_frame": 2477,
+        "deadline_frame": 2433,
         "knowledge_ids": [
           "v2-09"
         ],
@@ -365,14 +365,14 @@
           },
           {
             "text": "它已经变成了两处。桶里是粗屑，",
-            "offset_samples": 172800
+            "offset_samples": 144000
           },
           {
             "text": "滤芯上还有细灰。",
-            "offset_samples": 380160
+            "offset_samples": 302400
           }
         ],
-        "subtitle_audio_sha256": "7a70a935a99d8ce0c502bdceb1d7ad88acf86e27ebf8c34ce57b5214fe74bfd2"
+        "subtitle_audio_sha256": "2a8a83dcb578551ba6579066d3c8f124eb153011de6c59b6deaf2f9d3454bc50"
       }
     ]
   },

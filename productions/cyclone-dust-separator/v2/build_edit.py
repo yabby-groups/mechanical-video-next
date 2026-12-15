@@ -25,7 +25,7 @@ SHOTS = [
 ]
 END = 2485
 # The final take leads into the open-drum reveal.
-VOICE_STARTS = (28, 246, 532, 832, 1024, 1321, 1569, 1920, 2195)
+VOICE_STARTS = (28, 280, 514, 751, 1024, 1321, 1580, 1920, 2195)
 RELATIONS = {
     "tangent": ("inlet", ("x", "y", "offset"), EPA, "侧面切向入口和中心排气"),
     "vortex": ("vortex", ("outer_z", "inner_z"), EPA, "近壁下行与轴线上返"),
@@ -122,7 +122,7 @@ def main():
         cuts.append(cut)
         slots.append(slot)
 
-    edit = dict(title=TITLE, output="cyclone-dust-separator-v2.mp4", composition="ffmpeg",
+    edit = dict(title=TITLE, output="cyclone-dust-separator-v2-voice-paced.mp4", composition="ffmpeg",
                 shots=cuts, timeline="timeline.json", voice_direction="voice_direction.json",
                 preview_step=3, ending_start_frame=SHOTS[-1][0], bgm="assets/audio/bgm/君哥拆机器-V7.wav")
     creative = dict(phenomenon="一条吸尘气路把桌面的混合物留在两处。", question=TITLE,
