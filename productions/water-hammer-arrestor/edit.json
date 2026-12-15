@@ -1,0 +1,124 @@
+{
+  "title": "洗衣机停了进水，墙里为什么会响？",
+  "output": "water-hammer-arrestor.mp4",
+  "composition": "ffmpeg",
+  "shots": [
+    {
+      "id": "laundry",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 276,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "closure",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 330,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "wave",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 450,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.15,
+          7.5,
+          "压力传播 · 放慢示意"
+        ]
+      ]
+    },
+    {
+      "id": "pipe",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 387,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.15,
+          7.5,
+          "压力传播 · 放慢示意"
+        ]
+      ]
+    },
+    {
+      "id": "install",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 300,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "piston",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 480,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0.15,
+          7.5,
+          "活塞式水锤吸收器 · 剖面示意"
+        ]
+      ]
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 342,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../quarter-turn-faucet/scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ],
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 5,
+  "ending_start_frame": 2223,
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav"
+}
