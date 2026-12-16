@@ -164,7 +164,7 @@ def state_findings(plan, states):
                               f"{check['id']} jump {delta:.6g}", shot=cut['id'])
 
 
-def episode_state_findings(shots, counts, motions, episode, *, coverage=None):
+def episode_state_findings(shots, counts, motions, episode, *, coverage=None, indices=None):
     """Map episode picture intervals onto evaluated Blender channels."""
     from . import episode_evidence
     cuts, checks, findings = [], [], []
@@ -179,6 +179,8 @@ def episode_state_findings(shots, counts, motions, episode, *, coverage=None):
                   else shot.get('source_start_frame', 0))
         cuts.append({'id': shot_id, 'logical_id': shot.get('id', shot_id), 'start_frame': first, 'end_frame': last,
                      'source_start_frame': offset})
+        if indices is not None and index not in indices:
+            continue
         row = coverage[index] if coverage is not None else None
         if row and row['kind'] in episode_evidence.NON_MECHANICAL:
             continue
@@ -235,6 +237,8 @@ def episode_state_findings(shots, counts, motions, episode, *, coverage=None):
             row = dict(check, id=channel, shot_id=shot_id,
                        frame_range=[first + start, first + stop], samples=samples[::motion['substeps']])
             if 'continue_from' in row:
+                if indices is not None and index - 1 not in indices:
+                    continue  # Checked against the full timeline during composition.
                 previous = motions[index - 1] if index else None
                 if row['continue_from'] != f'shot-{index - 1}' or start or previous is None or channel not in previous['samples']:
                     findings.append(finding('mechanical_continuity_source', first, last, channel, shot=shot_id))
@@ -256,15 +260,19 @@ def valid_sound_witness(witness):
                  or witness['range'][1] < witness['previous_range'][0]))
 
 
-def joint_action_findings(document, shots, motions, episode):
+def joint_action_findings(document, shots, motions, episode, *, indices=None):
 
     plan = document['plan']
     sources = {row['id']: joint.bound(row['source'], root=episode).resolve()
                for row in plan['actions']}
     prior = {}
-    for slot, shot, motion in zip(plan['shots'][:len(shots)], shots, motions, strict=True):
+    for index, (slot, shot, motion) in enumerate(zip(plan['shots'][:len(shots)], shots, motions, strict=True)):
         first, last = slot['start_frame'], slot['end_frame']
         if 'graphic' in shot:
+            continue
+        if indices is not None and index not in indices:
+            for action in slot.get('action_views', {}):
+                prior.pop(action, None)
             continue
         for action in slot.get('action_views', {}):
             inputs = (motion or {}).get('binding', {}).get('mechanics', {}).get('inputs', {})

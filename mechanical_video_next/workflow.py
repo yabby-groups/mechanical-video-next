@@ -4024,7 +4024,14 @@ def main():
     p.add_argument('--work-dir', type=Path, help='Keep reusable picture clips in this directory')
     p.add_argument('--env-file', type=Path, help='Use local speech credentials')
     p.add_argument('--edit', type=Path, help='Alternate edit JSON, relative to the episode directory')
-    p.add_argument('--preview-shots', type=int, help='Render a low-cost preview of the first N shots')
+    preview = p.add_mutually_exclusive_group()
+    preview.add_argument('--preview-shots', type=int, help='Render a low-cost preview of the first N shots')
+    preview.add_argument('--preview-shot', action='append', default=[], metavar='ID',
+                         help='Preview selected pictures by edit shot ID, repeatable')
+    preview.add_argument('--preview-range', nargs=2, type=float, metavar=('START', 'END'),
+                         help='Preview pictures intersecting these episode seconds')
+    p.add_argument('--preview-review-material', action='store_true',
+                   help='Create audience playback materials with a full --preview-shots preview')
     p.add_argument('--allow-short', action='store_true', help='Honor an explicitly requested short episode')
     p = sub.add_parser('migrate-3d', help='Explicit in-place migration of an undelivered task; preserve all assets and history')
     p.add_argument('task',type=Path)
@@ -4113,8 +4120,9 @@ def main():
                                             args.mobile_inbox, args.mobile_screenshot)):
             parser.error('Topic evidence options apply to --next-topic')
         if args.episode is None and any((args.work_dir, args.env_file, args.edit,
-                                        args.preview_shots is not None, args.allow_short)):
-            parser.error('--work-dir, --env-file, --edit, --preview-shots and --allow-short apply to --episode')
+                                        args.preview_shots is not None, args.preview_shot, args.preview_range,
+                                        args.preview_review_material, args.allow_short)):
+            parser.error('Work directory, edit and preview options apply to --episode')
         if args.next_topic is not None:
             try:
                 result = topic_selection.review(args)
@@ -4129,7 +4137,9 @@ def main():
             from .episode import produce
 
             print(produce(args.episode, work_dir=args.work_dir, env_file=args.env_file,
-                          edit_file=args.edit, preview_shots=args.preview_shots, allow_short=args.allow_short))
+                          edit_file=args.edit, preview_shots=args.preview_shots, preview_ids=args.preview_shot,
+                          preview_range=args.preview_range, review_material=args.preview_review_material,
+                          allow_short=args.allow_short))
         return
     if args.command == 'extend-routes':
         from .three_d import require_route
