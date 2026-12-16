@@ -1,0 +1,330 @@
+{
+  "impact-01": {
+    "text": "这颗螺母快贴到钢板了。",
+    "samples": 98156,
+    "frames_30fps": 62,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/9580b651e71a08b5ca74a87595f7250f1f99bacb80895bd225a7b2004d594aa1/speech.wav",
+    "sha256": "e252ea4b441313ca73edc36fd2e2943ba83f92e17fba39707ac2798c34fac48d",
+    "cache_hit": false
+  },
+  "impact-02": {
+    "text": "刚才套筒还转得很顺，一碰上去，就变成了这个声音。",
+    "samples": 265806,
+    "frames_30fps": 167,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/d2b16e352485e47ba2cf34cfcc1dc0ea70b3cc3797a1131f15ceca795dd94551/speech.wav",
+    "sha256": "9cf6b238ede4593c6ae2dc35f9189b9b7883a1e98d4f653f9fb7375fb0d95bec",
+    "cache_hit": false
+  },
+  "impact-03": {
+    "text": "盯住套筒上那道白线。",
+    "samples": 122150,
+    "frames_30fps": 77,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/50e9cf45005d8907d75539dd0b1d9c077f792e1cb438e4e95b94a7a8e2f5eb8a/speech.wav",
+    "sha256": "5dc2f58b4565ecdb241a15247140bbbb5d0497c4c3c6fe447672283411b25471",
+    "cache_hit": false
+  },
+  "impact-04": {
+    "text": "它顿一下，跳一小格，又顿一下。",
+    "samples": 156338,
+    "frames_30fps": 98,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/a54f8ffa8e24b39e2add5cb05b209ee42110307c77cbbf9f3a0492c5159f0cbb/speech.wav",
+    "sha256": "17e8330bc32ade2dbf15b85a96427e41197a3969f27ff1c7923d720687aeec8a",
+    "cache_hit": false
+  },
+  "impact-05": {
+    "text": "可里面的电机还在转。",
+    "samples": 71272,
+    "frames_30fps": 45,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/971995a74bcda73342e44a5512169bfff845a114f5e7cdb5de18677fda4f631e/speech.wav",
+    "sha256": "f24c1dffb7fec1e0541872fc3b24756b93ae1e124ee20e730c1e75eb58f2fa38",
+    "cache_hit": false
+  },
+  "impact-06": {
+    "text": "把扳手的前壳剖开，还是看刚才那一下。",
+    "samples": 183490,
+    "frames_30fps": 115,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/048731468bdddc606976f3638992e2f88b6954cd834999d9f5ef8cc5788755f2/speech.wav",
+    "sha256": "f0138712708d92348f79130994ff672ffc7eac186d524a5404f7807351e9a45f",
+    "cache_hit": false
+  },
+  "impact-07": {
+    "text": "螺母好转的时候，里面那只钢锤顶着前面的砧座一起转。",
+    "samples": 229284,
+    "frames_30fps": 144,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/e8b2849bfd461e9d64b8132f1e17ef0dee76b891195bd3eccbe460d8ed9c5222/speech.wav",
+    "sha256": "28b417b36392ffab433839d7ded9a7a694cb588022a8371d3b4e2d2e6cf77da3",
+    "cache_hit": false
+  },
+  "impact-08": {
+    "text": "砧座连着套筒。",
+    "samples": 72986,
+    "frames_30fps": 46,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/26a7546a7f513184f5b0904a2f11745330ec37969330898fff17b91d736ec09e/speech.wav",
+    "sha256": "f47e021f31782a27e52cbd910e917e75880990973a0f9314cd00c7de9b288275",
+    "cache_hit": false
+  },
+  "impact-09": {
+    "text": "你在外面看见的，就是一路顺顺当当地拧过去。",
+    "samples": 213442,
+    "frames_30fps": 134,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/8d4aee3cecabc5846e94cff955f7cb65af0a67283e77de0fe48dfd7f252ead03/speech.wav",
+    "sha256": "df4d3ca9b8174d95b37ba009fa835cbf39ccd778686ec0d2b1b55bcf8719d94e",
+    "cache_hit": false
+  },
+  "impact-10": {
+    "text": "螺母贴住钢板，再拧就费力了。",
+    "samples": 133816,
+    "frames_30fps": 84,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/3b09313f16074131246d67409316162c376711bc43540b4af8fce981cc2dc0be/speech.wav",
+    "sha256": "6bc271538f25b146d0c73f14fa2f8c7de890de3c8720f479be05954ed4e50415",
+    "cache_hit": false
+  },
+  "impact-11": {
+    "text": "砧座慢下来，锤也被它顶住。",
+    "samples": 129630,
+    "frames_30fps": 82,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/ed7ee2719608d2202605b10de2549ba85e4bac40ec8b11d5466d9c4bad446dc9/speech.wav",
+    "sha256": "6e794856fcef8d0db05f31bfbc42323dd604a6a1b0ecdef79d1d2ac4a0229a44",
+    "cache_hit": false
+  },
+  "impact-12": {
+    "text": "可锤后面的轴还在转。",
+    "samples": 92308,
+    "frames_30fps": 58,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/ae039918b4b192241c580df31276159144956070a799e6eee837948ad644821d/speech.wav",
+    "sha256": "d15e5d6d92dcba404234991cd037ea441c1f3ab63265041a3c7bbcf4241f49ce",
+    "cache_hit": false
+  },
+  "impact-13": {
+    "text": "看夹在轴和锤之间的那颗钢球。",
+    "samples": 137266,
+    "frames_30fps": 86,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/636fbb553e353dd53b6ba291f723fa481163ae83b61321f73dd743b4dfe14416/speech.wav",
+    "sha256": "88d0a8ab1b54aabfe76e15b04f1cb1a1355178b60127b5bd55c3fc38f65ea113",
+    "cache_hit": false
+  },
+  "impact-14": {
+    "text": "轴上的斜槽一转，钢球就把锤往后顶。",
+    "samples": 196742,
+    "frames_30fps": 123,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/77581a5da9b2587d61d0096171d87a1291b9bb8d615c988d438a2021ad9b3a0b/speech.wav",
+    "sha256": "76329e4b85994cc5fe1fc214290264ba59dd3cbeeb651e4206a83d0d58db3206",
+    "cache_hit": false
+  },
+  "impact-15": {
+    "text": "弹簧缩短，两块原本顶在一起的钢爪，终于错开了。",
+    "samples": 217328,
+    "frames_30fps": 136,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/31be2560f2658f83c51258bc6ae5464aad5a260b2755543968442b238a266fe8/speech.wav",
+    "sha256": "3e8c82a7af2b442945e39ea0147705fa4f42ae9ed85dba54fd48387311fb37aa",
+    "cache_hit": false
+  },
+  "impact-16": {
+    "text": "空出来的这一点距离，够锤绕过去。",
+    "samples": 178922,
+    "frames_30fps": 112,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/7af2632a1603b0554c6676a2f5dd5c5fa8eb09037c83c80f0bd2da09635e2e83/speech.wav",
+    "sha256": "d441c2728933cff10f18df0f2083f4373bdb99607813ad48c9c2ed42ec031378",
+    "cache_hit": false
+  },
+  "impact-17": {
+    "text": "它一脱开就能重新加速，弹簧又把它往前推。",
+    "samples": 221400,
+    "frames_30fps": 139,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/a76c031f03e05bbaa6839845ac8ff4609acec17246082fd7e141d939c4b074bd/speech.wav",
+    "sha256": "c0fbe94b7bf4447bf55d4e135a87423dd40d2e6595746c9017473b8a5d58dfe9",
+    "cache_hit": false
+  },
+  "impact-18": {
+    "text": "现在，锤追上来了。",
+    "samples": 73680,
+    "frames_30fps": 47,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/1623352d656ee50b633f680de2cdb918e97bd54183dc035f921926218d3a098c/speech.wav",
+    "sha256": "277df033a44778833dfd881e45682d1ac8f388286ac2e64ec2aea0135645f017",
+    "cache_hit": false
+  },
+  "impact-19": {
+    "text": "它从侧面撞上砧座，套筒上的白线往前跳了一格。",
+    "samples": 245648,
+    "frames_30fps": 154,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/cc1dec740bf883d65697feba769dfcc8994531251d1517fcb8c2e651b102a1cb/speech.wav",
+    "sha256": "021f3f8d59b3ea39f43db8bed6410c6ae2f13bec6201e133141773041541ee3e",
+    "cache_hit": false
+  },
+  "impact-20": {
+    "text": "把这一下放回原速。",
+    "samples": 87562,
+    "frames_30fps": 55,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/28f41a5595ba9ff95c8ce1cc519541876fb6e6f86e65d7919d1b1ab0ded07066/speech.wav",
+    "sha256": "dd2f4922ea1040f50139d69c73d9d7fde18b832fb45d4d5a8e8c23b52052753b",
+    "cache_hit": false
+  },
+  "impact-21": {
+    "text": "连续听见的哒哒声里，锤每次都先退开、重新转起来，再撞上去。",
+    "samples": 338032,
+    "frames_30fps": 212,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/6446abe78280312245e247369b831dad133233c77d166f4a3be556cba810cb35/speech.wav",
+    "sha256": "e03659cd34080e6cf0e4362f2a92c2cb4d29f9063d96d1e7a1c164bca4dcf907",
+    "cache_hit": false
+  },
+  "impact-22": {
+    "text": "撞的方向和套筒转的方向一样。",
+    "samples": 114866,
+    "frames_30fps": 72,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/5413ff0866c85388e1fdf205cb6022dc181ac2f0919f87baceceed0cbaf3e884/speech.wav",
+    "sha256": "5c8c74eeb342c74410953ab923a85ca20c8a1575e6b775bce039b20ec658b3c6",
+    "cache_hit": false
+  },
+  "impact-23": {
+    "text": "要是用冲击钻在墙上打孔，冲击是沿着钻头往墙里去的。",
+    "samples": 255986,
+    "frames_30fps": 160,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/8d1d173e72a6b27e603aab9ce120e7e8e44ea9232b5111cecc2b308cfc119b13/speech.wav",
+    "sha256": "31b1341fb2c5c983d308fdd489834575196979d7dbef278bf7f795cb7d8c1ebd",
+    "cache_hit": false
+  },
+  "impact-24": {
+    "text": "两种工具都会响，劲儿打出去的方向差了九十度。",
+    "samples": 210142,
+    "frames_30fps": 132,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/e4a390c835be1589e6abe03840c827d81ad9a71af44eee7aaca17942f37330dd/speech.wav",
+    "sha256": "2c0aab7f6c289f5c8b5e05df096c569cbdd9056cbf7be6729bc4a0e028ff4079",
+    "cache_hit": false
+  },
+  "impact-25": {
+    "text": "为什么要让锤先退开？",
+    "samples": 70502,
+    "frames_30fps": 45,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/9546c6690fc251974efe46b77902f7afccc7834b9019bfdd9b30c377cc25ea55/speech.wav",
+    "sha256": "7a2812383bb4834f5bb92edff31b1378a71cb9a80206f6acc206545ae43782b6",
+    "cache_hit": false
+  },
+  "impact-26": {
+    "text": "想想扳手柄上的同一个地方。",
+    "samples": 112220,
+    "frames_30fps": 71,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/09a5ad738e4a37e96f33346e61bf20c808874e3907816fec251a9dd8587edde9/speech.wav",
+    "sha256": "1179a0472b0d451b605fa25bec14612f2c4d776f34df5e8ea728c0910ff8afe1",
+    "cache_hit": false
+  },
+  "impact-27": {
+    "text": "你一直按住它，螺母可能纹丝不动。",
+    "samples": 154290,
+    "frames_30fps": 97,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/8092bc69616a158707af45a8f8e1525d282e1b26971dad72f26e320c756dc849/speech.wav",
+    "sha256": "c4a2e13380c90f156a9bd641454afb18d2345c76dd7d5551f3e1103562bf7def",
+    "cache_hit": false
+  },
+  "impact-28": {
+    "text": "换成让一把锤先抡起来，再敲在那个地方，扳手会猛地转一下。",
+    "samples": 242688,
+    "frames_30fps": 152,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/2a94d7702e709edd891003e2058eb9b487647111282fbfbf508a9583b706fb5e/speech.wav",
+    "sha256": "585c7d33b604d0d34650d92bb5d7abd0579661f6c4e4b13ce632eee452f0c19e",
+    "cache_hit": false
+  },
+  "impact-29": {
+    "text": "冲击扳手里的锤也是这样，先攒下转动的动能，再借一次很短的碰撞，把劲送到套筒上。",
+    "samples": 355258,
+    "frames_30fps": 223,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/e3b4045b6c6cd9d3e71fcf98c7a2dbc27cd93e41b5bb3a6579593f7ade9cfa58/speech.wav",
+    "sha256": "9ef1e90dfaef02d313a91f43b0b71137a71f8b3a4082dcf4f4b4d532cac3ad85",
+    "cache_hit": false
+  },
+  "impact-30": {
+    "text": "就那么一瞬间，套筒可以拧得比电机直接带它转时猛得多。",
+    "samples": 238934,
+    "frames_30fps": 150,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/1b47d685f2fe21f43857ddaeae937337c300e2b634a0c960eb6a0a9ee8fde2f6/speech.wav",
+    "sha256": "663ea53603857717fa66ad9108cbf7f9205a3e220c2b72ba71452afba18b4175",
+    "cache_hit": false
+  },
+  "impact-31": {
+    "text": "这股劲正好可以用来拆一颗难松的螺母。",
+    "samples": 155464,
+    "frames_30fps": 98,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/ff8c632b2021d6aa46e4db23ff022530c8d3af5a8515c0c743c64e3f28afd1b3/speech.wav",
+    "sha256": "05cac17d89a50c5141ed3db8be9adbb29a88b6440c48ab991bc364665f49ec37",
+    "cache_hit": false
+  },
+  "impact-32": {
+    "text": "把方向反过来，先听见一串短促的敲击。",
+    "samples": 160442,
+    "frames_30fps": 101,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/48ddbedda6d08945bf4a7a3855188a48d9860240bc467dd22749ef9d84e91686/speech.wav",
+    "sha256": "dfdbacf7c766b138d6151943741e4d3af0a3d7042ebbf67553a42abc2d9e18c8",
+    "cache_hit": false
+  },
+  "impact-33": {
+    "text": "等螺母松动，敲击就停了，白线又开始一路转。",
+    "samples": 229372,
+    "frames_30fps": 144,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/aa3640a55795ba851aa1edbe78438998d7159d3f34bc0b8fc845ccd07722f36c/speech.wav",
+    "sha256": "502ca7bc389346a57de82f3495424542fccdf8a186d76ee46e19e17ba89b06c8",
+    "cache_hit": false
+  },
+  "impact-34": {
+    "text": "螺母松下来时，声音的变化刚好跟开头拧上去时反过来。",
+    "samples": 316106,
+    "frames_30fps": 198,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/00033c08dcb223c6f718073e192a6e3953ab107a374904e2fecd530ab46cfa69/speech.wav",
+    "sha256": "dc9451361476c6ed4acb3fd1d7beab7996a4f96cf77343b2435b2b9001c418a9",
+    "cache_hit": false
+  },
+  "impact-35": {
+    "text": "装回去还得多想一步。",
+    "samples": 84940,
+    "frames_30fps": 54,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/778b1c8878097f554ca7f4aaa768c1ae7550677c9f16bc6e311ab0b032d63ed0/speech.wav",
+    "sha256": "37efa6f8ef4dbaeaeeb24e2fcb6272c8bf212d66d06d9e2c074bb9c1201e71a4",
+    "cache_hit": false
+  },
+  "impact-36": {
+    "text": "螺母贴住钢板以后，再往前拧，螺栓会被拉长一点，两块钢板也就被夹得更紧。",
+    "samples": 364992,
+    "frames_30fps": 229,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/c0cb39a4dec8abf7b0636b3d288f0e05d97a84764b9c4de323b398886a5175b9/speech.wav",
+    "sha256": "a147c4f06ea7263359fdc01217133fc6f149eeacc74714144cb59c3b50d94739",
+    "cache_hit": false
+  },
+  "impact-37": {
+    "text": "那点伸长肉眼很难看见。",
+    "samples": 119328,
+    "frames_30fps": 75,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/0696c8a35a91d582e796993bbd0bcee58cd4230d3ed43297c6555dda021f4060/speech.wav",
+    "sha256": "76f9c791b0a5c1588d6e3193f0bd0191ef45530521184147695902adfa417246",
+    "cache_hit": false
+  },
+  "impact-38": {
+    "text": "就算响了同样多下，螺纹的摩擦、螺栓和工具的状态一变，最后夹紧的程度也会变。",
+    "samples": 397378,
+    "frames_30fps": 249,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/bdfe49212534e6913d0b41fd75fe3a6a75b1ce950a1e9f90c115143a2ab38364/speech.wav",
+    "sha256": "e6c2e6b636875fa9e8d84fcd0c7b223da3d1033564e720cd822121f39f53a825",
+    "cache_hit": false
+  },
+  "impact-39": {
+    "text": "所以遇到规定了紧固扭矩的地方，可以用冲击扳手把螺母拧到快贴住钢板，再换扭矩扳手拧紧。",
+    "samples": 446754,
+    "frames_30fps": 280,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/e8175dd65a924878f582f44336b6210348f094eefd9ef660f6056951ebdfd841/speech.wav",
+    "sha256": "584394baaa337f936c8ba5db5fba3eab5929add5bbb86d7e225434b8879a6ffa",
+    "cache_hit": false
+  },
+  "impact-40": {
+    "text": "听，刚才是一串金属撞击声。",
+    "samples": 192938,
+    "frames_30fps": 121,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/498919c6e168eb97ef819666a2b401e0aa67544dce319f54be8e218c46adbf9e/speech.wav",
+    "sha256": "6e4dd911190b692e2f2e194ce84f28291a6de2d898f1805a116cf412cee35126",
+    "cache_hit": false
+  },
+  "impact-41": {
+    "text": "这次拧到设定值，手柄上只传来一声咔嗒。",
+    "samples": 163200,
+    "frames_30fps": 102,
+    "wav": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/.voice-data/cache/cosyvoice3/sentences/b6a6c46b546ddc4601641e8e39d06dc9c4b2eedcae2179417463e756fec4c1c1/speech.wav",
+    "sha256": "fc01e1c7336a4449c5425cea8fde192586cfda464b5fac7d7a978b5f7f56e2c0",
+    "cache_hit": false
+  }
+}

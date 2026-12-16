@@ -9,11 +9,17 @@ description: 用户显式调用时，只读评审 Mechanical Video Next 实际�
 
 只在用户显式调用时开展。用当前回复交付，源视频、生产记录与任务状态保持只读。用现有检查缓存或临时文件取证。修改、重配音、重渲、Producer 修复、派遣 Agent 与制作验收均由各自入口处理。
 
+## 完整作品审核与局部修订复核
+
+显式调用且范围为整片时按下文完整审核。显式调用且范围为某项修订时，定位旧版结论、新旧 MP4 的 SHA-256 和各自对应时码。先独立观察新候选的修改段和必要的入点、出点、声音及相关承诺，再对照旧版同状态和此前结论。保留已有依据仍适用的结论，指出本次新证据确认、改变或留待核实的判断。选题分析、外部作品研究、账号复盘和全片评价沿用此前有效记录。只有相关影响明确超出修改片段时才扩大取证到具体的关联处。按下文标准注明真实视听覆盖，缺少连续观看和听审时对应判断为 UNKNOWN。
+
+局部复核可用 `uv run python -m mechanical_video_next opening-analysis "修订候选.mp4" --range 58 62 --range-clips work/opening-review` 按实际时码取片，重复 `--range` 可选择多个必要区间。播放原 MP4 或已有一致版本片段即可观察时直接复用。局部回复给出修订点、时码、实际观察、仍适用的原结论及最多三项优先建议。Producer 是否继续修复由用户的制作任务决定。
+
 ## 确定实际版本和观察范围
 
 1. 优先使用用户给出的 MP4，支持带空格路径和项目相对路径。省略时从对话及交付记录定位唯一的正式候选或成片。预演和 A/B 仅在用户指定时审核。文件、视频流或版本无法确定时，说明缺口并请给出路径。
 2. 用 SHA-256 与 `ffprobe` 绑定文件、时长、视频流和实际播放音轨。首次按独立播放观察，暂不看运营结果、文案和制作解释。具备能力时原速完整观看及聆听，复看开场、关键发现、段落关系和结尾。再看实际包装承诺在何处兑现。缺包装时，点击意愿 UNKNOWN。
-3. 用 `uv run python -m mechanical_video_next opening-analysis "所选路径.mp4" --clips work/opening-review --phone-preview work/opening-review` 定位头两秒、五秒、十秒与手机版。需要静帧时用 `uv run python -m mechanical_video_next.qa_images "所选路径.mp4" --times 0 1 2 5 --sheet`。分组取帧，读取返回的 `qa_path`，实际读图后再记录读图回执。连续观察缺失时按实际抽样范围给出结论。
+3. 原 MP4 或已有缓存满足观察时直接使用。确需开场片段和手机版时，用 `uv run python -m mechanical_video_next opening-analysis "所选路径.mp4" --clips work/opening-review --phone-preview work/opening-review` 定位头两秒、五秒、十秒与手机版。需要静帧时用 `uv run python -m mechanical_video_next.qa_images "所选路径.mp4" --times 0 1 2 5 --sheet`。分组取帧，读取返回的 `qa_path`，实际读图后再记录读图回执。连续观察缺失时按实际抽样范围给出结论。
 4. 检查实际混音中旁白、配乐与拟音的自然度、情绪、语速、停顿、重音、可懂度和声画时机。当前正式配音为 CosyVoice 3.0，通常使用频道 V7 底乐。历史 Neil 成片按其实际音轨审核。SenseVoiceSmall 转写、音频回执和 FFmpeg 可定位时间、响度和疑似异常。发音、音色、情绪和遮蔽的感知判断来自实际听审。没有实听时保留 UNKNOWN。 [配音与校验](../../../docs/voice-direction.md) · [配乐设计](../../../docs/audio-direction.md)
 
 带原片时码注明实际看到、实际听到、实际看到并与声音核对、工具测量、文本或元数据推断、UNKNOWN。提供连续视听、同步核对、画面抽样和手机尺寸的实际覆盖。解码、播放回执、ASR 和审片文档各自只支持对应证据。
