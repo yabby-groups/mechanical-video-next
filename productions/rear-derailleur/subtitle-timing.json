@@ -1,0 +1,122 @@
+{
+  "rear-02": {
+    "audio_sha256": "e4b823771f696a4efc2e3ae0c03f2c78757311dcfebe275a1e9b2ae6a00c091f",
+    "method": "SenseVoiceSmall 词元起点，48 kHz PCM",
+    "parts": [
+      {
+        "text": "大齿片得多绕一段链条，",
+        "offset_samples": 0
+      },
+      {
+        "text": "可车轴没挪，链节也一个没多。",
+        "offset_samples": 138240
+      }
+    ]
+  },
+  "rear-06": {
+    "audio_sha256": "d7ac12e1c85fefd5550770aac84f003f156dd860b0124fd0da9eb30090c45b2e",
+    "method": "SenseVoiceSmall 词元起点，48 kHz PCM",
+    "parts": [
+      {
+        "text": "它把链条导向旁边那片齿，",
+        "offset_samples": 0
+      },
+      {
+        "text": "齿一接住，链条就跟着爬上去了。",
+        "offset_samples": 161280
+      }
+    ]
+  },
+  "rear-12": {
+    "audio_sha256": "c8d42eafb22f438ce1307c411451f518bcfb6c6402e06b95a89c39ace4b34be0",
+    "method": "SenseVoiceSmall 词元起点，48 kHz PCM",
+    "parts": [
+      {
+        "text": "上面用的链条少了，",
+        "offset_samples": 0
+      },
+      {
+        "text": "导轮架转轴上的弹簧把架子带回来，",
+        "offset_samples": 97920
+      },
+      {
+        "text": "下面那条弯路又变长了。",
+        "offset_samples": 236160
+      }
+    ]
+  },
+  "rear-13": {
+    "audio_sha256": "1ed7fcf040b2354c5b680054226d8c91fccba377283f45e82d65d471b041a55d",
+    "method": "SenseVoiceSmall 词元起点，48 kHz PCM",
+    "parts": [
+      {
+        "text": "两个轮都在转，",
+        "offset_samples": 0
+      },
+      {
+        "text": "真正把余量收回去的，是整个架子的转动。",
+        "offset_samples": 80640
+      }
+    ]
+  },
+  "rear-18": {
+    "audio_sha256": "62348713f6443d295459ef75ec4d21c498e5cade8fc8e0969601a541d839f364",
+    "method": "SenseVoiceSmall 词元起点，48 kHz PCM",
+    "parts": [
+      {
+        "text": "这套飞轮最大五十一齿，最小十一齿，",
+        "offset_samples": 0
+      },
+      {
+        "text": "配套后拨的总容量，正好是四十齿。",
+        "offset_samples": 175680
+      }
+    ]
+  },
+  "rear-19": {
+    "audio_sha256": "a573fdf5505713ba5619939a764588793d74d38547867fde3a531342a46e281d",
+    "method": "SenseVoiceSmall 词元起点，48 kHz PCM",
+    "parts": [
+      {
+        "text": "对单前牙盘来说，",
+        "offset_samples": 0
+      },
+      {
+        "text": "这个数说的是后拨能应付多大的飞轮齿数差。",
+        "offset_samples": 80640
+      }
+    ]
+  },
+  "rear-22": {
+    "audio_sha256": "e41ff317f9275912b1563c79d912ae085222600da86c9ff8aa808e4dfea9da15",
+    "method": "SenseVoiceSmall 词元起点，48 kHz PCM",
+    "parts": [
+      {
+        "text": "有些山地后拨在这个转轴上加了一个带摩擦阻力的稳定器，",
+        "offset_samples": 0
+      },
+      {
+        "text": "让架子没那么容易被猛地拉动，",
+        "offset_samples": 244800
+      },
+      {
+        "text": "链条也就不容易拍打车架。",
+        "offset_samples": 380160
+      }
+    ]
+  },
+  "rear-24": {
+    "audio_sha256": "d95546b62ca8434df1df61c62458f75ee8e045120a83e6b7de48461ef6489bdc",
+    "method": "SenseVoiceSmall 词元起点，48 kHz PCM",
+    "parts": [
+      {
+        "text": "上面那个轮在找下一片齿，",
+        "offset_samples": 0
+      },
+      {
+        "text": "下面这一段在把链条放出去。",
+        "offset_samples": 129600
+      }
+    ]
+  }
+}

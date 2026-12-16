@@ -1,0 +1,264 @@
+{
+  "title": "自行车换挡，链条又没变长，怎么绕上大飞轮？",
+  "output": "rear-derailleur.mp4",
+  "composition": "ffmpeg",
+  "shots": [
+    {
+      "id": "opening",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 150,
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "question",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 287,
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "guide",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 449,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          14.966666666666667,
+          "上导轮 · 向轮辐侧移动"
+        ]
+      ]
+    },
+    {
+      "id": "pay-out",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 383,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          12.766666666666667,
+          "固定侧视 · 放出链条"
+        ]
+      ]
+    },
+    {
+      "id": "take-up",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 260,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          8.666666666666666,
+          "固定侧视 · 收回链条"
+        ]
+      ]
+    },
+    {
+      "id": "spring",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 296,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          9.866666666666667,
+          "导轮架张紧弹簧 · 结构示意"
+        ]
+      ]
+    },
+    {
+      "id": "range-large",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 263,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          8.766666666666667,
+          "51 齿稳态"
+        ]
+      ]
+    },
+    {
+      "id": "range-small",
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 93,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          3.1,
+          "11 齿稳态"
+        ]
+      ]
+    },
+    {
+      "id": "capacity",
+      "scene": "scene.py",
+      "scene_shot": 8,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 407,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          13.566666666666666,
+          "单前牙盘 · 51 − 11 = 40 齿"
+        ]
+      ]
+    },
+    {
+      "id": "rough-off",
+      "scene": "scene.py",
+      "scene_shot": 9,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 217,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          7.233333333333333,
+          "稳定器关闭 · 颠簸示意"
+        ]
+      ]
+    },
+    {
+      "id": "clutch",
+      "scene": "scene.py",
+      "scene_shot": 10,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 155,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          5.166666666666667,
+          "稳定器摩擦带 · 结构示意"
+        ]
+      ]
+    },
+    {
+      "id": "rough-on",
+      "scene": "scene.py",
+      "scene_shot": 11,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 163,
+      "mechanics": {
+        "evidence": "research.md"
+      },
+      "labels": [
+        [
+          0,
+          5.433333333333334,
+          "稳定器开启 · 相同颠簸"
+        ]
+      ]
+    },
+    {
+      "id": "closing",
+      "scene": "scene.py",
+      "scene_shot": 12,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 442,
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ],
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 3,
+  "ending_start_frame": 3123,
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav"
+}
