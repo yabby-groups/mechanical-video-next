@@ -19,6 +19,8 @@ uv run python -m mechanical_video_next produce --next-topic '咔嗒式扭矩扳�
 
 安装已锁定的 Python 和 Remotion 依赖。机器需要 Blender、FFmpeg、FFprobe 和现有 Remotion 渲染器使用的 Chrome。新片的 CosyVoice 3.0 使用同一频道配置和实测音频。旧配音配置按其原入口使用。 [配音说明](docs/voice-direction.md)
 
+音视频素材和成品保存在本地。新工作副本按各集配置中的路径准备配乐、拟音和参考画面。Quiet Link 可用 `uv run python -m scripts.generate_starter_music` 在本地生成，历史 Neil 核验需要原批准收据对应的 `audition.wav`。 [配乐说明](docs/audio-direction.md) · [配音说明](docs/voice-direction.md)
+
 ```sh
 uv sync --locked
 npm ci --prefix remotion --no-audit --no-fund
