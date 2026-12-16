@@ -1,0 +1,204 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "e795951a55dde487794922bafa7a44915b25b3a7f6924bb153942af74d8ee204"
+  },
+  "claims": {
+    "driven": {
+      "source": "https://makita-dv.ru/parts-pdf/TW100D-TE.pdf#page=4",
+      "quote": "砧座方头带动冲击套筒",
+      "expectation": "同轴方头与套筒传动，套筒带动螺母"
+    },
+    "ball_cam": {
+      "source": "https://doi.org/10.1007/s42452-021-04149-8",
+      "quote": "两颗钢球连接二者",
+      "expectation": "钢球凸轮使锤退让，错开后回位并碰撞"
+    },
+    "drill": {
+      "source": "https://www.protoolreviews.com/impact-driver-vs-hammer-drill/",
+      "quote": "冲击钻向钻头轴向敲击",
+      "expectation": "钻头在转动时沿轴线往复"
+    },
+    "lever": {
+      "source": "https://openstax.org/books/university-physics-volume-1/pages/11-2-angular-momentum",
+      "quote": "接触时间越短，给定角动量变化对应的平均接触扭矩越大",
+      "expectation": "同一柄端推力与敲击"
+    },
+    "clamp": {
+      "source": "https://www.boltscience.com/pages/tighten.htm",
+      "quote": "夹紧力对应螺栓预紧力",
+      "expectation": "螺栓拉伸，承压面保持贴合"
+    },
+    "click": {
+      "source": "https://makita.in/wp-content/uploads/2020/01/TW100D_Manual.pdf",
+      "quote": "随后用一把咔嗒式扭矩扳手按规定值紧固",
+      "expectation": "咔嗒式扭矩扳手在示例工位紧固"
+    }
+  },
+  "shots": {
+    "94aa62f0ccee8ebd20fecbb46f35df7db907d1464ea79f58e76f2442e633febf": {
+      "kind": "core",
+      "relations": {
+        "driven": {
+          "channels": [
+            "angle",
+            "feed"
+          ]
+        }
+      }
+    },
+    "9b92ae8379a3f1e5394a2e14a668a9e6a407b47faefcf1556023a99315a81635": {
+      "kind": "exterior",
+      "basis": "同一工位和扳手的整机近景"
+    },
+    "99f196d52b7bfe73084afff1d44e33f6ddf1c8cd9cacb65991382d890ee09ffd": {
+      "kind": "core",
+      "relations": {
+        "driven": {
+          "channels": [
+            "angle",
+            "feed"
+          ]
+        },
+        "ball_cam": {
+          "channels": [
+            "spindle",
+            "hammer",
+            "retreat"
+          ]
+        }
+      }
+    },
+    "97f571d7458f2adb33876026c3d786b25ceb52fb0208123e19bd44801a8ed023": {
+      "kind": "core",
+      "relations": {
+        "ball_cam": {
+          "channels": [
+            "spindle",
+            "retreat",
+            "ball_x"
+          ]
+        }
+      }
+    },
+    "d56b85c36dec72c4cd8bc384f13be54c4438b63f2f2c1f4257f2ea15f82081e8": {
+      "kind": "core",
+      "relations": {
+        "ball_cam": {
+          "channels": [
+            "spindle",
+            "hammer",
+            "retreat"
+          ]
+        }
+      }
+    },
+    "713e76b2017d0bfae1162e907e38e22097c1d6e1043f83654c13a53e0128e72c": {
+      "kind": "core",
+      "relations": {
+        "ball_cam": {
+          "channels": [
+            "output",
+            "retreat"
+          ]
+        }
+      }
+    },
+    "88f0adf45b11a0ae9ecd07c13a95554ce7ab374af675bf7c51280a995f1181bf": {
+      "kind": "core",
+      "relations": {
+        "ball_cam": {
+          "channels": [
+            "spindle",
+            "hammer",
+            "retreat"
+          ]
+        },
+        "driven": {
+          "channels": [
+            "angle"
+          ]
+        }
+      }
+    },
+    "49177d5f1e471c4a42645570f6413472a3a1cf94721f92506b1b298bec19dd62": {
+      "kind": "core",
+      "relations": {
+        "drill": {
+          "channels": [
+            "stroke",
+            "rotation"
+          ]
+        }
+      }
+    },
+    "0305741615b06bdc878559fce471d54cafe9623ee11e0d1c56b2001ebc9f9ca7": {
+      "kind": "core",
+      "relations": {
+        "lever": {
+          "channels": [
+            "angle"
+          ]
+        }
+      }
+    },
+    "b8db245db3bd6341c8b14c01968a1ae8a511bbac4711601b97eb08207eb061e8": {
+      "kind": "core",
+      "relations": {
+        "ball_cam": {
+          "channels": [
+            "hammer",
+            "output",
+            "retreat"
+          ]
+        }
+      }
+    },
+    "44fbaf884210ba4dabed70dfea71ec88850c5d0ffee46555509d9200dc5451ae": {
+      "kind": "core",
+      "relations": {
+        "driven": {
+          "channels": [
+            "angle",
+            "feed"
+          ]
+        }
+      }
+    },
+    "999e2fa5a918ffb20d12ca5b84ed91920ef44a433c65d66a7d97c718fa9c4c54": {
+      "kind": "core",
+      "relations": {
+        "clamp": {
+          "channels": [
+            "stretch",
+            "compression"
+          ]
+        }
+      }
+    },
+    "38650ab3e6c0894f6a228f0bad1315622b032803edb42d73814fc18b9aecbfb3": {
+      "kind": "core",
+      "relations": {
+        "clamp": {
+          "channels": [
+            "stretch",
+            "compression",
+            "second_stretch"
+          ]
+        }
+      }
+    },
+    "8d6f2b5ef395c22287b13093c656010e4f465c0ece2a4876f33ad6bd758f0529": {
+      "kind": "core",
+      "relations": {
+        "click": {
+          "channels": [
+            "release",
+            "nut_angle"
+          ]
+        }
+      }
+    }
+  },
+  "verifier_sha256": "d73a57bdf6ed4093f5099c886445100e75e1e659c290ab15102b94caaaf9144c"
+}
