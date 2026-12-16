@@ -1,0 +1,724 @@
+{
+  "plan": {
+    "frame_count": 3565,
+    "shots": [
+      {
+        "id": "opening",
+        "start_frame": 0,
+        "end_frame": 150,
+        "source_start_frame": 0,
+        "action_views": {
+          "opening": 0
+        }
+      },
+      {
+        "id": "question",
+        "start_frame": 150,
+        "end_frame": 437,
+        "source_start_frame": 0
+      },
+      {
+        "id": "guide",
+        "start_frame": 437,
+        "end_frame": 886,
+        "source_start_frame": 0,
+        "action_views": {
+          "guide": 0
+        }
+      },
+      {
+        "id": "pay-out",
+        "start_frame": 886,
+        "end_frame": 1269,
+        "source_start_frame": 0,
+        "action_views": {
+          "pay-out": 0
+        }
+      },
+      {
+        "id": "take-up",
+        "start_frame": 1269,
+        "end_frame": 1529,
+        "source_start_frame": 0,
+        "action_views": {
+          "take-up": 0
+        }
+      },
+      {
+        "id": "spring",
+        "start_frame": 1529,
+        "end_frame": 1825,
+        "source_start_frame": 0
+      },
+      {
+        "id": "range-large",
+        "start_frame": 1825,
+        "end_frame": 2088,
+        "source_start_frame": 0
+      },
+      {
+        "id": "range-small",
+        "start_frame": 2088,
+        "end_frame": 2181,
+        "source_start_frame": 0
+      },
+      {
+        "id": "capacity",
+        "start_frame": 2181,
+        "end_frame": 2588,
+        "source_start_frame": 0
+      },
+      {
+        "id": "rough-off",
+        "start_frame": 2588,
+        "end_frame": 2805,
+        "source_start_frame": 0,
+        "action_views": {
+          "rough-off": 0
+        }
+      },
+      {
+        "id": "clutch",
+        "start_frame": 2805,
+        "end_frame": 2960,
+        "source_start_frame": 0
+      },
+      {
+        "id": "rough-on",
+        "start_frame": 2960,
+        "end_frame": 3123,
+        "source_start_frame": 0,
+        "action_views": {
+          "rough-on": 0
+        }
+      },
+      {
+        "id": "closing",
+        "start_frame": 3123,
+        "end_frame": 3565,
+        "source_start_frame": 0,
+        "action_views": {
+          "closing": 0
+        }
+      }
+    ],
+    "narration": [
+      {
+        "id": "rear-01",
+        "text": "咔哒一声，链条换上了旁边大一号的飞轮片。",
+        "start_frame": 13,
+        "deadline_frame": 145,
+        "knowledge_ids": [
+          "rear-01"
+        ],
+        "subtitle_audio_sha256": "9e6e8cd4856529034b6cd7278d76ebbc283136e1052ec3d61d47ea1e147d1158"
+      },
+      {
+        "id": "rear-02",
+        "text": "大齿片得多绕一段链条，可车轴没挪，链节也一个没多。",
+        "start_frame": 154,
+        "deadline_frame": 348,
+        "knowledge_ids": [
+          "rear-02"
+        ],
+        "subtitle_audio_sha256": "e4b823771f696a4efc2e3ae0c03f2c78757311dcfebe275a1e9b2ae6a00c091f",
+        "subtitles": [
+          {
+            "text": "大齿片得多绕一段链条，",
+            "offset_samples": 0
+          },
+          {
+            "text": "可车轴没挪，链节也一个没多。",
+            "offset_samples": 138240
+          }
+        ]
+      },
+      {
+        "id": "rear-03",
+        "text": "多出来的这一截，是从哪儿来的？",
+        "start_frame": 352,
+        "deadline_frame": 429,
+        "knowledge_ids": [
+          "rear-03"
+        ],
+        "subtitle_audio_sha256": "10534d51d980f235c85da0f534e23283c56db6a3baf8024010a44369b4cdd2c8"
+      },
+      {
+        "id": "rear-04",
+        "text": "先看飞轮下面那个小轮。",
+        "start_frame": 442,
+        "deadline_frame": 500,
+        "knowledge_ids": [
+          "rear-04"
+        ],
+        "subtitle_audio_sha256": "a5d60b70a1733af579116aa1fe4208fbfa009730dfdc6deced70c9bcea5d3959"
+      },
+      {
+        "id": "rear-05",
+        "text": "刚才按变速手柄的时候，后拨带着它往车轮里侧移。",
+        "start_frame": 504,
+        "deadline_frame": 675,
+        "knowledge_ids": [
+          "rear-05"
+        ],
+        "subtitle_audio_sha256": "962f699e1a8461391438b4c0d5db8d11e4d0794516ec6ec54d64be942561d3fc"
+      },
+      {
+        "id": "rear-06",
+        "text": "它把链条导向旁边那片齿，齿一接住，链条就跟着爬上去了。",
+        "start_frame": 679,
+        "deadline_frame": 882,
+        "knowledge_ids": [
+          "rear-06"
+        ],
+        "subtitle_audio_sha256": "d7ac12e1c85fefd5550770aac84f003f156dd860b0124fd0da9eb30090c45b2e",
+        "subtitles": [
+          {
+            "text": "它把链条导向旁边那片齿，",
+            "offset_samples": 0
+          },
+          {
+            "text": "齿一接住，链条就跟着爬上去了。",
+            "offset_samples": 161280
+          }
+        ]
+      },
+      {
+        "id": "rear-07",
+        "text": "还是这次换挡。",
+        "start_frame": 890,
+        "deadline_frame": 926,
+        "knowledge_ids": [
+          "rear-07"
+        ],
+        "subtitle_audio_sha256": "e397680795f5ac8116654b84213f48e38c855d6a2447d3b832e5a08b46766e9c"
+      },
+      {
+        "id": "rear-08",
+        "text": "这回看最下面那个轮。",
+        "start_frame": 929,
+        "deadline_frame": 969,
+        "knowledge_ids": [
+          "rear-08"
+        ],
+        "subtitle_audio_sha256": "60a7aeac988bbe43a4396142a893c731a92c1d27d12e78a43ee9a14bb4c8756a"
+      },
+      {
+        "id": "rear-09",
+        "text": "上面在换挡，下面那个轮却跟着导轮架往前摆。",
+        "start_frame": 974,
+        "deadline_frame": 1087,
+        "knowledge_ids": [
+          "rear-09"
+        ],
+        "subtitle_audio_sha256": "7113248fee528de7b0f85ad16ae81cb707e86a827458d6a8b12fde543192dac6"
+      },
+      {
+        "id": "rear-10",
+        "text": "原来绕在下面的链条，就这么腾出一截，给了大飞轮。",
+        "start_frame": 1091,
+        "deadline_frame": 1260,
+        "knowledge_ids": [
+          "rear-10"
+        ],
+        "subtitle_audio_sha256": "a7d3185060cf896ea4ba187c228e24b6ebe5cbc55c61c88274fe15eac76e1ab4"
+      },
+      {
+        "id": "rear-11",
+        "text": "再换回小飞轮。",
+        "start_frame": 1274,
+        "deadline_frame": 1310,
+        "knowledge_ids": [
+          "rear-11"
+        ],
+        "subtitle_audio_sha256": "672009fb6cc46044dd0599a67fc0a3cab447fe191e82bd74ad98d6e62b86d2e3"
+      },
+      {
+        "id": "rear-12",
+        "text": "上面用的链条少了，导轮架转轴上的弹簧把架子带回来，下面那条弯路又变长了。",
+        "start_frame": 1314,
+        "deadline_frame": 1526,
+        "knowledge_ids": [
+          "rear-12"
+        ],
+        "subtitle_audio_sha256": "c8d42eafb22f438ce1307c411451f518bcfb6c6402e06b95a89c39ace4b34be0",
+        "subtitles": [
+          {
+            "text": "上面用的链条少了，",
+            "offset_samples": 0
+          },
+          {
+            "text": "导轮架转轴上的弹簧把架子带回来，",
+            "offset_samples": 97920
+          },
+          {
+            "text": "下面那条弯路又变长了。",
+            "offset_samples": 236160
+          }
+        ]
+      },
+      {
+        "id": "rear-13",
+        "text": "两个轮都在转，真正把余量收回去的，是整个架子的转动。",
+        "start_frame": 1532,
+        "deadline_frame": 1706,
+        "knowledge_ids": [
+          "rear-13"
+        ],
+        "subtitle_audio_sha256": "1ed7fcf040b2354c5b680054226d8c91fccba377283f45e82d65d471b041a55d",
+        "subtitles": [
+          {
+            "text": "两个轮都在转，",
+            "offset_samples": 0
+          },
+          {
+            "text": "真正把余量收回去的，是整个架子的转动。",
+            "offset_samples": 80640
+          }
+        ]
+      },
+      {
+        "id": "rear-14",
+        "text": "所以换飞轮不能只看最大的那片装不装得下。",
+        "start_frame": 1716,
+        "deadline_frame": 1824,
+        "knowledge_ids": [
+          "rear-14"
+        ],
+        "subtitle_audio_sha256": "baa506c931cbe147b926f749e0c99940e79bfbcb5e25ddc89597201a3494a562"
+      },
+      {
+        "id": "rear-15",
+        "text": "拿大齿片和小齿片对照一下。",
+        "start_frame": 1828,
+        "deadline_frame": 1901,
+        "knowledge_ids": [
+          "rear-15"
+        ],
+        "subtitle_audio_sha256": "fdd6b3586f24459b385fd883f621c37c2a73afbc234c8ae44cc02da0d5890adc"
+      },
+      {
+        "id": "rear-16",
+        "text": "最大那挡，架子得能放出足够的链条。",
+        "start_frame": 1906,
+        "deadline_frame": 2077,
+        "knowledge_ids": [
+          "rear-16"
+        ],
+        "subtitle_audio_sha256": "15e25d9b11dfd20412b69eb5f31e5e07f6b4ab9cccfe06b43011e077f8938158"
+      },
+      {
+        "id": "rear-17",
+        "text": "最小那挡，又得能把剩下的都收住。",
+        "start_frame": 2091,
+        "deadline_frame": 2174,
+        "knowledge_ids": [
+          "rear-17"
+        ],
+        "subtitle_audio_sha256": "4c70f6090696a7ff3c7e8e2e0c9778b828fe076c4d9563a40b77053a57570bad"
+      },
+      {
+        "id": "rear-18",
+        "text": "这套飞轮最大五十一齿，最小十一齿，配套后拨的总容量，正好是四十齿。",
+        "start_frame": 2185,
+        "deadline_frame": 2386,
+        "knowledge_ids": [
+          "rear-18"
+        ],
+        "subtitle_audio_sha256": "62348713f6443d295459ef75ec4d21c498e5cade8fc8e0969601a541d839f364",
+        "subtitles": [
+          {
+            "text": "这套飞轮最大五十一齿，最小十一齿，",
+            "offset_samples": 0
+          },
+          {
+            "text": "配套后拨的总容量，正好是四十齿。",
+            "offset_samples": 175680
+          }
+        ]
+      },
+      {
+        "id": "rear-19",
+        "text": "对单前牙盘来说，这个数说的是后拨能应付多大的飞轮齿数差。",
+        "start_frame": 2390,
+        "deadline_frame": 2577,
+        "knowledge_ids": [
+          "rear-19"
+        ],
+        "subtitle_audio_sha256": "a573fdf5505713ba5619939a764588793d74d38547867fde3a531342a46e281d",
+        "subtitles": [
+          {
+            "text": "对单前牙盘来说，",
+            "offset_samples": 0
+          },
+          {
+            "text": "这个数说的是后拨能应付多大的飞轮齿数差。",
+            "offset_samples": 80640
+          }
+        ]
+      },
+      {
+        "id": "rear-20",
+        "text": "这副架子还得应付颠簸。",
+        "start_frame": 2593,
+        "deadline_frame": 2664,
+        "knowledge_ids": [
+          "rear-20"
+        ],
+        "subtitle_audio_sha256": "4532ec4850d8d3183980e79f5e2d627aadbe43642c90354d92c339bce0648573"
+      },
+      {
+        "id": "rear-21",
+        "text": "车轮一颠，链条也会甩，甚至把架子突然扯开。",
+        "start_frame": 2668,
+        "deadline_frame": 2797,
+        "knowledge_ids": [
+          "rear-21"
+        ],
+        "subtitle_audio_sha256": "2d0197faa9cda7add9e481318fa181fe5798f584f98ed22f37c9093f98195f5d"
+      },
+      {
+        "id": "rear-22",
+        "text": "有些山地后拨在这个转轴上加了一个带摩擦阻力的稳定器，让架子没那么容易被猛地拉动，链条也就不容易拍打车架。",
+        "start_frame": 2810,
+        "deadline_frame": 3117,
+        "knowledge_ids": [
+          "rear-22"
+        ],
+        "subtitle_audio_sha256": "e41ff317f9275912b1563c79d912ae085222600da86c9ff8aa808e4dfea9da15",
+        "subtitles": [
+          {
+            "text": "有些山地后拨在这个转轴上加了一个带摩擦阻力的稳定器，",
+            "offset_samples": 0
+          },
+          {
+            "text": "让架子没那么容易被猛地拉动，",
+            "offset_samples": 244800
+          },
+          {
+            "text": "链条也就不容易拍打车架。",
+            "offset_samples": 380160
+          }
+        ]
+      },
+      {
+        "id": "rear-23",
+        "text": "最后再看一次换挡。",
+        "start_frame": 3127,
+        "deadline_frame": 3172,
+        "knowledge_ids": [
+          "rear-23"
+        ],
+        "subtitle_audio_sha256": "1dc745376537f61886f330d3329336ed9217e7065a6755a5de70d6a99bf3447b"
+      },
+      {
+        "id": "rear-24",
+        "text": "上面那个轮在找下一片齿，下面这一段在把链条放出去。",
+        "start_frame": 3176,
+        "deadline_frame": 3332,
+        "knowledge_ids": [
+          "rear-24"
+        ],
+        "subtitle_audio_sha256": "d95546b62ca8434df1df61c62458f75ee8e045120a83e6b7de48461ef6489bdc",
+        "subtitles": [
+          {
+            "text": "上面那个轮在找下一片齿，",
+            "offset_samples": 0
+          },
+          {
+            "text": "下面这一段在把链条放出去。",
+            "offset_samples": 129600
+          }
+        ]
+      },
+      {
+        "id": "rear-25",
+        "text": "等换回来，多出来的那截又收回原处。",
+        "start_frame": 3338,
+        "deadline_frame": 3421,
+        "knowledge_ids": [
+          "rear-25"
+        ],
+        "subtitle_audio_sha256": "e116e7df8188f7ee7f650dc84db8080236701109a3dc92171351d8497f367a42"
+      },
+      {
+        "id": "rear-26",
+        "text": "这一圈链条，长度始终没变。",
+        "start_frame": 3431,
+        "deadline_frame": 3526,
+        "knowledge_ids": [
+          "rear-26"
+        ],
+        "subtitle_audio_sha256": "2a6b1044f321b3e8f64e805489cbb648a0df6569caa9bed3b74a8babea6ccfc5"
+      }
+    ],
+    "actions": [
+      {
+        "id": "opening",
+        "start_frame": 0,
+        "end_frame": 150,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "666c5111b1157d0547cc1b771f0da138aa7a4897d16b6fbca801e5acbbf68c40"
+        },
+        "start_state": "本镜开始时的传动位置",
+        "end_state": "本镜结束时的传动位置",
+        "curve": "逐帧求解",
+        "constraints": "保持节距、链长和导轮架的轴距"
+      },
+      {
+        "id": "guide",
+        "start_frame": 437,
+        "end_frame": 886,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "666c5111b1157d0547cc1b771f0da138aa7a4897d16b6fbca801e5acbbf68c40"
+        },
+        "start_state": "本镜开始时的传动位置",
+        "end_state": "本镜结束时的传动位置",
+        "curve": "逐帧求解",
+        "constraints": "保持节距、链长和导轮架的轴距"
+      },
+      {
+        "id": "pay-out",
+        "start_frame": 886,
+        "end_frame": 1269,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "666c5111b1157d0547cc1b771f0da138aa7a4897d16b6fbca801e5acbbf68c40"
+        },
+        "start_state": "本镜开始时的传动位置",
+        "end_state": "本镜结束时的传动位置",
+        "curve": "逐帧求解",
+        "constraints": "保持节距、链长和导轮架的轴距"
+      },
+      {
+        "id": "take-up",
+        "start_frame": 1269,
+        "end_frame": 1529,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "666c5111b1157d0547cc1b771f0da138aa7a4897d16b6fbca801e5acbbf68c40"
+        },
+        "start_state": "本镜开始时的传动位置",
+        "end_state": "本镜结束时的传动位置",
+        "curve": "逐帧求解",
+        "constraints": "保持节距、链长和导轮架的轴距"
+      },
+      {
+        "id": "rough-off",
+        "start_frame": 2588,
+        "end_frame": 2805,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "666c5111b1157d0547cc1b771f0da138aa7a4897d16b6fbca801e5acbbf68c40"
+        },
+        "start_state": "本镜开始时的传动位置",
+        "end_state": "本镜结束时的传动位置",
+        "curve": "逐帧求解",
+        "constraints": "保持节距、链长和导轮架的轴距"
+      },
+      {
+        "id": "rough-on",
+        "start_frame": 2960,
+        "end_frame": 3123,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "666c5111b1157d0547cc1b771f0da138aa7a4897d16b6fbca801e5acbbf68c40"
+        },
+        "start_state": "本镜开始时的传动位置",
+        "end_state": "本镜结束时的传动位置",
+        "curve": "逐帧求解",
+        "constraints": "保持节距、链长和导轮架的轴距"
+      },
+      {
+        "id": "closing",
+        "start_frame": 3123,
+        "end_frame": 3565,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "666c5111b1157d0547cc1b771f0da138aa7a4897d16b6fbca801e5acbbf68c40"
+        },
+        "start_state": "本镜开始时的传动位置",
+        "end_state": "本镜结束时的传动位置",
+        "curve": "逐帧求解",
+        "constraints": "保持节距、链长和导轮架的轴距"
+      }
+    ]
+  },
+  "creative": {
+    "phenomenon": "链条绕上相邻的大飞轮片",
+    "question": "链条长度没变，怎么绕上大飞轮？",
+    "decision": "沿同一个传动机构观察两次换挡和链路的变化。",
+    "research": {
+      "path": "research.md",
+      "sha256": "f1cca29a347437157d6143b1b2ae4a50967d64858da00cae16f92b70f41527ad"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "fd3fa7907c5a6ff17867ec57b1de72a109fc0f9c58ccba7119238330890dc7c7"
+    }
+  },
+  "speech_clock": "measured",
+  "sounds": [
+    {
+      "id": "opening-shift",
+      "action_id": "opening",
+      "kind": "mesh",
+      "event": "链条接入相邻飞轮片",
+      "start_frame": 25,
+      "end_frame": 30,
+      "witness": {
+        "channel": "review.chain_route.guide_y",
+        "previous_range": [
+          -0.6571484622339113,
+          -0.6571084622339113
+        ],
+        "range": [
+          -0.655837457055971,
+          -0.6557974570559709
+        ]
+      }
+    },
+    {
+      "id": "guide-shift",
+      "action_id": "guide",
+      "kind": "mesh",
+      "event": "链条接入相邻飞轮片",
+      "start_frame": 681,
+      "end_frame": 686,
+      "witness": {
+        "channel": "review.chain_route.guide_y",
+        "previous_range": [
+          -0.6608608888888888,
+          -0.6608208888888888
+        ],
+        "range": [
+          -0.6604300991253643,
+          -0.6603900991253643
+        ]
+      }
+    },
+    {
+      "id": "pay-out-shift",
+      "action_id": "pay-out",
+      "kind": "mesh",
+      "event": "链条接入相邻飞轮片",
+      "start_frame": 985,
+      "end_frame": 990,
+      "witness": {
+        "channel": "review.chain_route.guide_y",
+        "previous_range": [
+          -0.6602689613339628,
+          -0.6602289613339628
+        ],
+        "range": [
+          -0.6596569013525708,
+          -0.6596169013525708
+        ]
+      }
+    },
+    {
+      "id": "take-up-shift",
+      "action_id": "take-up",
+      "kind": "mesh",
+      "event": "链条接入相邻飞轮片",
+      "start_frame": 1336,
+      "end_frame": 1341,
+      "witness": {
+        "channel": "review.chain_route.guide_y",
+        "previous_range": [
+          -0.6871485688786134,
+          -0.6871085688786134
+        ],
+        "range": [
+          -0.6880061452286036,
+          -0.6879661452286036
+        ]
+      }
+    },
+    {
+      "id": "rough-off-bump",
+      "action_id": "rough-off",
+      "kind": "vibration",
+      "event": "相同幅度的车轮颠簸",
+      "start_frame": 2656,
+      "end_frame": 2661,
+      "witness": {
+        "channel": "review.chain_route.hop",
+        "previous_range": [
+          -2e-05,
+          2e-05
+        ],
+        "range": [
+          0.03576489702911875,
+          0.03580489702911875
+        ]
+      }
+    },
+    {
+      "id": "rough-on-bump",
+      "action_id": "rough-on",
+      "kind": "vibration",
+      "event": "相同幅度的车轮颠簸",
+      "start_frame": 3012,
+      "end_frame": 3017,
+      "witness": {
+        "channel": "review.chain_route.hop",
+        "previous_range": [
+          -2e-05,
+          2e-05
+        ],
+        "range": [
+          0.03576489702911875,
+          0.03580489702911875
+        ]
+      }
+    },
+    {
+      "id": "closing-shift",
+      "action_id": "closing",
+      "kind": "mesh",
+      "event": "链条接入相邻飞轮片",
+      "start_frame": 3210,
+      "end_frame": 3215,
+      "witness": {
+        "channel": "review.chain_route.guide_y",
+        "previous_range": [
+          -0.6595265304282494,
+          -0.6594865304282493
+        ],
+        "range": [
+          -0.6587794650638616,
+          -0.6587394650638616
+        ]
+      }
+    },
+    {
+      "id": "closing-return",
+      "action_id": "closing",
+      "kind": "return",
+      "event": "链条回到相邻的小飞轮片",
+      "start_frame": 3359,
+      "end_frame": 3364,
+      "witness": {
+        "channel": "review.chain_route.guide_y",
+        "previous_range": [
+          -0.6874401490119857,
+          -0.6874001490119857
+        ],
+        "range": [
+          -0.6884150437317783,
+          -0.6883750437317783
+        ]
+      }
+    }
+  ]
+}
