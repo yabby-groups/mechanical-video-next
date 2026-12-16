@@ -5,6 +5,7 @@ import math
 from pathlib import Path
 import shutil
 from tempfile import TemporaryDirectory
+from time import monotonic
 from uuid import uuid4
 import wave
 
@@ -251,7 +252,8 @@ def measure_joint_narration(episode, edit, plan, output):
 
 
 def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_step=None,
-                    coverage=None, document=None, visual_quality=None):
+                    coverage=None, document=None, visual_quality=None, indices=None, stats=None,
+                    findings_path=None):
     if counts is None:
         counts = [frames for _, _, frames in speech]
     shots = [{} for _ in counts] if shots is None else shots
@@ -259,8 +261,12 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
     renders = []
     witnesses = []
     for index, (count, cut) in enumerate(zip(counts, shots, strict=True)):
-        reviewed = coverage[index] if coverage is not None else None
         witnesses.append(None)
+        if indices is not None and index not in indices:
+            paths.append(None)
+            continue
+        observed = stats[index] if stats is not None else None
+        reviewed = coverage[index] if coverage is not None else None
         if 'graphic' in cut:
             paths.append(None)  # Render only after the mechanical preflight.
             continue
@@ -294,6 +300,7 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
                 key['quality']['automatic'] = True
         filename = f'shot-{shot}.mp4'
         path = work / digest(key) / filename
+        formal_picture = path.parent
         draft_step = None
         if preview_step is not None and not quality_cache_current(path, quality):
             draft_step = cut.get('preview_step', preview_step)
@@ -305,6 +312,8 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
             path = work / digest(draft_key) / filename
         paths.append(path)
         if quality_cache_current(path, 'draft' if draft_step is not None and quality else quality) and mechanics is None:
+            if observed is not None:
+                observed['picture_cache_hit'] = True
             continue
         picture = path.parent
         picture.mkdir(exist_ok=True)
@@ -316,7 +325,8 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
         scene_counts[shot] = source_count
         command = ['--timing', str(timing), '--directory', str(picture), '--shot', str(shot)]
         motion = None
-        verification = picture
+        verification = formal_picture
+        legacy_verification = picture
         binding = key
         reviewer = None
         if reviewed and reviewed['kind'] == 'core':
@@ -328,41 +338,55 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
             }
             binding = dict(key, mechanics=dict(key['mechanics'], inputs=inputs),
                            independent_relations=requirements)
-            verification = picture / f"review-{digest(binding)}"
-            verification.mkdir(exist_ok=True)
+            review_key = f"review-{digest(binding)}"
+            verification /= review_key
+            legacy_verification /= review_key
             reviewer = (verifier, json.dumps(sorted(requirements)))
         if mechanics is not None:
             with lock(ROOT / 'work/production.lock', wait=True):
+                # New draft and formal renders share the same measured mechanical
+                # inputs. A historical draft receipt remains readable in place.
+                if (not (verification / 'motion-inputs.json').is_file()
+                        and (legacy_verification / 'motion-inputs.json').is_file()):
+                    verification = legacy_verification
+                verification.mkdir(parents=True, exist_ok=True)
                 writejson(timing, scene_counts)
+                started = monotonic()
                 try:
-                    motion = prepare_motion(scene, command, verification, binding, reviewer=reviewer)
+                    motion = prepare_motion(scene, command, verification, binding, reviewer=reviewer,
+                                            stats=observed)
                 except ValueError as error:
                     start = sum(counts[:index]) / FPS
                     raise ValueError(f'Edit shot {index + 1} starts at {start:.4f}s. {error}') from error
+                if observed is not None:
+                    observed['mechanics_wall_seconds'] = round(monotonic() - started, 3)
             witnesses[-1] = motion
         renders.append((path, scene, command, timing, scene_counts, shot, source_count, draft_step,
-                        motion, verification, key, reviewer))
+                        motion, verification, key, reviewer, observed))
 
-    findings, _ = video_review.episode_state_findings(shots, counts, witnesses, episode, coverage=coverage)
+    findings, _ = video_review.episode_state_findings(shots, counts, witnesses, episode, coverage=coverage,
+                                                       indices=indices)
     if document is not None:
-        findings.extend(video_review.joint_action_findings(document, shots, witnesses, episode))
-    block_mechanical_errors(findings, work / 'mechanics-preflight-failure.json',
+        findings.extend(video_review.joint_action_findings(document, shots, witnesses, episode, indices=indices))
+    block_mechanical_errors(findings, findings_path or work / 'mechanics-preflight-failure.json',
                             formal=coverage is not None and preview_step is None)
     for index, (cut, count) in enumerate(zip(shots, counts, strict=True)):
-        if paths[index] is not None:
+        if paths[index] is not None or (indices is not None and index not in indices):
             continue
         if 'graphic' in cut:
             paths[index] = render_graphic(cut['graphic'], count, work, preview=preview_step is not None)
         else:
             paths[index] = recut_picture(episode, cut['picture'], count, work)
     for (path, scene, args, timing, scene_counts, shot, count, draft_step, motion,
-         verification, key, reviewer) in renders:
+         verification, key, reviewer, stats_row) in renders:
         with lock(ROOT / 'work/production.lock', wait=True):
             quality = key.get('quality', {}).get('tier')
             tier = 'draft' if draft_step is not None and quality else quality
             current = quality_cache_current(path, tier)
             bound = picture_motion(path, current=True, draft=draft_step is not None) if motion else None
             if current and (motion is None or bound == motion):
+                if stats_row is not None:
+                    stats_row['picture_cache_hit'] = True
                 continue
             prior = picture_motion(path) if current and reviewer and draft_step is None else None
             previous_binding = (prior or {}).get('binding', {})
@@ -381,6 +405,8 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
                     video_review.write_report(path.with_suffix('.motion.json'), {
                         'picture_sha256': filehash(path), 'motion': motion, 'draft': False, 'preview_step': 1,
                     })
+                    if stats_row is not None:
+                        stats_row['picture_cache_hit'] = True
                     continue
             picture = path.parent
             frames = picture / f'shot-{shot}'
@@ -400,6 +426,7 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
             observed = None
             if not all((frames / f'{frame:05}.jpg').is_file() for frame in range(0, count, step)):
                 writejson(timing, scene_counts)
+                started = monotonic()
                 if motion:
                     observed = run_checked_scene(scene, 'render', verification / 'evaluation.json',
                                                  args, picture, timeout=1800, reviewer=reviewer, tier=tier,
@@ -409,8 +436,12 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
                                          name=f'episode-{shot}',
                                          directory=picture / f'blender-{shot}-{uuid4().hex}', timeout=1800)
                     observed = verify_render_tier(result, tier)
+                if stats_row is not None:
+                    stats_row['blender_render_wall_seconds'] = round(monotonic() - started, 3)
             encode_shot(frames, count, path, preview_step=draft_step,
                         crf=14 if quality and draft_step is None else 16)
+            if stats_row is not None:
+                stats_row['picture_cache_hit'] = False
             if observed:
                 writejson(quality_receipt, dict(observed, picture_sha256=filehash(path)))
             if motion and draft_step is None:
@@ -514,7 +545,7 @@ def run_checked_scene(scene, phase, receipt, args, picture, *, timeout, reviewer
         raise
 
 
-def prepare_motion(scene, args, picture, binding, *, reviewer=None):
+def prepare_motion(scene, args, picture, binding, *, reviewer=None, stats=None):
     # Stage receipt and dynamic preview together. A partial attempt never becomes a cache hit.
     evaluation = picture / 'evaluation.json'
     preview = picture / 'motion-preview.mp4'
@@ -523,9 +554,14 @@ def prepare_motion(scene, args, picture, binding, *, reviewer=None):
         try:
             record = json.loads(manifest.read_text())
             if record == {'binding': binding, 'evaluation': filehash(evaluation), 'preview': filehash(preview)}:
-                return dict(json.loads(evaluation.read_text()), binding=binding, preview_sha256=record['preview'])
+                motion = dict(json.loads(evaluation.read_text()), binding=binding, preview_sha256=record['preview'])
+                if stats is not None:
+                    stats['mechanics_cache_hit'] = True
+                return motion
         except (OSError, ValueError):
             pass
+    if stats is not None:
+        stats['mechanics_cache_hit'] = False
     with TemporaryDirectory(prefix='preflight-', dir=picture) as folder:
         stage = Path(folder)
         candidate = stage / evaluation.name
@@ -851,6 +887,42 @@ def mix(picture, bgm, duration, clicks, destination, *, sounds=()):
                 loop=loop)
 
 
+def mix_joint_cached(voice, bgm, duration, clicks, destination, sounds):
+    """A picture-only revision can keep the verified joint-timeline mix."""
+    def inputs():
+        return {
+            'voice': filehash(voice), 'bgm': joint.binding(bgm), 'duration': duration,
+            'clicks': clicks, 'sounds': sounds, 'catalog': filehash(V7_CATALOG),
+            'processing': load_profile()['processing'], 'ffmpeg': pacing.ffmpeg_identity(),
+            'mixer': filehash(__file__), 'loudness': filehash(speech_audio.__file__),
+        }
+
+    for cue in sounds:
+        if 'sample' in cue:
+            joint.bound(cue['sample'])
+    key = digest(inputs())
+    receipt = destination.with_suffix('.inputs.json')
+    try:
+        record = json.loads(receipt.read_text())
+        if record['key'] == key and record['sha256'] == filehash(destination):
+            return dict(record['bed'], cache_hit=True)
+    except (OSError, ValueError, KeyError, TypeError):
+        pass
+    with TemporaryDirectory(dir=destination.parent) as staging:
+        candidate = Path(staging) / destination.name
+        bed = mix(voice, bgm, duration, clicks, candidate, sounds=sounds)
+        for cue in sounds:
+            if 'sample' in cue:
+                joint.bound(cue['sample'])
+        if digest(inputs()) != key:
+            raise ValueError('Audio inputs changed during composition')
+        staged_receipt = candidate.with_suffix('.inputs.json')
+        writejson(staged_receipt, {'key': key, 'sha256': filehash(candidate), 'bed': bed})
+        candidate.replace(destination)
+        staged_receipt.replace(receipt)
+    return dict(bed, cache_hit=False)
+
+
 def review_export(candidate, episode, edit, pictures, speech, props, public, *, preview, coverage=None,
                   measured=None, document=None):
     motions, sources, audio_hashes, diagnostics = [], [], [], []
@@ -963,7 +1035,10 @@ def assemble(episode, edit, pictures, speech, work, *, preview_shots=None, durat
         sounds = [dict(cue, end_frame=min(cue['end_frame'], props['frameCount']))
                   for cue in (document or {}).get('sounds', ()) if cue['start_frame'] < props['frameCount']]
         voice = directory / 'narration.wav' if measured is not None else intermediate
-        bed = mix(voice, bgm, props['duration'], clicks, track, sounds=sounds)
+        if measured is None:
+            bed = mix(voice, bgm, props['duration'], clicks, track, sounds=sounds)
+        else:
+            bed = mix_joint_cached(voice, bgm, props['duration'], clicks, track, sounds)
         if filehash(bgm) != bgm_sha256:
             raise ValueError(f'BGM changed during composition: {bgm}')
         output = ROOT / 'output' / episode.name / edit['output']
@@ -1100,8 +1175,75 @@ def reference_review_template(mapping, output, *, shot_limit=None):
     return report
 
 
+def preview_selection(episode, edit, cuts, document, work, visual_quality, shot_ids, time_range):
+    """Render the selected pictures on the original shot clock without measuring speech."""
+    if document is None:
+        counts = [cut.get('frames') for cut in cuts]
+        if any(type(count) is not int or count <= 0 for count in counts):
+            raise ValueError('Local preview needs a joint timeline or explicit frames in each edit shot')
+    else:
+        counts = [slot['end_frame'] - slot['start_frame'] for slot in document['plan']['shots']]
+    spans = {}
+    cursor = 0
+    for index, (cut, count) in enumerate(zip(cuts, counts, strict=True)):
+        shot_id = cut.get('id', f'shot-{index}')
+        if shot_id in spans:
+            raise ValueError(f'Duplicate shot ID: {shot_id}')
+        spans[shot_id] = (index, cursor, cursor + count)
+        cursor += count
+    if time_range is not None:
+        start, end = time_range
+        if not 0 <= start < end <= cursor / FPS:
+            raise ValueError('--preview-range must be within the episode picture duration')
+        shot_ids = [name for name, (_, first, last) in spans.items()
+                    if first / FPS < end and last / FPS > start]
+    missing = set(shot_ids) - spans.keys()
+    if missing:
+        raise ValueError(f"Unknown preview shot IDs: {', '.join(sorted(missing))}")
+    selected = {index: (name, first, last) for name, (index, first, last) in spans.items()
+                if name in shot_ids}
+    stats = {index: {} for index in selected}
+    plan = episode_evidence.load(episode)
+    coverage = [None] * len(cuts)
+    issues = []
+    blocks = narration_blocks(episode, edit) if document is None else None
+    if blocks is not None and len(blocks) != len(cuts):
+        raise ValueError('Without a joint timeline, local preview needs one narration block per edit shot')
+    for index, (name, first, last) in selected.items():
+        script = blocks[index] if blocks is not None else '\n'.join(
+            row['text'] for row in document['plan']['narration']
+            if row['start_frame'] < last and row['deadline_frame'] > first)
+        coverage[index], reason = episode_evidence.coverage(episode, plan, cuts[index], index, script)
+        if reason:
+            issues.append(video_review.finding('mechanical_coverage_unreviewed', first, last, reason,
+                                               shot=name, status='UNKNOWN'))
+    for name in dict.fromkeys(name for index in selected for name in shot_records(cuts[index])):
+        prepare_asset(episode / name)
+    pictures = picture_sources(episode, None, work, counts=counts, shots=cuts,
+                               preview_step=edit.get('preview_step', 5), coverage=coverage,
+                               document=document, visual_quality=visual_quality, indices=selected,
+                               stats=stats, findings_path=work / 'preview/local-mechanics-failure.json')
+    rows = []
+    for index, (name, first, last) in selected.items():
+        source = pictures[index]
+        cut = cuts[index]
+        offset = cut.get('source_start_frame', 0)
+        playback = joint.binding(source)
+        if offset or cut.get('source_frames', counts[index]) != counts[index] or cut.get('crop'):
+            filters = video_review.crop_filter(cut.get('crop'))
+            filters += f'trim=start_frame={offset}:end_frame={offset + counts[index]},setpts=PTS-STARTPTS'
+            playback = pacing._encode_playback(pacing.opening_analysis(source), work / 'preview/local',
+                                              ['-vf', filters])
+        rows.append({'id': name, 'frame_range': [first, last], 'picture': playback, **stats[index]})
+    report = {'requested_seconds': list(time_range) if time_range is not None else None, 'shots': rows,
+              'coverage_issues': issues, 'scope': 'picture only; cut continuity and final audio unchecked'}
+    path = work / 'preview' / f'local-{digest(report)}.json'
+    video_review.write_report(path, report)
+    return path
+
+
 def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_shots=None,
-            allow_short=False):
+            preview_ids=(), preview_range=None, review_material=None, allow_short=False):
     episode = Path(episode).resolve()
     edit = json.loads((episode / (edit_file or 'edit.json')).read_text(encoding='utf-8'))
     if Path(edit['output']).name != edit['output'] or not edit['output'].endswith('.mp4'):
@@ -1114,7 +1256,13 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
                                                        for y in positions.values())):
             raise ValueError('FFmpeg subtitle_center_y requires shot IDs mapped to fractions of frame height')
     document, cuts = load_joint_edit(episode, edit) if 'timeline' in edit else (None, edit['shots'])
-    reference_mapping = reference_learning(episode, document) if document is not None else None
+    local_preview = bool(preview_ids) or preview_range is not None
+    if sum((bool(preview_ids), preview_range is not None, preview_shots is not None)) > 1:
+        raise ValueError('Choose one preview selector')
+    if review_material and preview_shots != len(cuts):
+        raise ValueError('--preview-review-material requires a full --preview-shots preview')
+    reference_mapping = (reference_learning(episode, document)
+                         if document is not None and not local_preview else None)
     ending_start = edit.get('ending_start_frame')
     if ending_start is not None and (document is None or type(ending_start) is not int
                                      or not 0 <= ending_start < document['plan']['frame_count']):
@@ -1144,7 +1292,7 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
                 {'picture', 'scene', 'scene_shot', 'scene_inputs'} & cut.keys()):
             raise ValueError('A graphic shot requires one graphic and no separate picture source')
         validate_graphic(cut['graphic'])
-    if preview_shots is None and edit['shots'] and all('graphic' in cut for cut in edit['shots']):
+    if not local_preview and preview_shots is None and edit['shots'] and all('graphic' in cut for cut in edit['shots']):
         raise ValueError('An episode needs original 3D shots for its mechanical content')
     if preview_shots is not None and not 1 <= preview_shots <= len(edit['shots']):
         raise ValueError('preview_shots must select a nonempty prefix of the episode')
@@ -1201,6 +1349,9 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
                         document=document, measured=measured, counts=counts)
 
     def produce_into(work):
+        if local_preview:
+            return preview_selection(episode, edit, cuts, document, work, visual_quality, preview_ids,
+                                     preview_range)
         asset_records = dict.fromkeys(name for shot in cuts[:preview_shots] for name in shot_records(shot))
         asset_results = {name: prepare_asset(episode / name) for name in asset_records}
         if asset_records:
@@ -1220,7 +1371,7 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
                 scoped = dict(shots=reference_mapping['shots'][:preview_shots],
                               reference_principles=[row for row in rows if row['shot_ids']])
                 validate_reference_effects(scoped, json.loads(review_path.read_text()), review['media_sha256'])
-        if document is not None and preview_shots == len(cuts):
+        if document is not None and preview_shots == len(cuts) and review_material is not False:
             report = json.loads(output.with_suffix('.mechanics.json').read_text())
             analysis = pacing.producer_preview(
                 output, work / 'preview', cut_points=report.get('cut_points'),
@@ -1230,7 +1381,7 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
             writejson(work / 'preview/audience-analysis.json', analysis)
         return output
 
-    if work_dir is None and document is not None:
+    if work_dir is None and (document is not None or local_preview):
         work_dir = ROOT / 'work' / episode.name / 'episode'
     if work_dir is None:
         with TemporaryDirectory(prefix='mvn-episode-') as temporary:
