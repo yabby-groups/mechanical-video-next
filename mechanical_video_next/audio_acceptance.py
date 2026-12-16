@@ -124,7 +124,17 @@ def verified_sentence(row, narration, profile):
             'inputs': inputs}
 
 
-def verified_cosyvoice_sentence(row, narration, profile, spoken_text, *, voice=None):
+def cosyvoice_channel_matches(cache, voice, *, pinned=False):
+    settings = voice['engines']['cosyvoice3']
+    runtime = cache['runtime']
+    return (cache['voice_id'] == voice['id']
+            and runtime['reference_sha256'] == settings['reference']['sha256']
+            and all(runtime[name] == settings[name] for name in ('model_id', 'method', 'sample_rate'))
+            and (pinned or runtime['device'] == settings['device'])
+            and runtime['processing_profile_sha256'] == digest(voice['processing']))
+
+
+def verified_cosyvoice_sentence(row, narration, profile, spoken_text, *, voice=None, pinned=False):
     processed = joint.bound(row['audio'])
     cache = row['cache']
     directory = processed.parent
@@ -140,12 +150,8 @@ def verified_cosyvoice_sentence(row, narration, profile, spoken_text, *, voice=N
         raise ValueError('CosyVoice synthesis receipt differs from the measured utterance')
     from .voice_engines import CACHE_VERSION
     runtime = receipt['runtime']
-    if voice is not None:
-        settings = voice['engines']['cosyvoice3']
-        if (cache['voice_id'] != voice['id'] or runtime['reference_sha256'] != settings['reference']['sha256']
-                or any(runtime[name] != settings[name] for name in ('model_id', 'method', 'device', 'sample_rate'))
-                or runtime['processing_profile_sha256'] != digest(voice['processing'])):
-            raise ValueError('Utterance uses a different CosyVoice channel configuration')
+    if voice is not None and not cosyvoice_channel_matches(cache, voice, pinned=pinned):
+        raise ValueError('Utterance uses a different CosyVoice channel configuration')
     key = digest(dict(version=CACHE_VERSION, applied=receipt['applied'], voice=cache['voice_id'],
                       take=cache.get('take'), engine='cosyvoice3',
                       runtime={k: v for k, v in runtime.items() if k != 'weights_bytes'}))

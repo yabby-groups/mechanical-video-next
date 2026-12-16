@@ -10,6 +10,7 @@ import wave
 from scripts import narration
 from scripts.common import ROOT, check_output, digest, read_input_json, writejson
 from . import joint_timeline as joint
+from .audio_acceptance import cosyvoice_channel_matches
 from .voice_direction import ENGINES, plan_direction, require_engine, validate
 from .voice_engines import ENGINE, EngineError, Synthesizer, load_profile
 from .voice_quality import measure_quality, sensevoice
@@ -75,13 +76,10 @@ def measure(plan, direction, profile, service, output, *, prior=None, segment_id
                 voice_profile_sha256=profile_hash, placement_wall_seconds=monotonic() - started)
 
 
-def measure_production(plan, output, *, direction=None, beats=None, source_root=ROOT):
+def measure_production(plan, output, *, direction=None, beats=None, source_root=ROOT, receipt=None):
     """Episode and Blueprint share one channel voice, direction and measured PCM clock."""
     profile = load_profile()
-    if not plan['narration']:
-        return dict(joint.measure(plan, None, output, voice=profile['id'], source_root=source_root),
-                    actual_engine=ENGINE, voice_profile_sha256=digest(profile))
-    if direction is None:
+    if plan['narration'] and direction is None:
         if beats is None:
             beats = [{'story_purpose': '讲解画面中的机械关系',
                       'segments': [
@@ -89,6 +87,27 @@ def measure_production(plan, output, *, direction=None, beats=None, source_root=
                           if index == 0 and row['text'].endswith(('？', '?')) else {'segment_id': row['id']}
                           for index, row in enumerate(plan['narration'])]}]
         direction = plan_direction(plan, beats, profile, ENGINE, source_root=source_root)
+    if receipt is not None and receipt.is_file():
+        try:
+            previous = joint.receipt(plan, joint.binding(receipt))
+            # A subtitle-pinned take keeps its recorded PCM when the synthesis
+            # device changes. The voice, reference and processing still match.
+            pinned = bool(plan['narration']) and all(
+                spec.get('subtitle_audio_sha256') == row['audio']['sha256']
+                and cosyvoice_channel_matches(row['cache'], profile, pinned=True)
+                for spec, row in zip(plan['narration'], previous['speech'], strict=True))
+            if (joint.bound(previous['narration_audio']) == output.resolve()
+                    and previous['actual_engine'] == ENGINE
+                    and (previous['voice_profile_sha256'] == digest(profile) or pinned)
+                    and previous.get('voice_direction') == direction):
+                if direction is not None:
+                    validate(direction, plan, profile, source_root=source_root)
+                return dict(previous, cache_hit=True)
+        except (OSError, ValueError, KeyError, TypeError, wave.Error):
+            pass
+    if not plan['narration']:
+        return dict(joint.measure(plan, None, output, voice=profile['id'], source_root=source_root),
+                    actual_engine=ENGINE, voice_profile_sha256=digest(profile))
     with Synthesizer(diagnostics=output.parent / 'voice-diagnostics') as service:
         return measure(plan, direction, profile, service, output, source_root=source_root)
 

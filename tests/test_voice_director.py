@@ -295,7 +295,7 @@ class VoiceDirectorTests(unittest.TestCase):
         edit = {'output': 'test.mp4', 'shots': [{}, {}]}
         writejson(edit_path, dict(edit, directed_timeline='timeline.json'))
 
-        def inspect_picture(directory, speech, work, *, shots, preview_step, coverage, visual_quality):
+        def inspect_picture(directory, speech, work, *, shots, preview_step, coverage, visual_quality, stats):
             self.assertEqual(directory, self.root.resolve())
             self.assertEqual(shots, edit['shots'])
             self.assertIsNone(preview_step)

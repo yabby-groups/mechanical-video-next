@@ -9,6 +9,7 @@ PLAN = 'mechanics-plan.json'
 VERIFIER = 'mechanics_review.py'
 RELATIONS_RUNNER = ROOT / 'blender/episode_relations.py'
 NON_MECHANICAL = {'exterior', 'display', 'auxiliary', 'other'}
+NO_COVERAGE = 'No independent coverage for this picture, edit and narration'
 
 
 def shot_signature(episode, cut, index, narration):
@@ -37,9 +38,15 @@ def load(episode):
 def coverage(episode, plan, cut, index, narration):
     signature = shot_signature(episode, cut, index, narration)
     row = plan.get('shots', {}).get(signature)
+    kind = row.get('kind') if row is not None else None
+    evidence = plan.get('evidence', {})
+    path = episode / evidence.get('path', '')
+    uses_evidence = bool(evidence) and (cut.get('mechanics') or {}).get('evidence') == evidence.get('path')
+    if kind in {'core', 'graphic'} or uses_evidence:
+        if not path.is_file() or filehash(path) != evidence.get('sha256'):
+            return None, f'Source research is missing or changed: {path}'
     if row is None:
-        return None, 'No independent coverage for this picture, edit and narration'
-    kind = row.get('kind')
+        return None, NO_COVERAGE
     if kind in NON_MECHANICAL:
         # A non-mechanical verdict is only valid for the reviewed, exact media and wording.
         if row.get('relations') or cut.get('mechanics') is not None or not row.get('basis'):
@@ -47,10 +54,6 @@ def coverage(episode, plan, cut, index, narration):
         return row, None
     if kind not in {'core', 'graphic'} or (kind == 'graphic') != ('graphic' in cut):
         return None, 'Picture type disagrees with its independent review'
-    evidence = plan.get('evidence', {})
-    path = episode / evidence.get('path', '')
-    if not path.is_file() or filehash(path) != evidence.get('sha256'):
-        return None, 'Source research is missing or changed'
     notes = path.read_text()
     relations = row.get('relations')
     if not isinstance(relations, dict) or not relations or not set(relations) <= plan.get('claims', {}).keys():
@@ -67,7 +70,7 @@ def coverage(episode, plan, cut, index, narration):
             return None, 'Core picture requires the reviewed mechanics declaration'
         verifier = episode / VERIFIER
         if not verifier.is_file() or filehash(verifier) != plan.get('verifier_sha256'):
-            return None, 'Independent Blender verifier is missing or changed'
+            return None, f'Independent Blender verifier is missing or changed: {verifier}'
         for name, rule in relations.items():
             channels = rule.get('channels', ())
             if not channels or any(not event.get('ranges') or

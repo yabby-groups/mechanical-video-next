@@ -72,6 +72,21 @@ class EpisodeEvidenceTests(unittest.TestCase):
                 self.produce(self.cut)
             pictures.assert_not_called()
 
+    def test_versioned_scene_dependency_reuses_rules_but_checks_current_evidence(self):
+        original = dict(self.cut, scene_inputs=['drive.py'])
+        (self.root / 'drive.py').write_text('# original drive')
+        revised = dict(original, scene_inputs=['drive-v2.py'])
+        (self.root / 'drive-v2.py').write_text('# revised drive')
+        self.register(original)
+        self.assertEqual(episode.shot_coverage(self.root, self.plan, revised, 0, self.narration, [original]),
+                         (self.row, evidence.NO_COVERAGE, True))
+        self.source.write_text('Changed research')
+        row, reason, reviewed = episode.shot_coverage(self.root, self.plan, revised, 0,
+                                                      self.narration, [original])
+        self.assertIsNone(row)
+        self.assertIn(str(self.source), reason)
+        self.assertFalse(reviewed)
+
     def test_actual_channels_and_ordered_events_gate_acceptance(self):
         inputs = {str(path.resolve()): filehash(path) for path in (self.verifier, evidence.RELATIONS_RUNNER)}
         motion = {'status': 'PASS', 'frames': 9, 'substeps': 2, 'evaluated_poses': 17,

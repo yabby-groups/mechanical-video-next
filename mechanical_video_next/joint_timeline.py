@@ -57,7 +57,7 @@ def interval(row, limit, end='end_frame'):
     return start, stop
 
 
-def validate(plan, blueprint_shots=None, *, source_root=ROOT):
+def validate(plan, blueprint_shots=None, *, source_root=ROOT, check_sources=True):
     locked = integrity(plan)
     count = plan.get('frame_count')
     if type(count) is not int or count < 1:
@@ -100,7 +100,6 @@ def validate(plan, blueprint_shots=None, *, source_root=ROOT):
         if (type(source_start) is not int or source_start < 0
                 or not all(action.get(key) for key in ('start_state', 'end_state', 'curve', 'constraints'))):
             raise ValueError('Action needs its own source clock, endpoint states, curve and constraints')
-        bound(action['source'], root=source_root)
         if locked:
             if (type(action.get('source_end_frame')) is not int
                     or action['source_end_frame'] - source_start != stop - start):
@@ -108,10 +107,10 @@ def validate(plan, blueprint_shots=None, *, source_root=ROOT):
             for field in ('input', 'direction', 'transmission', 'intermediate_state', 'contact', 'knowledge_id'):
                 if not isinstance(action.get(field), str) or not action[field].strip():
                     raise ValueError(f'Mechanical event {action["id"]} requires {field}')
-            from .science_shots import source_binding
-            source_binding(action.get('evidence'))
             if action_intervals and start < next(reversed(action_intervals.values()))[0]:
                 raise ValueError('Mechanical events must be in output order')
+        if check_sources:
+            action_source(action, locked=locked, source_root=source_root)
         action_intervals[action['id']] = (start, stop, source_start)
     for shot in shots:
         start, stop = interval(shot, count)
@@ -124,6 +123,14 @@ def validate(plan, blueprint_shots=None, *, source_root=ROOT):
                        + max(0, action_intervals[key][0] - start) for key, frame in expected.items())):
             raise ValueError('Action clock discontinuity at shot ' + shot['id'])
     return plan
+
+
+def action_source(action, *, locked, source_root):
+    source = bound(action['source'], root=source_root)
+    if locked:
+        from .science_shots import source_binding
+        source_binding(action.get('evidence'))
+    return source
 
 
 def validate_rendered_film(path, plan, *, require_audio=True):

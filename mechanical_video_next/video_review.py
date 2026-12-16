@@ -263,8 +263,7 @@ def valid_sound_witness(witness):
 def joint_action_findings(document, shots, motions, episode, *, indices=None):
 
     plan = document['plan']
-    sources = {row['id']: joint.bound(row['source'], root=episode).resolve()
-               for row in plan['actions']}
+    sources = {row['id']: row['source'] for row in plan['actions']}
     prior = {}
     for index, (slot, shot, motion) in enumerate(zip(plan['shots'][:len(shots)], shots, motions, strict=True)):
         first, last = slot['start_frame'], slot['end_frame']
@@ -275,8 +274,9 @@ def joint_action_findings(document, shots, motions, episode, *, indices=None):
                 prior.pop(action, None)
             continue
         for action in slot.get('action_views', {}):
+            source = joint.bound(sources[action], root=episode).resolve()
             inputs = (motion or {}).get('binding', {}).get('mechanics', {}).get('inputs', {})
-            if inputs.get(str(sources[action])) != filehash(sources[action]):
+            if inputs.get(str(source)) != sources[action]['sha256']:
                 yield dict(finding('mechanical_action_source', first, last, action,
                                    shot=slot['id'], status='UNKNOWN'), scope='mechanical')
                 continue
