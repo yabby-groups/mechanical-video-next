@@ -1,0 +1,86 @@
+{
+  "impact-21": {
+    "audio_sha256": "e03659cd34080e6cf0e4362f2a92c2cb4d29f9063d96d1e7a1c164bca4dcf907",
+    "method": "SenseVoiceSmall token onset, 48 kHz PCM; machine alignment, listening not verified",
+    "parts": [
+      {
+        "text": "连续听见的哒哒声里，",
+        "offset_samples": 0
+      },
+      {
+        "text": "锤每次都先退开、重新转起来，再撞上去。",
+        "offset_samples": 123840
+      }
+    ]
+  },
+  "impact-28": {
+    "audio_sha256": "585c7d33b604d0d34650d92bb5d7abd0579661f6c4e4b13ce632eee452f0c19e",
+    "method": "SenseVoiceSmall token onset, 48 kHz PCM; machine alignment, listening not verified",
+    "parts": [
+      {
+        "text": "换成让一把锤先抡起来，",
+        "offset_samples": 0
+      },
+      {
+        "text": "再敲在那个地方，扳手会猛地转一下。",
+        "offset_samples": 95040
+      }
+    ]
+  },
+  "impact-29": {
+    "audio_sha256": "9ef1e90dfaef02d313a91f43b0b71137a71f8b3a4082dcf4f4b4d532cac3ad85",
+    "method": "SenseVoiceSmall token onset, 48 kHz PCM; machine alignment, listening not verified",
+    "parts": [
+      {
+        "text": "冲击扳手里的锤也是这样，",
+        "offset_samples": 0
+      },
+      {
+        "text": "先攒下转动的动能，再借一次很短的碰撞，把劲送到套筒上。",
+        "offset_samples": 100800
+      }
+    ]
+  },
+  "impact-36": {
+    "audio_sha256": "a147c4f06ea7263359fdc01217133fc6f149eeacc74714144cb59c3b50d94739",
+    "method": "SenseVoiceSmall token onset, 48 kHz PCM; machine alignment, listening not verified",
+    "parts": [
+      {
+        "text": "螺母贴住钢板以后，",
+        "offset_samples": 0
+      },
+      {
+        "text": "再往前拧，螺栓会被拉长一点，两块钢板也就被夹得更紧。",
+        "offset_samples": 92160
+      }
+    ]
+  },
+  "impact-38": {
+    "audio_sha256": "e6c2e6b636875fa9e8d84fcd0c7b223da3d1033564e720cd822121f39f53a825",
+    "method": "SenseVoiceSmall token onset, 48 kHz PCM; machine alignment, listening not verified",
+    "parts": [
+      {
+        "text": "就算响了同样多下，螺纹的摩擦、",
+        "offset_samples": 0
+      },
+      {
+        "text": "螺栓和工具的状态一变，最后夹紧的程度也会变。",
+        "offset_samples": 161280
+      }
+    ]
+  },
+  "impact-39": {
+    "audio_sha256": "584394baaa337f936c8ba5db5fba3eab5929add5bbb86d7e225434b8879a6ffa",
+    "method": "SenseVoiceSmall token onset, 48 kHz PCM; machine alignment, listening not verified",
+    "parts": [
+      {
+        "text": "所以遇到规定了紧固扭矩的地方，",
+        "offset_samples": 0
+      },
+      {
+        "text": "可以用冲击扳手把螺母拧到快贴住钢板，再换扭矩扳手拧紧。",
+        "offset_samples": 149760
+      }
+    ]
+  }
+}
