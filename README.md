@@ -33,7 +33,7 @@ uv run python -m mechanical_video_next produce --episode productions/mx-blue-swi
 
 成片和字幕输出至 `output/<本集目录名>/`。可用 `--work-dir` 指定逐镜头缓存来复用渲染结果，有 `creative` 的新片默认将预演和缓存保存在 `work/<本集目录名>/episode/`，历史剪辑未指定时用临时工作目录。模型、已完成视频与生产缓存按 [配置边界](config/README.md) 保存。CAD 工具可用 `uv sync --extra cad --locked` 安装。
 
-默认直接输出高清候选。需要先解决画面或节奏问题时，传 `--preview-shots N` 做低成本预演。选中全片时可查看原速手机版和开场观察资料。
+默认直接输出高清候选。局部画面可用 `--preview-shot ID` 或 `--preview-range START END` 预演，带声音的前缀动稿用 `--preview-shots N`。全片动稿加 `--preview-review-material` 可导出原速手机版及逐段观察材料。
 
 ## 发布后运营复盘
 
@@ -59,6 +59,15 @@ uv run python -m mechanical_video_next opening-analysis "开场动稿.mp4" --cli
 ```
 
 备选剪辑 JSON 可指定 `narration`。逐镜可用 `scene` 换 Blender 脚本、`scene_shot` 选用源脚本的镜号、`scene_inputs` 声明影响画面的相对路径依赖。场景接收 `--preview` 时按固定间隔输出低分辨率帧，默认每 5 帧采样，必要时用 `preview_step` 与场景约定匹配。相同工作目录优先复用已有高清镜头，预演的剪辑文件单独写入 `preview/`。省略 `--preview-shots` 时直接渲染成片。
+
+`--preview-shot` 可重复，`--preview-range` 以成片秒数选择与区间相交的整镜。两者使用联合时间轴或逐镜固定 `frames`，输出逐镜 MP4 路径、原片帧区间和可用的缓存状态。最终混音和跨切点连续性看合成候选。局部摄影、灯光或动作修改可为该镜单独指定 `scene`，把仍调用的共享脚本、模型、材质与动画输入全部列入 `scene_inputs`，保留其他镜头原入口。修改共享依赖会使引用镜头重新计算。正式重合成沿用原 `--work-dir`，在备选剪辑中使用单独的 `output` 并省略预演参数。
+
+```sh
+uv run python -m mechanical_video_next produce --episode productions/cyclone-dust-separator/v2 --preview-shot filter-result
+uv run python -m mechanical_video_next opening-analysis "修订候选.mp4" --range 58 62 --range-clips work/opening
+```
+
+观察材料按完整源哈希、流映射和编码参数在指定目录复用。按实际观察范围选择片段或手机版。路径、命中状态和用时见返回报告。
 
 解释镜头可在 `shots[]` 写入 `graphic`，使用现有 Remotion 的 `diagram`、`comparison`、`chart`、`timeline` 或 `data_animation`。动态图的关键帧时间以本镜秒数为基准。联合剪辑按预定的画面区间渲染图解，连续旁白可跨越图解切点。图解按参数、镜长及 Remotion 源文件复用缓存，同时支持 Remotion 和 FFmpeg 剪辑。
 

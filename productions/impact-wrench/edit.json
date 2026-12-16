@@ -1,0 +1,335 @@
+{
+  "title": "电动冲击扳手",
+  "output": "impact-wrench.mp4",
+  "composition": "ffmpeg",
+  "shots": [
+    {
+      "id": "opening",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "frames": 439,
+      "labels": [
+        [
+          0,
+          2.2,
+          "工况演示"
+        ],
+        [
+          5.7,
+          9.76,
+          "同一瞬间 · 慢放"
+        ],
+        [
+          9.78,
+          13.2,
+          "慢放"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "bench",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "frames": 47
+    },
+    {
+      "id": "engaged",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "frames": 689,
+      "labels": [
+        [
+          0.25,
+          4.0,
+          "按 TW100D 维修资料重建 · 原理示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "cam",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "frames": 241,
+      "labels": [
+        [
+          0.3,
+          5.9,
+          "凸轮钢球 · 原理示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "clear",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "frames": 376,
+      "labels": [
+        [
+          0.4,
+          4.2,
+          "慢放 · 原理示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "strike",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "frames": 217,
+      "labels": [
+        [
+          0.4,
+          4.2,
+          "慢放 · 原理示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "replay",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "frames": 355,
+      "labels": [
+        [
+          0.3,
+          3.0,
+          "套筒 · 绕轴受冲击"
+        ],
+        [
+          3.0,
+          6.2,
+          "正常播放 · 节拍为示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "drill",
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "frames": 306,
+      "labels": [
+        [
+          0.3,
+          6.0,
+          "冲击钻 · 沿轴受冲击"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "lever",
+      "scene": "scene.py",
+      "scene_shot": 8,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "frames": 399,
+      "labels": [
+        [
+          2.0,
+          5.7,
+          "同一点 · 持续推"
+        ],
+        [
+          9.2,
+          12.8,
+          "同一点 · 短促敲击"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "energy",
+      "scene": "scene.py",
+      "scene_shot": 9,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "frames": 379,
+      "labels": [
+        [
+          0.3,
+          4.3,
+          "旋转动能 · 原理示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "reverse",
+      "scene": "scene.py",
+      "scene_shot": 10,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "frames": 575,
+      "labels": [
+        [
+          0.4,
+          3.3,
+          "拆卸 · 反转"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "clamp",
+      "scene": "scene.py",
+      "scene_shot": 11,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "frames": 377,
+      "labels": [
+        [
+          0.35,
+          8.0,
+          "蓝色：螺栓受拉    橙色：钢板受压    形变放大"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "friction",
+      "scene": "scene.py",
+      "scene_shot": 12,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "frames": 251,
+      "labels": [
+        [
+          0.35,
+          3.1,
+          "同样敲三下"
+        ],
+        [
+          3.1,
+          8.0,
+          "夹紧力 · 定性对照"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "click",
+      "scene": "scene.py",
+      "scene_shot": 13,
+      "scene_inputs": [
+        "geometry.py",
+        "motion.py",
+        "../../blender/cinematic.py",
+        "../../blender/product_visuals.py"
+      ],
+      "frames": 554,
+      "labels": [
+        [
+          10.15,
+          13.75,
+          "咔嗒式扭矩扳手 · 按规定扭矩设定"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ],
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "preview_step": 3,
+  "ending_start_frame": 4651,
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav"
+}

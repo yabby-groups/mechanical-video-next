@@ -1,0 +1,1078 @@
+{
+  "plan": {
+    "frame_count": 5205,
+    "shots": [
+      {
+        "id": "opening",
+        "start_frame": 0,
+        "end_frame": 439,
+        "source_start_frame": 0,
+        "action_views": {
+          "opening": 0
+        }
+      },
+      {
+        "id": "bench",
+        "start_frame": 439,
+        "end_frame": 486,
+        "source_start_frame": 0
+      },
+      {
+        "id": "engaged",
+        "start_frame": 486,
+        "end_frame": 1175,
+        "source_start_frame": 0,
+        "action_views": {
+          "engaged": 0
+        }
+      },
+      {
+        "id": "cam",
+        "start_frame": 1175,
+        "end_frame": 1416,
+        "source_start_frame": 0,
+        "action_views": {
+          "cam": 0
+        }
+      },
+      {
+        "id": "clear",
+        "start_frame": 1416,
+        "end_frame": 1792,
+        "source_start_frame": 0,
+        "action_views": {
+          "clear": 0
+        }
+      },
+      {
+        "id": "strike",
+        "start_frame": 1792,
+        "end_frame": 2009,
+        "source_start_frame": 0,
+        "action_views": {
+          "strike": 0
+        }
+      },
+      {
+        "id": "replay",
+        "start_frame": 2009,
+        "end_frame": 2364,
+        "source_start_frame": 0,
+        "action_views": {
+          "replay": 0
+        }
+      },
+      {
+        "id": "drill",
+        "start_frame": 2364,
+        "end_frame": 2670,
+        "source_start_frame": 0,
+        "action_views": {
+          "drill": 0
+        }
+      },
+      {
+        "id": "lever",
+        "start_frame": 2670,
+        "end_frame": 3069,
+        "source_start_frame": 0,
+        "action_views": {
+          "lever": 0
+        }
+      },
+      {
+        "id": "energy",
+        "start_frame": 3069,
+        "end_frame": 3448,
+        "source_start_frame": 0,
+        "action_views": {
+          "energy": 0
+        }
+      },
+      {
+        "id": "reverse",
+        "start_frame": 3448,
+        "end_frame": 4023,
+        "source_start_frame": 0,
+        "action_views": {
+          "reverse": 0
+        }
+      },
+      {
+        "id": "clamp",
+        "start_frame": 4023,
+        "end_frame": 4400,
+        "source_start_frame": 0,
+        "action_views": {
+          "clamp": 0
+        }
+      },
+      {
+        "id": "friction",
+        "start_frame": 4400,
+        "end_frame": 4651,
+        "source_start_frame": 0,
+        "action_views": {
+          "friction": 0
+        }
+      },
+      {
+        "id": "click",
+        "start_frame": 4651,
+        "end_frame": 5205,
+        "source_start_frame": 0,
+        "action_views": {
+          "click": 0
+        }
+      }
+    ],
+    "narration": [
+      {
+        "id": "impact-01",
+        "text": "这颗螺母快贴到钢板了。",
+        "start_frame": 4,
+        "deadline_frame": 66,
+        "knowledge_ids": [
+          "impact-01"
+        ],
+        "subtitle_audio_sha256": "e252ea4b441313ca73edc36fd2e2943ba83f92e17fba39707ac2798c34fac48d"
+      },
+      {
+        "id": "impact-02",
+        "text": "刚才套筒还转得很顺，一碰上去，就变成了这个声音。",
+        "start_frame": 81,
+        "deadline_frame": 248,
+        "knowledge_ids": [
+          "impact-02"
+        ],
+        "subtitle_audio_sha256": "9cf6b238ede4593c6ae2dc35f9189b9b7883a1e98d4f653f9fb7375fb0d95bec"
+      },
+      {
+        "id": "impact-03",
+        "text": "盯住套筒上那道白线。",
+        "start_frame": 257,
+        "deadline_frame": 334,
+        "knowledge_ids": [
+          "impact-03"
+        ],
+        "subtitle_audio_sha256": "5dc2f58b4565ecdb241a15247140bbbb5d0497c4c3c6fe447672283411b25471"
+      },
+      {
+        "id": "impact-04",
+        "text": "它顿一下，跳一小格，又顿一下。",
+        "start_frame": 337,
+        "deadline_frame": 435,
+        "knowledge_ids": [
+          "impact-04"
+        ],
+        "subtitle_audio_sha256": "17e8330bc32ade2dbf15b85a96427e41197a3969f27ff1c7923d720687aeec8a"
+      },
+      {
+        "id": "impact-05",
+        "text": "可里面的电机还在转。",
+        "start_frame": 442,
+        "deadline_frame": 487,
+        "knowledge_ids": [
+          "impact-05"
+        ],
+        "subtitle_audio_sha256": "f24c1dffb7fec1e0541872fc3b24756b93ae1e124ee20e730c1e75eb58f2fa38"
+      },
+      {
+        "id": "impact-06",
+        "text": "把扳手的前壳剖开，还是看刚才那一下。",
+        "start_frame": 490,
+        "deadline_frame": 605,
+        "knowledge_ids": [
+          "impact-06"
+        ],
+        "subtitle_audio_sha256": "f0138712708d92348f79130994ff672ffc7eac186d524a5404f7807351e9a45f"
+      },
+      {
+        "id": "impact-07",
+        "text": "螺母好转的时候，里面那只钢锤顶着前面的砧座一起转。",
+        "start_frame": 608,
+        "deadline_frame": 752,
+        "knowledge_ids": [
+          "impact-07"
+        ],
+        "subtitle_audio_sha256": "28b417b36392ffab433839d7ded9a7a694cb588022a8371d3b4e2d2e6cf77da3"
+      },
+      {
+        "id": "impact-08",
+        "text": "砧座连着套筒。",
+        "start_frame": 755,
+        "deadline_frame": 801,
+        "knowledge_ids": [
+          "impact-08"
+        ],
+        "subtitle_audio_sha256": "f47e021f31782a27e52cbd910e917e75880990973a0f9314cd00c7de9b288275"
+      },
+      {
+        "id": "impact-09",
+        "text": "你在外面看见的，就是一路顺顺当当地拧过去。",
+        "start_frame": 804,
+        "deadline_frame": 938,
+        "knowledge_ids": [
+          "impact-09"
+        ],
+        "subtitle_audio_sha256": "df4d3ca9b8174d95b37ba009fa835cbf39ccd778686ec0d2b1b55bcf8719d94e"
+      },
+      {
+        "id": "impact-10",
+        "text": "螺母贴住钢板，再拧就费力了。",
+        "start_frame": 941,
+        "deadline_frame": 1025,
+        "knowledge_ids": [
+          "impact-10"
+        ],
+        "subtitle_audio_sha256": "6bc271538f25b146d0c73f14fa2f8c7de890de3c8720f479be05954ed4e50415"
+      },
+      {
+        "id": "impact-11",
+        "text": "砧座慢下来，锤也被它顶住。",
+        "start_frame": 1028,
+        "deadline_frame": 1110,
+        "knowledge_ids": [
+          "impact-11"
+        ],
+        "subtitle_audio_sha256": "6e794856fcef8d0db05f31bfbc42323dd604a6a1b0ecdef79d1d2ac4a0229a44"
+      },
+      {
+        "id": "impact-12",
+        "text": "可锤后面的轴还在转。",
+        "start_frame": 1113,
+        "deadline_frame": 1171,
+        "knowledge_ids": [
+          "impact-12"
+        ],
+        "subtitle_audio_sha256": "d15e5d6d92dcba404234991cd037ea441c1f3ab63265041a3c7bbcf4241f49ce"
+      },
+      {
+        "id": "impact-13",
+        "text": "看夹在轴和锤之间的那颗钢球。",
+        "start_frame": 1179,
+        "deadline_frame": 1265,
+        "knowledge_ids": [
+          "impact-13"
+        ],
+        "subtitle_audio_sha256": "88d0a8ab1b54aabfe76e15b04f1cb1a1355178b60127b5bd55c3fc38f65ea113"
+      },
+      {
+        "id": "impact-14",
+        "text": "轴上的斜槽一转，钢球就把锤往后顶。",
+        "start_frame": 1268,
+        "deadline_frame": 1391,
+        "knowledge_ids": [
+          "impact-14"
+        ],
+        "subtitle_audio_sha256": "76329e4b85994cc5fe1fc214290264ba59dd3cbeeb651e4206a83d0d58db3206"
+      },
+      {
+        "id": "impact-15",
+        "text": "弹簧缩短，两块原本顶在一起的钢爪，终于错开了。",
+        "start_frame": 1394,
+        "deadline_frame": 1530,
+        "knowledge_ids": [
+          "impact-15"
+        ],
+        "subtitle_audio_sha256": "3e8c82a7af2b442945e39ea0147705fa4f42ae9ed85dba54fd48387311fb37aa"
+      },
+      {
+        "id": "impact-16",
+        "text": "空出来的这一点距离，够锤绕过去。",
+        "start_frame": 1540,
+        "deadline_frame": 1652,
+        "knowledge_ids": [
+          "impact-16"
+        ],
+        "subtitle_audio_sha256": "d441c2728933cff10f18df0f2083f4373bdb99607813ad48c9c2ed42ec031378"
+      },
+      {
+        "id": "impact-17",
+        "text": "它一脱开就能重新加速，弹簧又把它往前推。",
+        "start_frame": 1655,
+        "deadline_frame": 1794,
+        "knowledge_ids": [
+          "impact-17"
+        ],
+        "subtitle_audio_sha256": "c0fbe94b7bf4447bf55d4e135a87423dd40d2e6595746c9017473b8a5d58dfe9"
+      },
+      {
+        "id": "impact-18",
+        "text": "现在，锤追上来了。",
+        "start_frame": 1797,
+        "deadline_frame": 1844,
+        "knowledge_ids": [
+          "impact-18"
+        ],
+        "subtitle_audio_sha256": "277df033a44778833dfd881e45682d1ac8f388286ac2e64ec2aea0135645f017"
+      },
+      {
+        "id": "impact-19",
+        "text": "它从侧面撞上砧座，套筒上的白线往前跳了一格。",
+        "start_frame": 1847,
+        "deadline_frame": 2001,
+        "knowledge_ids": [
+          "impact-19"
+        ],
+        "subtitle_audio_sha256": "021f3f8d59b3ea39f43db8bed6410c6ae2f13bec6201e133141773041541ee3e"
+      },
+      {
+        "id": "impact-20",
+        "text": "把这一下放回原速。",
+        "start_frame": 2018,
+        "deadline_frame": 2073,
+        "knowledge_ids": [
+          "impact-20"
+        ],
+        "subtitle_audio_sha256": "dd2f4922ea1040f50139d69c73d9d7fde18b832fb45d4d5a8e8c23b52052753b"
+      },
+      {
+        "id": "impact-21",
+        "text": "连续听见的哒哒声里，锤每次都先退开、重新转起来，再撞上去。",
+        "start_frame": 2076,
+        "deadline_frame": 2288,
+        "knowledge_ids": [
+          "impact-21"
+        ],
+        "subtitle_audio_sha256": "e03659cd34080e6cf0e4362f2a92c2cb4d29f9063d96d1e7a1c164bca4dcf907",
+        "subtitles": [
+          {
+            "text": "连续听见的哒哒声里，",
+            "offset_samples": 0
+          },
+          {
+            "text": "锤每次都先退开、重新转起来，再撞上去。",
+            "offset_samples": 123840
+          }
+        ]
+      },
+      {
+        "id": "impact-22",
+        "text": "撞的方向和套筒转的方向一样。",
+        "start_frame": 2291,
+        "deadline_frame": 2363,
+        "knowledge_ids": [
+          "impact-22"
+        ],
+        "subtitle_audio_sha256": "5c8c74eeb342c74410953ab923a85ca20c8a1575e6b775bce039b20ec658b3c6"
+      },
+      {
+        "id": "impact-23",
+        "text": "要是用冲击钻在墙上打孔，冲击是沿着钻头往墙里去的。",
+        "start_frame": 2370,
+        "deadline_frame": 2530,
+        "knowledge_ids": [
+          "impact-23"
+        ],
+        "subtitle_audio_sha256": "31b1341fb2c5c983d308fdd489834575196979d7dbef278bf7f795cb7d8c1ebd"
+      },
+      {
+        "id": "impact-24",
+        "text": "两种工具都会响，劲儿打出去的方向差了九十度。",
+        "start_frame": 2533,
+        "deadline_frame": 2665,
+        "knowledge_ids": [
+          "impact-24"
+        ],
+        "subtitle_audio_sha256": "2c0aab7f6c289f5c8b5e05df096c569cbdd9056cbf7be6729bc4a0e028ff4079"
+      },
+      {
+        "id": "impact-25",
+        "text": "为什么要让锤先退开？",
+        "start_frame": 2675,
+        "deadline_frame": 2720,
+        "knowledge_ids": [
+          "impact-25"
+        ],
+        "subtitle_audio_sha256": "7a2812383bb4834f5bb92edff31b1378a71cb9a80206f6acc206545ae43782b6"
+      },
+      {
+        "id": "impact-26",
+        "text": "想想扳手柄上的同一个地方。",
+        "start_frame": 2723,
+        "deadline_frame": 2794,
+        "knowledge_ids": [
+          "impact-26"
+        ],
+        "subtitle_audio_sha256": "1179a0472b0d451b605fa25bec14612f2c4d776f34df5e8ea728c0910ff8afe1"
+      },
+      {
+        "id": "impact-27",
+        "text": "你一直按住它，螺母可能纹丝不动。",
+        "start_frame": 2797,
+        "deadline_frame": 2894,
+        "knowledge_ids": [
+          "impact-27"
+        ],
+        "subtitle_audio_sha256": "c4a2e13380c90f156a9bd641454afb18d2345c76dd7d5551f3e1103562bf7def"
+      },
+      {
+        "id": "impact-28",
+        "text": "换成让一把锤先抡起来，再敲在那个地方，扳手会猛地转一下。",
+        "start_frame": 2912,
+        "deadline_frame": 3064,
+        "knowledge_ids": [
+          "impact-28"
+        ],
+        "subtitle_audio_sha256": "585c7d33b604d0d34650d92bb5d7abd0579661f6c4e4b13ce632eee452f0c19e",
+        "subtitles": [
+          {
+            "text": "换成让一把锤先抡起来，",
+            "offset_samples": 0
+          },
+          {
+            "text": "再敲在那个地方，扳手会猛地转一下。",
+            "offset_samples": 95040
+          }
+        ]
+      },
+      {
+        "id": "impact-29",
+        "text": "冲击扳手里的锤也是这样，先攒下转动的动能，再借一次很短的碰撞，把劲送到套筒上。",
+        "start_frame": 3075,
+        "deadline_frame": 3298,
+        "knowledge_ids": [
+          "impact-29"
+        ],
+        "subtitle_audio_sha256": "9ef1e90dfaef02d313a91f43b0b71137a71f8b3a4082dcf4f4b4d532cac3ad85",
+        "subtitles": [
+          {
+            "text": "冲击扳手里的锤也是这样，",
+            "offset_samples": 0
+          },
+          {
+            "text": "先攒下转动的动能，再借一次很短的碰撞，把劲送到套筒上。",
+            "offset_samples": 100800
+          }
+        ]
+      },
+      {
+        "id": "impact-30",
+        "text": "就那么一瞬间，套筒可以拧得比电机直接带它转时猛得多。",
+        "start_frame": 3301,
+        "deadline_frame": 3451,
+        "knowledge_ids": [
+          "impact-30"
+        ],
+        "subtitle_audio_sha256": "663ea53603857717fa66ad9108cbf7f9205a3e220c2b72ba71452afba18b4175"
+      },
+      {
+        "id": "impact-31",
+        "text": "这股劲正好可以用来拆一颗难松的螺母。",
+        "start_frame": 3454,
+        "deadline_frame": 3552,
+        "knowledge_ids": [
+          "impact-31"
+        ],
+        "subtitle_audio_sha256": "05cac17d89a50c5141ed3db8be9adbb29a88b6440c48ab991bc364665f49ec37"
+      },
+      {
+        "id": "impact-32",
+        "text": "把方向反过来，先听见一串短促的敲击。",
+        "start_frame": 3555,
+        "deadline_frame": 3656,
+        "knowledge_ids": [
+          "impact-32"
+        ],
+        "subtitle_audio_sha256": "dfdbacf7c766b138d6151943741e4d3af0a3d7042ebbf67553a42abc2d9e18c8"
+      },
+      {
+        "id": "impact-33",
+        "text": "等螺母松动，敲击就停了，白线又开始一路转。",
+        "start_frame": 3671,
+        "deadline_frame": 3815,
+        "knowledge_ids": [
+          "impact-33"
+        ],
+        "subtitle_audio_sha256": "502ca7bc389346a57de82f3495424542fccdf8a186d76ee46e19e17ba89b06c8"
+      },
+      {
+        "id": "impact-34",
+        "text": "螺母松下来时，声音的变化刚好跟开头拧上去时反过来。",
+        "start_frame": 3818,
+        "deadline_frame": 4016,
+        "knowledge_ids": [
+          "impact-34"
+        ],
+        "subtitle_audio_sha256": "dc9451361476c6ed4acb3fd1d7beab7996a4f96cf77343b2435b2b9001c418a9"
+      },
+      {
+        "id": "impact-35",
+        "text": "装回去还得多想一步。",
+        "start_frame": 4029,
+        "deadline_frame": 4083,
+        "knowledge_ids": [
+          "impact-35"
+        ],
+        "subtitle_audio_sha256": "37efa6f8ef4dbaeaeeb24e2fcb6272c8bf212d66d06d9e2c074bb9c1201e71a4"
+      },
+      {
+        "id": "impact-36",
+        "text": "螺母贴住钢板以后，再往前拧，螺栓会被拉长一点，两块钢板也就被夹得更紧。",
+        "start_frame": 4086,
+        "deadline_frame": 4315,
+        "knowledge_ids": [
+          "impact-36"
+        ],
+        "subtitle_audio_sha256": "a147c4f06ea7263359fdc01217133fc6f149eeacc74714144cb59c3b50d94739",
+        "subtitles": [
+          {
+            "text": "螺母贴住钢板以后，",
+            "offset_samples": 0
+          },
+          {
+            "text": "再往前拧，螺栓会被拉长一点，两块钢板也就被夹得更紧。",
+            "offset_samples": 92160
+          }
+        ]
+      },
+      {
+        "id": "impact-37",
+        "text": "那点伸长肉眼很难看见。",
+        "start_frame": 4318,
+        "deadline_frame": 4393,
+        "knowledge_ids": [
+          "impact-37"
+        ],
+        "subtitle_audio_sha256": "76f9c791b0a5c1588d6e3193f0bd0191ef45530521184147695902adfa417246"
+      },
+      {
+        "id": "impact-38",
+        "text": "就算响了同样多下，螺纹的摩擦、螺栓和工具的状态一变，最后夹紧的程度也会变。",
+        "start_frame": 4403,
+        "deadline_frame": 4652,
+        "knowledge_ids": [
+          "impact-38"
+        ],
+        "subtitle_audio_sha256": "e6c2e6b636875fa9e8d84fcd0c7b223da3d1033564e720cd822121f39f53a825",
+        "subtitles": [
+          {
+            "text": "就算响了同样多下，螺纹的摩擦、",
+            "offset_samples": 0
+          },
+          {
+            "text": "螺栓和工具的状态一变，最后夹紧的程度也会变。",
+            "offset_samples": 161280
+          }
+        ]
+      },
+      {
+        "id": "impact-39",
+        "text": "所以遇到规定了紧固扭矩的地方，可以用冲击扳手把螺母拧到快贴住钢板，再换扭矩扳手拧紧。",
+        "start_frame": 4655,
+        "deadline_frame": 4935,
+        "knowledge_ids": [
+          "impact-39"
+        ],
+        "subtitle_audio_sha256": "584394baaa337f936c8ba5db5fba3eab5929add5bbb86d7e225434b8879a6ffa",
+        "subtitles": [
+          {
+            "text": "所以遇到规定了紧固扭矩的地方，",
+            "offset_samples": 0
+          },
+          {
+            "text": "可以用冲击扳手把螺母拧到快贴住钢板，再换扭矩扳手拧紧。",
+            "offset_samples": 149760
+          }
+        ]
+      },
+      {
+        "id": "impact-40",
+        "text": "听，刚才是一串金属撞击声。",
+        "start_frame": 4938,
+        "deadline_frame": 5059,
+        "knowledge_ids": [
+          "impact-40"
+        ],
+        "subtitle_audio_sha256": "6e4dd911190b692e2f2e194ce84f28291a6de2d898f1805a116cf412cee35126"
+      },
+      {
+        "id": "impact-41",
+        "text": "这次拧到设定值，手柄上只传来一声咔嗒。",
+        "start_frame": 5071,
+        "deadline_frame": 5173,
+        "knowledge_ids": [
+          "impact-41"
+        ],
+        "subtitle_audio_sha256": "fc01e1c7336a4449c5425cea8fde192586cfda464b5fac7d7a978b5f7f56e2c0"
+      }
+    ],
+    "actions": [
+      {
+        "id": "opening",
+        "start_frame": 0,
+        "end_frame": 439,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "98ee61cc7f77fee20e435fd1c4b0145ab52d2192a842ec0b85927c1dd97bf62a"
+        },
+        "start_state": "本镜机械动作的起始工况",
+        "end_state": "在台架上展示的定性输出",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "engaged",
+        "start_frame": 486,
+        "end_frame": 1175,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "98ee61cc7f77fee20e435fd1c4b0145ab52d2192a842ec0b85927c1dd97bf62a"
+        },
+        "start_state": "本镜机械动作的起始工况",
+        "end_state": "在台架上展示的定性输出",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "cam",
+        "start_frame": 1175,
+        "end_frame": 1416,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "98ee61cc7f77fee20e435fd1c4b0145ab52d2192a842ec0b85927c1dd97bf62a"
+        },
+        "start_state": "本镜机械动作的起始工况",
+        "end_state": "在台架上展示的定性输出",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "clear",
+        "start_frame": 1416,
+        "end_frame": 1792,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "98ee61cc7f77fee20e435fd1c4b0145ab52d2192a842ec0b85927c1dd97bf62a"
+        },
+        "start_state": "本镜机械动作的起始工况",
+        "end_state": "在台架上展示的定性输出",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "strike",
+        "start_frame": 1792,
+        "end_frame": 2009,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "98ee61cc7f77fee20e435fd1c4b0145ab52d2192a842ec0b85927c1dd97bf62a"
+        },
+        "start_state": "本镜机械动作的起始工况",
+        "end_state": "在台架上展示的定性输出",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "replay",
+        "start_frame": 2009,
+        "end_frame": 2364,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "98ee61cc7f77fee20e435fd1c4b0145ab52d2192a842ec0b85927c1dd97bf62a"
+        },
+        "start_state": "本镜机械动作的起始工况",
+        "end_state": "在台架上展示的定性输出",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "drill",
+        "start_frame": 2364,
+        "end_frame": 2670,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "98ee61cc7f77fee20e435fd1c4b0145ab52d2192a842ec0b85927c1dd97bf62a"
+        },
+        "start_state": "本镜机械动作的起始工况",
+        "end_state": "在台架上展示的定性输出",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "lever",
+        "start_frame": 2670,
+        "end_frame": 3069,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "98ee61cc7f77fee20e435fd1c4b0145ab52d2192a842ec0b85927c1dd97bf62a"
+        },
+        "start_state": "本镜机械动作的起始工况",
+        "end_state": "在台架上展示的定性输出",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "energy",
+        "start_frame": 3069,
+        "end_frame": 3448,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "98ee61cc7f77fee20e435fd1c4b0145ab52d2192a842ec0b85927c1dd97bf62a"
+        },
+        "start_state": "本镜机械动作的起始工况",
+        "end_state": "在台架上展示的定性输出",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "reverse",
+        "start_frame": 3448,
+        "end_frame": 4023,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "98ee61cc7f77fee20e435fd1c4b0145ab52d2192a842ec0b85927c1dd97bf62a"
+        },
+        "start_state": "本镜机械动作的起始工况",
+        "end_state": "在台架上展示的定性输出",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "clamp",
+        "start_frame": 4023,
+        "end_frame": 4400,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "98ee61cc7f77fee20e435fd1c4b0145ab52d2192a842ec0b85927c1dd97bf62a"
+        },
+        "start_state": "本镜机械动作的起始工况",
+        "end_state": "在台架上展示的定性输出",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "friction",
+        "start_frame": 4400,
+        "end_frame": 4651,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "98ee61cc7f77fee20e435fd1c4b0145ab52d2192a842ec0b85927c1dd97bf62a"
+        },
+        "start_state": "本镜机械动作的起始工况",
+        "end_state": "在台架上展示的定性输出",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      },
+      {
+        "id": "click",
+        "start_frame": 4651,
+        "end_frame": 5205,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "98ee61cc7f77fee20e435fd1c4b0145ab52d2192a842ec0b85927c1dd97bf62a"
+        },
+        "start_state": "本镜机械动作的起始工况",
+        "end_state": "在台架上展示的定性输出",
+        "curve": "逐帧求值",
+        "constraints": "范围见 research.md"
+      }
+    ]
+  },
+  "creative": {
+    "phenomenon": "套筒白线由连续转动变成跳动",
+    "question": "螺母一贴钢板，扳手为什么就开始敲？",
+    "decision": "跟住白线和声音，拆开同一次动作，再回到紧固工位。",
+    "research": {
+      "path": "research.md",
+      "sha256": "e795951a55dde487794922bafa7a44915b25b3a7f6924bb153942af74d8ee204"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "62a538c1c1638b204aa04756420da61a3273a871010ac4c3e7876ecf1c15e43b"
+    }
+  },
+  "speech_clock": "measured",
+  "sounds": [
+    {
+      "id": "motor-forward",
+      "action_id": "opening",
+      "start_frame": 1,
+      "end_frame": 67,
+      "kind": "mesh",
+      "event": "套筒由电机连续驱动",
+      "sample": {
+        "path": "productions/impact-wrench/motor-forward.wav",
+        "sha256": "8fb9dad79434166c5e3809a137e13a7e7aae0c60e9be70fdd344d85ebdb26e2f"
+      },
+      "witness": {
+        "channel": "review.driven.angle",
+        "previous_range": [
+          -4.70001,
+          -4.699990000000001
+        ],
+        "range": [
+          -4.553592554517134,
+          -4.553572554517134
+        ]
+      }
+    },
+    {
+      "id": "first-impacts",
+      "action_id": "opening",
+      "start_frame": 36,
+      "end_frame": 70,
+      "kind": "impact",
+      "event": "锤撞砧，白线跳格",
+      "sample": {
+        "path": "productions/impact-wrench/first-impacts.wav",
+        "sha256": "ea26d5ffda218776b80c291b4533b4854aa84160fd2ffc8af8f340de5580a768"
+      },
+      "witness": {
+        "channel": "review.driven.angle",
+        "previous_range": [
+          -1e-05,
+          1e-05
+        ],
+        "range": [
+          0.18999,
+          0.19001
+        ]
+      }
+    },
+    {
+      "id": "opening-replay",
+      "action_id": "opening",
+      "start_frame": 204,
+      "end_frame": 275,
+      "kind": "impact",
+      "event": "慢放回看白线跳格",
+      "sample": {
+        "path": "productions/impact-wrench/opening-replay.wav",
+        "sha256": "4b2d2c6803e222ce6e7399691db0c570927f8f4359129c30d1c6804471602316"
+      },
+      "witness": {
+        "channel": "review.driven.angle",
+        "previous_range": [
+          -1e-05,
+          1e-05
+        ],
+        "range": [
+          0.18999,
+          0.19001
+        ]
+      }
+    },
+    {
+      "id": "opening-detail",
+      "action_id": "opening",
+      "start_frame": 307,
+      "end_frame": 426,
+      "kind": "impact",
+      "event": "慢放回看白线跳格",
+      "sample": {
+        "path": "productions/impact-wrench/opening-detail.wav",
+        "sha256": "42863d5ac7c43cae2de016a3760aac9c9fdb01a8876dad20123da4f4cf75e532"
+      },
+      "witness": {
+        "channel": "review.driven.angle",
+        "previous_range": [
+          -1e-05,
+          1e-05
+        ],
+        "range": [
+          0.003688280455561612,
+          0.003708280455561612
+        ]
+      }
+    },
+    {
+      "id": "one-collision",
+      "action_id": "strike",
+      "start_frame": 1929,
+      "end_frame": 1933,
+      "kind": "impact",
+      "event": "锤回到工作平面，侧向撞击砧",
+      "sample": {
+        "path": "productions/impact-wrench/one-collision.wav",
+        "sha256": "f1e8f75e367b988e6155ca6fbfb73596ab6544a5d6e678fde1dcf52c4c430d51"
+      },
+      "witness": {
+        "channel": "review.ball_cam.output",
+        "previous_range": [
+          -4.376517947207832e-06,
+          4.376517947207832e-06
+        ],
+        "range": [
+          1.3129553841623495e-05,
+          2.188258973603916e-05
+        ]
+      }
+    },
+    {
+      "id": "hammer-at-speed",
+      "action_id": "replay",
+      "start_frame": 2023,
+      "end_frame": 2083,
+      "kind": "impact",
+      "event": "原速锤砧接触",
+      "sample": {
+        "path": "productions/impact-wrench/hammer-at-speed.wav",
+        "sha256": "f5a72920ae80569858739a9f59b0ed9b5137099a158f616c2f4bcf3d3bf79c99"
+      },
+      "witness": {
+        "channel": "review.driven.angle",
+        "previous_range": [
+          0.18999,
+          0.19001
+        ],
+        "range": [
+          0.37999,
+          0.38001
+        ]
+      }
+    },
+    {
+      "id": "axial-strokes",
+      "action_id": "drill",
+      "start_frame": 2365,
+      "end_frame": 2431,
+      "kind": "impact",
+      "event": "钻头沿自身轴线向墙面敲击",
+      "sample": {
+        "path": "productions/impact-wrench/axial-strokes.wav",
+        "sha256": "fd38a11208f73ac2790e02722a9a34ef496c66eb652ea583aeca02c010edfd28"
+      },
+      "witness": {
+        "channel": "review.drill.stroke",
+        "previous_range": [
+          -1e-05,
+          1e-05
+        ],
+        "range": [
+          0.07892769085249775,
+          0.07894769085249774
+        ]
+      }
+    },
+    {
+      "id": "mallet-on-handle",
+      "action_id": "lever",
+      "start_frame": 2961,
+      "end_frame": 2967,
+      "kind": "impact",
+      "event": "锤敲在柄端",
+      "sample": {
+        "path": "productions/impact-wrench/mallet-on-handle.wav",
+        "sha256": "fd6a7a9e6dee51642ed59fa267b46a3aedea40119d1c97f301b67c63f53e0df3"
+      },
+      "witness": {
+        "channel": "review.lever.angle",
+        "previous_range": [
+          0.56999,
+          0.5700099999999999
+        ],
+        "range": [
+          0.5774721667251475,
+          0.5774921667251474
+        ]
+      }
+    },
+    {
+      "id": "breakaway-impacts",
+      "action_id": "reverse",
+      "start_frame": 3656,
+      "end_frame": 3709,
+      "kind": "impact",
+      "event": "反向敲击使螺母松脱",
+      "sample": {
+        "path": "productions/impact-wrench/breakaway-impacts.wav",
+        "sha256": "db41e4fb2329f2032985925422fce408687806286237bafca85e314d48cbbf02"
+      },
+      "witness": {
+        "channel": "review.driven.angle",
+        "previous_range": [
+          1.70999,
+          1.71001
+        ],
+        "range": [
+          1.5675819600349672,
+          1.5676019600349673
+        ]
+      }
+    },
+    {
+      "id": "motor-after-release",
+      "action_id": "reverse",
+      "start_frame": 3706,
+      "end_frame": 3760,
+      "kind": "release",
+      "event": "白线恢复连续反转",
+      "sample": {
+        "path": "productions/impact-wrench/motor-after-release.wav",
+        "sha256": "26a6795f643623657e28716a58073836feb37fe71319fe013916ffd33fa6d73e"
+      },
+      "witness": {
+        "channel": "review.driven.angle",
+        "previous_range": [
+          -0.7386564763280202,
+          -0.7386364763280203
+        ],
+        "range": [
+          -0.7908711618920061,
+          -0.7908511618920062
+        ]
+      }
+    },
+    {
+      "id": "equal-impact-count",
+      "action_id": "friction",
+      "start_frame": 4437,
+      "end_frame": 4474,
+      "kind": "impact",
+      "event": "对照图中同样三次冲击带来不同的螺栓伸长",
+      "sample": {
+        "path": "productions/impact-wrench/equal-impact-count.wav",
+        "sha256": "ccd6dc46d3b2eb707b9708e4dad4babd05f78d010c513219ccb5537323110dc9"
+      },
+      "witness": {
+        "channel": "review.clamp.stretch",
+        "previous_range": [
+          -1e-05,
+          1e-05
+        ],
+        "range": [
+          0.0009416049382716107,
+          0.0009616049382716107
+        ]
+      }
+    },
+    {
+      "id": "set-torque",
+      "action_id": "click",
+      "start_frame": 5178,
+      "end_frame": 5181,
+      "kind": "latch",
+      "event": "扭矩扳手的柄部释放一次",
+      "sample": {
+        "path": "productions/impact-wrench/set-torque.wav",
+        "sha256": "f7dc50066111193c93d58310627a28632f8f47768564c68ec162aeb32e447c45"
+      },
+      "witness": {
+        "channel": "review.click.release",
+        "previous_range": [
+          -1e-05,
+          1e-05
+        ],
+        "range": [
+          0.03299,
+          0.033010000000000005
+        ]
+      }
+    }
+  ]
+}

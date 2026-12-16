@@ -4,9 +4,11 @@ import argparse
 import json
 import math
 from pathlib import Path
+from shutil import which
 from tempfile import TemporaryDirectory
+from time import monotonic
 
-from scripts.common import digest, probe, run
+from scripts.common import digest, filehash, probe, run, writejson
 from . import joint_timeline as joint
 from .growth import (CONTENT_REVIEW_FIELDS, OPENING_CONTEXT_QUESTIONS, OPENING_GOAL_SECONDS,
                      OPPORTUNITIES, opening_goals)
@@ -74,28 +76,57 @@ def opening_analysis(path, *, expected_sha=None):
     return analysis
 
 
-def _encode_playback(analysis, target, video_options, *, audio_codec='aac'):
+def ffmpeg_identity():
+    executable = which('ffmpeg')
+    if executable is None:
+        raise FileNotFoundError('ffmpeg')
+    encoder = Path(executable).resolve()
+    stat = encoder.stat()
+    return [str(encoder), stat.st_size, stat.st_mtime_ns]
+
+
+def _encode_playback(analysis, directory, video_options, *, audio_codec='aac'):
     """Keep the displayed picture, selected dialogue and soft subtitles together."""
-    directory = target.parent
-    directory.mkdir(parents=True, exist_ok=True)
+    from .workflow import lock
+
+    started = monotonic()
+    directory = Path(directory).resolve()
     media = analysis['media']
-    path = joint.bound(media)
     mapping = ['-map', f"0:{analysis['picture_stream']}"]
     audio = analysis['audio_stream']
     if audio is not None:
         mapping.extend(['-map', f'0:{audio}'])
     for stream in analysis['subtitle_streams']:
         mapping.extend(['-map', f'0:{stream}'])
-    with TemporaryDirectory(dir=directory) as staging:
-        clip = Path(staging) / target.name
-        run(['ffmpeg', '-v', 'error', '-xerror', '-i', path, *mapping, *video_options,
-             '-c:v', 'libx264', '-crf', '17', '-c:a', audio_codec, '-c:s', 'copy',
-             '-movflags', '+faststart', clip])
-        run(['ffmpeg', '-v', 'error', '-xerror', '-i', clip, '-map', '0:v:0',
-             '-map', '0:a:0?', '-f', 'null', '-'])
-        joint.bound(media)
-        clip.replace(target)
-    return joint.binding(target)
+    encoder = ffmpeg_identity()
+    options = [*mapping, *video_options, '-c:v', 'libx264', '-crf', '17', '-c:a',
+               audio_codec, '-c:s', 'copy', '-movflags', '+faststart']
+    key = {'version': 1, 'source_sha256': media['sha256'], 'options': options,
+           'encoder': encoder}
+    target = directory / f"playback-{digest(key)}.mp4"
+    receipt = target.with_suffix('.json')
+    with lock(target.with_suffix('.lock'), wait=True):
+        path = joint.bound(media)
+        try:
+            record = json.loads(receipt.read_text())
+            if record['key'] == key and filehash(target) == record['sha256']:
+                return {'path': str(target), 'sha256': record['sha256'], 'cache_hit': True,
+                        'wall_seconds': round(monotonic() - started, 3)}
+        except (OSError, ValueError, KeyError, TypeError):
+            pass
+        with TemporaryDirectory(dir=directory) as staging:
+            clip = Path(staging) / target.name
+            run([encoder[0], '-v', 'error', '-xerror', '-i', path, *options, clip])
+            run([encoder[0], '-v', 'error', '-xerror', '-i', clip, '-map', '0:v:0',
+                 '-map', '0:a:0?', '-f', 'null', '-'])
+            joint.bound(media)
+            sha = filehash(clip)
+            staged_receipt = clip.with_suffix('.json')
+            writejson(staged_receipt, {'key': key, 'sha256': sha})
+            clip.replace(target)
+            staged_receipt.replace(receipt)
+    return {'path': str(target), 'sha256': sha, 'cache_hit': False,
+            'wall_seconds': round(monotonic() - started, 3)}
 
 
 def extract_opening(analysis, directory, *, through=None):
@@ -106,19 +137,27 @@ def extract_opening(analysis, directory, *, through=None):
             raise ValueError('--through must give positive finite seconds')
         windows['through'] = through
         analysis['through'] = {'time_range': [0, min(through, analysis['picture_duration'])]}
-    media = analysis['media']
-    for key, seconds in windows.items():
+    for key in windows:
         end = analysis[key]['time_range'][1]
-        target = directory / f"{Path(media['path']).stem}-{media['sha256'][:16]}-{seconds:g}s.mp4"
         # Use the input clock and accurate encoding rather than keyframe-only stream copy.
-        analysis[key]['playback'] = _encode_playback(analysis, target, ['-t', str(end)])
+        analysis[key]['playback'] = _encode_playback(analysis, directory, ['-t', str(end)])
+
+
+def extract_ranges(analysis, directory, ranges):
+    """Extract only the requested windows, using the source MP4 clock."""
+    for start, end in ranges:
+        if not 0 <= start < end <= analysis['picture_duration']:
+            raise ValueError('Review range must be within the picture duration')
+    analysis['ranges'] = [
+        {'time_range': [start, end], 'playback': _encode_playback(
+            analysis, directory, [*(['-ss', str(start)] if start else []), '-t', str(end - start)])}
+        for start, end in ranges
+    ]
 
 
 def extract_phone_preview(analysis, directory):
     """Create a full playback proxy for checking composition at a narrow display size."""
-    media = analysis['media']
-    target = directory / f"{Path(media['path']).stem}-{media['sha256'][:16]}-phone.mp4"
-    playback = _encode_playback(analysis, target, ['-vf', 'scale=384:-2', '-fps_mode', 'passthrough'],
+    playback = _encode_playback(analysis, directory, ['-vf', 'scale=384:-2', '-fps_mode', 'passthrough'],
                                 audio_codec='copy')
     picture = next(row for row in probe(playback['path'])['streams'] if row['codec_type'] == 'video')
     analysis['phone_preview'] = {
@@ -135,8 +174,7 @@ def producer_preview(path, directory, *, cut_points=None, direction=None, ending
     if ending_start_frame is not None:
         sha = analysis['media']['sha256']
         start = ending_start_frame / joint.FPS
-        target = directory / f'ending-{ending_start_frame:06d}-{sha[:16]}.mp4'
-        playback = _encode_playback(analysis, target, ['-ss', str(start)])
+        playback = _encode_playback(analysis, directory, ['-ss', str(start)])
         analysis['ending'] = {
             'time_range': [start, analysis['picture_duration']],
             'source_sha256': sha, 'playback': playback,
@@ -148,9 +186,8 @@ def producer_preview(path, directory, *, cut_points=None, direction=None, ending
         for cut in cut_points:
             _, frame = cut['frames']
             start, end = max(0, frame - 30), min(frame_count, frame + 30)
-            target = directory / f'cut-{frame:06d}-{sha[:16]}.mp4'
             playback = _encode_playback(
-                analysis, target, ['-ss', str(start / joint.FPS), '-t', str((end - start) / joint.FPS)])
+                analysis, directory, ['-ss', str(start / joint.FPS), '-t', str((end - start) / joint.FPS)])
             windows.append(dict(cut, source_sha256=sha, frame_range=[start, end], playback=playback))
         analysis['cut_windows'] = windows
     if direction:
@@ -164,8 +201,7 @@ def producer_preview(path, directory, *, cut_points=None, direction=None, ending
                 if supporting:
                     start = min(start, *(row['time_range'][0] for row in supporting))
                     end = max(end, *(row['time_range'][1] for row in supporting))
-                target = directory / f"discovery-{len(discoveries):03d}-{analysis['media']['sha256'][:16]}.mp4"
-                playback = _encode_playback(analysis, target, [
+                playback = _encode_playback(analysis, directory, [
                     '-ss', str(start), '-t', str(end - start), '-vf', 'scale=640:-2',
                 ])
                 discoveries.append(dict(finding, shot_id=shot['shot_id'], playback=playback,
@@ -388,6 +424,9 @@ def opening_arguments(parser):
     parser.add_argument('--sha256', help='Require this source version')
     parser.add_argument('--clips', type=Path, help='Write playable two-, five- and ten-second excerpts')
     parser.add_argument('--phone-preview', type=Path, help='Write full playback at 384 pixels wide')
+    parser.add_argument('--range-clips', type=Path, help='Write only the requested time windows here')
+    parser.add_argument('--range', nargs=2, type=float, action='append', metavar=('START', 'END'),
+                        help='Source MP4 time window in seconds, repeatable with --range-clips')
     parser.add_argument('--through', type=float, help='With --clips, also export through this observation time')
     parser.add_argument('--review', type=Path, help='Import a timed editorial observation for these exact bytes')
     parser.add_argument('--music-bed', type=Path, help='Compare decoded cuts with the source constant music bed')
@@ -398,6 +437,10 @@ def run_opening(args):
     from .video_review import write_report
 
     report = opening_analysis(args.media, expected_sha=args.sha256)
+    if bool(args.range_clips) != bool(args.range):
+        raise ValueError('--range and --range-clips must be used together')
+    if args.range:
+        extract_ranges(report, args.range_clips, args.range)
     if args.review:
         authored = json.loads(args.review.read_text())
         for key, observation in opening_review(authored, report['media'], report['picture_duration']).items():
