@@ -12,6 +12,7 @@ import re
 import shutil
 import signal
 import subprocess
+import sys
 import tempfile
 import time
 
@@ -112,18 +113,28 @@ def blender_slot():
         yield handle
 
 
-def wait_for_blender(process, timeout):
+def wait_for_blender(process, timeout, *, progress_logs=()):
     guard = active_budget.get()
-    if guard is None:
+    if guard is None and not progress_logs:
         return process.wait(timeout=timeout)
     deadline = time.monotonic() + timeout
+    sizes = [path.stat().st_size for path in progress_logs]
     while True:
-        guard.check()
+        if guard:
+            guard.check()
         remaining = deadline - time.monotonic()
         if remaining <= 0:
-            raise subprocess.TimeoutExpired(process.args, timeout)
+            if not progress_logs:
+                raise subprocess.TimeoutExpired(process.args, timeout)
+            current = [path.stat().st_size for path in progress_logs]
+            activity = 'logs advanced' if current != sizes else 'no new log output'
+            print(f'Blender still running after a {timeout:g}s interval ({activity}). '
+                  f'Progress log: {progress_logs[0]}', file=sys.stderr, flush=True)
+            sizes = current
+            deadline = time.monotonic() + timeout
+            remaining = timeout
         try:
-            return process.wait(timeout=min(0.25, remaining))
+            return process.wait(timeout=min(0.25, remaining) if guard else remaining)
         except subprocess.TimeoutExpired:
             continue
 
@@ -245,7 +256,7 @@ def _markers(stdout):
 
 
 def run_blender(args, *, name='blender', log=None, directory=None, timeout=None,
-                cwd=ROOT, background=True, allow_failure=False, engine=None):
+                cwd=ROOT, background=True, allow_failure=False, engine=None, progress_only=False):
     """Return a persisted attempt receipt. Negative exits retain the raw signal."""
     if timeout is None:
         timeout = float(os.environ.get('MVN_BLENDER_TIMEOUT_SECONDS', '3600'))
@@ -279,7 +290,8 @@ def run_blender(args, *, name='blender', log=None, directory=None, timeout=None,
                                            stdout=out, stderr=err, process_group=0,
                                            pass_fds=(slot.fileno(),))
                 try:
-                    returncode = wait_for_blender(process, timeout)
+                    returncode = wait_for_blender(process, timeout,
+                                                  progress_logs=(stdout, stderr) if progress_only else ())
                 except subprocess.TimeoutExpired:
                     timed_out = True
                 except (RuntimeError, KeyboardInterrupt) as error:
@@ -306,7 +318,8 @@ def run_blender(args, *, name='blender', log=None, directory=None, timeout=None,
     result = dict(name=name, command=command, pid=process.pid if process else None,
                   status='CANCELLED' if cancellation else 'TIMEOUT' if timed_out else 'PASS' if returncode == 0 else 'FAIL',
                   returncode=returncode, signal=native_signal, process_crash=bool(native_signal and not timed_out and not cancellation),
-                  duration_seconds=round(time.monotonic() - monotonic, 3), timeout_seconds=timeout,
+                  duration_seconds=round(time.monotonic() - monotonic, 3),
+                  timeout_seconds=None if progress_only else timeout,
                   blender_version=next((m.get('version') for m in markers if m.get('version')),
                                        version.group(1) if version else None),
                   engine=probe.get('engine', engine), events=markers, environment=environment,

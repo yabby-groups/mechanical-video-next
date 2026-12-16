@@ -111,14 +111,18 @@ def write(path, value):
 
 
 @contextmanager
-def lock(path, wait=False):
+def lock(path, wait=False, *, waiting=None):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open('a') as handle:
         try:
-            fcntl.flock(handle, fcntl.LOCK_EX | (0 if wait else fcntl.LOCK_NB))
+            fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
-            raise RuntimeError('Resource already locked: ' + str(path))
+            if not wait:
+                raise RuntimeError('Resource already locked: ' + str(path)) from None
+            if waiting:
+                print(f'{waiting}. Waiting for {path}', file=sys.stderr, flush=True)
+            fcntl.flock(handle, fcntl.LOCK_EX)
         try:
             yield
         finally:
