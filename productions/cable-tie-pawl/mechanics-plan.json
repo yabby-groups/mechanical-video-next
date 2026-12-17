@@ -1,0 +1,108 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "80f80d2b249c1a87aa1e22ced1e6671a3cb2827a0a13e7255ea4df5654d02c99"
+  },
+  "verifier_sha256": "f301fe6cca819d1f052ebbbf319218f49a0b13650087527e740bc84a1b0d4a30",
+  "presentation": {
+    "8f61264e5f1385ae481185edf8f4a2f96ffe9c19c162d3dca37a5fdab4d49364": {
+      "1": "按时序检查导出成片的剖视镜头抽帧。斜面顶起卡舌，两次越齿后分别在约 16.333 秒和 21.567 秒回到齿槽。浅蓝标记齿反向移动，在约 29.967 至 30.200 秒以陡面贴住卡舌并停住。接触面清楚可见，字幕未遮挡。"
+    }
+  },
+  "claims": {
+    "lock": {
+      "quote": "斜面顶开、越齿回落、反拉贴住陡面",
+      "source": "https://uk.rs-online.com/web/content/discovery/ideas-and-advice/cable-ties-guide",
+      "expectation": "卡舌两次被带齿抬起并回落。反拉后标记齿陡面与卡舌轴向贴合，且高度有重叠。"
+    }
+  },
+  "shots": {
+    "21824312a3bb6809c2cdc3ed73a3576b13e255e42fedc1c2c9ea2714220f0d6a": {
+      "kind": "exterior",
+      "basis": "工作台上的线束与扎带外观。剖视镜头展示内部接触。"
+    },
+    "23df711efbedb3ae760371086651ee24496639c29971d3d93a619762f8ddf48a": {
+      "kind": "core",
+      "relations": {
+        "lock": {
+          "channels": [
+            "lift",
+            "gap",
+            "overlap"
+          ],
+          "events": [
+            {
+              "window": [
+                278,
+                297
+              ],
+              "ranges": {
+                "lift": [
+                  0.2,
+                  0.29
+                ]
+              }
+            },
+            {
+              "window": [
+                297,
+                309
+              ],
+              "ranges": {
+                "lift": [
+                  -0.028,
+                  0.06
+                ]
+              }
+            },
+            {
+              "window": [
+                435,
+                454
+              ],
+              "ranges": {
+                "lift": [
+                  0.2,
+                  0.29
+                ]
+              }
+            },
+            {
+              "window": [
+                454,
+                466
+              ],
+              "ranges": {
+                "lift": [
+                  -0.028,
+                  0.06
+                ]
+              }
+            },
+            {
+              "window": [
+                706,
+                736
+              ],
+              "ranges": {
+                "gap": [
+                  -1e-05,
+                  1e-05
+                ],
+                "overlap": [
+                  0.27,
+                  0.33
+                ]
+              },
+              "hold_frames": 8
+            }
+          ]
+        }
+      }
+    },
+    "cc4bd64372904be75c9f6c48ccbca4446ca82ba8a4fa3e9da90bb2c299b0473b": {
+      "kind": "exterior",
+      "basis": "工作台上的线束与扎带外观。剖视镜头展示内部接触。"
+    }
+  }
+}
