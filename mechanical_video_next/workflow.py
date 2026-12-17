@@ -4036,7 +4036,7 @@ def main():
                          help='Preview pictures intersecting these episode seconds')
     p.add_argument('--preview-review-material', action='store_true',
                    help='Create audience playback materials with a full --preview-shots preview')
-    p.add_argument('--allow-short', action='store_true', help='Honor an explicitly requested short episode')
+    p.add_argument('--allow-short', action='store_true', help='Compatibility flag. Episodes follow the authored edit length.')
     p = sub.add_parser('migrate-3d', help='Explicit in-place migration of an undelivered task; preserve all assets and history')
     p.add_argument('task',type=Path)
     p.add_argument('--reason',required=True)

@@ -120,7 +120,6 @@ class FormalDurationTests(unittest.TestCase):
         preview.assert_not_called()
         self.assertEqual(assemble.call_count, 1)
         self.assertIsNone(assemble.call_args.kwargs['preview_shots'])
-        self.assertEqual(assemble.call_args.kwargs['duration_policy'], {})
 
     def test_encoded_short_formal_media_passes_existing_quality_checks(self):
         from scripts.produce import validate_video

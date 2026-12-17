@@ -15,10 +15,6 @@ from mechanical_video_next import episode_evidence, pacing, video_review, visual
 from mechanical_video_next.audio_acceptance import decode_aac, verified_cosyvoice_sentence
 from mechanical_video_next.blender_runtime import BlenderFailure, blender_executable, run_blender
 from mechanical_video_next.director_audio import aac_hash, mux_picture
-from mechanical_video_next.production_contract import (
-    FORMAL_DURATION_FIELD, FORMAL_DURATION_VERSION,
-    validate_formal_duration,
-)
 from mechanical_video_next.remotion_build import VISUAL_SOURCES, render
 from mechanical_video_next.visual_narrative import validate_graphic
 from mechanical_video_next.workflow import lock
@@ -1090,7 +1086,7 @@ def review_export(candidate, episode, edit, pictures, speech, props, public, *, 
     return report
 
 
-def assemble(episode, edit, pictures, speech, work, *, preview_shots=None, duration_policy=None,
+def assemble(episode, edit, pictures, speech, work, *, preview_shots=None,
              coverage=None, mechanical_plan=None, document=None, measured=None, counts=None,
              production_stats=None, coverage_issues=()):
     public = ROOT / 'remotion/public/cache'
@@ -1135,8 +1131,6 @@ def assemble(episode, edit, pictures, speech, work, *, preview_shots=None, durat
             candidate = Path(staging) / output.name
             mux_picture(intermediate, track, candidate, encoded=True)
             video = joint.validate_rendered_film(candidate, {'frame_count': props['frameCount']})
-            if duration_policy is not None and preview_shots is None:
-                validate_formal_duration(duration_policy, float(video['duration']))
             audio_sha256 = aac_hash(candidate)
             if audio_sha256 != aac_hash(track):
                 raise ValueError('MP4 audio differs from the encoded episode mix')
@@ -1397,7 +1391,6 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
             raise ValueError('An episode needs original 3D shots for its mechanical content')
     if preview_shots is not None and not 1 <= preview_shots <= len(edit['shots']):
         raise ValueError('preview_shots must select a nonempty prefix of the episode')
-    duration_policy = {} if allow_short or document is not None else {FORMAL_DURATION_FIELD: FORMAL_DURATION_VERSION}
     baseline = []
     if document is not None and edit_file not in (None, 'edit.json') and (episode / 'edit.json').is_file():
         original = json.loads((episode / 'edit.json').read_text(encoding='utf-8'))
@@ -1425,8 +1418,6 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
                                    if row['start_sample'] < slot['end_frame'] * joint.SAMPLES_PER_FRAME
                                    and row['end_sample'] > slot['start_frame'] * joint.SAMPLES_PER_FRAME)
                          for slot in slots]
-        if preview_shots is None:
-            validate_formal_duration(duration_policy, sum(counts) / FPS)
         selected = dict(edit, shots=cuts[:preview_shots])
         if visual_pipeline == 3:
             selected['visual_pipeline'] = visual_pipeline
@@ -1454,7 +1445,7 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
         pictures = picture_sources(episode, speech, work, shots=selected['shots'],
                                    preview_step=step, coverage=coverage, stats=stats, **joint_args)
         return assemble(episode, selected, pictures, speech, assembly, preview_shots=preview_shots,
-                        duration_policy=duration_policy, coverage=coverage, mechanical_plan=plan,
+                        coverage=coverage, mechanical_plan=plan,
                         document=document, measured=measured, counts=counts,
                         production_stats=list(stats.values()), coverage_issues=missing)
 
