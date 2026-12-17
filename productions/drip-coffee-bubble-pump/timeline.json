@@ -1,0 +1,799 @@
+{
+  "plan": {
+    "frame_count": 3742,
+    "shots": [
+      {
+        "id": "pour",
+        "scene_id": "pour",
+        "start_frame": 0,
+        "end_frame": 151,
+        "source_start_frame": 0,
+        "action_views": {
+          "pour": 0
+        }
+      },
+      {
+        "id": "first-spray",
+        "scene_id": "first-spray",
+        "start_frame": 151,
+        "end_frame": 247,
+        "source_start_frame": 0,
+        "action_views": {
+          "first-spray": 0
+        }
+      },
+      {
+        "id": "rise",
+        "scene_id": "rise",
+        "start_frame": 247,
+        "end_frame": 400,
+        "source_start_frame": 0,
+        "action_views": {
+          "rise": 0
+        }
+      },
+      {
+        "id": "feed",
+        "scene_id": "feed",
+        "start_frame": 400,
+        "end_frame": 592,
+        "source_start_frame": 0,
+        "action_views": {
+          "feed": 0
+        }
+      },
+      {
+        "id": "boil",
+        "scene_id": "boil",
+        "start_frame": 592,
+        "end_frame": 1034,
+        "source_start_frame": 0,
+        "action_views": {
+          "boil": 0
+        }
+      },
+      {
+        "id": "fork",
+        "scene_id": "fork",
+        "start_frame": 1034,
+        "end_frame": 1288,
+        "source_start_frame": 0,
+        "action_views": {
+          "fork": 0
+        }
+      },
+      {
+        "id": "valve",
+        "scene_id": "valve",
+        "start_frame": 1288,
+        "end_frame": 1725,
+        "source_start_frame": 0,
+        "action_views": {
+          "valve": 0
+        }
+      },
+      {
+        "id": "repeat",
+        "scene_id": "repeat",
+        "start_frame": 1725,
+        "end_frame": 2455,
+        "source_start_frame": 0,
+        "action_views": {
+          "repeat": 0
+        }
+      },
+      {
+        "id": "filter",
+        "scene_id": "filter",
+        "start_frame": 2455,
+        "end_frame": 2923,
+        "source_start_frame": 0,
+        "action_views": {
+          "filter": 0
+        }
+      },
+      {
+        "id": "afterdrip",
+        "scene_id": "afterdrip",
+        "start_frame": 2923,
+        "end_frame": 3236,
+        "source_start_frame": 0,
+        "action_views": {
+          "afterdrip": 0
+        }
+      },
+      {
+        "id": "answer",
+        "scene_id": "answer",
+        "start_frame": 3236,
+        "end_frame": 3742,
+        "source_start_frame": 0
+      }
+    ],
+    "narration": [
+      {
+        "id": "coffee-01",
+        "text": "给滴滤咖啡机倒一壶冷水。",
+        "start_frame": 11,
+        "deadline_frame": 79,
+        "knowledge_ids": [
+          "coffee-01"
+        ],
+        "subtitle_audio_sha256": "932a61f0fdb422cc9e2bfe2e63bad18d1389062d78cee7cc62801c531f1ec5a7"
+      },
+      {
+        "id": "coffee-02",
+        "text": "水先钻到机器底下，可第一股热水，偏偏从咖啡粉上面冒出来。",
+        "start_frame": 82,
+        "deadline_frame": 268,
+        "knowledge_ids": [
+          "coffee-02"
+        ],
+        "subtitle_audio_sha256": "7c67975cfcd4a6d84bc1d34a13e33ec3b33be0c2f19db542fb324104a2c98ac8",
+        "subtitles": [
+          {
+            "text": "水先钻到机器底下，可第一股热水，",
+            "offset_samples": 0
+          },
+          {
+            "text": "偏偏从咖啡粉上面冒出来。",
+            "offset_samples": 178560
+          }
+        ]
+      },
+      {
+        "id": "coffee-03",
+        "text": "水箱和滤杯之间这段上坡，谁替水爬的？",
+        "start_frame": 271,
+        "deadline_frame": 395,
+        "knowledge_ids": [
+          "coffee-03"
+        ],
+        "subtitle_audio_sha256": "c47e1ce1baed123b92333453170eab7557cdaf316a29abe7c4330bbbc8d38ea3"
+      },
+      {
+        "id": "coffee-04",
+        "text": "顺着水箱底下那根软管往里看。",
+        "start_frame": 404,
+        "deadline_frame": 487,
+        "knowledge_ids": [
+          "coffee-04"
+        ],
+        "subtitle_audio_sha256": "b66ae56199e8f8269936240b211b23c5b746979890590a8e96d04be5c1fc7de6"
+      },
+      {
+        "id": "coffee-05",
+        "text": "水先靠重力，流进底座的加热管。",
+        "start_frame": 490,
+        "deadline_frame": 594,
+        "knowledge_ids": [
+          "coffee-05"
+        ],
+        "subtitle_audio_sha256": "2d68a2450b49f9192ff56777cdab31d230b98f333896a5a1c3e7cfea32502276"
+      },
+      {
+        "id": "coffee-06",
+        "text": "贴着管壁的水热起来，管里冒出一个蒸汽泡。",
+        "start_frame": 597,
+        "deadline_frame": 768,
+        "knowledge_ids": [
+          "coffee-06"
+        ],
+        "subtitle_audio_sha256": "50e15472f41a72336c0d918ca8e341da1a07d5e7673f750c0ada4c8584a68915"
+      },
+      {
+        "id": "coffee-07",
+        "text": "看泡前面那截水。",
+        "start_frame": 771,
+        "deadline_frame": 817,
+        "knowledge_ids": [
+          "coffee-07"
+        ],
+        "subtitle_audio_sha256": "a7fab2e1d1cc80d19aceb7f5431624493a4667ba96685cdc6b61607fc807e307"
+      },
+      {
+        "id": "coffee-08",
+        "text": "气泡在窄管里胀大，水就被往前推，沿着竖管升了一截。",
+        "start_frame": 820,
+        "deadline_frame": 1028,
+        "knowledge_ids": [
+          "coffee-08"
+        ],
+        "subtitle_audio_sha256": "88b718f92000915a210024d9db154cea1984ff08c0e37b682ff737e13f883a22"
+      },
+      {
+        "id": "coffee-09",
+        "text": "可气泡膨胀时，前后两边的水都受推。",
+        "start_frame": 1037,
+        "deadline_frame": 1151,
+        "knowledge_ids": [
+          "coffee-09"
+        ],
+        "subtitle_audio_sha256": "18b3acb0abd1abe4e2fe677bf1418fee9c9c98b33c524c65a7e46c1eecf333b9"
+      },
+      {
+        "id": "coffee-10",
+        "text": "往前得爬高，往回就能回水箱，凭什么偏要往前？",
+        "start_frame": 1154,
+        "deadline_frame": 1289,
+        "knowledge_ids": [
+          "coffee-10"
+        ],
+        "subtitle_audio_sha256": "6fa74ebf17f84c6d02d4f5f2571178a207f00c897dc16471b0a3117310192d3a"
+      },
+      {
+        "id": "coffee-11",
+        "text": "拦在进水口的是一只止回阀。",
+        "start_frame": 1292,
+        "deadline_frame": 1382,
+        "knowledge_ids": [
+          "coffee-11"
+        ],
+        "subtitle_audio_sha256": "e19b1ffd6e14cef00a409effde894236d1f09a8574ef7f97530632699c2d856c"
+      },
+      {
+        "id": "coffee-12",
+        "text": "水箱里的水往下流，阀门让它过。",
+        "start_frame": 1385,
+        "deadline_frame": 1479,
+        "knowledge_ids": [
+          "coffee-12"
+        ],
+        "subtitle_audio_sha256": "a9fdcb2123f798ded8f4af35030be3f7ee68746156508f314675b4ba471b5be5"
+      },
+      {
+        "id": "coffee-13",
+        "text": "等加热管里的压力把水往回顶，阀门就关上。",
+        "start_frame": 1482,
+        "deadline_frame": 1617,
+        "knowledge_ids": [
+          "coffee-13"
+        ],
+        "subtitle_audio_sha256": "d849bf599f8debbc8c7a8519c45793bd58eb0eb70ccfcfae6eb7e43a0743de4b"
+      },
+      {
+        "id": "coffee-14",
+        "text": "回水箱的路一堵，水就主要往上坡的管子走。",
+        "start_frame": 1620,
+        "deadline_frame": 1722,
+        "knowledge_ids": [
+          "coffee-14"
+        ],
+        "subtitle_audio_sha256": "7d284f0891b21fc25f9775d4cab69653a1dedec121616618ffed7524678ea502"
+      },
+      {
+        "id": "coffee-15",
+        "text": "一段热水被送上去，蒸汽从喷头排出，管里的压力也落下来。",
+        "start_frame": 1731,
+        "deadline_frame": 1967,
+        "knowledge_ids": [
+          "coffee-15"
+        ],
+        "subtitle_audio_sha256": "f75d37ed839a773e6496f73bba200a59df5ed9cd2b90512f5804f72141603351"
+      },
+      {
+        "id": "coffee-16",
+        "text": "止回阀又让冷水进来，下一段水重新加热。",
+        "start_frame": 1970,
+        "deadline_frame": 2100,
+        "knowledge_ids": [
+          "coffee-16"
+        ],
+        "subtitle_audio_sha256": "ed30110e38e36007f5186e739523185563fd9eb264176c3314f65d07f633611f"
+      },
+      {
+        "id": "coffee-17",
+        "text": "这就是为什么上面的出水断断续续。",
+        "start_frame": 2103,
+        "deadline_frame": 2184,
+        "knowledge_ids": [
+          "coffee-17"
+        ],
+        "subtitle_audio_sha256": "697d4c0e29aa3ccd9fbdf63adbad34c368a4bd05854e2e542e6be0179331d97b"
+      },
+      {
+        "id": "coffee-18",
+        "text": "每一阵送上去的，都只是一小段水。",
+        "start_frame": 2187,
+        "deadline_frame": 2301,
+        "knowledge_ids": [
+          "coffee-18"
+        ],
+        "subtitle_audio_sha256": "d81cecd422f59959966acb98d1d1460bc5b3226de8b030a753a5a8b0a529841b"
+      },
+      {
+        "id": "coffee-19",
+        "text": "一壶冷水，就是这样分成许多趟送上去的。",
+        "start_frame": 2304,
+        "deadline_frame": 2452,
+        "knowledge_ids": [
+          "coffee-19"
+        ],
+        "subtitle_audio_sha256": "43497036315b7dbd7e7e9d7d25aad3c7513f728e359f793f33fca6830f0ac19f"
+      },
+      {
+        "id": "coffee-20",
+        "text": "再看滤杯两边。",
+        "start_frame": 2461,
+        "deadline_frame": 2492,
+        "knowledge_ids": [
+          "coffee-20"
+        ],
+        "subtitle_audio_sha256": "aa1425facb584c1584667082dbc433c6d5a65df0009068fe0be326a08c5776fd"
+      },
+      {
+        "id": "coffee-21",
+        "text": "同一壶水，进滤杯前得靠气泡往高处送，一出喷头，就轮到重力接手。",
+        "start_frame": 2495,
+        "deadline_frame": 2737,
+        "knowledge_ids": [
+          "coffee-21"
+        ],
+        "subtitle_audio_sha256": "73f2afc44ecd37111d63034e09534e94e303ec9f930aee0d12dd34f769b2a7b5",
+        "subtitles": [
+          {
+            "text": "同一壶水，进滤杯前得靠气泡往高处送，",
+            "offset_samples": 0
+          },
+          {
+            "text": "一出喷头，就轮到重力接手。",
+            "offset_samples": 241920
+          }
+        ]
+      },
+      {
+        "id": "coffee-22",
+        "text": "热水润湿咖啡粉，带下溶出来的味道，再穿过滤纸落进壶里。",
+        "start_frame": 2740,
+        "deadline_frame": 2935,
+        "knowledge_ids": [
+          "coffee-22"
+        ],
+        "subtitle_audio_sha256": "befb78e2012557a73b915aaf1772ed7d3f159e17873acfed4898046f53f583a2"
+      },
+      {
+        "id": "coffee-23",
+        "text": "所以上面刚停了一阵，玻璃壶里还可能在滴。",
+        "start_frame": 2938,
+        "deadline_frame": 3062,
+        "knowledge_ids": [
+          "coffee-23"
+        ],
+        "subtitle_audio_sha256": "ceaafe57df428b5383680f27cb1c31150fd352ed0eb74277676ec7b61aa724ea"
+      },
+      {
+        "id": "coffee-24",
+        "text": "粉床和滤纸上，刚才那一阵送来的水，还在往下走。",
+        "start_frame": 3065,
+        "deadline_frame": 3237,
+        "knowledge_ids": [
+          "coffee-24"
+        ],
+        "subtitle_audio_sha256": "4d1e4548f00e0bf4b7a45321b35d458256a64787b1ae5cf0e5e95f7cf7ac164e"
+      },
+      {
+        "id": "coffee-25",
+        "text": "下回用这种滴滤机，可以留意上面什么时候送水，下面什么时候滴完。",
+        "start_frame": 3240,
+        "deadline_frame": 3392,
+        "knowledge_ids": [
+          "coffee-25"
+        ],
+        "subtitle_audio_sha256": "6ee9286c6f554c5f3e1988cbe68ea929fe8af51a73bc6b12c903178730ca83d2",
+        "subtitles": [
+          {
+            "text": "下回用这种滴滤机，可以留意上面什么时候送水，",
+            "offset_samples": 0
+          },
+          {
+            "text": "下面什么时候滴完。",
+            "offset_samples": 172800
+          }
+        ]
+      },
+      {
+        "id": "coffee-26",
+        "text": "底下那根管子一边把水烧热，一边借蒸汽把热水往上送。",
+        "start_frame": 3401,
+        "deadline_frame": 3583,
+        "knowledge_ids": [
+          "coffee-26"
+        ],
+        "subtitle_audio_sha256": "04bc1ccb6c7c5163dd318e0d4f71b3987a6afba0bc75361f3c9ba29c92e51074"
+      },
+      {
+        "id": "coffee-27",
+        "text": "止回阀帮它选好方向。",
+        "start_frame": 3586,
+        "deadline_frame": 3640,
+        "knowledge_ids": [
+          "coffee-27"
+        ],
+        "subtitle_audio_sha256": "d3929a4eb3a9883907fcc538711f27039b068858c9d50adecbbed633049b3b72"
+      },
+      {
+        "id": "coffee-28",
+        "text": "剩下的路，水自己就会走。",
+        "start_frame": 3643,
+        "deadline_frame": 3708,
+        "knowledge_ids": [
+          "coffee-28"
+        ],
+        "subtitle_audio_sha256": "9d7065284df7192dde001cae2fc78d69399b7ba6593362bcce0625bc8789f9f9"
+      }
+    ],
+    "actions": [
+      {
+        "id": "pour",
+        "start_frame": 0,
+        "end_frame": 151,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+        },
+        "start_state": "本镜起点的水路状态",
+        "end_state": "从水箱向低处加热段补水",
+        "curve": "按定性水路逐帧求值",
+        "constraints": "示意用的时间、几何和阀位范围见 research.md"
+      },
+      {
+        "id": "first-spray",
+        "start_frame": 151,
+        "end_frame": 247,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+        },
+        "start_state": "本镜起点的水路状态",
+        "end_state": "落点低于滤杯，停喷后仍出现可见的咖啡液滴",
+        "curve": "按定性水路逐帧求值",
+        "constraints": "示意用的时间、几何和阀位范围见 research.md"
+      },
+      {
+        "id": "rise",
+        "start_frame": 247,
+        "end_frame": 400,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+        },
+        "start_state": "本镜起点的水路状态",
+        "end_state": "气液界面前有有限长度的液态水并随演示上升",
+        "curve": "按定性水路逐帧求值",
+        "constraints": "示意用的时间、几何和阀位范围见 research.md"
+      },
+      {
+        "id": "feed",
+        "start_frame": 400,
+        "end_frame": 592,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+        },
+        "start_state": "本镜起点的水路状态",
+        "end_state": "从水箱向低处加热段补水",
+        "curve": "按定性水路逐帧求值",
+        "constraints": "示意用的时间、几何和阀位范围见 research.md"
+      },
+      {
+        "id": "boil",
+        "start_frame": 592,
+        "end_frame": 1034,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+        },
+        "start_state": "本镜起点的水路状态",
+        "end_state": "气液界面前有有限长度的液态水并随演示上升",
+        "curve": "按定性水路逐帧求值",
+        "constraints": "示意用的时间、几何和阀位范围见 research.md"
+      },
+      {
+        "id": "fork",
+        "start_frame": 1034,
+        "end_frame": 1288,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+        },
+        "start_state": "本镜起点的水路状态",
+        "end_state": "气液界面前有有限长度的液态水并随演示上升",
+        "curve": "按定性水路逐帧求值",
+        "constraints": "示意用的时间、几何和阀位范围见 research.md"
+      },
+      {
+        "id": "valve",
+        "start_frame": 1288,
+        "end_frame": 1725,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+        },
+        "start_state": "本镜起点的水路状态",
+        "end_state": "用几何状态标记和入口水段表示补水与阻断",
+        "curve": "按定性水路逐帧求值",
+        "constraints": "示意用的时间、几何和阀位范围见 research.md"
+      },
+      {
+        "id": "repeat",
+        "start_frame": 1725,
+        "end_frame": 2455,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+        },
+        "start_state": "本镜起点的水路状态",
+        "end_state": "气液界面前有有限长度的液态水并随演示上升",
+        "curve": "按定性水路逐帧求值",
+        "constraints": "示意用的时间、几何和阀位范围见 research.md"
+      },
+      {
+        "id": "filter",
+        "start_frame": 2455,
+        "end_frame": 2923,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+        },
+        "start_state": "本镜起点的水路状态",
+        "end_state": "落点低于滤杯，停喷后仍出现可见的咖啡液滴",
+        "curve": "按定性水路逐帧求值",
+        "constraints": "示意用的时间、几何和阀位范围见 research.md"
+      },
+      {
+        "id": "afterdrip",
+        "start_frame": 2923,
+        "end_frame": 3236,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+        },
+        "start_state": "本镜起点的水路状态",
+        "end_state": "落点低于滤杯，停喷后仍出现可见的咖啡液滴",
+        "curve": "按定性水路逐帧求值",
+        "constraints": "示意用的时间、几何和阀位范围见 research.md"
+      }
+    ]
+  },
+  "creative": {
+    "phenomenon": "底座里的液态水间歇上升到滤杯上方",
+    "question": "没有电动水泵，咖啡机怎么把水送到上面？",
+    "decision": "跟一段水上升，看开阀和关阀，再对照重力滴滤",
+    "research": {
+      "path": "research.md",
+      "sha256": "8126f0a8eb582ca4f73b3070989e189c6183d70d041b19289750b400b8087824"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "25641b4f9dd12d1cedfc710c85e0d689d22800395f65fd564077a1251c47f907"
+    }
+  },
+  "speech_clock": "measured",
+  "sounds": [
+    {
+      "id": "pour-pouring-1",
+      "action_id": "pour",
+      "kind": "contact",
+      "event": "冷水落进水箱",
+      "start_frame": 26,
+      "end_frame": 106,
+      "sample": {
+        "path": "work/drip-coffee-bubble-pump/foley/pour.wav",
+        "sha256": "aa9c24a730348cc4aa55e834008d67a6340da748c0cf2d0d53647677040530f2"
+      },
+      "witness": {
+        "channel": "review.fill.pouring",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "first-spray-spray-1",
+      "action_id": "first-spray",
+      "kind": "contact",
+      "event": "第一股水打到粉面",
+      "start_frame": 159,
+      "end_frame": 179,
+      "sample": {
+        "path": "work/drip-coffee-bubble-pump/foley/spray.wav",
+        "sha256": "5948c08bb43f8614d26759ceb26c10d5e2ccf63eda66b51e04581e31ed96b88c"
+      },
+      "witness": {
+        "channel": "review.gravity.spray",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "rise-spray-1",
+      "action_id": "rise",
+      "kind": "contact",
+      "event": "水段到达喷头",
+      "start_frame": 326,
+      "end_frame": 346,
+      "sample": {
+        "path": "work/drip-coffee-bubble-pump/foley/spray.wav",
+        "sha256": "5948c08bb43f8614d26759ceb26c10d5e2ccf63eda66b51e04581e31ed96b88c"
+      },
+      "witness": {
+        "channel": "review.lift.spray",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "repeat-spray-1",
+      "action_id": "repeat",
+      "kind": "contact",
+      "event": "下一阵喷头出水",
+      "start_frame": 1762,
+      "end_frame": 1779,
+      "sample": {
+        "path": "work/drip-coffee-bubble-pump/foley/spray.wav",
+        "sha256": "5948c08bb43f8614d26759ceb26c10d5e2ccf63eda66b51e04581e31ed96b88c"
+      },
+      "witness": {
+        "channel": "review.lift.spray",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "repeat-spray-2",
+      "action_id": "repeat",
+      "kind": "contact",
+      "event": "下一阵喷头出水",
+      "start_frame": 2041,
+      "end_frame": 2058,
+      "sample": {
+        "path": "work/drip-coffee-bubble-pump/foley/spray.wav",
+        "sha256": "5948c08bb43f8614d26759ceb26c10d5e2ccf63eda66b51e04581e31ed96b88c"
+      },
+      "witness": {
+        "channel": "review.lift.spray",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "repeat-spray-3",
+      "action_id": "repeat",
+      "kind": "contact",
+      "event": "下一阵喷头出水",
+      "start_frame": 2200,
+      "end_frame": 2217,
+      "sample": {
+        "path": "work/drip-coffee-bubble-pump/foley/spray.wav",
+        "sha256": "5948c08bb43f8614d26759ceb26c10d5e2ccf63eda66b51e04581e31ed96b88c"
+      },
+      "witness": {
+        "channel": "review.lift.spray",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "repeat-spray-4",
+      "action_id": "repeat",
+      "kind": "contact",
+      "event": "下一阵喷头出水",
+      "start_frame": 2359,
+      "end_frame": 2376,
+      "sample": {
+        "path": "work/drip-coffee-bubble-pump/foley/spray.wav",
+        "sha256": "5948c08bb43f8614d26759ceb26c10d5e2ccf63eda66b51e04581e31ed96b88c"
+      },
+      "witness": {
+        "channel": "review.lift.spray",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "afterdrip-dripping-1",
+      "action_id": "afterdrip",
+      "kind": "contact",
+      "event": "停喷后滤杯继续滴落",
+      "start_frame": 3021,
+      "end_frame": 3028,
+      "sample": {
+        "path": "work/drip-coffee-bubble-pump/foley/drip.wav",
+        "sha256": "8c0ffefe00741eec161a5913c2c6ec50a5bdd2e8ef3d6f0e902a95621f32ee39"
+      },
+      "witness": {
+        "channel": "review.gravity.dripping",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "reference_learning": {
+    "analysis": {
+      "path": "reference-analysis.json",
+      "sha256": "a369c84eacbe745325b57db62ce479dde6e0196f73d49705a2c7a0dc17c8759a"
+    },
+    "treatment": {
+      "path": "reference-treatment.json",
+      "sha256": "1144226395f297cabefd9a9bd02f71a15b44747a81f244d2131f0ca6ba74c2c0"
+    },
+    "reference_principles": [
+      {
+        "reference_id": "hammack-coffee",
+        "technique_id": "whole-and-tube",
+        "production_requirement": "透明竖管和整机保留在同一景别",
+        "expected_observable_effect": "能把水段经过的刻度对应到滤杯和底座",
+        "shot_ids": [
+          "rise",
+          "repeat"
+        ]
+      },
+      {
+        "reference_id": "hammack-coffee",
+        "technique_id": "height-marks",
+        "production_requirement": "局部特写保留固定标记和管路方向",
+        "expected_observable_effect": "能读出阀的运动与两根管的相对位置",
+        "shot_ids": [
+          "valve"
+        ]
+      }
+    ]
+  }
+}

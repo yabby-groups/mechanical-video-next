@@ -1,0 +1,237 @@
+{
+  "title": "没有电动水泵，咖啡机怎么把水送到上面？",
+  "output": "drip-coffee-bubble-pump.mp4",
+  "composition": "ffmpeg",
+  "shots": [
+    {
+      "id": "pour",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "scene_inputs": [
+        "model.py",
+        "motion.py",
+        "mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 151,
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "first-spray",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "scene_inputs": [
+        "model.py",
+        "motion.py",
+        "mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 96,
+      "labels": [
+        [
+          0,
+          3.2,
+          "原理示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "rise",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "scene_inputs": [
+        "model.py",
+        "motion.py",
+        "mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 153,
+      "labels": [
+        [
+          0,
+          5.1,
+          "原理示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "feed",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "scene_inputs": [
+        "model.py",
+        "motion.py",
+        "mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 192,
+      "labels": [
+        [
+          0,
+          6.4,
+          "原理示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "boil",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "scene_inputs": [
+        "model.py",
+        "motion.py",
+        "mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 442,
+      "labels": [
+        [
+          0,
+          14.733333333333333,
+          "原理示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "fork",
+      "scene": "scene.py",
+      "scene_shot": 10,
+      "scene_inputs": [
+        "model.py",
+        "motion.py",
+        "mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 254,
+      "labels": [
+        [
+          0,
+          8.466666666666667,
+          "原理示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "valve",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "scene_inputs": [
+        "model.py",
+        "motion.py",
+        "mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 437,
+      "labels": [
+        [
+          0,
+          14.566666666666666,
+          "原理示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "repeat",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "scene_inputs": [
+        "model.py",
+        "motion.py",
+        "mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 730,
+      "labels": [
+        [
+          0,
+          24.333333333333332,
+          "原理示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "filter",
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "scene_inputs": [
+        "model.py",
+        "motion.py",
+        "mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 468,
+      "labels": [
+        [
+          0,
+          15.6,
+          "原理示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "afterdrip",
+      "scene": "scene.py",
+      "scene_shot": 8,
+      "scene_inputs": [
+        "model.py",
+        "motion.py",
+        "mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 313,
+      "labels": [
+        [
+          0,
+          10.433333333333334,
+          "原理示意"
+        ]
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "answer",
+      "scene": "scene.py",
+      "scene_shot": 9,
+      "scene_inputs": [
+        "model.py",
+        "motion.py",
+        "mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "frames": 506
+    }
+  ],
+  "preview_step": 3,
+  "timeline": "timeline.json",
+  "voice_direction": "voice_direction.json",
+  "ending_start_frame": 3236,
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav"
+}

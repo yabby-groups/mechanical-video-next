@@ -1,0 +1,351 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "8126f0a8eb582ca4f73b3070989e189c6183d70d041b19289750b400b8087824"
+  },
+  "claims": {
+    "fill": {
+      "source": "https://www.ifixit.com/Guide/Mr.+Coffee+BVMC-SJX33GT+Valve+Replacement/40933",
+      "quote": "同型号的加热管和保温盘位于底座",
+      "expectation": "从水箱向低处加热段补水"
+    },
+    "lift": {
+      "source": "https://www.youtube.com/watch?v=4j4Q_YBRJEI",
+      "quote": "蒸汽在加热管内形成，膨胀推挤前侧液水",
+      "expectation": "气液界面前有有限长度的液态水并随演示上升"
+    },
+    "valve": {
+      "source": "https://www.ifixit.com/Guide/Mr.+Coffee+BVMC-SJX33GT+Valve+Replacement/40933",
+      "quote": "同型号拆解显示止回阀装在一根红色软管内部",
+      "expectation": "用几何状态标记和入口水段表示补水与阻断"
+    },
+    "gravity": {
+      "source": "https://www.youtube.com/watch?v=4j4Q_YBRJEI",
+      "quote": "喷头停水时粉床与滤纸仍可排出先前进入的液水",
+      "expectation": "落点低于滤杯，停喷后仍出现可见的咖啡液滴"
+    }
+  },
+  "shots": {
+    "7463af2f436c2e1e3af270f6c57df24480243ff54f72ab463bd7554b1567edfb": {
+      "kind": "core",
+      "relations": {
+        "fill": {
+          "channels": [
+            "pouring"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "pouring": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 1
+            }
+          ]
+        }
+      }
+    },
+    "29f38a76543966820617e6edaee0c5dfbb832f89d8b0992e1e6cd95be4c949df": {
+      "kind": "core",
+      "relations": {
+        "gravity": {
+          "channels": [
+            "spray"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "spray": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 1
+            },
+            {
+              "ranges": {
+                "spray": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 1
+            }
+          ]
+        }
+      }
+    },
+    "868658cb0d50e810d1647b5c30ca309916cd7115a022782af3bbda3ea6fe3f31": {
+      "kind": "core",
+      "relations": {
+        "lift": {
+          "channels": [
+            "rise_tip",
+            "spray",
+            "vapour"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "rise_tip": [
+                  0.3,
+                  1.4
+                ],
+                "vapour": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 1
+            },
+            {
+              "ranges": {
+                "rise_tip": [
+                  1.9,
+                  2.93
+                ],
+                "vapour": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 1
+            },
+            {
+              "ranges": {
+                "spray": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 1
+            }
+          ]
+        }
+      }
+    },
+    "7a3b1e48de5e39f3c06d9a6acdbef907493e6ff11c43e7007396b3d9baf4caff": {
+      "kind": "core",
+      "relations": {
+        "fill": {
+          "channels": [
+            "feed_tip"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "feed_tip": [
+                  0.9,
+                  2.0
+                ]
+              },
+              "hold_frames": 1
+            },
+            {
+              "ranges": {
+                "feed_tip": [
+                  0.31,
+                  0.46
+                ]
+              },
+              "hold_frames": 1
+            }
+          ]
+        }
+      }
+    },
+    "aaca84a36abede68633bb7cb193b91bb59d6bbe111bc8be4b576aaea84923d69": {
+      "kind": "core",
+      "relations": {
+        "lift": {
+          "channels": [
+            "vapour"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "vapour": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 1
+            },
+            {
+              "ranges": {
+                "vapour": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 1
+            }
+          ]
+        }
+      }
+    },
+    "6fc5a575e2b5e86fd3937050a5dbbce1f6834a0b8800eb85a44ce694b63d928f": {
+      "kind": "core",
+      "relations": {
+        "lift": {
+          "channels": [
+            "vapour"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "vapour": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 1
+            }
+          ]
+        }
+      }
+    },
+    "2dbe29c3942388c2a5e852a190986b54a9704d4d52d5eaeabb596acb22965aba": {
+      "kind": "core",
+      "relations": {
+        "valve": {
+          "channels": [
+            "valve_marker"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "valve_marker": [
+                  0.802,
+                  0.804
+                ]
+              },
+              "hold_frames": 1
+            },
+            {
+              "ranges": {
+                "valve_marker": [
+                  0.909,
+                  0.911
+                ]
+              },
+              "hold_frames": 1
+            }
+          ]
+        }
+      }
+    },
+    "f1db8618093d9af6ee32a9ab42dbd8821b6792267dd2e490d1ac88aae8ca24e4": {
+      "kind": "core",
+      "relations": {
+        "lift": {
+          "channels": [
+            "spray"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "spray": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 1
+            },
+            {
+              "ranges": {
+                "spray": [
+                  0,
+                  0
+                ]
+              },
+              "hold_frames": 1
+            },
+            {
+              "ranges": {
+                "spray": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 1
+            }
+          ]
+        }
+      }
+    },
+    "49e327169e633b3a1c53b2fe7b1fc26081f89bcce8e00153f82fe9f30fb848ae": {
+      "kind": "core",
+      "relations": {
+        "gravity": {
+          "channels": [
+            "dripping",
+            "spray"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "spray": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 1
+            },
+            {
+              "ranges": {
+                "dripping": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 1
+            }
+          ]
+        }
+      }
+    },
+    "3d330ecc680c724a4e9da903166bf10c82f98492f60721ad3859a7636c12a331": {
+      "kind": "core",
+      "relations": {
+        "gravity": {
+          "channels": [
+            "dripping",
+            "spray"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "spray": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 1
+            },
+            {
+              "ranges": {
+                "spray": [
+                  0,
+                  0
+                ],
+                "dripping": [
+                  1,
+                  1
+                ]
+              },
+              "hold_frames": 1
+            }
+          ]
+        }
+      }
+    },
+    "b4327ea5ca6cec87d8fed2bb522768347a48526215d21091179128aa18530204": {
+      "kind": "exterior",
+      "basis": "使用情境与整机剪影"
+    }
+  },
+  "verifier_sha256": "f99cbc699cccce540e892d160b814fa74925afb88236aa6312e8c1bdfe0ba2d6"
+}
