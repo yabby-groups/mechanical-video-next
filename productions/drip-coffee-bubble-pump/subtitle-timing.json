@@ -1,0 +1,44 @@
+{
+  "coffee-02": {
+    "sha256": "7c67975cfcd4a6d84bc1d34a13e33ec3b33be0c2f19db542fb324104a2c98ac8",
+    "method": "SenseVoiceSmall 词元起点，48 kHz PCM",
+    "parts": [
+      {
+        "text": "水先钻到机器底下，可第一股热水，",
+        "offset_samples": 0
+      },
+      {
+        "text": "偏偏从咖啡粉上面冒出来。",
+        "offset_samples": 178560
+      }
+    ]
+  },
+  "coffee-21": {
+    "sha256": "73f2afc44ecd37111d63034e09534e94e303ec9f930aee0d12dd34f769b2a7b5",
+    "method": "SenseVoiceSmall 词元起点，48 kHz PCM",
+    "parts": [
+      {
+        "text": "同一壶水，进滤杯前得靠气泡往高处送，",
+        "offset_samples": 0
+      },
+      {
+        "text": "一出喷头，就轮到重力接手。",
+        "offset_samples": 241920
+      }
+    ]
+  },
+  "coffee-25": {
+    "sha256": "6ee9286c6f554c5f3e1988cbe68ea929fe8af51a73bc6b12c903178730ca83d2",
+    "method": "SenseVoiceSmall 词元起点，48 kHz PCM",
+    "parts": [
+      {
+        "text": "下回用这种滴滤机，可以留意上面什么时候送水，",
+        "offset_samples": 0
+      },
+      {
+        "text": "下面什么时候滴完。",
+        "offset_samples": 172800
+      }
+    ]
+  }
+}

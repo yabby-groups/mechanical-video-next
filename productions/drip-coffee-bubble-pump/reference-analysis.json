@@ -1,0 +1,62 @@
+{
+  "observed_at": "2026-12-17T15:10:00+08:00",
+  "candidates": [
+    {
+      "id": "hammack-coffee",
+      "url": "https://www.youtube.com/watch?v=4j4Q_YBRJEI",
+      "observed_at": "2026-12-17T15:10:00+08:00",
+      "viewing": {
+        "status": "PARTIAL_VIDEO_VIEWED",
+        "time_ranges": [
+          [
+            92,
+            99
+          ],
+          [
+            114,
+            120
+          ]
+        ],
+        "evidence": [
+          {
+            "path": "productions/drip-coffee-bubble-pump/reference-observations.md",
+            "sha256": "03e93f89865f1df7561ddda56f1cebf35cff24313536c114360df34e41049c7e"
+          }
+        ],
+        "limitation": "实际播放分段取图，未听审"
+      },
+      "observations": [
+        "透明竖管和整机保留在同一景别",
+        "局部特写保留固定标记和管路方向"
+      ],
+      "transfer_rationale": "沿原创建模的水路显示水团位移和入口阀开闭",
+      "techniques": [
+        {
+          "id": "whole-and-tube",
+          "source_range": [
+            92,
+            99
+          ],
+          "visual_method": "透明竖管和整机保留在同一景别",
+          "use_condition": "隐藏在同一台设备内的运动",
+          "viewer_effect": "能把水段经过的刻度对应到滤杯和底座",
+          "implementation": "透明竖管和整机保留在同一景别"
+        },
+        {
+          "id": "height-marks",
+          "source_range": [
+            114,
+            120
+          ],
+          "visual_method": "局部特写保留固定标记和管路方向",
+          "use_condition": "隐藏在同一台设备内的运动",
+          "viewer_effect": "能读出阀的运动与两根管的相对位置",
+          "implementation": "局部特写保留固定标记和管路方向"
+        }
+      ]
+    }
+  ],
+  "selected_ids": [
+    "hammack-coffee"
+  ]
+}

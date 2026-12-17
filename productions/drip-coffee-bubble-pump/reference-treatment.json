@@ -1,0 +1,60 @@
+{
+  "scenes": [
+    {
+      "id": "pour"
+    },
+    {
+      "id": "first-spray"
+    },
+    {
+      "id": "rise"
+    },
+    {
+      "id": "feed"
+    },
+    {
+      "id": "boil"
+    },
+    {
+      "id": "valve"
+    },
+    {
+      "id": "repeat"
+    },
+    {
+      "id": "filter"
+    },
+    {
+      "id": "afterdrip"
+    },
+    {
+      "id": "answer"
+    },
+    {
+      "id": "fork"
+    }
+  ],
+  "reference_principles": [
+    {
+      "reference_id": "hammack-coffee",
+      "technique_id": "whole-and-tube",
+      "production_requirement": "透明竖管和整机保留在同一景别",
+      "expected_observable_effect": "能把水段经过的刻度对应到滤杯和底座",
+      "principle": "保留可追踪的空间参照",
+      "scene_ids": [
+        "rise",
+        "repeat"
+      ]
+    },
+    {
+      "reference_id": "hammack-coffee",
+      "technique_id": "height-marks",
+      "production_requirement": "局部特写保留固定标记和管路方向",
+      "expected_observable_effect": "能读出阀的运动与两根管的相对位置",
+      "principle": "保留可追踪的空间参照",
+      "scene_ids": [
+        "valve"
+      ]
+    }
+  ]
+}
