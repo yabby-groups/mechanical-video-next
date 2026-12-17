@@ -23,7 +23,7 @@ uv run python -m mechanical_video_next produce --next-topic '咔嗒式扭矩扳�
 uv run python -m mechanical_video_next produce --next-topic --account-evidence path/to/account-evidence.json
 ```
 
-先用 `import-operations` 导入最近的抖音作品表。入口将同龄样本、案例与相关实验纳入选题证据。默认读取本地 `output/audience-selection/latest.json`。建议将它指向日期目录下保留的 `account-evidence.json`。可重复传入 `--observations` 以纳入新快照，`--as-of` 按上海时区筛选。没有账号证据时仍给出候选和历史比较，并显示当轮决定需复查。旧 `output/creation-upgrade/operations-observations.json` 仍可作为部分观察。
+默认入口从 `docs/plans/evidence/operations-YYYYMMDD/` 导入可用的双平台作品表，重算完整账号周期，与本地可用观测合并。`operations_archive` 输出实际来源、哈希、采集时间、统计窗口、各平台最新日期及读取错误。精确采集时刻在同目录的 `import.json` 声明。时间缺失的作品表可用于累计观察。`--as-of` 按上海时区回放，显式提供 `--account-evidence` 或 `--observations` 时以指定证据运行。本地 `output/audience-selection/latest.json` 保留 Producer 的工作决定。早于最新入库归档时，入口提示复审。旧 `output/creation-upgrade/operations-observations.json` 仍可补充历史观察。
 
 账号证据新版本为 3，继续使用带时区的 `observed_at`，以及以 `{path, sha256}` 绑定的 `sources` 和 `observations`。`accounts` 保存分平台观测和指标口径。
 
@@ -46,21 +46,13 @@ uv run python -m mechanical_video_next produce --next-topic --account-evidence p
 | 咔嗒式扭矩扳手 | 五金工具 | 手柄首次偏转，继续加力读数仍升。拆预载与触发，衔接旧棘轮的另一个使用问题 | 三平台有互相呼应的问题，原厂确认偏转和过扭。同柄内部与低档实拍待补 |
 | 手动变速箱同步器 | 汽车交通 | 并排数转速，拨套先被挡住，之后接齿。展开传力、匹配和失效条件 | 抖音有具体换挡追问，T-5 WC 有维修资料。实物版本和完整接触待核 |
 | 缝纫机锁式线迹 | 家居、工业 | 已有候选覆盖抓环与收线。延伸可从布料拉伸追到针迹的路径余量 | 抖音旧同题互动与检索线索。同型号旋梭相位与实物试缝待核 |
-| 开放式差速器 | 汽车交通 | 两轮走过不同路程，桥壳内行星齿轮改变两侧速度，再看低附着 | Eaton 有原厂说明。单题需求及同件低附着实测待核 |
-| 外球笼等速万向节 | 汽车交通 | 半轴折出角度仍同步转，沿钢球和保持架说明角度与传力 | GKN 区分内外端。轨道及摆角须核同件，直接需求 UNKNOWN |
-| 自行车后拨链长补偿 | 骑行户外 | 前后轴位相同，换飞轮片时导轮臂转动，解释链长和容量 | 小红书有自行车机构邻域提问，源自旧规划。具体型号及传动组合待查 |
 | 螺旋扶梯 | 工程建筑 | 台阶内外侧走不同路，前进仍保持站立面，延伸导轨与回程 | 小红书有同题样本。缺原厂内部双侧路径和完整回程 |
-| 鲁珀特之泪的裂纹 | 材料科学 | 同一滴玻璃的粗头承压，沿细尾观察整滴破碎，再解释残余压应力 | 有论文、外部实画及普通对照。同题官方推荐和本账号转化 UNKNOWN |
-| 涡旋压缩机 | 工业、家居 | 染色气室向中央变小，展示吸气、压缩、排气和防自转 | 有 Copeland 资料入口。防自转件和同型号密闭时序待核 |
-| 挖掘机轴向柱塞泵 | 工程、工业 | 同转速切换两种斜盘角，柱塞行程明显不同，解释排量控制 | 有 Rexroth 线索和流体邻域旁证。需同泵滑靴、配流和连续行程 |
 | 马桶进水阀 | 家居 | 浮杯轻移便停进水，拆先导和主阀动作，与皂液泵补液比较 | Fluidmaster 旧研究可复用。版本差异与直接需求待核 |
 | 打印机单张分纸 | 数码、办公 | 三张纸标不同颜色，只让顶张通过，解释分离、双张及磨损 | iFixit 问题线索。取纸模块、分离材料与同型号故障原因待核 |
 | 机械硬盘磁头执行器 | 数码 | 摇臂快速跨轨又稳定循轨，延伸驱动与位置反馈 | YouTube 题材入口。盘片、执行器来源及伺服示意范围待核 |
-| 柜门多连杆铰链 | 家居 | 门边先让出再旋开，画两种路径和碰撞位置 | Blum 有 110° 资料。与滑轨、闭门器及垃圾桶对照，优先讲避让 |
 | 纺车轮交叉排线 | 骑行户外 | 线杯折返，两圈不同朝向交叉，对比导程和排线密度 | Shimano 线索。同款排线机构、曲线和真实需求待查 |
 | 机械表擒纵与摆轮 | 精密仪器 | 擒纵轮每摆前移一齿，分别展示锁住和补一次冲量 | Seiko 资料入口。与航海钟工作稿比增量，具体机芯接触待核 |
 | 双小齿轮电动助力转向 | 汽车交通 | 同一齿条上两枚小齿轮分别推，说明人工输入、助力及反馈 | 有 Bosch 方案线索。完整同件传力待查，单题需求 UNKNOWN |
-| 汽车附件皮带自动张紧器 | 汽车交通 | 皮带受扰时张紧臂偏摆后回稳，比较定位张紧与运行补偿 | 有 Gates 资料线索。与 Voron 张紧总成查增量，需同件阻尼实证 |
 | 热磁断路器机械脱扣 | 工程、工业 | 慢热过载和瞬时电磁动作触发同一释放点 | 有 Eaton 型号资料入口。需核两路脱扣结构，表达用可证的非带电机构演示 |
 | IBM 打字机字球 | 办公、精密仪器 | 字球转动又倾斜，选择字符后才打到纸上，展开编码与回位 | 博物馆资料线索。具体代际、实际传力与单题需求待核 |
 | 3D 打印自动多色换料 | 数码 | 旧线退出、选择器对准另一路、送入新线 | Prusa 确认自动五色换料。同机型内部时序待核 |
@@ -68,7 +60,7 @@ uv run python -m mechanical_video_next produce --next-topic --account-evidence p
 
 ## 每轮补采与创作
 
-开放入口会尝试读取登录态抖音指数的实时与飙升榜首屏。自动读取有超时，间隔内复用结果。平台功能失联时，返回当次状态和仍可使用的旧观察，然后继续账号分析、候选比较和自主探索。用 `--refresh-discovery` 手动重试，用 `--offline-discovery` 使用本地证据。账号和平台数据均写在 Git 忽略的 `output/operations/topic-discovery/` 和原运营目录。指定题与按日期复盘沿用原模式。
+开放入口会尝试读取登录态抖音指数的实时与飙升榜首屏。自动读取有超时，间隔内复用结果。平台功能失联时，返回当次状态和仍可使用的旧观察，然后继续账号分析、候选比较和自主探索。用 `--refresh-discovery` 手动重试，用 `--offline-discovery` 使用已存证据。允许随仓库保存的观察和比较归档为同一运营日期下的 `topic-discovery.json`，入口与本地 `output/operations/topic-discovery/` 批次合并。私有截图、登录态和工作缓存留在本地。
 
 手机端把截图放到 `output/operations/topic-discovery/inbox/`，也可在 Codex 对话附图。Producer 首次运行看到 `discovery.mobile.pending` 后，逐张打开预览，识别实际栏目、话题、顺位、逐字标签、作品数、参与人数和采集时间。对话里能读取附件文件时可用 `--mobile-screenshot <文件>` 入队。共享文件夹可用 `MECHANICAL_DOUYIN_INBOX` 一次配置，或用 `--mobile-inbox <目录>` 临时读取。截图按原始字节保存至同一运营目录下的 `screenshots/`。使用 Codex 的图像理解完成转录，CLI 负责排队、校验、去重和保存。用户只需提供图。
 
@@ -84,4 +76,13 @@ Producer 用 `--discovery-input <batch.json>` 导入观察和候选转化。一�
 
 单集可保留用于决定的原始批次，并在 `decision.discovery` 中相对 `account-evidence.json` 绑定文件。入口将相同内容哈希的单集副本与导入副本识别为同一证据。重新观察或转换候选时追加批次，保留已有决定所绑定的字节。
 
-完成视频后用批次的 `productions` 记录 `topic`、`format` 及带哈希的 `timeline`、`media`。入口把已完成的本地题从待做候选移到历史，保留已使用的源头。发布后给真实快照绑定本集 `topic_id` 和平台作品 ID。知道实际发布话题时，在 JSON 快照带 `publication_topics` 字符串列表，继续使用 `import-operations`。 `discovery.outcomes` 返回约 24、72、168 小时实测匹配。`source_cohorts` 按平台、账号、形式和片长档提供播放、赞、评、藏、分享及归因关注的实测覆盖数与中位数。结合实际龄期、发布时间和适用样本比较，缺少足够可比样本就累计。
+用批次的 `productions` 记录 `topic`、`format` 及带哈希的 `timeline`、`media`。用 `status: "in_production"` 登记预演，正式候选用 `status: "completed"`。入口核验联合时间轴的选题绑定后，可将阶段和文件哈希写回同一台账。修订后用新的媒体哈希再登记。已经发布的作品也可以追加候选修订记录。
+
+```sh
+uv run python -m mechanical_video_next produce --next-topic --offline-discovery \
+  --discovery-input path/to/batch.json --update-topic-register
+uv run python -m mechanical_video_next produce --next-topic --offline-discovery \
+  --publication-receipt path/to/publication.json
+```
+
+发布回执由 Producer 对照实际平台记录后填写，包含 `topic`、`platform`、`video_id`、`title`、带时区的 `published_at` 以及仓库运营归档下的 `evidence` 路径。可附 `evidence_sha256` 固定证据版本。能核实上传源文件时填写 `uploaded_sha256`，与候选哈希相同才登记为已核实对应。写回后随运营证据一起提交台账。知道实际发布话题时，在反馈 JSON 快照带 `publication_topics` 字符串列表。`discovery.outcomes` 返回约 24、72、168 小时实测匹配。`source_cohorts` 按平台、账号、形式和片长档提供指标覆盖数与中位数。

@@ -28,7 +28,8 @@ class AudienceSelectionTests(unittest.TestCase):
             args = SimpleNamespace(topic_register=None, account_evidence=None, observations=[],
                                    as_of=None, next_topic='',
                                    content_experience=root / 'absent-experience.json')
-            with patch.object(topic_selection, 'ACCOUNT_EVIDENCE', document):
+            with (patch.object(topic_selection, 'ACCOUNT_EVIDENCE', document),
+                  patch.object(topic_selection.operations_archive, 'load', return_value=([], [], {}))):
                 self.assertNotIn('unavailable_local_media', topic_selection.review(args))
                 local.write_bytes(b'changed')
                 with self.assertRaisesRegex(ValueError, 'local_media binding'):
@@ -109,7 +110,7 @@ class AudienceSelectionTests(unittest.TestCase):
             self.assertFalse(result['decision_needs_review'])
             self.assertEqual(result['last_decision']['topic'], 'torque')
             self.assertEqual(result['last_decision']['portfolio'][0]['topic'], 'torque')
-            self.assertGreater(len(result['candidates']), 10)
+            self.assertTrue(set(selected) <= {topic['id'] for topic in result['candidates']})
             self.assertEqual(result['research_handoff']['topic_id'], 'torque')
             self.assertTrue(all(lead['status'] == 'UNKNOWN'
                                 for lead in result['research_handoff']['leads']))

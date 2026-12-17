@@ -4,13 +4,14 @@ from collections import Counter, defaultdict
 from datetime import date, datetime, time, timedelta
 import json
 from pathlib import Path
+import re
 from statistics import median
 import unicodedata
 from zoneinfo import ZoneInfo
 
 from scripts.common import ROOT
 
-from . import (content_experience, douyin_inspiration, feedback, product_research,
+from . import (content_experience, douyin_inspiration, feedback, operations_archive, product_research,
                reference_library, topic_discovery)
 from .workflow import filehash
 
@@ -41,6 +42,10 @@ def add_arguments(parser):
                         help='Append a local research or observation batch. Repeat to import more than one.')
     parser.add_argument('--offline-discovery', action='store_true',
                         help='Review saved discovery evidence without opening the browser')
+    parser.add_argument('--update-topic-register', action='store_true',
+                        help='Persist verified local production links for registered topics')
+    parser.add_argument('--publication-receipt', type=Path, action='append',
+                        help='Record a verified publication for an existing topic')
     parser.add_argument('--refresh-discovery', action='store_true',
                         help='Refresh the Douyin browser observations now')
     parser.add_argument('--mobile-inbox', action='append', type=Path,
@@ -106,7 +111,6 @@ def validate_register(register):
 def merge_discovery(register, topics, research, signals, revisions):
     """Apply reviewed discoveries as local additions to the same register."""
     known = names_for(topics)
-    questions = {normalized(row['question']): key for key, row in topics.items()}
     linked = {}
     sources = register['sources']
     for key, candidate in research.items():
@@ -117,10 +121,14 @@ def merge_discovery(register, topics, research, signals, revisions):
             raise ValueError('A new candidate needs its register entry: ' + key)
         topic_names = [topic['name'], *topic.get('aliases', [])]
         matches = set().union(*(known.get(normalized(name), set()) for name in topic_names))
-        if existing := questions.get(normalized(topic['question'])):
-            matches.add(existing)
-        if matches:
-            candidate['duplicate_of'] = sorted(matches)
+        comparisons = compare_history(topic, topics.values())
+        increment = {row['topic'] for row in comparisons if row['comparison']
+                     and row['comparison'].get('new_value', '').strip()}
+        duplicates = {row['topic'] for row in comparisons
+                      if row['same_question'] or row['same_causal_mechanism']}
+        duplicates.update(matches - increment)
+        if duplicates:
+            candidate['duplicate_of'] = sorted(duplicates)
             continue
         refs = topic_discovery.provenance(candidate, revisions)['signals']
         for ref in refs:
@@ -135,7 +143,6 @@ def merge_discovery(register, topics, research, signals, revisions):
         linked[key] = candidate
         for name in [key, *topic_names]:
             known[normalized(name)].add(key)
-        questions[normalized(topic['question'])] = key
     return validate_register(register), linked
 
 
@@ -152,14 +159,123 @@ def compare_history(topic, history):
         same_question = normalized(previous['question']) == normalized(topic['question'])
         same_visual = (previous_visual != 'UNKNOWN' and previous_visual ==
                        topic.get('first_discovery', topic.get('previous_visual')))
+        same_cause = bool(previous.get('causal_mechanism') and
+                          normalized(previous['causal_mechanism']) ==
+                          normalized(topic.get('causal_mechanism', '')))
+        same_machine = bool(previous.get('machine_family') and
+                            previous['machine_family'] == topic.get('machine_family'))
         shared_knowledge = sorted(set(previous.get('depth', [])) & set(topic.get('depth', [])))
-        if entry or shared or same_question or same_visual or shared_knowledge:
+        if entry or shared or same_question or same_visual or same_cause or same_machine or shared_knowledge:
             results.append(dict(topic=previous['id'], name=previous['name'], status=previous['status'],
                                 shared_principles=shared, previous_question=previous['question'],
                                 previous_visual=previous_visual, same_question=same_question,
                                 same_visual=same_visual, shared_knowledge=shared_knowledge,
-                                comparison=entry))
+                                same_causal_mechanism=same_cause, same_machine_family=same_machine,
+                                history=previous.get('history', []), comparison=entry))
     return sorted(results, key=lambda row: (row['comparison'] is None, row['topic']))
+
+
+def apply_production_links(topics, links):
+    changed = []
+    for key in sorted(links.keys() & topics.keys()):
+        topic, link = topics[key], links[key]
+        stage = link.get('status', 'in_production')
+        event = dict(stage='formal_candidate' if stage == 'completed' else 'preview',
+                     date=channel_day(link['recorded_at']).isoformat(),
+                     evidence=link['timeline']['sha256'], media_sha256=link['media']['sha256'])
+        history = topic.setdefault('history', [])
+        if any(row.get('media_sha256') == event['media_sha256'] and row['stage'] == event['stage']
+               for row in history):
+            continue
+        history.append(event)
+        if topic['status'] in ACTIVE or (topic['status'] == 'in_production' and stage == 'completed'):
+            topic['status'] = stage
+        if stage == 'completed':
+            topic['local_film_on'] = max(topic.get('local_film_on', ''), event['date'])
+        changed.append(key)
+    return changed
+
+
+def record_publication(topics, receipt, cutoff):
+    event = json.loads(receipt.read_text())
+    required = ('topic', 'platform', 'video_id', 'title', 'published_at', 'evidence')
+    if (not isinstance(event, dict) or not all(isinstance(event.get(key), str)
+            and event[key].strip() for key in required)):
+        raise ValueError(f'Publication receipt requires {", ".join(required)}')
+    topic = topics.get(event['topic'])
+    if topic is None or event['platform'] not in operations_archive.WORK_FILES:
+        raise ValueError('Use a registered topic and a supported publication platform')
+    published = topic_discovery.timestamp(event['published_at'])
+    evidence = ROOT / event['evidence']
+    if (published > cutoff or not evidence.resolve().is_relative_to(operations_archive.ARCHIVES.resolve())
+            or not evidence.is_file()):
+        raise ValueError('Publication requires an existing repository operations source and a past date')
+    evidence_sha = filehash(evidence)
+    expected = event.get('evidence_sha256')
+    if expected and expected != evidence_sha:
+        raise ValueError('Publication evidence changed')
+    uploaded = event.get('uploaded_sha256')
+    event = {key: event[key] for key in required if key != 'topic'} | dict(
+        stage='published', date=published.astimezone(CHANNEL_TIMEZONE).date().isoformat(),
+        evidence_sha256=evidence_sha)
+    if uploaded is not None and (not isinstance(uploaded, str) or not re.fullmatch(r'[0-9a-f]{64}', uploaded)):
+        raise ValueError('Invalid uploaded SHA-256')
+    if uploaded:
+        event['uploaded_sha256'] = uploaded
+    event['candidate_match'] = ('verified' if uploaded and any(
+        item.get('media_sha256') == uploaded and item['stage'] in {'formal_candidate', 'revised_candidate'}
+        for item in topic.get('history', [])) else 'UNKNOWN')
+    history = topic.setdefault('history', [])
+    matched = None
+    for row in topics.values():
+        for index, previous in enumerate(row.get('history', [])):
+            if previous['stage'] != 'published' or previous.get('platform') != event['platform']:
+                continue
+            same_time = topic_discovery.timestamp(previous['published_at']) == published
+            if previous.get('video_id') == event['video_id'] and (row is not topic or not same_time):
+                raise ValueError('Publication ID already has a different topic or publication time')
+            if row is topic and same_time and (previous.get('video_id') == event['video_id'] or
+                    (not previous.get('video_id') and previous.get('title') == event['title'])):
+                if matched is not None:
+                    raise ValueError('Publication matches multiple existing history entries')
+                matched = index
+    if matched is None:
+        history.append(event)
+    else:
+        previous = history[matched]
+        old_upload = previous.get('uploaded_sha256')
+        if old_upload and uploaded and old_upload != uploaded:
+            raise ValueError('Publication already has a different upload SHA-256')
+        if not uploaded and old_upload:
+            event['uploaded_sha256'] = old_upload
+        if previous.get('candidate_match') == 'verified':
+            event['candidate_match'] = 'verified'
+        updated = {**previous, **event}
+        if previous == updated:
+            return False
+        history[matched] = updated
+    topic['status'] = 'published'
+    return True
+
+
+def bind_archived_publications(records, topics):
+    matches = defaultdict(set)
+    for topic in topics.values():
+        for event in topic.get('history', []):
+            if event['stage'] == 'published' and all(
+                    event.get(field) for field in ('platform', 'title', 'published_at', 'video_id')):
+                key = (event['platform'], event['title'], topic_discovery.timestamp(event['published_at']))
+                matches[key].add((event['video_id'], topic['id']))
+    for row in records:
+        if row.get('archive_source') and row.get('published_at'):
+            key = (row['platform'], row.get('title'), topic_discovery.timestamp(row['published_at']))
+            bindings = matches.get(key, ())
+            if len(bindings) == 1:
+                video, topic = next(iter(bindings))
+                if row['video_id'].startswith('export:'):
+                    row = dict(row, export_video_id=row['video_id'], video_id=video,
+                               id_basis='register_publication', topic_id=topic)
+        yield row
 
 
 def summarize(rows):
@@ -368,25 +484,53 @@ def review(args):
     for batch in getattr(args, 'discovery_input', None) or []:
         topic_discovery.import_batch(batch, topic_discovery.STORE)
     signals, research, revisions, discovery_errors = topic_discovery.review(
-        topic_discovery.STORE, as_of=cutoff) if not args.topic_register else ({}, {}, {}, [])
+        topic_discovery.STORE, as_of=cutoff, archive=topic_discovery.ARCHIVE
+    ) if not args.topic_register else ({}, {}, {}, [])
     topics, linked = merge_discovery(register, topics, research, signals, revisions)
     productions = (topic_discovery.production_links(topic_discovery.STORE, as_of=cutoff)
                    if not args.topic_register else {})
-    for key in productions.keys() & topics.keys():
-        if topics[key]['status'] in ACTIVE:
-            topics[key]['status'] = 'completed'
+    receipts = getattr(args, 'publication_receipt', None) or []
+    if getattr(args, 'update_topic_register', False) or receipts:
+        if args.as_of or args.topic_register:
+            raise ValueError('Update the current repository register without replay options')
+        from .workflow import lock
+        with lock(ROOT / 'work/topic-register.lock', wait=True):
+            persisted, registered = load_register(path)
+            changed = apply_production_links(registered, productions)
+            publications = [record_publication(registered, receipt, cutoff) for receipt in receipts]
+            if changed or any(publications):
+                persisted['updated_at'] = max(persisted['updated_at'], cutoff.date().isoformat())
+                content_experience.atomic_write(path, persisted)
+            for key, row in registered.items():
+                topics[key].update(row)
+    apply_production_links(topics, productions)
     mobile = {'status': 'NOT_REQUESTED'}
     if not args.topic_register and not args.as_of and (not args.next_topic or getattr(args, 'mobile_screenshot', None)):
         recognized = {row['evidence']['sha256'] for versions in revisions.values() for row in versions.values()
                       if row['type'] == 'mobile_inspiration' and row.get('evidence')}
         mobile = douyin_inspiration.queue(recognized, folders=getattr(args, 'mobile_inbox', None) or [],
                                         received=getattr(args, 'mobile_screenshot', None) or [])
+    use_archive = not (args.topic_register or args.account_evidence or args.observations)
+    archived, archived_experiments, archive = operations_archive.load(args.as_of) if use_archive else ([], [], {})
     evidence_path = args.account_evidence or (ACCOUNT_EVIDENCE if ACCOUNT_EVIDENCE.is_file() else None)
-    evidence, evidence_observations = read_account_evidence(evidence_path) if evidence_path else ({}, [])
+    evidence, evidence_observations = {}, []
+    local_notes = []
+    if evidence_path:
+        try:
+            evidence, evidence_observations = read_account_evidence(evidence_path)
+        except (OSError, ValueError, KeyError, TypeError) as error:
+            if not use_archive or not archived:
+                raise
+            local_notes.append(dict(source=str(evidence_path), error=str(error)))
+    archive_day = archive.get('latest_archive_date')
+    if archive_day and evidence and channel_day(evidence['observed_at']).isoformat() < archive_day:
+        local_notes.append(dict(source=str(evidence_path), status='older_than_repository_archive',
+                                observed_at=evidence['observed_at']))
+        evidence = {}
     roots = {source.resolve(): source.parent for source in evidence_observations}
     explicit_paths = {source.resolve() for source in args.observations or []}
     paths = {source.resolve(): source for source in [*evidence_observations, *(args.observations or [])]}
-    if not paths and OBSERVATIONS.is_file():
+    if not paths and OBSERVATIONS.is_file() and (use_archive or not archived):
         paths = {OBSERVATIONS.resolve(): OBSERVATIONS}
     records = []
     unavailable_media = []
@@ -421,28 +565,40 @@ def review(args):
     experience_path = getattr(args, 'content_experience', None) or content_experience.STORE
     experience_rows = []
     result_experience = None
-    if experience_path.is_file():
-        experience = content_experience.read(experience_path)
+    known_topics = name_matches(args.next_topic, names) if args.next_topic else ()
+    if experience_path.is_file() or archived:
+        experience = dict(experiments=[], snapshots=[], updated_at=None)
+        if experience_path.is_file():
+            try:
+                experience = content_experience.read(experience_path)
+            except (OSError, ValueError, KeyError, TypeError) as error:
+                if not archived or getattr(args, 'content_experience', None):
+                    raise
+                local_notes.append(dict(source=str(experience_path), error=str(error)))
         experience_rows = [row for row in experience['snapshots']
                            if not row.get('observed_at') or channel_day(row['observed_at']) <=
                            (args.as_of or date.max)]
         if args.as_of:
             experience = dict(experience, experiments=[row for row in experience['experiments']
                                            if channel_day(row['recorded_at']) <= args.as_of])
-        experience = dict(experience, analysis=content_experience.analyze(experience_rows))
-        known_topics = name_matches(args.next_topic, names) if args.next_topic else ()
-        result_experience = content_experience.editorial_digest(experience, topics=known_topics)
+        experience = dict(experience,
+                          updated_at=archive_day or experience['updated_at'],
+                          experiments=sorted([*experience['experiments'], *archived_experiments],
+                                             key=lambda row: row['recorded_at']),
+                          analysis=[])
     # An explicit observation set still controls a replay. In the default
     # path, dated imports extend both the portfolio and the account history.
     imported = []
     if not (explicit_paths or args.topic_register) or getattr(args, 'content_experience', None):
         imported = [row for row in experience_rows if row.get('observed_at')]
-    records.extend(imported)
+    records.extend([*imported, *archived])
     observation_days = [channel_day(row['observed_at']) for row in records if row.get('observed_at')]
+    if archive_day:
+        observation_days.append(date.fromisoformat(archive_day))
     as_of = args.as_of or max(observation_days, default=date.fromisoformat(register['operations_as_of']))
     records = [row for row in records
                if not row.get('observed_at') or channel_day(row['observed_at']) <= as_of]
-    records = list(content_experience.reconcile_export_ids(records))
+    records = list(content_experience.unique_snapshots(bind_archived_publications(records, topics)))
     for row in records:
         topic_id = row.get('topic_id')
         if not topic_id:
@@ -451,6 +607,10 @@ def review(args):
                 topic_id = next(iter(matches))
         if (topic := topics.get(topic_id)) and row.get('content_family') in (None, '机械系列'):
             row.update(topic_id=topic_id, **{dimension: topic[dimension] for dimension in DIMENSIONS})
+    if experience_path.is_file() or archived:
+        analysis_rows = records if use_archive else experience_rows
+        result_experience = content_experience.editorial_digest(
+            dict(experience, analysis=content_experience.analyze(analysis_rows)), topics=known_topics)
     film_as_of = args.as_of or max(as_of, date.fromisoformat(register['updated_at']))
     proposed = [topics[topic_id] for topic_id in register['future'] if topics[topic_id]['status'] in ACTIVE]
     history = [row for row in topics.values() if row['id'] not in register['future']
@@ -469,9 +629,13 @@ def review(args):
         register_mix={status: dict(topics=len(rows), **label_counts(rows))
                       for status, rows in sorted(status_groups.items())},
         sources=register['sources'], account_history=list(feedback.account_history(records)),
-        account_observations=evidence.get('accounts', 'UNKNOWN'),
+        account_observations=archive.get('account_windows') or evidence.get('accounts', 'UNKNOWN'),
         audience_strategy=evidence.get('strategy', 'UNKNOWN'),
     )
+    if archive:
+        result['operations_archive'] = archive
+    if local_notes:
+        result['local_operations_notes'] = local_notes
     if unavailable_media:
         result['unavailable_local_media'] = unavailable_media
     if result_experience is not None:
@@ -516,7 +680,14 @@ def review(args):
     decision = evidence.get('decision')
     candidate_ids = {row['id'] for row in proposed}
     if decision:
-        validate_decision(decision, evidence, topics)
+        try:
+            validate_decision(decision, evidence, topics)
+        except ValueError as error:
+            if args.account_evidence:
+                raise
+            result.setdefault('local_operations_notes', []).append(
+                dict(source=str(evidence_path), status='decision_needs_review', error=str(error)))
+            decision = None
     unified = bool(decision and evidence.get('version') == ACCOUNT_EVIDENCE_VERSION)
     current = False
     if unified:

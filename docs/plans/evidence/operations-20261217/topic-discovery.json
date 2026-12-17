@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-17T12:25:00+08:00",
+  "signals": [],
+  "candidates": [
+    {
+      "id": "drip-coffee-bubble-pump",
+      "origin": "original_exploration",
+      "audience": "从日常等咖啡的体验切入，解释水明明先下降，为什么会出现在粉层上面。",
+      "conversion": "跟踪同一段水，联系汽泡膨胀、止回和滤杯下方继续滴落。",
+      "feasibility": "BVMC-SJX33GT 有同型号进水阀拆解，同类气泡泵有独立动态演示。整机水路和阀内细部留待制片前补齐。",
+      "disposition": "本轮比较后交付研究、完整旁白和视觉构思。"
+    }
+  ]
+}

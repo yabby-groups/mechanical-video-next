@@ -1,0 +1,15 @@
+{
+  "work_exports": {
+    "douyin": {
+      "observed_at": "2026-12-17T11:36:00+08:00",
+      "time_basis": "复盘所记该批作品表导出分钟，秒未知"
+    },
+    "xiaohongshu": {
+      "observed_at": "2026-12-17T11:36:00+08:00",
+      "time_basis": "复盘所记该批作品表导出分钟，秒未知",
+      "missing_metrics": {
+        "自行车换挡，后拨的两个小轮在干嘛？": ["attributed_followers", "impressions", "cover_click_rate", "average_watch_seconds"]
+      }
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13",
-  "operations_as_of": "2026-12-12",
+  "updated_at": "2026-12-17",
+  "operations_as_of": "2026-12-17",
   "applications": [
     "工业制造",
     "工程建筑",
@@ -478,6 +478,18 @@
       "title": "12 月 13 日双平台数据",
       "location": "../plans/operations-growth-review-20261213.md",
       "finding": "卡尺和洗衣机占抖音七天播放 64.7%。"
+    },
+    "operations_20261217": {
+      "kind": "local",
+      "title": "12 月 17 日双平台作品归档",
+      "location": "docs/plans/operations-growth-review-20261217.md",
+      "finding": "作品发布、平台读数及逐秒留存。候选与上传件的关系按各条回执保留。"
+    },
+    "drip_coffee_sjx_valve": {
+      "kind": "url",
+      "title": "Mr. Coffee BVMC-SJX33GT Valve Replacement",
+      "location": "https://www.ifixit.com/Guide/Mr.+Coffee+BVMC-SJX33GT+Valve+Replacement/40933",
+      "finding": "同型号维修实拍证实进水软管上的单向阀及安装方向。"
     }
   },
   "future": [
@@ -499,7 +511,8 @@
     "selectric",
     "multi-filament",
     "cassette-transport",
-    "concrete-mixer-truck"
+    "concrete-mixer-truck",
+    "drip-coffee-bubble-pump"
   ],
   "topics": [
     {
@@ -1820,7 +1833,7 @@
         "汽车差速器",
         "锥齿轮差速器"
       ],
-      "status": "candidate",
+      "status": "completed",
       "applications": [
         "汽车交通"
       ],
@@ -1857,7 +1870,26 @@
           "new_value": "夹持条件和两个输出端速度关系"
         }
       ],
-      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。",
+      "history": [
+        {
+          "stage": "experiment",
+          "date": "2026-12-13",
+          "evidence": "productions/tt02-differential/research.md"
+        },
+        {
+          "stage": "formal_candidate",
+          "date": "2026-12-14",
+          "evidence": "productions/open-differential-traction/v2/review.md",
+          "media_sha256": "c947b8700dc050f5e4cd35d88458607d40f40677deb6866d3622b263f8a008c2"
+        }
+      ],
+      "local_film_on": "2026-12-14",
+      "previous_visual": "道路上比较转弯、低附着、锁止与制动干预，另有台架齿轮实验。",
+      "local_film": "output/open-differential-traction/一只轮子拼命转，车怎么还不走-V2.mp4",
+      "causal_mechanism": "开放式差速器容许左右差速且低附着端限制可传扭矩",
+      "machine_family": "开放式差速器",
+      "status_evidence": "productions/open-differential-traction/v2/review.md"
     },
     {
       "id": "cv-joint",
@@ -1867,7 +1899,7 @@
         "Rzeppa 接头",
         "半轴球笼"
       ],
-      "status": "candidate",
+      "status": "completed",
       "applications": [
         "汽车交通"
       ],
@@ -1900,7 +1932,21 @@
           "new_value": "说明转向角变化下持续等速传力"
         }
       ],
-      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。",
+      "history": [
+        {
+          "stage": "formal_candidate",
+          "date": "2026-12-14",
+          "evidence": "productions/outer-cv-joint/review.md",
+          "media_sha256": "ad32fa9a9085e2412b5d804c87c8ed745c042a5d76e2380ec40088d8ccfe8f38"
+        }
+      ],
+      "local_film_on": "2026-12-14",
+      "previous_visual": "有夹角的两个轴同步转动，透明外球笼显示钢球和滚道，接触待实物核对。",
+      "local_film": "output/outer-cv-joint/outer-cv-joint-candidate.mp4",
+      "causal_mechanism": "弯折状态下球笼约束钢球平分夹角",
+      "machine_family": "球笼式等速万向节",
+      "status_evidence": "productions/outer-cv-joint/review.md"
     },
     {
       "id": "rear-derailleur",
@@ -1908,9 +1954,11 @@
       "aliases": [
         "自行车后变速器",
         "后拨导轮",
-        "张链器"
+        "张链器",
+        "自行车换挡，链条没变长，怎么绕上大飞轮？",
+        "自行车换挡，后拨的两个小轮在干嘛？"
       ],
-      "status": "candidate",
+      "status": "published",
       "applications": [
         "骑行户外"
       ],
@@ -1923,7 +1971,8 @@
       "sources": [
         "xhs_mech",
         "month",
-        "shimano_rd"
+        "shimano_rd",
+        "operations_20261217"
       ],
       "audience": "常骑变速自行车、会遇到跳链和链垂的观众",
       "audience_evidence": "小红书历史机构混剪有自行车侧动作追问。后拨长度补偿问题的直接反馈 UNKNOWN。",
@@ -1949,7 +1998,45 @@
           "new_value": "弹簧导轮架按选用齿比补偿链长"
         }
       ],
-      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。",
+      "history": [
+        {
+          "stage": "formal_candidate",
+          "date": "2026-12-17",
+          "evidence": "productions/rear-derailleur/review.md",
+          "media_sha256": "86008dd9a3edb0b4ee03a1e6c59be177c1cb5923ccd94698f355bc19aaa37119"
+        },
+        {
+          "stage": "formal_candidate",
+          "date": "2026-12-17",
+          "evidence": "productions/rear-derailleur/revision.md",
+          "media_sha256": "e960fb809dc90571851935d0ea51b23805b51b2351d27b69d8508d729de33b30"
+        },
+        {
+          "stage": "published",
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T10:35:51+08:00",
+          "title": "自行车换挡，链条没变长，怎么绕上大飞轮？",
+          "evidence": "docs/plans/evidence/operations-20261217/douyin-works.xlsx",
+          "platform": "douyin",
+          "candidate_match": "UNKNOWN"
+        },
+        {
+          "stage": "published",
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T10:48:46+08:00",
+          "title": "自行车换挡，后拨的两个小轮在干嘛？",
+          "evidence": "docs/plans/evidence/operations-20261217/xhs-works.xlsx",
+          "platform": "xiaohongshu",
+          "candidate_match": "UNKNOWN"
+        }
+      ],
+      "local_film_on": "2026-12-17",
+      "previous_visual": "修订吊耳与四连杆位置，在同一侧视机位对照导轮架收放链。",
+      "local_film": "output/rear-derailleur/rear-derailleur-revised-candidate.mp4",
+      "causal_mechanism": "导轮架转动补偿后飞轮变速占用的链长",
+      "machine_family": "自行车后拨",
+      "status_evidence": "productions/rear-derailleur/revision.md"
     },
     {
       "id": "spiral-escalator",
@@ -2259,7 +2346,7 @@
         "CLIP top BLUMOTION",
         "隐藏铰链"
       ],
-      "status": "researching",
+      "status": "completed",
       "applications": [
         "家居生活"
       ],
@@ -2297,7 +2384,20 @@
           "new_value": "阻尼仅辅助比较，替换为厚门净空"
         }
       ],
-      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。",
+      "history": [
+        {
+          "stage": "formal_candidate",
+          "date": "2026-12-01",
+          "evidence": "docs/productions/visual-quality-v2.md",
+          "media_sha256": "a35d419ef124d259198a47fafd521251ef40cbb86a5eda3800c2d3d482d47b0b"
+        }
+      ],
+      "local_film_on": "2026-12-01",
+      "previous_visual": "柜门铰链 39 秒正式候选，具体呈现以历史评审为准。",
+      "causal_mechanism": "柜门开启时多连杆同时改变门板的位置和角度",
+      "machine_family": "家具隐藏铰链",
+      "status_evidence": "docs/productions/visual-quality-v2.md"
     },
     {
       "id": "spinning-reel",
@@ -2492,7 +2592,7 @@
         "多楔带张紧器",
         "DriveAlign"
       ],
-      "status": "candidate",
+      "status": "completed",
       "applications": [
         "汽车交通"
       ],
@@ -2525,7 +2625,21 @@
           "new_value": "发动机动态张紧、弹簧预载和回摆阻尼"
         }
       ],
-      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。",
+      "history": [
+        {
+          "stage": "formal_candidate",
+          "date": "2026-12-14",
+          "evidence": "productions/tensioner-film/review.md",
+          "media_sha256": "90689cc137d5240f90ca9a6e3bb4cfc3e4b807189d9e41ce1110f732adc849c2"
+        }
+      ],
+      "local_film_on": "2026-12-14",
+      "previous_visual": "台架上的压带轮让位和回复，候选未呈现带轮自转、内弹簧及完整带路。",
+      "local_film": "output/tensioner-film/tensioner-film-candidate.mp4",
+      "causal_mechanism": "附件带松边变化时弹簧加载的张紧臂补偿带路",
+      "machine_family": "附件带张紧器",
+      "status_evidence": "productions/tensioner-film/review.md"
     },
     {
       "id": "breaker",
@@ -3627,6 +3741,231 @@
         }
       ],
       "understanding_difficulty": "整车卸料先建立参照，剖面依次展示抬料与轴向输送。"
+    },
+    {
+      "id": "impact-wrench",
+      "name": "电动冲击扳手",
+      "aliases": [
+        "电动冲击扳手一吃力，怎么就哒哒响？",
+        "冲击扳手和冲击钻，劲儿往哪打？"
+      ],
+      "status": "published",
+      "applications": [
+        "五金工具"
+      ],
+      "principles": [
+        "传动",
+        "储能释放"
+      ],
+      "question": "套筒为什么从连续转动变成一格格跳？",
+      "sources": [
+        "operations_20261217"
+      ],
+      "machine_family": "旋转锤砧冲击机构",
+      "causal_mechanism": "锤块周期性脱开再撞击砧座使套筒间歇转动",
+      "depth": [
+        "旋转冲击与轴向冲击的差别",
+        "负载触发机械状态变化",
+        "冲量与拧紧"
+      ],
+      "first_discovery": "盯住套筒的标记，比较螺母贴住钢板前后。",
+      "history": [
+        {
+          "stage": "formal_candidate",
+          "date": "2026-12-16",
+          "evidence": "productions/impact-wrench/review.md",
+          "media_sha256": "654776854e95cc786f94afc34fa1c783a236676b61baee65d28c7d6ca4cdff8e"
+        },
+        {
+          "stage": "published",
+          "date": "2026-12-16",
+          "published_at": "2026-12-16T20:57:18+08:00",
+          "title": "电动冲击扳手一吃力，怎么就哒哒响？",
+          "evidence": "docs/plans/evidence/operations-20261217/douyin-works.xlsx",
+          "platform": "douyin",
+          "candidate_match": "UNKNOWN",
+          "video_id": "7719885134660521216"
+        },
+        {
+          "stage": "published",
+          "date": "2026-12-16",
+          "published_at": "2026-12-16T20:58:03+08:00",
+          "title": "冲击扳手和冲击钻，劲儿往哪打？",
+          "evidence": "docs/plans/evidence/operations-20261217/xhs-works.xlsx",
+          "platform": "xiaohongshu",
+          "candidate_match": "UNKNOWN"
+        }
+      ],
+      "local_film_on": "2026-12-16",
+      "previous_visual": "先比较套筒运动再剖视，旧版内部钢球相交。",
+      "local_film": "output/impact-wrench/impact-wrench-candidate.mp4",
+      "status_evidence": "productions/impact-wrench/review.md"
+    },
+    {
+      "id": "cyclone-dust-separator",
+      "name": "旋风分离器",
+      "aliases": [
+        "吸尘器在那头抽，木屑怎么半路掉桶里了？",
+        "木工吸尘为什么要接旋风分离器？"
+      ],
+      "status": "published",
+      "applications": [
+        "五金工具"
+      ],
+      "principles": [
+        "流体机械"
+      ],
+      "question": "吸气方向朝向吸尘器，木屑怎么掉进中间的桶？",
+      "sources": [
+        "operations_20261217"
+      ],
+      "machine_family": "旋风分离器",
+      "causal_mechanism": "入口送出旋流使粗颗粒向外迁移并沿壁下落",
+      "depth": [
+        "切向进气",
+        "返流",
+        "粗细颗粒惯性差异",
+        "过滤和压降"
+      ],
+      "first_discovery": "同时跟住沿壁下落的颗粒和中央返流的气体。",
+      "history": [
+        {
+          "stage": "formal_candidate",
+          "date": "2026-12-15",
+          "evidence": "productions/cyclone-dust-separator/review.md",
+          "media_sha256": "78b99e3de30de917c26fdca7ef6b04783511630de9b74c6b7dda4608fff7439e"
+        },
+        {
+          "stage": "published",
+          "date": "2026-12-15",
+          "published_at": "2026-12-15T22:20:44+08:00",
+          "title": "吸尘器在那头抽，木屑怎么半路掉桶里了？",
+          "evidence": "docs/plans/evidence/operations-20261217/douyin-works.xlsx",
+          "platform": "douyin",
+          "candidate_match": "UNKNOWN",
+          "video_id": "7719535569050570035"
+        },
+        {
+          "stage": "published",
+          "date": "2026-12-15",
+          "published_at": "2026-12-15T22:20:31+08:00",
+          "title": "木工吸尘为什么要接旋风分离器？",
+          "evidence": "docs/plans/evidence/operations-20261217/xhs-works.xlsx",
+          "platform": "xiaohongshu",
+          "candidate_match": "UNKNOWN"
+        }
+      ],
+      "local_film_on": "2026-12-15",
+      "previous_visual": "切向入口、透明轴线及颗粒路径。",
+      "local_film": "output/cyclone-dust-separator/cyclone-dust-separator-candidate.mp4",
+      "status_evidence": "productions/cyclone-dust-separator/review.md"
+    },
+    {
+      "id": "fan-rollbag",
+      "name": "自动卷收购物袋",
+      "aliases": [
+        "购物袋一松手，怎么自己卷回去了？",
+        "自动卷收购物袋，拆开后是什么样？"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "储能释放",
+        "传动"
+      ],
+      "question": "松手时谁带着卷轴转？",
+      "sources": [
+        "operations_20261217"
+      ],
+      "machine_family": "弹簧卷收器",
+      "causal_mechanism": "预紧卷簧带卷轴转动并通过出口导向卷回袋布",
+      "depth": [
+        "弹性储能",
+        "轴端卷簧示意",
+        "出袋口导向"
+      ],
+      "first_discovery": "手放开后袋布沿出袋口进入小圆筒。",
+      "history": [
+        {
+          "stage": "preview",
+          "date": "2026-12-14",
+          "evidence": "productions/fan-rollbag/teardown-drive-independent-review.md"
+        },
+        {
+          "stage": "published",
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T19:26:10+08:00",
+          "title": "购物袋一松手，怎么自己卷回去了？",
+          "evidence": "docs/plans/evidence/operations-20261217/douyin-works.xlsx",
+          "platform": "douyin",
+          "candidate_match": "UNKNOWN",
+          "video_id": "7719119501752618267"
+        },
+        {
+          "stage": "published",
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T19:27:27+08:00",
+          "title": "自动卷收购物袋，拆开后是什么样？",
+          "evidence": "docs/plans/evidence/operations-20261217/xhs-works.xlsx",
+          "platform": "xiaohongshu",
+          "candidate_match": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "drip-coffee-bubble-pump",
+      "name": "滴滤咖啡机的气泡泵",
+      "aliases": [
+        "滴滤咖啡机",
+        "气泡泵咖啡机"
+      ],
+      "status": "researching",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "流体机械",
+        "热交换"
+      ],
+      "question": "滴滤咖啡机里的水，怎么自己往上走？",
+      "sources": [
+        "drip_coffee_sjx_valve"
+      ],
+      "machine_family": "重力进水滴滤咖啡机",
+      "causal_mechanism": "进水止回阀使加热管的蒸汽将一段液水推向上管",
+      "depth": [
+        "气泡泵",
+        "单向阀拦住回流",
+        "液水分段上升",
+        "气泡泵与滤杯重力流"
+      ],
+      "first_discovery": "保持壶身方向，跟随一段热水从底管被推上喷头。",
+      "history": [
+        {
+          "stage": "narration",
+          "date": "2026-12-17",
+          "evidence": "productions/drip-coffee-bubble-pump/research.md"
+        }
+      ],
+      "similar": [
+        {
+          "topic": "kettle",
+          "overlap": "都把水加热并利用蒸汽",
+          "new_value": "蒸汽和进水阀协同输送液水，壶的蒸汽用于传递温度信号"
+        },
+        {
+          "topic": "toilet-trap",
+          "overlap": "沿管路追一段水",
+          "new_value": "靠底管局部产汽抬升一段液水，滤杯出口再靠重力向下"
+        },
+        {
+          "topic": "drinking-bird",
+          "overlap": "相变和压差影响液体运动",
+          "new_value": "饮水鸟靠蒸发冷却和两侧压差触发倾倒，滴滤机靠加热管与止回阀连续送料"
+        }
+      ]
     }
   ]
 }
