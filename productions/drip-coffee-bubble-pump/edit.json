@@ -32,8 +32,8 @@
       "labels": [
         [
           0,
-          3.2,
-          "加热后 · 原理示意"
+          1.2,
+          "加热后"
         ]
       ],
       "mechanics": {
@@ -54,8 +54,8 @@
       "labels": [
         [
           0,
-          5.1,
-          "原理示意 · 回看上升水段"
+          1.5,
+          "回看上升水段"
         ]
       ],
       "mechanics": {
@@ -73,13 +73,6 @@
         "../../blender/cinematic.py"
       ],
       "frames": 192,
-      "labels": [
-        [
-          0,
-          6.4,
-          "原理示意"
-        ]
-      ],
       "mechanics": {
         "evidence": "research.md"
       }
@@ -95,13 +88,6 @@
         "../../blender/cinematic.py"
       ],
       "frames": 442,
-      "labels": [
-        [
-          0,
-          14.733333333333333,
-          "原理示意"
-        ]
-      ],
       "mechanics": {
         "evidence": "research.md"
       }
@@ -117,13 +103,6 @@
         "../../blender/cinematic.py"
       ],
       "frames": 254,
-      "labels": [
-        [
-          0,
-          8.466666666666667,
-          "原理示意"
-        ]
-      ],
       "mechanics": {
         "evidence": "research.md"
       }
@@ -139,13 +118,6 @@
         "../../blender/cinematic.py"
       ],
       "frames": 437,
-      "labels": [
-        [
-          0,
-          14.566666666666666,
-          "止回阀 · 通断示意"
-        ]
-      ],
       "mechanics": {
         "evidence": "research.md"
       }
@@ -161,13 +133,6 @@
         "../../blender/cinematic.py"
       ],
       "frames": 730,
-      "labels": [
-        [
-          0,
-          24.333333333333332,
-          "原理示意"
-        ]
-      ],
       "mechanics": {
         "evidence": "research.md"
       }
@@ -183,13 +148,6 @@
         "../../blender/cinematic.py"
       ],
       "frames": 468,
-      "labels": [
-        [
-          0,
-          15.6,
-          "原理示意"
-        ]
-      ],
       "mechanics": {
         "evidence": "research.md"
       }
@@ -205,13 +163,6 @@
         "../../blender/cinematic.py"
       ],
       "frames": 313,
-      "labels": [
-        [
-          0,
-          10.433333333333334,
-          "原理示意"
-        ]
-      ],
       "mechanics": {
         "evidence": "research.md"
       }

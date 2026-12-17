@@ -28,4 +28,6 @@ Episode 的 `voice_direction` 写本集配置相对路径。Blueprint 脚本可�
 
 导演试听可用 `--prior` 复用录音。只改一个声音时使用 `--segment ID --prior PATH`，或在该句加 `take` 重抽。实际 MP4 绑定最终 AAC、话语源 PCM、实际时码和字幕。试听可选运行 `directed_narration qa --sensevoice CONFIG` 定位转写差异。听审用于确定发音、语气及表达效果。
 
+收到整片语速或听感问题时，先从已有 PCM 取一段能听到设问、解释和发现的旁白，沿用本集音色与原文。按需要对照原声、局部调速和留白、短语重录。将模型语速和试听剪辑变速分开记录，留存实测时长和句间隔，再根据实际试听确定需要重录的段落。定稿合成后在原速下核对重点词与机械动作，并听旁白、拟音和配乐是否相互干扰。 [咖啡机短试听](plans/drip-coffee-quality-audit-20261217.md#配音链路和真实试听样本)
+
 历史配音对照可使用 `compare --engine neil --engine cosyvoice3`，第一路从存档读取已有 PCM。 [历史评测](voice-direction-evaluation.md)

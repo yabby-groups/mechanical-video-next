@@ -159,13 +159,10 @@ def main():
         index = SHOTS.index(name)
         cut = dict(id=name, scene="scene.py", scene_shot=index, scene_inputs=INPUTS, frames=count)
         slot = dict(id=name, scene_id=name, start_frame=start, end_frame=end, source_start_frame=0)
-        if name not in ("pour", "answer"):
-            label = {
-                "first-spray": "加热后 · 原理示意",
-                "rise": "原理示意 · 回看上升水段",
-                "valve": "止回阀 · 通断示意",
-            }.get(name, "原理示意")
-            cut["labels"] = [[0, count/30, label]]
+        if name == "first-spray":
+            cut["labels"] = [[0, 1.2, "加热后"]]
+        elif name == "rise":
+            cut["labels"] = [[0, 1.5, "回看上升水段"]]
         if name == "afterdrip" and count != AFTERDRIP_SHOT_FRAMES:
             raise ValueError("Align the final drip clock to the afterdrip shot duration")
         if relation := RELATIONS.get(name):
