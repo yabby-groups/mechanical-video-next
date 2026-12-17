@@ -292,7 +292,7 @@ class VoiceDirectorTests(unittest.TestCase):
         writejson(self.root / 'timeline.json', timeline)
         (self.root / 'narration.txt').write_text('门把手怎么回正？\n\n看看压簧。\n', encoding='utf-8')
         edit_path = self.root / 'edit.json'
-        edit = {'output': 'test.mp4', 'shots': [{}, {}]}
+        edit = {'output': 'test.mp4', 'shots': [{'frames': 60}, {'frames': 60}]}
         writejson(edit_path, dict(edit, directed_timeline='timeline.json'))
 
         def inspect_picture(directory, speech, work, *, shots, preview_step, coverage, visual_quality, stats):
@@ -315,9 +315,7 @@ class VoiceDirectorTests(unittest.TestCase):
                 patch.object(episode.episode_evidence, 'coverage', return_value=({'kind': 'core'}, None)), \
                 patch.object(episode, 'picture_sources', side_effect=inspect_picture), \
                 patch.object(episode, 'assemble', return_value='video') as assemble:
-            with self.assertRaisesRegex(ValueError, 'at least 60 seconds'):
-                episode.produce(self.root)
-            self.assertEqual(episode.produce(self.root, allow_short=True), 'video')
+            self.assertEqual(episode.produce(self.root), 'video')
             legacy.assert_not_called()
             self.assertEqual(assemble.call_args.args[2], ['picture-1', 'picture-2'])
         writejson(edit_path, edit)
@@ -325,6 +323,6 @@ class VoiceDirectorTests(unittest.TestCase):
                 patch.object(episode, 'measure_narration', return_value=[(clip, [], 60)] * 2) as legacy, \
                 patch.object(episode.episode_evidence, 'coverage', return_value=({'kind': 'core'}, None)), \
                 patch.object(episode, 'picture_sources'), patch.object(episode, 'assemble', return_value='video'):
-            self.assertEqual(episode.produce(self.root, allow_short=True), 'video')
+            self.assertEqual(episode.produce(self.root), 'video')
             directed_load.assert_not_called()
             legacy.assert_called_once_with(self.root.resolve(), edit, limit=None)

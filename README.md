@@ -24,16 +24,17 @@ uv run python -m mechanical_video_next produce --next-topic '咔嗒式扭矩扳�
 ```sh
 uv sync --locked
 npm ci --prefix remotion --no-audit --no-fund
+uv run python -m mechanical_video_next produce --episode productions/cable-tie-pawl --preview-shot pawl-contact
 uv run python -m mechanical_video_next produce --episode productions/mx-blue-switch --work-dir work/mx-blue-switch
 ```
 
 青轴示例从白色滑块突跳切入，继续追声源、触点、回位、红轴对比及触发行程。用剪辑 JSON 的 `timeline` 引入联合时间轴。画面切点、逐句配音、机械动作源及拟音各用自己的区间。`creative.discoveries` 放 Research 核证后的结论，结构化 Treatment 决定何时讲哪条新知、它与前后问题的关系及画面变化。单集入口把这些发现落入现有 `pacing`，据此生成预演复看区间。 [内容设计](docs/production-contract.md#内容设计) · [打气筒 Blueprint](productions/floor-pump/blueprint.py)
 
-正式入口在渲染前检查实测时间轴，导出后复核画面流。当前单集入口根据故事、动作和观察时间确定成片长度。旧剪辑和历史账本沿用各自的版本规则。
+正式入口在渲染前检查剪辑与机械输入，导出后复核画面流。联合时间轴和固定帧数剪辑的片长均由实际编排决定。历史账本沿用其版本规则。
 
 成片和字幕输出至 `output/<本集目录名>/`。可用 `--work-dir` 指定逐镜头缓存来复用渲染结果，有 `creative` 的新片默认将预演和缓存保存在 `work/<本集目录名>/episode/`，历史剪辑未指定时用临时工作目录。模型、已完成视频与生产缓存按 [配置边界](config/README.md) 保存。CAD 工具可用 `uv sync --extra cad --locked` 安装。
 
-默认直接输出高清候选。局部画面可用 `--preview-shot ID` 或 `--preview-range START END` 预演，带声音的前缀动稿用 `--preview-shots N`。全片动稿加 `--preview-review-material` 可导出原速手机版及逐段观察材料。
+先通过局部动稿看清核心动作及其成因，再运行高清候选。局部动稿用 `--preview-shot ID` 或 `--preview-range START END`，带声音的前缀动稿按需用 `--preview-shots N`。全片动稿加 `--preview-review-material` 可导出原速手机版及逐段观察材料。
 
 ## 发布后运营复盘
 

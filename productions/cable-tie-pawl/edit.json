@@ -1,0 +1,7 @@
+{
+  "output": "cable-tie-pawl.mp4",
+  "preview_step": 3,
+  "shots": [
+    {"id": "pawl-contact", "frames": 195}
+  ]
+}
