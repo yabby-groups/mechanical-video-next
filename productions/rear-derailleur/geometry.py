@@ -7,7 +7,20 @@ import numpy as np
 from mathutils import Vector
 
 from cinematic import surface
-from motion import FRONT, LINKS, PITCH, TEETH, plane, radius
+from motion import (FRONT, HANGER_Y, KNUCKLE_OFFSET, LINK_CENTER, LINK_LENGTH,
+                    LINK_SPACING, LINKS, MOUNT_XZ, PITCH, TEETH, plane, radius)
+
+
+FRAME_STAYS = (
+    ("Drive chainstay", [(0,HANGER_Y,.01),(.55,-1.25,.02),(1.56,-1.21,.00),
+                         (2.48,-.93,-.01),(3.37,-.51,.02),(4.35,-.37,.06)], .090),
+    ("Drive seat stay", [(.04,HANGER_Y,.11),(.29,-1.24,.80),(.72,-1.12,1.45),
+                          (1.43,-.82,2.40),(2.84,-.22,4.48)], .077),
+    ("Opposite chainstay", [(0,.55,.01),(.57,.57,.018),(1.48,.60,.044),
+                             (2.56,.53,.061),(4.35,.36,.06)], .088),
+    ("Opposite seat stay", [(.03,.55,.1),(.75,.61,1.57),(1.36,.60,2.28),
+                             (2.84,.22,4.48)], .077),
+)
 
 
 def palette():
@@ -21,9 +34,7 @@ def palette():
         "floor": surface("Slate cyclorama", (.047, .074, .113), .14, .62),
         "gold": surface("Amber chain outer plates", (.65, .285, .064), .64, .28),
         "inner": surface("Nickel bronze inner plates", (.42, .205, .082), .71, .31),
-        "cyan": surface("Ceramic blue inspection highlights", (.045, .71, .77), .35, .24),
-        "ghost": surface("Pale steel reference lines", (.28, .57, .67), .49, .37),
-        "spring": surface("Spring steel copper finish", (.72, .325, .08), .72, .29),
+        "lever": surface("Burnished aluminum lever", (.20, .25, .27), .59, .34),
     }
 
 
@@ -170,26 +181,21 @@ def bicycle(m, *, front=True, wheel_visible=True):
     for y in (-.50,.40):
         cylinder("Hub flange", (0,y,0),.26,.07,m["silver"],wheel)
     cylinder("Cassette spline core", (0,-.80,0),.212,.44,m["dark"],cassette)
-    tooth_rows = []
     for i, teeth in enumerate(TEETH):
         y = plane(i)
-        gear = tooth_wheel(f"{teeth} tooth row",teeth,y,m["bright"],cassette,.205,
-                           phase=i*.04)
-        gear.data.materials.append(m["cyan"])
-        tooth_rows.append(gear)
+        tooth_wheel(f"{teeth} tooth row",teeth,y,m["bright"],cassette,.205,phase=i*.04)
         if i >= 4:
             for j in range(5):
                 a = tau*j/5 + i*.17
                 ring("Stamped carrier join", (.26*cos(a), y-.013,.26*sin(a)),.047,.012,m["cage"],cassette,20)
-    cylinder("Axle end cap", (0,-1.083,0),.105,.165,m["silver"],frame)
+    cylinder("Through-axle", (0,-.333,0),.085,1.94,m["silver"],frame)
+    cylinder("Drive axle head", (0,HANGER_Y-.077,0),.115,.053,m["silver"],frame,24)
     cylinder("Cassette lockring", (0,-1.043,0),.19,.055,m["cage"],cassette)
     ring("Lockring trim", (0,-1.074,0),.145,.008,m["bright"],cassette,48)
-    for sign in (-1,1):
-        y = sign*.77
-        tube("Raised chainstay", [(.06,y,.035),(.57,sign*.82,.018),(1.43,sign*.77,.044),
-                                  (2.56,sign*.52,.061),(4.38,sign*.36,.064)], .113,m["frame"],frame)
-        tube("Seat stay", [(.08,y,.1),(1.36,sign*.66,1.89),(2.84,sign*.25,4.48)],
-             .094,m["frame"],frame)
+    for name, points, wall in FRAME_STAYS:
+        tube(name,points,wall,m["frame"],frame)
+    cylinder("Bottom bracket shell", (4.35,0,.06),.23,.79,m["frame"],frame)
+    cylinder("Bottom bracket spindle", (4.35,-.03,.06),.10,1.74,m["silver"],frame)
     tube("Seat tube", [(4.35,0,.06),(3.01,0,5.12)],.21,m["frame"],frame)
     tube("Down tube", [(4.35,0,.06),(7.44,0,3.42)],.251,m["frame"],frame)
     if front:
@@ -200,14 +206,17 @@ def bicycle(m, *, front=True, wheel_visible=True):
             cylinder("Chainring boss", (.5*cos(a),-.020,.5*sin(a)),.055,.073,m["bright"],chainring,20)
         tube("Crank arm", [(.0,-.095,0),(.87,-.23,-1.40)],.093,m["cage"],chainring)
         cylinder("Pedal axle", (.87,-.35,-1.4),.05,.31,m["silver"],chainring)
-    plate = [(-.15,.13),(.23,.15),(.32,.02),(.22,-.21),(.10,-.43),
-             (-.085,-.49),(-.22,-.37),(-.21,-.12)]
-    profile("Rear dropout and hanger",plate,.135,m["cage"],frame,y=-.79,edge=.022)
-    cylinder("Hanger shoulder", (0,-.89,-.365),.119,.10,m["silver"],frame)
-    return wheel, cassette, chainring, frame, tooth_rows
+    plate = [(-.135,.14),(.14,.15),(.23,.067),(.198,-.104),(.031,-.173),
+             (-.116,-.15),(-.164,-.06)]
+    for y in (HANGER_Y,.55):
+        profile("Rear dropout",plate,.114,m["frame"],frame,y=y,edge=.018)
+    hanger = [(-.15,.073),(-.006,.10),(.096,.006),(.048,-.144),
+              (-.075,-.338),(-.118,-.451),(-.236,-.46),(-.29,-.363),(-.181,-.204)]
+    profile("Replaceable derailleur hanger",hanger,.079,m["silver"],frame,y=HANGER_Y+.028,edge=.010)
+    return wheel, cassette, chainring, frame
 
 
-def derailleur(m, reveal=False):
+def derailleur(m, frame, *, clutch_enabled=True):
     knuckle = pivot("Lower knuckle and clutch housing")
     cage = pivot("Spring-loaded cage pivot", parent=knuckle)
     guide = pivot("Upper guide pulley")
@@ -215,42 +224,53 @@ def derailleur(m, reveal=False):
     left = pivot("Parallel front link")
     right = pivot("Parallel back link")
     for arm in (left,right):
+        arm.scale.z = LINK_LENGTH
         profile("Forged parallelogram link",
-                [(-.10,0),(-.075,-.90),(-.02,-1.04),(.065,-1.01),(.097,-.90),(.109,0)],
-                .106,m["cage"],arm,edge=.024)
+                [(-.058,.012),(-.061,-.92),(-.023,-1.06),(.037,-1.05),(.062,-.91),(.061,0)],
+                .088,m["cage"],arm,edge=.016)
         for z in (0,-1):
-            cylinder("Link pivot pin", (0,0,z),.105,.137,m["silver"],arm,24)
+            cylinder("Link pin end", (0,0,z),.052,.118,m["silver"],arm,24)
+    x, z = MOUNT_XZ
+    cylinder("Mounting bolt", (x,HANGER_Y-.095,z),.050,.157,m["silver"],frame,12)
+    cylinder("B-knuckle mounting eye", (x,HANGER_Y-.127,z),.105,.087,m["cage"],frame)
+    cylinder("Mounting bolt head", (x,HANGER_Y-.185,z),.059,.041,m["bright"],frame,12)
+    profile("Upper mounting body",
+            [(x+.06,z+.076),(x-.039,z+.109),(-.41,-.43),(-.59,-.60),
+             (LINK_CENTER[0]-.16,LINK_CENTER[2]+.025),(LINK_CENTER[0]-.161,LINK_CENTER[2]-.09),
+             (LINK_CENTER[0]+.143,LINK_CENTER[2]-.10),(-.515,-.705),(-.25,-.468)],
+            .141,m["cage"],frame,y=LINK_CENTER[1],edge=.030)
+    for side in (-1,1):
+        cylinder("Upper linkage socket", (LINK_CENTER[0]+side*LINK_SPACING/2,*LINK_CENTER[1:]),
+                 .063,.145,m["cage"],frame)
     outline = [(-.255,.046),(-.201,.183),(-.084,.226),(.124,.202),(.226,.066),
                (.198,-.123),(.096,-.208),(-.081,-.181),(-.231,-.121)]
-    profile("Lower knuckle",outline,.24,m["cage"],knuckle,y=.092,edge=.031)
-    cover = cylinder("Stabilizer cover", (0,-.151,0),.179,.134,m["dark"],knuckle,48, .014)
-    cylinder("Stabilizer cover retaining screw", (.063,-.226,.059),.019,.026,m["silver"],knuckle,16)
-    profile("Stabilizer lever", [(.04,.10),(.07,.23),(.17,.25),(.19,.22),
-                                (.12,.11)],.035,m["ghost"],knuckle,y=-.234)
-    outer = [(-.265,.097),(-.18,.184),(.02,.168),(.139,.05),(.083,-.296),
+    profile("Lower knuckle",outline,.184,m["cage"],knuckle,y=-.193,edge=.031)
+    for side in (-1,1):
+        cylinder("Lower linkage socket", (KNUCKLE_OFFSET[0]+side*LINK_SPACING/2,KNUCKLE_OFFSET[1],0),
+                 .063,.120,m["cage"],knuckle)
+    cover_y = -.405
+    cylinder("Stabilizer cover", (0,cover_y,0),.169,.094,m["dark"],knuckle,48,.014)
+    cylinder("Stabilizer cover retaining screw", (.063,cover_y-.054,.059),
+             .019,.026,m["silver"],knuckle,16)
+    lever = pivot("Stabilizer lever axle", (.08,cover_y-.061,.10),knuckle)
+    lever.rotation_euler.y = -.84 if clutch_enabled else .66
+    profile("Stabilizer lever", [(-.033,-.023),(-.02,.102),(.048,.11),(.067,.078),
+                                (.026,-.023)],.035,m["lever"],lever)
+    outer = [(-.242,.103),(-.191,.145),(.044,.138),(.121,.07),(.073,-.296),
              (.041,-.627),(.079,-.814),(.046,-.971),(-.067,-1.041),(-.218,-1.023),
              (-.303,-.925),(-.31,-.841),(-.244,-.710),(-.208,-.49),(-.254,-.204)]
-    for y, material in ((-.104,m["cage"]),(.104,m["silver"])):
-        profile("Long cage side plate",outer,.034,material,cage,y=y,edge=.015)
+    profile("Long cage side plate",outer,.026,m["cage"],cage,y=-.097,edge=.011)
+    inner = [(-.210,-.018),(-.192,.044),(-.135,.051),(-.098,.010),(-.079,-.073),
+             (.042,-.133),(.068,-.229),*outer[4:]]
+    profile("Inner cage side plate",inner,.016,m["silver"],cage,y=.057,edge=.007)
     for gear, name in ((guide, "Guide"), (lower,"Tension")):
-        tooth_wheel(name+" pulley teeth",11,0,m["dark"],gear,0.,depth=.060)
-        cylinder(name+" bearing cap", (0,-.128,0),.067,.060,m["silver"],gear,32)
-        ring(name+" pulley face", (0,-.039,0),.124,.010,m["ghost"],gear,48)
+        tooth_wheel(name+" pulley teeth",11,0,m["dark"],gear,0.,depth=.027)
+        cylinder(name+" pulley hub", (0,0,0),.143,.074,m["cage"],gear,32)
+        cylinder(name+" bearing cap", (0,-.113,0),.051,.044,m["silver"],gear,32)
+        ring(name+" pulley face", (0,-.039,0),.124,.008,m["dark"],gear,48)
     cylinder("Cage pivot collar", (0,-.115,0),.105,.12,m["bright"],cage)
-    pin = cylinder("Cage pivot shaft", (0,-.32,0),.057,.57,m["bright"],cage)
-    clutch = cylinder("Stabilizer one-way clutch drum", (0,-.315,0),.105,.075,m["silver"],cage)
-    band_segments = 52
-    band = tube("Friction band around the clutch drum",
-                [(.117*cos(3*pi/4+1.65*pi*i/(band_segments-1)), -.315,
-                  .117*sin(3*pi/4+1.65*pi*i/(band_segments-1))) for i in range(band_segments)],
-                .014,m["cyan"],knuckle)
-    spring_points = [(.105*cos(tau*4.8*i/110), -.15-.024*i/110-.018*i/4.8,
-                      .105*sin(tau*4.8*i/110)) for i in range(111)]
-    spring = tube("Cage torsion spring", spring_points,.013,m["spring"],cage)
-    cylinder("Spring fixed seat", (0,-.141,0),.137,.035,m["cage"],knuckle)
-    for part in (clutch,band,spring,pin):
-        part.hide_render = not reveal
-    return knuckle, cage, guide, lower, left, right, cover, spring, clutch, band
+    cylinder("Cage pivot shaft", (0,-.261,0),.051,.392,m["bright"],cage)
+    return knuckle, cage, guide, lower, left, right
 
 
 def link_template(outer):
@@ -289,10 +309,10 @@ class Chain:
             count = LINKS//2
             obj = mesh(("Outer","Inner")[style]+" chain plates and rollers",[(0,0,0)]*(count*len(tmpl)),
                        [tuple(j+i*len(tmpl) for j in face) for i in range(count) for face in faces])
-            for material in (m["gold"] if style == 0 else m["inner"],m["bright"],m["cyan"]):
+            for material in (m["gold"] if style == 0 else m["inner"],m["bright"]):
                 obj.data.materials.append(material)
             for i, face in enumerate(obj.data.polygons):
-                face.material_index = 2 if style == 0 and i < len(faces) and slots[i] == 0 else slots[i%len(faces)]
+                face.material_index = slots[i%len(faces)]
             self.parts.append((obj,tmpl))
         self.marker = pivot("Indexed chain roller")
         self.marker.hide_render = True

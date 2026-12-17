@@ -21,23 +21,17 @@ CLAIMS = {
     "chain_route": (DRAWING, "链条经上下导轮折回，换到大飞轮时上侧链路需要更多长度",
                     "链长固定，导向轮横移，导轮架分别放出和收回链长"),
     "capacity": (SPEC, "最大飞轮 51T、最小飞轮 11T，总容量 40T", "同机位剪切比较两档稳态"),
-    "clutch": (CLUTCH, "原厂技术页列出弹簧与稳定器摩擦的作用", "相同示意输入下比较导轮架的摆幅"),
+    "clutch": (CLUTCH, "原厂技术页列出弹簧与稳定器摩擦的作用", "同一颠簸输入下比较导轮架的摆幅"),
 }
 LABELS = {
-    "guide": "上导轮 · 向轮辐侧移动",
-    "pay-out": "固定侧视 · 放出链条",
-    "take-up": "固定侧视 · 收回链条",
-    "spring": "导轮架张紧弹簧 · 结构示意",
     "range-large": "51 齿稳态",
     "range-small": "11 齿稳态",
-    "capacity": "单前牙盘 · 51 − 11 = 40 齿",
-    "rough-off": "稳定器关闭 · 颠簸示意",
-    "clutch": "稳定器摩擦带 · 结构示意",
-    "rough-on": "稳定器开启 · 相同颠簸",
+    "rough-off": "稳定器关闭",
+    "rough-on": "稳定器开启",
 }
 CHANNELS = ["guide_y", "lower_x", "cage_angle", "loop", "top_run", "return_run", "hop"]
-SMALL = {"guide_y": [-.698, -.688], "lower_x": [.06, .09], "return_run": [4.42, 4.46]}
-LARGE = {"guide_y": [-.659, -.649], "lower_x": [.27, .30], "return_run": [4.21, 4.25]}
+SMALL = {"guide_y": [-.698, -.688], "lower_x": [.14, .16], "return_run": [4.35, 4.39]}
+LARGE = {"guide_y": [-.659, -.649], "lower_x": [.33, .36], "return_run": [4.15, 4.20]}
 
 
 def bound(name):
@@ -51,10 +45,10 @@ def reviewed_states(name):
         "pay-out": [SMALL, LARGE],
         "take-up": [LARGE, SMALL],
         "spring": [LARGE, SMALL],
-        "range-large": [{"guide_y": [-.62, -.61], "lower_x": [.44, .48]}],
-        "range-small": [{"guide_y": [-1.01, -1.00], "lower_x": [-.89, -.85]}],
-        "rough-off": [{"hop": [.04, .075], "cage_angle": [.01, .10]}],
-        "rough-on": [{"hop": [.04, .075], "cage_angle": [-.15, -.10]}],
+        "range-large": [{"guide_y": [-.62, -.61], "lower_x": [.46, .50]}],
+        "range-small": [{"guide_y": [-1.01, -1.00], "lower_x": [-.84, -.81]}],
+        "rough-off": [{"hop": [.025, .075], "cage_angle": [-.03, .06]}],
+        "rough-on": [{"hop": [.04, .075], "cage_angle": [-.188, -.161]}],
         "closing": [SMALL, LARGE, SMALL],
     }
     return [dict(ranges=state, hold_frames=2) for state in endpoints.get(name, [])]
@@ -165,7 +159,7 @@ def main():
         cuts.append(cut)
         slots.append(slot)
 
-    edit = dict(title=TITLE, output="rear-derailleur.mp4", composition="ffmpeg", shots=cuts,
+    edit = dict(title=TITLE, output="rear-derailleur-revised.mp4", composition="ffmpeg", shots=cuts,
                 timeline="timeline.json", voice_direction="voice_direction.json", preview_step=3,
                 ending_start_frame=shots["closing"][0], bgm="assets/audio/bgm/君哥拆机器-V7.wav")
     timeline = dict(plan=dict(frame_count=end_frame, shots=slots, narration=narration, actions=actions),
