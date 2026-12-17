@@ -20,7 +20,7 @@
         "evidence": [
           {
             "path": "productions/drip-coffee-bubble-pump/reference-observations.md",
-            "sha256": "03e93f89865f1df7561ddda56f1cebf35cff24313536c114360df34e41049c7e"
+            "sha256": "c6cbc636037da8a302fd348af9522cb599f41836806f4baacaedab009ca797d5"
           }
         ],
         "limitation": "实际播放分段取图，未听审"

@@ -3959,6 +3959,18 @@
           "date": "2026-12-17",
           "evidence": "productions/drip-coffee-bubble-pump/review.md",
           "media_sha256": "c7b243c4940f97f4ec052973ef4d6bc9ed75e36ec681c3ac11a1fc0a982a94cd"
+        },
+        {
+          "stage": "preview",
+          "date": "2026-12-17",
+          "evidence": "productions/drip-coffee-bubble-pump/review.md",
+          "media_sha256": "063584e35bb50f0a25b324d29d2abedbf565e68869c2a53925fa6ec97b54eff8"
+        },
+        {
+          "stage": "formal_candidate",
+          "date": "2026-12-17",
+          "evidence": "productions/drip-coffee-bubble-pump/review.md",
+          "media_sha256": "33b9fe34c6c5634c3c49397006d5bddc92d6eda79808e23c08d532a321e11abc"
         }
       ],
       "similar": [

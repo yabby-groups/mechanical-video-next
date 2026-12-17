@@ -1,6 +1,6 @@
 {
   "title": "没有电动水泵，咖啡机怎么把水送到上面？",
-  "output": "drip-coffee-bubble-pump.mp4",
+  "output": "drip-coffee-bubble-pump-revision-1.mp4",
   "composition": "ffmpeg",
   "shots": [
     {
@@ -33,7 +33,7 @@
         [
           0,
           3.2,
-          "原理示意"
+          "加热后 · 原理示意"
         ]
       ],
       "mechanics": {
@@ -55,7 +55,7 @@
         [
           0,
           5.1,
-          "原理示意"
+          "原理示意 · 回看上升水段"
         ]
       ],
       "mechanics": {
@@ -143,7 +143,7 @@
         [
           0,
           14.566666666666666,
-          "原理示意"
+          "止回阀 · 通断示意"
         ]
       ],
       "mechanics": {

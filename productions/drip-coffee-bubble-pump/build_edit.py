@@ -9,7 +9,7 @@ from mechanical_video_next.voice_engines import load_profile
 from scripts.common import ROOT, filehash, writejson
 
 from measure import OUTPUT, segments
-from motion import SHOTS, cycle, drip_state, phase_for
+from motion import AFTERDRIP_SHOT_FRAMES, SHOTS, drip_state, pour_rate, spray_drop
 
 HERE = Path(__file__).resolve().parent
 INPUTS = ["model.py", "motion.py", "mechanics_review.py", "../../blender/cinematic.py"]
@@ -40,7 +40,8 @@ STATES = {
     "feed": [{"feed_tip": [.9, 2.]}, {"feed_tip": [.31, .46]}],
     "boil": [{"vapour": [0, 0]}, {"vapour": [1, 1]}],
     "fork": [{"vapour": [1, 1]}],
-    "valve": [{"valve_marker": [.802, .804]}, {"valve_marker": [.909, .911]}],
+    "valve": [{"valve_closed": [0, 0], "valve_flow": [1, 1]},
+              {"valve_closed": [1, 1], "valve_flow": [0, 0]}],
     "repeat": [{"spray": [1, 1]}, {"spray": [0, 0]}, {"spray": [1, 1]}],
     "filter": [{"spray": [1, 1]}, {"dripping": [1, 1]}],
     "afterdrip": [{"spray": [1, 1]}, {"spray": [0, 0], "dripping": [1, 1]}],
@@ -94,17 +95,17 @@ def sound_cues(shots):
         def visibility(key, frame):
             seconds = frame / 30
             if key == "pouring":
-                return .85 < seconds < count / 30 - .65
-            if key == "dripping":
-                return any(drip_state(shot, seconds, i)[1] for i in range(3))
-            return cycle(phase_for(shot, seconds, count / 30))[key]
+                return pour_rate(seconds, count / 30) > .003
+            if key == "drip_contact":
+                return any(drip_state(shot, seconds, count / 30, i)[2] for i in range(3))
+            return any(spray_drop(shot, seconds, count / 30, i)[1] for i in range(9))
 
         effects = {
             "pour": [("pouring", "pour", "冷水落进水箱", 80)],
             "first-spray": [("spray", "spray", "第一股水打到粉面", 20)],
             "rise": [("spray", "spray", "水段到达喷头", 20)],
             "repeat": [("spray", "spray", "下一阵喷头出水", 17)],
-            "afterdrip": [("dripping", "drip", "停喷后滤杯继续滴落", 7)],
+            "afterdrip": [("drip_contact", "drip", "停喷后滤液落入壶里", 7)],
         }.get(shot, [])
         for channel, sample, event, length in effects:
             frames = [f for f in range(1, count) if visibility(channel, f) and not visibility(channel, f-1)]
@@ -158,8 +159,15 @@ def main():
         index = SHOTS.index(name)
         cut = dict(id=name, scene="scene.py", scene_shot=index, scene_inputs=INPUTS, frames=count)
         slot = dict(id=name, scene_id=name, start_frame=start, end_frame=end, source_start_frame=0)
-        if name != "pour" and name != "answer":
-            cut["labels"] = [[0, count/30, "原理示意"]]
+        if name not in ("pour", "answer"):
+            label = {
+                "first-spray": "加热后 · 原理示意",
+                "rise": "原理示意 · 回看上升水段",
+                "valve": "止回阀 · 通断示意",
+            }.get(name, "原理示意")
+            cut["labels"] = [[0, count/30, label]]
+        if name == "afterdrip" and count != AFTERDRIP_SHOT_FRAMES:
+            raise ValueError("Align the final drip clock to the afterdrip shot duration")
         if relation := RELATIONS.get(name):
             cut["mechanics"] = {"evidence": "research.md"}
             slot["action_views"] = {name: 0}
@@ -169,7 +177,7 @@ def main():
                                 constraints="示意用的时间、几何和阀位范围见 research.md"))
             events = [dict(ranges=ranges, hold_frames=1) for ranges in STATES[name]]
             channels = sorted({key for event in STATES[name] for key in event}
-                              | ({"dripping"} if name == "afterdrip" else set()))
+                              | ({"dripping", "drip_contact"} if name == "afterdrip" else set()))
             review = dict(kind="core", relations={relation: dict(channels=channels, events=events)})
         else:
             review = dict(kind="exterior", basis="使用情境与整机剪影")
@@ -181,7 +189,7 @@ def main():
     for direction, row in zip(directions, narration, strict=True):
         direction["scene_id"] = next(name for name, (a, b) in shots.items()
                                      if a <= row["start_frame"] < b)
-    edit = dict(title=TITLE, output="drip-coffee-bubble-pump.mp4",
+    edit = dict(title=TITLE, output="drip-coffee-bubble-pump-revision-1.mp4",
                 composition="ffmpeg", shots=cuts, preview_step=3, timeline="timeline.json",
                 voice_direction="voice_direction.json", ending_start_frame=shots["answer"][0],
                 bgm="assets/audio/bgm/君哥拆机器-V7.wav")
