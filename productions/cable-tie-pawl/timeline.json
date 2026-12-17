@@ -1,0 +1,286 @@
+{
+  "plan": {
+    "frame_count": 1341,
+    "shots": [
+      {
+        "id": "tighten",
+        "scene_id": "tighten",
+        "start_frame": 0,
+        "end_frame": 193,
+        "source_start_frame": 0
+      },
+      {
+        "id": "lock-cutaway",
+        "scene_id": "lock-cutaway",
+        "start_frame": 193,
+        "end_frame": 1191,
+        "source_start_frame": 0,
+        "action_views": {
+          "pawl-cycle": 0
+        }
+      },
+      {
+        "id": "hold",
+        "scene_id": "hold",
+        "start_frame": 1191,
+        "end_frame": 1341,
+        "source_start_frame": 0
+      }
+    ],
+    "narration": [
+      {
+        "id": "tie-01",
+        "text": "把几根线拢在一起，扎带一拉，手松开了，线却没散。",
+        "start_frame": 5,
+        "deadline_frame": 187,
+        "knowledge_ids": [
+          "tie-01"
+        ],
+        "subtitle_audio_sha256": "b39586530bc0520ca3fc2e25e2237172562ec7dc7f99845c6eee2319a3ec52b7",
+        "subtitles": [
+          {
+            "text": "把几根线拢在一起，",
+            "offset_samples": 0
+          },
+          {
+            "text": "扎带一拉，",
+            "offset_samples": 89280
+          },
+          {
+            "text": "手松开了，线却没散。",
+            "offset_samples": 149760
+          }
+        ]
+      },
+      {
+        "id": "tie-02",
+        "text": "锁住它的，就是小方头里这片会弯的塑料舌头。",
+        "start_frame": 196,
+        "deadline_frame": 318,
+        "knowledge_ids": [
+          "tie-02"
+        ],
+        "subtitle_audio_sha256": "057e6cee65ce746bf9465cbf789a2a83ee2b50ce37f4a14b69bbc478846109b6",
+        "subtitles": [
+          {
+            "text": "锁住它的，",
+            "offset_samples": 0
+          },
+          {
+            "text": "就是小方头里这片会弯的塑料舌头。",
+            "offset_samples": 61920
+          }
+        ]
+      },
+      {
+        "id": "tie-03",
+        "text": "往紧了拉，带子上的斜坡把卡舌顶起来。",
+        "start_frame": 323,
+        "deadline_frame": 454,
+        "knowledge_ids": [
+          "tie-03"
+        ],
+        "subtitle_audio_sha256": "d9d9760cdb501dde75c8dd29d7e624b7558859fd2f84a46ca2149018d63a8067",
+        "subtitles": [
+          {
+            "text": "往紧了拉，",
+            "offset_samples": 0
+          },
+          {
+            "text": "带子上的斜坡把卡舌顶起来。",
+            "offset_samples": 67680
+          }
+        ]
+      },
+      {
+        "id": "tie-04",
+        "text": "齿尖一过去，卡舌就弹进下一个齿槽。",
+        "start_frame": 459,
+        "deadline_frame": 597,
+        "knowledge_ids": [
+          "tie-04"
+        ],
+        "subtitle_audio_sha256": "b84d5c65e1af2f906466b56560b99178f1daedc7ae28f821846ffac11d2192ad",
+        "subtitles": [
+          {
+            "text": "齿尖一过去，",
+            "offset_samples": 0
+          },
+          {
+            "text": "卡舌就弹进下一个齿槽。",
+            "offset_samples": 74400
+          }
+        ]
+      },
+      {
+        "id": "tie-05",
+        "text": "再拉一点，它就再跳一格。",
+        "start_frame": 602,
+        "deadline_frame": 673,
+        "knowledge_ids": [
+          "tie-05"
+        ],
+        "subtitle_audio_sha256": "d0115df884f11c161399af8a5a6b2058f420ec44d1415226bcec7f29447aeb5b"
+      },
+      {
+        "id": "tie-06",
+        "text": "现在反过来拽。",
+        "start_frame": 682,
+        "deadline_frame": 710,
+        "knowledge_ids": [
+          "tie-06"
+        ],
+        "subtitle_audio_sha256": "165ee75f341dd0701259187bbfa38706a24fa8f4dccc5e244205bc90be1a57f5"
+      },
+      {
+        "id": "tie-07",
+        "text": "刚才从卡舌下面滑过去的那颗齿，这回用陡的那一面顶住了卡舌。",
+        "start_frame": 715,
+        "deadline_frame": 937,
+        "knowledge_ids": [
+          "tie-07"
+        ],
+        "subtitle_audio_sha256": "7c6d2ef89c1d8f79de01d67548dc6fad02b73a8e92491f8aeb9340fc9a0c865a",
+        "subtitles": [
+          {
+            "text": "刚才从卡舌下面滑过去的那颗齿，",
+            "offset_samples": 0
+          },
+          {
+            "text": "这回用陡的那一面顶住了卡舌。",
+            "offset_samples": 196800
+          }
+        ]
+      },
+      {
+        "id": "tie-08",
+        "text": "它退到两面贴住，就走不动了。",
+        "start_frame": 942,
+        "deadline_frame": 1005,
+        "knowledge_ids": [
+          "tie-08"
+        ],
+        "subtitle_audio_sha256": "8abbb792089d32cca2f4e48f5c0b05ac4bb58d0d50857fb940fe29b6f2c2ff57"
+      },
+      {
+        "id": "tie-09",
+        "text": "同一颗齿，一边是上得去的坡，一边是退不回去的坎。",
+        "start_frame": 1010,
+        "deadline_frame": 1185,
+        "knowledge_ids": [
+          "tie-09"
+        ],
+        "subtitle_audio_sha256": "39194222ac557119833f66e3dfbf3d377a3ae6da104c45b8c804065ca56abbd4",
+        "subtitles": [
+          {
+            "text": "同一颗齿，",
+            "offset_samples": 0
+          },
+          {
+            "text": "一边是上得去的坡，",
+            "offset_samples": 67200
+          },
+          {
+            "text": "一边是退不回去的坎。",
+            "offset_samples": 167520
+          }
+        ]
+      },
+      {
+        "id": "tie-10",
+        "text": "手一松，扎带就扣在刚刚拉到的那一格。",
+        "start_frame": 1194,
+        "deadline_frame": 1327,
+        "knowledge_ids": [
+          "tie-10"
+        ],
+        "subtitle_audio_sha256": "54d71b30d73723fecdf8d1d61e6e06e92bc7a4720e144b7c63111f16217bb06a",
+        "subtitles": [
+          {
+            "text": "手一松，",
+            "offset_samples": 0
+          },
+          {
+            "text": "扎带就扣在刚刚拉到的那一格。",
+            "offset_samples": 63360
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "pawl-cycle",
+        "start_frame": 193,
+        "end_frame": 1191,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "3c5af32f8cba8acbd36378cb6b53a5e0e6a05b3e7e50494e50c09dd440f472bc"
+        },
+        "start_state": "带齿位于锁头内，卡舌扣在前一个齿槽",
+        "end_state": "标记齿的陡面顶住卡舌，带子保持绷紧",
+        "curve": "两次拉紧越齿，回拉消除反向游隙",
+        "constraints": "保留爬坡、越齿和止挡的接触次序。形变和幅度为定性"
+      }
+    ]
+  },
+  "sounds": [
+    {
+      "id": "contact-1",
+      "action_id": "pawl-cycle",
+      "kind": "latch",
+      "event": "越齿后卡舌弹回齿槽",
+      "start_frame": 490,
+      "end_frame": 493,
+      "witness": {
+        "channel": "review.lock.lift",
+        "previous_range": [
+          0.19972582698381924,
+          0.35722558465557175
+        ],
+        "range": [
+          -0.11527368835968577,
+          0.04222606931206673
+        ]
+      }
+    },
+    {
+      "id": "contact-2",
+      "action_id": "pawl-cycle",
+      "kind": "latch",
+      "event": "越齿后卡舌弹回齿槽",
+      "start_frame": 647,
+      "end_frame": 650,
+      "witness": {
+        "channel": "review.lock.lift",
+        "previous_range": [
+          0.19816834020922305,
+          0.3546297733645781
+        ],
+        "range": [
+          -0.11475452610148704,
+          0.041706907053868
+        ]
+      }
+    },
+    {
+      "id": "contact-3",
+      "action_id": "pawl-cycle",
+      "kind": "contact",
+      "event": "反拉时齿的陡面贴住卡舌",
+      "start_frame": 899,
+      "end_frame": 902,
+      "witness": {
+        "channel": "review.lock.gap",
+        "previous_range": [
+          0.005830947821451993,
+          0.006532387025447672
+        ],
+        "range": [
+          0.0044280694134606335,
+          0.005129508617456313
+        ]
+      }
+    }
+  ]
+}

@@ -1,7 +1,42 @@
 {
-  "output": "cable-tie-pawl.mp4",
-  "preview_step": 3,
+  "title": "",
+  "output": "尼龙扎带为什么只能越拉越紧.mp4",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "composition": "ffmpeg",
+  "timeline": "timeline.json",
   "shots": [
-    {"id": "pawl-contact", "frames": 195}
+    {
+      "id": "tighten",
+      "scene": "film_scene.py",
+      "scene_inputs": [
+        "scene.py",
+        "motion-cues.json",
+        "exterior.py"
+      ],
+      "frames": 193
+    },
+    {
+      "id": "lock-cutaway",
+      "scene": "film_scene.py",
+      "scene_inputs": [
+        "scene.py",
+        "motion-cues.json",
+        "exterior.py"
+      ],
+      "frames": 998,
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "hold",
+      "scene": "film_scene.py",
+      "scene_inputs": [
+        "scene.py",
+        "motion-cues.json",
+        "exterior.py"
+      ],
+      "frames": 150
+    }
   ]
 }
