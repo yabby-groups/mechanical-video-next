@@ -2,7 +2,7 @@
 
 from bisect import bisect_right
 from dataclasses import dataclass
-from math import acos, atan2, cos, dist, exp, hypot, pi, sin, tau
+from math import acos, asin, atan2, cos, dist, exp, hypot, pi, sin, tau
 
 TEETH = (11, 13, 15, 18, 21, 24, 28, 33, 39, 45, 51)
 NEAR, NEXT = 8, 9
@@ -12,6 +12,10 @@ CHAIN_LENGTH = PITCH * LINKS
 FRONT = (4.35, -.79, .06)
 AXLE = (0., 0., 0.)
 PULLEY_DISTANCE = .84
+HANGER_Y = -1.239
+MOUNT_XZ = (-.185, -.355)
+KNUCKLE_OFFSET = (-.05, -.29, .0)
+LINK_SPACING = .193
 CUTS = ("opening", "question", "guide", "pay-out", "take-up", "spring", "range-large",
         "range-small", "capacity", "rough-off", "clutch", "rough-on", "closing")
 
@@ -22,6 +26,31 @@ def radius(teeth):
 
 def plane(gear):
     return -1.005 + gear * .039
+
+
+# The two parallel links swing through the same circular arc. Its endpoint
+# planes put the guide below the first and last cassette rows.
+LINK_START = (-.145, plane(0) + KNUCKLE_OFFSET[1], -.630)
+LINK_END = (-.335, plane(10) + KNUCKLE_OFFSET[1], -1.160)
+LINK_CENTER_XY = (-.68, -1.38)
+_mid = tuple((a + b) / 2 for a, b in zip(LINK_START, LINK_END))
+_chord = tuple(b - a for a, b in zip(LINK_START, LINK_END))
+LINK_CENTER = (*LINK_CENTER_XY, _mid[2] - sum(
+    _chord[i] * (LINK_CENTER_XY[i] - _mid[i]) for i in (0, 1)) / _chord[2])
+_a = tuple(a - c for a, c in zip(LINK_START, LINK_CENTER))
+_b = tuple(b - c for b, c in zip(LINK_END, LINK_CENTER))
+LINK_LENGTH = dist(LINK_START, LINK_CENTER)
+_turn = acos(sum(a * b for a, b in zip(_a, _b)) / LINK_LENGTH**2)
+_axis = tuple((b - a * cos(_turn)) / sin(_turn) for a, b in zip(_a, _b))
+_phase = atan2(_a[1], _axis[1])
+
+
+def linkage(gear):
+    """Lower link center at the requested lateral guide position."""
+    y = plane(gear) + KNUCKLE_OFFSET[1]
+    angle = asin((y - LINK_CENTER[1]) / hypot(_a[1], _axis[1])) - _phase
+    return tuple(c + a * cos(angle) + b * sin(angle)
+                 for c, a, b in zip(LINK_CENTER, _a, _axis))
 
 
 def smooth(value):
@@ -125,9 +154,8 @@ def mechanism(cmd, angle):
     rear = (0., plane(cmd.gear), 0.)
     # Offset parallelogram copies the slanted cassette cone with generous tooth clearance.
     guide_gear = cmd.gear + cmd.drift
-    guide = (-.21 - .019 * guide_gear, plane(guide_gear),
-             -.655 - .057 * guide_gear)
-    pivot = (guide[0] + .115, guide[1], guide[2] + .115)
+    pivot = tuple(p - d for p, d in zip(linkage(guide_gear), KNUCKLE_OFFSET))
+    guide = (pivot[0] - .115, pivot[1], pivot[2] - .115)
     lower = (pivot[0] + .84 * sin(angle) - .115 * cos(angle),
              pivot[1], pivot[2] - .84 * cos(angle) - .115 * sin(angle))
     return rear, guide, lower, FRONT, pivot

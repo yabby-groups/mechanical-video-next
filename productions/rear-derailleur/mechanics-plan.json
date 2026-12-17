@@ -17,11 +17,11 @@
     "clutch": {
       "source": "https://bike.shimano.com/en-SG/technologies/details/shimano-shadow-rdplus.html",
       "quote": "原厂技术页列出弹簧与稳定器摩擦的作用",
-      "expectation": "相同示意输入下比较导轮架的摆幅"
+      "expectation": "同一颠簸输入下比较导轮架的摆幅"
     }
   },
   "shots": {
-    "6ec3ca364ee96e4dbf7ec33851732bb64235aa84da279b8c1f96ece723b75760": {
+    "8e19dbfc212522f85f02214038027ccba216c0cd22341f8656e72a2cd2e33b8b": {
       "kind": "core",
       "relations": {
         "chain_route": {
@@ -42,12 +42,12 @@
                   -0.688
                 ],
                 "lower_x": [
-                  0.06,
-                  0.09
+                  0.14,
+                  0.16
                 ],
                 "return_run": [
-                  4.42,
-                  4.46
+                  4.35,
+                  4.39
                 ]
               },
               "hold_frames": 2
@@ -59,12 +59,12 @@
                   -0.649
                 ],
                 "lower_x": [
-                  0.27,
-                  0.3
+                  0.33,
+                  0.36
                 ],
                 "return_run": [
-                  4.21,
-                  4.25
+                  4.15,
+                  4.2
                 ]
               },
               "hold_frames": 2
@@ -73,7 +73,7 @@
         }
       }
     },
-    "c36a9ad7cb06efd1e8b5d12c8d7145ac29db63378c6f6067ce519834c1e6eb6e": {
+    "94a4de14d44164b640b1f8dbb5129cd84afb3cbcce453a1fdfeceddcd445e840": {
       "kind": "core",
       "relations": {
         "chain_route": {
@@ -90,7 +90,7 @@
         }
       }
     },
-    "441d08afe671f74c92ca54ae7586b06be2304f5c035dbee5c083b2543859ac84": {
+    "7542ee668de439bdd8b955f78904950e75da06149a41b279fdb68de3fba0c9a5": {
       "kind": "core",
       "relations": {
         "chain_route": {
@@ -111,12 +111,12 @@
                   -0.688
                 ],
                 "lower_x": [
-                  0.06,
-                  0.09
+                  0.14,
+                  0.16
                 ],
                 "return_run": [
-                  4.42,
-                  4.46
+                  4.35,
+                  4.39
                 ]
               },
               "hold_frames": 2
@@ -128,12 +128,12 @@
                   -0.649
                 ],
                 "lower_x": [
-                  0.27,
-                  0.3
+                  0.33,
+                  0.36
                 ],
                 "return_run": [
-                  4.21,
-                  4.25
+                  4.15,
+                  4.2
                 ]
               },
               "hold_frames": 2
@@ -142,7 +142,7 @@
         }
       }
     },
-    "a8626b69cb676d646ca3b2d0f48e49c5738467f6a10336365dd50c694a03aa4e": {
+    "5e19d652943369fe4ad8f8d18310f5edd186f04612d0efa4a5f12201e9eae753": {
       "kind": "core",
       "relations": {
         "chain_route": {
@@ -163,12 +163,12 @@
                   -0.688
                 ],
                 "lower_x": [
-                  0.06,
-                  0.09
+                  0.14,
+                  0.16
                 ],
                 "return_run": [
-                  4.42,
-                  4.46
+                  4.35,
+                  4.39
                 ]
               },
               "hold_frames": 2
@@ -180,12 +180,12 @@
                   -0.649
                 ],
                 "lower_x": [
-                  0.27,
-                  0.3
+                  0.33,
+                  0.36
                 ],
                 "return_run": [
-                  4.21,
-                  4.25
+                  4.15,
+                  4.2
                 ]
               },
               "hold_frames": 2
@@ -194,7 +194,7 @@
         }
       }
     },
-    "55e63e5de7258c7d65648aa39d40286a033a44a0fb270b2990095a73ff05d56f": {
+    "4a40c63426071844286180628da465b3721aeed1d24f720ebfd0ead9fe3c0e79": {
       "kind": "core",
       "relations": {
         "chain_route": {
@@ -215,12 +215,12 @@
                   -0.649
                 ],
                 "lower_x": [
-                  0.27,
-                  0.3
+                  0.33,
+                  0.36
                 ],
                 "return_run": [
-                  4.21,
-                  4.25
+                  4.15,
+                  4.2
                 ]
               },
               "hold_frames": 2
@@ -232,12 +232,12 @@
                   -0.688
                 ],
                 "lower_x": [
-                  0.06,
-                  0.09
+                  0.14,
+                  0.16
                 ],
                 "return_run": [
-                  4.42,
-                  4.46
+                  4.35,
+                  4.39
                 ]
               },
               "hold_frames": 2
@@ -246,7 +246,7 @@
         }
       }
     },
-    "ff398a1b06b0e478f1d90a16dfb30bd7764672e77f78234f7eb5aa9d135eb963": {
+    "35337bf05e485a55dae3c8c9f77258c5bb9b29b9e177640ac2d63426c33a6965": {
       "kind": "core",
       "relations": {
         "chain_route": {
@@ -267,12 +267,12 @@
                   -0.649
                 ],
                 "lower_x": [
-                  0.27,
-                  0.3
+                  0.33,
+                  0.36
                 ],
                 "return_run": [
-                  4.21,
-                  4.25
+                  4.15,
+                  4.2
                 ]
               },
               "hold_frames": 2
@@ -284,12 +284,12 @@
                   -0.688
                 ],
                 "lower_x": [
-                  0.06,
-                  0.09
+                  0.14,
+                  0.16
                 ],
                 "return_run": [
-                  4.42,
-                  4.46
+                  4.35,
+                  4.39
                 ]
               },
               "hold_frames": 2
@@ -298,7 +298,7 @@
         }
       }
     },
-    "ef3bd37e74d8fcb380f67e189b02650956f819a6b46ba466d66953a1918b3e7c": {
+    "156f78b38d6c47ff4044a29a82efb9cfd299f811d24798a98734f9cae539261e": {
       "kind": "core",
       "relations": {
         "chain_route": {
@@ -319,8 +319,8 @@
                   -0.61
                 ],
                 "lower_x": [
-                  0.44,
-                  0.48
+                  0.46,
+                  0.5
                 ]
               },
               "hold_frames": 2
@@ -329,7 +329,7 @@
         }
       }
     },
-    "c683c9d3c7a72ad5dd8cb3177a0db0eb2b58810758e7304f79bdd667df48d4d9": {
+    "ce9147f5a32829af7ecd58de36e9323225f992638e085dd9d1683e79bc13fd7a": {
       "kind": "core",
       "relations": {
         "chain_route": {
@@ -350,8 +350,8 @@
                   -1.0
                 ],
                 "lower_x": [
-                  -0.89,
-                  -0.85
+                  -0.84,
+                  -0.81
                 ]
               },
               "hold_frames": 2
@@ -360,7 +360,7 @@
         }
       }
     },
-    "613d55b54e9ba95361a95207d078049cf57ceb11f95d4484488d7bb81dbb08c9": {
+    "683c0c6db452b7f6c6f64996eebe348558e56b79c7ea6a0b537ce9d4aa0f9c59": {
       "kind": "core",
       "relations": {
         "chain_route": {
@@ -377,7 +377,55 @@
         }
       }
     },
-    "afced2259655a6667f6cbd24d9102ed6456514164f4f7efecbb65d531e52892d": {
+    "abaac4a5a708fc6a135fb3247c30249ec454d3e2149eabd897b662663e19cce8": {
+      "kind": "core",
+      "relations": {
+        "chain_route": {
+          "channels": [
+            "guide_y",
+            "lower_x",
+            "cage_angle",
+            "loop",
+            "top_run",
+            "return_run",
+            "hop"
+          ],
+          "events": [
+            {
+              "ranges": {
+                "hop": [
+                  0.025,
+                  0.075
+                ],
+                "cage_angle": [
+                  -0.03,
+                  0.06
+                ]
+              },
+              "hold_frames": 2
+            }
+          ]
+        }
+      }
+    },
+    "5207510d0ed2afd4d48e2937ac49c207387843601153f1a91523e94bcb18f846": {
+      "kind": "core",
+      "relations": {
+        "chain_route": {
+          "channels": [
+            "guide_y",
+            "lower_x",
+            "cage_angle",
+            "loop",
+            "top_run",
+            "return_run",
+            "hop"
+          ],
+          "events": []
+        }
+      }
+    },
+    "dd6397523e6f363730b5da04fa8147c67b5594e3b349db27844b56c3aacb4e14": {
       "kind": "core",
       "relations": {
         "chain_route": {
@@ -398,8 +446,8 @@
                   0.075
                 ],
                 "cage_angle": [
-                  0.01,
-                  0.1
+                  -0.188,
+                  -0.161
                 ]
               },
               "hold_frames": 2
@@ -408,55 +456,7 @@
         }
       }
     },
-    "03b0c4f237f244208c79cd3535cf63a8b862b69e4b7ea4e7b3d7058c9dec96c0": {
-      "kind": "core",
-      "relations": {
-        "chain_route": {
-          "channels": [
-            "guide_y",
-            "lower_x",
-            "cage_angle",
-            "loop",
-            "top_run",
-            "return_run",
-            "hop"
-          ],
-          "events": []
-        }
-      }
-    },
-    "21a043a7130f2a2931a300b0d9dc4bdcfc551ca4771285abaa9f19751b0de53f": {
-      "kind": "core",
-      "relations": {
-        "chain_route": {
-          "channels": [
-            "guide_y",
-            "lower_x",
-            "cage_angle",
-            "loop",
-            "top_run",
-            "return_run",
-            "hop"
-          ],
-          "events": [
-            {
-              "ranges": {
-                "hop": [
-                  0.04,
-                  0.075
-                ],
-                "cage_angle": [
-                  -0.15,
-                  -0.1
-                ]
-              },
-              "hold_frames": 2
-            }
-          ]
-        }
-      }
-    },
-    "c1832bf28edf8380a8064b9bb0ac0f2669b05a20837bd6fd0b7c69c45738f9da": {
+    "b587d968e211b1589c846df2c58e0d81731f594509bcdd385834ea8a4fc77ed1": {
       "kind": "core",
       "relations": {
         "chain_route": {
@@ -477,12 +477,12 @@
                   -0.688
                 ],
                 "lower_x": [
-                  0.06,
-                  0.09
+                  0.14,
+                  0.16
                 ],
                 "return_run": [
-                  4.42,
-                  4.46
+                  4.35,
+                  4.39
                 ]
               },
               "hold_frames": 2
@@ -494,12 +494,12 @@
                   -0.649
                 ],
                 "lower_x": [
-                  0.27,
-                  0.3
+                  0.33,
+                  0.36
                 ],
                 "return_run": [
-                  4.21,
-                  4.25
+                  4.15,
+                  4.2
                 ]
               },
               "hold_frames": 2
@@ -511,12 +511,12 @@
                   -0.688
                 ],
                 "lower_x": [
-                  0.06,
-                  0.09
+                  0.14,
+                  0.16
                 ],
                 "return_run": [
-                  4.42,
-                  4.46
+                  4.35,
+                  4.39
                 ]
               },
               "hold_frames": 2

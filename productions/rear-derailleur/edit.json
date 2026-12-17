@@ -1,6 +1,6 @@
 {
   "title": "自行车换挡，链条又没变长，怎么绕上大飞轮？",
-  "output": "rear-derailleur.mp4",
+  "output": "rear-derailleur-revised.mp4",
   "composition": "ffmpeg",
   "shots": [
     {
@@ -43,14 +43,7 @@
       "frames": 449,
       "mechanics": {
         "evidence": "research.md"
-      },
-      "labels": [
-        [
-          0,
-          14.966666666666667,
-          "上导轮 · 向轮辐侧移动"
-        ]
-      ]
+      }
     },
     {
       "id": "pay-out",
@@ -64,14 +57,7 @@
       "frames": 383,
       "mechanics": {
         "evidence": "research.md"
-      },
-      "labels": [
-        [
-          0,
-          12.766666666666667,
-          "固定侧视 · 放出链条"
-        ]
-      ]
+      }
     },
     {
       "id": "take-up",
@@ -85,14 +71,7 @@
       "frames": 260,
       "mechanics": {
         "evidence": "research.md"
-      },
-      "labels": [
-        [
-          0,
-          8.666666666666666,
-          "固定侧视 · 收回链条"
-        ]
-      ]
+      }
     },
     {
       "id": "spring",
@@ -106,14 +85,7 @@
       "frames": 296,
       "mechanics": {
         "evidence": "research.md"
-      },
-      "labels": [
-        [
-          0,
-          9.866666666666667,
-          "导轮架张紧弹簧 · 结构示意"
-        ]
-      ]
+      }
     },
     {
       "id": "range-large",
@@ -169,14 +141,7 @@
       "frames": 407,
       "mechanics": {
         "evidence": "research.md"
-      },
-      "labels": [
-        [
-          0,
-          13.566666666666666,
-          "单前牙盘 · 51 − 11 = 40 齿"
-        ]
-      ]
+      }
     },
     {
       "id": "rough-off",
@@ -195,7 +160,7 @@
         [
           0,
           7.233333333333333,
-          "稳定器关闭 · 颠簸示意"
+          "稳定器关闭"
         ]
       ]
     },
@@ -211,14 +176,7 @@
       "frames": 155,
       "mechanics": {
         "evidence": "research.md"
-      },
-      "labels": [
-        [
-          0,
-          5.166666666666667,
-          "稳定器摩擦带 · 结构示意"
-        ]
-      ]
+      }
     },
     {
       "id": "rough-on",
@@ -237,7 +195,7 @@
         [
           0,
           5.433333333333334,
-          "稳定器开启 · 相同颠簸"
+          "稳定器开启"
         ]
       ]
     },
