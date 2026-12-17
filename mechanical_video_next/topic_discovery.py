@@ -13,6 +13,7 @@ from scripts.common import ROOT, digest
 from . import content_experience, douyin_inspiration, feedback, joint_timeline as joint
 
 STORE = ROOT / 'output/operations/topic-discovery/batches'
+ARCHIVE = ROOT / 'docs/plans/evidence'
 BROWSER = Path('/Users/lmj/.local/bin/ego-browser')
 COLLECTOR = ROOT / 'scripts/douyin_topic_discovery.js'
 ORIGINS = {'douyin_mobile', 'douyin_demand', 'peer_work', 'account_extension', 'original_exploration', 'other_platform'}
@@ -90,7 +91,9 @@ def read_batch(path):
         ids.add(row['id'])
     for row in batch.get('productions', []):
         if not text_fields(row, ('topic', 'format')) or not row.get('timeline') or not row.get('media'):
-            raise ValueError('Link a completed candidate to its timeline and media')
+            raise ValueError('Link a production to its timeline and media')
+        if row.get('status', 'in_production') not in {'in_production', 'completed'}:
+            raise ValueError('A production batch can record a preview or a formal candidate')
         for field in ('timeline', 'media'):
             source = joint.bound(row[field], root=path.parent)
             row[field]['path'] = str(source.resolve())
@@ -146,16 +149,18 @@ def collect(store, now, *, force=False):
         return outcome
 
 
-def review(store, *, as_of):
+def review(store, *, as_of, archive=None):
     observations = defaultdict(dict)
     research = {}
     errors = []
-    for path in sorted(store.glob('*.json')):
+    local = sorted(store.glob('*.json'))
+    versioned = sorted(archive.glob('operations-*/topic-discovery*.json')) if archive else []
+    for path in [*local, *versioned]:
         if path.stem.startswith('browser-'):
             continue
         try:
             batch = read_batch(path)
-            if path.stem != digest(batch):
+            if path.parent == store and path.stem != digest(batch):
                 raise ValueError('Discovery batch content differs from its stored identity')
         except (ValueError, OSError, KeyError, TypeError) as error:
             errors.append(dict(path=str(path), reason=str(error)))
@@ -280,7 +285,8 @@ def production_links(store, *, as_of):
                                     decided_at=decision['decided_at'])
                 old = results.get(row['topic'])
                 if old is None or recorded >= timestamp(old['recorded_at']):
-                    results[row['topic']] = dict(row, origin=discovery['origin'], recorded_at=batch['recorded_at'])
+                    results[row['topic']] = dict(row, status=row.get('status', 'in_production'),
+                                                 origin=discovery['origin'], recorded_at=batch['recorded_at'])
         except (ValueError, OSError, KeyError, TypeError):
             continue
     return results

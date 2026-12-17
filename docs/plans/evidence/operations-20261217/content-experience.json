@@ -1,0 +1,40 @@
+[
+  {
+    "id": "rollbag-first-cause",
+    "status": "mixed",
+    "hypothesis": "外部动作兑现后，如果观众仍要穿过外壳和装配展示才能看到驱动，后续观看会受影响。",
+    "basis": "docs/plans/operations-growth-review-20261217.md；购物袋抖音发布画面和逐秒曲线已对齐。",
+    "decision": "早期外部动作本身值得保留。先审第一处可以辨认的机械因果和它前面的等待，再决定零件与装配展示的位置。",
+    "measure": "按实际上传版本定位知识首次可见时刻，同龄且相近片长对照逐秒留存、平均观看及归因关注。",
+    "outcome_evidence": "购物袋第 2 秒领先同类 8.21 个百分点；第 6 到 7 秒从 40.95% 到 32.11%；约 7.4 秒画面停在闭壳；约 40.9 秒指卷簧。只有相关现象，镜头、声音、受众各自的影响未知。"
+  },
+  {
+    "id": "belt-tensioner-framing",
+    "status": "unsuccessful",
+    "hypothesis": "围绕真实受力位置改变观察角度，可以让机件变化自己说清因果。",
+    "basis": "既有皮带张紧器制作评审记录。",
+    "decision": "重复视角只用于真实可比条件。动态验证中需要在画面同一空间看见扰动、张紧件和响应。",
+    "measure": "观察动作前后可见的受力参照和实际连续运动。",
+    "outcome_evidence": "四个近似机位，内弹簧及旋转未交付；镜头数量不足以证明表达方法进入作品。见本轮专项审计。"
+  },
+  {
+    "id": "differential-visible-reference",
+    "status": "mixed",
+    "hypothesis": "让同一物体和可比条件留在画面里，观众能用位移读出机械差异。",
+    "basis": "productions/open-differential-traction/v2/review.md 的参考对照、动态实验和实际成片。",
+    "decision": "按题材选同一可读参照。咖啡机可同时保留机身和升管的高度参照。",
+    "measure": "原速观察因果是否清楚，首次观看者能否用自己的话说明画面提供的证据。",
+    "outcome_evidence": "差速器 V2 有原创动态和成片抽样证据，连续感知与运营归因 UNKNOWN。"
+  },
+  {
+    "id": "coffee-two-water-rhythms",
+    "status": "hypothesis",
+    "hypothesis": "先让观众看清一段水的上升，止回和滤杯上下两处水流会提供后续理解的理由。",
+    "basis": "productions/drip-coffee-bubble-pump/research.md 以及购物袋、旋风和冲击扳手的近龄观察。",
+    "decision": "用同一段水连通低处进水、推高和重力滴滤，先比较透明水路原创新画面的可理解性。",
+    "measure": "记录观众能否自主说明为什么水会上升及为什么滴滤会延续；以发布版本核对 24、72、168 小时的留存、关注及评论。",
+    "topics": [
+      "drip-coffee-bubble-pump"
+    ]
+  }
+]

@@ -3,8 +3,7 @@
 from math import hypot, pi
 
 import bpy
-
-from episode_mechanics import position, require_range
+from episode_mechanics import position, require_range, surface_hit
 
 
 def local(name, graph):
@@ -28,6 +27,16 @@ def ball_cam(_scene, _graph):
         hammer = local("Slotted hammer", graph)
         anvil = local("Anvil and socket drive", graph)
         ball = local("4.8 mm cam ball", graph)
+        spindle = bpy.data.objects["Spindle with paired cam grooves"]
+        center = position(ball, graph)
+        axis = position(drive, graph, (ball.location.x, 0, 0))
+        radial = (center - axis).normalized()
+        radius = (position(ball, graph, (.24, 0, 0)) - center).length
+        # Cast from outside the spindle to its evaluated outer surface. The
+        # ball center trajectory alone cannot detect a missing groove.
+        surface = surface_hit(spindle, graph, center + radial * radius, -radial)
+        clearance = (center - surface).dot(radial) - radius
+        require_range("cam ball does not penetrate spindle surface", clearance, -.015, .30)
         retreat = -hammer.location.x
         separation = abs((hammer.rotation_euler.x - anvil.rotation_euler.x + pi / 2) % pi - pi / 2)
         if retreat < .548:
@@ -36,7 +45,8 @@ def ball_cam(_scene, _graph):
         require_range("cam ball radial datum", hypot(ball.location.y, ball.location.z), .74999, .75001)
         require_range("spring pitch keeps coils apart", (1.40-retreat) / 5.2, .108, .270)
         return dict(spindle=drive.rotation_euler.x, hammer=hammer.rotation_euler.x,
-                    output=anvil.rotation_euler.x, retreat=retreat, ball_x=ball.location.x)
+                    output=anvil.rotation_euler.x, retreat=retreat, ball_x=ball.location.x,
+                    spindle_clearance=clearance)
     return measure
 
 

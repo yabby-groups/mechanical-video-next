@@ -63,7 +63,7 @@ def case_characteristics(rows):
             categories['principle'][label] += 1
         if (strategy := row.get('creative_strategy')) and strategy != 'UNKNOWN':
             categories['strategy'][strategy] += 1
-    return dict(samples=len(rows), labels={name: dict(values.most_common(5))
+    return dict(samples=len(rows), labels={name: dict(sorted(values.items(), key=lambda pair: (-pair[1], pair[0]))[:5])
                                           for name, values in categories.items()},
                 measured=feedback.observed_metrics(rows, ('bounce_2s', 'retention_5s',
                                                           'average_watch_ratio', 'save_rate',
@@ -173,6 +173,7 @@ def reconcile_export_ids(rows):
             return row['platform'], row['account_id'], datetime.fromisoformat(published).timestamp(), title.strip()
         return None
 
+    rows = list(rows)
     for row in rows:
         if not row['video_id'].startswith('export:') and (key := publication_key(row)):
             verified[key].add(row['video_id'])
@@ -181,6 +182,27 @@ def reconcile_export_ids(rows):
         if row['video_id'].startswith('export:') and len(matches) == 1:
             row = dict(row, video_id=next(iter(matches)), export_video_id=row['video_id'])
         yield row
+
+
+def unique_snapshots(rows):
+    """Coalesce repeated measurements while retaining actual later observations."""
+    grouped = {}
+    metrics = (*feedback.METRICS, *sorted(feedback.RATES), *feedback.AUDIENCE_METRICS, 'duration_seconds')
+    for row in reconcile_export_ids(rows):
+        observed = row.get('observed_at')
+        instant = datetime.fromisoformat(observed).timestamp() if observed else None
+        key = (row['platform'], row.get('account_id'), row['video_id'], instant,
+               tuple(row.get(field) for field in metrics))
+        previous = grouped.get(key)
+        if previous is None:
+            grouped[key] = row
+        else:
+            grouped[key] = {**row, **previous, 'observation_sources': sorted({
+                *previous.get('observation_sources', []), *row.get('observation_sources', []),
+                *(entry[field] for entry in (row, previous) for field in ('archive_source', 'export_id')
+                  if entry.get(field)),
+            })}
+    return grouped.values()
 
 
 def supplement_descriptions(rows):

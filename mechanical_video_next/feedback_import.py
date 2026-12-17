@@ -22,13 +22,16 @@ ALIASES = {
     '粉丝增量': 'attributed_followers', '吸粉量': 'attributed_followers', '涨粉数': 'attributed_followers',
     '封面点击率': 'cover_click_rate', '流量来源': 'traffic_source', '观众画像': 'audience_profile',
     '制作任务': 'production_task',
+    '笔记标题': 'title', '首次发布时间': 'published_at', '审核状态': 'publication_status',
+    '观看量': 'views', '曝光': 'impressions', '点赞': 'likes', '评论': 'comments',
+    '收藏': 'saves', '分享': 'shares', '涨粉': 'attributed_followers', '人均观看时长': 'average_watch_seconds',
 }
 SECONDS = {'average_watch_seconds', 'duration_seconds', *feedback.AUDIENCE_SECONDS}
 NUMERIC = {*feedback.METRICS, *feedback.RATES, *feedback.AUDIENCE_METRICS, *SECONDS}
 FIELDS = NUMERIC | {
     'video_id', 'title', 'topic', 'published_at', 'observed_at', 'format', 'content_family',
     'principles', 'upload_version', 'creative_strategy', 'traffic_source', 'audience_profile',
-    'production_task', 'topic_id', 'attribution_scope',
+    'production_task', 'topic_id', 'attribution_scope', 'publication_status',
 }
 MISSING = {'', '-', '—', 'UNKNOWN', 'N/A'}
 
@@ -52,7 +55,7 @@ def markdown_rows(text):
         yield line_number, cells
 
 
-def table(path, sheet, columns):
+def table(path, sheet, columns, *, skip_rows=0):
     if path.suffix.lower() == '.csv':
         with path.open(encoding='utf-8-sig', newline='') as stream:
             rows = enumerate(csv.reader(stream), 1)
@@ -67,7 +70,8 @@ def table(path, sheet, columns):
             if sheet is None and len(book.worksheets) != 1:
                 raise ValueError('Choose an Excel worksheet with --sheet')
             worksheet = book[sheet] if sheet else book.active
-            yield from named_rows(enumerate(worksheet.values, 1), columns)
+            rows = ((index, row) for index, row in enumerate(worksheet.values, 1) if index > skip_rows)
+            yield from named_rows(rows, columns)
         finally:
             book.close()
     else:
@@ -94,9 +98,15 @@ def normalized_value(field, value, tz):
     if value is None or isinstance(value, str) and value.strip() in MISSING:
         return None
     if field in {'published_at', 'observed_at'}:
-        parsed = value if isinstance(value, datetime) else datetime.fromisoformat(str(value).strip())
-        if isinstance(value, str) and 'T' not in value and ' ' not in value:
-            raise ValueError('Use a real date and clock time for snapshot timestamps')
+        if isinstance(value, datetime):
+            parsed = value
+        elif isinstance(value, str) and '年' in value:
+            parsed = datetime.strptime(value.strip(), '%Y年%m月%d日%H时%M分%S秒')
+        else:
+            stamp = str(value).strip()
+            if 'T' not in stamp and ' ' not in stamp:
+                raise ValueError('Use a real date and clock time for snapshot timestamps')
+            parsed = datetime.fromisoformat(stamp)
         return (parsed if parsed.tzinfo else parsed.replace(tzinfo=tz)).isoformat()
     if field == 'video_id' and isinstance(value, int | float):
         if abs(value) >= 10**15 or int(value) != value:
@@ -124,7 +134,8 @@ def normalized_value(field, value, tz):
 
 
 def read_export(path, *, account, observed_at=None, timezone='Asia/Shanghai', mapping=None,
-                columns=None, sheet=None, source=None):
+                columns=None, sheet=None, source=None, platform='douyin', skip_rows=0,
+                missing_metrics=None):
     if not isinstance(account, str) or not account.strip():
         raise ValueError('Provide the account for this export')
     mapping = mapping or {}
@@ -148,10 +159,10 @@ def read_export(path, *, account, observed_at=None, timezone='Asia/Shanghai', ma
         if not isinstance(rows, list) or any(not isinstance(row, dict) for row in rows):
             raise ValueError('Feedback JSON must contain a list of snapshots')
         for index, row in enumerate(rows, 1):
-            if row.get('platform') not in (None, 'douyin') or row.get('account_id') not in (None, account):
-                raise ValueError(f'Row {index} does not match the declared Douyin account')
+            if row.get('platform') not in (None, platform) or row.get('account_id') not in (None, account):
+                raise ValueError(f'Row {index} does not match the declared {platform} account')
             records.append(feedback.ingest(dict(
-                row, platform='douyin', account_id=account,
+                row, platform=platform, account_id=account,
                 video_id=normalized_value('video_id', row.get('video_id'), tz),
                 format=normalized_value('format', row.get('format'), tz),
                 published_at=normalized_value('published_at', row.get('published_at'), tz),
@@ -160,7 +171,7 @@ def read_export(path, *, account, observed_at=None, timezone='Asia/Shanghai', ma
         if not records:
             raise ValueError('The export contains no work rows')
         return provenance, records
-    for index, original in table(path, sheet, columns):
+    for index, original in table(path, sheet, columns, skip_rows=skip_rows):
         try:
             values, unknown = {}, {}
             for name, raw in original.items():
@@ -179,6 +190,8 @@ def read_export(path, *, account, observed_at=None, timezone='Asia/Shanghai', ma
             if not (values.get('video_id') or values.get('title') or values.get('topic')):
                 raise ValueError('A work row needs a platform ID, title or topic')
             title = values.get('title') or values.get('topic')
+            for field in (missing_metrics or {}).get(title, ()):
+                values.pop(field, None)
             identity = values.get('published_at') or provenance['sha256']
             if 'video_id' not in values:
                 key = json.dumps([identity, title], ensure_ascii=False).encode()
@@ -187,7 +200,7 @@ def read_export(path, *, account, observed_at=None, timezone='Asia/Shanghai', ma
             else:
                 values['id_basis'] = 'platform'
             observed = values.pop('observed_at', observed_at)
-            values.update(platform='douyin', account_id=account, observed_at=observed,
+            values.update(platform=platform, account_id=account, observed_at=observed,
                           title=title, export_row=index, unmapped_fields=unknown)
             records.append(feedback.ingest(values))
         except (TypeError, ValueError) as error:

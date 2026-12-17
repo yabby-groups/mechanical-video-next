@@ -4121,6 +4121,7 @@ def main():
         if args.next_topic is None and any((args.topic_register, args.observations, args.as_of,
                                             args.account_evidence, args.content_experience,
                                             args.discovery_input, args.offline_discovery, args.refresh_discovery,
+                                            args.update_topic_register, args.publication_receipt,
                                             args.mobile_inbox, args.mobile_screenshot)):
             parser.error('Topic evidence options apply to --next-topic')
         if args.episode is None and any((args.work_dir, args.env_file, args.edit,
