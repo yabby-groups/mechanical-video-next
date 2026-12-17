@@ -7,7 +7,7 @@ import bpy
 from mathutils import Vector
 
 from cinematic import surface
-from motion import CARAFE_SURFACE, FILTER_EXIT, HEATER, INLET, OUTLET, SPOUT, VALVE
+from motion import HEATER, INLET, OUTLET, SPOUT, VALVE
 
 
 def mesh(name, vertices, faces, material, *, smooth=False):
@@ -127,7 +127,7 @@ def materials():
         "polymer": glass("Smoked reservoir volume", (.34,.62,.70), .075),
         "water": surface("Blue liquid in the qualitative section", (.015,.40,.67), .26,.23),
         "cold": glass("Cool reservoir water", (.09,.52,.72), .38),
-        "vapour": glass("Pale translucent gas region", (.91,.90,.78), .22),
+        "vapour": glass("Pale translucent gas region", (.91,.90,.78), .10),
         "interface": surface("Silvery gas-liquid interface", (.65,.76,.74), .34,.25),
         "drop": surface("Bright wet highlights", (.28,.65,.91), .34,.13),
         "heat": surface("Heat accent at the water passage", (.68,.092,.013), .36,.32),
@@ -169,7 +169,7 @@ def body(m, section, filter_cut):
         for x in (.02,.19,.36,.53):
             box("Control key", (x,-1.232,2.95), (.113,.016,.062), m["gun"], .013)
         box("Molded front base lip", (0,-1.19,.24), (1.73,.11,.23), m["red"], .04)
-    if not section or filter_cut:
+    if not section:
         plate_z = .355
         lathe("Warming plate", p, [(plate_z-.031,.72),(plate_z,.72),(plate_z+.012,.0)], m["gun"])
     else:
@@ -184,20 +184,20 @@ def body(m, section, filter_cut):
     filter_profile = [(2.055,.11),(2.12,.26),(2.26,.48),(2.55,.65),(2.65,.67),(2.675,.65)]
     if filter_cut:
         lathe("Open basket wall",p,filter_profile,m["black"],start=.10*pi,end=1.16*pi)
-        lathe("Pleated exposed paper",p,[(2.13,.16),(2.23,.36),(2.56,.61),(2.63,.644)],m["paper"],
+        lathe("Pleated exposed paper",p,[(2.07,.074),(2.13,.25),(2.26,.45),(2.55,.625),(2.63,.644)],m["paper"],
               start=.10*pi,end=1.17*pi,sides=100,pleats=.017)
-        lathe("Wet coffee bed",p,[(2.34,.34),(2.39,.448),(2.42,.46),(2.435,.37),(2.44,.01)],m["grounds"])
-        for x,y in [(0,-.49),(-.15,-.49),(.1,-.39)]:
-            lathe("Spray head boss",(x,y),[(2.824,.079),(2.873,.09),(2.889,.00)],m["black"],sides=32)
+        lathe("Wet coffee bed",p,[(2.155,0),(2.155,.27),(2.26,.448),(2.40,.533),(2.426,.547),(2.444,.42),(2.444,0)],m["grounds"])
+        for x,y in [SPOUT[:2]]:
+            lathe("Spray head boss",(x,y),[(2.827,.040),(2.827,.079),(2.873,.09),(2.889,.09)],m["black"],sides=32)
     else:
         lathe("Basket collar",p,filter_profile,m["black"],start=.10*pi if section else 0,
               end=1.16*pi if section else tau)
     lathe("Basket exit",p,[(2.048,.065),(2.088,.095),(2.111,.097)],m["gun"],sides=32)
     lathe("Glass carafe",p,[(.375,.03),(.375,.53),(.44,.64),(.60,.691),(1.17,.65),
                              (1.55,.51),(1.81,.44),(1.91,.48)],m["glass"],sides=80)
-    lathe("Coffee already collected",p,[(.383,.04),(.408,.557),(.57,.647),(.80,.638),
-                                         (.82,.630),(.82,.0)],m["coffee"],sides=80)
-    if not filter_cut:
+    lathe("Collected coffee",p,[(0,0),(0,.515),(.16,.558),(.48,.610),(.97,.638),
+                                  (1,.631),(1,0)],m["coffee"],sides=80)
+    if not filter_cut or section:
         lathe("Carafe collar",p,[(1.79,.444),(1.84,.469),(1.90,.478),(1.95,.43),(1.95,.08)],m["black"])
         tube("Carafe handle", [(-.39,-.64,1.82),(-.75,-.71,1.66),(-.83,-.72,1.28),
                                (-.63,-.68,.88)], .084, m["black"])
@@ -218,9 +218,8 @@ def plumbing(m, facing, valve_closeup):
     if valve_closeup:
         lathe("Valve sleeve cross section", VALVE[:2], [(.80,.121),(.82,.131),(1.02,.131),(1.04,.121)],
               m["chrome"],start=.43*pi,end=1.41*pi,sides=28)
-        disc = lathe("Qualitative open or shut marker", (0, 0),
-                     [(-.020,0),(-.021,.083),(.02,.083),(.021,0)],m["seal"],sides=32)
-        disc.location.x, disc.location.y = VALVE[:2]
+        disc = tube("Closed flow boundary", [(.09-.085,.62,.91),(.09+.085,.62,.91)],
+                    .014,m["seal"])
     else:
         disc = None
     return disc

@@ -13,12 +13,14 @@ def read(graph):
     values = {
         "spray": float(visible("Water in flight") > 0),
         "dripping": float(visible("Coffee drop") > 0),
+        "drip_contact": float(visible("Coffee surface ring") > 0),
+        "valve_closed": float(visible("Closed flow boundary") > 0),
+        "valve_flow": float(visible("Inlet downward flow highlight") > 0),
         "vapour": float(visible("Visible gas region") > 0),
         "pouring": float(visible("Pour stream") > 0),
     }
     for key, name in (
         ("rise_tip", "Wet advancing interface"),
-        ("valve_marker", "Qualitative open or shut marker"),
         ("drip", "Coffee drop 0"),
     ):
         obj = objects.get(name)
@@ -39,9 +41,12 @@ def verify_model(graph):
         spray = position(objects["Water in flight 0"], graph)
         drip = position(objects["Coffee drop 0"], graph)
         require_range("filter exit below the spray head", spray.z - drip.z, .36, 2.05)
-    if "Qualitative open or shut marker" in objects:
-        mark = position(objects["Qualitative open or shut marker"], graph)
-        require_range("valve marker installed on reservoir-side tube axis", mark.y, .6199, .6201)
+    if "Closed flow boundary" in objects:
+        # The graphic spans the inlet at the evidence-supported assembly location.
+        boundary = objects["Closed flow boundary"].data.splines[0]
+        for point in boundary.bezier_points:
+            require_range("flow boundary at the inlet axis", point.co.y, .6199, .6201)
+            require_range("flow boundary at the valve station", point.co.z, .9099, .9101)
 
 
 def measurement(graph):

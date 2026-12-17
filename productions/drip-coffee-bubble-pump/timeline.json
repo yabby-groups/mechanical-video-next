@@ -430,7 +430,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+          "sha256": "9dc1646f138cbf554aa44e93f08b68a1e567f90196beb08bb2e3ac4ae6fd27ac"
         },
         "start_state": "本镜起点的水路状态",
         "end_state": "从水箱向低处加热段补水",
@@ -444,7 +444,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+          "sha256": "9dc1646f138cbf554aa44e93f08b68a1e567f90196beb08bb2e3ac4ae6fd27ac"
         },
         "start_state": "本镜起点的水路状态",
         "end_state": "落点低于滤杯，停喷后仍出现可见的咖啡液滴",
@@ -458,7 +458,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+          "sha256": "9dc1646f138cbf554aa44e93f08b68a1e567f90196beb08bb2e3ac4ae6fd27ac"
         },
         "start_state": "本镜起点的水路状态",
         "end_state": "气液界面前有有限长度的液态水并随演示上升",
@@ -472,7 +472,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+          "sha256": "9dc1646f138cbf554aa44e93f08b68a1e567f90196beb08bb2e3ac4ae6fd27ac"
         },
         "start_state": "本镜起点的水路状态",
         "end_state": "从水箱向低处加热段补水",
@@ -486,7 +486,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+          "sha256": "9dc1646f138cbf554aa44e93f08b68a1e567f90196beb08bb2e3ac4ae6fd27ac"
         },
         "start_state": "本镜起点的水路状态",
         "end_state": "气液界面前有有限长度的液态水并随演示上升",
@@ -500,7 +500,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+          "sha256": "9dc1646f138cbf554aa44e93f08b68a1e567f90196beb08bb2e3ac4ae6fd27ac"
         },
         "start_state": "本镜起点的水路状态",
         "end_state": "气液界面前有有限长度的液态水并随演示上升",
@@ -514,7 +514,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+          "sha256": "9dc1646f138cbf554aa44e93f08b68a1e567f90196beb08bb2e3ac4ae6fd27ac"
         },
         "start_state": "本镜起点的水路状态",
         "end_state": "用几何状态标记和入口水段表示补水与阻断",
@@ -528,7 +528,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+          "sha256": "9dc1646f138cbf554aa44e93f08b68a1e567f90196beb08bb2e3ac4ae6fd27ac"
         },
         "start_state": "本镜起点的水路状态",
         "end_state": "气液界面前有有限长度的液态水并随演示上升",
@@ -542,7 +542,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+          "sha256": "9dc1646f138cbf554aa44e93f08b68a1e567f90196beb08bb2e3ac4ae6fd27ac"
         },
         "start_state": "本镜起点的水路状态",
         "end_state": "落点低于滤杯，停喷后仍出现可见的咖啡液滴",
@@ -556,7 +556,7 @@
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
-          "sha256": "0a1c3977372e62291323bfd8bcd5d6cb265abbd47d0c577ab0c86b8685c21c4c"
+          "sha256": "9dc1646f138cbf554aa44e93f08b68a1e567f90196beb08bb2e3ac4ae6fd27ac"
         },
         "start_state": "本镜起点的水路状态",
         "end_state": "落点低于滤杯，停喷后仍出现可见的咖啡液滴",
@@ -585,8 +585,8 @@
       "action_id": "pour",
       "kind": "contact",
       "event": "冷水落进水箱",
-      "start_frame": 26,
-      "end_frame": 106,
+      "start_frame": 30,
+      "end_frame": 110,
       "sample": {
         "path": "work/drip-coffee-bubble-pump/foley/pour.wav",
         "sha256": "aa9c24a730348cc4aa55e834008d67a6340da748c0cf2d0d53647677040530f2"
@@ -608,8 +608,8 @@
       "action_id": "first-spray",
       "kind": "contact",
       "event": "第一股水打到粉面",
-      "start_frame": 159,
-      "end_frame": 179,
+      "start_frame": 155,
+      "end_frame": 175,
       "sample": {
         "path": "work/drip-coffee-bubble-pump/foley/spray.wav",
         "sha256": "5948c08bb43f8614d26759ceb26c10d5e2ccf63eda66b51e04581e31ed96b88c"
@@ -631,8 +631,8 @@
       "action_id": "rise",
       "kind": "contact",
       "event": "水段到达喷头",
-      "start_frame": 326,
-      "end_frame": 346,
+      "start_frame": 317,
+      "end_frame": 337,
       "sample": {
         "path": "work/drip-coffee-bubble-pump/foley/spray.wav",
         "sha256": "5948c08bb43f8614d26759ceb26c10d5e2ccf63eda66b51e04581e31ed96b88c"
@@ -654,8 +654,8 @@
       "action_id": "repeat",
       "kind": "contact",
       "event": "下一阵喷头出水",
-      "start_frame": 1762,
-      "end_frame": 1779,
+      "start_frame": 1732,
+      "end_frame": 1749,
       "sample": {
         "path": "work/drip-coffee-bubble-pump/foley/spray.wav",
         "sha256": "5948c08bb43f8614d26759ceb26c10d5e2ccf63eda66b51e04581e31ed96b88c"
@@ -677,8 +677,8 @@
       "action_id": "repeat",
       "kind": "contact",
       "event": "下一阵喷头出水",
-      "start_frame": 2041,
-      "end_frame": 2058,
+      "start_frame": 2043,
+      "end_frame": 2060,
       "sample": {
         "path": "work/drip-coffee-bubble-pump/foley/spray.wav",
         "sha256": "5948c08bb43f8614d26759ceb26c10d5e2ccf63eda66b51e04581e31ed96b88c"
@@ -700,8 +700,8 @@
       "action_id": "repeat",
       "kind": "contact",
       "event": "下一阵喷头出水",
-      "start_frame": 2200,
-      "end_frame": 2217,
+      "start_frame": 2205,
+      "end_frame": 2222,
       "sample": {
         "path": "work/drip-coffee-bubble-pump/foley/spray.wav",
         "sha256": "5948c08bb43f8614d26759ceb26c10d5e2ccf63eda66b51e04581e31ed96b88c"
@@ -723,8 +723,8 @@
       "action_id": "repeat",
       "kind": "contact",
       "event": "下一阵喷头出水",
-      "start_frame": 2359,
-      "end_frame": 2376,
+      "start_frame": 2367,
+      "end_frame": 2384,
       "sample": {
         "path": "work/drip-coffee-bubble-pump/foley/spray.wav",
         "sha256": "5948c08bb43f8614d26759ceb26c10d5e2ccf63eda66b51e04581e31ed96b88c"
@@ -742,18 +742,41 @@
       }
     },
     {
-      "id": "afterdrip-dripping-1",
+      "id": "afterdrip-drip_contact-1",
       "action_id": "afterdrip",
       "kind": "contact",
-      "event": "停喷后滤杯继续滴落",
-      "start_frame": 3021,
-      "end_frame": 3028,
+      "event": "停喷后滤液落入壶里",
+      "start_frame": 2985,
+      "end_frame": 2992,
       "sample": {
         "path": "work/drip-coffee-bubble-pump/foley/drip.wav",
         "sha256": "8c0ffefe00741eec161a5913c2c6ec50a5bdd2e8ef3d6f0e902a95621f32ee39"
       },
       "witness": {
-        "channel": "review.gravity.dripping",
+        "channel": "review.gravity.drip_contact",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "afterdrip-drip_contact-2",
+      "action_id": "afterdrip",
+      "kind": "contact",
+      "event": "停喷后滤液落入壶里",
+      "start_frame": 3013,
+      "end_frame": 3020,
+      "sample": {
+        "path": "work/drip-coffee-bubble-pump/foley/drip.wav",
+        "sha256": "8c0ffefe00741eec161a5913c2c6ec50a5bdd2e8ef3d6f0e902a95621f32ee39"
+      },
+      "witness": {
+        "channel": "review.gravity.drip_contact",
         "previous_range": [
           0,
           0
@@ -768,7 +791,7 @@
   "reference_learning": {
     "analysis": {
       "path": "reference-analysis.json",
-      "sha256": "a369c84eacbe745325b57db62ce479dde6e0196f73d49705a2c7a0dc17c8759a"
+      "sha256": "c8a1b86559cb4120bb6b99733f97222a7d59e9aab7d5c7d6a4238bfcef9c4e6b"
     },
     "treatment": {
       "path": "reference-treatment.json",

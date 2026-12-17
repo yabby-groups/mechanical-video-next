@@ -14,7 +14,17 @@ OUTLET = [HEATER[-1], (.58, .45, .43), (.64, .59, .56), (.66, .66, .78),
 VALVE = (.09, .62, .91)
 SPOUT = OUTLET[-1]
 FILTER_EXIT = (0, -.49, 2.06)
-CARAFE_SURFACE = (0, -.49, .81)
+
+# This is the animation clock. Timings describe the edit, not a measured brew cycle.
+FIRST_PULSE_PERIOD = 5.4
+FINAL_PULSE_PERIOD = 5.
+FINAL_PULSE_AT_CUT = 3.35
+AFTERDRIP_SHOT_FRAMES = 313
+SPRAY_FLIGHT = .24
+SPRAY_DROP_INTERVAL = .029
+DRIP_FLIGHT = .49
+DRAIN_DROPS = (-1.65, -.91, -.17, .69, 1.55, 2.48, 3.55, 4.81, 6.25, 8.08, 10.05, 12.38)
+
 
 SHOTS = ("pour", "first-spray", "rise", "feed", "boil", "valve",
          "repeat", "filter", "afterdrip", "answer", "fork")
@@ -45,54 +55,103 @@ def ease(value):
     return p*p*(3 - 2*p)
 
 
+def final_pulse_clock(shot, seconds, duration):
+    if shot == "filter":
+        return seconds - duration + FINAL_PULSE_AT_CUT
+    if shot == "afterdrip":
+        return seconds + FINAL_PULSE_AT_CUT
+    return seconds + FINAL_PULSE_AT_CUT + AFTERDRIP_SHOT_FRAMES / 30
+
+
 def phase_for(shot, t, duration):
     fraction = min(1., t / duration)
     if shot == "rise":
-        return .39 + .53 * fraction
+        return .42 + .53 * fraction
     if shot == "feed":
         return .04 + .18 * fraction
     if shot == "boil":
-        return .20 + .49 * fraction
+        return .18 + .46 * fraction
     if shot == "fork":
-        return .27 + .17 * fraction
+        return .245 + .15 * fraction
     if shot == "valve":
         if fraction < .43:
-            return .10 + .18 * fraction / .43
-        return .29 + .37 * (fraction - .43) / .57
+            return .10 + .185 * fraction / .43
+        return .285 + .33 * (fraction - .43) / .57
     if shot == "repeat":
         if t < 7.:
-            return .59 + .41 * t / 7.
-        return ((t - 7.) / 5.3) % 1
+            return .65 + .35 * t / 7.
+        return ((t - 7.) / FIRST_PULSE_PERIOD) % 1
     if shot == "first-spray":
-        return min(.91, .642 + t * .080)
-    if shot == "afterdrip":
-        return min(.99, .694 + t * .044)
-    if shot in ("filter", "answer"):
-        return (.70 + t / 5.5) % 1
+        return min(.96, .624 + t * .35)
+    if shot in ("filter", "afterdrip", "answer"):
+        clock = final_pulse_clock(shot, t, duration)
+        return (clock % FINAL_PULSE_PERIOD if clock < FINAL_PULSE_PERIOD else FINAL_PULSE_PERIOD) / FINAL_PULSE_PERIOD
     return 0.
 
 
 def cycle(p):
     length = CIRCUIT.length
-    charge = ease((p - .02) / .23)
-    push = ease((p - .29) / .45)
-    front = 0. if p < .02 else (.16 + .64 * charge) if p < .29 else .80 + (length + .45 - .80) * push
-    rear = max(0., front - (.69 + .20 * push))
-    vapour_rear = .14 + (length - .14) * ease((p - .746) / .16)
-    feed = IN.length * (.44 + .56 * ease(p / .23))
-    if p > .94:
-        feed = IN.length * ease((p - .94) / .14)
+    charge = ease(p / .24)
+    stretch = ease((p - .245) / .54)
+    front = .84 * charge + (length + .96 - .84) * stretch
+    rear = max(0., front - (.71 + .18 * stretch))
+    gas_start = .10 + (length - .10) * ease((p - .778) / .11)
+    valve_closed = .285 <= p < .89
+    if p >= .89:
+        downstream = VALVE_STATION + (IN.length - VALVE_STATION) * ease((p - .89) / .11)
+    else:
+        downstream = IN.length
     return {
-        "front": front, "rear": rear, "vapour_rear": vapour_rear,
-        "feed": feed, "valve_closed": .29 <= p < .89,
-        "spray": .662 < p < .746, "vent": .738 < p < .87,
+        "front": front, "rear": rear, "vapour_rear": gas_start,
+        "feed": downstream, "valve_closed": valve_closed,
+        "spray": rear < length <= front,
+        "vent": rear >= length and gas_start < length,
     }
 
 
-def drip_state(shot, seconds, index):
-    phase = (seconds * .79 - index * .24) % 1.
-    brewing = (shot != "first-spray" or seconds >= .26)
-    if shot == "afterdrip":
-        brewing = seconds < (6.6, 8.2, 4.0)[index]
-        phase = (seconds * (.69 - .023 * min(seconds, 8)) - index*.29) % 1.
-    return phase, brewing and phase <= .384, brewing and .385 < phase < .58
+def spray_drop(shot, seconds, duration, index):
+    # Stagger emission from the same outlet. Drops already in flight complete
+    # the fall after the trailing meniscus passes the nozzle.
+    age = (seconds - index * SPRAY_DROP_INTERVAL) % (9 * SPRAY_DROP_INTERVAL)
+    emitted = seconds - age
+    wet = cycle(phase_for(shot, emitted, duration))["spray"]
+    return age / SPRAY_FLIGHT, age < SPRAY_FLIGHT and wet
+
+
+def drip_state(shot, seconds, duration, index):
+    if shot == "first-spray":
+        births = (.99, 1.95, 2.89)
+        age = seconds - births[index]
+    elif shot == "rise":
+        # The internal replay follows the same early, nearly empty brew.
+        age = seconds - (3.68, 4.44, 5.31)[index]
+    elif shot in ("filter", "afterdrip", "answer"):
+        drain_time = final_pulse_clock(shot, seconds, duration) - FINAL_PULSE_AT_CUT
+        if drain_time < -2.24:
+            age = (drain_time + 1.65 - index * .25) % .75
+        else:
+            ages = [drain_time - birth for birth in DRAIN_DROPS[index::3] if birth <= drain_time]
+            age = min(ages, default=100.)
+    else:
+        age = (seconds - index * .26) % .78
+    return age / DRIP_FLIGHT, 0. <= age < DRIP_FLIGHT, DRIP_FLIGHT <= age < DRIP_FLIGHT + .24
+
+
+def pour_rate(t, duration):
+    return ease((t - .96) / .25) * (1 - ease((t - duration + 1.05) / .35))
+
+
+def coffee_level(shot, seconds, duration):
+    fraction = min(1., seconds / duration)
+    if shot == "first-spray":
+        return .395 + .013 * ease((seconds - 1.48) / 1.65)
+    if shot == "rise":
+        return .408 + .025 * ease((seconds - 4.1) / .9)
+    if shot == "repeat":
+        return .54 + .20 * fraction
+    if shot == "filter":
+        return .74 + .045 * fraction
+    if shot in ("afterdrip", "answer"):
+        t = final_pulse_clock(shot, seconds, duration) - FINAL_PULSE_AT_CUT
+        return .785 + .035 * ease(t / 12.9)
+    return .395
