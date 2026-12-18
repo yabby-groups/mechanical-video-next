@@ -98,7 +98,8 @@ def make_shot(shot):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     scene = bpy.context.scene
     section = shot not in motion.EXTERIOR
-    parts = xt.build(mounted=True, section=section)
+    # Keep a solid nut in the axle section so the cut plane does not spin with it.
+    parts = xt.build(mounted=True, section=section, solid_nut=shot == "through-axle")
     spin = None
     if not section:
         spin = xt.empty("Rotating wheel, hub shell and rotor")
@@ -157,9 +158,10 @@ def pose(shot, t, scene, configs, spin):
     gaps = motion.GAPS if shot == "compare" else (gap_setting(shot),)
     thread_turn = 0.
     if shot == "thread":
-        adjustment = .152*motion.ease(t, .54, 2.63)
-        gaps = (motion.GAP+.152-adjustment,)
-        thread_turn = tau*adjustment/xt.THREAD_LEAD
+        remaining = .152*(1-motion.ease(t, .54, 2.63))
+        gaps = (motion.GAP+remaining,)
+        # The right-hand thread advances toward -X as the nut turns clockwise from its end.
+        thread_turn = tau*remaining/xt.THREAD_LEAD
     for parts, angle, gap in zip(configs, angles, gaps, strict=True):
         left = left_setting(shot)
         xt.set_pose(parts, angle, left_clearance=left, right_clearance=gap-left)

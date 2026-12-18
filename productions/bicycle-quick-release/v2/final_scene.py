@@ -23,6 +23,20 @@ EXTERIOR_CUT = 1.63
 # The model's skewer end lies 1.26 scene units beyond the clamp face and the
 # threaded insert begins at .40. The nut is fully off after this axial travel.
 THREAD_ENGAGEMENT = 1.26 - .40
+DETACH = 169/30
+ENGAGE = 67/30
+
+
+def disengagement(t):
+    # A short acceleration at each end leaves most of the five-lobe rotation
+    # at a readable speed. Keep advance below half a lobe per 30 fps frame.
+    start, ramp = .58, .26
+    duration = DETACH-start
+    elapsed = max(0., min(duration, t-start))
+    edge = min(elapsed, duration-elapsed)
+    distance = edge**2/(2*ramp) if edge < ramp else edge-ramp/2
+    fraction = distance/(duration-ramp)
+    return THREAD_ENGAGEMENT*(fraction if elapsed < duration/2 else 1-fraction)
 
 
 def camera(scene, start, end, p):
@@ -63,18 +77,19 @@ def pose(shot, t, rig, exterior):
         # Start nearly down the axis and open out to the matching assembly view.
         camera(scene, (2.65, .05, 1.42, .48, 10.0), (-.78, -.13, .65, .38, 17.5),
                motion.ease(t, .55, 5.65))
-        threading = THREAD_ENGAGEMENT*motion.ease(t, 3.24, 5.62)
-        nut.location.x += threading+(1.06-THREAD_ENGAGEMENT)*motion.ease(t, 5.62, 5.95)
-        nut.rotation_euler.x = original.tau*(THREAD_ENGAGEMENT-threading)/xt.THREAD_LEAD
+        threading = disengagement(t)
+        nut.location.x += threading+(1.06-THREAD_ENGAGEMENT)*motion.ease(t, DETACH, 5.95)
+        nut.rotation_euler.x = original.tau*threading/xt.THREAD_LEAD
     elif shot == "exploded":
         # The nut comes off first. The shaft and lever then withdraw on the bore axis.
         xt.set_pose(configs[0], xt.OPEN)
         loose_travel = 2.22-THREAD_ENGAGEMENT
-        nut.location.x += 1.06+1.16*motion.ease(t, 0., .60)-loose_travel*motion.ease(t, 1.45, 2.22)
-        # Match the thread lead for the portion still engaged during reassembly.
-        threading = THREAD_ENGAGEMENT*motion.ease(t, 2.22, 4.21)
+        nut.location.x += 1.06+1.16*motion.ease(t, 0., .60)-loose_travel*motion.ease(t, 1.45, ENGAGE)
+        # Let the first turns read clearly. The cut to the clamp stack
+        # elides the remaining seven full turns.
+        threading = (THREAD_ENGAGEMENT-7*xt.THREAD_LEAD)*motion.ease(t, ENGAGE, 4.20)
         nut.location.x -= threading
-        nut.rotation_euler.x = original.tau*threading/xt.THREAD_LEAD
+        nut.rotation_euler.x = original.tau*(THREAD_ENGAGEMENT-threading)/xt.THREAD_LEAD
         withdrawal = 3.0*(motion.ease(t, .24, 1.10)-motion.ease(t, 1.38, 2.13))
         for obj in (pivot, housing, rod, thread):
             obj.location.x -= withdrawal

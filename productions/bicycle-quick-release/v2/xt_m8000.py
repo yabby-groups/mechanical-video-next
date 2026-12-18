@@ -205,7 +205,7 @@ def wheel_and_fork(coat, dark, steel, hub, section):
     return context
 
 
-def build(*, mounted=False, section=False):
+def build(*, mounted=False, section=False, solid_nut=False):
     black = surface("Black anodized lever", (.052, .056, .064), .69, .30,
                     grain=(40, 42, 44), bump=.002)
     cup = surface("Satin black cam cup", (.039, .043, .052), .68, .28)
@@ -269,14 +269,15 @@ def build(*, mounted=False, section=False):
     left_face.parent = housing
 
     adjuster = empty("Adjustment nut and right clamping face")
+    section_nut = section and not solid_nut
     nut = turned("Tapered lobed adjuster shell",
                  [(.11, .89, .028), (.30, 1.0, .074), (.57, 1.00, .095),
                   (1.03, .91, .108), (1.24, .81, .074), (1.34, .71, .029),
                   (1.36, .08, 0), (1.06, .27, 0), (.30, .27, 0),
-                  (.25, .55, 0), (.11, .55, 0)], polymer, harmonic=5, section=section)
+                  (.25, .55, 0), (.11, .55, 0)], polymer, harmonic=5, section=section_nut)
     nut.parent = adjuster
     right_face = turned("Serrated right clamping washer", [(0, .90), (.17, .90),
-                        (.17, .55), (0, .55)], steel, teeth=.03, samples=144, section=section)
+                        (.17, .55), (0, .55)], steel, teeth=.03, samples=144, section=section_nut)
     right_face.parent = adjuster
     rod = turned("5 mm steel skewer", [(-.5, .248), (.5, .248),
                 (.5, .001), (-.5, .001)], steel)
@@ -306,6 +307,7 @@ def build(*, mounted=False, section=False):
                            (.56, .001), (-.70, .001)], steel)
         pin_shaft.parent = pivot
         pin_shaft.rotation_euler.z = pi/2
+    if section_nut:
         insert = turned("Threaded steel nut insert", [(.40, .28), (.40, .46),
                         (1.08, .44), (1.08, .28)], steel, section=True)
         insert.parent = adjuster
