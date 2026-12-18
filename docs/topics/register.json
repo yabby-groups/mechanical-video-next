@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated_at": "2026-12-18",
-  "operations_as_of": "2026-12-17",
+  "operations_as_of": "2026-12-18",
   "applications": [
     "工业制造",
     "工程建筑",
@@ -496,6 +496,12 @@
       "title": "一体式尼龙扎带锁头研究",
       "location": "productions/cable-tie-pawl/research.md",
       "finding": "Panduit 同型号资料与扎带指南支持带齿顶起卡舌、越齿回落和反拉止挡。"
+    },
+    "bicycle_quick_release_research": {
+      "kind": "local",
+      "title": "自行车前轮内藏凸轮快拆研究",
+      "location": "productions/bicycle-quick-release/research.md",
+      "finding": "Park Tool 与 Sheldon Brown 资料支持内凸轮推动壳体、贯穿杆拉紧以及另一端螺帽夹持叉端。"
     }
   },
   "future": [
@@ -4058,6 +4064,58 @@
           "evidence": "productions/cable-tie-pawl/operations.md",
           "platform": "xiaohongshu",
           "candidate_match": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "bicycle-quick-release",
+      "name": "自行车前轮快拆",
+      "aliases": [
+        "自行车快拆",
+        "自行车前轮为什么掰一下就夹紧了"
+      ],
+      "status": "completed",
+      "applications": [
+        "骑行户外"
+      ],
+      "principles": [
+        "运动转换",
+        "力的转换"
+      ],
+      "question": "自行车前轮，为什么掰一下就夹紧了？",
+      "sources": [
+        "bicycle_quick_release_research"
+      ],
+      "machine_family": "前轮内藏凸轮式快拆杆",
+      "causal_mechanism": "手柄带动偏心凸轮转过半圈，先把壳体推到一侧叉端，再拉贯穿杆，使另一端螺帽夹住对侧叉端。",
+      "first_discovery": "同一剖面内看金色偏心凸轮先收走左侧间隙，再由贯穿杆收走右侧间隙。",
+      "similar": [
+        {
+          "topic": "rear-derailleur",
+          "overlap": "自行车轮组上的日常机械问题",
+          "new_value": "由内藏凸轮将手柄转动变为轮轴两端的夹持。"
+        }
+      ],
+      "local_film": "output/bicycle-quick-release/自行车前轮为什么掰一下就夹紧了.mp4",
+      "local_film_on": "2026-12-18",
+      "status_evidence": "productions/bicycle-quick-release/operations.md",
+      "history": [
+        {
+          "stage": "narration",
+          "date": "2026-12-18",
+          "evidence": "productions/bicycle-quick-release/research.md"
+        },
+        {
+          "stage": "preview",
+          "date": "2026-12-18",
+          "evidence": "productions/bicycle-quick-release/operations.md",
+          "media_sha256": "29b5211c274f9c3bf9d06fcfa8458bb6d3f514794ca06b79ed5bd398893baa6c"
+        },
+        {
+          "stage": "formal_candidate",
+          "date": "2026-12-18",
+          "evidence": "productions/bicycle-quick-release/operations.md",
+          "media_sha256": "e65ef47f07b5a2c3639a41748e0c3de9219c3066e4d8c6f96d33242fa49c04a2"
         }
       ]
     }

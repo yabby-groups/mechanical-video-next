@@ -1,0 +1,14 @@
+{
+  "output": "bike-cam-study.mp4",
+  "preview_step": 3,
+  "shots": [
+    {
+      "id": "cam",
+      "scene_shot": 1,
+      "frames": 1196,
+      "scene_inputs": [
+        "cues.json"
+      ]
+    }
+  ]
+}
