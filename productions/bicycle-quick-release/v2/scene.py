@@ -1,13 +1,11 @@
-"""Existing v2 workprint photography. The XT candidate uses review_xt.py."""
+"""XT V2 cinematography, motion and projections for the existing Episode renderer."""
 
 import argparse
-import importlib.util
 import json
-from math import pi, sin, cos
+from math import sin, cos, tau
 from pathlib import Path
 import subprocess
 import sys
-from time import monotonic
 
 import bpy
 from bpy_extras.object_utils import world_to_camera_view
@@ -15,158 +13,133 @@ from mathutils import Matrix, Vector
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-sys.path.insert(0, str(HERE))
+sys.path[:0] = [str(HERE), str(ROOT / "blender")]
+
+from cinematic import area, render_settings, studio_world, surface
 import motion
+import xt_m8000 as xt
 
-spec = importlib.util.spec_from_file_location("original_qr", HERE.parent / "scene.py")
-original = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(original)
-from cinematic import area, render_settings, surface
-
+# target x / z, shoulder, elevation and width. The cut always reveals the near half.
 CAMERA = {
-    # target x, target z, shoulder angle, tilt, width
-    "wheel": [(-1.55, .70, -.53, .24, 18.6), (-2.35, .04, -.42, .18, 13.8)],
-    "first-reverse": [(-4.75, -1.12, -.17, .05, 7.8)],
-    "through-axle": [(-4.12, .08, -.26, .13, 7.4), (2.75, .08, .24, .12, 7.4)],
-    "sandwich": [(-.48, .08, -.07, .07, 11.7)],
-    "eccentric": [(-5.08, .49, -.10, .055, 5.05), (-5.01, .38, -.043, .033, 4.6)],
-    "exploded": [(-.48, .06, -.19, .14, 15.9), (-.42, .09, -.11, .10, 14.45)],
-    "short-travel": [(-4.56, .51, -.05, .025, 4.55)],
-    "uphill": [(-4.76, -.48, -.04, .031, 7.05)],
-    "bias": [(-5.01, -.54, -.10, .14, 7.25), (-5.12, -.65, -.25, .13, 7.45)],
-    "arc": [(-4.18, .85, -.06, .025, 8.05)],
-    "take-up": [(-.65, .18, -.052, .055, 11.95)],
-    "stored-load": [(-.47, -.29, -.075, .06, 11.05), (-.22, -.28, .01, .07, 10.64)],
-    "thread": [(4.01, .20, .31, .18, 4.65), (4.16, .19, .085, .08, 4.20)],
-    "compare": [(-.49, .36, 0., 0., 12.35)],
-    "peak": [(-4.90, -1.12, -.14, .05, 7.7)],
-    "stop": [(-4.90, -1.12, -.14, .05, 7.7)],
-    "return-over": [(-4.75, -1.12, -.17, .05, 7.8)],
-    "release": [(-2.13, -.24, -.44, .18, 13.9), (-1.46, .75, -.53, .24, 17.4)],
+    "wheel": [(-1.7, .1, -.52, .25, 22.8), (-2.4, .6, -.45, .18, 20.3)],
+    "first-reverse": [(-3.85, 1.53, -.10, .10, 10.8), (-4.34, 1.48, -.05, .06, 9.7)],
+    "through-axle": [(-5.6, .02, -.28, .12, 7.8), (4.7, .06, .24, .12, 7.8)],
+    "exploded": [(-1.5, -1.06, -.07, .13, 20.2), (-1.15, -1.04, -.025, .065, 21.2)],
+    "sandwich": [(-.13, .28, -.035, .032, 16.8), (.25, .39, .065, .13, 15.9)],
+    "eccentric": [(-6.30, -.18, -.03, .06, 5.0), (-6.66, -.05, -.008, .02, 3.70)],
+    "arc": [(-6.08, -1.06, 0., .03, 14.8)],
+    "short-travel": [(-6.62, .15, -.025, .045, 5.2), (-6.4, -.14, .11, .18, 4.47)],
+    "take-up": [(-1.43, .16, 0., .036, 23.0)],
+    "stored-load": [(-.1, .85, 0., .065, 16.8), (-.08, .93, -.15, .14, 16.3)],
+    "thread": [(5.88, .25, .57, .26, 5.10), (6.02, .15, .33, .17, 4.85)],
+    "compare": [(0, .10, 0, 0, 46.6)],
+    "peak": [(-5.30, 1.22, -.034, .048, 10.55)],
+    "stop": [(-5.30, 1.22, -.034, .048, 10.55), (-5.65, 1.26, -.023, .045, 9.74)],
+    "bias": [(-6.32, .36, -.017, .065, 6.1), (-6.42, .27, -.11, .16, 5.0)],
+    "return-over": [(-4.78, 1.48, -.051, .07, 10.2)],
+    "uphill": [(-6.38, .36, -.015, .055, 5.75), (-6.28, .36, .08, .135, 5.50)],
+    "release": [(-2.4, .6, -.45, .18, 20.3), (-1.25, .21, -.52, .25, 23.2)],
 }
-
-PARTS = (
-    "Lever and eccentric axis", "Cam housing", "Cam follower", "Clamping face",
-    "Nut contact face", "Adjusting nut", "Skewer in tension", "Eccentric cam",
-    "Lever grip", "Fork dropout", "Fork dropout.001",
-)
-
-
-def add_thread():
-    # Schematic thread geometry shares the nut's lead, and is only exposed in the nut close-up.
-    finish = surface("Thread crest", (.48, .55, .62), .7, .29)
-    thread = bpy.data.curves.new("Single-start helix", "CURVE")
-    thread.dimensions = "3D"
-    thread.resolution_u = 1
-    thread.bevel_depth = .021
-    thread.bevel_resolution = 2
-    path = thread.splines.new("POLY")
-    path.points.add(319)
-    for i, point in enumerate(path.points):
-        phi = i*2*pi/40
-        point.co = (3.82+.106*i/40, -.147*cos(phi), .147*sin(phi), 1)
-    obj = bpy.data.objects.new("Skewer thread", thread)
-    bpy.context.collection.objects.link(obj)
-
-
-def grip_mark(axis):
-    material = surface("Ivory paint mark", (.89, .78, .52), .12, .35)
-    mark = original.box("Lever reference mark", (-.102, -.980, 2.690), (.34, .032, .074), material, .013)
-    mark.parent = axis
-
-
-def wheel_motion(scene):
-    bpy.ops.object.empty_add()
-    spin = bpy.context.object
-    for obj in scene.objects:
-        if obj.name == "Tire" or obj.name == "Rim" or obj.name.startswith(("Spoke", "Hub flange")):
-            obj.parent = spin
-    # The original continuous rim gets a valve so even an untextured spin reads at the opening.
-    material = bpy.data.materials.get("Brushed steel")
-    valve = original.cylinder("Rim valve", (0, -.03, 8.42), .075, .26, "z", material)
-    valve.parent = spin
-    return spin
+CAMERA_MOVES = {
+    "wheel": (.12, 3.32), "first-reverse": (2.1, 5.26), "through-axle": (.9, 5.26),
+    "exploded": (.2, 3.86), "sandwich": (1.7, 5.7), "eccentric": (1.2, 4.9),
+    "short-travel": (1.7, 5.6), "stored-load": (2.52, 7.45), "thread": (.2, 3.12),
+    "stop": (1.25, 4.9), "bias": (.46, 3.63), "uphill": (.29, 3.35), "release": (1.45, 2.88),
+}
 
 
 def camera_pose(scene, shot, p):
     start, end = CAMERA[shot][0], CAMERA[shot][-1]
     x, z, shoulder, tilt, width = [a+(b-a)*p for a, b in zip(start, end)]
-    target = Vector((x, -.15, z))
+    target = Vector((x, 0, z))
     camera = scene.camera
-    camera.location = target + Vector((shoulder, -1., tilt))*27
+    camera.location = target + Vector((shoulder, -1., tilt))*48
     camera.rotation_euler = (target-camera.location).to_track_quat("-Z", "Y").to_euler()
     camera.data.ortho_scale = width
 
 
-def apply(parts, theta, gap):
-    housing, draw, nut, stack, left, right = motion.state(theta, gap)
-    axis, shell, follower, shoulder, far, cap, rod, _, _, _, dropout = parts
-    axis.location.x = -5.43-draw
-    axis.rotation_euler.y = theta
-    shell.location.x = -5.22+housing
-    follower.location.x = housing
-    shoulder.location.x = housing-left
-    far.location.x = right-nut-stack
-    cap.location.x = 4.15+right-nut-stack
-    dropout.location.x = -stack
-    rod.location.x = (axis.location.x+cap.location.x)/2
-    rod.scale.z = cap.location.x-axis.location.x
+def attach_stop(parts):
+    pivot, housing, *_ = parts
+    alloy = surface("Cutaway stop · housing", (.15, .27, .33), .65, .35)
+    nickel = surface("Cutaway stop · pivot tab", (.49, .48, .41), .68, .31)
+    # The corner of the moving tab touches the stationary face at CLOSED.
+    # These internal shapes illustrate the limit of travel in this family of cam.
+    tab_profile = [(-.055, .56), (.105, .56), (.105, .682), (-.055, .682)]
+    tab = xt.skin("Cutaway moving stop tab",
+                  [[(x, y, z) for x, z in tab_profile] for y in (-.66, .12)],
+                  nickel, bevel=.009, smooth=False)
+    tab.parent = pivot
+    corner = Matrix.Rotation(xt.CLOSED, 3, "Y") @ Vector((.105, 0, .56))
+    x_start = xt.CAM_SEAT-xt.CAM_RADIUS-xt.cam_offset(xt.CLOSED)+corner.x
+    z_center = corner.z
+    ledge = [(x_start, z_center-.035), (x_start+.11, z_center-.035),
+             (x_start+.11, z_center+.16), (x_start, z_center+.16)]
+    stop = xt.skin("Cutaway stationary stop face",
+                   [[(x, y, z) for x, z in ledge] for y in (-.26, .61)],
+                   alloy, bevel=.008, smooth=False)
+    stop.parent = housing
+    return stop, (x_start, -.27, z_center)
 
 
-def bay(scene, objects, x, scale):
-    bpy.ops.object.empty_add()
-    mount = bpy.context.object
+def bay(objects, parts, x):
+    mount = xt.empty("Comparison bay")
     mount.location.x = x
-    mount.scale = (scale,)*3
+    mount.scale = (.748,)*3
     clones = {}
-    for obj in objects:
+    for obj in sorted(objects, key=lambda obj: obj.parent is not None):
         twin = obj.copy()
         bpy.context.collection.objects.link(twin)
         twin.parent = clones[obj.parent.name] if obj.parent else mount
         clones[obj.name] = twin
-    return clones
+    return tuple(clones[obj.name] for obj in parts)
 
 
 def make_shot(shot):
-    cutaway = shot not in ("wheel", "release")
-    scene, _ = original.build(int(cutaway), {})
-    parts = [scene.objects[key] for key in PARTS]
-    grip_mark(parts[0])
-    parts[1].data.materials[0].node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = .29
-    area(scene, "Narrow reflection on steel", (-7.8, -4.2, 3.8), (-3.2, 0, -.2),
-         440, (.75, 5.5), (.69, .88, 1.))
-    area(scene, "Edge of nut", (6.3, -4.7, 3.6), (3.85, 0, 0),
-         520, (2.0, 3.3), (1., .80, .63))
-    spin = wheel_motion(scene) if not cutaway else None
+    bpy.ops.wm.read_factory_settings(use_empty=True)
+    scene = bpy.context.scene
+    section = shot not in motion.EXTERIOR
+    parts = xt.build(mounted=True, section=section)
+    spin = None
+    if not section:
+        spin = xt.empty("Rotating wheel, hub shell and rotor")
+        for obj in list(scene.objects):
+            if obj.name.startswith(("559 mm rim", "Pneumatic tire", "Tire tread",
+                                    "J-bend stainless spoke", "Spoke nipple", "HB-M8000 anodized",
+                                    "Center Lock rotor", "Stainless disc", "Rotor spider", "Hub DEORE", "Hub XT")):
+                obj.parent = spin
+    if section:
+        cold_steel = surface("Steel skewer · cutaway identification", (.18, .42, .50), .58, .27)
+        parts[3].data.materials[0] = cold_steel
+        parts[4].data.materials[0] = cold_steel
+    stop = attach_stop(parts)[1] if section else None
     configs = [parts]
-    if shot == "thread":
-        add_thread()
-        # A sectioned adjustment nut exposes the threaded rod through its near half.
-        parts[5].hide_render = True
-        cap = original.ring("Nut body section", 4.13, .57, .57, .165,
-                            parts[5].data.materials[0], half=True)
-        for vertex in cap.data.vertices:
-            vertex.co.x -= 4.13
-        parts[4].hide_render = True
-    if shot in ("through-axle", "exploded"):
-        for obj in scene.objects:
-            if obj.name.startswith(("Spoke", "Hub flange")):
-                obj.hide_render = True
     if shot == "compare":
-        model = [obj for obj in scene.objects if obj.type in {"MESH", "EMPTY"} and
-                 not obj.name.startswith(("Spoke", "Fork blade", "Stage", "Rim", "Tire"))]
-        model.sort(key=lambda obj: obj.parent is not None)
-        configs = []
-        for x in (-4.11, 0., 4.11):
-            clones = bay(scene, model, x, .342)
-            configs.append([clones[key] for key in PARTS])
-        for obj in scene.objects:
-            if obj.type == "MESH" and (obj in model or obj.name.startswith(("Fork blade", "Spoke", "Rim", "Tire"))):
-                obj.hide_render = True
-    if shot in ("first-reverse", "peak", "stop", "return-over", "bias", "uphill"):
-        alloy = surface("Stop block", (.23, .29, .32), .68, .32)
-        original.box("Lever stop", (-6.16, -.59, -.86), (.40, .78, .26), alloy, .045)
-    return scene, configs, spin
+        objects = list(scene.objects)
+        configs = [bay(objects, parts, x) for x in (-13.55, 1.48, 16.45)]
+        for obj in objects:
+            obj.hide_render = True
+    # Cool workshop on the outside, neutral steel under a warmer inspection light.
+    studio_world(scene, (.035, .065, .096), .57)
+    bpy.ops.mesh.primitive_plane_add(size=210, location=(0, 18, 0), rotation=(tau/4, 0, 0))
+    bpy.context.object.name = "Slate studio cyclorama"
+    bpy.context.object.data.materials.append(surface("Slate cyclorama", (.041, .063, .085), .12, .78))
+    area(scene, "Long softbox on bevels", (-6, -7, 9), (-2.9, 0, 0), 2600, (15, 6), (1., .93, .83))
+    area(scene, "Cool edge strip", (-1, 5, 8), (-2.4, 0, 0), 3050, (16, 5), (.63, .80, 1.))
+    area(scene, "Fill reflected in anodizing", (-3, -9, -4), (-1, 0, 0), 1100, (14, 8), (.59, .80, 1.))
+    area(scene, "Paddle rim light", (-11, -4, 2), (-7, 0, 0), 530, (3.2, 9), (1., .91, .79))
+    area(scene, "Adjuster rim light", (9, -6, 2), (6, 0, 0), 680, (3, 6), (1., .81, .61))
+    area(scene, "Backdrop pool", (2, 12, 5), (0, 18, -.8), 1550, (17, 11), (.40, .63, .86))
+    if shot == "compare":
+        for x in (-15, 15):
+            area(scene, "Comparison softbox", (x, -6, 5), (x, 0, 0), 1650, (10, 5), (.84, .92, 1.))
+    bpy.ops.object.camera_add()
+    scene.camera = bpy.context.object
+    scene.camera.data.type = "ORTHO"
+    return scene, configs, spin, stop
+
+
+def left_setting(shot):
+    return .144 if shot in ("eccentric", "arc", "short-travel") else xt.LEFT_CLEARANCE
 
 
 def gap_setting(shot):
@@ -175,103 +148,134 @@ def gap_setting(shot):
 
 def pose(shot, t, scene, configs, spin):
     theta = motion.angle(shot, t)
+    p = motion.ease(t, *CAMERA_MOVES[shot]) if shot in CAMERA_MOVES else 0.
     turn = 0.
-    p = 0.
-    if shot in ("wheel", "through-axle", "eccentric", "stored-load", "thread", "release", "exploded", "bias"):
-        # A camera move has its own pace. Long explanations can cut to another angle.
-        windows = {"wheel": (.0, 1.8), "through-axle": (1.8, 4.45),
-                   "eccentric": (.0, 1.4), "stored-load": (.35, 2.45),
-                   "thread": (.0, 1.04), "release": (1.35, 2.9),
-                   "exploded": (.24, 1.24), "bias": (.15, 1.95)}
-        p = motion.ease(t, *windows[shot])
-    if spin:
-        spin.rotation_euler.x = .66*motion.ease(t, 0., 1.8) if shot == "wheel" else 0.
-        turn = spin.rotation_euler.x
+    if spin and shot in {"wheel", "release"}:
+        turn = .34*motion.ease(t, 0., 3.12) if shot == "wheel" else .34+.27*motion.ease(t, 1.28, 3.12)
+        spin.rotation_euler.x = turn
     angles = (theta, theta, min(theta, motion.STALL)) if shot == "compare" else (theta,)
     gaps = motion.GAPS if shot == "compare" else (gap_setting(shot),)
+    thread_turn = 0.
     if shot == "thread":
-        adjust = motion.ease(t, 1.04, 1.93)
-        gaps = (motion.GAP + 1.24*(1-adjust),)
-    for parts, value, gap in zip(configs, angles, gaps, strict=True):
-        apply(parts, value, gap)
-    separated = 0.
+        adjustment = .152*motion.ease(t, .54, 2.63)
+        gaps = (motion.GAP+.152-adjustment,)
+        thread_turn = tau*adjustment/xt.THREAD_LEAD
+    for parts, angle, gap in zip(configs, angles, gaps, strict=True):
+        left = left_setting(shot)
+        xt.set_pose(parts, angle, left_clearance=left, right_clearance=gap-left)
+    withdrawal = 0.
     if shot == "exploded":
-        separated = (motion.ease(t, .6, 1.4) - motion.ease(t, 3.35, 4.15))*.85
-        axis, shell, follower, shoulder, far, cap, rod, *_ = configs[0]
-        for obj in (axis, shell, follower, shoulder):
-            obj.location.x -= separated
-        for obj in (far, cap):
-            obj.location.x += separated
-        rod.scale.z += 2*separated
+        withdrawal = 1.60*(motion.ease(t, .24, 1.82)-motion.ease(t, 2.87, 4.19))
+        pivot, housing, adjuster, rod, thread = configs[0]
+        for obj in (pivot, housing, rod, thread):
+            obj.location.x -= withdrawal
+        adjuster.location.x += .72*withdrawal
     if shot == "thread":
-        configs[0][6].scale.z += .86
-        configs[0][6].location.x += .43
-        scene.objects["Nut body section"].location.x = configs[0][5].location.x
+        configs[0][2].rotation_euler.x = thread_turn
     camera_pose(scene, shot, p)
     bpy.context.view_layer.update()
-    return tuple(round(v, 6) for v in (*angles, *gaps, turn, p, separated))
+    return tuple(round(value, 7) for value in (*angles, *gaps, turn, p, withdrawal, thread_turn))
 
 
-def markers(scene, configs, shot, t):
+def markers(scene, configs, shot, stop):
     def screen(point):
         uv = world_to_camera_view(scene, scene.camera, Vector(point))
         return [uv.x, 1-uv.y]
 
     readings = []
     for i, parts in enumerate(configs):
-        axis, _, follower, shoulder, far, _, _, cam, _, left, right = parts
-        transform = axis.parent.matrix_world if axis.parent else Matrix.Identity(4)
+        pivot, housing, adjuster, rod, _ = parts
+        transform = pivot.parent.matrix_world if pivot.parent else Matrix.Identity(4)
 
         def mount(x, y, z):
             return screen(transform @ Vector((x, y, z)))
 
-        theta = axis.rotation_euler.y
+        theta = pivot.rotation_euler.y
         gap = motion.GAPS[i] if shot == "compare" else gap_setting(shot)
-        if shot == "thread":
-            gap += 1.24*(1-motion.ease(t, 1.04, 1.93))
-        housing, draw, nut, stack, left_clear, right_clear = motion.state(theta, gap)
-        pivot = axis.location.x
+        advance_limit = left_setting(shot)
+        arc = []
+        if shot == "arc":
+            for step in range(33):
+                a = motion.ARC_START+(theta-motion.ARC_START)*step/32
+                tip = Matrix.Rotation(a, 3, "Y") @ Vector(xt.TIP)
+                # Both clamp faces are free to translate throughout this shot's arc.
+                stroke = xt.cam_travel(a)
+                pivot_x = xt.LEFT_FACE-advance_limit+min(stroke, advance_limit)
+                pivot_x += xt.CAM_SEAT-xt.CAM_RADIUS-xt.cam_offset(a)
+                arc.append(mount(pivot_x+tip.x, tip.y, tip.z))
+
+        def housing_at(angle):
+            return xt.LEFT_FACE-advance_limit+min(advance_limit, xt.cam_travel(angle))
+
+        contact_z = -.67
         readings.append({
-            "pivot": mount(pivot, -1.05, 0),
-            "cam": screen(cam.matrix_world.translation + Vector((0, -.51, 0))),
-            "tip": screen(axis.matrix_world @ Vector((-.102, -1.06, 2.69))),
-            "arc": [mount(-5.43-.102*cos(a)+2.69*sin(a), -1.06, .102*sin(a)+2.69*cos(a))
-                    for a in (.45+(theta-.45)*j/20 for j in range(21))] if shot == "arc" else [],
-            "face_a": mount(-5.03+motion.travel(.45), -.90, .62),
-            "face_b": mount(-5.03+housing, -.90, .62),
-            "left": [mount(-3.8-left_clear+housing, -.69, -.2), mount(-3.8, -.69, -.2)],
-            "right": [mount(3.8+right_clear-nut-stack, -.69, -.2), mount(3.8-stack, -.69, -.2)],
-            "nut": mount(4.15+right_clear-nut-stack, -.54, .38),
-            "rod": mount(0., -.24, 0),
-            "axle": mount(1.3, -.42, .24),
-            "clamp": motion.load(theta, gap),
-            "housing": housing,
+            "pivot": mount(pivot.location.x, -.72, 0),
+            "cam": mount(pivot.location.x+xt.cam_offset(theta), -.326,
+                         xt.ECCENTRICITY*sin(xt.HIGH_POINT-theta)),
+            "seat": mount(housing.location.x+xt.CAM_SEAT, xt.CAM_CONTACT_DEPTH,
+                          xt.ECCENTRICITY*sin(xt.HIGH_POINT-theta)),
+            "stop": screen(housing.matrix_world @ Vector(stop)) if stop else None,
+            "tip": screen(pivot.matrix_world @ Vector(xt.TIP)),
+            "arc": arc,
+            "travel_start": mount(housing_at(motion.ARC_START), .035, .87),
+            "travel_end": mount(housing_at(motion.ARC_END), .035, .87),
+            "travel_now": mount(housing.location.x, .035, .87),
+            "tail": [mount(xt.RIGHT_FACE+.40, -.30, .27), mount(adjuster.location.x+.40, -.30, .27)],
+            "left": [mount(housing.location.x, .08, contact_z), mount(xt.LEFT_FACE, .08, contact_z)],
+            "right": [mount(adjuster.location.x, .08, contact_z), mount(xt.RIGHT_FACE, .08, contact_z)],
+            "rod_start": screen(rod.matrix_world @ Vector((-.5, -.25, 0))),
+            "rod_end": screen(rod.matrix_world @ Vector((.5, -.25, 0))),
+            "rod": mount(rod.location.x, -.25, 0),
+            "axle": mount(2.55, .015, .452),
+            "load": motion.load(theta, gap),
+            "peak_load": motion.load(xt.HIGH_POINT, motion.GAP),
+            "stop_load": motion.load(xt.CLOSED, motion.GAP),
             "theta": theta,
+            "stop_theta": xt.CLOSED,
         })
     return readings
 
 
-def inspect(scene, configs, shot, count):
-    def measure(graph):
-        def extent(obj, fn):
-            evaluated = obj.evaluated_get(graph)
-            return fn((evaluated.matrix_world @ vertex.co).x for vertex in evaluated.data.vertices)
+def inspect(configs, shot):
+    def child_named(parent, label):
+        return next((child for child in parent.children if child.name.startswith(label)), None)
 
-        axis, _, follower, shoulder, far, cap, _, cam, _, left, right = configs[0]
+    contact_pairs = [(child_named(parts[0], "Eccentric working journal"),
+                      child_named(parts[1], "Cam thrust seat")) for parts in configs]
+
+    def readings(graph, parts, contact):
+        pivot, housing, adjuster, rod, _ = parts
+        cam, seat = contact
+        cam_gap = 0.
+        if cam and seat:
+            evaluated = cam.evaluated_get(graph)
+            tip = max((evaluated.matrix_world @ vertex.co for vertex in evaluated.data.vertices),
+                      key=lambda vertex: vertex.x)
+            seat = seat.evaluated_get(graph)
+            origin = Vector((xt.CAM_SEAT-.10, xt.CAM_CONTACT_DEPTH, 0))
+            origin.z = (seat.matrix_world.inverted() @ tip).z
+            hit, point, _, _ = seat.ray_cast(origin, Vector((1, 0, 0)), distance=.20)
+            if not hit:
+                raise ValueError(f"{shot} cam has no thrust surface along its contact line")
+            cam_gap = (seat.matrix_world @ point).x-tip.x
         return {
-            "left_gap": extent(left, min)-extent(shoulder, max),
-            "right_gap": extent(far, min)-extent(right, max),
-            "cam_gap": extent(follower, min)-extent(cam, max),
-            "review.angle": axis.rotation_euler.y,
-            "review.extension": -5.43 - axis.location.x + cap.location.x - 4.15
-                         - motion.E*motion.GAP*(1-motion.LEFT_SHARE),
+            "left_gap": xt.LEFT_FACE-housing.location.x,
+            "review.right_gap": adjuster.location.x-xt.RIGHT_FACE,
+            "cam_gap": cam_gap,
+            "review.angle": pivot.rotation_euler.y,
+            "review.extension": rod.scale.x,
         }
 
+    def measure(graph):
+        return readings(graph, configs[0], contact_pairs[0])
+
     def validate(graph):
-        values = measure(graph)
-        if shot not in ("compare", "exploded") and (min(values[key] for key in ("left_gap", "right_gap")) < -.002
-                                  or abs(values["cam_gap"]) > .003):
-            raise ValueError(f"{shot} contact geometry: {values}")
+        for index, (parts, contact) in enumerate(zip(configs, contact_pairs, strict=True)):
+            if shot not in motion.EXTERIOR and any(obj is None for obj in contact):
+                raise ValueError(f"{shot} panel {index+1} is missing its cutaway contact pair")
+            values = readings(graph, parts, contact)
+            if min(values["left_gap"], values["review.right_gap"]) < -.0001 or abs(values["cam_gap"]) > .0008:
+                raise ValueError(f"{shot} panel {index+1} contact geometry: {values}")
 
     return measure, validate
 
@@ -282,25 +286,27 @@ def main():
     parser.add_argument("--directory", type=Path, required=True)
     parser.add_argument("--shot", type=int, required=True)
     parser.add_argument("--preview", action="store_true")
-    parser.add_argument("--sample-frame", type=int)
+    parser.add_argument("--sample-frame", type=int, action="append")
     args = parser.parse_args(sys.argv[sys.argv.index("--")+1:])
     count = json.loads(args.timing.read_text())[args.shot]
     shot = motion.SHOTS[args.shot]
-    scene, configs, spin = make_shot(shot)
-    render_settings(scene, "BLENDER_EEVEE", *((640, 360, 8) if args.preview else (1920, 1080, 24)))
-    seek = lambda seconds: pose(shot, seconds, scene, configs, spin)
+    scene, configs, spin, stop = make_shot(shot)
+    render_settings(scene, "BLENDER_EEVEE", *((640, 360, 9) if args.preview else (1920, 1080, 24)))
+
+    def seek(seconds):
+        return pose(shot, seconds, scene, configs, spin)
+
     if "check_mechanics" in globals():
-        measure, validate = inspect(scene, configs, shot, count)
+        measure, validate = inspect(configs, shot)
         if check_mechanics(scene, seek, count, measure, model=validate):
             return
 
-    started = monotonic()
     folder = args.directory / f"shot-{args.shot}"
     folder.mkdir(parents=True, exist_ok=True)
     raw = args.directory / "raw"
     raw.mkdir(exist_ok=True)
-    step = 2 if shot in ("wheel", "first-reverse", "arc", "compare", "peak", "stop", "return-over", "release") else 3
-    frames = [args.sample_frame] if args.sample_frame is not None else range(0, count, step if args.preview else 1)
+    step = 2 if shot in motion.HALF_STEP else 3
+    frames = args.sample_frame or range(0, count, step if args.preview else 1)
     states, graphics = {}, {}
     for frame in frames:
         t = frame/30
@@ -312,12 +318,12 @@ def main():
                 scene.render.filepath = str(picture)
                 bpy.ops.render.render(write_still=True)
             states[state] = picture
-        graphics[name] = [str(states[state]), t, markers(scene, configs, shot, t)]
+        graphics[name] = [str(states[state]), t, markers(scene, configs, shot, stop)]
     manifest = args.directory / "graphics.json"
     manifest.write_text(json.dumps(graphics))
     subprocess.run([str(ROOT / ".venv/bin/python"), str(HERE / "graphics.py"),
                     shot, str(manifest), str(folder)], check=True)
-    print(f"QR_RENDER {shot} {len(states)} unique poses for {len(graphics)} samples {monotonic()-started:.2f}s")
+    print(f"QR_RENDER {shot} {len(states)} unique poses for {len(graphics)} samples")
 
 
 if __name__ == "__main__":

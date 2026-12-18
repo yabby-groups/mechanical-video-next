@@ -13,10 +13,21 @@ HIGH_POINT = -21*pi/180
 ECCENTRICITY = .086
 CAM_RADIUS = .41
 CAM_SEAT = -.73
+CAM_CONTACT_DEPTH = .30
 LEFT_FACE = -5.55
 RIGHT_FACE = 5.55
-LEFT_CLEARANCE = .110
-RIGHT_CLEARANCE = .038
+LEFT_CLEARANCE = .058
+RIGHT_CLEARANCE = .049
+TIP = (.18, -1.23, 5.02)
+THREAD_LEAD = .08
+
+
+def cam_offset(angle):
+    return ECCENTRICITY*cos(angle-HIGH_POINT)
+
+
+def cam_travel(angle):
+    return cam_offset(angle)-cam_offset(OPEN)
 
 
 def skin(name, rings, material, *, open_section=False, close_ends=False, bevel=0, smooth=True):
@@ -104,17 +115,21 @@ def lettering(name, text, size, position, rotation, material, parent=None):
     return obj
 
 
-def dropout(side, material):
+def dropout(side, material, section):
     # Side view follows the open slot on standard 9 mm QR fork ends.
     yz = [(-.61, -.71), (-.475, -.69), (-.475, -.04), (-.43, .15), (-.31, .31),
           (-.15, .423), (0, .454), (.15, .423), (.31, .31), (.43, .15), (.475, -.04),
           (.475, -.69), (.63, -.67), (.84, -.45), (.94, -.17), (.88, .45), (.62, 1.50),
           (-.66, 1.50), (-.89, .55), (-.91, -.35), (-.77, -.59)]
+    if section:
+        yz = yz[7:18] + [(0, 1.50)]
     xs = (side*5, side*5.55)
     obj = skin("Open fork end", [[(x, y, z) for y, z in yz] for x in xs],
                material, bevel=.035)
     # The small retaining lips are cast into the tips, on the outboard faces.
     for y in (-.66, .66):
+        if section and y < 0:
+            continue
         wire("Secondary retention lip", [(side*5.56, y, -.57),
              (side*5.58, y*1.08, -.42), (side*5.58, y*1.1, -.23)], .072, material)
     return obj
@@ -123,7 +138,7 @@ def dropout(side, material):
 def wheel_and_fork(coat, dark, steel, hub, section):
     context = []
     for side in (-1, 1):
-        context.append(dropout(side, coat))
+        context.append(dropout(side, coat, section))
         if not section:
             rings = []
             for z, x, y, rx, ry in [
@@ -218,7 +233,8 @@ def build(*, mounted=False, section=False):
         (5.05, .18, -1.12, .27, .14), (5.10, .19, -1.14, .054, .050),
     ]:
         rings.append([(x+rx*cos(i*pi/24), y+depth*sin(i*pi/24), z) for i in range(48)])
-    blade = skin("Forged XT paddle", rings, black)
+    # In the open cutaway, remove the near boss to expose the transverse pivot.
+    blade = skin("Forged XT paddle", rings[5:] if section else rings, black)
     smoothing = blade.modifiers.new("Continuous forged surface", "SUBSURF")
     smoothing.levels = smoothing.render_levels = 2
     blade.parent = pivot
@@ -230,6 +246,7 @@ def build(*, mounted=False, section=False):
             for y, scale in [(-.99, 1.), (-1.128, 1.), (-1.202, .84), (-1.224, .49)]]
     pin = skin("Silver teardrop pivot end", ends, silver, bevel=.022)
     pin.parent = pivot
+    pin.hide_render = section
     lettering("CLOSE side marking", "CLOSE", .26, (-.263, -1.025, 1.39),
               (pi/2, -pi/2, 0), paint, pivot)
     lettering("XT side marking", "XT", .44, (.055, -1.274, 4.40), (pi/2, -pi/2, 0), paint, pivot)
@@ -242,6 +259,10 @@ def build(*, mounted=False, section=False):
                        (-.105, .52), (CAM_SEAT, .52), (CAM_SEAT, .73),
                        (-1.84, .73), (-1.96, .54), (-1.96, .001)], cup, section=section)
     cup_body.parent = housing
+    if section:
+        seat = turned("Cam thrust seat", [(CAM_SEAT, .263), (CAM_SEAT, .52),
+                      (-.55, .52), (-.55, .263)], silver, section=True)
+        seat.parent = housing
     left_face = turned("Serrated left clamping face", [(-.13, .885), (-.065, .932),
                        (0, .93), (0, .56), (-.13, .56)],
                        steel, teeth=.021, samples=192, section=section)
@@ -260,9 +281,11 @@ def build(*, mounted=False, section=False):
     rod = turned("5 mm steel skewer", [(-.5, .248), (.5, .248),
                 (.5, .001), (-.5, .001)], steel)
     thread = wire("M5 thread on visible end of skewer", [
-        (.8*i/400, .25*cos(2*pi*i/40), .25*sin(2*pi*i/40))
+        (THREAD_LEAD*i/40, .25*cos(2*pi*i/40), .25*sin(2*pi*i/40))
         for i in range(401)], .027, steel)
     for side, parent in [(-1, housing), (1, adjuster)]:
+        if mounted:
+            continue
         length = .42 if mounted else 1.16
         points = []
         for i in range(160):
@@ -292,21 +315,22 @@ def build(*, mounted=False, section=False):
 
 
 def set_pose(parts, angle, *, mounted=True, left_clearance=LEFT_CLEARANCE,
-             right_clearance=RIGHT_CLEARANCE, separation=0):
+             right_clearance=RIGHT_CLEARANCE):
     """Use the same exterior in assembly and cutaway. Travel is illustrative."""
     pivot, housing, nut, rod, thread = parts
-    offset = ECCENTRICITY*cos(angle-HIGH_POINT)
-    travel = offset-ECCENTRICITY*cos(OPEN-HIGH_POINT)
+    offset = cam_offset(angle)
+    travel = cam_travel(angle)
     if mounted:
         advance = min(travel, left_clearance)
-        housing.location.x = LEFT_FACE-left_clearance+advance-separation
-        nut.location.x = RIGHT_FACE+right_clearance-min(travel-advance, right_clearance)+separation
+        housing.location.x = LEFT_FACE-left_clearance+advance
+        nut.location.x = RIGHT_FACE+right_clearance-min(travel-advance, right_clearance)
     else:
         housing.location.x, nut.location.x = LEFT_FACE, 6.72
     pivot.location.x = housing.location.x+CAM_SEAT-CAM_RADIUS-offset
     pivot.rotation_euler.y = angle
     rod_start = pivot.location.x+.15
-    rod_end = RIGHT_FACE+1.26+separation if mounted else 6.98
+    # Advancing the adjuster on the stationary thread changes the protruding length.
+    rod_end = nut.location.x+1.26+(RIGHT_CLEARANCE-right_clearance) if mounted else 6.98
     thread.location.x = rod_end-.80
     rod.location.x = (rod_start+rod_end)*.5
     rod.scale.x = rod_end-rod_start

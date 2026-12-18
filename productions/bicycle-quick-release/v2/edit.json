@@ -1,6 +1,6 @@
 {
   "title": "",
-  "output": "自行车前轮快拆-v2-有声动稿.mp4",
+  "output": "自行车前轮快拆-v2-Shimano-XT-完整有声动稿.mp4",
   "composition": "ffmpeg",
   "timeline": "timeline.json",
   "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
@@ -13,7 +13,8 @@
       "scene_inputs": [
         "motion.py",
         "graphics.py",
-        "../scene.py"
+        "xt_m8000.py",
+        "../../../blender/cinematic.py"
       ],
       "mechanics": {
         "evidence": "research.md"
@@ -27,7 +28,8 @@
       "scene_inputs": [
         "motion.py",
         "graphics.py",
-        "../scene.py"
+        "xt_m8000.py",
+        "../../../blender/cinematic.py"
       ],
       "mechanics": {
         "evidence": "research.md"
@@ -41,7 +43,8 @@
       "scene_inputs": [
         "motion.py",
         "graphics.py",
-        "../scene.py"
+        "xt_m8000.py",
+        "../../../blender/cinematic.py"
       ]
     },
     {
@@ -52,7 +55,8 @@
       "scene_inputs": [
         "motion.py",
         "graphics.py",
-        "../scene.py"
+        "xt_m8000.py",
+        "../../../blender/cinematic.py"
       ]
     },
     {
@@ -63,7 +67,8 @@
       "scene_inputs": [
         "motion.py",
         "graphics.py",
-        "../scene.py"
+        "xt_m8000.py",
+        "../../../blender/cinematic.py"
       ]
     },
     {
@@ -74,7 +79,8 @@
       "scene_inputs": [
         "motion.py",
         "graphics.py",
-        "../scene.py"
+        "xt_m8000.py",
+        "../../../blender/cinematic.py"
       ],
       "mechanics": {
         "evidence": "research.md"
@@ -88,7 +94,8 @@
       "scene_inputs": [
         "motion.py",
         "graphics.py",
-        "../scene.py"
+        "xt_m8000.py",
+        "../../../blender/cinematic.py"
       ],
       "mechanics": {
         "evidence": "research.md"
@@ -102,7 +109,8 @@
       "scene_inputs": [
         "motion.py",
         "graphics.py",
-        "../scene.py"
+        "xt_m8000.py",
+        "../../../blender/cinematic.py"
       ]
     },
     {
@@ -113,7 +121,8 @@
       "scene_inputs": [
         "motion.py",
         "graphics.py",
-        "../scene.py"
+        "xt_m8000.py",
+        "../../../blender/cinematic.py"
       ],
       "mechanics": {
         "evidence": "research.md"
@@ -127,7 +136,8 @@
       "scene_inputs": [
         "motion.py",
         "graphics.py",
-        "../scene.py"
+        "xt_m8000.py",
+        "../../../blender/cinematic.py"
       ],
       "mechanics": {
         "evidence": "research.md"
@@ -141,7 +151,8 @@
       "scene_inputs": [
         "motion.py",
         "graphics.py",
-        "../scene.py"
+        "xt_m8000.py",
+        "../../../blender/cinematic.py"
       ]
     },
     {
@@ -152,7 +163,8 @@
       "scene_inputs": [
         "motion.py",
         "graphics.py",
-        "../scene.py"
+        "xt_m8000.py",
+        "../../../blender/cinematic.py"
       ],
       "mechanics": {
         "evidence": "research.md"
@@ -166,7 +178,8 @@
       "scene_inputs": [
         "motion.py",
         "graphics.py",
-        "../scene.py"
+        "xt_m8000.py",
+        "../../../blender/cinematic.py"
       ],
       "mechanics": {
         "evidence": "research.md"
@@ -180,7 +193,8 @@
       "scene_inputs": [
         "motion.py",
         "graphics.py",
-        "../scene.py"
+        "xt_m8000.py",
+        "../../../blender/cinematic.py"
       ],
       "mechanics": {
         "evidence": "research.md"
@@ -194,7 +208,8 @@
       "scene_inputs": [
         "motion.py",
         "graphics.py",
-        "../scene.py"
+        "xt_m8000.py",
+        "../../../blender/cinematic.py"
       ]
     },
     {
@@ -205,7 +220,8 @@
       "scene_inputs": [
         "motion.py",
         "graphics.py",
-        "../scene.py"
+        "xt_m8000.py",
+        "../../../blender/cinematic.py"
       ],
       "mechanics": {
         "evidence": "research.md"
@@ -219,7 +235,8 @@
       "scene_inputs": [
         "motion.py",
         "graphics.py",
-        "../scene.py"
+        "xt_m8000.py",
+        "../../../blender/cinematic.py"
       ]
     },
     {
@@ -230,7 +247,8 @@
       "scene_inputs": [
         "motion.py",
         "graphics.py",
-        "../scene.py"
+        "xt_m8000.py",
+        "../../../blender/cinematic.py"
       ],
       "mechanics": {
         "evidence": "research.md"
