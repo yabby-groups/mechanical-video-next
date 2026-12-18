@@ -1,4 +1,4 @@
-"""Workprint photography using the original episode's Blender assembly."""
+"""Existing v2 workprint photography. The XT candidate uses review_xt.py."""
 
 import argparse
 import importlib.util
@@ -73,31 +73,6 @@ def grip_mark(axis):
     material = surface("Ivory paint mark", (.89, .78, .52), .12, .35)
     mark = original.box("Lever reference mark", (-.102, -.980, 2.690), (.34, .032, .074), material, .013)
     mark.parent = axis
-
-
-def glove():
-    bpy.ops.object.empty_add()
-    wrist = bpy.context.object
-    wrist.name = "Mechanic glove"
-    fabric = surface("Graphite work glove", (.085, .098, .124), .08, .67)
-    cuff = surface("Glove cuff", (.032, .052, .073), .04, .78)
-
-    def padded(name, location, size, material, turn=0):
-        bpy.ops.mesh.primitive_uv_sphere_add(segments=20, ring_count=12, radius=1, location=location)
-        obj = bpy.context.object
-        obj.name, obj.scale = name, size
-        obj.rotation_euler.z = turn
-        obj.data.materials.append(material)
-        obj.data.polygons.foreach_set("use_smooth", [True]*len(obj.data.polygons))
-        obj.parent = wrist
-
-    padded("Gloved wrist", (-1.13, -.19, .26), (1.08, .30, .26), cuff, -.18)
-    padded("Gloved palm", (-.60, -.15, .16), (.62, .34, .39), fabric, -.10)
-    for i in range(4):
-        z = .41-i*.155
-        padded("Bent glove finger", (-.136, -.23, z), (.36-i*.027, .154, .107), fabric, .24)
-    padded("Thumb pad", (.03, .18, -.29), (.32, .17, .129), fabric, -.42)
-    return wrist
 
 
 def wheel_motion(scene):
@@ -188,8 +163,6 @@ def make_shot(shot):
         for obj in scene.objects:
             if obj.type == "MESH" and (obj in model or obj.name.startswith(("Fork blade", "Spoke", "Rim", "Tire"))):
                 obj.hide_render = True
-    if not cutaway:
-        glove()
     if shot in ("first-reverse", "peak", "stop", "return-over", "bias", "uphill"):
         alloy = surface("Stop block", (.23, .29, .32), .68, .32)
         original.box("Lever stop", (-6.16, -.59, -.86), (.40, .78, .26), alloy, .045)
@@ -221,17 +194,6 @@ def pose(shot, t, scene, configs, spin):
         gaps = (motion.GAP + 1.24*(1-adjust),)
     for parts, value, gap in zip(configs, angles, gaps, strict=True):
         apply(parts, value, gap)
-    if spin:
-        wrist = scene.objects["Mechanic glove"]
-        reach = motion.ease(t, .0, .42)*(1-motion.ease(t, 1.50, 2.05))
-        if shot == "release":
-            reach = 1-motion.ease(t, 1.43, 2.10)
-        axis = configs[0][0]
-        wrist.location = axis.location + Vector((2.69*sin(theta)-.10*cos(theta)-1.45*(1-reach),
-                                                  -.89-2.0*(1-reach), 2.69*cos(theta)+.10*sin(theta)))
-        wrist.rotation_euler.y = .45*theta
-        for child in wrist.children:
-            child.hide_render = reach < .02
     separated = 0.
     if shot == "exploded":
         separated = (motion.ease(t, .6, 1.4) - motion.ease(t, 3.35, 4.15))*.85
@@ -247,7 +209,7 @@ def pose(shot, t, scene, configs, spin):
         scene.objects["Nut body section"].location.x = configs[0][5].location.x
     camera_pose(scene, shot, p)
     bpy.context.view_layer.update()
-    return tuple(round(v, 6) for v in (*angles, *gaps, turn, p, separated, reach if spin else 0.))
+    return tuple(round(v, 6) for v in (*angles, *gaps, turn, p, separated))
 
 
 def markers(scene, configs, shot, t):

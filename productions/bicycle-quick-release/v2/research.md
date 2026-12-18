@@ -1,6 +1,14 @@
 # 自行车前轮快拆修订 · 实物与力学依据
 
-沿用原集的 Shimano 式内藏凸轮前快拆。Sheldon Brown 的 [实物图](https://www.sheldonbrown.com/images/skewer-internal.jpg) 上可辨认 Shimano、CLOSE、手柄支点与金属壳，照片无足够信息识别商品型号或量取凸轮轮廓。同页开、预接触、闭合三张实物照片给出外壳与叉端的间隙及手柄位置，正文描述过凸轮高点后略微回松。Park Tool 的图 2-51 与维修正文交叉支持空心花鼓轴、夹持装配和拉杆传力。画面用原有定性圆偏心，不标成 Shimano 某型号的精准剖面。原厂入口这次返回 403，实物编号、偏心量、闭合角和夹紧力实测值暂缺。 [原集研究](../research.md) · [Sheldon Brown · Quick Release Skewers](https://www.sheldonbrown.com/skewers.html) · [Park Tool · Quick-Release Wheels](https://www.parktool.com/en-us/blog/repair-help/wheel-removal-and-installation)
+## 实物重建
+
+选用 **Shimano DEORE XT HB-M8000 前花鼓及前快拆总成 Y2A498010**。原厂规格列出 100 mm O.L.D.、133 mm 快拆选项、Center Lock、44/41 mm 两侧节圆。Universal Cycles 前轮商品条目列出件号、UPC 689228350199、全新和有货。模型以花鼓两侧锁母与叉端接触的外端面相距 100 mm 为比例基准。手柄、壳体、调节帽的细部尺寸来自照片比例估计。 [Shimano 规格及参考图片](https://productinfo.shimano.com/en/product/HB-M8000) · [原厂花鼓产品图](https://productinfo.shimano.com/images/spec/products/HB-M8000_zz_zz_STD_S1.png) · [前轮商品页](https://www.universalcycles.com/shopping/product_details.php?id=115252&attribute=289383) · [零售照片](https://www.universalcycles.com/images/products/large/115252.jpg)
+
+原厂图用于比较花鼓轮廓、翼盘和侧面手柄弯曲，零售图用于比较扁弯手柄的正面轮廓、银色销端、圆角壳、调节帽和细钢杆。零售页同时列有后轮版，前后版商品共用主图，所以前轮轴向比例取自原厂规格与花鼓图。现有来源没有同件号的成套正交实拍，交付的三维正视、沿轴侧视和斜视供轮廓核查。蓝色前叉、车轮和刹车盘是符合这类 100 mm 快拆接口的装配环境，未指定整车型号。 [原厂规格和图片](https://productinfo.shimano.com/en/product/HB-M8000) · [零售页两种规格](https://www.universalcycles.com/shopping/product_details.php?id=115252&attribute=289383)
+
+用 Shimano 的原厂资料目录交叉识别零件图 EV-HB-M8000-3868 和快拆用户手册 UM-3000H。原厂 PDF 直链本次返回 403。Sheldon Brown 的同类内藏凸轮实物给出从开放间隙到贴合的状态、放到底的相对方向，以及同类机构的拆解照片。Park Tool 的维修正文和图 2-51 补证装配与快拆端部外观。两家材料都未证实拆件为 Y2A498010。短预演采用同类资料约束的开合姿态和定性位移。局部剖视在同一套外形上展示内藏偏心的传力关系。Y2A498010 的凸轮轮廓、内部止挡、绝对开合角度和位移仍待同件号实物开盖核实。精确形状和数值留在镜头外，采用标明的原理重建。 [Shimano 资料入口](https://si.shimano.com/en/manual/search?model=HB-M8000) · [开合安装和内凸轮结构](https://www.sheldonbrown.com/skewers.html) · [同类内凸轮拆解照片](https://www.sheldonbrown.com/images/skewer-disassembled1.jpg) · [Park Tool 维修资料](https://www.parktool.com/en-us/blog/repair-help/wheel-removal-and-installation)
+
+实物重建候选存于 `work/bicycle-quick-release/v2/xt-review/`，包括外观对照、装配与局部剖视及 7 秒开合预演。样图及动作入口接收输出目录和 `product`、`installed`、`section` 或 `motion` 模式，沿用 Blender 生产锁串行运行。旧 v2 的镜头定义和缓存待确认后按影响更新。时间轴的六处声音都对应机械接触、凸轮滑动或释放。现有旁白、CosyVoice 3.0 配音和 V7 音乐可复用。源照片仅用于本地研究对照。 [候选模型](xt_m8000.py) · [样图和动作入口](review_xt.py) · [声音事件](timeline.json)
 
 ## 观众要看见的关系
 
@@ -9,7 +17,7 @@
 - **空程与预紧。** 夹面接触前的推进主要收去游隙。接触后继续推进时，钢杆微伸，轮毂轴与夹持叠层受压，储有弹性能。螺帽设的是夹持堆叠相对凸轮行程的起点。放手后还有夹紧力，开合的同时使这部分变形建立或解除。 [间隙照片和轮毂轴受压说明](https://www.sheldonbrown.com/skewers.html) · [OpenStax · Spring Potential Energy](https://openstax.org/books/university-physics-volume-1/pages/8-1-potential-energy-of-a-system)
 - **越最高点。** 对片中这一类机构，关闭止挡在峰值另一侧。此时仍有预紧，弹性回复力趋向让凸轮继续沿回落方向贴住止挡。反掰时先增大凸轮推进和钢杆张力，越过最高点后才释放。三维里让手柄、中心线、止挡以及钢杆形变的指示都按同一个角度状态更新。该说明限于越高点的结构和已有预紧的闭合状态。 [越高点与闭合止挡](https://www.sheldonbrown.com/skewers.html)
 
-## 动画示意可核的关系
+## 既有 v2 动画示意可核的关系
 
 圆偏心示意沿用原集打开 `θ=0`、峰顶 `θ=π`、止挡 `θ=π+0.17` 的角度设定。推进量可用 `s=e(1−cos θ)` 定性演示，接触后取 `F≈k_eff·max(0,s−g)`，其中 `g` 为初始游隙，`k_eff` 是夹持系统的等效刚度。止挡比峰顶少推进约 `0.0144e`，在仍有预紧的示意中只出现轻微回落。此角度和位移均为动画参数。指示条保持同一纵标，若突出峰顶与止挡差异，另切局部放大窗并标「位移放大」。 [现有凸轮场景](../scene.py)
 
