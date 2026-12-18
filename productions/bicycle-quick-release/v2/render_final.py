@@ -21,7 +21,7 @@ WORKPRINT_SHA = "02e19532a2728ee72ece0646133961ccad76782dd3f2b4618bc420d8bbb9465
 SUBTITLE_CLOCK_SHA = "e0282bfb0c54fe9d558385e22c96134bb2a46491a2526b63e4879b06076d4eb9"
 
 
-def render_picture(cut, count, work, blender):
+def render_picture(cut, count, work, blender, *, cached_only=False):
     shot = cut["scene_shot"]
     scene = HERE / cut.get("scene", "scene.py")
     files = [scene, *(HERE / path for path in cut["scene_inputs"])]
@@ -32,6 +32,8 @@ def render_picture(cut, count, work, blender):
     directory.mkdir(exist_ok=True)
     picture = directory / f"shot-{shot}.mp4"
     if not picture.exists():
+        if cached_only:
+            raise FileNotFoundError(picture)
         timing = directory / "timing.json"
         timing.write_text(json.dumps([0]*shot+[count]))
         started = monotonic()
