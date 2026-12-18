@@ -1,0 +1,204 @@
+{
+  "plan": {
+    "frame_count": 1609,
+    "shots": [
+      {
+        "id": "opening",
+        "scene_id": "opening",
+        "start_frame": 0,
+        "end_frame": 368,
+        "source_start_frame": 0
+      },
+      {
+        "id": "cam",
+        "scene_id": "cam",
+        "start_frame": 368,
+        "end_frame": 1564,
+        "source_start_frame": 0,
+        "action_views": {
+          "clamp": 0
+        }
+      },
+      {
+        "id": "closed",
+        "scene_id": "closed",
+        "start_frame": 1564,
+        "end_frame": 1609,
+        "source_start_frame": 0
+      }
+    ],
+    "narration": [
+      {
+        "id": "qr-01",
+        "text": "有些自行车的前轮上，有这么个小手柄。往外掰，前轮就松了。反手一合，轮子又夹紧了。",
+        "start_frame": 5,
+        "deadline_frame": 249,
+        "knowledge_ids": [
+          "qr-01"
+        ],
+        "subtitle_audio_sha256": "7accbf7fae09c14414e056a40eb6b323b3a2dc2bfbbfa5109678655124ff1045",
+        "subtitles": [
+          {
+            "text": "有些自行车的前轮上，有这么个小手柄。",
+            "offset_samples": 0
+          },
+          {
+            "text": "往外掰，前轮就松了。",
+            "offset_samples": 168480
+          },
+          {
+            "text": "反手一合，轮子又夹紧了。",
+            "offset_samples": 279360
+          }
+        ]
+      },
+      {
+        "id": "qr-02",
+        "text": "手柄只摆了半圈，力气从哪儿来？",
+        "start_frame": 255,
+        "deadline_frame": 363,
+        "knowledge_ids": [
+          "qr-02"
+        ],
+        "subtitle_audio_sha256": "ea451976a2118494a72e52afc755dd13e9eb210d5c7b2049d6a8b035c60fd743"
+      },
+      {
+        "id": "qr-03",
+        "text": "把这一头剖开。手柄带着里面这块偏心凸轮转，它的轴心偏在一边。",
+        "start_frame": 373,
+        "deadline_frame": 564,
+        "knowledge_ids": [
+          "qr-03"
+        ],
+        "subtitle_audio_sha256": "7cdf3a5e857286dbdc096a76a2f779d3d1b0f4c32c477d05874b57237d2f1fa0",
+        "subtitles": [
+          {
+            "text": "把这一头剖开。",
+            "offset_samples": 0
+          },
+          {
+            "text": "手柄带着里面这块偏心凸轮转，",
+            "offset_samples": 72000
+          },
+          {
+            "text": "它的轴心偏在一边。",
+            "offset_samples": 213600
+          }
+        ]
+      },
+      {
+        "id": "qr-04",
+        "text": "看接触的地方。凸轮越转，朝前叉伸出的那一侧就越远，把外壳推向前叉。",
+        "start_frame": 570,
+        "deadline_frame": 817,
+        "knowledge_ids": [
+          "qr-04"
+        ],
+        "subtitle_audio_sha256": "dda68d739ec845b34df274e1c2ce9897f595ad3d625a95e844eb2d600f7e3bff",
+        "subtitles": [
+          {
+            "text": "看接触的地方。",
+            "offset_samples": 0
+          },
+          {
+            "text": "凸轮越转，朝前叉伸出的那一侧就越远，",
+            "offset_samples": 71520
+          },
+          {
+            "text": "把外壳推向前叉。",
+            "offset_samples": 292800
+          }
+        ]
+      },
+      {
+        "id": "qr-05",
+        "text": "外壳一贴住，凸轮就反过来拉紧中间这根杆。另一头的螺帽跟着拉过来，两边一起夹住前叉。",
+        "start_frame": 823,
+        "deadline_frame": 1118,
+        "knowledge_ids": [
+          "qr-05"
+        ],
+        "subtitle_audio_sha256": "2693564efb47d4f423776f1b385678965a8a1e85ff089d3dd095d5c445d2b065",
+        "subtitles": [
+          {
+            "text": "外壳一贴住，凸轮就反过来拉紧中间这根杆。",
+            "offset_samples": 0
+          },
+          {
+            "text": "另一头的螺帽跟着拉过来，",
+            "offset_samples": 220800
+          },
+          {
+            "text": "两边一起夹住前叉。",
+            "offset_samples": 376320
+          }
+        ]
+      },
+      {
+        "id": "qr-06",
+        "text": "松开时再看一遍。凸轮转回来，两头之间又有了空隙。",
+        "start_frame": 1128,
+        "deadline_frame": 1334,
+        "knowledge_ids": [
+          "qr-06"
+        ],
+        "subtitle_audio_sha256": "a1522c20cc6c8d5878375bb097e56210f7159eabc928128988c877feb65d1125",
+        "subtitles": [
+          {
+            "text": "松开时再看一遍。",
+            "offset_samples": 0
+          },
+          {
+            "text": "凸轮转回来，两头之间又有了空隙。",
+            "offset_samples": 113280
+          }
+        ]
+      },
+      {
+        "id": "qr-07",
+        "text": "螺帽先调好距离，手柄每次只用走完这最后一点。手上掰的是半圈，真正夹紧的，只是这么一小段。",
+        "start_frame": 1340,
+        "deadline_frame": 1586,
+        "knowledge_ids": [
+          "qr-07"
+        ],
+        "subtitle_audio_sha256": "e5ed3945b37aa05e71f9c56b055d802490dfe2ef0b1545501eaa66f4ee876a6a",
+        "subtitles": [
+          {
+            "text": "螺帽先调好距离，",
+            "offset_samples": 0
+          },
+          {
+            "text": "手柄每次只用走完这最后一点。",
+            "offset_samples": 94560
+          },
+          {
+            "text": "手上掰的是半圈，",
+            "offset_samples": 211680
+          },
+          {
+            "text": "真正夹紧的，只是这么一小段。",
+            "offset_samples": 292800
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "clamp",
+        "start_frame": 368,
+        "end_frame": 1564,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "232c2c8cfff214c2ea5393ef01ed2a404e58376d47729eb6512fc634bcbecf80"
+        },
+        "start_state": "拨杆打开，叉端与夹面之间留有间隙",
+        "end_state": "重复合把，两侧叉端均贴紧",
+        "curve": "偏心凸轮先推左夹面，再拉右螺帽。打开后重复演示。",
+        "constraints": "两侧夹持面按源资料所示轴向接触，轴向行程为定性放大。"
+      }
+    ]
+  },
+  "sounds": []
+}

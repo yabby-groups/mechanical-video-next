@@ -1,0 +1,147 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "acef8e4bfd26f8614dce101ca8bdc12017b964e25a7bad5f75141afa4ea5d0cf"
+  },
+  "verifier_sha256": "7d10d9c3badf2490b95c837423c2e0de19276967a49afcefef00a01132608904",
+  "claims": {
+    "clamp": {
+      "quote": "凸轮给杆施加拉力，使凸轮端与螺帽分别压向两侧叉端",
+      "source": "https://www.sheldonbrown.com/skewers.html#internal",
+      "expectation": "两端起始有间隙，左夹面先接触，右螺帽随后贴紧。回程松开并复位。"
+    }
+  },
+  "shots": {
+    "c1b1b032b2b2a1756d99605a2477dac841101d35c152b9f032eea80f7022f3ed": {
+      "kind": "exterior",
+      "basis": "展示自行车前叉、快拆拨杆和轮毂外观，轴向夹持通过剖视镜头核验。"
+    },
+    "d2bb2765fa516d04812a302ea99a12298339e72d48330a62c958e172bdd0e345": {
+      "kind": "core",
+      "relations": {
+        "clamp": {
+          "channels": [
+            "left_gap",
+            "right_gap",
+            "cam_gap"
+          ],
+          "events": [
+            {
+              "window": [
+                0,
+                50
+              ],
+              "ranges": {
+                "left_gap": [
+                  0.349,
+                  0.351
+                ],
+                "right_gap": [
+                  0.055,
+                  0.057
+                ],
+                "cam_gap": [
+                  -0.001,
+                  0.002
+                ]
+              },
+              "hold_frames": 8
+            },
+            {
+              "window": [
+                467,
+                503
+              ],
+              "ranges": {
+                "left_gap": [
+                  -0.0001,
+                  0.0001
+                ],
+                "right_gap": [
+                  0.018,
+                  0.054
+                ],
+                "cam_gap": [
+                  -0.001,
+                  0.002
+                ]
+              }
+            },
+            {
+              "window": [
+                665,
+                790
+              ],
+              "ranges": {
+                "left_gap": [
+                  -0.0001,
+                  0.0001
+                ],
+                "right_gap": [
+                  -0.0001,
+                  0.0001
+                ],
+                "cam_gap": [
+                  -0.001,
+                  0.002
+                ]
+              },
+              "hold_frames": 12
+            },
+            {
+              "window": [
+                910,
+                1002
+              ],
+              "ranges": {
+                "left_gap": [
+                  0.349,
+                  0.351
+                ],
+                "right_gap": [
+                  0.055,
+                  0.057
+                ],
+                "cam_gap": [
+                  -0.001,
+                  0.002
+                ]
+              },
+              "hold_frames": 12
+            },
+            {
+              "window": [
+                1170,
+                1196
+              ],
+              "ranges": {
+                "left_gap": [
+                  -0.0001,
+                  0.0001
+                ],
+                "right_gap": [
+                  -0.0001,
+                  0.0001
+                ],
+                "cam_gap": [
+                  -0.001,
+                  0.002
+                ]
+              },
+              "hold_frames": 6
+            }
+          ]
+        }
+      }
+    },
+    "f81ad463c7b636a48212cfbb07fc210affddca5d12fcc5a1c91bd2923547ea68": {
+      "kind": "exterior",
+      "basis": "展示自行车前叉、快拆拨杆和轮毂外观，轴向夹持通过剖视镜头核验。"
+    }
+  },
+  "presentation": {
+    "e65ef47f07b5a2c3639a41748e0c3de9219c3066e4d8c6f96d33242fa49c04a2": {
+      "1": "核对实际成片剖视抽帧。21.4 秒凸轮和偏置轴心同框，28 秒左夹面贴合，34.5 秒右螺帽贴合，43.2 秒两侧间隙恢复，50.9 秒重新夹紧。"
+    }
+  }
+}

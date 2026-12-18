@@ -1,0 +1,36 @@
+{
+  "title": "",
+  "output": "自行车前轮为什么掰一下就夹紧了.mp4",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "composition": "ffmpeg",
+  "timeline": "timeline.json",
+  "shots": [
+    {
+      "id": "opening",
+      "scene_shot": 0,
+      "scene_inputs": [
+        "cues.json"
+      ],
+      "frames": 368
+    },
+    {
+      "id": "cam",
+      "scene_shot": 1,
+      "scene_inputs": [
+        "cues.json"
+      ],
+      "frames": 1196,
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "closed",
+      "scene_shot": 2,
+      "scene_inputs": [
+        "cues.json"
+      ],
+      "frames": 45
+    }
+  ]
+}
