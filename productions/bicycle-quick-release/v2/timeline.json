@@ -1,0 +1,601 @@
+{
+  "plan": {
+    "frame_count": 3169,
+    "shots": [
+      {
+        "id": "wheel",
+        "scene_id": "wheel",
+        "start_frame": 0,
+        "end_frame": 129,
+        "source_start_frame": 0,
+        "action_views": {
+          "wheel-motion": 0
+        }
+      },
+      {
+        "id": "first-reverse",
+        "scene_id": "first-reverse",
+        "start_frame": 129,
+        "end_frame": 305,
+        "source_start_frame": 0,
+        "action_views": {
+          "first-reverse-motion": 0
+        }
+      },
+      {
+        "id": "through-axle",
+        "scene_id": "through-axle",
+        "start_frame": 305,
+        "end_frame": 484,
+        "source_start_frame": 0
+      },
+      {
+        "id": "exploded",
+        "scene_id": "exploded",
+        "start_frame": 484,
+        "end_frame": 611,
+        "source_start_frame": 0
+      },
+      {
+        "id": "sandwich",
+        "scene_id": "sandwich",
+        "start_frame": 611,
+        "end_frame": 795,
+        "source_start_frame": 0
+      },
+      {
+        "id": "eccentric",
+        "scene_id": "eccentric",
+        "start_frame": 795,
+        "end_frame": 1030,
+        "source_start_frame": 0
+      },
+      {
+        "id": "arc",
+        "scene_id": "arc",
+        "start_frame": 1030,
+        "end_frame": 1250,
+        "source_start_frame": 0
+      },
+      {
+        "id": "short-travel",
+        "scene_id": "short-travel",
+        "start_frame": 1250,
+        "end_frame": 1448,
+        "source_start_frame": 0
+      },
+      {
+        "id": "take-up",
+        "scene_id": "take-up",
+        "start_frame": 1448,
+        "end_frame": 1604,
+        "source_start_frame": 0,
+        "action_views": {
+          "take-up-motion": 0
+        }
+      },
+      {
+        "id": "stored-load",
+        "scene_id": "stored-load",
+        "start_frame": 1604,
+        "end_frame": 1865,
+        "source_start_frame": 0
+      },
+      {
+        "id": "thread",
+        "scene_id": "thread",
+        "start_frame": 1865,
+        "end_frame": 1969,
+        "source_start_frame": 0
+      },
+      {
+        "id": "compare",
+        "scene_id": "compare",
+        "start_frame": 1969,
+        "end_frame": 2385,
+        "source_start_frame": 0
+      },
+      {
+        "id": "peak",
+        "scene_id": "peak",
+        "start_frame": 2385,
+        "end_frame": 2543,
+        "source_start_frame": 0
+      },
+      {
+        "id": "stop",
+        "scene_id": "stop",
+        "start_frame": 2543,
+        "end_frame": 2700,
+        "source_start_frame": 0,
+        "action_views": {
+          "stop-motion": 0
+        }
+      },
+      {
+        "id": "bias",
+        "scene_id": "bias",
+        "start_frame": 2700,
+        "end_frame": 2830,
+        "source_start_frame": 0
+      },
+      {
+        "id": "return-over",
+        "scene_id": "return-over",
+        "start_frame": 2830,
+        "end_frame": 2957,
+        "source_start_frame": 0,
+        "action_views": {
+          "return-over-motion": 0
+        }
+      },
+      {
+        "id": "uphill",
+        "scene_id": "uphill",
+        "start_frame": 2957,
+        "end_frame": 3067,
+        "source_start_frame": 0
+      },
+      {
+        "id": "release",
+        "scene_id": "release",
+        "start_frame": 3067,
+        "end_frame": 3169,
+        "source_start_frame": 0,
+        "action_views": {
+          "release-motion": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "wheel-motion",
+        "start_frame": 0,
+        "end_frame": 129,
+        "source_start_frame": 0,
+        "source": {
+          "path": "motion.py",
+          "sha256": "5816dac24b117e15c2c6f999290b92aea10b7b0b7b23c3a0d7dfb5ae0e433a1c"
+        },
+        "start_state": "手柄转角 0.000 弧度",
+        "end_state": "手柄转角 3.312 弧度",
+        "curve": "镜头动作轴按实际开合顺序驱动圆偏心与相对轴向位移",
+        "constraints": "同一凸轮角度驱动夹面、贯穿杆和形变读数"
+      },
+      {
+        "id": "first-reverse-motion",
+        "start_frame": 129,
+        "end_frame": 305,
+        "source_start_frame": 0,
+        "source": {
+          "path": "motion.py",
+          "sha256": "5816dac24b117e15c2c6f999290b92aea10b7b0b7b23c3a0d7dfb5ae0e433a1c"
+        },
+        "start_state": "手柄转角 3.312 弧度",
+        "end_state": "手柄转角 3.142 弧度",
+        "curve": "镜头动作轴按实际开合顺序驱动圆偏心与相对轴向位移",
+        "constraints": "同一凸轮角度驱动夹面、贯穿杆和形变读数"
+      },
+      {
+        "id": "take-up-motion",
+        "start_frame": 1448,
+        "end_frame": 1604,
+        "source_start_frame": 0,
+        "source": {
+          "path": "motion.py",
+          "sha256": "5816dac24b117e15c2c6f999290b92aea10b7b0b7b23c3a0d7dfb5ae0e433a1c"
+        },
+        "start_state": "手柄转角 0.000 弧度",
+        "end_state": "手柄转角 3.312 弧度",
+        "curve": "镜头动作轴按实际开合顺序驱动圆偏心与相对轴向位移",
+        "constraints": "同一凸轮角度驱动夹面、贯穿杆和形变读数"
+      },
+      {
+        "id": "stop-motion",
+        "start_frame": 2543,
+        "end_frame": 2700,
+        "source_start_frame": 0,
+        "source": {
+          "path": "motion.py",
+          "sha256": "5816dac24b117e15c2c6f999290b92aea10b7b0b7b23c3a0d7dfb5ae0e433a1c"
+        },
+        "start_state": "手柄转角 3.142 弧度",
+        "end_state": "手柄转角 3.312 弧度",
+        "curve": "镜头动作轴按实际开合顺序驱动圆偏心与相对轴向位移",
+        "constraints": "同一凸轮角度驱动夹面、贯穿杆和形变读数"
+      },
+      {
+        "id": "return-over-motion",
+        "start_frame": 2830,
+        "end_frame": 2957,
+        "source_start_frame": 0,
+        "source": {
+          "path": "motion.py",
+          "sha256": "5816dac24b117e15c2c6f999290b92aea10b7b0b7b23c3a0d7dfb5ae0e433a1c"
+        },
+        "start_state": "手柄转角 3.312 弧度",
+        "end_state": "手柄转角 3.142 弧度",
+        "curve": "镜头动作轴按实际开合顺序驱动圆偏心与相对轴向位移",
+        "constraints": "同一凸轮角度驱动夹面、贯穿杆和形变读数"
+      },
+      {
+        "id": "release-motion",
+        "start_frame": 3067,
+        "end_frame": 3169,
+        "source_start_frame": 0,
+        "source": {
+          "path": "motion.py",
+          "sha256": "5816dac24b117e15c2c6f999290b92aea10b7b0b7b23c3a0d7dfb5ae0e433a1c"
+        },
+        "start_state": "手柄转角 3.142 弧度",
+        "end_state": "手柄转角 0.000 弧度",
+        "curve": "镜头动作轴按实际开合顺序驱动圆偏心与相对轴向位移",
+        "constraints": "同一凸轮角度驱动夹面、贯穿杆和形变读数"
+      }
+    ],
+    "narration": [
+      {
+        "id": "qr-v2-01",
+        "text": "这只小手柄掰到底，前轮就夹住了。等你想把它掰开，手上那一下，反倒会把它夹得更紧一点。怎么回事？",
+        "start_frame": 29,
+        "deadline_frame": 295,
+        "knowledge_ids": [
+          "qr-v2-01"
+        ],
+        "subtitle_audio_sha256": "528b23e63aeb40d28a0d2520c11d62e666b2c8412d580050b26a0bfee38829ab",
+        "subtitles": [
+          {
+            "text": "这只小手柄掰到底，前轮就夹住了。",
+            "offset_samples": 0
+          },
+          {
+            "text": "等你想把它掰开，手上那一下，",
+            "offset_samples": 129600
+          },
+          {
+            "text": "反倒会把它夹得更紧一点。",
+            "offset_samples": 239040
+          },
+          {
+            "text": "怎么回事？",
+            "offset_samples": 388800
+          }
+        ]
+      },
+      {
+        "id": "qr-v2-02",
+        "text": "沿着轮子的中心看过去。轮轴是空心的，里面穿着一根细钢杆，一头连着手柄，另一头拧着螺帽。前叉的两只脚，就夹在花鼓两端和快拆的夹面之间。",
+        "start_frame": 310,
+        "deadline_frame": 787,
+        "knowledge_ids": [
+          "qr-v2-02"
+        ],
+        "subtitle_audio_sha256": "8f3b84d41b54700350afc2d8b4534deaaefed04adef9af2f40750fd703df5165",
+        "subtitles": [
+          {
+            "text": "沿着轮子的中心看过去。",
+            "offset_samples": 0
+          },
+          {
+            "text": "轮轴是空心的，",
+            "offset_samples": 109440
+          },
+          {
+            "text": "里面穿着一根细钢杆，",
+            "offset_samples": 184320
+          },
+          {
+            "text": "一头连着手柄，另一头拧着螺帽。",
+            "offset_samples": 305280
+          },
+          {
+            "text": "前叉的两只脚，",
+            "offset_samples": 489600
+          },
+          {
+            "text": "就夹在花鼓两端和快拆的夹面之间。",
+            "offset_samples": 564480
+          }
+        ]
+      },
+      {
+        "id": "qr-v2-03",
+        "text": "手柄里藏着一块偏心凸轮。转轴偏在一边，凸轮转起来，顶住外壳的距离就变了。拿手指走过的那条弧，跟外壳挪出去的距离一比，一个走得远，一个只动一点点。就像用长柄撬东西，手多走一段，换来另一头更大的力。",
+        "start_frame": 799,
+        "deadline_frame": 1438,
+        "knowledge_ids": [
+          "qr-v2-03"
+        ],
+        "subtitle_audio_sha256": "0ec7a1fd530fdc297b60f9cdbf0573c2a06d5d3ba07e2ae8fc59c6d0b799c31f",
+        "subtitles": [
+          {
+            "text": "手柄里藏着一块偏心凸轮。",
+            "offset_samples": 0
+          },
+          {
+            "text": "转轴偏在一边，凸轮转起来，",
+            "offset_samples": 138240
+          },
+          {
+            "text": "顶住外壳的距离就变了。",
+            "offset_samples": 270720
+          },
+          {
+            "text": "拿手指走过的那条弧，",
+            "offset_samples": 391680
+          },
+          {
+            "text": "跟外壳挪出去的距离一比，",
+            "offset_samples": 489600
+          },
+          {
+            "text": "一个走得远，一个只动一点点。",
+            "offset_samples": 607680
+          },
+          {
+            "text": "就像用长柄撬东西，",
+            "offset_samples": 731520
+          },
+          {
+            "text": "手多走一段，",
+            "offset_samples": 849600
+          },
+          {
+            "text": "换来另一头更大的力。",
+            "offset_samples": 927360
+          }
+        ]
+      },
+      {
+        "id": "qr-v2-04",
+        "text": "前一段行程，先把空隙吃掉。两头都贴上以后，手柄还能再走一点。就是这一点，把钢杆拉长了一丝。手都松开了，钢杆还想缩回去，把两头往中间拉，前叉就一直被夹着。",
+        "start_frame": 1452,
+        "deadline_frame": 1856,
+        "knowledge_ids": [
+          "qr-v2-04"
+        ],
+        "subtitle_audio_sha256": "1dfd3a0f231daae6d1568342b47baf0cd0175bdb5f190f9e132ce4e25d26f755",
+        "subtitles": [
+          {
+            "text": "前一段行程，先把空隙吃掉。",
+            "offset_samples": 0
+          },
+          {
+            "text": "两头都贴上以后，手柄还能再走一点。",
+            "offset_samples": 118080
+          },
+          {
+            "text": "就是这一点，把钢杆拉长了一丝。",
+            "offset_samples": 247680
+          },
+          {
+            "text": "手都松开了，钢杆还想缩回去，",
+            "offset_samples": 374400
+          },
+          {
+            "text": "把两头往中间拉，前叉就一直被夹着。",
+            "offset_samples": 495360
+          }
+        ]
+      },
+      {
+        "id": "qr-v2-05",
+        "text": "这下就能看懂另一头为什么要用螺帽了。手柄每次合上的总行程一样。空隙大了，这点行程都用在赶路上。空隙太小，又太早开始吃力，手柄可能压不到位。螺帽调的是从哪儿开始夹紧。",
+        "start_frame": 1870,
+        "deadline_frame": 2374,
+        "knowledge_ids": [
+          "qr-v2-05"
+        ],
+        "subtitle_audio_sha256": "9e6deaebda65a8a611be66f0c3898fce4fce5c978b2c48b3fcdd7a3d6596c6b3",
+        "subtitles": [
+          {
+            "text": "这下就能看懂另一头为什么要用螺帽了。",
+            "offset_samples": 0
+          },
+          {
+            "text": "手柄每次合上的总行程一样。",
+            "offset_samples": 164160
+          },
+          {
+            "text": "空隙大了，这点行程都用在赶路上。",
+            "offset_samples": 311040
+          },
+          {
+            "text": "空隙太小，又太早开始吃力，",
+            "offset_samples": 478080
+          },
+          {
+            "text": "手柄可能压不到位。",
+            "offset_samples": 613440
+          },
+          {
+            "text": "螺帽调的是从哪儿开始夹紧。",
+            "offset_samples": 702720
+          }
+        ]
+      },
+      {
+        "id": "qr-v2-06",
+        "text": "现在看最后这一下。拉杆绷得最紧的时候，手柄离关到底还差一点。再往里，凸轮过了最高点，钢杆微微回缩，手柄贴上止挡。拉杆还有拉力，这时候它反而把手柄往关上的方向带。",
+        "start_frame": 2392,
+        "deadline_frame": 2825,
+        "knowledge_ids": [
+          "qr-v2-06"
+        ],
+        "subtitle_audio_sha256": "0b00a8ad412e040cf2c147445a2c1de2e8e4c426dfb876da6e2e18b7496ac59f",
+        "subtitles": [
+          {
+            "text": "现在看最后这一下。",
+            "offset_samples": 0
+          },
+          {
+            "text": "拉杆绷得最紧的时候，",
+            "offset_samples": 74880
+          },
+          {
+            "text": "手柄离关到底还差一点。",
+            "offset_samples": 161280
+          },
+          {
+            "text": "再往里，凸轮过了最高点，",
+            "offset_samples": 250560
+          },
+          {
+            "text": "钢杆微微回缩，手柄贴上止挡。",
+            "offset_samples": 368640
+          },
+          {
+            "text": "拉杆还有拉力，",
+            "offset_samples": 498240
+          },
+          {
+            "text": "这时候它反而把手柄往关上的方向带。",
+            "offset_samples": 550080
+          }
+        ]
+      },
+      {
+        "id": "qr-v2-07",
+        "text": "所以往外掰的时候，你得先把那根杆再拉长一丝。那一下得用劲，因为你在把凸轮推回坡顶。越过刚才那个最高点，力才卸下来。",
+        "start_frame": 2842,
+        "deadline_frame": 3154,
+        "knowledge_ids": [
+          "qr-v2-07"
+        ],
+        "subtitle_audio_sha256": "26b44aef28b8a7fa5430ee6733280b7fdcadf9f7198f678a927328dee411004c",
+        "subtitles": [
+          {
+            "text": "所以往外掰的时候，",
+            "offset_samples": 0
+          },
+          {
+            "text": "你得先把那根杆再拉长一丝。",
+            "offset_samples": 69120
+          },
+          {
+            "text": "那一下得用劲，",
+            "offset_samples": 190080
+          },
+          {
+            "text": "因为你在把凸轮推回坡顶。",
+            "offset_samples": 259200
+          },
+          {
+            "text": "越过刚才那个最高点，力才卸下来。",
+            "offset_samples": 371520
+          }
+        ]
+      }
+    ]
+  },
+  "sounds": [
+    {
+      "start_frame": 39,
+      "end_frame": 43,
+      "action_id": "wheel-motion",
+      "kind": "latch",
+      "event": "手柄合到底，触碰闭合止挡",
+      "witness": {
+        "channel": "review.angle",
+        "previous_range": [
+          3.2973801533599,
+          3.2973821533599
+        ],
+        "range": [
+          3.311591653589793,
+          3.311593653589793
+        ]
+      }
+    },
+    {
+      "start_frame": 153,
+      "end_frame": 159,
+      "action_id": "first-reverse-motion",
+      "kind": "slide",
+      "event": "反掰起步，凸轮沿承压面转动",
+      "witness": {
+        "channel": "review.angle",
+        "previous_range": [
+          3.3100758785554993,
+          3.3100778785554996
+        ],
+        "range": [
+          3.2989990609972004,
+          3.2990010609972007
+        ]
+      }
+    },
+    {
+      "start_frame": 1496,
+      "end_frame": 1500,
+      "action_id": "take-up-motion",
+      "kind": "contact",
+      "event": "两个夹面贴合完成",
+      "witness": {
+        "channel": "review.angle",
+        "previous_range": [
+          1.738554480239701,
+          1.7385564802397009
+        ],
+        "range": [
+          1.9033368776507342,
+          1.903338877650734
+        ]
+      }
+    },
+    {
+      "start_frame": 2576,
+      "end_frame": 2580,
+      "action_id": "stop-motion",
+      "kind": "latch",
+      "event": "过最高点后，手柄靠上止挡",
+      "witness": {
+        "channel": "review.angle",
+        "previous_range": [
+          3.3077009842498906,
+          3.307702984249891
+        ],
+        "range": [
+          3.311591653589793,
+          3.311593653589793
+        ]
+      }
+    },
+    {
+      "start_frame": 2852,
+      "end_frame": 2858,
+      "action_id": "return-over-motion",
+      "kind": "slide",
+      "event": "手柄反转，凸轮重新向最高点推进",
+      "witness": {
+        "channel": "review.angle",
+        "previous_range": [
+          3.306337243325906,
+          3.3063392433259065
+        ],
+        "range": [
+          3.2950417299965684,
+          3.2950437299965687
+        ]
+      }
+    },
+    {
+      "start_frame": 3096,
+      "end_frame": 3100,
+      "action_id": "release-motion",
+      "kind": "release",
+      "event": "越峰后两侧夹面脱离",
+      "witness": {
+        "channel": "review.angle",
+        "previous_range": [
+          1.8493338522062888,
+          1.8493358522062886
+        ],
+        "range": [
+          1.67003974704163,
+          1.6700417470416298
+        ]
+      }
+    }
+  ]
+}

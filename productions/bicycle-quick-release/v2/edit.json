@@ -1,0 +1,241 @@
+{
+  "title": "",
+  "output": "自行车前轮快拆-v2-有声动稿.mp4",
+  "composition": "ffmpeg",
+  "timeline": "timeline.json",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "shots": [
+    {
+      "id": "wheel",
+      "scene_shot": 0,
+      "frames": 129,
+      "preview_step": 2,
+      "scene_inputs": [
+        "motion.py",
+        "graphics.py",
+        "../scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "first-reverse",
+      "scene_shot": 1,
+      "frames": 176,
+      "preview_step": 2,
+      "scene_inputs": [
+        "motion.py",
+        "graphics.py",
+        "../scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "through-axle",
+      "scene_shot": 2,
+      "frames": 179,
+      "preview_step": 3,
+      "scene_inputs": [
+        "motion.py",
+        "graphics.py",
+        "../scene.py"
+      ]
+    },
+    {
+      "id": "exploded",
+      "scene_shot": 14,
+      "frames": 127,
+      "preview_step": 3,
+      "scene_inputs": [
+        "motion.py",
+        "graphics.py",
+        "../scene.py"
+      ]
+    },
+    {
+      "id": "sandwich",
+      "scene_shot": 3,
+      "frames": 184,
+      "preview_step": 3,
+      "scene_inputs": [
+        "motion.py",
+        "graphics.py",
+        "../scene.py"
+      ]
+    },
+    {
+      "id": "eccentric",
+      "scene_shot": 4,
+      "frames": 235,
+      "preview_step": 3,
+      "scene_inputs": [
+        "motion.py",
+        "graphics.py",
+        "../scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "arc",
+      "scene_shot": 5,
+      "frames": 220,
+      "preview_step": 2,
+      "scene_inputs": [
+        "motion.py",
+        "graphics.py",
+        "../scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "short-travel",
+      "scene_shot": 15,
+      "frames": 198,
+      "preview_step": 3,
+      "scene_inputs": [
+        "motion.py",
+        "graphics.py",
+        "../scene.py"
+      ]
+    },
+    {
+      "id": "take-up",
+      "scene_shot": 6,
+      "frames": 156,
+      "preview_step": 3,
+      "scene_inputs": [
+        "motion.py",
+        "graphics.py",
+        "../scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "stored-load",
+      "scene_shot": 7,
+      "frames": 261,
+      "preview_step": 3,
+      "scene_inputs": [
+        "motion.py",
+        "graphics.py",
+        "../scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "thread",
+      "scene_shot": 8,
+      "frames": 104,
+      "preview_step": 3,
+      "scene_inputs": [
+        "motion.py",
+        "graphics.py",
+        "../scene.py"
+      ]
+    },
+    {
+      "id": "compare",
+      "scene_shot": 9,
+      "frames": 416,
+      "preview_step": 2,
+      "scene_inputs": [
+        "motion.py",
+        "graphics.py",
+        "../scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "peak",
+      "scene_shot": 10,
+      "frames": 158,
+      "preview_step": 2,
+      "scene_inputs": [
+        "motion.py",
+        "graphics.py",
+        "../scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "stop",
+      "scene_shot": 11,
+      "frames": 157,
+      "preview_step": 2,
+      "scene_inputs": [
+        "motion.py",
+        "graphics.py",
+        "../scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "bias",
+      "scene_shot": 16,
+      "frames": 130,
+      "preview_step": 3,
+      "scene_inputs": [
+        "motion.py",
+        "graphics.py",
+        "../scene.py"
+      ]
+    },
+    {
+      "id": "return-over",
+      "scene_shot": 12,
+      "frames": 127,
+      "preview_step": 2,
+      "scene_inputs": [
+        "motion.py",
+        "graphics.py",
+        "../scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "uphill",
+      "scene_shot": 17,
+      "frames": 110,
+      "preview_step": 3,
+      "scene_inputs": [
+        "motion.py",
+        "graphics.py",
+        "../scene.py"
+      ]
+    },
+    {
+      "id": "release",
+      "scene_shot": 13,
+      "frames": 102,
+      "preview_step": 2,
+      "scene_inputs": [
+        "motion.py",
+        "graphics.py",
+        "../scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ],
+  "ending_start_frame": 2830
+}
