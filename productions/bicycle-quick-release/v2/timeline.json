@@ -155,10 +155,10 @@
         "source_start_frame": 0,
         "source": {
           "path": "motion.py",
-          "sha256": "5816dac24b117e15c2c6f999290b92aea10b7b0b7b23c3a0d7dfb5ae0e433a1c"
+          "sha256": "cd31b4457128b17e5e8fdfb88a0c776630c3864d8226efe1420165a1de61a83c"
         },
-        "start_state": "手柄转角 0.000 弧度",
-        "end_state": "手柄转角 3.312 弧度",
+        "start_state": "手柄转角 -2.897 弧度",
+        "end_state": "手柄转角 -0.227 弧度",
         "curve": "镜头动作轴按实际开合顺序驱动圆偏心与相对轴向位移",
         "constraints": "同一凸轮角度驱动夹面、贯穿杆和形变读数"
       },
@@ -169,10 +169,10 @@
         "source_start_frame": 0,
         "source": {
           "path": "motion.py",
-          "sha256": "5816dac24b117e15c2c6f999290b92aea10b7b0b7b23c3a0d7dfb5ae0e433a1c"
+          "sha256": "cd31b4457128b17e5e8fdfb88a0c776630c3864d8226efe1420165a1de61a83c"
         },
-        "start_state": "手柄转角 3.312 弧度",
-        "end_state": "手柄转角 3.142 弧度",
+        "start_state": "手柄转角 -0.227 弧度",
+        "end_state": "手柄转角 -0.367 弧度",
         "curve": "镜头动作轴按实际开合顺序驱动圆偏心与相对轴向位移",
         "constraints": "同一凸轮角度驱动夹面、贯穿杆和形变读数"
       },
@@ -183,10 +183,10 @@
         "source_start_frame": 0,
         "source": {
           "path": "motion.py",
-          "sha256": "5816dac24b117e15c2c6f999290b92aea10b7b0b7b23c3a0d7dfb5ae0e433a1c"
+          "sha256": "cd31b4457128b17e5e8fdfb88a0c776630c3864d8226efe1420165a1de61a83c"
         },
-        "start_state": "手柄转角 0.000 弧度",
-        "end_state": "手柄转角 3.312 弧度",
+        "start_state": "手柄转角 -2.897 弧度",
+        "end_state": "手柄转角 -0.768 弧度",
         "curve": "镜头动作轴按实际开合顺序驱动圆偏心与相对轴向位移",
         "constraints": "同一凸轮角度驱动夹面、贯穿杆和形变读数"
       },
@@ -197,10 +197,10 @@
         "source_start_frame": 0,
         "source": {
           "path": "motion.py",
-          "sha256": "5816dac24b117e15c2c6f999290b92aea10b7b0b7b23c3a0d7dfb5ae0e433a1c"
+          "sha256": "cd31b4457128b17e5e8fdfb88a0c776630c3864d8226efe1420165a1de61a83c"
         },
-        "start_state": "手柄转角 3.142 弧度",
-        "end_state": "手柄转角 3.312 弧度",
+        "start_state": "手柄转角 -0.367 弧度",
+        "end_state": "手柄转角 -0.227 弧度",
         "curve": "镜头动作轴按实际开合顺序驱动圆偏心与相对轴向位移",
         "constraints": "同一凸轮角度驱动夹面、贯穿杆和形变读数"
       },
@@ -211,10 +211,10 @@
         "source_start_frame": 0,
         "source": {
           "path": "motion.py",
-          "sha256": "5816dac24b117e15c2c6f999290b92aea10b7b0b7b23c3a0d7dfb5ae0e433a1c"
+          "sha256": "cd31b4457128b17e5e8fdfb88a0c776630c3864d8226efe1420165a1de61a83c"
         },
-        "start_state": "手柄转角 3.312 弧度",
-        "end_state": "手柄转角 3.142 弧度",
+        "start_state": "手柄转角 -0.227 弧度",
+        "end_state": "手柄转角 -0.367 弧度",
         "curve": "镜头动作轴按实际开合顺序驱动圆偏心与相对轴向位移",
         "constraints": "同一凸轮角度驱动夹面、贯穿杆和形变读数"
       },
@@ -225,10 +225,10 @@
         "source_start_frame": 0,
         "source": {
           "path": "motion.py",
-          "sha256": "5816dac24b117e15c2c6f999290b92aea10b7b0b7b23c3a0d7dfb5ae0e433a1c"
+          "sha256": "cd31b4457128b17e5e8fdfb88a0c776630c3864d8226efe1420165a1de61a83c"
         },
-        "start_state": "手柄转角 3.142 弧度",
-        "end_state": "手柄转角 0.000 弧度",
+        "start_state": "手柄转角 -0.367 弧度",
+        "end_state": "手柄转角 -2.897 弧度",
         "curve": "镜头动作轴按实际开合顺序驱动圆偏心与相对轴向位移",
         "constraints": "同一凸轮角度驱动夹面、贯穿杆和形变读数"
       }
@@ -490,20 +490,20 @@
   },
   "sounds": [
     {
-      "start_frame": 39,
-      "end_frame": 43,
+      "start_frame": 40,
+      "end_frame": 44,
       "action_id": "wheel-motion",
       "kind": "latch",
       "event": "手柄合到底，触碰闭合止挡",
       "witness": {
         "channel": "review.angle",
         "previous_range": [
-          3.2973801533599,
-          3.2973821533599
+          -0.235891241,
+          -0.235889241
         ],
         "range": [
-          3.311591653589793,
-          3.311593653589793
+          -0.226893803,
+          -0.226891803
         ]
       }
     },
@@ -516,30 +516,30 @@
       "witness": {
         "channel": "review.angle",
         "previous_range": [
-          3.3100758785554993,
-          3.3100778785554996
+          -0.226910942,
+          -0.226908942
         ],
         "range": [
-          3.2989990609972004,
-          3.2990010609972007
+          -0.227497558,
+          -0.227495558
         ]
       }
     },
     {
-      "start_frame": 1496,
-      "end_frame": 1500,
+      "start_frame": 1522,
+      "end_frame": 1526,
       "action_id": "take-up-motion",
       "kind": "contact",
       "event": "两个夹面贴合完成",
       "witness": {
-        "channel": "review.angle",
+        "channel": "review.right_gap",
         "previous_range": [
-          1.738554480239701,
-          1.7385564802397009
+          0.000144861,
+          0.000146861
         ],
         "range": [
-          1.9033368776507342,
-          1.903338877650734
+          -1e-06,
+          1e-06
         ]
       }
     },
@@ -552,48 +552,48 @@
       "witness": {
         "channel": "review.angle",
         "previous_range": [
-          3.3077009842498906,
-          3.307702984249891
+          -0.229512453,
+          -0.229510453
         ],
         "range": [
-          3.311591653589793,
-          3.311593653589793
+          -0.226893803,
+          -0.226891803
         ]
       }
     },
     {
-      "start_frame": 2852,
-      "end_frame": 2858,
+      "start_frame": 2851,
+      "end_frame": 2857,
       "action_id": "return-over-motion",
       "kind": "slide",
       "event": "手柄反转，凸轮重新向最高点推进",
       "witness": {
         "channel": "review.angle",
         "previous_range": [
-          3.306337243325906,
-          3.3063392433259065
+          -0.226970922,
+          -0.226968922
         ],
         "range": [
-          3.2950417299965684,
-          3.2950437299965687
+          -0.22717253,
+          -0.22717053
         ]
       }
     },
     {
-      "start_frame": 3096,
-      "end_frame": 3100,
+      "start_frame": 3089,
+      "end_frame": 3093,
       "action_id": "release-motion",
       "kind": "release",
       "event": "越峰后两侧夹面脱离",
       "witness": {
-        "channel": "review.angle",
+        "channel": "review.right_gap",
         "previous_range": [
-          1.8493338522062888,
-          1.8493358522062886
+          -1e-06,
+          1e-06
         ],
         "range": [
-          1.67003974704163,
-          1.6700417470416298
+          0.001071642,
+          0.001073642
         ]
       }
     }
