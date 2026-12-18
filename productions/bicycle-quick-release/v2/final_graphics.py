@@ -16,8 +16,9 @@ FACE_VIEW = (397, 206, 617, 300)
 
 
 def crop_view(image, canvas, crop, view):
-    scale = image.width/640
-    region = image.crop(tuple(round(p*scale) for p in crop))
+    source_scale = image.width/640
+    region = image.crop(tuple(round(p*source_scale) for p in crop))
+    scale = canvas.width/640
     size = (round((view[2]-view[0])*scale), round((view[3]-view[1])*scale))
     canvas.paste(region.resize(size, Image.Resampling.LANCZOS),
                  (round(view[0]*scale), round(view[1]*scale)))
@@ -58,8 +59,8 @@ def extension_detail(g, row):
     g.text((summit, 160), "峰顶", AMBER, 9, "ma")
 
 
-def inspection(image, shot, t, row):
-    canvas = Image.new("RGB", image.size, "#0c1924")
+def inspection(image, shot, t, row, *, size=None):
+    canvas = Image.new("RGB", size or image.size, "#0c1924")
     crop_view(image, canvas, MAIN_CROP, MAIN_VIEW)
     crop_view(image, canvas, FACE_CROP, FACE_VIEW)
     g = Overlay(canvas)
