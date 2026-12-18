@@ -1,6 +1,6 @@
 {
   "title": "",
-  "output": "自行车前轮快拆-v2-Shimano-XT-完整有声动稿.mp4",
+  "output": "自行车前轮为什么掰一下就夹紧了-V2-正式成片.mp4",
   "composition": "ffmpeg",
   "timeline": "timeline.json",
   "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
@@ -44,8 +44,11 @@
         "motion.py",
         "graphics.py",
         "xt_m8000.py",
-        "../../../blender/cinematic.py"
-      ]
+        "../../../blender/cinematic.py",
+        "scene.py",
+        "final_graphics.py"
+      ],
+      "scene": "final_scene.py"
     },
     {
       "id": "exploded",
@@ -56,8 +59,11 @@
         "motion.py",
         "graphics.py",
         "xt_m8000.py",
-        "../../../blender/cinematic.py"
-      ]
+        "../../../blender/cinematic.py",
+        "scene.py",
+        "final_graphics.py"
+      ],
+      "scene": "final_scene.py"
     },
     {
       "id": "sandwich",
@@ -68,8 +74,11 @@
         "motion.py",
         "graphics.py",
         "xt_m8000.py",
-        "../../../blender/cinematic.py"
-      ]
+        "../../../blender/cinematic.py",
+        "scene.py",
+        "final_graphics.py"
+      ],
+      "scene": "final_scene.py"
     },
     {
       "id": "eccentric",
@@ -80,11 +89,14 @@
         "motion.py",
         "graphics.py",
         "xt_m8000.py",
-        "../../../blender/cinematic.py"
+        "../../../blender/cinematic.py",
+        "scene.py",
+        "final_graphics.py"
       ],
       "mechanics": {
         "evidence": "research.md"
-      }
+      },
+      "scene": "final_scene.py"
     },
     {
       "id": "arc",
@@ -179,11 +191,14 @@
         "motion.py",
         "graphics.py",
         "xt_m8000.py",
-        "../../../blender/cinematic.py"
+        "../../../blender/cinematic.py",
+        "scene.py",
+        "final_graphics.py"
       ],
       "mechanics": {
         "evidence": "research.md"
-      }
+      },
+      "scene": "final_scene.py"
     },
     {
       "id": "stop",
@@ -194,11 +209,14 @@
         "motion.py",
         "graphics.py",
         "xt_m8000.py",
-        "../../../blender/cinematic.py"
+        "../../../blender/cinematic.py",
+        "scene.py",
+        "final_graphics.py"
       ],
       "mechanics": {
         "evidence": "research.md"
-      }
+      },
+      "scene": "final_scene.py"
     },
     {
       "id": "bias",
@@ -209,8 +227,11 @@
         "motion.py",
         "graphics.py",
         "xt_m8000.py",
-        "../../../blender/cinematic.py"
-      ]
+        "../../../blender/cinematic.py",
+        "scene.py",
+        "final_graphics.py"
+      ],
+      "scene": "final_scene.py"
     },
     {
       "id": "return-over",
@@ -221,11 +242,14 @@
         "motion.py",
         "graphics.py",
         "xt_m8000.py",
-        "../../../blender/cinematic.py"
+        "../../../blender/cinematic.py",
+        "scene.py",
+        "final_graphics.py"
       ],
       "mechanics": {
         "evidence": "research.md"
-      }
+      },
+      "scene": "final_scene.py"
     },
     {
       "id": "uphill",
@@ -236,8 +260,11 @@
         "motion.py",
         "graphics.py",
         "xt_m8000.py",
-        "../../../blender/cinematic.py"
-      ]
+        "../../../blender/cinematic.py",
+        "scene.py",
+        "final_graphics.py"
+      ],
+      "scene": "final_scene.py"
     },
     {
       "id": "release",
@@ -248,11 +275,14 @@
         "motion.py",
         "graphics.py",
         "xt_m8000.py",
-        "../../../blender/cinematic.py"
+        "../../../blender/cinematic.py",
+        "scene.py",
+        "final_graphics.py"
       ],
       "mechanics": {
         "evidence": "research.md"
-      }
+      },
+      "scene": "final_scene.py"
     }
   ],
   "ending_start_frame": 2830
