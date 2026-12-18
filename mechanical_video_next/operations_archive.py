@@ -1,5 +1,6 @@
 """Read the channel's versioned creator exports through the feedback importer."""
 from datetime import date, datetime, timedelta
+from hashlib import sha256
 import json
 from pathlib import Path
 import re
@@ -7,8 +8,8 @@ from xml.etree.ElementTree import ParseError
 from zipfile import BadZipFile
 from zoneinfo import ZoneInfo
 
-from . import content_experience
-from .feedback_import import read_export, table
+from . import content_experience, feedback
+from .feedback_import import ALIASES, NUMERIC, normalized_value, read_export, table
 
 ARCHIVES = Path('docs/plans/evidence')
 TZ = ZoneInfo('Asia/Shanghai')
@@ -29,6 +30,66 @@ DAILY_FILES = {
         ('xhs-fans-30d.xlsx', '取消关注趋势', {'unfollows': '数值'}),
     ],
 }
+
+
+def creator_page_rows(platform, payload):
+    if platform == 'xiaohongshu':
+        header, *rows = payload
+        for values in rows:
+            row = dict(zip(header, values, strict=True))
+            title, marker, stamp = row['笔记基础信息'].rpartition('\n发布于')
+            if not marker:
+                raise ValueError('Missing Xiaohongshu publication time')
+            row['人均观看时长'] = row['人均观看时长'].removesuffix('s')
+            yield dict(row, title=title, published_at=stamp, **{'观看量': row['观看']})
+        return
+
+    work = re.compile(
+        r'^(?P<duration>\d{2}:\d{2})\n(?P<title>.*?)\n编辑作品\n设置权限\n'
+        r'(?:作品置顶|取消置顶)\n分享\n删除作品\n'
+        r'(?P<stamp>\d{4}年\d{2}月\d{2}日 \d{2}:\d{2})\n'
+        r'(?P<metrics>(?:(?:播放|点赞|评论|分享|收藏|完播率|2秒跳出率|吸粉量)\n[^\n]+\n?)+)',
+        re.MULTILINE | re.DOTALL)
+    for match in work.finditer(payload):
+        fields = match['metrics'].splitlines()
+        row = dict(zip(fields[::2], fields[1::2], strict=True))
+        views = row.pop('播放')
+        yield dict(row, title=match['title'], views_display=views,
+                   views=float(views[:-1]) * 10_000 if views.endswith('万') else views,
+                   duration_seconds=match['duration'], format='video',
+                   published_at=datetime.strptime(match['stamp'], '%Y年%m月%d日 %H:%M'))
+
+
+def read_creator_page(path, platform, source_format):
+    if source_format == 'creator_page' and platform in {'douyin', 'xiaohongshu'}:
+        data = json.loads(path.read_text())
+        timestamp = normalized_value('observed_at', data['capturedAt'], TZ)
+        rows = creator_page_rows(platform, data['data'])
+    elif source_format == 'wechat_rolling_week' and platform == 'wechat':
+        timestamp = None
+        rows = (dict(row, title=row['视频描述'].strip(), format='video',
+                     published_date=date.fromisoformat(row['发布时间'].replace('/', '-')).isoformat(),
+                     attribution_scope='platform_work_last_7d',
+                     attributed_followers=row['关注量'], likes=row['喜欢'])
+                for _, row in table(path, None, None))
+    else:
+        raise ValueError('Unsupported archive work export format')
+
+    records = []
+    for index, row in enumerate(rows, 1):
+        publication = normalized_value('published_at', row.get('published_at'), TZ)
+        identity = json.dumps([publication or row.get('published_date'), row['title']], ensure_ascii=False)
+        values = {field: normalized_value(field, value, TZ) for key, value in row.items()
+                  if (field := ALIASES.get(key, key)) in NUMERIC}
+        values.update({key: row[key] for key in ('format', 'published_date', 'views_display',
+                                                'attribution_scope') if key in row})
+        records.append(feedback.ingest(dict(
+            values, platform=platform, account_id='channel-export', title=row['title'],
+            published_at=publication, observed_at=timestamp, export_row=index,
+            video_id='export:' + sha256(identity.encode()).hexdigest()[:24])))
+    if not records:
+        raise ValueError('The export contains no work rows')
+    return {'sha256': sha256(path.read_bytes()).hexdigest()}, records, timestamp
 
 
 def account_windows(folder, platform, archive_day):
@@ -101,30 +162,40 @@ def load(as_of=None, *, archive_root=ARCHIVES):
                 metadata = descriptor_data
             except (OSError, ValueError) as error:
                 errors.append(dict(source=str(descriptor), error=str(error)))
-        for platform, filename in WORK_FILES.items():
-            path = folder / filename
-            if not path.is_file():
-                continue
+        exports = metadata.get('work_exports', {})
+        for platform in dict.fromkeys((*WORK_FILES, *exports)):
+            path = folder
             try:
-                options = metadata.get('work_exports', {}).get(platform, {})
+                options = exports.get(platform, {})
                 if not isinstance(options, dict):
                     raise ValueError('Work export options must be an object')
+                filename = options.get('file', WORK_FILES.get(platform))
+                if not isinstance(filename, str) or filename != Path(filename).name:
+                    raise ValueError('Work export must name a file in its archive folder')
+                path = folder / filename
+                if 'file' not in options and not path.is_file():
+                    continue
                 timestamp = options.get('observed_at')
+                if source_format := options.get('source_format'):
+                    provenance, imported, timestamp = read_creator_page(path, platform, source_format)
+                else:
+                    provenance, imported = read_export(
+                        path, account='channel-export', platform=platform, observed_at=timestamp,
+                        skip_rows=int(platform == 'xiaohongshu'), source=str(path),
+                        missing_metrics=options.get('missing_metrics'))
                 if timestamp:
                     stamp = datetime.fromisoformat(timestamp)
                     if stamp.utcoffset() is None or stamp.astimezone(TZ).date() != day:
                         raise ValueError('Work export timestamp does not match the archive day')
-                provenance, imported = read_export(
-                    path, account='channel-export', platform=platform, observed_at=timestamp,
-                    skip_rows=int(platform == 'xiaohongshu'), source=str(path),
-                    missing_metrics=options.get('missing_metrics'))
                 sources.append(dict(path=str(path), sha256=provenance['sha256'], platform=platform,
                                     archive_date=str(day), observed_at=timestamp,
                                     time_basis=options.get('time_basis', 'UNKNOWN'),
                                     metadata=str(descriptor) if options else None,
                                     rows=len(imported)))
                 records.extend(dict(row, archive_source=str(path), archive_date=str(day),
-                                    attribution_scope='platform_work_cumulative') for row in imported)
+                                    attribution_scope=row.get('attribution_scope',
+                                                              'platform_work_cumulative'))
+                               for row in imported)
             except IMPORT_ERRORS as error:
                 errors.append(dict(source=str(path), error=str(error)))
         for platform in DAILY_FILES:
@@ -153,5 +224,5 @@ def load(as_of=None, *, archive_root=ARCHIVES):
         latest_discovered_date=str(folders[-1][0]) if folders else None,
         latest_work_archive_dates={platform: max(
             (row['archive_date'] for row in sources if row['platform'] == platform), default=None)
-            for platform in WORK_FILES},
+            for platform in dict.fromkeys((*WORK_FILES, *(row['platform'] for row in sources)))},
         work_exports=sources, account_windows=accounts, errors=errors)

@@ -1,0 +1,19 @@
+{
+  "work_exports": {
+    "douyin": {
+      "file": "douyin-works.json",
+      "source_format": "creator_page",
+      "time_basis": "后台抓取时间。原页面发布时间精确到分钟，万单位播放量为近似值。"
+    },
+    "xiaohongshu": {
+      "file": "xhs-works.json",
+      "source_format": "creator_page",
+      "time_basis": "后台抓取时间，原页面发布时间精确到分钟。"
+    },
+    "wechat": {
+      "file": "wechat-works.csv",
+      "source_format": "wechat_rolling_week",
+      "time_basis": "12 月 18 日上午导出的单篇近七天统计，原表发布日期精确到天。"
+    }
+  }
+}
