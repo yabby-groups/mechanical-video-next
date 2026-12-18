@@ -88,7 +88,6 @@ def near_cam(g, row, seat=False):
 
 
 def arc_graphic(g, row, shot, t):
-    g.text((616, 23), "同类内藏凸轮 · 原理示意", QUIET, 13, "ra")
     if shot == "arc":
         points = [g.xy(item) for item in row["arc"]]
         if t > .82:
@@ -172,7 +171,6 @@ def shell_and_rod(g, row, shot, t):
 
 
 def overcenter(g, row, shot, t):
-    g.text((616, 23), "同类内藏凸轮 · 原理示意", QUIET, 13, "ra")
     if shot == "first-reverse" and t < .73:
         return
     near_cam(g, row)
@@ -239,7 +237,7 @@ def decorate(image, shot, t, rows):
     elif shot in ("through-axle", "exploded", "sandwich", "take-up", "stored-load"):
         shell_and_rod(g, row, shot, t)
     elif shot == "eccentric":
-        corner(g, "同类内藏凸轮 · 原理示意")
+        corner(g, "同类内藏凸轮")
         near_cam(g, row, seat=True)
     elif shot in ("arc", "short-travel"):
         arc_graphic(g, row, shot, t)

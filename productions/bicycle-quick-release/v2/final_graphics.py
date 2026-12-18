@@ -63,7 +63,6 @@ def inspection(image, shot, t, row):
     crop_view(image, canvas, MAIN_CROP, MAIN_VIEW)
     crop_view(image, canvas, FACE_CROP, FACE_VIEW)
     g = Overlay(canvas)
-    g.text((615, 20), "同类内藏凸轮 · 原理示意", QUIET, 13, "ra")
 
     opening = shot in {"return-over", "uphill", "release"}
     loaded = row["extension"] > .00005
@@ -117,7 +116,7 @@ def decorate(image, shot, t, row):
         return inspection(image, shot, t, row)
     g = Overlay(image)
     if shot == "eccentric":
-        corner(g, "同类内藏凸轮 · 原理示意")
+        corner(g, "同类内藏凸轮")
         if t > 2.0:
             a, b = (g.xy(row[key]) for key in ("pivot", "cam"))
             g.line([a, b], AMBER, 1)
