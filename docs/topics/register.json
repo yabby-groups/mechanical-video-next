@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "operations_as_of": "2026-12-17",
   "applications": [
     "工业制造",
@@ -490,6 +490,12 @@
       "title": "Mr. Coffee BVMC-SJX33GT Valve Replacement",
       "location": "https://www.ifixit.com/Guide/Mr.+Coffee+BVMC-SJX33GT+Valve+Replacement/40933",
       "finding": "同型号维修实拍证实进水软管上的单向阀及安装方向。"
+    },
+    "cable_tie_pawl_research": {
+      "kind": "local",
+      "title": "一体式尼龙扎带锁头研究",
+      "location": "productions/cable-tie-pawl/research.md",
+      "finding": "Panduit 同型号资料与扎带指南支持带齿顶起卡舌、越齿回落和反拉止挡。"
     }
   },
   "future": [
@@ -3988,6 +3994,70 @@
           "topic": "drinking-bird",
           "overlap": "相变和压差影响液体运动",
           "new_value": "饮水鸟靠蒸发冷却和两侧压差触发倾倒，滴滤机靠加热管与止回阀连续送料"
+        }
+      ]
+    },
+    {
+      "id": "cable-tie-pawl",
+      "name": "尼龙扎带",
+      "aliases": [
+        "尼龙扎带为什么只能越拉越紧",
+        "扎带咔哒一声，里面谁在动？",
+        "尼龙扎带为什么越拉越紧？"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "锁止"
+      ],
+      "question": "尼龙扎带为什么拉得紧，却拽不回去？",
+      "sources": [
+        "cable_tie_pawl_research"
+      ],
+      "machine_family": "一体式尼龙扎带",
+      "causal_mechanism": "带齿斜面顶起弹性卡舌，齿尖通过后卡舌回落，反拉时带齿陡面抵住卡舌。",
+      "first_discovery": "在锁头剖面中跟住同一颗浅蓝标记齿，对照它如何抬起卡舌，又如何用陡面顶住卡舌。",
+      "similar": [
+        {
+          "topic": "ratchet",
+          "overlap": "齿形和可回落的卡舌允许一个方向通过。",
+          "new_value": "一体式塑料卡舌靠自身弯曲复位，沿直线锁住带齿。"
+        }
+      ],
+      "local_film": "output/cable-tie-pawl/尼龙扎带为什么只能越拉越紧.mp4",
+      "local_film_on": "2026-12-17",
+      "status_evidence": "productions/cable-tie-pawl/operations.md",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ],
+      "history": [
+        {
+          "stage": "formal_candidate",
+          "date": "2026-12-17",
+          "evidence": "productions/cable-tie-pawl/operations.md",
+          "media_sha256": "8f61264e5f1385ae481185edf8f4a2f96ffe9c19c162d3dca37a5fdab4d49364"
+        },
+        {
+          "stage": "published",
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T22:23+08:00",
+          "title": "扎带咔哒一声，里面谁在动？",
+          "evidence": "productions/cable-tie-pawl/operations.md",
+          "platform": "douyin",
+          "video_id": "7720278442159263003",
+          "candidate_match": "UNKNOWN"
+        },
+        {
+          "stage": "published",
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T22:24+08:00",
+          "title": "尼龙扎带为什么越拉越紧？",
+          "evidence": "productions/cable-tie-pawl/operations.md",
+          "platform": "xiaohongshu",
+          "candidate_match": "UNKNOWN"
         }
       ]
     }
