@@ -132,6 +132,7 @@ def main():
     p.add_argument('--quality', choices=['preview', 'final'], default='final')
     a = p.parse_args()
     repair(a.task, a.config, a.issue, a.shot, a.cue, a.text, a.quality)
+    w.maintain_production_data(a.task)
 
 
 if __name__ == '__main__':

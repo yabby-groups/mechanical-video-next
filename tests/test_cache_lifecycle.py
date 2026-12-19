@@ -15,9 +15,72 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'scripts'))
 import clean
+from mechanical_video_next import episode, qa_images
 
 
 class LifecycleTests(unittest.TestCase):
+    def test_automatic_maintenance_requires_obsolete_qa_with_verified_source(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            folder = root/'work/qa-images'
+            folder.mkdir(parents=True)
+            source = root/'original.png'
+            source.write_bytes(b'original')
+            shot = root/'work/cache/shots'/('f'*64)
+            shot.mkdir(parents=True)
+            (shot/'complete.json').write_text('{}')
+            os.utime(shot/'complete.json', (1, 1))
+            source_digest = clean.filehash(source)
+            for digit in 'abcde':
+                image = folder/(digit*64+'.webp')
+                image.write_bytes(digit.encode())
+                marker = image.with_suffix('.json')
+                original = folder/('e'*64+'.webp') if digit == 'b' else source
+                original_digest = {'b': hashlib.sha256(b'e').hexdigest(),
+                                   'c': '0'*64}.get(digit, source_digest)
+                marker.write_text(json.dumps({
+                    'qa_path': str(image), 'qa_sha256': clean.filehash(image),
+                    'code_sha256': clean.filehash(qa_images.__file__) if digit == 'b' else '1'*64,
+                    'source_path': str(original), 'source_sha256': original_digest,
+                }))
+                for path in (image, marker):
+                    os.utime(path, (1, 1))
+            treatment = root/'productions/episode/treatment.md'
+            treatment.parent.mkdir(parents=True)
+            treatment.write_text(f'For visual verification, see {folder/("d"*64+".webp")}')
+            with patch.object(clean, 'ROOT', root):
+                self.assertEqual(len(clean.cleanup(apply=True, automatic=True)), 2)
+                self.assertEqual(clean.cleanup(apply=True, automatic=True), [])
+            self.assertTrue(shot.is_dir())
+            self.assertEqual({p.stem for p in folder.iterdir()}, {c*64 for c in 'bcde'})
+            self.assertFalse((root/'work/cleanup-reports').exists())
+
+    def test_episode_encoding_leaves_unconsumed_evidence_and_keeps_frames_on_decode_failure(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            frames = root/'frames'
+            frames.mkdir()
+            for frame in (0, 4):
+                Image.new('RGB', (64, 48), 'blue').save(frames/f'{frame:05}.jpg')
+            evidence = frames/'lighting-check.txt'
+            evidence.write_text('Keep this evidence')
+            output = root/'shot.mp4'
+            real_run = episode.run
+
+            def fail_decode(args):
+                if args[-1] == '-':
+                    raise subprocess.CalledProcessError(1, args)
+                real_run(args)
+
+            with patch.object(episode, 'run', side_effect=fail_decode):
+                with self.assertRaises(subprocess.CalledProcessError):
+                    episode.encode_shot(frames, 8, output, preview_step=4)
+            self.assertFalse(output.exists())
+            self.assertEqual(len(list(frames.glob('*.jpg'))), 2)
+            episode.encode_shot(frames, 8, output, preview_step=4)
+            self.assertEqual(list(frames.iterdir()), [evidence])
+            self.assertTrue(output.exists())
+
     def test_qa_references_and_protected_media_and_idempotence(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
