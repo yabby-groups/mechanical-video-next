@@ -9,15 +9,6 @@ import subprocess
 import sys
 import wave
 
-import numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageOps
-
-from mechanical_video_next.episode import mix
-from mechanical_video_next.joint_timeline import SAMPLE_RATE, SAMPLES_PER_FRAME, binding
-from mechanical_video_next.text_layout import font_path
-from mechanical_video_next.voice_engines import ENGINE, Synthesizer, load_profile
-
-
 ROOT = Path(__file__).resolve().parents[2]
 FPS = 24
 WIDTH, HEIGHT = 960, 540
@@ -59,6 +50,24 @@ CUTS = (
     Cut("same_line_end",1698,451,474,True),
 )
 DURATION = CUTS[-1].end_frame / FPS
+REVISED_TAKES = frozenset({
+    "key_first", "key_second", "seat", "cover_reveal", "under_key", "strike_speed", "advance",
+})
+PAPER_HOLDS = frozenset({"first_print", "same_line_end"})
+
+
+def motion_samples():
+    """Map each edit frame to its original scene time, including subframes."""
+    start = 0
+    for cut in CUTS:
+        span = cut.end_frame - start - 1
+        for offset in range(span + 1):
+            index, fraction = divmod((cut.last - cut.first) * offset, span)
+            hold = cut.name in PAPER_HOLDS
+            source = cut.first if hold else cut.first + index + fraction / span
+            needs_render = cut.name in REVISED_TAKES or (fraction != 0 and not hold)
+            yield cut, start + offset, source, needs_render
+        start = cut.end_frame
 
 
 def ffmpeg(*args):
@@ -66,6 +75,8 @@ def ffmpeg(*args):
 
 
 def synthesize_voice(folder):
+    from mechanical_video_next.voice_engines import ENGINE, Synthesizer, load_profile
+
     folder.mkdir(parents=True,exist_ok=True)
     lines = NARRATION.read_text().strip().split("\n\n")
     assert len(lines) == len(VOICE_STARTS)
@@ -81,6 +92,8 @@ def synthesize_voice(folder):
 
 
 def build_voice(folder, target):
+    from mechanical_video_next.joint_timeline import SAMPLE_RATE
+
     synthesize_voice(folder)
     args, filters, taps = [], [], []
     for index,position in enumerate(VOICE_STARTS):
@@ -96,6 +109,9 @@ def build_voice(folder, target):
 
 
 def write_foley(path):
+    import numpy as np
+    from mechanical_video_next.joint_timeline import SAMPLE_RATE
+
     samples = round(DURATION*SAMPLE_RATE)
     stem = np.zeros(samples)
     rng = np.random.default_rng(19261)
@@ -136,10 +152,15 @@ def write_foley(path):
 
 @lru_cache(maxsize=12)
 def font(size):
+    from PIL import ImageFont
+    from mechanical_video_next.text_layout import font_path
+
     return ImageFont.truetype(str(font_path()),size)
 
 
-def caption(image, time):
+def caption(image, time, *, motion_fix=False):
+    from PIL import ImageDraw
+
     draw = ImageDraw.Draw(image)
     pale, shadow = "#f7f4ee","#0f171c"
     if 6.03 < time < 7.43:
@@ -149,7 +170,7 @@ def caption(image, time):
         (18.6,20.95,"键下选字片 · 局部示意"),
         (32.75,35.18,"绿  旋转     蓝  倾斜"),
         (40.49,42.40,"第一下 · 慢放"),
-        (47.53,49.10,"常速示意"),
+        (47.5,1183/FPS,"常速示意 · 回放") if motion_fix else (47.53,49.10,"常速示意"),
         (53.03,55.45,"进字棘爪 · 局部示意"),
     )
     for first,end,label in labels:
@@ -157,36 +178,53 @@ def caption(image, time):
             draw.text((34,35),label,font=font(25),fill=pale,stroke_width=2,stroke_fill=shadow)
 
 
-def encode_picture(cached_dir, shot_dir, path):
+def picture_frames(cached_dir, shot_dir, motion_dir):
+    if motion_dir is not None:
+        for cut, output, source, needs_render in motion_samples():
+            if needs_render:
+                yield output, motion_dir / cut.name / f"{output:04}.jpg"
+            else:
+                folder = cached_dir if cut.cached else shot_dir / cut.name
+                yield output, folder / f"{int(source):04}.jpg"
+        return
+    start = 0
+    for cut in CUTS:
+        folder = cached_dir if cut.cached else shot_dir / cut.name
+        for output in range(start, cut.end_frame):
+            progress = (output-start)/(cut.end_frame-start-1)
+            source = round(cut.first+(cut.last-cut.first)*progress)
+            yield output, folder / f"{source:04}.jpg"
+        start = cut.end_frame
+
+
+def encode_picture(cached_dir, shot_dir, path, motion_dir=None):
+    from PIL import Image
+
+    frames = list(picture_frames(cached_dir, shot_dir, motion_dir))
+    for _, frame in frames:
+        if not frame.is_file():
+            raise FileNotFoundError(frame)
     command = ["ffmpeg","-v","error","-xerror","-y","-f","rawvideo","-pixel_format","rgb24",
                "-video_size",f"{WIDTH}x{HEIGHT}","-framerate",str(FPS),"-i","pipe:0",
                "-c:v","libx264","-preset","fast","-crf","19","-pix_fmt","yuv420p",str(path)]
-    start = 0
     with subprocess.Popen(command,stdin=subprocess.PIPE) as worker:
-        for cut in CUTS:
-            folder = cached_dir if cut.cached else shot_dir/cut.name
-            missing = [i for i in range(cut.first,cut.last+1) if not (folder/f"{i:04}.jpg").is_file()]
-            if missing:
-                raise FileNotFoundError(f"{folder} needs rendered frames {missing[0]}–{missing[-1]}")
-            print(f"{cut.name}: {start/FPS:.2f} – {cut.end_frame/FPS:.2f}",flush=True)
-            previous = None
-            for output in range(start,cut.end_frame):
-                progress = (output-start)/(cut.end_frame-start-1)
-                source = round(cut.first+(cut.last-cut.first)*progress)
-                if source != previous:
-                    with Image.open(folder/f"{source:04}.jpg") as jpg:
-                        resized = jpg.convert("RGB").resize((WIDTH,HEIGHT),Image.Resampling.LANCZOS)
-                    previous = source
-                image = resized.copy()
-                caption(image,output/FPS)
-                worker.stdin.write(image.tobytes())
-            start = cut.end_frame
+        previous = None
+        for output, frame in frames:
+            if frame != previous:
+                with Image.open(frame) as jpg:
+                    resized = jpg.convert("RGB").resize((WIDTH,HEIGHT),Image.Resampling.LANCZOS)
+                previous = frame
+            image = resized.copy()
+            caption(image,output/FPS,motion_fix=motion_dir is not None)
+            worker.stdin.write(image.tobytes())
         worker.stdin.close()
         if worker.wait():
             raise subprocess.CalledProcessError(worker.returncode,command)
 
 
 def build_cover(cached, shots, out):
+    from PIL import Image, ImageDraw, ImageOps
+
     with Image.open(shots/"find_a/0079.jpg") as image:
         right = ImageOps.fit(image.convert("RGB"),(720,540),centering=(.65,.48))
     cover = Image.new("RGB",(WIDTH,HEIGHT),"#101c23")
@@ -207,16 +245,29 @@ def build_cover(cached, shots, out):
 
 
 def main():
+    from mechanical_video_next.episode import mix
+    from mechanical_video_next.joint_timeline import SAMPLE_RATE, SAMPLES_PER_FRAME, binding
+
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--cached",type=Path,required=True)
     parser.add_argument("--work",type=Path,required=True)
     parser.add_argument("--output",type=Path,required=True)
+    parser.add_argument("--motion-frames", type=Path,
+                        help="Use the retimed edit and retain the existing mix.m4a")
     args = parser.parse_args()
     args.work.mkdir(parents=True,exist_ok=True)
     args.output.mkdir(parents=True,exist_ok=True)
     shot_dir = args.work/"frames"
     video, voice, fx, audio = (args.work/name for name in
                                ("picture.mp4","narration.wav","mechanical-foley.wav","mix.m4a"))
+    if args.motion_frames is not None:
+        if not audio.is_file():
+            raise FileNotFoundError(audio)
+        video = args.motion_frames.parent / "picture.mp4"
+        encode_picture(args.cached, shot_dir, video, args.motion_frames)
+        ffmpeg("-i",video,"-i",audio,"-map","0:v:0","-map","1:a:0","-c","copy",
+               "-movflags","+faststart",args.output/"selectric-ii-workprint-motion-fix.mp4")
+        return
     build_voice(args.work/"voice",voice)
     write_foley(fx)
     mix(voice,MUSIC,DURATION,(),audio,sounds=[
