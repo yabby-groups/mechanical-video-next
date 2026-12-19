@@ -1,6 +1,6 @@
 """Additional Selectric II shots, reusing the core workprint's geometry and ink."""
 import argparse
-from math import cos, pi, radians, sin, tau
+from math import cos, floor, pi, radians, sin, tau
 from pathlib import Path
 import sys
 
@@ -8,16 +8,19 @@ from mathutils import Matrix, Vector
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import preview_scene as core
+from assemble_workprint import CUTS, motion_samples
 from preview_scene import area, ball, box, empty, label, mesh, pulse, ramp, shaft, surface, visible
 
 bpy = core.bpy
 FPS = 24
+# After the return stroke and before the carrier starts to travel.
+ADVANCE_HANDOFF = .43
 # Frame counts belong to individual cached camera takes, not the final edit.
 TAKES = {
     "machine": 35, "unlock": 30, "seat": 34, "find_a": 94, "under_key": 54,
     "interposer": 108, "select": 80, "steel_tapes": 154, "align": 58, "contact": 112,
     "strike_speed": 26, "advance": 122, "escapement": 120, "two_balls": 118,
-    "end": 70,
+    "end": 70, "cover_reveal": 42,
 }
 
 
@@ -220,7 +223,7 @@ def setup():
         italic_glyph.hide_render = not italic
         cue.hide_render = italic or not highlight
 
-    def apply(shot, frame):
+    def apply(shot, frame, *, motion_fix=False):
         n = TAKES[shot]
         u = (frame-1)/(n-1)
         for group in (keyboard,escape_section,display,axis_group,rotate_tape,blue_root):
@@ -247,12 +250,24 @@ def setup():
             opened = 1-ramp(u,.73,.98) if seating else ramp(u,.06,.45)
             heads[active].location.z = 2.50*travel
             latches[active].rotation_euler.x = -radians(72)*opened
-            view((-3.46+.32*u,-4.0,6.05+.18*u),
+            orbit = 1-u if seating and motion_fix else u
+            view((-3.46+.32*orbit,-4.0,6.05+.18*orbit),
                  (.05,.58,.56+1.07*travel),4.55)
         elif shot == "find_a":
             print_cycle(-1.45,highlight=True)
             view((-3.70+.42*u,1.38+.18*u,4.15-.93*u),
                  (0,.59,.37),3.64-.57*u)
+        elif shot == "cover_reveal":
+            # Match the exit from the ball macro and travel toward the A key.
+            # The shell remains in place while this camera crosses the machine.
+            t = ramp((frame-1)/n, 0, 1)
+            arch = sin(pi*t)
+            x,y,z = a_key.location
+            print_cycle(-1.45,highlight=t < .67)
+            position = Vector((-3.28,1.56,3.22)).lerp(Vector((x-3.4,y-3.8,z+5.4)),t)
+            position.z += 6.8*arch
+            target = Vector((0,.59,.37)).lerp(Vector((x+.14,y+.37,z-.03)),t)
+            view(position,target,3.07+1.15*t+5.6*arch)
         elif shot == "under_key":
             print_cycle(-1.35,highlight=False)
             x,y,z = a_key.location
@@ -316,13 +331,18 @@ def setup():
                     tip = cue.matrix_world @ Vector((0,0,.013))
                     assert abs(tip.y-(core.PAPER_Y-.014)) < .006, tip
             else:
-                phase = (frame-11)*.60
+                # Centre the short live-speed cycle on the strike transient at
+                # 48.19 s. Let the next angle own carriage travel.
+                phase = min((42*u-17)*.36,ADVANCE_HANDOFF) if motion_fix else (frame-11)*.60
                 print_cycle(phase,highlight=False)
                 cue_print.hide_render = phase < 0
                 view((-3.5,-1.48,2.92),(0,.62,.27),4.05)
         elif shot == "advance":
             visible(cover,False)
-            phase = .26+.78*ramp(u,.12,.80)
+            if motion_fix:
+                phase = ADVANCE_HANDOFF+(1.04-ADVANCE_HANDOFF)*ramp(u,.03,.80)
+            else:
+                phase = .26+.78*ramp(u,.12,.80)
             print_cycle(phase,highlight=False)
             ink[0].hide_render = False
             view((-1.64,-5.05,1.67),(.21,.88,-.24),3.76)
@@ -352,16 +372,50 @@ def setup():
     return scene, apply
 
 
+def render_motion_fix(folder, shots):
+    """Render each new pose at its edit time and retain usable cached poses."""
+    samples = [(cut, output, source) for cut, output, source, needed in motion_samples()
+               if needed and (shots is None or cut.name in shots)]
+    starts = {cut.name: previous for previous, cut in
+              zip([0, *(cut.end_frame for cut in CUTS)], CUTS)}
+    for use_core in (True, False):
+        pending = [(cut, output, source) for cut, output, source in samples
+                   if (cut.cached and cut.name != "cover_reveal") == use_core
+                   and not (folder / cut.name / f"{output:04}.jpg").is_file()]
+        if not pending:
+            continue
+        if use_core:
+            scene, apply, _ = core.setup(960,540)
+        else:
+            scene, apply = setup()
+        for cut, output, source in pending:
+            target = folder / cut.name / f"{output:04}.jpg"
+            target.parent.mkdir(parents=True, exist_ok=True)
+            if cut.name == "cover_reveal":
+                source = 1 + output - starts[cut.name]
+            scene.frame_set(floor(source), subframe=source % 1)
+            if use_core:
+                apply(source,key_closeup=cut.name in {"key_first","key_second"})
+            else:
+                apply(cut.name,source,motion_fix=True)
+            scene.render.filepath = str(target.resolve())
+            bpy.ops.render.render(write_still=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--frames", type=Path, required=True)
-    parser.add_argument("--shots", nargs="+", choices=TAKES, default=list(TAKES))
+    parser.add_argument("--shots", nargs="+")
+    parser.add_argument("--motion-fix", action="store_true")
     parser.add_argument("--samples", type=float, nargs="+",
                         help="Render only normalized positions in each specified shot")
     parser.add_argument("--replace", action="store_true")
     args = parser.parse_args(sys.argv[sys.argv.index("--")+1:])
+    if args.motion_fix:
+        render_motion_fix(args.frames,args.shots)
+        return
     scene, apply = setup()
-    for shot in args.shots:
+    for shot in args.shots or (name for name in TAKES if name != "cover_reveal"):
         folder = args.frames / shot
         folder.mkdir(parents=True, exist_ok=True)
         frames = ([round(t*(TAKES[shot]-1))+1 for t in args.samples]

@@ -428,7 +428,7 @@ def setup(width, height):
         camera_data.ortho_scale = scale
         camera_data.clip_start = .016
 
-    def apply(frame):
+    def apply(frame, *, key_closeup=False):
         # The original-speed strike is sampled over a roughly 65 ms cycle.
         # Interpolation on the slow view establishes order, not measured cam timing.
         second = 47 <= frame <= 108
@@ -469,7 +469,7 @@ def setup(width, height):
         cover.location.z = 4.4*expose
         visible(cover, frame < 145)
 
-        if frame <= 14 or 47 <= frame <= 60 or frame in (FIRST_HIT, SECOND_HIT):
+        if key_closeup or frame <= 14 or 47 <= frame <= 60 or frame in (FIRST_HIT, SECOND_HIT):
             x, y, z = a_key.location
             drift = (frame % 47) * .009
             view((x+3.1+drift,y-5.7,z+7.3),(x+.78,y+.24,z),5.38)
