@@ -12,6 +12,8 @@ import wave
 ROOT = Path(__file__).resolve().parents[2]
 FPS = 24
 WIDTH, HEIGHT = 960, 540
+FINAL_FPS = 30
+FINAL_SIZE = (1920, 1080)
 MUSIC = ROOT / "assets/audio/bgm/君哥拆机器-V7.wav"
 NARRATION = Path(__file__).with_name("workprint-narration.txt")
 VOICE_STARTS = (1.16,5.65,14.50,19.45,29.84,40.76,49.73,60.60)
@@ -56,18 +58,32 @@ REVISED_TAKES = frozenset({
 PAPER_HOLDS = frozenset({"first_print", "same_line_end"})
 
 
-def motion_samples():
+def motion_samples(fps=FPS):
     """Map each edit frame to its original scene time, including subframes."""
     start = 0
     for cut in CUTS:
-        span = cut.end_frame - start - 1
+        end = (cut.end_frame * fps + FPS // 2) // FPS
+        span = end - start - 1
         for offset in range(span + 1):
             index, fraction = divmod((cut.last - cut.first) * offset, span)
             hold = cut.name in PAPER_HOLDS
             source = cut.first if hold else cut.first + index + fraction / span
+            if fps == FINAL_FPS and cut.name == "strike_speed" and offset == round(span * 17 / 42):
+                # Preserve the single contact pose at the impact on the new sampling grid.
+                source = cut.first + (cut.last - cut.first) * 17 / 42
             needs_render = cut.name in REVISED_TAKES or (fraction != 0 and not hold)
             yield cut, start + offset, source, needs_render
-        start = cut.end_frame
+        start = end
+
+
+def final_samples(folder):
+    previous_cut = None
+    for cut, output, source, _ in motion_samples(FINAL_FPS):
+        if cut != previous_cut:
+            first_output = output
+            previous_cut = cut
+        frame = first_output if cut.name in PAPER_HOLDS else output
+        yield cut, output, source, folder / cut.name / f"{frame:04d}.jpg"
 
 
 def ffmpeg(*args):
@@ -158,14 +174,14 @@ def font(size):
     return ImageFont.truetype(str(font_path()),size)
 
 
-def caption(image, time, *, motion_fix=False):
+def caption(image, time, *, motion_fix=False, scale=1):
     from PIL import ImageDraw
 
     draw = ImageDraw.Draw(image)
     pale, shadow = "#f7f4ee","#0f171c"
     if 6.03 < time < 7.43:
         for x,text in ((325,"正体"),(629,"斜体")):
-            draw.text((x,454),text,font=font(26),fill="#172126",anchor="mm")
+            draw.text((x*scale,454*scale),text,font=font(26*scale),fill="#172126",anchor="mm")
     labels = (
         (18.6,20.95,"键下选字片 · 局部示意"),
         (32.75,35.18,"绿  旋转     蓝  倾斜"),
@@ -175,7 +191,8 @@ def caption(image, time, *, motion_fix=False):
     )
     for first,end,label in labels:
         if first <= time < end:
-            draw.text((34,35),label,font=font(25),fill=pale,stroke_width=2,stroke_fill=shadow)
+            draw.text((34*scale,35*scale),label,font=font(25*scale),fill=pale,
+                      stroke_width=2*scale,stroke_fill=shadow)
 
 
 def picture_frames(cached_dir, shot_dir, motion_dir):
@@ -197,25 +214,32 @@ def picture_frames(cached_dir, shot_dir, motion_dir):
         start = cut.end_frame
 
 
-def encode_picture(cached_dir, shot_dir, path, motion_dir=None):
+def encode_picture(cached_dir, shot_dir, path, motion_dir=None, *, final=False):
     from PIL import Image
 
-    frames = list(picture_frames(cached_dir, shot_dir, motion_dir))
+    size, fps = (FINAL_SIZE, FINAL_FPS) if final else ((WIDTH, HEIGHT), FPS)
+    frames = ([(output, frame) for _, output, _, frame in final_samples(motion_dir)]
+              if final else list(picture_frames(cached_dir, shot_dir, motion_dir)))
     for _, frame in frames:
         if not frame.is_file():
             raise FileNotFoundError(frame)
     command = ["ffmpeg","-v","error","-xerror","-y","-f","rawvideo","-pixel_format","rgb24",
-               "-video_size",f"{WIDTH}x{HEIGHT}","-framerate",str(FPS),"-i","pipe:0",
-               "-c:v","libx264","-preset","fast","-crf","19","-pix_fmt","yuv420p",str(path)]
+               "-video_size",f"{size[0]}x{size[1]}","-framerate",str(fps),"-i","pipe:0",
+               "-c:v","libx264","-preset","fast","-crf","17" if final else "19",
+               "-pix_fmt","yuv420p",str(path)]
     with subprocess.Popen(command,stdin=subprocess.PIPE) as worker:
         previous = None
         for output, frame in frames:
             if frame != previous:
                 with Image.open(frame) as jpg:
-                    resized = jpg.convert("RGB").resize((WIDTH,HEIGHT),Image.Resampling.LANCZOS)
+                    if final and jpg.size != size:
+                        raise ValueError(f"Expected native {size} frame, got {jpg.size}: {frame}")
+                    picture = jpg.convert("RGB")
+                    if picture.size != size:
+                        picture = picture.resize(size,Image.Resampling.LANCZOS)
                 previous = frame
-            image = resized.copy()
-            caption(image,output/FPS,motion_fix=motion_dir is not None)
+            image = picture.copy()
+            caption(image,output/fps,motion_fix=motion_dir is not None,scale=size[0]//WIDTH)
             worker.stdin.write(image.tobytes())
         worker.stdin.close()
         if worker.wait():
@@ -254,7 +278,10 @@ def main():
     parser.add_argument("--output",type=Path,required=True)
     parser.add_argument("--motion-frames", type=Path,
                         help="Use the retimed edit and retain the existing mix.m4a")
+    parser.add_argument("--final", action="store_true", help="Encode native 1080p motion frames")
     args = parser.parse_args()
+    if args.final and args.motion_frames is None:
+        parser.error("--final requires --motion-frames")
     args.work.mkdir(parents=True,exist_ok=True)
     args.output.mkdir(parents=True,exist_ok=True)
     shot_dir = args.work/"frames"
@@ -264,9 +291,10 @@ def main():
         if not audio.is_file():
             raise FileNotFoundError(audio)
         video = args.motion_frames.parent / "picture.mp4"
-        encode_picture(args.cached, shot_dir, video, args.motion_frames)
+        encode_picture(args.cached, shot_dir, video, args.motion_frames, final=args.final)
+        name = "selectric-ii-final-1080p.mp4" if args.final else "selectric-ii-workprint-motion-fix.mp4"
         ffmpeg("-i",video,"-i",audio,"-map","0:v:0","-map","1:a:0","-c","copy",
-               "-movflags","+faststart",args.output/"selectric-ii-workprint-motion-fix.mp4")
+               "-movflags","+faststart",args.output/name)
         return
     build_voice(args.work/"voice",voice)
     write_foley(fx)
