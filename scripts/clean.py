@@ -1,5 +1,5 @@
 #!/usr/bin/env -S uv run python
-"""Lock-aware age-based cleanup of completed, unprotected regenerable caches only."""
+"""Lock-aware maintenance of production derivatives and reviewed cache entries."""
 import argparse
 from contextlib import contextmanager
 import fcntl
@@ -17,6 +17,12 @@ if __package__ in (None, ''):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from scripts.common import CleanupBusy, ROOT, treebytes, filehash, writejson
+
+REFERENCE_BASES = ('output', 'config', 'docs', 'productions', 'references', 'assets', 'work',
+                   'scripts', 'mechanical_video_next', 'blender', 'remotion/src', '.agents')
+REFERENCE_SUFFIXES = {'.json', '.jsonl', '.md', '.txt', '.log', '.yaml', '.yml',
+                      '.py', '.sh', '.toml', '.js', '.jsx', '.ts', '.tsx'}
+REFERENCE_EXCLUSIONS = {'work/qa-images', 'work/cleanup-reports', 'work/uv-cache', 'work/npm-cache'}
 
 @contextmanager
 def production_lock():
@@ -47,16 +53,25 @@ def reference_hashes(bases):
         root = ROOT/base
         if root.is_symlink():
             raise ValueError('Refuse symlink reference root')
-        for path in root.rglob('*'):
-            if path.parent.parent.name == 'audio-mixes' and path.name == 'complete.json':
-                continue
-            if path.parent.name == 'picture-compositions':
-                continue
-            if path.is_symlink() and path.suffix in {'.json', '.jsonl', '.md'}:
-                if not path.resolve().is_relative_to(ROOT.resolve()):
+        if not root.exists():
+            continue
+        for directory, subdirs, names in os.walk(root, onerror=_raise_scan_error):
+            folder = Path(directory)
+            subdirs[:] = [name for name in subdirs
+                          if (folder/name).relative_to(ROOT).as_posix() not in REFERENCE_EXCLUSIONS]
+            for name in names:
+                path = folder/name
+                if path.suffix not in REFERENCE_SUFFIXES:
+                    continue
+                # Mix completion receipts contain their own cache key. External mixing
+                # references live in the production's audio direction and output records.
+                if name == 'complete.json' and (folder.parent == ROOT/'assets/audio/mixes'
+                                                or folder.parent.name == 'audio-mixes'):
+                    continue
+                if path.is_symlink() and not path.resolve().is_relative_to(ROOT.resolve()):
                     raise ValueError('Refuse external symlink reference')
-            if path.is_file() and path.suffix in {'.json', '.jsonl', '.md'}:
-                files.append(str(path))
+                if path.is_file():
+                    files.append(str(path))
     result = set()
     for start in range(0, len(files), 128):
         command = ['rg', '--no-config', '--text', '--no-filename', '--only-matching',
@@ -68,8 +83,12 @@ def reference_hashes(bases):
     return result
 
 
+def _raise_scan_error(error):
+    raise error
+
+
 def referenced_keys():
-    return reference_hashes(('output', 'config', 'docs', 'work/cache'))
+    return reference_hashes(REFERENCE_BASES)
 
 def candidates(older_hours, only_keys=None):
     if older_hours < 0:
@@ -81,14 +100,12 @@ def candidates(older_hours, only_keys=None):
     if root.is_symlink():
         raise ValueError('Refuse symlink cache root')
     cutoff=time.time()-older_hours*3600
-    protected = referenced_keys()
     result=[]
     for parent in (root/'shots', root/'compositions', ROOT/'assets/audio/mixes'):
         if parent.is_symlink(): raise ValueError('Refuse symlink category')
         for folder in parent.glob('*'):
             if folder.is_symlink() or not folder.is_dir(): continue
             if selected is not None and folder.name not in selected: continue
-            if folder.name in protected: continue
             if any(p.name in {'.lock', '.protected'} for p in folder.rglob('*')): continue
             marker=folder/'complete.json'
             if marker.is_file() and max(marker.stat().st_mtime, (folder/'.last-used').stat().st_mtime if (folder/'.last-used').exists() else 0)<cutoff:
@@ -97,45 +114,77 @@ def candidates(older_hours, only_keys=None):
                     if any(p.is_symlink() for p in folder.rglob('*')):
                         raise ValueError('Refuse cache entry containing symlink')
                     result.append(folder)
-    return result
+    if not result:
+        return result
+    protected = referenced_keys()
+    return [folder for folder in result if folder.name not in protected]
 
-def qa_candidates(older_hours=168):
+def qa_candidates(older_hours=168, *, obsolete_only=False):
     """Only paired compressed images produced by qa_images; all external references pin them."""
     root = ROOT/'work/qa-images'
     if root.is_symlink():
         raise ValueError('Refuse symlink QA cache')
-    refs = reference_hashes(('output', 'docs', 'work/cache'))
+    cutoff = time.time() - older_hours * 3600
+    current_code = filehash(Path(__file__).resolve().parents[1]/'mechanical_video_next/qa_images.py')
     result = []
+    derived_sources = set()
     for marker in root.glob('*.json'):
         if marker.is_symlink() or not re.fullmatch(r'[0-9a-f]{64}', marker.stem):
             continue
         try:
             data = json.loads(marker.read_text())
+            source = Path(data.get('source_path', ''))
+            if source.parent == root:
+                derived_sources.add(source.stem)
+            if marker.stat().st_mtime >= cutoff:
+                continue
             image = Path(data['qa_path'])
             if image.parent != root or image.stem != marker.stem or image.suffix not in {'.webp', '.jpg'}:
                 continue
             if image.is_symlink() or not image.is_file():
                 continue
-            if marker.stem in refs or data['qa_sha256'] in refs:
+            if image.stat().st_mtime >= cutoff:
                 continue
-            if max(marker.stat().st_mtime, image.stat().st_mtime) >= time.time()-older_hours*3600:
-                continue
+            if obsolete_only:
+                code = data.get('code_sha256', '')
+                if (not re.fullmatch(r'[0-9a-f]{64}', code) or code == current_code
+                        or not source.is_absolute() or not source.resolve().is_relative_to(ROOT.resolve())
+                        or source.resolve().is_relative_to(root.resolve())
+                        or not source.is_file() or filehash(source) != data['source_sha256']):
+                    continue
             if filehash(image) == data['qa_sha256']:
-                result.extend([image, marker])
-        except (ValueError, KeyError, OSError):
+                result.append((marker, image, data['qa_sha256']))
+        except (ValueError, KeyError, OSError, TypeError, AttributeError):
             continue
-    return result
+    if not result:
+        return []
+    refs = referenced_keys() | derived_sources
+    return [path for marker, image, digest in result if not {marker.stem, digest} & refs
+            for path in (image, marker)]
 
-def cleanup(older_hours=720, apply=False, only_keys=None, task=None, pressure=False):
+def cleanup(older_hours=720, apply=False, only_keys=None, task=None, pressure=False, *, automatic=False):
     """Serialize with production and retain locks, handoff references and failed work."""
     rows = []
     with production_lock():
-        planned = candidates(older_hours, only_keys)
-        if only_keys is None:
+        planned = [] if automatic else candidates(older_hours, only_keys)
+        if automatic:
+            planned = qa_candidates(obsolete_only=True)
+        elif only_keys is None:
             planned += qa_candidates()
         # Legacy entries have no reliable task ownership: task filtering must fail closed.
         if task is not None:
             planned = [p for p in planned if p.is_dir() and (p/'ownership.json').is_file() and json.loads((p/'ownership.json').read_text()).get('task_id') == task]
+        if planned and (ROOT/'.git').exists():
+            tracked = subprocess.check_output(
+                ['git', 'ls-files', '-z'], cwd=ROOT)
+            protected = {Path(os.fsdecode(name)) for name in tracked.split(b'\0') if name}
+            tracked_parents = {parent for entry in protected for parent in entry.parents}
+            # A tracked QA receipt also pins its same-key image, and vice versa.
+            protected_qa = {p.stem for p in protected if p.parent == Path('work/qa-images')}
+            planned = [p for p in planned if
+                       p.relative_to(ROOT) not in protected
+                       and p.relative_to(ROOT) not in tracked_parents
+                       and not (p.parent == ROOT/'work/qa-images' and p.stem in protected_qa)]
         if pressure:
             planned.sort(key=lambda p: (0 if p.suffix in {'.webp', '.jpg', '.json'} else 1, -(treebytes(p) if p.is_dir() else p.stat().st_size)))
         # Recheck symlinks immediately before the deletion plan is persisted.
@@ -143,11 +192,12 @@ def cleanup(older_hours=720, apply=False, only_keys=None, task=None, pressure=Fa
             if p.is_symlink() or any((ROOT/parent).is_symlink() for parent in p.relative_to(ROOT).parents):
                 raise ValueError('Refuse symlink ancestor')
         audit = ROOT/'work/cleanup-reports'/str(time.time_ns())
-        if apply:
+        save_audit = apply and bool(planned) and not automatic
+        if save_audit:
             audit.mkdir(parents=True)
             (audit/'plan.json').write_text(json.dumps([str(p.relative_to(ROOT)) for p in planned]))
         for p in planned:
-            row = {'path':str(p.relative_to(ROOT)), 'bytes':(treebytes(p) if p.is_dir() else p.stat().st_size), 'delete':False, 'reason':'unreferenced completed regenerable cache', 'lifecycle':'REUSABLE'}
+            row = {'path':str(p.relative_to(ROOT)), 'bytes':(treebytes(p) if p.is_dir() else p.stat().st_size), 'delete':False, 'reason':('obsolete QA derivative with verified source' if automatic else 'unreferenced completed regenerable cache'), 'lifecycle':('OBSOLETE' if automatic else 'REUSABLE')}
             if apply:
                 row['deleted_bytes'] = 0
                 row['deleted_files'] = 0
@@ -169,7 +219,8 @@ def cleanup(older_hours=720, apply=False, only_keys=None, task=None, pressure=Fa
                             shutil.rmtree(p)
                             row.update(delete=True, deleted_files=files, deleted_bytes=row['bytes'])
                             rows.append(row)
-                            (audit/'result.json').write_text(json.dumps(rows, indent=2))
+                            if save_audit:
+                                (audit/'result.json').write_text(json.dumps(rows, indent=2))
                             continue
                     owned = sorted(p.rglob('*')) if p.is_dir() else [p]
                     for file in owned:
@@ -188,7 +239,7 @@ def cleanup(older_hours=720, apply=False, only_keys=None, task=None, pressure=Fa
                 except (OSError, ValueError) as exc:
                     row['error'] = str(exc)
             rows.append(row)
-            if apply:
+            if save_audit:
                 (audit/'result.json').write_text(json.dumps(rows, indent=2))
     return rows
 
@@ -228,8 +279,9 @@ def retain_composition_export(folder, exported, *, remove_duplicate=False, apply
         if remove_duplicate:
             duplicate.unlink()
             result.update(deleted_bytes=size, deleted_files=1, delete=True)
-        audit = ROOT/'work/cleanup-reports'/str(time.time_ns())
-        writejson(audit/'composition-export.json', result)
+        if remove_duplicate:
+            audit = ROOT/'work/cleanup-reports'/str(time.time_ns())
+            writejson(audit/'composition-export.json', result)
     return result
 
 
@@ -293,8 +345,8 @@ def cleanup_npm_cache(apply=False):
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--older-hours',type=float,default=720)
-    ap.add_argument('--apply',action='store_true',help='Delete listed completed cache entries; default is dry run')
-    ap.add_argument('--auto',action='store_true',help='Apply safe age-based cleanup before production; never bypass locks or references')
+    ap.add_argument('--apply',action='store_true',help='Apply to reviewed --only-key entries or an explicit cache operation')
+    ap.add_argument('--auto',action='store_true',help='Remove unreferenced obsolete QA derivatives backed by a verified source')
     ap.add_argument('--npm-cache-only', action='store_true',
                     help='Explicit disposable npm download cache only; leaves node_modules and media intact')
     ap.add_argument('--archive-composition', help='Cache key whose exact decoded export replaces its duplicate video')
@@ -308,6 +360,10 @@ def main():
     ap.add_argument('--report', action='store_true')
     args=ap.parse_args()
     if args.older_hours<0: ap.error('Age must be nonnegative')
+    if args.auto and (args.only_key or args.task or args.archive_composition or args.npm_cache_only):
+        ap.error('--auto cannot be combined with an explicit cache selection')
+    if args.apply and not (args.dry_run or args.auto or args.only_key or args.archive_composition or args.npm_cache_only):
+        ap.error('Review a dry run, then select confirmed obsolete entries with --only-key or use --auto')
     try:
         if args.archive_composition:
             if not args.export:
@@ -317,7 +373,8 @@ def main():
                         args.export, remove_duplicate=True, apply=args.apply and not args.dry_run)]
         else:
             rows = (cleanup_npm_cache(args.apply and not args.dry_run) if args.npm_cache_only else
-                    cleanup(args.older_hours, (args.apply or args.auto) and not args.dry_run, args.only_key, args.task, args.pressure))
+                    cleanup(args.older_hours, (args.apply or args.auto) and not args.dry_run,
+                            args.only_key, args.task, args.pressure, automatic=args.auto))
     except RuntimeError as exc:
         print(json.dumps({'status':'SKIPPED', 'reason':str(exc), 'deleted_bytes':0}))
         return

@@ -5,6 +5,7 @@ import json
 import math
 from pathlib import Path
 import shutil
+import sys
 from tempfile import TemporaryDirectory
 from time import monotonic
 from uuid import uuid4
@@ -719,10 +720,13 @@ def recut_picture(episode, reference, count, work, *, stats=None):
 
 def encode_shot(frames, count, output, *, preview_step=None, crf=16):
     candidate = output.with_suffix('.tmp.mp4')
-    source = ['-framerate', FPS, '-i', frames / '%05d.jpg']
+    consumed = [frames / f'{frame:05}.jpg' for frame in range(0, count, preview_step or 1)]
+    if frames.is_symlink() or not all(path.is_file() for path in consumed):
+        raise ValueError(f'Incomplete or aliased picture sequence: {frames}')
+    source = ['-framerate', FPS, '-start_number', '0', '-start_number_range', '1',
+              '-i', frames / '%05d.jpg']
     if preview_step is not None:
-        expected = [f'{frame:05}.jpg' for frame in range(0, count, preview_step)]
-        if sorted(path.name for path in frames.glob('*.jpg')) != expected:
+        if sorted(frames.glob('*.jpg')) != consumed:
             raise ValueError(f'Preview requires regular frame samples every {preview_step} frames: {frames}')
         source = ['-framerate', f'{FPS}/{preview_step}', '-pattern_type', 'glob', '-i',
                   frames / '*.jpg', '-vf',
@@ -734,8 +738,19 @@ def encode_shot(frames, count, output, *, preview_step=None, crf=16):
     if ((picture['r_frame_rate'], int(picture['nb_frames'])) != ('30/1', count)
             or (preview_step is None and (picture['width'], picture['height']) != (1920, 1080))):
         raise ValueError(f'Incomplete picture sequence: {frames}')
+    run(['ffmpeg', '-v', 'error', '-xerror', '-i', candidate, '-map', '0:v:0', '-f', 'null', '-'])
     candidate.replace(output)
-    shutil.rmtree(frames)
+    for path in consumed:
+        try:
+            if not path.is_symlink():
+                path.unlink(missing_ok=True)
+        except OSError as error:
+            print(f'Frame cleanup deferred: {error}', file=sys.stderr)
+    try:
+        if not any(frames.iterdir()):
+            frames.rmdir()
+    except OSError as error:
+        print(f'Frame directory cleanup deferred: {error}', file=sys.stderr)
 
 
 def subtitle_cues(words, breaks):

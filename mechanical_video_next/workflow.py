@@ -3815,22 +3815,33 @@ def verify_stage_authorization(binding, task, phase, config, contents, data):
             raise ValueError('Authorized stage dependency changed: ' + source)
 
 
+def maintain_production_data(task=None):
+    """Run optional maintenance outside the renderer's production lock."""
+    scripts = str(ROOT / 'scripts')
+    if scripts not in sys.path:
+        sys.path.insert(0, scripts)
+    from clean import cleanup
+
+    try:
+        rows = cleanup(apply=True, automatic=True)
+    except (OSError, RuntimeError, ValueError, subprocess.SubprocessError) as error:
+        if task is not None and isinstance(error, CleanupBusy):
+            event(task, 'cleanup_deferred', reason=str(error))
+        elif not isinstance(error, CleanupBusy):
+            print(f'Production cleanup skipped: {error}', file=sys.stderr)
+        return
+    for row in rows or ():
+        if 'error' in row:
+            print(f'Production cleanup could not remove {row["path"]}: {row["error"]}', file=sys.stderr)
+
+
 def run_stage(task, phase, config, env_file=None, workprint=False, diagnostic=False,
               animatic_diagnostic=False, preproduction_qa=None):
     """Execute existing deterministic script once; serialize all Blender work."""
     options = dict(workprint=workprint, diagnostic=diagnostic,
                    animatic_diagnostic=animatic_diagnostic, preproduction_qa=preproduction_qa)
     _, queued = stage_authorization(task, phase, config, **options)
-    # Existing cleanup only removes old completed content-addressed entries,
-    # skips protected/task-referenced entries and shares our global lock.
-    sys.path.insert(0, str(ROOT / 'scripts'))
-    from clean import cleanup
-    try:
-        cleanup(older_hours=720, apply=True)
-    except CleanupBusy as error:
-        # Another real renderer owns the global lock. Skip optional cleanup,
-        # then queue on that same lock; never fail or delete its live frames.
-        event(task, 'cleanup_deferred', reason=str(error))
+    maintain_production_data(task)
     with lock(ROOT / 'work/production.lock', wait=True):
         validated, authorized = stage_authorization(task, phase, config, **options)
         if authorized != queued:
@@ -3989,6 +4000,7 @@ def run_stage(task, phase, config, env_file=None, workprint=False, diagnostic=Fa
             write(Path(task) / 'task.json', data)
             event(task, 'stage', **row)
     continuation(task)
+    maintain_production_data(task)
     return logfile
 
 
@@ -4141,10 +4153,12 @@ def main():
         else:
             from .episode import produce
 
-            print(produce(args.episode, work_dir=args.work_dir, env_file=args.env_file,
-                          edit_file=args.edit, preview_shots=args.preview_shots, preview_ids=args.preview_shot,
-                          preview_range=args.preview_range, review_material=args.preview_review_material,
-                          allow_short=args.allow_short))
+            output = produce(args.episode, work_dir=args.work_dir, env_file=args.env_file,
+                             edit_file=args.edit, preview_shots=args.preview_shots, preview_ids=args.preview_shot,
+                             preview_range=args.preview_range, review_material=args.preview_review_material,
+                             allow_short=args.allow_short)
+            maintain_production_data()
+            print(output)
         return
     if args.command == 'extend-routes':
         from .three_d import require_route
@@ -4168,7 +4182,9 @@ def main():
         print(json.dumps(continuation(args.task), ensure_ascii=False, indent=2))
         return
     if args.command == 'record-delivery':
-        print(json.dumps(record_delivery(args.task, args.files, args.reason), ensure_ascii=False, indent=2))
+        result = record_delivery(args.task, args.files, args.reason)
+        maintain_production_data(args.task)
+        print(json.dumps(result, ensure_ascii=False, indent=2))
         return
     if args.command == 'continue':
         if args.animatic_config or args.preproduction_qa:
