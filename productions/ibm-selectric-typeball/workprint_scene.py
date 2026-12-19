@@ -8,7 +8,7 @@ from mathutils import Matrix, Vector
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import preview_scene as core
-from assemble_workprint import CUTS, motion_samples
+from assemble_workprint import CUTS, FINAL_SIZE, final_samples, motion_samples
 from preview_scene import area, ball, box, empty, label, mesh, pulse, ramp, shaft, surface, visible
 
 bpy = core.bpy
@@ -122,8 +122,8 @@ def fit_latch(head):
     return hinge
 
 
-def setup():
-    scene, _, _ = core.setup(864, 486)
+def setup(width=864, height=486):
+    scene, _, _ = core.setup(width, height)
     scene.render.fps = FPS
     scene.render.image_settings.quality = 93
     materials = core.materials_for_preview()
@@ -372,27 +372,36 @@ def setup():
     return scene, apply
 
 
-def render_motion_fix(folder, shots):
+def render_motion_fix(folder, shots, *, final=False):
     """Render each new pose at its edit time and retain usable cached poses."""
-    samples = [(cut, output, source) for cut, output, source, needed in motion_samples()
-               if needed and (shots is None or cut.name in shots)]
+    if final:
+        samples = {target: (cut, output, source)
+                   for cut, output, source, target in final_samples(folder)}
+    else:
+        samples = {folder / cut.name / f"{output:04}.jpg": (cut, output, source)
+                   for cut, output, source, needed in motion_samples() if needed}
     starts = {cut.name: previous for previous, cut in
               zip([0, *(cut.end_frame for cut in CUTS)], CUTS)}
     for use_core in (True, False):
-        pending = [(cut, output, source) for cut, output, source in samples
+        pending = [(target, cut, output, source) for target, (cut, output, source) in samples.items()
                    if (cut.cached and cut.name != "cover_reveal") == use_core
-                   and not (folder / cut.name / f"{output:04}.jpg").is_file()]
+                   and (shots is None or cut.name in shots) and not target.is_file()]
         if not pending:
             continue
         if use_core:
-            scene, apply, _ = core.setup(960,540)
+            scene, apply, _ = core.setup(*(FINAL_SIZE if final else (960, 540)))
         else:
-            scene, apply = setup()
-        for cut, output, source in pending:
-            target = folder / cut.name / f"{output:04}.jpg"
+            scene, apply = setup(*FINAL_SIZE) if final else setup()
+        if final:
+            scene.render.image_settings.quality = 96
+        for target, cut, output, source in pending:
             target.parent.mkdir(parents=True, exist_ok=True)
             if cut.name == "cover_reveal":
-                source = 1 + output - starts[cut.name]
+                if final:
+                    progress = (source - cut.first) / (cut.last - cut.first)
+                    source = 1 + progress * (cut.end_frame - starts[cut.name] - 1)
+                else:
+                    source = 1 + output - starts[cut.name]
             scene.frame_set(floor(source), subframe=source % 1)
             if use_core:
                 apply(source,key_closeup=cut.name in {"key_first","key_second"})
@@ -407,12 +416,13 @@ def main():
     parser.add_argument("--frames", type=Path, required=True)
     parser.add_argument("--shots", nargs="+")
     parser.add_argument("--motion-fix", action="store_true")
+    parser.add_argument("--final", action="store_true", help="Render the corrected edit at native 1080p")
     parser.add_argument("--samples", type=float, nargs="+",
                         help="Render only normalized positions in each specified shot")
     parser.add_argument("--replace", action="store_true")
     args = parser.parse_args(sys.argv[sys.argv.index("--")+1:])
-    if args.motion_fix:
-        render_motion_fix(args.frames,args.shots)
+    if args.motion_fix or args.final:
+        render_motion_fix(args.frames,args.shots,final=args.final)
         return
     scene, apply = setup()
     for shot in args.shots or (name for name in TAKES if name != "cover_reveal"):
