@@ -70,6 +70,12 @@ uv run python -m mechanical_video_next produce --episode productions/tt02-gear-p
 
 实录指令、完整 PCM 及字幕位置绑定到本地 `work/voice-baseline-20261220/tt02-final-cut/narration-timeline.json`，逐句估计保存在 `tt02-final-verification.json`。Episode 和 Blueprint 的普通入口共用连续合成、实测字幕和异常段一次重录。 [正式配音入口](../../docs/voice-direction.md)
 
+## 2026-12-20 封面和发布文案
+
+用户试听上一节列出的 91.67 秒连续配音修复版后确认「这次可以了」。该版配音听感由用户确认，完整机械呈现核验仍为 `UNKNOWN`。
+
+两张封面取自该片 41.50 秒的齿轮对照画面，分别为 1080×1440 和 1440×1080。本地交付目录 `output/tt02-gear-pair/封面与文案/` 含两张 PNG、三平台文案和素材哈希清单。等待手动发布。 [微信视频号、抖音和小红书文案](release-copy.md)
+
 ## 发布后的验证
 
 抖音作品级指标待采集。发布后以约 24 小时、72 小时、7 天的同龄近片长作品对照 2 秒跳出、5 秒留存、播放规模、作品归因关注和每千次播放归因关注。结合中段留存与评论，检验观众能否从第一处齿位差跟到分布差及 G/H 选择。分别记录抖音、视频号和小红书各自能观察到的口径。 [观察方法](../../docs/douyin-post-review.md)
