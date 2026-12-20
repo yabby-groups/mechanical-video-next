@@ -80,11 +80,9 @@ uv run python -m mechanical_video_next opening-analysis "修订候选.mp4" --ran
 
 在 `knowledge_progression.evidence` 记录原片时间区间和可见依据。`opportunities` 用 `kind`、证据下标 `evidence` 和 `reason` 记录潜在赞、评、藏、分享和关注。`takeaways` 沿用证据下标和理由，可记录获得感 `gain`、惊喜感 `surprise`、表达力 `expression`、感染力 `resonance`、后段发现 `later_discovery`、删减 `over_trimmed`、无效延长 `padding` 和正式时长 `formal_duration_fit`。原有知识、实用、丰富度、总结、系列和收藏字段仍可用，缺少依据时写 `UNKNOWN`。 [发布后复盘模板](docs/douyin-post-review.md) · [滑轨和滚轮回归](docs/productions/audience-growth-regression.md) · [水龙头开场回归](docs/productions/faucet-opening-retention-regression.md)
 
-## 导演式配音
+## 频道配音
 
-按剧情段落编排情绪、重音和留白，用联合时间轴放置逐句实测音频。Episode 和 Blueprint 默认通过同一 CosyVoice 3.0 频道配置生成正式旁白。历史 Neil 音轨可用于核证和试听对照。支持复用原句调整时间轴、重配单句及使用 SenseVoiceSmall 定位发音复核点。 [导演式配音](docs/voice-direction.md)
-
-在使用 `timeline` 的剪辑中，可用 `voice_direction` 引用本集的逐句导演方案。镜头改切后按句子起点更新所属画面，配音缓存继续按语音内容和合成参数复用。
+Episode 和 Blueprint 默认通过同一 CosyVoice 3.0 频道配置生成完整旁白。相邻的相关讲解共享录音，SenseVoiceSmall 检查明确异常并定位字幕，剪辑使用实录时间轴。重剪可复用录音缓存。历史逐句配音、绑定原音频的字幕和 Neil 音轨可沿用原入口核证和维修。 [正式配音](docs/voice-direction.md)
 
 ## 恢复已有账本任务
 
