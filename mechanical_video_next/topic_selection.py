@@ -486,6 +486,7 @@ def review(args):
     signals, research, revisions, discovery_errors = topic_discovery.review(
         topic_discovery.STORE, as_of=cutoff, archive=topic_discovery.ARCHIVE
     ) if not args.topic_register else ({}, {}, {}, [])
+    peer_works = topic_discovery.recent_douyin_works(signals, as_of=cutoff)
     topics, linked = merge_discovery(register, topics, research, signals, revisions)
     productions = (topic_discovery.production_links(topic_discovery.STORE, as_of=cutoff)
                    if not args.topic_register else {})
@@ -645,19 +646,24 @@ def review(args):
     outcome_records = content_experience.reconcile_export_ids([*records, *experience_rows])
     outcomes = topic_discovery.outcomes(outcome_records, productions)
     result['discovery'] = dict(
+        douyin_works=peer_works, douyin_work_evidence='OBSERVED' if peer_works else 'UNKNOWN',
         capture=capture, mobile=mobile, signals=signals, research=research, errors=discovery_errors,
         productions=productions, outcomes=outcomes, source_cohorts=topic_discovery.compare_outcomes(outcomes),
         producer_next=(
             'Follow the content design and production scope in docs/production-contract.md. '
             'Check the latest dated operations reviews in docs/plans/ alongside the loaded observations. '
-            'For open selection, compare original questions about real machines or engineered systems using '
-            'same-age platform results, audience questions and published work. Honor a user-specified topic. '
+            'For open selection, start with recent Douyin videos across mechanical science, everyday phenomena, '
+            'engineering and product design before choosing a product. Watch breakout and ordinary same-author '
+            'or comparable works, record visible metrics, age and viewing coverage, and mark unavailable data UNKNOWN. '
+            'Treat search indices as search demand. Use WeChat Channels as the other core platform. '
+            'Develop original questions from what audiences stopped to see, then use the register to check for duplication. '
+            'Honor a user-specified topic. '
             'Start from what viewers already know and find a question whose answer changes what they understand. '
             'Use market evidence to identify curiosity. Seek original answers in reliable sources. '
             'Follow the facts into relevant science, history, use or design, even after you have enough '
             'evidence to model the machine. Revise the starting question when the research uncovers something better. '
-            'Write the complete original narration and research in the episode directory. Read and revise the script '
-            'for what a first-time audience learns, why they keep listening and what they may pass on or return for. '
+            'Decide what the camera can reveal and what still needs spoken explanation. Write and revise the complete '
+            'original narration and research in the episode directory alongside this visual thinking. '
             'For a content-only request, deliver narration.txt and research.md and stop. When asked to continue, '
             'reuse the same directory and confirmed script. For a full-video request, make that content decision '
             'yourself before starting formal visual design or voice production. Use early visual feasibility '

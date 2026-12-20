@@ -327,7 +327,7 @@ def valve_shot(shot):
     shot.text("储气筒", (-3.66, -.13, 1.91), .31, shot.ochre)
     shot.text("控制阀", (0, -.48, 2.61), .31)
     shot.text("制动缸", (3.80, -.13, 1.91), .31, shot.ochre)
-    shot.caption("电控空气制动  /  功能示意" if ecp else "北美货车  /  气路示意")
+    shot.caption("电控空气制动" if ecp else "北美货车制动气路")
     bp, bp_bar = shot.gauge("管压", -4.68, .04, shot.cyan)
     reservoir, tank_bar = shot.gauge("储气压力", -1.1, .04, shot.ochre)
     bc, bc_bar = shot.gauge("缸压", 2.65, .04, shot.ochre)
@@ -375,7 +375,7 @@ def gear_shot(shot):
     shot.view((.5, -16, 5.0), (0, 0, 1.5), 10.8)
     rail = box("Section stage", (0, .6, -.19), (13, 4, .15), shot.part, .04)
     apply_brake = brake_rig(shot)
-    shot.caption("车底制动机构  /  联动示意")
+    shot.caption("车底制动联动机构")
     shot.text("制动缸", (-2.82, -.42, 3.36), .28)
     shot.text("闸瓦", (.49, -.40, .68), .27, shot.ochre)
     shot.text("车轮", (-.82, -.38, 2.32), .29)
@@ -486,7 +486,7 @@ def running_shot(shot):
     boundary = 2 if opening or break_close or emergency else 1
     interface = -11.4 * (boundary - .5)
     range_title = {
-        0: "货运列车 · 车厢分离示意",
+        0: "货运列车 · 车厢分离",
         1: "制动软管和车底的储气筒",
         3: "自动空气制动  /  各车先储气",
         6: "断口两端  /  紧急制动",
@@ -533,8 +533,6 @@ def running_shot(shot):
     if opening:
         loss = shot.caption("制动管失压", y=.166, size=.028, mat=shot.cyan)
         applied = shot.caption("各车用自己的储气制动", y=.119, size=.027, mat=shot.ochre)
-    if delayed or relay or ending:
-        shot.caption("时间与距离为定性示意", y=.18, size=.018)
     if charging:
         shot.caption("青色  制动管     琥珀色  储气筒", y=.181, size=.020)
     if break_close:

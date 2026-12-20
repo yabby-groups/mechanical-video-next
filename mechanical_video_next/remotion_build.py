@@ -5,6 +5,7 @@ import json
 import math
 
 from scripts.common import ROOT, run
+from .viewer_text import check as check_viewer_text
 
 
 SOURCES = ('remotion/src/index.tsx', 'remotion/src/TextOverlay.tsx',
@@ -37,6 +38,7 @@ def sources_for(document):
 
 def render(props, output, log, *, preview=False, encode_profile=None, visual=False, progression=False, frame_range=None):
     document = json.loads(Path(props).read_text())
+    check_render_text(document)
     if 'frameCount' in document:
         from .joint_timeline import FPS, frame_number
         count = document['frameCount']
@@ -66,3 +68,22 @@ def render(props, output, log, *, preview=False, encode_profile=None, visual=Fal
     elif encode_profile is not None:
         raise ValueError('Unknown Remotion encode profile')
     run(args, log, cwd=ROOT/'remotion')
+
+
+def check_render_text(document):
+    """Inspect text props at the shared renderer, including direct callers."""
+    fields = {'title', 'text', 'label', 'note', 'detail', 'prefix', 'unit', 'formula', 'chapter',
+              'scienceLabel', 'caption', 'credit', 'fullframe_caption', 'fullframe_credit',
+              'overlays', 'labels', 'subtitle', 'subtitles', 'narration'}
+
+    def visit(value, visible=False):
+        if isinstance(value, str) and visible:
+            check_viewer_text(value)
+        elif isinstance(value, dict):
+            for key, child in value.items():
+                visit(child, key in fields)
+        elif isinstance(value, list):
+            for child in value:
+                visit(child, visible)
+
+    visit(document)

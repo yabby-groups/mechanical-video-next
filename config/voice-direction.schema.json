@@ -67,6 +67,7 @@
             "type": "string",
             "minLength": 1
           },
+          "direct_performance": {"type": "boolean"},
           "emotion": {
             "enum": [
               "neutral",

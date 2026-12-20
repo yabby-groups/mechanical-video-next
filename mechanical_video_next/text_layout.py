@@ -10,6 +10,8 @@ from functools import lru_cache
 from pathlib import Path
 from PIL import ImageFont
 
+from .viewer_text import check as check_viewer_text
+
 ROOT = Path(__file__).resolve().parents[1]
 STYLE_PATH = ROOT / 'config/text-style.json'
 
@@ -145,6 +147,7 @@ def validate_layout(items, *, width=1920, height=1080, route='3d', critical_boxe
     insets = platform_insets or {'left': 0, 'top': 0, 'right': 0, 'bottom': 0}
     errors = []
     for i, item in enumerate(items):
+        check_viewer_text(item['text'])
         layer = style[item['layer']]
         box = item['box']
         size = item.get('font_size', layer['font_size'])

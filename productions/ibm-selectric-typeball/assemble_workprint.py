@@ -183,11 +183,11 @@ def caption(image, time, *, motion_fix=False, scale=1):
         for x,text in ((325,"正体"),(629,"斜体")):
             draw.text((x*scale,454*scale),text,font=font(26*scale),fill="#172126",anchor="mm")
     labels = (
-        (18.6,20.95,"键下选字片 · 局部示意"),
+        (18.6,20.95,"键下选字片"),
         (32.75,35.18,"绿  旋转     蓝  倾斜"),
         (40.49,42.40,"第一下 · 慢放"),
-        (47.5,1183/FPS,"常速示意 · 回放") if motion_fix else (47.53,49.10,"常速示意"),
-        (53.03,55.45,"进字棘爪 · 局部示意"),
+        (47.5,1183/FPS,"常速回放") if motion_fix else (47.53,49.10,"常速"),
+        (53.03,55.45,"进字棘爪"),
     )
     for first,end,label in labels:
         if first <= time < end:

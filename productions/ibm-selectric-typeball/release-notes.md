@@ -1,6 +1,6 @@
 # IBM Selectric II 发布记录
 
-用户确认了 [运镜修正版有声动稿](selectric-ii-workprint-motion-fix.mp4)，据此进入正式渲染。保留 [原动稿](selectric-ii-workprint.mp4) 供对照，其 SHA-256 为 `e477682e244079990dd8a276e889256bc8d0e0e090e18edf54c20a1f3af05727`。用户复看原版时指出跳帧。全片逐帧的容器时间戳连续，镜头内部有 388 次重复取源帧和 62 次跨过一张源帧。
+用户确认了 [运镜修正版有声动稿](../../output/ibm-selectric-typeball/selectric-ii-workprint-motion-fix.mp4)，据此进入正式渲染。保留 [原动稿](../../output/ibm-selectric-typeball/selectric-ii-workprint.mp4) 供对照，其 SHA-256 为 `e477682e244079990dd8a276e889256bc8d0e0e090e18edf54c20a1f3af05727`。用户复看原版时指出跳帧。全片逐帧的容器时间戳连续，镜头内部有 388 次重复取源帧和 62 次跨过一张源帧。
 
 ## 运镜与转场修复
 
@@ -17,7 +17,7 @@
 
 ## 正式渲染
 
-[1080p 正式成片](selectric-ii-final-1080p.mp4)为 1920×1080、30 fps、H.264/AAC，共 2,123 帧，片长 70.77 秒。SHA-256 为 `bee4800996de0d0bd392ba434c1b296df9af497080d71a1d8c5b2930832dbf54`。
+[1080p 正式成片](../../output/ibm-selectric-typeball/selectric-ii-final-1080p.mp4)为 1920×1080、30 fps、H.264/AAC，共 2,123 帧，片长 70.77 秒。SHA-256 为 `bee4800996de0d0bd392ba434c1b296df9af497080d71a1d8c5b2930832dbf54`。
 
 保留确认版的镜头顺序、运镜、机械动作和混音。各镜头按相同时间线就近对齐到 30 fps 的输出帧，直接从 Blender 场景求值并渲染 1920×1080。两处静止的纸面各渲染一张原生帧。画面标注按输出分辨率绘制。常速回放保留单帧击打接触。
 
@@ -27,7 +27,7 @@ Blender 渲染 2,042 张原生帧，用时 27 分 58 秒。编码及封装用时
 
 ## 发布资产
 
-封面使用本集同一三维模型的整机和 Courier 字球透明渲染。两版分别排布整机、字球和标题，均保留可辨认的纸卷、键盘和球座。已按长边 320 px 的缩略图检查标题及产品轮廓。 [3:4 竖版 1080×1440](selectric-ii-cover-3x4.jpg) · [4:3 横版 1440×1080](selectric-ii-cover-4x3.jpg) · [微信视频号、抖音、小红书文案](release-copy.md)
+封面使用本集同一三维模型的整机和 Courier 字球透明渲染。两版分别排布整机、字球和标题，均保留可辨认的纸卷、键盘和球座。已按长边 320 px 的缩略图检查标题及产品轮廓。 [3:4 竖版 1080×1440](../../output/ibm-selectric-typeball/selectric-ii-cover-3x4.jpg) · [4:3 横版 1440×1080](../../output/ibm-selectric-typeball/selectric-ii-cover-4x3.jpg) · [微信视频号、抖音、小红书文案](release-copy.md)
 
 ## 作品和运营证据
 

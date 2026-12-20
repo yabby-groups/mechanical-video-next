@@ -1,38 +1,38 @@
 {
   "plan": {
-    "frame_count": 1218,
+    "frame_count": 850,
     "shots": [
       {
         "id": "context",
         "start_frame": 0,
-        "end_frame": 186,
-        "source_start_frame": 0
-      },
-      {
-        "id": "feed",
-        "start_frame": 186,
-        "end_frame": 416,
-        "source_start_frame": 0
+        "end_frame": 51,
+        "source_start_frame": 24
       },
       {
         "id": "reaction",
-        "start_frame": 416,
-        "end_frame": 818,
+        "start_frame": 51,
+        "end_frame": 351,
         "source_start_frame": 0,
         "action_views": {
           "reaction": 0
         }
       },
       {
+        "id": "feed",
+        "start_frame": 351,
+        "end_frame": 468,
+        "source_start_frame": 80
+      },
+      {
         "id": "sweep",
-        "start_frame": 818,
-        "end_frame": 936,
-        "source_start_frame": 0
+        "start_frame": 468,
+        "end_frame": 568,
+        "source_start_frame": 17
       },
       {
         "id": "clearance",
-        "start_frame": 936,
-        "end_frame": 1218,
+        "start_frame": 568,
+        "end_frame": 850,
         "source_start_frame": 0,
         "action_views": {
           "clearance": 0
@@ -42,8 +42,8 @@
     "actions": [
       {
         "id": "reaction",
-        "start_frame": 416,
-        "end_frame": 818,
+        "start_frame": 51,
+        "end_frame": 351,
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
@@ -52,12 +52,12 @@
         "start_state": "观察同一个喷臂的动作",
         "end_state": "由两束实际曲线方向得出的转矩同号，随后喷臂正向围绕不动的轴转动。",
         "curve": "逐帧求值",
-        "constraints": "定性原理示意见研究。"
+        "constraints": "定性解释；适用范围见研究记录。"
       },
       {
         "id": "clearance",
-        "start_frame": 936,
-        "end_frame": 1218,
+        "start_frame": 568,
+        "end_frame": 850,
         "source_start_frame": 0,
         "source": {
           "path": "scene.py",
@@ -66,155 +66,151 @@
         "start_state": "观察同一个喷臂的动作",
         "end_state": "手拨等效运动在几何接触后停住，锅柄让开后喷臂转过原接触点。",
         "curve": "逐帧求值",
-        "constraints": "定性原理示意见研究。"
+        "constraints": "定性解释；适用范围见研究记录。"
       }
     ],
     "narration": [
       {
         "id": "arm-01",
-        "text": "洗碗机这根喷臂，没接电，怎么一喷水就转？",
-        "start_frame": 1,
-        "deadline_frame": 181,
+        "text": "洗碗机的喷臂没接电，怎么会转？",
+        "start_frame": 3,
+        "deadline_frame": 97,
         "knowledge_ids": [
           "arm-01"
         ],
         "subtitles": [
           {
-            "text": "洗碗机这根喷臂，",
+            "text": "洗碗机的喷臂没接电，",
             "offset_samples": 0
           },
           {
-            "text": "没接电，",
-            "offset_samples": 130560
-          },
-          {
-            "text": "怎么一喷水就转？",
-            "offset_samples": 192960
+            "text": "怎么会转？",
+            "offset_samples": 92160
           }
         ],
-        "subtitle_audio_sha256": "1b155555a00eb031005aeacec83f4e96b7c49a04faccd0ee30fc5af168b1b7c8"
-      },
-      {
-        "id": "arm-02",
-        "text": "把碗篮移开看。喷臂中间，只有一个进水口。泵把水压进来，水从这一排小孔往上冲。",
-        "start_frame": 188,
-        "deadline_frame": 418,
-        "knowledge_ids": [
-          "arm-02"
-        ],
-        "subtitles": [
-          {
-            "text": "把碗篮移开看。",
-            "offset_samples": 0
-          },
-          {
-            "text": "喷臂中间，只有一个进水口。",
-            "offset_samples": 53280
-          },
-          {
-            "text": "泵把水压进来，",
-            "offset_samples": 179520
-          },
-          {
-            "text": "水从这一排小孔往上冲。",
-            "offset_samples": 249120
-          }
-        ],
-        "subtitle_audio_sha256": "fcd47f34500f392a5aeeeeb1242a5e2ea5c17594a14e4e2d0848ef5ecaa7e821"
+        "subtitle_audio_sha256": "0a7e1a15b2f90754ac32b102fad87692cfac4e3329f055cb2b63e0cc30401467"
       },
       {
         "id": "arm-03",
-        "text": "再看两头。这里的水往旁边喷。水往这边走，喷臂就被推向另一边。",
-        "start_frame": 420,
-        "deadline_frame": 595,
+        "text": "盯住两头。水往哪边喷，那一头就往反方向退。",
+        "start_frame": 101,
+        "deadline_frame": 206,
         "knowledge_ids": [
           "arm-03"
         ],
         "subtitles": [
           {
-            "text": "再看两头。这里的水往旁边喷。",
+            "text": "盯住两头。",
             "offset_samples": 0
           },
           {
-            "text": "水往这边走，",
-            "offset_samples": 122880
+            "text": "水往哪边喷，",
+            "offset_samples": 46080
           },
           {
-            "text": "喷臂就被推向另一边。",
-            "offset_samples": 186240
+            "text": "那一头就往反方向退。",
+            "offset_samples": 95040
           }
         ],
-        "subtitle_audio_sha256": "5deb5c86e41a24fde571e003cbdd3ca5e91d5e818b834a4a6b50d4e8b1a955ca"
+        "subtitle_audio_sha256": "a3260b47818dbc8497a6f264acfc80f7d06a2b3481dc0705bafda0b4fc0f7f43"
       },
       {
         "id": "arm-04",
-        "text": "两头喷向相反的方向，却都在推着它往同一个方向转。上面那排水柱，也就跟着扫过碗篮。",
-        "start_frame": 672,
-        "deadline_frame": 927,
+        "text": "两股水方向相反，绕着同一根轴，偏偏推的是同一个转向。",
+        "start_frame": 211,
+        "deadline_frame": 350,
         "knowledge_ids": [
           "arm-04"
         ],
         "subtitles": [
           {
-            "text": "两头喷向相反的方向，",
+            "text": "两股水方向相反，",
             "offset_samples": 0
           },
           {
-            "text": "却都在推着它往同一个方向转。",
-            "offset_samples": 98880
+            "text": "绕着同一根轴，",
+            "offset_samples": 80640
           },
           {
-            "text": "上面那排水柱，",
-            "offset_samples": 241920
-          },
-          {
-            "text": "也就跟着扫过碗篮。",
-            "offset_samples": 318720
+            "text": "偏偏推的是同一个转向。",
+            "offset_samples": 141120
           }
         ],
-        "subtitle_audio_sha256": "27134fa6e38effbff7dc808f829fc5e73f257eeddfe91e87550d00ff8c5f03ce"
+        "subtitle_audio_sha256": "d0cb949a5d8e3d4d99bdb930c5b604a84b0b5d3d77325b78e90031120e049355"
+      },
+      {
+        "id": "arm-02",
+        "text": "水泵从轴心供水。上面这排孔负责洗碗。",
+        "start_frame": 389,
+        "deadline_frame": 543,
+        "knowledge_ids": [
+          "arm-02"
+        ],
+        "subtitles": [
+          {
+            "text": "水泵从轴心供水。",
+            "offset_samples": 0
+          },
+          {
+            "text": "上面这排孔负责洗碗。",
+            "offset_samples": 103680
+          }
+        ],
+        "subtitle_audio_sha256": "6ae484abd05ae781becaaa6c744d4bed49218ae56627b77875c61df8ed596a2f"
       },
       {
         "id": "arm-05",
-        "text": "下次装好碗，关门前拨一下喷臂。要是它碰到了锅把手，就给它让一点地方。",
-        "start_frame": 938,
-        "deadline_frame": 1198,
+        "text": "装好碗，关门前拨一下喷臂。",
+        "start_frame": 569,
+        "deadline_frame": 654,
         "knowledge_ids": [
           "arm-05"
         ],
         "subtitles": [
           {
-            "text": "下次装好碗，",
+            "text": "装好碗，",
             "offset_samples": 0
           },
           {
             "text": "关门前拨一下喷臂。",
-            "offset_samples": 84000
-          },
-          {
-            "text": "要是它碰到了锅把手，",
-            "offset_samples": 215520
-          },
-          {
-            "text": "就给它让一点地方。",
-            "offset_samples": 324480
+            "offset_samples": 46080
           }
         ],
-        "subtitle_audio_sha256": "714edefe0ef66304dd2b7469a0ed0995361b73a22308697b767665d2b1d5b70b"
+        "subtitle_audio_sha256": "592b0f35485f8b53ceeaf781c5a6ca3439b7da4ece340bc3cbfd5979934d8e5d"
+      },
+      {
+        "id": "arm-06",
+        "text": "卡住了？挪一下锅，再试。",
+        "start_frame": 709,
+        "deadline_frame": 832,
+        "knowledge_ids": [
+          "arm-06"
+        ],
+        "subtitles": [
+          {
+            "text": "卡住了？",
+            "offset_samples": 0
+          },
+          {
+            "text": "挪一下锅，再试。",
+            "offset_samples": 60480
+          }
+        ],
+        "subtitle_audio_sha256": "1ae14cba9aa9526d7989098fb528f709c1e82d52b04d8276689c0c6313c05074"
       }
     ]
   },
   "creative": {
     "phenomenon": "碗篮底下的喷臂一边喷水一边转动。",
     "question": "洗碗机喷臂没接电，为什么会自己转？",
-    "decision": "跟着中心进水到两端，让观众自己对照两股水和喷臂的运动。",
+    "decision": "先看两端出水怎样推动旋转，再回到进水口、碗篮和装载干涉。",
     "research": {
       "path": "research.md",
       "sha256": "02b37c08c10ef6c41fe4318dcb4b2a9eb5349ea81b8a47fccc01f9010cb2f1b1"
     },
     "treatment": {
       "path": "treatment.md",
-      "sha256": "e8961108ca711ddbebb0a7c3ed54e0d3b05ceb9173f78f92bd29e9706862f357"
+      "sha256": "02e1aa23b29498dd5cf7df9b7b7c2eb1d443088836fb59fe0abfa5f68f2622b2"
     }
   },
   "speech_clock": "measured",
@@ -222,8 +218,8 @@
     {
       "id": "pan-handle",
       "action_id": "clearance",
-      "start_frame": 1065,
-      "end_frame": 1070,
+      "start_frame": 697,
+      "end_frame": 702,
       "kind": "contact",
       "event": "喷臂第一次挨到实测模型的锅柄表面",
       "witness": {

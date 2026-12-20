@@ -190,6 +190,181 @@
           ]
         }
       }
+    },
+    "5c3b6462989c796d9d19f862fdfa5bd6d3f16bc43bc8a807826ebfd1922d405f": {
+      "kind": "exterior",
+      "basis": "开场截取已装载碗篮和下喷臂旋转，旁白提出驱动问题。"
+    },
+    "0b54d1c6aa0336bb3e7fcda5742cb31c2e8e8655a96e7da96a3b9ce6b9817efb": {
+      "kind": "core",
+      "relations": {
+        "jets": {
+          "channels": [
+            "axis_x",
+            "axis_y",
+            "first_torque",
+            "second_torque",
+            "opposition",
+            "angle"
+          ],
+          "events": [
+            {
+              "window": [
+                0,
+                13
+              ],
+              "ranges": {
+                "angle": [
+                  -0.161,
+                  -0.159
+                ],
+                "first_torque": [
+                  0,
+                  0
+                ],
+                "second_torque": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "window": [
+                17,
+                26
+              ],
+              "ranges": {
+                "axis_x": [
+                  0,
+                  0
+                ],
+                "axis_y": [
+                  0,
+                  0
+                ],
+                "first_torque": [
+                  2.2,
+                  2.5
+                ],
+                "second_torque": [
+                  2.2,
+                  2.5
+                ],
+                "opposition": [
+                  -1,
+                  -0.95
+                ]
+              }
+            },
+            {
+              "window": [
+                240,
+                296
+              ],
+              "ranges": {
+                "axis_x": [
+                  0,
+                  0
+                ],
+                "axis_y": [
+                  0,
+                  0
+                ],
+                "angle": [
+                  2.65,
+                  3.41
+                ],
+                "first_torque": [
+                  2.2,
+                  2.5
+                ],
+                "second_torque": [
+                  2.2,
+                  2.5
+                ],
+                "opposition": [
+                  -1,
+                  -0.95
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "ee71b693f81eaec68c29207bb5d9c378c50c2434787b64d5950d7f0d920cdf93": {
+      "kind": "auxiliary",
+      "basis": "保留中央接口及接通后开始喷淋的画面；口述供水路径适用范围见原研究。"
+    },
+    "2b4b0cf0a611b1d4d6795198c84f0247298ccd14cd01308644d573fd8f11d2c8": {
+      "kind": "auxiliary",
+      "basis": "回到碗篮下方，看向上的水束随喷臂扫过碗篮。"
+    },
+    "5dfb933fffeef67a1c2be759207311ae8793de0f96f977af5b900290da3b1ca9": {
+      "kind": "core",
+      "relations": {
+        "contact": {
+          "channels": [
+            "contact",
+            "angle",
+            "vertical_clearance"
+          ],
+          "events": [
+            {
+              "window": [
+                80,
+                105
+              ],
+              "ranges": {
+                "contact": [
+                  0,
+                  0
+                ],
+                "vertical_clearance": [
+                  -0.28,
+                  -0.22
+                ]
+              }
+            },
+            {
+              "window": [
+                133,
+                171
+              ],
+              "ranges": {
+                "contact": [
+                  1,
+                  1
+                ],
+                "angle": [
+                  0.348,
+                  0.352
+                ]
+              }
+            },
+            {
+              "window": [
+                220,
+                270
+              ],
+              "ranges": {
+                "contact": [
+                  0,
+                  0
+                ],
+                "vertical_clearance": [
+                  0.3,
+                  0.36
+                ],
+                "angle": [
+                  1,
+                  6
+                ]
+              }
+            }
+          ]
+        }
+      }
     }
   },
   "verifier_sha256": "9930b17dc8156369bb2294e3c2e0b221bd600c9404c7e32343b99e2a80d6321e",

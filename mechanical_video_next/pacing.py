@@ -17,7 +17,6 @@ from .production_contract import (
 )
 
 VERSION = 1
-OPERATIONS_REVIEW = 'docs/plans/operations-growth-review-20261123.md'
 BRIEF = ('phenomenon', 'opening', 'first_result', 'first_answer')
 SHOT = ('watch_task', 'mechanical_event', 'camera_reason', 'exit_condition')
 CHECKS = ('opening_event', 'first_result_and_answer', 'idle_wait', 'camera_value',

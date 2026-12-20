@@ -127,6 +127,10 @@ def prepare(task, paths=None):
 
 def compose(source, target, size, plan, box, detail=None):
     """Contain the complete frame beneath a separate title band; never crop mechanics."""
+    from .viewer_text import check
+
+    for text in (plan['series'], *plan['title'], plan.get('portrait_detail_label') or ''):
+        check(text)
     width, height = size
     canvas = Image.new('RGB', size, '#20252b')
     draw = ImageDraw.Draw(canvas)

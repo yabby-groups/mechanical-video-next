@@ -2,7 +2,7 @@
 
 **标题**　这台打字机，为什么要把字刻在一颗球上？
 
-**封面**　一颗球，怎么打字？　[3:4 竖版](selectric-ii-cover-3x4.jpg) · [4:3 横版](selectric-ii-cover-4x3.jpg)
+**封面**　一颗球，怎么打字？　[3:4 竖版](../../output/ibm-selectric-typeball/selectric-ii-cover-3x4.jpg) · [4:3 横版](../../output/ibm-selectric-typeball/selectric-ii-cover-4x3.jpg)
 
 ## 微信视频号
 

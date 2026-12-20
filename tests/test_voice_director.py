@@ -10,7 +10,7 @@ import wave
 from mechanical_video_next import directed_narration as directed
 from mechanical_video_next import episode
 from mechanical_video_next import joint_timeline as joint
-from mechanical_video_next import voice_direction, voice_engines, voice_quality
+from mechanical_video_next import remotion_build, voice_direction, voice_engines, voice_quality
 from scripts.common import ROOT, writejson
 
 
@@ -152,13 +152,46 @@ class VoiceDirectorTests(unittest.TestCase):
         row = self.direction()['segments'][0]
         row['pronunciations'] = {'正': 'ZHENG4'}
         cosy, unsupported = voice_engines.controls(row, 'cosyvoice3')
-        self.assertEqual(cosy['instruction'], 'You are a helpful assistant.<|endofprompt|>')
+        self.assertIn(voice_engines.PERFORMANCE['curious'], cosy['instruction'])
+        self.assertTrue(cosy['instruction'].endswith('<|endofprompt|>'))
         self.assertEqual(cosy['text'], row['text'])
         self.assertEqual(cosy['speed'], 1.05)
         self.assertIn('pronunciation_override_not_mapped_for_cosyvoice3', unsupported)
+        self.assertIn('word_emphasis_not_mapped_for_cosyvoice3', unsupported)
+        self.assertNotIn('performance_instruction_not_applied', unsupported)
+        cosy, unsupported = voice_engines.controls(dict(row, direct_performance=False), 'cosyvoice3')
+        self.assertEqual(cosy['instruction'], 'You are a helpful assistant.<|endofprompt|>')
         self.assertIn('performance_instruction_not_applied', unsupported)
         with self.assertRaisesRegex(ValueError, 'Neil is archived'):
             voice_engines.controls(row, 'neil')
+
+    def test_episode_blocks_disclaimer_before_synthesis(self):
+        edit = self.root / 'edit.json'
+        (self.root / 'narration.txt').write_text('下喷臂从轴心进水。', encoding='utf-8')
+        shot = {'labels': [[0, 1, '进水路径示 意']]}
+        writejson(edit, {'output': 'arm.mp4', 'shots': [shot]})
+        with patch.object(episode, 'measure_narration') as synthesize:
+            with self.assertRaisesRegex(ValueError, '免责声明'):
+                episode.produce(self.root)
+            synthesize.assert_not_called()
+        shot['labels'][0][-1] = '下喷臂 · 直径 28 cm'
+        writejson(edit, {'output': 'arm.mp4', 'shots': [shot]})
+        with patch.object(episode, 'select_visual_pipeline', side_effect=RuntimeError('past text check')):
+            with self.assertRaisesRegex(RuntimeError, 'past text check'):
+                episode.produce(self.root)
+
+    def test_direct_remotion_render_checks_visible_graphic_fields(self):
+        props = self.root / 'props.json'
+        with patch.object(remotion_build, 'run') as render:
+            for field in ('note', 'formula', 'chapter', 'scienceLabel', 'prefix', 'credit'):
+                with self.subTest(field=field):
+                    writejson(props, {'shots': [{field: '结构示意'}]})
+                    with self.assertRaisesRegex(ValueError, '免责声明'):
+                        remotion_build.render(props, 'unused.mp4', 'unused.log')
+            render.assert_not_called()
+            writejson(props, {'shots': [{'prefix': '转速', 'unit': 'rpm'}]})
+            remotion_build.render(props, 'unused.mp4', 'unused.log')
+            render.assert_called_once()
 
     def test_legacy_engine_rejected_before_loading_a_model(self):
         obsolete = 'indextts25'

@@ -193,7 +193,7 @@ def main():
     rights = dict(status='VERIFIED', name='Project-generated audiovisual material', holder='Project author',
                   editing_and_distribution=True, commercial_use=True,
                   proof=dict(binding(proof_path), position='scope and authorship'))
-    credit = '原理示意 · 原创素材'
+    credit = '君哥拆机器'
     references = {s['shot_id']: s for s in prior['shots']}
     clips = {sid: bound(s['render_output']) for sid,s in references.items()}
     existing = clips['apply']

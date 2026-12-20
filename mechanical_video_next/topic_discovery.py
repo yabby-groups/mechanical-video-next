@@ -60,6 +60,9 @@ def read_batch(path):
                 raise ValueError('Discovery signal needs its original page or an evidence link')
         if not isinstance(row.get('metrics', {}), dict):
             raise ValueError('Keep platform metrics and UNKNOWN fields in an object')
+        if row['type'] == 'peer_work' and row.get('published_at') not in (None, 'UNKNOWN'):
+            if timestamp(row['published_at']) > stamp:
+                raise ValueError('A peer work cannot be published after its observation')
         if row.get('evidence'):
             joint.bound(row['evidence'], root=path.parent)
             row['evidence']['path'] = str((path.parent / row['evidence']['path']).resolve())
@@ -188,6 +191,24 @@ def review(store, *, as_of, archive=None):
                             history=history[:-1])
         versions[key] = revisions
     return signals, research, versions, errors
+
+
+def recent_douyin_works(signals, *, as_of):
+    """Surface dated video observations separately from search demand."""
+    works = {}
+    for key, row in signals.items():
+        if row['platform'] != 'douyin' or row['type'] != 'peer_work' or row['freshness'] == 'EXPIRED':
+            continue
+        url = urlsplit(row['url'])
+        if url.hostname not in {'www.douyin.com', 'douyin.com'} or not url.path.startswith('/video/'):
+            continue
+        published = row.get('published_at')
+        if published in (None, 'UNKNOWN'):
+            continue
+        age = as_of - timestamp(published)
+        if timedelta(0) <= age <= timedelta(days=30):
+            works[key] = row
+    return works
 
 
 def provenance(candidate, revisions):

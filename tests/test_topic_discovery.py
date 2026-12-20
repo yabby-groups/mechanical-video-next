@@ -149,6 +149,19 @@ class TopicDiscoveryTest(unittest.TestCase):
         self.assertIn('kettle', result['discovery']['research']['duplicate-kettle']['duplicate_of'])
         self.assertEqual(result['discovery']['capture']['status'], 'NOT_REQUESTED')
 
+    def test_recent_douyin_works_distinguishes_video_from_search_and_other_platforms(self):
+        work = dict(platform='douyin', type='peer_work', freshness='CURRENT',
+                    url='https://www.douyin.com/video/123', published_at=self.now.isoformat())
+        signals = {
+            'recent': work,
+            'old': dict(work, published_at=(self.now - timedelta(days=31)).isoformat()),
+            'undated': dict(work, published_at='UNKNOWN'),
+            'search': dict(work, type='hot_search', url='https://www.douyin.com/search/工程'),
+            'other_platform': dict(work, platform='bilibili', url='https://www.bilibili.com/video/BV123'),
+            'expired': dict(work, freshness='EXPIRED'),
+        }
+        self.assertEqual(discovery.recent_douyin_works(signals, as_of=self.now), {'recent': work})
+
     def test_browser_failure_preserves_prior_observations(self):
         signal = self.signal()
         self.import_rows(self.now, signals=[signal])

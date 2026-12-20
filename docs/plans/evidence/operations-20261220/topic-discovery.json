@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-20T12:00:00+08:00",
+  "signals": [
+    {
+      "key": "7711191092124765440",
+      "platform": "douyin",
+      "type": "peer_work",
+      "original": "日常解构《从进水到烘干，洗碗机怎么工作》",
+      "scope": "同次作品页及作者页抽样。播放器 0.5–144 秒内抽看 16 个画面和画内字幕。同作者同次抽样的波轮洗衣机、冬天空调化霜、智能马桶分别显示 2713、745、51 赞。采样为 12 月 20 日上午，具体时刻 UNKNOWN，此处为上午采样的时间上界。",
+      "credibility": "公开页面显示值，部分有四舍五入。采样龄期和曝光量未对齐。连续声音 UNKNOWN。",
+      "url": "https://www.douyin.com/video/7711191092124765440",
+      "published_at": "2026-11-23T20:00:00+08:00",
+      "observed_at": "2026-12-20T12:00:00+08:00",
+      "metrics": {
+        "views": "UNKNOWN",
+        "followers_at_publication": "UNKNOWN",
+        "followers_at_observation": 3038,
+        "likes": 41000,
+        "comments": 5627,
+        "saves": 6762,
+        "shares": 28000
+      }
+    },
+    {
+      "key": "7719818845535440169",
+      "platform": "douyin",
+      "type": "peer_work",
+      "original": "逻辑棱镜《如何发明一台缝纫机？线头从没穿过布》",
+      "scope": "同次作品页及作者页抽样。播放器内约每 7 秒抽看画面及画内字幕。同作者《如何发明拉链？》采样 68 赞，作品较新。采样为 12 月 20 日上午，具体时刻 UNKNOWN，此处为上午采样的时间上界。",
+      "credibility": "公开页面显示值，部分有四舍五入。采样龄期和曝光量未对齐。连续声音 UNKNOWN。",
+      "url": "https://www.douyin.com/video/7719818845535440169",
+      "published_at": "2026-12-16T20:00:00+08:00",
+      "observed_at": "2026-12-20T12:00:00+08:00",
+      "metrics": {
+        "views": "UNKNOWN",
+        "followers_at_publication": "UNKNOWN",
+        "followers_at_observation": 5467,
+        "likes": 32000,
+        "comments": 1098,
+        "saves": 8707,
+        "shares": 15000
+      }
+    },
+    {
+      "key": "7720575756518034728",
+      "platform": "douyin",
+      "type": "peer_work",
+      "original": "知奇科普《科学的尽头竟然是烧开水？》",
+      "scope": "同次作品页及作者页抽样。播放器内抽看画面及画内字幕。同账号《破冰船》约 2268 赞。采样为 12 月 20 日上午，具体时刻 UNKNOWN，此处为上午采样的时间上界。",
+      "credibility": "公开页面显示值，部分有四舍五入。采样龄期和曝光量未对齐。连续声音 UNKNOWN。",
+      "url": "https://www.douyin.com/video/7720575756518034728",
+      "published_at": "2026-12-18T18:15:00+08:00",
+      "observed_at": "2026-12-20T12:00:00+08:00",
+      "metrics": {
+        "views": "UNKNOWN",
+        "followers_at_publication": "UNKNOWN",
+        "followers_at_observation": 1071000,
+        "likes": 90000,
+        "comments": 2726,
+        "saves": 29000,
+        "shares": 15000
+      }
+    }
+  ],
+  "candidates": []
+}

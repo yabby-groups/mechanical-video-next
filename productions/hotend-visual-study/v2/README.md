@@ -5,7 +5,7 @@
 ## 可复用制作源
 
 - `scene_v2.py`：基于 V1 的 Blender 场景，包含驱动轮、惰轮、丝材、切开的半管、热区示踪、散热片及风扇、移动平台、逐渐生成的打印线、三台相机和灯光材质。
-- `hotend-study-v2.blend`：上述模型与动画的 Blender 保存文件。丝材带状标记用于展示运动，不是真实表面特征；橙色上升圆环是热迁移示意。
+- [hotend-study-v2.blend](../../../output/hotend-visual-study/v2/hotend-study-v2.blend)：上述模型与动画的 Blender 保存文件。丝材带状标记用于展示运动，不是真实表面特征；橙色上升圆环是热迁移示意。
 - `narrate.py`：原文案和 CosyVoice 3 合成入口；`voice/` 保存本次实际使用的四句 PCM。`finish_v2.py` 含原创合成电机与风扇音效、V7 配乐、编码和比较图制作方法。V7 权利记录见 `assets/audio/metadata/junge-theme-v7.json`。
 - 帧率 24，480 帧；以 `work/production.lock` 串行执行 Blender。`scene_v2.py --out DIR --preview` 为 640×360、每三帧动稿；去掉 `--preview` 为 1080p 每帧渲染。通过本地 `run_v2.py` 启动，例如 `UV_CACHE_DIR=/private/tmp/hotend-uv-cache uv run python productions/hotend-visual-study/v2/run_v2.py --out work/hotend-visual-study/v2-final-r3`。合成使用 `UV_CACHE_DIR=/private/tmp/hotend-uv-cache uv run python productions/hotend-visual-study/v2/finish_v2.py`。
 

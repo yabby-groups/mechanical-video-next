@@ -1767,7 +1767,10 @@ def create_task(topic, duration=None, voice=None, config=None, task_id=None, roo
         if math.isinf(maximum_duration):
             maximum_duration = None
         from .joint_timeline import binding
-        feedback_source = binding(operations_review or ROOT / pacing.OPERATIONS_REVIEW)
+        if operations_review is None:
+            reviews = (ROOT / 'docs/plans').glob('operations-growth-review-[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9].md')
+            operations_review = max(path for path in reviews if path.is_file() and path.stat().st_size)
+        feedback_source = binding(operations_review)
     elif operations_review is not None:
         raise ValueError('Operations review applies to new formal tasks')
     if creative and not formal_duration:

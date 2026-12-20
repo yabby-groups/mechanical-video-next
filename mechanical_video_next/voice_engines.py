@@ -27,6 +27,13 @@ COSY_REQUIRED = ('cosyvoice3.yaml', 'llm.pt', 'flow.pt', 'hift.pt', 'campplus.on
                  'CosyVoice-BlankEN/model.safetensors', 'CosyVoice-BlankEN/tokenizer_config.json',
                  'CosyVoice-BlankEN/merges.txt', 'CosyVoice-BlankEN/vocab.json')
 COSY_SOURCE = 'cosyvoice/cli/cosyvoice.py'
+LEGACY_ENGINE_SOURCE = '9dec6935e603fb1ed9b6aca528af299cc0ab5826d86c4ba49c61775736f36592'
+BASE_INSTRUCTION = 'You are a helpful assistant.'
+PERFORMANCE = {
+    'curious': '请用自然、好奇的口吻提问，语气轻快。',
+    'explanatory': '请像当面聊天一样自然地解释，连贯地说。',
+    'reflective': '请像在提醒身边的人一样，语气亲切自然。',
+}
 
 
 class EngineError(RuntimeError):
@@ -60,13 +67,20 @@ def load_profile(path=PROFILE):
 
 def controls(segment, engine):
     require_engine(engine)
-    # Free-form performance notes can be spoken in place of scripted words.
-    unsupported = ['performance_instruction_not_applied']
+    # Keep free-form editorial notes separate from the model prompt and spoken text.
+    delivery = PERFORMANCE.get(segment.get('emotion')) if segment.get('direct_performance') else None
+    unsupported = ['freeform_delivery_style_not_mapped_for_cosyvoice3'] if segment.get('delivery_style') else []
+    if delivery is None:
+        unsupported.append('performance_instruction_not_applied')
+    if segment.get('emotion_intensity'):
+        unsupported.append('emotion_intensity_not_mapped_for_cosyvoice3')
+    if segment.get('emphasis_words'):
+        unsupported.append('word_emphasis_not_mapped_for_cosyvoice3')
     if segment.get('pronunciations'):
         unsupported.append('pronunciation_override_not_mapped_for_cosyvoice3')
     return {
         'text': segment['text'],
-        'instruction': 'You are a helpful assistant.<|endofprompt|>',
+        'instruction': BASE_INSTRUCTION + (' ' + delivery if delivery else '') + '<|endofprompt|>',
         'speed': segment['speaking_rate'],
     }, unsupported
 
@@ -221,8 +235,18 @@ class Synthesizer:
                 self.local_locked = True
         except (OSError, ValueError, RuntimeError) as error:
             raise EngineError(str(error)) from error
-        key = digest({'version': CACHE_VERSION, 'applied': args, 'voice': voice_profile['id'], 'take': segment.get('take'),
-                      'engine': engine, 'runtime': {k: v for k, v in runtime.items() if k != 'weights_bytes'}})
+        key_input = {'version': CACHE_VERSION, 'applied': args, 'voice': voice_profile['id'],
+                     'take': segment.get('take'), 'engine': engine,
+                     'runtime': {k: v for k, v in runtime.items() if k != 'weights_bytes'}}
+        key = digest(key_input)
+        if args['instruction'] == BASE_INSTRUCTION + '<|endofprompt|>':
+            # The worker request and audio processing are unchanged for fixed-prompt takes.
+            legacy_runtime = dict(key_input['runtime'], engine_source_sha256=LEGACY_ENGINE_SOURCE)
+            legacy_key = digest(dict(key_input, runtime=legacy_runtime))
+            legacy = self.cache / 'cosyvoice3' / 'sentences' / legacy_key
+            if narration.valid(legacy, ('speech.wav', 'receipt.json')):
+                cached = json.loads((legacy / 'receipt.json').read_text())
+                return legacy / 'speech.wav', dict(cached, cache_hit=True, unsupported=unsupported)
         folder = self.cache / 'cosyvoice3' / 'sentences' / key
         wav = folder / 'speech.wav'
         with lock(self.cache / 'locks' / (key + '.lock'), wait=True):

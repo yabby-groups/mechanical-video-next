@@ -35,7 +35,7 @@ const Phase = () => {
   return <AbsoluteFill style={{background:'#101d2a',fontFamily:'PingFang SC, sans-serif'}}>
     <svg viewBox="0 0 960 540" width="100%" height="100%">
       <text x={46} y={70} fill={white} fontSize={33} fontWeight={650}>{phaseTitle}</text>
-      <text x={47} y={102} fill="#a7bccd" fontSize={17}>位移分解示意</text>
+      <text x={47} y={102} fill="#a7bccd" fontSize={17}>位移分解</text>
       <path d="M102,282H446 M275,126V433" stroke="#496077" strokeWidth={2} strokeDasharray="5 8"/>
       <path d="M150,157L275,282L400,157" stroke="#253e51" strokeWidth={17} fill="none" strokeLinecap="round"/>
       <path d={`M${origin.x},${origin.y}L${mid.x},${mid.y}`} stroke={blue} strokeWidth={8} strokeLinecap="round"/>

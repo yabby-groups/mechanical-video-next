@@ -1,6 +1,6 @@
 {
   "title": "洗碗机喷臂没接电，为什么会自己转？",
-  "output": "洗碗机喷臂没接电为什么会转.mp4",
+  "output": "洗碗机喷臂没接电为什么会转-修复版.mp4",
   "composition": "ffmpeg",
   "shots": [
     {
@@ -10,23 +10,8 @@
       "scene_inputs": [
         "../../blender/cinematic.py"
       ],
-      "frames": 186
-    },
-    {
-      "id": "feed",
-      "scene": "scene.py",
-      "scene_shot": 1,
-      "scene_inputs": [
-        "../../blender/cinematic.py"
-      ],
-      "frames": 230,
-      "labels": [
-        [
-          0.3,
-          6.8,
-          "供水路径示意"
-        ]
-      ]
+      "frames": 51,
+      "source_frames": 186
     },
     {
       "id": "reaction",
@@ -35,17 +20,21 @@
       "scene_inputs": [
         "../../blender/cinematic.py"
       ],
-      "frames": 402,
-      "labels": [
-        [
-          0.16,
-          13.25,
-          "原理示意"
-        ]
-      ],
+      "frames": 300,
       "mechanics": {
         "evidence": "research.md"
-      }
+      },
+      "source_frames": 402
+    },
+    {
+      "id": "feed",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "scene_inputs": [
+        "../../blender/cinematic.py"
+      ],
+      "frames": 117,
+      "source_frames": 230
     },
     {
       "id": "sweep",
@@ -54,7 +43,8 @@
       "scene_inputs": [
         "../../blender/cinematic.py"
       ],
-      "frames": 118
+      "frames": 100,
+      "source_frames": 118
     },
     {
       "id": "clearance",
@@ -64,13 +54,6 @@
         "../../blender/cinematic.py"
       ],
       "frames": 282,
-      "labels": [
-        [
-          0.2,
-          9.0,
-          "关门前 · 检查旋转空间"
-        ]
-      ],
       "mechanics": {
         "evidence": "research.md"
       }
@@ -79,6 +62,6 @@
   "timeline": "timeline.json",
   "voice_direction": "voice_direction.json",
   "preview_step": 3,
-  "ending_start_frame": 936,
+  "ending_start_frame": 568,
   "bgm": "assets/audio/bgm/君哥拆机器-V7.wav"
 }

@@ -1,6 +1,6 @@
 # IBM Selectric II 有声动稿
 
-主标题「同一个 A 键，为什么能打出两种字？」封面用字球特写和片中同一行的两个小写 a，封面字为「同一个键 / 两种字形」。[动稿](selectric-ii-workprint.mp4) · [旁白](workprint-narration.txt) · [封面](selectric-ii-cover.jpg)
+主标题「同一个 A 键，为什么能打出两种字？」封面用字球特写和片中同一行的两个小写 a，封面字为「同一个键 / 两种字形」。[动稿](../../output/ibm-selectric-typeball/selectric-ii-workprint.mp4) · [旁白](workprint-narration.txt) · [封面](../../output/ibm-selectric-typeball/selectric-ii-cover.jpg)
 
 ## 外部研究如何进入镜头
 

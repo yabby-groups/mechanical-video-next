@@ -93,17 +93,18 @@ def main():
                             observation_view='Upper cover, crown and pull explicitly removed for observation',
                             scope=motion.get('scope'), source_pose_indices=[lo, hi])
     manifests = []
+    part_labels = {'assembly': '拉链装配', 'open': '链牙分开', 'close': '链牙扣合', 'exploded': '拉链零件'}
     for label, shot in shots.items():
         path = Path(str(args.output_prefix) + '-' + label + '.json')
         cfg = {'id': path.stem, 'asset': assembly.get('id', 'zipper-parametric-v1'),
                'assembly_config': str(args.assembly), 'title': '自主CAD拉链诊断',
-               'subtitle': '原理示意 · 规定路径 · 非接触仿真 · 简化布带支撑', 'voice': 'Neil', 'channel': '视频号',
+               'subtitle': '拉头与链牙', 'voice': 'Neil', 'channel': '视频号',
                'render': {'width': 1920, 'height': 1080, 'fps': 30, 'video': 'h264',
                           'audio': 'aac', 'framing': 'fullframe', 'preview_native': False},
                'components': parts, 'motion_template': 'data-keyframes-v1',
                'explosion_sequence': [], 'local_preview_shots': [label], 'shots': {label: shot},
                'storyboard': [{'id': label, 'shot': label, 'seconds': shot['seconds'],
-                               'narration': ['原理示意'], 'subtitles': ['原理示意']}]}
+                               'narration': [part_labels[label]], 'subtitles': [part_labels[label]]}]}
         write(path, cfg)
         manifests.append({'shot_id': label, 'config': str(path),
                           'sha256': hashlib.sha256(path.read_bytes()).hexdigest(),
@@ -129,7 +130,7 @@ def main():
                                                          if n not in ('pull', 'pull_pin') and not n.startswith('crown_')],
                                           scope='Actual CAD Boolean section; pull/pin hidden for visibility; teaching section, not a disassembly claim')},
                    storyboard=[{'id': 'section', 'shot': 'section', 'seconds': 1,
-                                'narration': ['教学剖切 · 原理示意'], 'subtitles': ['教学剖切 · 原理示意']}])
+                                'narration': ['拉头剖面'], 'subtitles': ['拉头剖面']}])
         path=Path(str(args.output_prefix)+'-section.json')
         write(path,cfg)
         manifests.append({'shot_id':'section','config':str(path),

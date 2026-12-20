@@ -1,6 +1,6 @@
 # IBM Selectric II 核心动作预演
 
-[有声预演 MP4](selectric-ii-core-preview.mp4) · [可编辑 Blender 场景](selectric-ii-core.blend) · [完整旁白](narration.txt) · [创作研究](research.md)
+[有声预演 MP4](../../output/ibm-selectric-typeball/selectric-ii-core-preview.mp4) · [可编辑 Blender 场景](../../output/ibm-selectric-typeball/archived-versions/30a5df32075e/selectric-ii-core.blend) · [完整旁白](narration.txt) · [创作研究](research.md)
 
 | 时间 | 画面与声音 |
 | --- | --- |

@@ -4,7 +4,7 @@ Episode 和 Blueprint 共用 `directed_narration.measure_production`。新片使
 
 ## 模型与频道音色
 
-正式配置选用 Fun-CosyVoice3-0.5B-2512、CPU 和上游 `inference_instruct2`，以原台词和语速生成配音，参考录音提供声音条件。通过模型文件及 Python 环境身份绑定实际推理。原模型以 24 kHz 合成，特征测量后按正式混音配置处理成 48 kHz、16 bit 单声道 PCM。合成使用同一项目原创文案的普通话男声 eSpeak NG 合成参考，使用形态合成，未使用真人录音。媒体候选的发音、气质和自然度由实际听审确认。
+正式配置选用 Fun-CosyVoice3-0.5B-2512、CPU 和上游 `inference_instruct2`，以原台词、逐句语速和受控表达指令生成配音，参考录音提供声音条件。通过模型文件及 Python 环境身份绑定实际推理。原模型以 24 kHz 合成，特征测量后按正式混音配置处理成 48 kHz、16 bit 单声道 PCM。合成使用同一项目原创文案的普通话男声 eSpeak NG 合成参考，使用形态合成，未使用真人录音。媒体候选的发音、气质和自然度由实际听审确认。
 
 已有模型位于 `.voice-data/models/cosyvoice3`。默认 Python 3.11 环境是 `.voice-data/runtime/cosy-runtime`，COSY 源码固定于 `074ca6dc9e80a2f424f1f74b48bdd7d3fea531cc`。本机 PyTorch 2.3.1、Torchaudio 2.3.1、ONNX Runtime 1.18.0。模型路径及缓存可使用 `MECHANICAL_VOICE_MODELS` 和 `MECHANICAL_VOICE_CACHE`。在支持 Metal 的 Apple Silicon 上，可为配音测量和正式导出同时设置 `MECHANICAL_VOICE_DEVICE=mps`。语言模型通过 Apple GPU 解码，声学模型和采样留在 CPU。录音缓存区分设备，切换设备或录音版本后需重新核对字幕切点。
 
@@ -17,7 +17,7 @@ uv run python -m mechanical_video_next produce --episode productions/swivel-cast
 
 ## 逐句导演与时间轴
 
-在现有 Treatment 中写每段观看目的和叙述意图。用好奇起问、用动作揭示和因果解释组织文案，把换气及停顿交给自然语义。写 `beats` 为重要动作指定语气、词语和语速。补充 `action_anchors` 时按机械动作帧及原文短语写入。正式配音保留原生语速，用断句和语音槽安排停顿。情绪和重音仍作为导演备注。自由中文指令曾在正式录音里被读出口并挤掉台词，模型指令使用固定控制前缀。处理阶段维持 1 倍速度。字幕切换点根据实际录音标定。没有可验证的结构化拼音映射的覆盖项会记入回执。用分句、文字和可听改写解决读音或时长问题。
+在现有 Treatment 中写每段观看目的和叙述意图。用好奇起问、用动作揭示和因果解释组织文案，把换气及停顿交给自然语义。写 `beats` 为重要动作指定语气、词语和语速。补充 `action_anchors` 时按机械动作帧及原文短语写入。正式配音保留原生语速，用断句和语音槽安排停顿。好奇、解释和回味三类方向可通过受控提示传入 CosyVoice。自由表演备注、重音、情绪强度及读音覆盖仍记录为未映射控制。旧版固定提示可以复现已绑定的录音。同句试听需检查提示有没有被读出，并核对实际表达。处理阶段维持 1 倍速度。字幕切换点根据实际录音标定。没有可验证的结构化拼音映射的覆盖项会记入回执。用分句、文字和可听改写解决读音或时长问题。
 
 ```sh
 uv run python -m mechanical_video_next.directed_narration plan joint-plan.json beats.json voice_direction.json

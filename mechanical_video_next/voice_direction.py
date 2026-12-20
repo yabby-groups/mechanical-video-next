@@ -75,6 +75,8 @@ def plan_direction(plan, beats, profile, engine, *, script_feedback=(), source_r
                 scene_id=scene, voice_id=profile['id'], selected_tts=engine,
                 review_required=entry.get('review_required', True),
             )
+            # Keep measured legacy takes tied to the original synthesis request.
+            result['direct_performance'] = entry.get('direct_performance', 'subtitle_audio_sha256' not in spec)
             for field in ('action_anchors', 'pronunciations', 'take'):
                 if field in entry:
                     result[field] = entry[field]
@@ -113,6 +115,7 @@ def validate(direction, plan, profile, *, source_root=joint.ROOT):
                 or not finite(row['emotion_intensity'], *profile['emotion_intensity_range'])
                 or not finite(row['speaking_rate'], .8, 1.2)
                 or type(row['review_required']) is not bool
+                or type(row.get('direct_performance', False)) is not bool
                 or any(not isinstance(row[k], str) or not row[k].strip() for k in ('story_purpose', 'delivery_style'))):
             raise ValueError('Invalid delivery controls: ' + spec['id'])
         times = [row[k] for k in ('pause_before_ms', 'pause_after_ms', 'target_duration_ms')]

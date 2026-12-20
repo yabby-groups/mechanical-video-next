@@ -22,7 +22,7 @@
 
 ### 修订版有声预演复核
 
-960×540、30 fps、3742 帧、124.733 秒。SHA-256 `063584e35bb50f0a25b324d29d2abedbf565e68869c2a53925fa6ec97b54eff8`。H.264/AAC 全片解码通过，外置 SRT 与集目录逐字节一致，十个关键动作区间通过 Blender 动作求值。复查覆盖 50 个实际合成画面时点。连续原速观看、实听及独立观众验收均为 UNKNOWN。 [有声预演](../../output/drip-coffee-bubble-pump/drip-coffee-bubble-pump-revision-1-preview-11-063584e35bb50f0a25b324d29d2abedbf565e68869c2a53925fa6ec97b54eff8.mp4)
+960×540、30 fps、3742 帧、124.733 秒。SHA-256 `063584e35bb50f0a25b324d29d2abedbf565e68869c2a53925fa6ec97b54eff8`。H.264/AAC 全片解码通过，外置 SRT 与[归档字幕](../../output/drip-coffee-bubble-pump/subtitles.srt)逐字节一致，十个关键动作区间通过 Blender 动作求值。复查覆盖 50 个实际合成画面时点。连续原速观看、实听及独立观众验收均为 UNKNOWN。 [有声预演](../../output/drip-coffee-bubble-pump/drip-coffee-bubble-pump-revision-1-preview-11-063584e35bb50f0a25b324d29d2abedbf565e68869c2a53925fa6ec97b54eff8.mp4)
 
 - 1.2、2.2、3.7 秒的倒水画面能看到入水点和上升的水箱液面，倒水壶提手的顶部仍在上边界外。
 - 5.55 秒能看到滤纸里的粉床及落向粉面的水。9.7 秒蓝色水段已到右侧竖管上部，11.3 秒喷头下能看到蓝色水滴。保留机身参照和实际落点的剖视，方便做前后对照。
@@ -31,7 +31,7 @@
 
 ### 修订版 1080p 正式候选复核
 
-正式候选为 1920×1080、16:9、30 fps、3742 帧、124.733 秒，SHA-256 `33b9fe34c6c5634c3c49397006d5bddc92d6eda79808e23c08d532a321e11abc`。H.264 与双声道 48 kHz AAC 全片解码通过，外置 SRT 与集目录逐字节一致。十个配置动作的区间通过 Blender 求值，末镜无求值配置。正式混音实测 −16.5 LUFS、真峰值 −2.7 dBTP。 [修订正式候选](../../output/drip-coffee-bubble-pump/drip-coffee-bubble-pump-revision-1-candidate.mp4) · [正式机械收据](../../output/drip-coffee-bubble-pump/drip-coffee-bubble-pump-revision-1-candidate.mechanics.json) · [字幕](subtitles.srt)
+正式候选为 1920×1080、16:9、30 fps、3742 帧、124.733 秒，SHA-256 `33b9fe34c6c5634c3c49397006d5bddc92d6eda79808e23c08d532a321e11abc`。H.264 与双声道 48 kHz AAC 全片解码通过，外置 SRT 与[归档字幕](../../output/drip-coffee-bubble-pump/subtitles.srt)逐字节一致。十个配置动作的区间通过 Blender 求值，末镜无求值配置。正式混音实测 −16.5 LUFS、真峰值 −2.7 dBTP。 [修订正式候选](../../output/drip-coffee-bubble-pump/drip-coffee-bubble-pump-revision-1-candidate.mp4) · [正式机械收据](../../output/drip-coffee-bubble-pump/drip-coffee-bubble-pump-revision-1-candidate.mechanics.json) · [字幕](subtitles.srt)
 
 从正式合成文件实际抽看 54 个时点，另将 2.2、9.7、51 和 100.15 秒缩至 384 像素宽复看。项目观众审核程序为该文件生成了取样材料。完整原速观看、主观实听、声音与画面配合及独立观众验收均为 UNKNOWN。 [观众审核材料](../../work/drip-coffee-bubble-pump/revision-1-verification/formal/video-review.json)
 

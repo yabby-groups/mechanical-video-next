@@ -109,3 +109,10 @@ output/narration-audition/neil-documentary-audition-v1/*
 *.3[gG]2
 *.3[gG][pP]
 *.3[gG][pP][pP]
+
+# Generated episode artifacts kept with their local deliveries.
+/productions/ibm-selectric-typeball/selectric-ii-*.jpg
+/productions/ibm-selectric-typeball/selectric-ii-core.blend
+/productions/hotend-visual-study/hotend-study.blend
+/productions/hotend-visual-study/v2/hotend-study-v2.blend
+/productions/drip-coffee-bubble-pump/subtitles.srt

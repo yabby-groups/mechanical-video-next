@@ -16,7 +16,7 @@ from mechanical_video_next import episode_evidence, pacing, video_review, visual
 from mechanical_video_next.audio_acceptance import decode_aac, verified_cosyvoice_sentence
 from mechanical_video_next.blender_runtime import BlenderFailure, blender_executable, run_blender
 from mechanical_video_next.director_audio import aac_hash, mux_picture
-from mechanical_video_next.remotion_build import VISUAL_SOURCES, render
+from mechanical_video_next.remotion_build import VISUAL_SOURCES, check_render_text, render
 from mechanical_video_next.visual_narrative import validate_graphic
 from mechanical_video_next.workflow import lock
 from .asset_import import asset_dependencies, prepare as prepare_asset, shot_records
@@ -29,6 +29,7 @@ FPS = 30
 MECHANICS_SCRIPT = ROOT / 'blender/episode_mechanics.py'
 QUALITY_SCRIPT = ROOT / 'blender/episode_quality.py'
 VISUAL_DEFAULTS_SCRIPT = ROOT / 'blender/episode_visual_defaults.py'
+VIEWER_TEXT_SCRIPT = ROOT / 'blender/episode_viewer_text.py'
 V7_CATALOG = ROOT / 'assets/audio/metadata/junge-theme-v7.json'
 
 CINEMATIC_SCRIPT = ROOT / 'blender/cinematic.py'
@@ -392,6 +393,19 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
         if mechanics is not None:
             started = monotonic()
             motion = cached_motion(verification, binding)
+            if motion is None and reviewer:
+                prior = picture_motion(path, current=True, draft=draft_step is not None)
+                prior_binding = (prior or {}).get('binding', {})
+                prior_rules = prior_binding.get('independent_relations', {})
+                # Blender evaluates relation names for the whole source shot.
+                # The authored windows are checked separately against those samples.
+                if (prior_rules.keys() == requirements.keys()
+                        and {k: v for k, v in prior_binding.items() if k != 'independent_relations'}
+                        == {k: v for k, v in binding.items() if k != 'independent_relations'}
+                        and episode_evidence.motion_covers(prior, requirements, 0, source_count, episode)):
+                    prior_directory = formal_picture / f"review-{digest(prior_binding)}"
+                    if cached_motion(prior_directory, prior_binding) == prior:
+                        motion, verification = prior, prior_directory
             # Older draft caches stored the witness next to the draft render.
             if motion is None and legacy_verification != verification:
                 legacy = cached_motion(legacy_verification, binding)
@@ -491,7 +505,8 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
                                                  args, picture, timeout=1800, reviewer=reviewer, tier=tier,
                                                  launcher=launcher)
                 else:
-                    result = run_blender(['--python-exit-code', '7', *prefix, '--python', scene, '--', *operands],
+                    result = run_blender(['--python-exit-code', '7', '--python', VIEWER_TEXT_SCRIPT,
+                                          *prefix, '--python', scene, '--', *operands],
                                          name=f'episode-{shot}',
                                          directory=picture / f'blender-{shot}-{uuid4().hex}', timeout=1800,
                                          progress_only=True)
@@ -600,7 +615,9 @@ def run_checked_scene(scene, phase, receipt, args, picture, *, timeout, reviewer
     try:
         prefix, operands = quality_command(tier, [*(reviewer or ()), scene, phase, receipt, *args],
                                            launcher=launcher)
-        result = run_blender(['--python-exit-code', '7', *prefix, '--python', script, '--', *operands],
+        text_guard = ['--python', VIEWER_TEXT_SCRIPT] if phase == 'render' else []
+        result = run_blender(['--python-exit-code', '7', *text_guard, *prefix,
+                              '--python', script, '--', *operands],
                              directory=picture / f'blender-{phase}-{uuid4().hex}', timeout=timeout,
                              progress_only=True)
         return verify_render_tier(result, tier)
@@ -1383,6 +1400,12 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
     local_preview = bool(preview_ids) or preview_range is not None
     joint_options = {'local_preview': True} if local_preview else {}
     document, cuts = load_joint_edit(episode, edit, **joint_options) if 'timeline' in edit else (None, edit['shots'])
+    check_render_text(cuts)
+    if document is not None:
+        for utterance in document['plan'].get('narration', ()):
+            captions = utterance.get('subtitles') or [
+                {'text': utterance.get('subtitle', utterance['text'])}]
+            check_render_text({'subtitle': ''.join(caption['text'] for caption in captions)})
     if sum((bool(preview_ids), preview_range is not None, preview_shots is not None)) > 1:
         raise ValueError('Choose one preview selector')
     if review_material and preview_shots != len(cuts):
@@ -1406,6 +1429,12 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
             raise ValueError('An episode needs original 3D shots for its mechanical content')
     if preview_shots is not None and not 1 <= preview_shots <= len(edit['shots']):
         raise ValueError('preview_shots must select a nonempty prefix of the episode')
+    if document is None:
+        if 'directed_timeline' in edit:
+            timeline = joint.read_input_json(episode / edit['directed_timeline'])
+            check_render_text(joint.cues(timeline))
+        else:
+            check_render_text({'narration': narration_blocks(episode, edit)})
     baseline = []
     if document is not None and edit_file not in (None, 'edit.json') and (episode / 'edit.json').is_file():
         original = json.loads((episode / 'edit.json').read_text(encoding='utf-8'))

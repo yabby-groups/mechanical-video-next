@@ -76,7 +76,6 @@ const Video:React.FC<Props> = p => {
     {!fullframe && <>
     {cue && <TextOverlay text={cue.text} layer='subtitle' profile={profile}/>}
     <div style={{position:'absolute',left:60,right:60,bottom:wide?48:73,height:4,background:'#243043'}}><div style={{height:4,width:`${100*frame/(p.duration*p.fps)}%`,background:'#78ddcd'}}/></div>
-    <div style={{position:'absolute',left:60,bottom:wide?14:35,color:'#78899d',fontSize:wide?19:21}}>教学装配 · 原理示意 · 非接触/受力仿真</div>
     </>}
   </AbsoluteFill>;
 };
