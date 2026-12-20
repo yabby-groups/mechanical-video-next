@@ -69,13 +69,6 @@ def load_profile(path=PROFILE):
 
 def controls(segment, engine):
     require_engine(engine)
-    if instruction := segment.get('channel_instruction'):
-        return {
-            'text': segment['text'],
-            'instruction': BASE_INSTRUCTION + ' ' + instruction + '<|endofprompt|>',
-            'speed': 1.0,
-            'builtin_frontend': True,
-        }, []
     # Keep free-form editorial notes separate from the model prompt and spoken text.
     delivery = PERFORMANCE.get(segment.get('emotion')) if segment.get('direct_performance') else None
     unsupported = ['freeform_delivery_style_not_mapped_for_cosyvoice3'] if segment.get('delivery_style') else []
@@ -234,8 +227,8 @@ class Synthesizer:
 
     def synthesize(self, segment, voice_profile, engine):
         args, unsupported = controls(segment, engine)
-        if not args['text'].strip() or '<|' in args['text']:
-            raise EngineError('Use spoken text without model control tokens')
+        if not args['text'].strip() or len(args['text']) > 600 or '<|' in args['text']:
+            raise EngineError('Use one spoken sentence without model control tokens')
         config = voice_profile['engines'][engine]
         try:
             model, reference, runtime = self.engine_identity(engine, config, voice_profile['processing'])
@@ -286,7 +279,7 @@ class Synthesizer:
             self.resources.callback(self.worker.close)
             self.worker_key = worker_key
         raw, trimmed, processed = (scratch / name for name in ('raw.wav', 'trim.wav', 'speech.wav'))
-        seed = int(digest([args['text'], take])[:8], 16) if args.get('builtin_frontend') else int(key[:8], 16)
+        seed = int(key[:8], 16)
         result = self.worker.request(dict(args=args, reference=str(reference), output=str(raw), seed=seed,
                                           sample_rate=config['sample_rate']))
         alignment = narration.silence_trim(raw, trimmed, profile)

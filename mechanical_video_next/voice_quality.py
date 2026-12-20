@@ -180,7 +180,7 @@ def phrase_observations(result, anchors):
     ]
 
 
-def recognize_audio(paths, config):
+def sensevoice(timeline, config):
     """Use a preinstalled, offline SenseVoiceSmall runtime."""
     from pathlib import Path
     import json
@@ -204,15 +204,10 @@ def recognize_audio(paths, config):
         payload = Path(directory) / 'observations.json'
         subprocess.run([
             str(runtime), *worker,
-            str(model), str(payload), *map(str, paths),
+            str(model), str(payload), *[str(joint.bound(row['audio'])) for row in timeline['speech']],
         ], check=True, timeout=config.get('timeout_seconds', 300),
             env=dict(os.environ, HF_HUB_OFFLINE='1', TRANSFORMERS_OFFLINE='1'))
-        return json.loads(payload.read_text())
-
-
-def sensevoice(timeline, config):
-    raw = recognize_audio([joint.bound(row['audio']) for row in timeline['speech']], config)
-    backend = config.get('backend', 'sherpa-onnx')
+        raw = json.loads(payload.read_text())
     direction = timeline['voice_direction']['segments']
     observations = {}
     for row, request, result in zip(timeline['speech'], direction, raw, strict=True):
