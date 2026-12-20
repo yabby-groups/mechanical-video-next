@@ -8,7 +8,18 @@ import time
 import traceback
 
 
-def initialize(model, device):
+def initialize(model, device, *, builtin_frontend=False):
+    if builtin_frontend:
+        # Keep the production text frontend independent of optional downloads.
+        optional = ('wetext', 'ttsfrd')
+        loaded = {name: sys.modules[name] for name in optional if name in sys.modules}
+        sys.modules.update(dict.fromkeys(optional))
+        try:
+            return initialize(model, device)
+        finally:
+            for name in optional:
+                sys.modules.pop(name)
+            sys.modules.update(loaded)
     import torch
     from cosyvoice.cli import cosyvoice
 
@@ -96,14 +107,15 @@ def main():
     tts = None
     for line in sys.stdin:
         try:
+            request = json.loads(line)
             load_time = 0.
             with redirect_stdout(sys.stderr):
                 if tts is None:
                     started = time.perf_counter()
-                    tts = initialize(model, device)
+                    tts = initialize(model, device, builtin_frontend=request['args'].get('builtin_frontend', False))
                     load_time = time.perf_counter() - started
                 started = time.perf_counter()
-                acoustic = infer(tts, json.loads(line))
+                acoustic = infer(tts, request)
                 seconds = time.perf_counter() - started
             peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
             response = dict(inference_seconds=seconds, initialization_seconds=load_time,

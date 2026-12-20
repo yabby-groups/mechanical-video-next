@@ -1188,7 +1188,11 @@ def assemble(episode, edit, pictures, speech, work, *, preview_shots=None,
                 if measured.get('actual_engine') == ENGINE:
                     voice_profile = load_profile()
                     processing = voice_profile['processing']
-                    utterances = {spec['id']: spec for spec in measured['plan']['narration']}
+                    from .channel_narration import BASIS, specs
+                    utterance_plan = measured['plan']
+                    utterance_specs = (specs(utterance_plan, voice_profile['channel_narration']['pronunciations'])
+                                       if measured.get('synthesis_basis') == BASIS else utterance_plan['narration'])
+                    utterances = {spec['id']: spec for spec in utterance_specs}
                     review['audio_playback']['verified_utterances'] = [
                         verified_cosyvoice_sentence(row, speech_audio, processing,
                                                     utterances[row['id']].get('spoken_text', row['text']),
@@ -1457,11 +1461,17 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
             measured = measure_joint_narration(episode, edit, timeline, assembly / 'narration.wav')
             if not measured.get('cache_hit'):
                 writejson(assembly / 'narration-timeline.json', measured)
-            words = measured['speech']
-            narration = ['\n'.join(row['text'] for row in words
-                                   if row['start_sample'] < slot['end_frame'] * joint.SAMPLES_PER_FRAME
-                                   and row['end_sample'] > slot['start_frame'] * joint.SAMPLES_PER_FRAME)
-                         for slot in slots]
+            from .channel_narration import BASIS
+            if measured.get('synthesis_basis') == BASIS:
+                # Review the authored claims for each picture window. Caption
+                # boundaries are measured separately from the recordings.
+                narration = ['\n'.join(joint.overlapping_texts(timeline, slot['id'])) for slot in slots]
+            else:
+                words = measured['speech']
+                narration = ['\n'.join(row['text'] for row in words
+                                       if row['start_sample'] < slot['end_frame'] * joint.SAMPLES_PER_FRAME
+                                       and row['end_sample'] > slot['start_frame'] * joint.SAMPLES_PER_FRAME)
+                             for slot in slots]
         selected = dict(edit, shots=cuts[:preview_shots])
         if visual_pipeline == 3:
             selected['visual_pipeline'] = visual_pipeline

@@ -7,7 +7,7 @@ import unittest
 from unittest.mock import patch
 import wave
 
-from mechanical_video_next import directed_narration as directed
+from mechanical_video_next import channel_narration, directed_narration as directed
 from mechanical_video_next import episode
 from mechanical_video_next import joint_timeline as joint
 from mechanical_video_next import remotion_build, voice_direction, voice_engines, voice_quality
@@ -128,6 +128,42 @@ class VoiceDirectorTests(unittest.TestCase):
 
     def direction(self, engine='cosyvoice3'):
         return voice_direction.plan_direction(self.plan, self.beats, self.profile, engine)
+
+    def test_channel_recording_preserves_original_and_only_retakes_bad_group(self):
+        lines = ['游标每格差0.05 mm。', '第7格对齐，就要加0.35 mm。', '换到IBM Selectric II的字球。']
+        plan = dict(frame_count=180, shots=[dict(id='wide', start_frame=0, end_frame=180)], actions=[],
+                    narration=[dict(id=f'line-{i}', text=line, start_frame=(i - 1) * 60,
+                                    deadline_frame=i * 60, knowledge_ids=['尺' if i < 3 else '字球'])
+                               for i, line in enumerate(lines, 1)])
+        good, bad = self.root / 'good.wav', self.root / 'bad.wav'
+        for path in (good, bad):
+            with wave.open(str(path), 'wb') as wav:
+                wav.setparams((1, 2, joint.SAMPLE_RATE, 0, 'NONE', 'not compressed'))
+                wav.writeframes(b'\x00\x10' * joint.SAMPLE_RATE)
+
+        def reading(text):
+            tokens = list(voice_quality.normalized(text))
+            return dict(tokens=tokens, seconds=[index * .025 for index in range(len(tokens))])
+
+        first = '游标每格差零点零五毫米。第七格对齐,就要加零点三五毫米。'
+        second = '换到IBM Selectric 二型的字球。'
+        cache = dict(inference=dict(speaker_reference_cosine=.8))
+        with (patch.object(voice_engines.Synthesizer, 'synthesize', side_effect=[
+                  (good, cache), (bad, cache), (good, cache)]) as synthesize,
+              patch.object(voice_quality, 'recognize_audio', side_effect=[
+                  [reading(first), reading('这段文字与旁白完全无关')], [reading(second)]]),
+              patch.object(voice_quality, 'measure_rhythm', return_value=dict(
+                  cues=[], internal_low_level_spans_seconds=[], han_per_active_second=5, han_characters=30))):
+            measured = channel_narration.record(plan, self.root / 'narration.wav', self.profile,
+                                                voice_engines.Synthesizer(), source_root=self.root)
+
+        requests = [item.args[0] for item in synthesize.call_args_list]
+        self.assertEqual([item['text'] for item in requests], [first, second, second])
+        self.assertEqual([item.get('take') for item in requests], [None, None, channel_narration.RECOVERY_TAKE])
+        self.assertEqual(measured['plan'], plan)
+        self.assertEqual([caption['text'] for row in measured['speech'] for caption in row['subtitles']], lines)
+        self.assertGreater(measured['speech'][0]['subtitles'][1]['offset_samples'], 0)
+        self.assertEqual(measured['speech'][1]['start_sample'], 120 * joint.SAMPLES_PER_FRAME)
 
     def test_story_defaults_and_anchor_validation(self):
         rows = self.direction()['segments']
@@ -310,7 +346,7 @@ class VoiceDirectorTests(unittest.TestCase):
         ref = self.root / 'reference.wav'
         identity = model, ref, {'reference_sha256': 'ref', 'weights_bytes': 1}
 
-        def generate(engine, config, model, reference, args, scratch, wav, key, runtime, processing):
+        def generate(engine, config, model, reference, args, scratch, wav, key, runtime, processing, *, take=None):
             wav.write_bytes(b'fixture PCM')
             return {'engine': engine, 'key': key, 'samples': 310, 'inference': {}, 'runtime': runtime}
 
@@ -332,7 +368,7 @@ class VoiceDirectorTests(unittest.TestCase):
         row = self.direction()['segments'][0]
         original = {'reference_sha256': 'reference-a', 'model_files': {'llm.pt': 'weights-v1'}}
 
-        def generate(engine, config, model, reference, args, scratch, wav, key, runtime, processing):
+        def generate(engine, config, model, reference, args, scratch, wav, key, runtime, processing, *, take=None):
             wav.write_bytes(b'fixture PCM')
             return dict(engine=engine, key=key, runtime=runtime)
 

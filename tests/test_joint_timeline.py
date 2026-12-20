@@ -8,7 +8,7 @@ from unittest.mock import patch
 import wave
 
 from mechanical_video_next import blueprint, episode, joint_timeline as joint, video_review, voice_direction
-from mechanical_video_next import voice_engines
+from mechanical_video_next import channel_narration, voice_engines
 
 
 class JointTimelineTests(unittest.TestCase):
@@ -71,7 +71,7 @@ class JointTimelineTests(unittest.TestCase):
         before = joint.binding(master)
         plan_before = copy.deepcopy(self.plan)
         self.files['Observe the valve'] = self.make_wave('overrun.wav', 16001)
-        with self.assertRaisesRegex(ValueError, 'Revise the dialogue'):
+        with self.assertRaisesRegex(ValueError, 'Give the complete recording more time'):
             self.measure()
         self.assertEqual(self.plan, plan_before)
         self.assertEqual(joint.binding(master), before)
@@ -97,8 +97,21 @@ class JointTimelineTests(unittest.TestCase):
         (self.root / 'edit.json').write_text(json.dumps(edit))
         output = self.root / 'film.mp4'
         output.with_suffix('.mechanics.json').write_text(json.dumps({'cut_points': [6, 23]}))
-        with patch.object(voice_engines.Synthesizer, 'synthesize',
-                          side_effect=lambda row, profile, engine: self.synthesize(row['text'])), \
+
+        def synthesize(row, profile, engine):
+            wav, cache = self.synthesize(row['text'])
+            return wav, dict(cache, inference={'speaker_reference_cosine': 0.9})
+
+        with patch.object(voice_engines.Synthesizer, 'synthesize', side_effect=synthesize), \
+                patch.object(channel_narration, 'validation_inputs', return_value={}), \
+                patch.object(channel_narration.voice_quality, 'measure_rhythm', return_value={
+                    'cues': [], 'internal_low_level_spans_seconds': [], 'han_per_active_second': None,
+                    'han_characters': 0,
+                }), \
+                patch.object(channel_narration.voice_quality, 'recognize_audio', return_value=[
+                    {'tokens': ['Observe', 'the', 'valve'], 'seconds': [0, .1, .15]},
+                    {'tokens': ['It', 'rises'], 'seconds': [0, .1]},
+                ]), \
                 patch.object(episode, 'picture_sources') as pictures, \
                 patch.object(episode, 'assemble', return_value=output) as assembly, \
                 patch.object(episode.pacing, 'producer_preview', return_value={}):
@@ -135,6 +148,8 @@ class JointTimelineTests(unittest.TestCase):
     def test_directed_recut_keeps_measured_takes_and_uses_local_action_source(self):
         source = self.root / 'motion.txt'
         self.plan['actions'][0]['source']['path'] = source.name
+        for segment in self.plan['narration']:
+            segment['subtitle_audio_sha256'] = joint.binding(self.files[segment['text']])['sha256']
         edit = {'voice_direction': 'direction.json'}
         profile = voice_engines.load_profile(joint.ROOT / 'config/voice-profile.json')
         beats = [{'story_purpose': 'Reveal the valve', 'segments': [

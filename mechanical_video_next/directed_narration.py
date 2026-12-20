@@ -113,40 +113,49 @@ def measure(plan, direction, profile, service, output, *, prior=None, segment_id
 
 
 def measure_production(plan, output, *, direction=None, beats=None, source_root=ROOT, receipt=None):
-    """Episode and Blueprint share one channel voice, direction and measured PCM clock."""
+    """Episode and Blueprint share one channel voice and a measured PCM clock."""
+    from . import channel_narration
+
     profile = load_profile()
-    if plan['narration'] and direction is None:
-        if beats is None:
-            beats = [{'story_purpose': '讲解画面中的机械关系',
-                      'segments': [
-                          {'segment_id': row['id'], 'emotion': 'curious'}
-                          if index == 0 and row['text'].endswith(('？', '?')) else {'segment_id': row['id']}
-                          for index, row in enumerate(plan['narration'])]}]
+    profile_hash = digest(profile)
+    if not plan['narration']:
+        return dict(joint.measure(plan, None, output, voice=profile['id'], source_root=source_root),
+                    actual_engine=ENGINE, voice_profile_sha256=profile_hash)
+    pinned = any('subtitle_audio_sha256' in spec for spec in plan['narration'])
+    directed = pinned or direction is not None or beats is not None
+    if directed and direction is None:
+        beats = beats or [{'story_purpose': '讲解画面中的机械关系',
+                           'segments': [{'segment_id': row['id']} for row in plan['narration']]}]
         direction = plan_direction(plan, beats, profile, ENGINE, source_root=source_root)
+    validation = None if directed else channel_narration.validation_inputs()
     if receipt is not None and receipt.is_file():
         try:
             previous = joint.receipt(plan, joint.binding(receipt))
-            # A subtitle-pinned take keeps its recorded PCM when the synthesis
-            # device changes. The voice, reference and processing still match.
-            pinned = bool(plan['narration']) and all(
-                spec.get('subtitle_audio_sha256') == row['audio']['sha256']
-                and cosyvoice_channel_matches(row['cache'], profile, pinned=True)
-                for spec, row in zip(plan['narration'], previous['speech'], strict=True))
-            if (joint.bound(previous['narration_audio']) == output.resolve()
-                    and previous['actual_engine'] == ENGINE
-                    and (previous['voice_profile_sha256'] == digest(profile) or pinned)
-                    and previous.get('voice_direction') == direction):
-                if direction is not None:
+            if joint.bound(previous['narration_audio']) == output.resolve():
+                if (not directed and previous.get('synthesis_basis') == channel_narration.BASIS
+                        and previous['voice_profile_sha256'] == profile_hash
+                        and previous.get('channel_validation') == validation
+                        and previous['actual_engine'] == ENGINE):
+                    with Synthesizer() as service:
+                        runtime = service.engine_identity(ENGINE, profile['engines'][ENGINE], profile['processing'])[2]
+                    if all(row['cache']['runtime'] == runtime for row in previous['speech']):
+                        return dict(previous, cache_hit=True)
+                if (directed and previous.get('actual_engine') == ENGINE
+                        and previous.get('voice_direction') == direction
+                        and (previous['voice_profile_sha256'] == profile_hash or (
+                            all('subtitle_audio_sha256' in row for row in plan['narration'])
+                            and all(cosyvoice_channel_matches(row['cache'], profile, pinned=True)
+                                    for row in previous['speech'])))):
                     validate(direction, plan, profile, source_root=source_root)
-                return dict(previous, cache_hit=True)
+                    return dict(previous, cache_hit=True)
         except (OSError, ValueError, KeyError, TypeError, wave.Error):
             pass
-    if not plan['narration']:
-        return dict(joint.measure(plan, None, output, voice=profile['id'], source_root=source_root),
-                    actual_engine=ENGINE, voice_profile_sha256=digest(profile))
     with Synthesizer(diagnostics=output.parent / 'voice-diagnostics') as service:
-        return measure(plan, direction, profile, service, output, source_root=source_root,
-                       retake_outliers=True)
+        if directed:
+            return measure(plan, direction, profile, service, output, source_root=source_root,
+                           retake_outliers=True)
+        measured = channel_narration.record(plan, output, profile, service, source_root=source_root)
+    return dict(measured, voice_profile_sha256=profile_hash, channel_validation=validation)
 
 
 def excerpt(source, first, last):

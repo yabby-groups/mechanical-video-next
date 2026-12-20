@@ -233,7 +233,7 @@ def measure(plan, sentence, output, *, directed_sentence=None, voice='Neil', sou
             need = (stop - start) / SAMPLE_RATE
             budget = (row['deadline_frame'] - row['start_frame']) / FPS
             raise ValueError(f'{row["id"]}: measured speech takes {need:.3f}s in a {budget:.3f}s slot. '
-                             'Revise the dialogue or explicitly re-edit the joint timeline.')
+                             'Give the complete recording more time in the joint edit.')
         subtitles = row.get('subtitles', [{'text': subtitle, 'offset_samples': 0}])
         if (not isinstance(subtitles, list) or not subtitles
                 or any(not isinstance(item, dict) or not isinstance(item.get('text'), str)
@@ -271,7 +271,10 @@ def measure(plan, sentence, output, *, directed_sentence=None, voice='Neil', sou
 
 def receipt(plan, ref, *, directed=False):
     data = read_input_json(bound(ref))
-    pauses = [(0, 0)] * len(plan['narration'])
+    from .channel_narration import BASIS, specs
+    continuous = data.get('synthesis_basis') == BASIS
+    expected = specs(plan, {}) if continuous else plan['narration']
+    pauses = [(0, 0)] * len(expected)
     if directed or (data.get('actual_engine') == 'cosyvoice3' and plan['narration']):
         from .voice_direction import require_engine
         requests = data['voice_direction']['segments']
@@ -283,27 +286,35 @@ def receipt(plan, ref, *, directed=False):
                 raise ValueError('Measured speech must come from CosyVoice throughout the track')
         elif data['actual_engine'] != 'neil':
             require_engine(data['actual_engine'])
-        if [row['segment_id'] for row in requests] != [
-                row['id'] for row in plan['narration']]:
+        if [row['segment_id'] for row in requests] != [row['id'] for row in expected]:
             raise ValueError('Directed receipt differs from the approved narration')
         if data.get('synthesis_basis') != 'archived original Neil PCM':
             pauses = [(row['pause_before_ms'] * 48, row['pause_after_ms'] * 48) for row in requests]
     source = bound(data['narration_audio'])
     if (data.get('plan') != plan or (data.get('actual_engine') != 'cosyvoice3' and data.get('voice') != 'Neil' and not directed)
-            or len(data['speech']) != len(plan['narration'])
+            or len(data['speech']) != len(expected)
             or pcm_frames(source) != plan['frame_count'] * SAMPLES_PER_FRAME):
         raise ValueError('Measured speech timeline differs from the approved joint plan')
     cursor = 0
     with wave.open(str(source), 'rb') as master:
-        for spec, clip, (before, after) in zip(plan['narration'], data['speech'], pauses, strict=True):
+        for spec, clip, (before, after) in zip(expected, data['speech'], pauses, strict=True):
             start = spec['start_frame'] * SAMPLES_PER_FRAME + before
             wav = bound(clip['audio'])
             length = pcm_frames(wav)
             stop = start + length
+            subtitles = clip.get('subtitles', [{'text': clip['subtitle'], 'offset_samples': 0}])
+            if continuous:
+                offsets = [part['offset_samples'] for part in subtitles]
+                if (before or after or not offsets or offsets[0] != 0
+                        or any(type(offset) is not int for offset in offsets)
+                        or offsets != sorted(set(offsets)) or offsets[-1] >= length
+                        or ''.join(part['text'] for part in subtitles) != spec['text']):
+                    raise ValueError('Continuous captions differ from the approved narration or recording')
+            elif subtitles != spec.get('subtitles', [{'text': spec.get('subtitle', spec['text']),
+                                                     'offset_samples': 0}]):
+                raise ValueError('Measured subtitles differ from the plan')
             if (clip['id'] != spec['id'] or clip['text'] != spec['text']
                     or clip['subtitle'] != spec.get('subtitle', spec['text'])
-                    or clip.get('subtitles', [{'text': clip['subtitle'], 'offset_samples': 0}])
-                    != spec.get('subtitles', [{'text': spec.get('subtitle', spec['text']), 'offset_samples': 0}])
                     or spec.get('subtitle_audio_sha256', clip['audio']['sha256']) != clip['audio']['sha256']
                     or clip['start_sample'] != start or clip['end_sample'] != stop
                     or start < cursor or min(before, after) < 0

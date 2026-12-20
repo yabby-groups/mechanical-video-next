@@ -289,7 +289,7 @@ def compare_waveforms(master_path, samples, channels, measured, expected_samples
             )}
 
 
-def verify_speech_silence(master, speech):
+def verify_speech_silence(master, speech, *, limit=SILENCE_LIMIT):
     with wave.open(str(master), 'rb') as wav:
         for row in speech:
             start, end = row['samples']
@@ -298,7 +298,7 @@ def verify_speech_silence(master, speech):
             for offset in range(start, end, joint.SAMPLE_RATE // 100):
                 pcm = wav_samples(wav, min(joint.SAMPLE_RATE // 100, end - offset))
                 quiet = quiet + len(pcm) if max(map(abs, pcm)) < 32768 * SILENCE_LEVEL else 0
-                if quiet >= SILENCE_LIMIT:
+                if quiet >= limit:
                     raise ValueError(f'Unexpected silence inside utterance {row["id"]} near {offset / joint.SAMPLE_RATE:.3f}s')
 
 
@@ -533,11 +533,17 @@ def verify(timeline, blueprint):
     inputs.extend(mix_inputs)
     inputs.extend(build_inputs)
     inputs.append(verify_composed_track(props, binding(track)))
+    from .channel_narration import BASIS, specs
+    continuous = cosyvoice and measured.get('synthesis_basis') == BASIS
+    spoken_specs = (specs(plan, voice['channel_narration']['pronunciations'])
+                    if continuous else plan['narration'])
     speech = [
         verified_cosyvoice_sentence(row, narration, profile, spec.get('spoken_text', spec['text']), voice=voice)
         if cosyvoice else verified_sentence(row, narration, profile)
-        for row, spec in zip(measured['speech'], plan['narration'], strict=True)]
-    verify_speech_silence(master, speech)
+        for row, spec in zip(measured['speech'], spoken_specs, strict=True)]
+    silence_limit = (round(voice['channel_narration']['max_internal_silence_seconds'] * joint.SAMPLE_RATE)
+                     if continuous else SILENCE_LIMIT)
+    verify_speech_silence(master, speech, limit=silence_limit)
     comparison = compare_waveforms(track, samples, identity['audio_pcm_format']['channels'], measured,
                                    sample_count, mix=bool(mix_inputs))
     levels = narration.measure_loudness(final, profile)
@@ -568,7 +574,7 @@ def verify(timeline, blueprint):
     return dict(identity, **comparison, media_sha256=media['sha256'], verified_sample_range=[0, sample_count],
                 integrated_lufs=float(levels['input_i']), reference_loudness_lufs=reference_lufs,
                 true_peak_dbtp=float(levels['input_tp']),
-                silence_threshold_dbfs=-48, silence_limit_seconds=SILENCE_LIMIT / joint.SAMPLE_RATE,
+                silence_threshold_dbfs=-48, silence_limit_seconds=silence_limit / joint.SAMPLE_RATE,
                 subtitle_sync='measured utterance intervals',
                 mix_check={'stem_count': len(mix['stems']) if mix_inputs else 0,
                            'minimum_speech_to_mix_db': MIN_MIX_MARGIN_DB if mix_inputs else None,

@@ -277,34 +277,30 @@
       },
       {
         "id": "line-04",
-        "text": "两边的大轮，都是七十齿。",
+        "text": "两边的大轮都是七十齿。",
         "start_frame": 357,
         "deadline_frame": 474,
         "knowledge_ids": [
           "comparison"
-        ],
-        "spoken_text": "两边的大轮都是七十齿。"
+        ]
       },
       {
         "id": "line-05",
-        "text": "先看左边。黄齿第一次碰到零号。",
-        "start_frame": 480,
+        "text": "先看左边，黄齿第一次碰到零号。",
+        "start_frame": 491,
         "deadline_frame": 579,
         "knowledge_ids": [
           "steps"
-        ],
-        "spoken_text": "先看左边，黄齿第一次碰到零号。"
+        ]
       },
       {
         "id": "line-06",
-        "text": "小轮每转一圈，大轮就走二十二格。",
+        "text": "小轮转一整圈，大轮就前进二十二格。",
         "start_frame": 583,
         "deadline_frame": 729,
         "knowledge_ids": [
           "steps"
-        ],
-        "spoken_text": "小轮转一整圈，大轮就前进二十二格。",
-        "subtitle": "小轮转一整圈，大轮就前进二十二格。"
+        ]
       },
       {
         "id": "line-07",
@@ -318,7 +314,7 @@
       {
         "id": "line-08",
         "text": "步长是偶数，隔着的那一半永远轮不到。",
-        "start_frame": 869,
+        "start_frame": 859,
         "deadline_frame": 982,
         "knowledge_ids": [
           "coverage"
@@ -326,14 +322,12 @@
       },
       {
         "id": "line-09",
-        "text": "换成二十三，每次都跨到另一组。",
+        "text": "换成二十三齿，每次都跨到另一组。",
         "start_frame": 988,
         "deadline_frame": 1111,
         "knowledge_ids": [
           "coverage"
-        ],
-        "spoken_text": "换成二十三齿，每次都跨到另一组。",
-        "subtitle": "换成二十三齿，每次都跨到另一组。"
+        ]
       },
       {
         "id": "line-10",
@@ -382,13 +376,12 @@
       },
       {
         "id": "line-15",
-        "text": "再看马达。小轮更大了，轴距也得加。",
-        "start_frame": 1740,
+        "text": "再看马达，小轮更大了，轴距也得加。",
+        "start_frame": 1767,
         "deadline_frame": 1870,
         "knowledge_ids": [
           "mount"
-        ],
-        "spoken_text": "再看马达，小轮更大了，轴距也得加。"
+        ]
       },
       {
         "id": "line-16",
@@ -403,16 +396,15 @@
         "id": "line-17",
         "text": "二十二齿用左边的孔，二十三齿用右边。",
         "start_frame": 2044,
-        "deadline_frame": 2215,
+        "deadline_frame": 2211,
         "knowledge_ids": [
           "mount"
-        ],
-        "spoken_text": "二十二齿用左边的孔，二十三齿用右边。"
+        ]
       },
       {
         "id": "line-18",
         "text": "同样的马达转速，大轮现在转得快一点。",
-        "start_frame": 2225,
+        "start_frame": 2211,
         "deadline_frame": 2345,
         "knowledge_ids": [
           "road"
@@ -440,7 +432,7 @@
         "id": "line-21",
         "text": "想换齿，先查这台车的齿比表。选好齿数，再选孔。",
         "start_frame": 2585,
-        "deadline_frame": 2739,
+        "deadline_frame": 2750,
         "knowledge_ids": [
           "road"
         ]

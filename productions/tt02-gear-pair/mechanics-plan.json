@@ -30,7 +30,7 @@
       "kind": "exterior",
       "basis": "展示田宫 TT-02 底盘和盖下马达与中央传动齿轮所在位置。"
     },
-    "5598bdb9bc457df43945f8e1bc3734b598040698deefc239ed945d6481085251": {
+    "2d08a0a6220c6976885fe149038ff46148850f8aeb76fc809638c5c2fc4663a3": {
       "kind": "core",
       "relations": {
         "mesh_rotation": {
@@ -124,7 +124,7 @@
         }
       }
     },
-    "bbae928e56a6f322068a5f0728549b1970ef702b7ab56fdcb58a5a23fb784867": {
+    "31220ea062f798e8d6a632dc6ecd459fa69c39630c2995f560356fd239f07e77": {
       "kind": "core",
       "relations": {
         "mesh_rotation": {
@@ -205,7 +205,7 @@
         }
       }
     },
-    "f71fca996705bb5864e2c49f963294bbcf710f1e7fd504369753f52458d085a5": {
+    "215d25c4fc146a82b50f60af6c516d4b944c513bd5ac7b1ada1da2ab9c0541c1": {
       "kind": "core",
       "relations": {
         "spur_coverage": {
@@ -299,7 +299,7 @@
         }
       }
     },
-    "38a9653137e79a0b918891ce90947ddb72290fa1d79b8f6d4e0b33572512c4d8": {
+    "77b4833600fca5e91b912883171fad8c7c569ed9bb117fe6fc1cd835cb41aea7": {
       "kind": "core",
       "relations": {
         "mounts": {
@@ -429,6 +429,87 @@
                 "teeth_23": [
                   68.999,
                   69.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "9572be8fbce2f1c93ea95ea83c46467b556bcfa4bb5c29115ffbbfedb3f0ebb4": {
+      "kind": "core",
+      "relations": {
+        "mesh_rotation": {
+          "channels": [
+            "teeth_22",
+            "turns_22"
+          ],
+          "events": [
+            {
+              "window": [
+                0,
+                80
+              ],
+              "hold_frames": 30,
+              "ranges": {
+                "turns_22": [
+                  -0.001,
+                  0.001
+                ],
+                "teeth_22": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                151,
+                180
+              ],
+              "hold_frames": 20,
+              "ranges": {
+                "turns_22": [
+                  0.999,
+                  1.001
+                ],
+                "teeth_22": [
+                  21.999,
+                  22.001
+                ]
+              }
+            },
+            {
+              "window": [
+                241,
+                251
+              ],
+              "hold_frames": 6,
+              "ranges": {
+                "turns_22": [
+                  1.999,
+                  2.001
+                ],
+                "teeth_22": [
+                  43.999,
+                  44.001
+                ]
+              }
+            },
+            {
+              "window": [
+                310,
+                360
+              ],
+              "hold_frames": 20,
+              "ranges": {
+                "turns_22": [
+                  2.999,
+                  3.001
+                ],
+                "teeth_22": [
+                  65.999,
+                  66.001
                 ]
               }
             }

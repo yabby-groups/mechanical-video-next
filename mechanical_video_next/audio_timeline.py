@@ -56,7 +56,7 @@ def prepare(task, script, env_file=None):
             direction = shared / 'audio_intent.json'
             writejson(direction, music_plan)
         result = measure_production(plan, shared / 'narration.wav', beats=content.get('voice_beats'),
-                                    direction=content.get('voice_direction'))
+                                    direction=content.get('voice_direction'), receipt=shared / 'timeline.json')
         result['task_id'] = data['id']
         result['script'] = joint_timeline.binding(script)
         if director_audio.enabled(data):
