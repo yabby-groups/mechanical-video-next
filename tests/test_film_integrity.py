@@ -116,7 +116,7 @@ class FilmIntegrityTests(unittest.TestCase):
 
     def test_overlong_measured_speech_does_not_change_approved_cut(self):
         utterance = self.wav('overrun', .41)
-        with self.assertRaisesRegex(ValueError, 'Revise the dialogue'):
+        with self.assertRaisesRegex(ValueError, 'Give the complete recording more time in the joint edit'):
             joint.measure(self.plan, lambda text: (utterance, {}), self.root / 'master.wav')
         self.assertFalse((self.root / 'master.wav').exists())
 
