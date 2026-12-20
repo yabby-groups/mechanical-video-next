@@ -159,11 +159,49 @@ class VoiceDirectorTests(unittest.TestCase):
         self.assertIn('pronunciation_override_not_mapped_for_cosyvoice3', unsupported)
         self.assertIn('word_emphasis_not_mapped_for_cosyvoice3', unsupported)
         self.assertNotIn('performance_instruction_not_applied', unsupported)
+        for emotion in ('neutral', 'surprised'):
+            mapped, unsupported = voice_engines.controls(dict(row, emotion=emotion), 'cosyvoice3')
+            self.assertIn(voice_engines.PERFORMANCE[emotion], mapped['instruction'])
+            self.assertNotIn('performance_instruction_not_applied', unsupported)
         cosy, unsupported = voice_engines.controls(dict(row, direct_performance=False), 'cosyvoice3')
         self.assertEqual(cosy['instruction'], 'You are a helpful assistant.<|endofprompt|>')
         self.assertIn('performance_instruction_not_applied', unsupported)
         with self.assertRaisesRegex(ValueError, 'Neil is archived'):
             voice_engines.controls(row, 'neil')
+
+    @unittest.skipUnless(shutil.which('ffmpeg'), 'requires FFmpeg')
+    def test_production_retries_measured_gap_once_and_keeps_pinned_recording(self):
+        text = '两边大轮都有七十颗齿'
+        sound = b'\x00\x20\x00\xe0' * 28800
+        clean = self.root / 'clean.wav'
+        hesitant = self.root / 'hesitant.wav'
+        for path, gap in ((clean, b''), (hesitant, bytes(2 * 38400))):
+            with wave.open(str(path), 'wb') as wav:
+                wav.setparams((1, 2, 48000, 0, 'NONE', 'not compressed'))
+                wav.writeframes(sound + gap + sound)
+
+        request = dict(self.direction()['segments'][0], text=text, pause_before_ms=0, pause_after_ms=0)
+        spec = {'start_frame': 0, 'deadline_frame': 120}
+        primary, alternate = (hesitant, {'key': 'first'}), (clean, {'key': 'second'})
+        with patch.object(voice_engines.Synthesizer, 'synthesize', side_effect=[primary, alternate]) as synth:
+            with voice_engines.Synthesizer() as service:
+                path, receipt = directed.production_take(service, request, self.profile, 'cosyvoice3', spec)
+        self.assertEqual(path, clean)
+        self.assertEqual(synth.call_count, 2)
+        self.assertEqual(synth.call_args.args[0]['speaking_rate'], request['speaking_rate'])
+        original = receipt['rhythm_retry']['original']['rhythm']
+        self.assertEqual(original['pcm_seconds'], 3.2)
+        self.assertAlmostEqual(original['active_estimate_seconds'], 2.4, places=3)
+        self.assertIn('pronounced_internal_gap', original['cues'])
+        self.assertIsNone(voice_quality.measure_rhythm(clean, 'TT-02用了70齿')['han_per_pcm_second'])
+
+        for slot, expected_calls in ((dict(spec, subtitle_audio_sha256='pinned'), 1),
+                                     (dict(spec, deadline_frame=60), 2)):
+            with patch.object(voice_engines.Synthesizer, 'synthesize', side_effect=[primary, alternate]) as synth:
+                with voice_engines.Synthesizer() as service:
+                    path, _ = directed.production_take(service, request, self.profile, 'cosyvoice3', slot)
+            self.assertEqual(synth.call_count, expected_calls)
+            self.assertEqual(path, hesitant)
 
     def test_episode_blocks_disclaimer_before_synthesis(self):
         edit = self.root / 'edit.json'

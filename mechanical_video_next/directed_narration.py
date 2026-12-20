@@ -13,7 +13,7 @@ from . import joint_timeline as joint
 from .audio_acceptance import cosyvoice_channel_matches
 from .voice_direction import ENGINES, plan_direction, require_engine, validate
 from .voice_engines import ENGINE, EngineError, Synthesizer, load_profile
-from .voice_quality import measure_quality, sensevoice
+from .voice_quality import measure_quality, measure_rhythm, sensevoice
 from .workflow import lock
 
 
@@ -30,8 +30,40 @@ def same_voice_runtime(current, previous):
             == {k: v for k, v in previous.items() if k not in code})
 
 
+def production_take(service, request, profile, engine, spec):
+    wav, cache = service.synthesize(request, profile, engine)
+    rhythm = measure_rhythm(wav, request['text'])
+    if not rhythm['cues'] or 'subtitle_audio_sha256' in spec:
+        return wav, dict(cache, rhythm=rhythm)
+
+    # Make one natural retake at the same requested speed. Never time-stretch
+    # or switch speakers here. Pinned subtitles keep their original samples.
+    take = request.get('take', '')
+    audit = {'original': {'key': cache.get('key'), 'rhythm': rhythm}}
+    try:
+        alternate, alternate_cache = service.synthesize(
+            dict(request, take=f'{take}/rhythm-retake-v1'), profile, engine)
+    except EngineError as error:
+        audit.update(selected='original', retake_error=str(error))
+        return wav, dict(cache, rhythm=rhythm, rhythm_retry=audit)
+
+    alternate_rhythm = measure_rhythm(alternate, request['text'])
+    budget = ((spec['deadline_frame'] - spec['start_frame']) * joint.SAMPLES_PER_FRAME
+              - (request['pause_before_ms'] + request['pause_after_ms']) * 48)
+    audit['alternate'] = {'key': alternate_cache.get('key'), 'rhythm': alternate_rhythm}
+    if (joint.pcm_frames(alternate) <= budget
+            and (not alternate_rhythm['cues'] or
+                 (joint.pcm_frames(wav) > budget and
+                  'near_silent_pcm' not in alternate_rhythm['cues'] and
+                  len(alternate_rhythm['cues']) < len(rhythm['cues'])))):
+        audit['selected'] = 'alternate'
+        return alternate, dict(alternate_cache, rhythm=alternate_rhythm, rhythm_retry=audit)
+    audit['selected'] = 'original'
+    return wav, dict(cache, rhythm=rhythm, rhythm_retry=audit)
+
+
 def measure(plan, direction, profile, service, output, *, prior=None, segment_id=None,
-            source_root=ROOT):
+            source_root=ROOT, retake_outliers=False):
     validate(direction, plan, profile, source_root=source_root)
     rows = {row['segment_id']: row for row in direction['segments']}
     selected = next(iter(rows.values()))['selected_tts']
@@ -66,7 +98,11 @@ def measure(plan, direction, profile, service, output, *, prior=None, segment_id
             text = spec.get('spoken_text', spec['text'])
             if not isinstance(text, str) or not text.strip():
                 raise ValueError('Invalid spoken text: ' + spec['id'])
-            wav, cache = service.synthesize(dict(row, text=text), profile, selected)
+            request = dict(row, text=text)
+            if retake_outliers:
+                wav, cache = production_take(service, request, profile, selected, spec)
+            else:
+                wav, cache = service.synthesize(request, profile, selected)
         return wav, cache, row['pause_before_ms'] * 48, row['pause_after_ms'] * 48
 
     started = monotonic()
@@ -109,7 +145,8 @@ def measure_production(plan, output, *, direction=None, beats=None, source_root=
         return dict(joint.measure(plan, None, output, voice=profile['id'], source_root=source_root),
                     actual_engine=ENGINE, voice_profile_sha256=digest(profile))
     with Synthesizer(diagnostics=output.parent / 'voice-diagnostics') as service:
-        return measure(plan, direction, profile, service, output, source_root=source_root)
+        return measure(plan, direction, profile, service, output, source_root=source_root,
+                       retake_outliers=True)
 
 
 def excerpt(source, first, last):

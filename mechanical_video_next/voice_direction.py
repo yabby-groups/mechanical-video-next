@@ -152,5 +152,5 @@ def review_cues(direction):
         cues.append('惊讶或兴奋密度偏高，复核剧情是否有足够的发现或转折。')
     for left, right in zip(direction['segments'], direction['segments'][1:]):
         if abs(left['speaking_rate'] - right['speaking_rate']) > .12:
-            cues.append(f'{left["segment_id"]} → {right["segment_id"]} 的导演语速变化超过 0.12×。')
+            cues.append(f'{left["segment_id"]} → {right["segment_id"]} 的模型语速设置相差超过 0.12×。')
     return cues

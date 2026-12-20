@@ -30,7 +30,9 @@ COSY_SOURCE = 'cosyvoice/cli/cosyvoice.py'
 LEGACY_ENGINE_SOURCE = '9dec6935e603fb1ed9b6aca528af299cc0ab5826d86c4ba49c61775736f36592'
 BASE_INSTRUCTION = 'You are a helpful assistant.'
 PERFORMANCE = {
+    'neutral': '请用自然的中文口语平稳讲述，短语连贯，按意思停顿。',
     'curious': '请用自然、好奇的口吻提问，语气轻快。',
+    'surprised': '请自然地说出这个意外的发现，语气略带惊讶，保持叙述连贯。',
     'explanatory': '请像当面聊天一样自然地解释，连贯地说。',
     'reflective': '请像在提醒身边的人一样，语气亲切自然。',
 }
@@ -67,6 +69,13 @@ def load_profile(path=PROFILE):
 
 def controls(segment, engine):
     require_engine(engine)
+    if instruction := segment.get('channel_instruction'):
+        return {
+            'text': segment['text'],
+            'instruction': BASE_INSTRUCTION + ' ' + instruction + '<|endofprompt|>',
+            'speed': 1.0,
+            'builtin_frontend': True,
+        }, []
     # Keep free-form editorial notes separate from the model prompt and spoken text.
     delivery = PERFORMANCE.get(segment.get('emotion')) if segment.get('direct_performance') else None
     unsupported = ['freeform_delivery_style_not_mapped_for_cosyvoice3'] if segment.get('delivery_style') else []
@@ -225,8 +234,8 @@ class Synthesizer:
 
     def synthesize(self, segment, voice_profile, engine):
         args, unsupported = controls(segment, engine)
-        if not args['text'].strip() or len(args['text']) > 600 or '<|' in args['text']:
-            raise EngineError('Use one spoken sentence without model control tokens')
+        if not args['text'].strip() or '<|' in args['text']:
+            raise EngineError('Use spoken text without model control tokens')
         config = voice_profile['engines'][engine]
         try:
             model, reference, runtime = self.engine_identity(engine, config, voice_profile['processing'])
@@ -277,7 +286,7 @@ class Synthesizer:
             self.resources.callback(self.worker.close)
             self.worker_key = worker_key
         raw, trimmed, processed = (scratch / name for name in ('raw.wav', 'trim.wav', 'speech.wav'))
-        seed = int(key[:8], 16)
+        seed = int(digest([args['text'], take])[:8], 16) if args.get('builtin_frontend') else int(key[:8], 16)
         result = self.worker.request(dict(args=args, reference=str(reference), output=str(raw), seed=seed,
                                           sample_rate=config['sample_rate']))
         alignment = narration.silence_trim(raw, trimmed, profile)

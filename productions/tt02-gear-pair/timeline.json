@@ -278,34 +278,38 @@
       {
         "id": "line-04",
         "text": "两边的大轮，都是七十齿。",
-        "start_frame": 338,
-        "deadline_frame": 443,
+        "start_frame": 357,
+        "deadline_frame": 474,
         "knowledge_ids": [
           "comparison"
-        ]
+        ],
+        "spoken_text": "两边的大轮都是七十齿。"
       },
       {
         "id": "line-05",
         "text": "先看左边。黄齿第一次碰到零号。",
         "start_frame": 480,
-        "deadline_frame": 560,
+        "deadline_frame": 579,
         "knowledge_ids": [
           "steps"
-        ]
+        ],
+        "spoken_text": "先看左边，黄齿第一次碰到零号。"
       },
       {
         "id": "line-06",
         "text": "小轮每转一圈，大轮就走二十二格。",
-        "start_frame": 566,
-        "deadline_frame": 707,
+        "start_frame": 583,
+        "deadline_frame": 729,
         "knowledge_ids": [
           "steps"
-        ]
+        ],
+        "spoken_text": "小轮转一整圈，大轮就前进二十二格。",
+        "subtitle": "小轮转一整圈，大轮就前进二十二格。"
       },
       {
         "id": "line-07",
         "text": "零、二十二、四十四、六十六。",
-        "start_frame": 748,
+        "start_frame": 737,
         "deadline_frame": 827,
         "knowledge_ids": [
           "steps"
@@ -323,11 +327,13 @@
       {
         "id": "line-09",
         "text": "换成二十三，每次都跨到另一组。",
-        "start_frame": 1001,
-        "deadline_frame": 1070,
+        "start_frame": 988,
+        "deadline_frame": 1111,
         "knowledge_ids": [
           "coverage"
-        ]
+        ],
+        "spoken_text": "换成二十三齿，每次都跨到另一组。",
+        "subtitle": "换成二十三齿，每次都跨到另一组。"
       },
       {
         "id": "line-10",
@@ -377,11 +383,12 @@
       {
         "id": "line-15",
         "text": "再看马达。小轮更大了，轴距也得加。",
-        "start_frame": 1735,
-        "deadline_frame": 1866,
+        "start_frame": 1740,
+        "deadline_frame": 1870,
         "knowledge_ids": [
           "mount"
-        ]
+        ],
+        "spoken_text": "再看马达，小轮更大了，轴距也得加。"
       },
       {
         "id": "line-16",
@@ -395,11 +402,12 @@
       {
         "id": "line-17",
         "text": "二十二齿用左边的孔，二十三齿用右边。",
-        "start_frame": 2008,
+        "start_frame": 2044,
         "deadline_frame": 2215,
         "knowledge_ids": [
           "mount"
-        ]
+        ],
+        "spoken_text": "二十二齿用左边的孔，二十三齿用右边。"
       },
       {
         "id": "line-18",

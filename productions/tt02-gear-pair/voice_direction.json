@@ -59,7 +59,7 @@
     {
       "segment_id": "line-04",
       "text": "两边的大轮，都是七十齿。",
-      "speaking_rate": 1.05,
+      "speaking_rate": 1.04,
       "emotion": "neutral",
       "emotion_intensity": 0.32,
       "emphasis_words": [],
@@ -72,12 +72,13 @@
       "pause_after_ms": 0,
       "review_required": true,
       "direct_performance": true,
-      "target_duration_ms": 3500
+      "target_duration_ms": 3900,
+      "take": "tt02-rhythm-20261220"
     },
     {
       "segment_id": "line-05",
       "text": "先看左边。黄齿第一次碰到零号。",
-      "speaking_rate": 1.05,
+      "speaking_rate": 1.0,
       "emotion": "neutral",
       "emotion_intensity": 0.32,
       "emphasis_words": [],
@@ -90,12 +91,13 @@
       "pause_after_ms": 0,
       "review_required": true,
       "direct_performance": true,
-      "target_duration_ms": 2666
+      "target_duration_ms": 3300,
+      "take": "tt02-rhythm-20261220"
     },
     {
       "segment_id": "line-06",
       "text": "小轮每转一圈，大轮就走二十二格。",
-      "speaking_rate": 1.05,
+      "speaking_rate": 1.04,
       "emotion": "neutral",
       "emotion_intensity": 0.32,
       "emphasis_words": [],
@@ -108,7 +110,8 @@
       "pause_after_ms": 0,
       "review_required": true,
       "direct_performance": true,
-      "target_duration_ms": 4700
+      "target_duration_ms": 4866,
+      "take": "tt02-rhythm-retake-20261220"
     },
     {
       "segment_id": "line-07",
@@ -126,7 +129,7 @@
       "pause_after_ms": 0,
       "review_required": true,
       "direct_performance": true,
-      "target_duration_ms": 2633
+      "target_duration_ms": 3000
     },
     {
       "segment_id": "line-08",
@@ -149,7 +152,7 @@
     {
       "segment_id": "line-09",
       "text": "换成二十三，每次都跨到另一组。",
-      "speaking_rate": 1.05,
+      "speaking_rate": 1.0,
       "emotion": "surprised",
       "emotion_intensity": 0.32,
       "emphasis_words": [],
@@ -162,7 +165,8 @@
       "pause_after_ms": 0,
       "review_required": true,
       "direct_performance": true,
-      "target_duration_ms": 2300
+      "target_duration_ms": 4100,
+      "take": "tt02-rhythm-retake-20261220"
     },
     {
       "segment_id": "line-10",
@@ -257,7 +261,7 @@
     {
       "segment_id": "line-15",
       "text": "再看马达。小轮更大了，轴距也得加。",
-      "speaking_rate": 1.05,
+      "speaking_rate": 1.03,
       "emotion": "neutral",
       "emotion_intensity": 0.32,
       "emphasis_words": [],
@@ -270,7 +274,8 @@
       "pause_after_ms": 0,
       "review_required": true,
       "direct_performance": true,
-      "target_duration_ms": 4366
+      "target_duration_ms": 4333,
+      "take": "tt02-rhythm-20261220"
     },
     {
       "segment_id": "line-16",
@@ -306,7 +311,8 @@
       "pause_after_ms": 0,
       "review_required": true,
       "direct_performance": true,
-      "target_duration_ms": 6900
+      "target_duration_ms": 5700,
+      "take": "tt02-rhythm-20261220"
     },
     {
       "segment_id": "line-18",

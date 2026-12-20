@@ -1,6 +1,7 @@
 """Technical checks for a measured voice timeline and optional ASR observations."""
 from difflib import SequenceMatcher
 import re
+import subprocess
 import unicodedata
 
 from scripts import narration
@@ -35,6 +36,60 @@ def level_report(path, profile, label):
                 level_cues=cues)
 
 
+def measure_rhythm(path, spoken):
+    """Measure PCM and low-level gaps. This does not align words or judge prosody."""
+    seconds = joint.pcm_frames(path) / joint.SAMPLE_RATE
+    result = subprocess.run([
+        'ffmpeg', '-nostdin', '-hide_banner', '-nostats', '-i', str(path),
+        '-af', 'silencedetect=noise=-38dB:d=0.10', '-f', 'null', '-',
+    ], stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True, check=True)
+    spans = []
+    for kind, value in re.findall(r'silence_(start|end):\s*(-?[\d.]+)', result.stderr):
+        time = max(0, min(float(value), seconds))
+        if kind == 'start':
+            spans.append([time, seconds])
+        elif spans:
+            spans[-1][1] = time
+    lead = tail = 0.
+    internal = []
+    quiet = 0.
+    for start, end in spans:
+        duration = end - start
+        quiet += duration
+        if start <= .02:
+            lead = duration
+        elif end >= seconds - .02:
+            tail = duration
+        else:
+            internal.append([start, end])
+    active = max(0., seconds - quiet)
+    words = normalized(spoken)
+    han = len(re.findall(r'[\u3400-\u4dbf\u4e00-\u9fff]', words))
+    pcm_rate = han / seconds if seconds and han == len(words) else None
+    active_rate = han / active if active and pcm_rate is not None else None
+    cues = []
+    inside = [end - start for start, end in internal]
+    longest = max(inside, default=0.)
+    inside_total = sum(inside)
+    if active < .15:
+        cues.append('near_silent_pcm')
+    if longest >= .65 or inside_total >= max(1.0, .23 * seconds):
+        cues.append('pronounced_internal_gap')
+    if max(lead, tail) >= .30:
+        cues.append('long_edge_silence')
+    # These are screening cues, not targets. Only compute rates for pure Han
+    # text. Numeric and alphabetic notation may expand into extra syllables.
+    if han >= 10 and active_rate is not None:
+        if pcm_rate < 3.2 and active_rate < 3.8:
+            cues.append('slow_pcm_and_active_rate')
+        elif pcm_rate > 5.8 and active_rate > 6.2:
+            cues.append('fast_pcm_and_active_rate')
+    return dict(pcm_seconds=seconds, active_estimate_seconds=active,
+                lead_low_level_seconds=lead, tail_low_level_seconds=tail,
+                internal_low_level_spans_seconds=internal, han_characters=han,
+                han_per_pcm_second=pcm_rate, han_per_active_second=active_rate, cues=cues)
+
+
 def measure_quality(timeline, direction, observations=None, *, media=None):
     master = joint.bound(timeline['narration_audio'])
     from .voice_engines import load_profile
@@ -56,6 +111,7 @@ def measure_quality(timeline, direction, observations=None, *, media=None):
         if asr is not None and asr['audio_sha256'] != speech['audio']['sha256']:
             raise ValueError('ASR observation refers to different audio: ' + speech['id'])
         spoken = speech['cache'].get('applied', {}).get('text', request['text'])
+        rhythm = speech['cache'].get('rhythm') or measure_rhythm(joint.bound(speech['audio']), spoken)
         differences = transcript_cues(spoken, asr['text']) if asr else []
         if differences:
             cues.append('ASR 文本有差异，需定位核听。')
@@ -88,6 +144,7 @@ def measure_quality(timeline, direction, observations=None, *, media=None):
         if rows and gap_ms >= 1000:
             cues.append('与上一句相隔至少 1 秒，结合镜头复核是否为有意留白。')
         rows.append(dict(segment_id=speech['id'], duration_ms=duration_ms, gap_before_ms=gap_ms, cues=cues,
+                         rhythm=rhythm,
                          transcript_differences=differences, asr_status='UNKNOWN' if asr is None else
                          'NEEDS_REVIEW' if differences else 'TEXT_MATCH',
                          observed_text=asr['text'] if asr is not None else None,
@@ -123,12 +180,11 @@ def phrase_observations(result, anchors):
     ]
 
 
-def sensevoice(timeline, config):
+def recognize_audio(paths, config):
     """Use a preinstalled, offline SenseVoiceSmall runtime."""
     from pathlib import Path
     import json
     import os
-    import subprocess
     from tempfile import TemporaryDirectory
 
     model = Path(config['model_dir']).expanduser().resolve()
@@ -148,10 +204,15 @@ def sensevoice(timeline, config):
         payload = Path(directory) / 'observations.json'
         subprocess.run([
             str(runtime), *worker,
-            str(model), str(payload), *[str(joint.bound(row['audio'])) for row in timeline['speech']],
+            str(model), str(payload), *map(str, paths),
         ], check=True, timeout=config.get('timeout_seconds', 300),
             env=dict(os.environ, HF_HUB_OFFLINE='1', TRANSFORMERS_OFFLINE='1'))
-        raw = json.loads(payload.read_text())
+        return json.loads(payload.read_text())
+
+
+def sensevoice(timeline, config):
+    raw = recognize_audio([joint.bound(row['audio']) for row in timeline['speech']], config)
+    backend = config.get('backend', 'sherpa-onnx')
     direction = timeline['voice_direction']['segments']
     observations = {}
     for row, request, result in zip(timeline['speech'], direction, raw, strict=True):
