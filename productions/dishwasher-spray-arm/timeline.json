@@ -1,0 +1,242 @@
+{
+  "plan": {
+    "frame_count": 1218,
+    "shots": [
+      {
+        "id": "context",
+        "start_frame": 0,
+        "end_frame": 186,
+        "source_start_frame": 0
+      },
+      {
+        "id": "feed",
+        "start_frame": 186,
+        "end_frame": 416,
+        "source_start_frame": 0
+      },
+      {
+        "id": "reaction",
+        "start_frame": 416,
+        "end_frame": 818,
+        "source_start_frame": 0,
+        "action_views": {
+          "reaction": 0
+        }
+      },
+      {
+        "id": "sweep",
+        "start_frame": 818,
+        "end_frame": 936,
+        "source_start_frame": 0
+      },
+      {
+        "id": "clearance",
+        "start_frame": 936,
+        "end_frame": 1218,
+        "source_start_frame": 0,
+        "action_views": {
+          "clearance": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "reaction",
+        "start_frame": 416,
+        "end_frame": 818,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "65753188b515a20fd7fb100fa79222636ab4208069bf86a19254a082d2fa4dfb"
+        },
+        "start_state": "观察同一个喷臂的动作",
+        "end_state": "由两束实际曲线方向得出的转矩同号，随后喷臂正向围绕不动的轴转动。",
+        "curve": "逐帧求值",
+        "constraints": "定性原理示意见研究。"
+      },
+      {
+        "id": "clearance",
+        "start_frame": 936,
+        "end_frame": 1218,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "65753188b515a20fd7fb100fa79222636ab4208069bf86a19254a082d2fa4dfb"
+        },
+        "start_state": "观察同一个喷臂的动作",
+        "end_state": "手拨等效运动在几何接触后停住，锅柄让开后喷臂转过原接触点。",
+        "curve": "逐帧求值",
+        "constraints": "定性原理示意见研究。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "arm-01",
+        "text": "洗碗机这根喷臂，没接电，怎么一喷水就转？",
+        "start_frame": 1,
+        "deadline_frame": 181,
+        "knowledge_ids": [
+          "arm-01"
+        ],
+        "subtitles": [
+          {
+            "text": "洗碗机这根喷臂，",
+            "offset_samples": 0
+          },
+          {
+            "text": "没接电，",
+            "offset_samples": 130560
+          },
+          {
+            "text": "怎么一喷水就转？",
+            "offset_samples": 192960
+          }
+        ],
+        "subtitle_audio_sha256": "1b155555a00eb031005aeacec83f4e96b7c49a04faccd0ee30fc5af168b1b7c8"
+      },
+      {
+        "id": "arm-02",
+        "text": "把碗篮移开看。喷臂中间，只有一个进水口。泵把水压进来，水从这一排小孔往上冲。",
+        "start_frame": 188,
+        "deadline_frame": 418,
+        "knowledge_ids": [
+          "arm-02"
+        ],
+        "subtitles": [
+          {
+            "text": "把碗篮移开看。",
+            "offset_samples": 0
+          },
+          {
+            "text": "喷臂中间，只有一个进水口。",
+            "offset_samples": 53280
+          },
+          {
+            "text": "泵把水压进来，",
+            "offset_samples": 179520
+          },
+          {
+            "text": "水从这一排小孔往上冲。",
+            "offset_samples": 249120
+          }
+        ],
+        "subtitle_audio_sha256": "fcd47f34500f392a5aeeeeb1242a5e2ea5c17594a14e4e2d0848ef5ecaa7e821"
+      },
+      {
+        "id": "arm-03",
+        "text": "再看两头。这里的水往旁边喷。水往这边走，喷臂就被推向另一边。",
+        "start_frame": 420,
+        "deadline_frame": 595,
+        "knowledge_ids": [
+          "arm-03"
+        ],
+        "subtitles": [
+          {
+            "text": "再看两头。这里的水往旁边喷。",
+            "offset_samples": 0
+          },
+          {
+            "text": "水往这边走，",
+            "offset_samples": 122880
+          },
+          {
+            "text": "喷臂就被推向另一边。",
+            "offset_samples": 186240
+          }
+        ],
+        "subtitle_audio_sha256": "5deb5c86e41a24fde571e003cbdd3ca5e91d5e818b834a4a6b50d4e8b1a955ca"
+      },
+      {
+        "id": "arm-04",
+        "text": "两头喷向相反的方向，却都在推着它往同一个方向转。上面那排水柱，也就跟着扫过碗篮。",
+        "start_frame": 672,
+        "deadline_frame": 927,
+        "knowledge_ids": [
+          "arm-04"
+        ],
+        "subtitles": [
+          {
+            "text": "两头喷向相反的方向，",
+            "offset_samples": 0
+          },
+          {
+            "text": "却都在推着它往同一个方向转。",
+            "offset_samples": 98880
+          },
+          {
+            "text": "上面那排水柱，",
+            "offset_samples": 241920
+          },
+          {
+            "text": "也就跟着扫过碗篮。",
+            "offset_samples": 318720
+          }
+        ],
+        "subtitle_audio_sha256": "27134fa6e38effbff7dc808f829fc5e73f257eeddfe91e87550d00ff8c5f03ce"
+      },
+      {
+        "id": "arm-05",
+        "text": "下次装好碗，关门前拨一下喷臂。要是它碰到了锅把手，就给它让一点地方。",
+        "start_frame": 938,
+        "deadline_frame": 1198,
+        "knowledge_ids": [
+          "arm-05"
+        ],
+        "subtitles": [
+          {
+            "text": "下次装好碗，",
+            "offset_samples": 0
+          },
+          {
+            "text": "关门前拨一下喷臂。",
+            "offset_samples": 84000
+          },
+          {
+            "text": "要是它碰到了锅把手，",
+            "offset_samples": 215520
+          },
+          {
+            "text": "就给它让一点地方。",
+            "offset_samples": 324480
+          }
+        ],
+        "subtitle_audio_sha256": "714edefe0ef66304dd2b7469a0ed0995361b73a22308697b767665d2b1d5b70b"
+      }
+    ]
+  },
+  "creative": {
+    "phenomenon": "碗篮底下的喷臂一边喷水一边转动。",
+    "question": "洗碗机喷臂没接电，为什么会自己转？",
+    "decision": "跟着中心进水到两端，让观众自己对照两股水和喷臂的运动。",
+    "research": {
+      "path": "research.md",
+      "sha256": "02b37c08c10ef6c41fe4318dcb4b2a9eb5349ea81b8a47fccc01f9010cb2f1b1"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "e8961108ca711ddbebb0a7c3ed54e0d3b05ceb9173f78f92bd29e9706862f357"
+    }
+  },
+  "speech_clock": "measured",
+  "sounds": [
+    {
+      "id": "pan-handle",
+      "action_id": "clearance",
+      "start_frame": 1065,
+      "end_frame": 1070,
+      "kind": "contact",
+      "event": "喷臂第一次挨到实测模型的锅柄表面",
+      "witness": {
+        "channel": "review.contact.contact",
+        "previous_range": [
+          0,
+          0
+        ],
+        "range": [
+          1,
+          1
+        ]
+      }
+    }
+  ]
+}

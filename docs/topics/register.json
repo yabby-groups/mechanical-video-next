@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18",
-  "operations_as_of": "2026-12-18",
+  "updated_at": "2026-12-20",
+  "operations_as_of": "2026-12-20",
   "applications": [
     "工业制造",
     "工程建筑",
@@ -502,6 +502,18 @@
       "title": "自行车前轮内藏凸轮快拆研究",
       "location": "productions/bicycle-quick-release/research.md",
       "finding": "Park Tool 与 Sheldon Brown 资料支持内凸轮推动壳体、贯穿杆拉紧以及另一端螺帽夹持叉端。"
+    },
+    "dishwasher_spray_arm_douyin": {
+      "kind": "local",
+      "title": "抖音洗碗机原片及同作者对照",
+      "location": "productions/dishwasher-spray-arm/research.md",
+      "finding": "同次采样见约 3,038 粉、4.1 万赞、2.8 万分享，同作者普通样本均低于 3,000 赞。播放量和发布时粉丝 UNKNOWN。"
+    },
+    "dishwasher_spray_arm_bosch": {
+      "kind": "local",
+      "title": "Bosch 00744883 下喷臂与装载说明",
+      "location": "productions/dishwasher-spray-arm/research.md",
+      "finding": "原厂照片和实际更换过程支持喷臂的可见外形、中心插接、上喷孔和双端出口。原厂装载排障说明明确喷臂需能自由转动。"
     }
   },
   "future": [
@@ -4116,6 +4128,64 @@
           "date": "2026-12-18",
           "evidence": "productions/bicycle-quick-release/operations.md",
           "media_sha256": "e65ef47f07b5a2c3639a41748e0c3de9219c3066e4d8c6f96d33242fa49c04a2"
+        }
+      ]
+    },
+    {
+      "id": "dishwasher-spray-arm",
+      "name": "洗碗机下喷臂",
+      "aliases": [
+        "洗碗机喷臂",
+        "洗碗机喷臂没接电，为什么会自己转？"
+      ],
+      "status": "completed",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "流体机械",
+        "力的转换"
+      ],
+      "question": "洗碗机这根喷臂，没接电，怎么一喷水就转？",
+      "sources": [
+        "dishwasher_spray_arm_douyin",
+        "dishwasher_spray_arm_bosch"
+      ],
+      "machine_family": "中心进水的洗碗机旋转下喷臂",
+      "causal_mechanism": "喷臂两端射流的方向相反，反作用分别施加在轴的两边，绕轴转矩为同向。",
+      "first_discovery": "碗篮下正在喷水的喷臂自行转动，俯视画面揭开两头喷水和转动的关系。",
+      "audience_evidence": "日常解构的洗碗机作品在可见互动上明显高于同作者普通样本。本集验证使用发布后的播放规模、短时留存与归因关注。",
+      "similar": [
+        {
+          "topic": "washer-balance",
+          "overlap": "从常见家用机器的可见运动追到内部结构。",
+          "new_value": "同一画面看见两股反向射流推动喷臂绕轴转动。"
+        },
+        {
+          "topic": "cyclone-dust-separator",
+          "overlap": "用可见流线解释流体装置。",
+          "new_value": "流体的反作用直接带动喷臂，并带来锅柄遮挡的装载问题。"
+        }
+      ],
+      "local_film": "output/dishwasher-spray-arm/洗碗机喷臂没接电为什么会转.mp4",
+      "local_film_on": "2026-12-20",
+      "status_evidence": "productions/dishwasher-spray-arm/operations.md",
+      "history": [
+        {
+          "stage": "narration",
+          "date": "2026-12-20",
+          "evidence": "productions/dishwasher-spray-arm/research.md"
+        },
+        {
+          "stage": "preview",
+          "date": "2026-12-20",
+          "evidence": "productions/dishwasher-spray-arm/operations.md"
+        },
+        {
+          "stage": "formal_candidate",
+          "date": "2026-12-20",
+          "evidence": "productions/dishwasher-spray-arm/operations.md",
+          "media_sha256": "3c246cde57f5e6516603d6a67362749246b0464c99921f5f047a895b89c44c46"
         }
       ]
     }

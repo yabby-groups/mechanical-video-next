@@ -1,0 +1,202 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "02b37c08c10ef6c41fe4318dcb4b2a9eb5349ea81b8a47fccc01f9010cb2f1b1"
+  },
+  "claims": {
+    "jets": {
+      "source": "https://sciencedemonstrations.fas.harvard.edu/presentations/hero-engine",
+      "quote": "两端方向相反的出水各有切向分量，对喷臂的反作用绕同一固定轴产生同向转矩。",
+      "expectation": "由两束实际曲线方向得出的转矩同号，随后喷臂正向围绕不动的轴转动。"
+    },
+    "contact": {
+      "source": "https://www.bosch-home.com.sg/service/get-support/dishwasher/dishwasher-spray-arm-not-spinning",
+      "quote": "喷臂被伸入旋转范围的锅把手挡住，调整装载位置后恢复自由转动。",
+      "expectation": "手拨等效运动在几何接触后停住，锅柄让开后喷臂转过原接触点。"
+    }
+  },
+  "shots": {
+    "b560e18fc6c911ea2d2d23c92d2af4ff40b560a4f6bae6c57b484e8627c8c878": {
+      "kind": "exterior",
+      "basis": "洗碗机已装载，给出下篮和喷臂的位置。"
+    },
+    "7e40c874d686b130759af7af863d2294886adc7139fdea2dcdc52d9b36e62ff5": {
+      "kind": "auxiliary",
+      "basis": "展示中心插口及装回后的流路示意，旋转因果由俯视镜头核验。"
+    },
+    "7e1d65676520570385334ac60dfc23811a267f4a5af19caa8965e42f81ff96a7": {
+      "kind": "core",
+      "relations": {
+        "jets": {
+          "channels": [
+            "axis_x",
+            "axis_y",
+            "first_torque",
+            "second_torque",
+            "opposition",
+            "angle"
+          ],
+          "events": [
+            {
+              "window": [
+                0,
+                13
+              ],
+              "ranges": {
+                "angle": [
+                  -0.161,
+                  -0.159
+                ],
+                "first_torque": [
+                  0,
+                  0
+                ],
+                "second_torque": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "window": [
+                17,
+                26
+              ],
+              "ranges": {
+                "axis_x": [
+                  0,
+                  0
+                ],
+                "axis_y": [
+                  0,
+                  0
+                ],
+                "first_torque": [
+                  2.2,
+                  2.5
+                ],
+                "second_torque": [
+                  2.2,
+                  2.5
+                ],
+                "opposition": [
+                  -1,
+                  -0.95
+                ]
+              }
+            },
+            {
+              "window": [
+                345,
+                395
+              ],
+              "ranges": {
+                "axis_x": [
+                  0,
+                  0
+                ],
+                "axis_y": [
+                  0,
+                  0
+                ],
+                "angle": [
+                  4,
+                  4.8
+                ],
+                "first_torque": [
+                  2.2,
+                  2.5
+                ],
+                "second_torque": [
+                  2.2,
+                  2.5
+                ],
+                "opposition": [
+                  -1,
+                  -0.95
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "8918e75307429c6f109d86cd82ea2736aa4bfaed005f83004e7e97ab70819591": {
+      "kind": "auxiliary",
+      "basis": "返回碗篮下方，定性展示上喷随喷臂扫过碗篮。"
+    },
+    "df6cc8739a1b3da61fc316d14005c4379b4f285b93f5402d0758e65d1f129a1a": {
+      "kind": "core",
+      "relations": {
+        "contact": {
+          "channels": [
+            "contact",
+            "angle",
+            "vertical_clearance"
+          ],
+          "events": [
+            {
+              "window": [
+                80,
+                105
+              ],
+              "ranges": {
+                "contact": [
+                  0,
+                  0
+                ],
+                "vertical_clearance": [
+                  -0.28,
+                  -0.22
+                ]
+              }
+            },
+            {
+              "window": [
+                133,
+                171
+              ],
+              "ranges": {
+                "contact": [
+                  1,
+                  1
+                ],
+                "angle": [
+                  0.348,
+                  0.352
+                ]
+              }
+            },
+            {
+              "window": [
+                220,
+                270
+              ],
+              "ranges": {
+                "contact": [
+                  0,
+                  0
+                ],
+                "vertical_clearance": [
+                  0.3,
+                  0.36
+                ],
+                "angle": [
+                  1,
+                  6
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "verifier_sha256": "9930b17dc8156369bb2294e3c2e0b221bd600c9404c7e32343b99e2a80d6321e",
+  "presentation": {
+    "3c246cde57f5e6516603d6a67362749246b0464c99921f5f047a895b89c44c46": {
+      "2": "13.89 秒先见喷臂和固定轴。14.66 秒两端的橙色射流分别朝向画面上方与下方。16.05 秒可见喷臂沿虚线轨迹转动。19.85 秒接近竖直时射流外端掠出上下画框，喷口仍可见。24.70 秒两端射流和固定轴再同框。",
+      "4": "34.60 秒喷臂端部接近橙色锅柄。35.53 与 36.05 秒两者接触后喷臂停在同一角度。37.35 秒锅柄已经抬离。38.60 至 40.55 秒喷臂转过原受阻区域。"
+    }
+  }
+}

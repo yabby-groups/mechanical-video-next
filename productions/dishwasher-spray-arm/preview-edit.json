@@ -1,0 +1,27 @@
+{
+  "title": "",
+  "output": "洗碗机喷臂-核心预演.mp4",
+  "preview_step": 3,
+  "shots": [
+    {
+      "id": "context",
+      "frames": 120
+    },
+    {
+      "id": "feed",
+      "frames": 228
+    },
+    {
+      "id": "reaction",
+      "frames": 234
+    },
+    {
+      "id": "sweep",
+      "frames": 141
+    },
+    {
+      "id": "clearance",
+      "frames": 282
+    }
+  ]
+}
