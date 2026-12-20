@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-20T14:25:00+08:00",
+  "signals": [
+    {
+      "key": "7720612712023166235",
+      "platform": "douyin",
+      "type": "peer_work",
+      "original": "氿公馆《猎齿设计》",
+      "observed_at": "2026-12-20T14:17:00+08:00",
+      "published_at": "2026-12-19T08:00:00+08:00",
+      "url": "https://www.douyin.com/video/7720612712023166235",
+      "credibility": "公开作品页显示值。部分数字四舍五入，连续听感、播放量与发布时粉丝量 UNKNOWN。",
+      "scope": "1、6、12、20、30、40、51 秒抽帧及可见评论。单颗显色齿比较 20/60、20/61。评论追问互质、误差与磨损。",
+      "metrics": {
+        "followers_at_observation": 10000,
+        "likes": 81000,
+        "comments": 786,
+        "saves": 11000,
+        "shares": 24000
+      }
+    },
+    {
+      "key": "7720619586953039119",
+      "platform": "douyin",
+      "type": "peer_work",
+      "original": "氿公馆《液压千斤顶》",
+      "observed_at": "2026-12-20T14:19:00+08:00",
+      "published_at": "2026-12-18T20:27:00+08:00",
+      "url": "https://www.douyin.com/video/7720619586953039119",
+      "credibility": "公开作品页显示值。部分数字四舍五入，连续听感、播放量与发布时粉丝量 UNKNOWN。",
+      "scope": "1、10、20、30、42 秒抽帧。相同作者也用机械可视化和情感类比。样本龄期与实际曝光未对齐。",
+      "metrics": {
+        "followers_at_observation": 10000,
+        "likes": 995,
+        "comments": 28,
+        "saves": 120,
+        "shares": 171
+      }
+    },
+    {
+      "key": "7720355854301646143",
+      "platform": "douyin",
+      "type": "peer_work",
+      "original": "会变速的黄金齿轮",
+      "observed_at": "2026-12-20T14:17:00+08:00",
+      "published_at": "2026-12-18T03:23:00+08:00",
+      "url": "https://www.douyin.com/video/7720355854301646143",
+      "credibility": "公开作品页显示值。部分数字四舍五入，连续听感、播放量与发布时粉丝量 UNKNOWN。",
+      "scope": "1、10、22、35、44 秒抽帧及可见评论。问题集中在怎么用与能否称换挡。",
+      "metrics": {
+        "followers_at_observation": 16000,
+        "likes": 958,
+        "comments": 78,
+        "saves": 304,
+        "shares": 95
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "tt02-gear-pair",
+      "origin": "peer_work",
+      "signal_ids": [
+        "signal-bfa07f1e10928567905d5aec",
+        "signal-ba60eb71e408e04ddf94b624",
+        "signal-ce4e02d87f025c6c12d78879"
+      ],
+      "audience": "好奇齿轮运动、玩过电动玩具或换过遥控车齿比的观众",
+      "conversion": "标记小齿每转一圈，大轮前进22或23齿，导致35与70个不同齿对。",
+      "feasibility": "原厂手册确认 70T 配 22T(G) 或 23T(H)，可用同轴距规律做三维对照。",
+      "disposition": "本轮制作",
+      "topic": {
+        "id": "tt02-gear-pair",
+        "name": "田宫 TT-02 的齿对轮换",
+        "aliases": [
+          "齿轮猎齿",
+          "齿轮啮合齿对",
+          "遥控车换小齿"
+        ],
+        "status": "candidate",
+        "applications": [
+          "汽车交通"
+        ],
+        "principles": [
+          "运动转换",
+          "传动"
+        ],
+        "question": "遥控车换一颗齿，会改变谁跟谁咬合？",
+        "sources": [],
+        "audience": "好奇齿轮运动、玩过电动玩具或换过遥控车齿比的观众",
+        "audience_evidence": "猎齿高互动，可见评论追问互质和磨损。同作者普通片与同类齿轮片提供对照。",
+        "first_discovery": "标记小齿每转一圈，大轮前进22或23齿，导致35与70个不同齿对。",
+        "depth": [
+          "比较同一颗齿的周期与覆盖",
+          "观察局部误差会分布到哪些小齿",
+          "对应安装孔、减速比和车轮扭矩"
+        ],
+        "technical_evidence": "原厂手册确认 70T 配 22T(G) 或 23T(H)，可用同轴距规律做三维对照。",
+        "production_risk": "标记轮换为理想运动，磨损与实地车速不作预测。",
+        "portfolio_role": "机械核心",
+        "understanding_difficulty": "让两个台架同相起步并固定镜头，逐圈看同一标记。",
+        "similar": [
+          {
+            "topic": "open-differential",
+            "overlap": "车辆齿轮传动",
+            "new_value": "固定比传动的齿对轮换、中心距及比值取舍"
+          }
+        ]
+      }
+    }
+  ]
+}

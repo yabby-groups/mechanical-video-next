@@ -1,0 +1,443 @@
+{
+  "creative": {
+    "phenomenon": "同一规格大齿轮，换小轮以后碰到同一颗小齿的大齿改变。",
+    "question": "遥控车换一颗齿，会改变谁跟谁咬合？",
+    "decision": "早给一个可追踪的齿对反差，再走到实际装配和轮端。",
+    "research": {
+      "path": "research.md",
+      "sha256": "42010bece5384a7362626bfe5dd5388d2009196d78914caa4acd4b4a8b721e16"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "73865f3e8dcff397a09b914390bf83c50c937a3b919c15a16586bc5b35848d81"
+    },
+    "topic_selection": {
+      "decision": {
+        "topic": "tt02-gear-pair",
+        "mode": "open_discovery",
+        "primary_platform": "douyin",
+        "decided_at": "2026-12-20T14:25:00+08:00",
+        "evidence_ids": [
+          "ops",
+          "discovery",
+          "research"
+        ],
+        "stock_hypothesis": "延续差速器的齿轮运动可视化，把容易忽略的固定比传动独立讲透。",
+        "growth_hypothesis": "用一眼可见的换伴与真实换件用途验证非粉丝是否愿意继续看并分享。",
+        "verification": "按上述作品 ID 记录发布约24/72/168小时的推荐、播放、曲线、分享、归因关注和千播归因关注，并另看账号净增。",
+        "uncertainty": "发布时粉丝、曝光量、连续听感未知，外部案例不能给出因果。新片观众反馈待测。",
+        "operating_goal": {
+          "stage": "机械核心回归实验",
+          "objective": "恢复关注增长并提高知识深度",
+          "core_audience_evidence": "快拆前五秒留存有优势，中段优势收窄。猎齿原片评论继续追问齿对、互质和磨损。",
+          "metric": "同龄播放、分段留存、归因关注与千播归因关注",
+          "reason": "早给可验证的反差，再用实际零件更换所需的同一参照推进中段。",
+          "evidence_ids": [
+            "ops",
+            "discovery",
+            "research"
+          ]
+        },
+        "supporting_observations": [],
+        "compared": [
+          {
+            "topic": "tt02-gear-pair",
+            "content": "标记小齿每转一圈，大轮前进22或23齿，导致35与70个不同齿对。",
+            "feasibility": "原厂手册确认 70T 配 22T(G) 或 23T(H)，可用同轴距规律做三维对照。",
+            "disposition": "本轮制作"
+          },
+          {
+            "topic": "open-differential",
+            "content": "旧集比较开放式差速器在转弯时的轮速",
+            "feasibility": "已有底盘研究和原创资产。",
+            "disposition": "可复用底盘，本集改讲固定比啮合"
+          },
+          {
+            "topic": "dishwasher-spray-arm",
+            "content": "用于比较草坪喷头方向与刚完成的洗碗机喷流",
+            "feasibility": "草坪喷头机构可另行追踪。",
+            "disposition": "水流驱动主题留待以后"
+          }
+        ],
+        "portfolio": [
+          {
+            "topic": "tt02-gear-pair",
+            "role": "core",
+            "stock_hypothesis": "延续差速器的齿轮运动可视化，把容易忽略的固定比传动独立讲透。",
+            "growth_hypothesis": "用一眼可见的换伴与真实换件用途验证非粉丝是否愿意继续看并分享。",
+            "mechanical_discovery": "标记小齿每转一圈，大轮前进22或23齿，导致35与70个不同齿对。",
+            "verification": "按上述作品 ID 记录发布约24/72/168小时的推荐、播放、曲线、分享、归因关注和千播归因关注，并另看账号净增。"
+          }
+        ],
+        "discovery": {
+          "candidate": {
+            "path": "discovery.json",
+            "sha256": "6b4a5e8b40ea5560c4d95186a7de902f244a4932608db6e5bde7e807b88c6004"
+          },
+          "signals": {
+            "signal-bfa07f1e10928567905d5aec": {
+              "path": "discovery.json",
+              "sha256": "6b4a5e8b40ea5560c4d95186a7de902f244a4932608db6e5bde7e807b88c6004"
+            },
+            "signal-ba60eb71e408e04ddf94b624": {
+              "path": "discovery.json",
+              "sha256": "6b4a5e8b40ea5560c4d95186a7de902f244a4932608db6e5bde7e807b88c6004"
+            },
+            "signal-ce4e02d87f025c6c12d78879": {
+              "path": "discovery.json",
+              "sha256": "6b4a5e8b40ea5560c4d95186a7de902f244a4932608db6e5bde7e807b88c6004"
+            }
+          },
+          "origin": "peer_work"
+        }
+      },
+      "account_evidence": {
+        "path": "account-evidence.json",
+        "sha256": "0f616794a1e305d1f3553ddc8e87953ea59c7ff09e99b01ae17c9dae5629ec90"
+      }
+    }
+  },
+  "plan": {
+    "frame_count": 2750,
+    "shots": [
+      {
+        "id": "chassis",
+        "start_frame": 0,
+        "end_frame": 90,
+        "source_start_frame": 0
+      },
+      {
+        "id": "comparison",
+        "start_frame": 90,
+        "end_frame": 474,
+        "source_start_frame": 0,
+        "action_views": {
+          "comparison": 0
+        }
+      },
+      {
+        "id": "steps",
+        "start_frame": 474,
+        "end_frame": 861,
+        "source_start_frame": 0,
+        "action_views": {
+          "steps": 0
+        }
+      },
+      {
+        "id": "coverage",
+        "start_frame": 861,
+        "end_frame": 1257,
+        "source_start_frame": 0,
+        "action_views": {
+          "coverage": 0
+        }
+      },
+      {
+        "id": "error",
+        "start_frame": 1257,
+        "end_frame": 1695,
+        "source_start_frame": 0,
+        "action_views": {
+          "error": 0
+        }
+      },
+      {
+        "id": "mount",
+        "start_frame": 1695,
+        "end_frame": 2220,
+        "source_start_frame": 0,
+        "action_views": {
+          "mount": 0
+        }
+      },
+      {
+        "id": "road",
+        "start_frame": 2220,
+        "end_frame": 2750,
+        "source_start_frame": 0,
+        "action_views": {
+          "road": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "comparison",
+        "start_frame": 90,
+        "end_frame": 474,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "05c42098a4005a6f3aa4a82cff83e1f2e889b5bb76db556c69876964982ed624"
+        },
+        "start_state": "两个台架同相起步",
+        "end_state": "黄齿归位时大轮齿位错开一格",
+        "curve": "逐帧求值",
+        "constraints": "同模数理想外啮合，实车装法见对应手册。"
+      },
+      {
+        "id": "steps",
+        "start_frame": 474,
+        "end_frame": 861,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "05c42098a4005a6f3aa4a82cff83e1f2e889b5bb76db556c69876964982ed624"
+        },
+        "start_state": "黄齿从大轮零号齿开始",
+        "end_state": "22、44、66 和同一奇偶组",
+        "curve": "逐帧求值",
+        "constraints": "同模数理想外啮合，实车装法见对应手册。"
+      },
+      {
+        "id": "coverage",
+        "start_frame": 861,
+        "end_frame": 1257,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "05c42098a4005a6f3aa4a82cff83e1f2e889b5bb76db556c69876964982ed624"
+        },
+        "start_state": "同一起点与两种步长",
+        "end_state": "35 对和 70 对各自完成一轮",
+        "curve": "逐帧求值",
+        "constraints": "同模数理想外啮合，实车装法见对应手册。"
+      },
+      {
+        "id": "error",
+        "start_frame": 1257,
+        "end_frame": 1695,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "05c42098a4005a6f3aa4a82cff83e1f2e889b5bb76db556c69876964982ed624"
+        },
+        "start_state": "把误差标到大齿的一颗上",
+        "end_state": "比较它的接触机会怎样分布",
+        "curve": "逐帧求值",
+        "constraints": "同模数理想外啮合，实车装法见对应手册。"
+      },
+      {
+        "id": "mount",
+        "start_frame": 1695,
+        "end_frame": 2220,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "05c42098a4005a6f3aa4a82cff83e1f2e889b5bb76db556c69876964982ed624"
+        },
+        "start_state": "23 齿暂在原装轴距比对",
+        "end_state": "大轮轴固定，复核 G 和 H 的用法",
+        "curve": "逐帧求值",
+        "constraints": "同模数理想外啮合，实车装法见对应手册。"
+      },
+      {
+        "id": "road",
+        "start_frame": 2220,
+        "end_frame": 2750,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "05c42098a4005a6f3aa4a82cff83e1f2e889b5bb76db556c69876964982ed624"
+        },
+        "start_state": "等马达转速、等轮径",
+        "end_state": "比较理论轮速和轮端扭矩后回到部件选择",
+        "curve": "逐帧求值",
+        "constraints": "同模数理想外啮合，实车装法见对应手册。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "遥控车换小齿轮，多一颗齿有多大区别？",
+        "start_frame": 4,
+        "deadline_frame": 126,
+        "knowledge_ids": [
+          "chassis"
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "盯住黄的这颗。小轮转一圈。",
+        "start_frame": 129,
+        "deadline_frame": 196,
+        "knowledge_ids": [
+          "comparison"
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "右边再遇到的齿，错开了一格。",
+        "start_frame": 207,
+        "deadline_frame": 318,
+        "knowledge_ids": [
+          "comparison"
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "两边的大轮，都是七十齿。",
+        "start_frame": 338,
+        "deadline_frame": 443,
+        "knowledge_ids": [
+          "comparison"
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "先看左边。黄齿第一次碰到零号。",
+        "start_frame": 480,
+        "deadline_frame": 560,
+        "knowledge_ids": [
+          "steps"
+        ]
+      },
+      {
+        "id": "line-06",
+        "text": "小轮每转一圈，大轮就走二十二格。",
+        "start_frame": 566,
+        "deadline_frame": 707,
+        "knowledge_ids": [
+          "steps"
+        ]
+      },
+      {
+        "id": "line-07",
+        "text": "零、二十二、四十四、六十六。",
+        "start_frame": 748,
+        "deadline_frame": 827,
+        "knowledge_ids": [
+          "steps"
+        ]
+      },
+      {
+        "id": "line-08",
+        "text": "步长是偶数，隔着的那一半永远轮不到。",
+        "start_frame": 869,
+        "deadline_frame": 982,
+        "knowledge_ids": [
+          "coverage"
+        ]
+      },
+      {
+        "id": "line-09",
+        "text": "换成二十三，每次都跨到另一组。",
+        "start_frame": 1001,
+        "deadline_frame": 1070,
+        "knowledge_ids": [
+          "coverage"
+        ]
+      },
+      {
+        "id": "line-10",
+        "text": "两个齿数互质，七十个都能遇上一遍。",
+        "start_frame": 1111,
+        "deadline_frame": 1220,
+        "knowledge_ids": [
+          "coverage"
+        ]
+      },
+      {
+        "id": "line-11",
+        "text": "反过来看。要是大轮有一颗齿偏高呢？",
+        "start_frame": 1262,
+        "deadline_frame": 1356,
+        "knowledge_ids": [
+          "error"
+        ]
+      },
+      {
+        "id": "line-12",
+        "text": "用二十二齿，它只会轮到一半的小齿。",
+        "start_frame": 1362,
+        "deadline_frame": 1492,
+        "knowledge_ids": [
+          "error"
+        ]
+      },
+      {
+        "id": "line-13",
+        "text": "换二十三齿，每颗都有机会。",
+        "start_frame": 1498,
+        "deadline_frame": 1589,
+        "knowledge_ids": [
+          "error"
+        ]
+      },
+      {
+        "id": "line-14",
+        "text": "接触分散了，磨多少还得看载荷和润滑。",
+        "start_frame": 1594,
+        "deadline_frame": 1729,
+        "knowledge_ids": [
+          "error"
+        ]
+      },
+      {
+        "id": "line-15",
+        "text": "再看马达。小轮更大了，轴距也得加。",
+        "start_frame": 1735,
+        "deadline_frame": 1866,
+        "knowledge_ids": [
+          "mount"
+        ]
+      },
+      {
+        "id": "line-16",
+        "text": "硬装在原来的位置，齿就咬得太深。",
+        "start_frame": 1872,
+        "deadline_frame": 2002,
+        "knowledge_ids": [
+          "mount"
+        ]
+      },
+      {
+        "id": "line-17",
+        "text": "二十二齿用左边的孔，二十三齿用右边。",
+        "start_frame": 2008,
+        "deadline_frame": 2215,
+        "knowledge_ids": [
+          "mount"
+        ]
+      },
+      {
+        "id": "line-18",
+        "text": "同样的马达转速，大轮现在转得快一点。",
+        "start_frame": 2225,
+        "deadline_frame": 2345,
+        "knowledge_ids": [
+          "road"
+        ]
+      },
+      {
+        "id": "line-19",
+        "text": "算到车轮上，理论轮速大约多百分之四点五。",
+        "start_frame": 2348,
+        "deadline_frame": 2475,
+        "knowledge_ids": [
+          "road"
+        ]
+      },
+      {
+        "id": "line-20",
+        "text": "可同样的马达扭矩，轮上就少一点。",
+        "start_frame": 2488,
+        "deadline_frame": 2572,
+        "knowledge_ids": [
+          "road"
+        ]
+      },
+      {
+        "id": "line-21",
+        "text": "想换齿，先查这台车的齿比表。选好齿数，再选孔。",
+        "start_frame": 2585,
+        "deadline_frame": 2739,
+        "knowledge_ids": [
+          "road"
+        ]
+      }
+    ]
+  },
+  "sounds": []
+}

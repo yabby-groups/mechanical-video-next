@@ -514,6 +514,18 @@
       "title": "Bosch 00744883 下喷臂与装载说明",
       "location": "productions/dishwasher-spray-arm/research.md",
       "finding": "原厂照片和实际更换过程支持喷臂的可见外形、中心插接、上喷孔和双端出口。原厂装载排障说明明确喷臂需能自由转动。"
+    },
+    "tt02_gear_pair_douyin": {
+      "kind": "local",
+      "title": "抖音《猎齿设计》与普通机械作品对照",
+      "location": "productions/tt02-gear-pair/research.md",
+      "finding": "《猎齿设计》观测时约 1 万粉、8.1 万赞、2.4 万分享，同作者《液压千斤顶》995 赞，同类《黄金齿轮》958 赞。可见评论追问互质和磨损。"
+    },
+    "tt02_gear_pair_tamiya": {
+      "kind": "url",
+      "title": "田宫 TT-02 手册第 19 页",
+      "location": "https://www.tamiya.com/cms/english/rc/rcmanual/tt02.pdf#page=19",
+      "finding": "540 马达、70T 大齿轮配置中，22T 用 G 孔、总减速比 8.27:1，23T 用 H 孔、总减速比 7.91:1。"
     }
   },
   "future": [
@@ -4188,6 +4200,71 @@
           "media_sha256": "3c246cde57f5e6516603d6a67362749246b0464c99921f5f047a895b89c44c46"
         }
       ]
+    },
+    {
+      "id": "tt02-gear-pair",
+      "name": "田宫 TT-02 的齿对轮换",
+      "aliases": [
+        "齿轮猎齿",
+        "齿轮啮合齿对",
+        "遥控车换小齿"
+      ],
+      "status": "completed",
+      "applications": [
+        "汽车交通"
+      ],
+      "principles": [
+        "运动转换",
+        "传动"
+      ],
+      "question": "遥控车换一颗齿，会改变谁跟谁咬合？",
+      "sources": [
+        "tt02_gear_pair_douyin",
+        "tt02_gear_pair_tamiya"
+      ],
+      "audience": "好奇齿轮运动、玩过电动玩具或换过遥控车齿比的观众",
+      "audience_evidence": "猎齿高互动，可见评论追问互质和磨损。同作者普通片与同类齿轮片提供对照。",
+      "first_discovery": "标记小齿每转一圈，大轮前进22或23齿，导致35与70个不同齿对。",
+      "depth": [
+        "比较同一颗齿的周期与覆盖",
+        "观察局部误差会分布到哪些小齿",
+        "对应安装孔、减速比和车轮扭矩"
+      ],
+      "technical_evidence": "原厂手册确认 70T 配 22T(G) 或 23T(H)，可用同轴距规律做三维对照。",
+      "production_risk": "标记轮换为理想运动，磨损与实地车速不作预测。",
+      "portfolio_role": "机械核心",
+      "understanding_difficulty": "让两个台架同相起步并固定镜头，逐圈看同一标记。",
+      "similar": [
+        {
+          "topic": "open-differential",
+          "overlap": "车辆齿轮传动",
+          "new_value": "固定比传动的齿对轮换、中心距及比值取舍"
+        }
+      ],
+      "machine_family": "田宫 TT-02 马达至中央传动轴的直齿轮组",
+      "causal_mechanism": "同一小齿每转一圈回到啮合位置，大齿轮走的齿位数等于小轮齿数。两轮齿数的公因数决定标记齿能走遍哪些齿位。",
+      "status_evidence": "productions/tt02-gear-pair/operations.md",
+      "history": [
+        {
+          "stage": "narration",
+          "date": "2026-12-20",
+          "evidence": "productions/tt02-gear-pair/research.md"
+        },
+        {
+          "stage": "preview",
+          "date": "2026-12-20",
+          "evidence": "productions/tt02-gear-pair/operations.md",
+          "media_sha256": "5bae8618fe66bd2bbdb53215a8899cd826268fabb7f254fa4473dca9f52e2f9f"
+        },
+        {
+          "stage": "formal_candidate",
+          "date": "2026-12-20",
+          "evidence": "343991f559f5f7fc4c8d74de7ae2c34be0a8c0d313fbd66386e98e11dd899f00",
+          "media_sha256": "37e8fc348c9c2a2b9ab700acb49fc62e0be5134062134071091bf49b8584281b"
+        }
+      ],
+      "local_film": "output/tt02-gear-pair/遥控车换一颗齿.mp4",
+      "local_film_on": "2026-12-20"
     }
   ]
 }

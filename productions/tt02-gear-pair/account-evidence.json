@@ -1,0 +1,98 @@
+{
+  "version": 3,
+  "observed_at": "2026-12-20T14:25:00+08:00",
+  "observations": [],
+  "sources": {
+    "ops": {
+      "path": "../../docs/plans/operations-growth-review-20261220.md",
+      "sha256": "c05ca021b11edd1133e4c64b4c38cebdc6d13f4ec42f1fcc42c120f6dcd3a6e3"
+    },
+    "discovery": {
+      "path": "discovery.json",
+      "sha256": "6b4a5e8b40ea5560c4d95186a7de902f244a4932608db6e5bde7e807b88c6004"
+    },
+    "research": {
+      "path": "research.md",
+      "sha256": "42010bece5384a7362626bfe5dd5388d2009196d78914caa4acd4b4a8b721e16"
+    }
+  },
+  "decision": {
+    "topic": "tt02-gear-pair",
+    "mode": "open_discovery",
+    "primary_platform": "douyin",
+    "decided_at": "2026-12-20T14:25:00+08:00",
+    "evidence_ids": [
+      "ops",
+      "discovery",
+      "research"
+    ],
+    "stock_hypothesis": "延续差速器的齿轮运动可视化，把容易忽略的固定比传动独立讲透。",
+    "growth_hypothesis": "用一眼可见的换伴与真实换件用途验证非粉丝是否愿意继续看并分享。",
+    "verification": "按上述作品 ID 记录发布约24/72/168小时的推荐、播放、曲线、分享、归因关注和千播归因关注，并另看账号净增。",
+    "uncertainty": "发布时粉丝、曝光量、连续听感未知，外部案例不能给出因果。新片观众反馈待测。",
+    "operating_goal": {
+      "stage": "机械核心回归实验",
+      "objective": "恢复关注增长并提高知识深度",
+      "core_audience_evidence": "快拆前五秒留存有优势，中段优势收窄。猎齿原片评论继续追问齿对、互质和磨损。",
+      "metric": "同龄播放、分段留存、归因关注与千播归因关注",
+      "reason": "早给可验证的反差，再用实际零件更换所需的同一参照推进中段。",
+      "evidence_ids": [
+        "ops",
+        "discovery",
+        "research"
+      ]
+    },
+    "supporting_observations": [],
+    "compared": [
+      {
+        "topic": "tt02-gear-pair",
+        "content": "标记小齿每转一圈，大轮前进22或23齿，导致35与70个不同齿对。",
+        "feasibility": "原厂手册确认 70T 配 22T(G) 或 23T(H)，可用同轴距规律做三维对照。",
+        "disposition": "本轮制作"
+      },
+      {
+        "topic": "open-differential",
+        "content": "旧集比较开放式差速器在转弯时的轮速",
+        "feasibility": "已有底盘研究和原创资产。",
+        "disposition": "可复用底盘，本集改讲固定比啮合"
+      },
+      {
+        "topic": "dishwasher-spray-arm",
+        "content": "用于比较草坪喷头方向与刚完成的洗碗机喷流",
+        "feasibility": "草坪喷头机构可另行追踪。",
+        "disposition": "水流驱动主题留待以后"
+      }
+    ],
+    "portfolio": [
+      {
+        "topic": "tt02-gear-pair",
+        "role": "core",
+        "stock_hypothesis": "延续差速器的齿轮运动可视化，把容易忽略的固定比传动独立讲透。",
+        "growth_hypothesis": "用一眼可见的换伴与真实换件用途验证非粉丝是否愿意继续看并分享。",
+        "mechanical_discovery": "标记小齿每转一圈，大轮前进22或23齿，导致35与70个不同齿对。",
+        "verification": "按上述作品 ID 记录发布约24/72/168小时的推荐、播放、曲线、分享、归因关注和千播归因关注，并另看账号净增。"
+      }
+    ],
+    "discovery": {
+      "candidate": {
+        "path": "discovery.json",
+        "sha256": "6b4a5e8b40ea5560c4d95186a7de902f244a4932608db6e5bde7e807b88c6004"
+      },
+      "signals": {
+        "signal-bfa07f1e10928567905d5aec": {
+          "path": "discovery.json",
+          "sha256": "6b4a5e8b40ea5560c4d95186a7de902f244a4932608db6e5bde7e807b88c6004"
+        },
+        "signal-ba60eb71e408e04ddf94b624": {
+          "path": "discovery.json",
+          "sha256": "6b4a5e8b40ea5560c4d95186a7de902f244a4932608db6e5bde7e807b88c6004"
+        },
+        "signal-ce4e02d87f025c6c12d78879": {
+          "path": "discovery.json",
+          "sha256": "6b4a5e8b40ea5560c4d95186a7de902f244a4932608db6e5bde7e807b88c6004"
+        }
+      },
+      "origin": "peer_work"
+    }
+  }
+}

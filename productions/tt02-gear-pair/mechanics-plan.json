@@ -1,0 +1,451 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "42010bece5384a7362626bfe5dd5388d2009196d78914caa4acd4b4a8b721e16"
+  },
+  "claims": {
+    "mesh_rotation": {
+      "source": "https://khkgears.net/new/gear_knowledge/gear_technical_reference/",
+      "quote": "每次标记的小齿回到原来的啮合相位，大轮沿圆周已经走过 22 或 23 个齿位。",
+      "expectation": "同向转动的小轮每转一圈，各自驱动大轮反向走过对应的齿位。"
+    },
+    "spur_coverage": {
+      "source": "https://khkgears.net/new/gear_knowledge/gear_technical_reference/",
+      "quote": "从初遇到复位前，一颗标记齿遇到 70 个不同大齿。",
+      "expectation": "用模 70 的完整轮换记录在台架上显示 35 与 70 个不同齿位。"
+    },
+    "error_coverage": {
+      "source": "https://khkgears.net/new/gear_knowledge/gear_technical_reference/",
+      "quote": "70 对 22 只轮到 11 个小齿，70 对 23 才会轮到全部 23 个。",
+      "expectation": "局部误差标在大齿，记录对应的 11 与 23 个不同小齿。"
+    },
+    "mounts": {
+      "source": "https://www.tamiya.com/cms/english/rc/rcmanual/tt02.pdf#page=19",
+      "quote": "原厂 G/H 孔位是不同组合各自的安装配置",
+      "expectation": "大轮轴不动，小轮从 22 齿标准轴距移动至 23 齿所需轴距。"
+    }
+  },
+  "shots": {
+    "38b9037ffd38abf9cad4f079e010e24957d3b8d91523cd2c42f2e41d8b437bb6": {
+      "kind": "exterior",
+      "basis": "展示田宫 TT-02 底盘和盖下马达与中央传动齿轮所在位置。"
+    },
+    "5598bdb9bc457df43945f8e1bc3734b598040698deefc239ed945d6481085251": {
+      "kind": "core",
+      "relations": {
+        "mesh_rotation": {
+          "channels": [
+            "mesh_error_22",
+            "mesh_error_23",
+            "spacing_22",
+            "spacing_23",
+            "teeth_22",
+            "teeth_23",
+            "turns_22",
+            "turns_23"
+          ],
+          "events": [
+            {
+              "window": [
+                0,
+                14
+              ],
+              "hold_frames": 10,
+              "ranges": {
+                "turns_22": [
+                  -0.001,
+                  0.001
+                ],
+                "turns_23": [
+                  -0.001,
+                  0.001
+                ],
+                "teeth_22": [
+                  -0.001,
+                  0.001
+                ],
+                "teeth_23": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                30,
+                67
+              ],
+              "hold_frames": 30,
+              "ranges": {
+                "mesh_error_22": [
+                  -0.001,
+                  0.001
+                ],
+                "mesh_error_23": [
+                  -0.001,
+                  0.001
+                ],
+                "spacing_22": [
+                  3.9090000000000003,
+                  3.911
+                ],
+                "spacing_23": [
+                  3.9515000000000002,
+                  3.9535
+                ]
+              }
+            },
+            {
+              "window": [
+                88,
+                120
+              ],
+              "hold_frames": 24,
+              "ranges": {
+                "turns_22": [
+                  0.999,
+                  1.001
+                ],
+                "turns_23": [
+                  0.999,
+                  1.001
+                ],
+                "teeth_22": [
+                  21.999,
+                  22.001
+                ],
+                "teeth_23": [
+                  22.999,
+                  23.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "bbae928e56a6f322068a5f0728549b1970ef702b7ab56fdcb58a5a23fb784867": {
+      "kind": "core",
+      "relations": {
+        "mesh_rotation": {
+          "channels": [
+            "teeth_22",
+            "turns_22"
+          ],
+          "events": [
+            {
+              "window": [
+                0,
+                80
+              ],
+              "hold_frames": 30,
+              "ranges": {
+                "turns_22": [
+                  -0.001,
+                  0.001
+                ],
+                "teeth_22": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                151,
+                180
+              ],
+              "hold_frames": 20,
+              "ranges": {
+                "turns_22": [
+                  0.999,
+                  1.001
+                ],
+                "teeth_22": [
+                  21.999,
+                  22.001
+                ]
+              }
+            },
+            {
+              "window": [
+                241,
+                251
+              ],
+              "hold_frames": 6,
+              "ranges": {
+                "turns_22": [
+                  1.999,
+                  2.001
+                ],
+                "teeth_22": [
+                  43.999,
+                  44.001
+                ]
+              }
+            },
+            {
+              "window": [
+                310,
+                360
+              ],
+              "hold_frames": 20,
+              "ranges": {
+                "turns_22": [
+                  2.999,
+                  3.001
+                ],
+                "teeth_22": [
+                  65.999,
+                  66.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "f71fca996705bb5864e2c49f963294bbcf710f1e7fd504369753f52458d085a5": {
+      "kind": "core",
+      "relations": {
+        "spur_coverage": {
+          "channels": [
+            "count_22",
+            "count_23"
+          ],
+          "events": [
+            {
+              "window": [
+                0,
+                40
+              ],
+              "hold_frames": 25,
+              "ranges": {
+                "count_22": [
+                  0.999,
+                  1.001
+                ],
+                "count_23": [
+                  0.999,
+                  1.001
+                ]
+              }
+            },
+            {
+              "window": [
+                359,
+                394
+              ],
+              "hold_frames": 25,
+              "ranges": {
+                "count_22": [
+                  34.999,
+                  35.001
+                ],
+                "count_23": [
+                  69.999,
+                  70.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "fc2e42593b349a9e0fccf89c8c88015f08bd301f0d0e27efbd7b3f09449047e9": {
+      "kind": "core",
+      "relations": {
+        "error_coverage": {
+          "channels": [
+            "count_22",
+            "count_23"
+          ],
+          "events": [
+            {
+              "window": [
+                0,
+                40
+              ],
+              "hold_frames": 25,
+              "ranges": {
+                "count_22": [
+                  0.999,
+                  1.001
+                ],
+                "count_23": [
+                  0.999,
+                  1.001
+                ]
+              }
+            },
+            {
+              "window": [
+                350,
+                430
+              ],
+              "hold_frames": 50,
+              "ranges": {
+                "count_22": [
+                  10.999,
+                  11.001
+                ],
+                "count_23": [
+                  22.999,
+                  23.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "38a9653137e79a0b918891ce90947ddb72290fa1d79b8f6d4e0b33572512c4d8": {
+      "kind": "core",
+      "relations": {
+        "mounts": {
+          "channels": [
+            "original_spacing",
+            "replacement_spacing",
+            "replacement_visible",
+            "spur_displacement"
+          ],
+          "events": [
+            {
+              "window": [
+                0,
+                95
+              ],
+              "hold_frames": 50,
+              "ranges": {
+                "original_spacing": [
+                  3.9090000000000003,
+                  3.911
+                ],
+                "replacement_visible": [
+                  -0.001,
+                  0.001
+                ],
+                "spur_displacement": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                122,
+                180
+              ],
+              "hold_frames": 40,
+              "ranges": {
+                "replacement_spacing": [
+                  3.9090000000000003,
+                  3.911
+                ],
+                "replacement_visible": [
+                  0.999,
+                  1.001
+                ],
+                "spur_displacement": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                254,
+                400
+              ],
+              "hold_frames": 100,
+              "ranges": {
+                "replacement_spacing": [
+                  3.9515000000000002,
+                  3.9535
+                ],
+                "replacement_visible": [
+                  0.999,
+                  1.001
+                ],
+                "spur_displacement": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "5b7e1f5a9977b61de93947aaafcbeb972ebb7a91996cca70fc1d8ec390275181": {
+      "kind": "core",
+      "relations": {
+        "mesh_rotation": {
+          "channels": [
+            "mesh_error_22",
+            "mesh_error_23",
+            "teeth_22",
+            "teeth_23",
+            "turns_22",
+            "turns_23"
+          ],
+          "events": [
+            {
+              "window": [
+                0,
+                240
+              ],
+              "hold_frames": 225,
+              "ranges": {
+                "mesh_error_22": [
+                  -0.001,
+                  0.001
+                ],
+                "mesh_error_23": [
+                  -0.001,
+                  0.001
+                ]
+              }
+            },
+            {
+              "window": [
+                255,
+                300
+              ],
+              "hold_frames": 30,
+              "ranges": {
+                "turns_22": [
+                  2.999,
+                  3.001
+                ],
+                "turns_23": [
+                  2.999,
+                  3.001
+                ],
+                "teeth_22": [
+                  65.999,
+                  66.001
+                ],
+                "teeth_23": [
+                  68.999,
+                  69.001
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "verifier_sha256": "8b67af6632066332a0866a6e64968b4b0b776ff5447f3f487f7a35301a9002ec",
+  "presentation": {
+    "37e8fc348c9c2a2b9ab700acb49fc62e0be5134062134071091bf49b8584281b": {
+      "1": "3.05 秒两组黄齿同时与大轮 00 号对齐。4.80 秒黄齿在回转途中，5.95 秒归位时左遇 22 号、右遇 23 号。",
+      "2": "16.20、20.90、24.20、27.70 秒下方累加 0 → 22 → 44 → 66。每次停读时黄齿回到啮合处，0 号标记随大轮移动。",
+      "3": "29.00 秒两边各为 1/70。36.60 秒编号点在两组大轮上逐步累积，40.80 秒左隔齿亮起并止于 35/70，右全圈亮起并达到 70/70。",
+      "4": "42.80 秒橙色偏高处随大轮移动，45.10 秒到达啮合处。54.80 秒左小轮标出 11/22，右小轮标出 23/23。",
+      "5": "57.25 秒原装 22 齿点亮左侧 G。61.10 至 64.40 秒显示 23 齿让出轴距，大轮轴心留在原位。71.80 秒右侧 H 点亮，标签为换装 23 齿。",
+      "6": "74.90 和 80.70 秒两组减速比分别为 8.27:1 和 7.91:1，显示同转速同轮径下轮速 100% 与 104.5%。84.20 秒切为同轴扭矩下的轮端 100% 与 95.7%。89.80 秒收在 22 齿 G 孔与 23 齿 H 孔。"
+    }
+  }
+}

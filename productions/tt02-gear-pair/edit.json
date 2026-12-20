@@ -1,0 +1,120 @@
+{
+  "title": "遥控车换一颗齿，会改变谁跟谁咬合？",
+  "output": "遥控车换一颗齿.mp4",
+  "timeline": "timeline.json",
+  "composition": "ffmpeg",
+  "preview_step": 3,
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "voice_direction": "voice_direction.json",
+  "shots": [
+    {
+      "id": "chassis",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 90,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../tt02-differential/scene.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "../../blender/production_asset.py"
+      ]
+    },
+    {
+      "id": "comparison",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 384,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../tt02-differential/scene.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "../../blender/production_asset.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "steps",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 387,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../tt02-differential/scene.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "../../blender/production_asset.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "coverage",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 396,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../tt02-differential/scene.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "../../blender/production_asset.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "error",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 438,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../tt02-differential/scene.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "../../blender/production_asset.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "mount",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 525,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../tt02-differential/scene.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "../../blender/production_asset.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "road",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 530,
+      "scene_inputs": [
+        "../../blender/cinematic.py",
+        "../tt02-differential/scene.py",
+        "../quarter-turn-faucet/scene.py",
+        "../../blender/product_visuals.py",
+        "../../blender/production_asset.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}
