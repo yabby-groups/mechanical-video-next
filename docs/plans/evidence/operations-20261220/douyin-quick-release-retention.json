@@ -1,0 +1,98 @@
+{
+  "capturedAt": "2026-12-20T00:30:13.904Z",
+  "data": {
+    "url": "https://creator.douyin.com/creator-micro/work-management/work-detail/7720603546667765019?enter_from=content&work_card_context=c7e81d9b-dca5-407a-9d8b-b7d8f6f528ad",
+    "points": [
+      {
+        "time": "01:44",
+        "retention_pct": 1.52,
+        "category_pct": 2.1
+      },
+      {
+        "time": "00:01",
+        "retention_pct": 84.93,
+        "category_pct": 87.29
+      },
+      {
+        "time": "00:02",
+        "retention_pct": 66.46,
+        "category_pct": 63.7
+      },
+      {
+        "time": "00:03",
+        "retention_pct": 55.25,
+        "category_pct": 50.59
+      },
+      {
+        "time": "00:04",
+        "retention_pct": 47.71,
+        "category_pct": 42.7
+      },
+      {
+        "time": "00:06",
+        "retention_pct": 40.18,
+        "category_pct": 32.73
+      },
+      {
+        "time": "00:08",
+        "retention_pct": 33.54,
+        "category_pct": 26.76
+      },
+      {
+        "time": "00:10",
+        "retention_pct": 26.37,
+        "category_pct": 22.7
+      },
+      {
+        "time": "00:12",
+        "retention_pct": 21.97,
+        "category_pct": 19.93
+      },
+      {
+        "time": "00:15",
+        "retention_pct": 17.31,
+        "category_pct": 16.94
+      },
+      {
+        "time": "00:17",
+        "retention_pct": 14.89,
+        "category_pct": 15.42
+      },
+      {
+        "time": "00:19",
+        "retention_pct": 13.54,
+        "category_pct": 14.12
+      },
+      {
+        "time": "00:24",
+        "retention_pct": 11.48,
+        "category_pct": 11.61
+      },
+      {
+        "time": "00:31",
+        "retention_pct": 8.16,
+        "category_pct": 9.3
+      },
+      {
+        "time": "00:39",
+        "retention_pct": 6.37,
+        "category_pct": 7.47
+      },
+      {
+        "time": "00:51",
+        "retention_pct": 5.11,
+        "category_pct": 5.64
+      },
+      {
+        "time": "01:04",
+        "retention_pct": 4.39,
+        "category_pct": 4.39
+      },
+      {
+        "time": "01:19",
+        "retention_pct": 2.15,
+        "category_pct": 3.3
+      }
+    ]
+  }
+}

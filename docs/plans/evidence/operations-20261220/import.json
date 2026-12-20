@@ -1,0 +1,19 @@
+{
+  "work_exports": {
+    "douyin": {
+      "file": "douyin-works.xlsx",
+      "observed_at": "2026-12-20T08:27:49+08:00",
+      "time_basis": "抖音作品列表累计指标，时间为本地下载落盘时间。"
+    },
+    "xiaohongshu": {
+      "file": "xhs-works.json",
+      "source_format": "creator_page",
+      "time_basis": "后台内容分析第一页累计指标，使用快照采集时间。"
+    },
+    "wechat": {
+      "file": "wechat-works.csv",
+      "source_format": "wechat_rolling_week",
+      "time_basis": "12 月 20 日 08:27 导出的单篇近七天统计，原表内发布日期精确到天。"
+    }
+  }
+}
