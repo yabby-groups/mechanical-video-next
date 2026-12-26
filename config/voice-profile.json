@@ -24,6 +24,7 @@
   "engines": {
     "cosyvoice3": {
       "model_dir": "cosyvoice3",
+      "timeout_seconds": 900,
       "device": "cpu",
       "runtime_python": ".voice-data/runtime/cosy-runtime/bin/python",
       "source_dir": ".voice-data/runtime/cosyvoice-source",
