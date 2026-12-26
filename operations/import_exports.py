@@ -15,6 +15,7 @@ import re
 from tempfile import NamedTemporaryFile
 from warnings import catch_warnings, filterwarnings
 from zoneinfo import ZoneInfo
+from zipfile import is_zipfile, BadZipFile
 
 from openpyxl import load_workbook
 
@@ -26,6 +27,8 @@ XHS_WORKS = "https://creator.xiaohongshu.com/statistics/data-analysis"
 WORK_EXPORTS = (
     ("douyin", "douyin-works.xlsx", DOUYIN_WORKS, "作品名称", "发布时间"),
     ("xiaohongshu", "xiaohongshu-works.xlsx", XHS_WORKS, "笔记标题", "首次发布时间"),
+    ("wechat_channels", "wechat-channels-works.xlsx", "https://channels.weixin.qq.com/platform/statistic/post",
+     "视频描述", "发布时间"),
 )
 ACCOUNT_EXPORTS = (
     ("douyin", ("douyin-account-0.xlsx", "douyin-account-1.xlsx")),
@@ -66,7 +69,121 @@ def source(path):
     }
 
 
+def channel_daily_sources(evidence_root=Path("docs/plans/evidence"),
+                          existing_daily=Path("operations/observations/2026-12-21-account-daily.csv")):
+    """Read archived Channels daily CSVs without assigning an unknown capture time."""
+    evidence_root, existing_daily = Path(evidence_root), Path(existing_daily)
+    specs = (
+        ("20261218", "wechat-video.csv", "traffic", "12/18 archive batch; exact CSV export time unavailable"),
+        ("20261218", "wechat-fans.csv", "followers", "12/18 archive batch; exact CSV export time unavailable"),
+        ("20261220", "wechat-video-30d.csv", "traffic", "12/20 archive batch; exact CSV export time unavailable"),
+        ("20261220", "wechat-fans.csv", "followers", "12/20 archive batch; exact CSV export time unavailable"),
+    )
+    previous = {}
+    if existing_daily.is_file():
+        with existing_daily.open(encoding="utf-8-sig", newline="") as handle:
+            for row in csv.DictReader(handle):
+                if row.get("platform") == "wechat_channels":
+                    previous[row["platform_date_asia_shanghai"]] = row
+    seen = {}
+    snapshots = []
+    for archive_day, filename, kind, time_basis in specs:
+        path = evidence_root / ("operations-" + archive_day) / filename
+        if not path.is_file():
+            continue
+        raw = path.read_bytes()
+        text = None
+        for encoding in ("utf-8-sig", "gb18030"):
+            try:
+                text = raw.decode(encoding)
+                break
+            except UnicodeDecodeError:
+                continue
+        if text is None:
+            raise ValueError(f"Unknown CSV encoding: {path}")
+        table = list(csv.reader(io.StringIO(text, newline="")))
+        header_index = next((i for i, row in enumerate(table) if row and row[0].strip() == "时间"), None)
+        if header_index is None:
+            raise ValueError(f"Missing Channels daily header: {path}")
+        headers = table[header_index]
+        required = {"时间", "播放", "推荐", "喜欢", "评论", "分享", "关注"} if kind == "traffic" else {
+            "时间", "净增关注", "新增关注", "取消关注", "关注者总数"}
+        if not required <= set(headers):
+            raise ValueError(f"Unexpected Channels daily columns: {path}")
+        rows = []
+        dates = set()
+        for source_row, values in enumerate(table[header_index + 1:], header_index + 2):
+            if not values or not any(str(value).strip() for value in values):
+                continue
+            values = values[:len(headers)] + [""] * max(0, len(headers) - len(values))
+            raw_fields = dict(zip(headers, values, strict=True))
+            stamp = as_time(raw_fields["时间"])
+            if stamp is None:
+                try:
+                    stamp = datetime.strptime(raw_fields["时间"], "%Y/%m/%d").replace(tzinfo=ZONE)
+                except ValueError:
+                    stamp = None
+            if stamp is None:
+                raise ValueError(f"Invalid Channels daily date at {path}:{source_row}")
+            day = stamp.date().isoformat()
+            dates.add(day)
+            signature = json.dumps([kind, day, raw_fields], ensure_ascii=False, sort_keys=True,
+                                   separators=(",", ":"))
+            key = sha256(signature.encode()).hexdigest()
+            duplicate = seen.get(key)
+            if duplicate is None:
+                seen[key] = {"source": path.as_posix(), "source_row": source_row}
+            existing = previous.get(day)
+            match_fields = []
+            if existing:
+                pairs = ({"播放": "traffic", "关注": "new_follows"} if kind == "traffic" else {
+                    "净增关注": "net_follows", "新增关注": "new_follows",
+                    "取消关注": "unfollows", "关注者总数": "follower_total"})
+                match_fields = [native for native, field in pairs.items()
+                                if raw_fields.get(native) != "" and str(existing.get(field, "")) ==
+                                str(raw_fields.get(native, ""))]
+            rows.append(dict(platform_date=day, source_row=source_row, source_row_id=key,
+                             raw_fields=raw_fields,
+                             existing_observation=(str(existing_daily) if match_fields else None),
+                             existing_fields=match_fields,
+                             duplicate_source_row=duplicate))
+        if not rows:
+            raise ValueError(f"No Channels daily data rows: {path}")
+        resolved = path.resolve()
+        try:
+            locator = resolved.relative_to(Path.cwd()).as_posix()
+        except ValueError:
+            locator = path.as_posix()
+        snapshots.append(dict(
+            platform="wechat_channels", kind=kind, archive_date="2026-" + archive_day[4:6] + "-" + archive_day[6:],
+            source=locator, source_sha256=sha256(raw).hexdigest(), source_bytes=len(raw),
+            observed_at="UNKNOWN", time_basis=time_basis, headers=headers, rows=rows,
+            window_start=min(dates), window_end=max(dates), row_count=len(rows)))
+    if len(snapshots) != len(specs):
+        raise ValueError("One or more archived Channels daily CSVs are unavailable")
+    return dict(
+        schema="mechanical_video_next.channels_daily_sources.v1", platform="wechat_channels",
+        existing_daily_observation=str(existing_daily),
+        deduplication="Identical metric/date/raw fields share source_row_id; each source snapshot and row pointer remains present.",
+        snapshots=snapshots,
+        summary=dict(snapshots=len(snapshots), source_rows=sum(row["row_count"] for row in snapshots),
+                     unique_metric_date_rows=len(seen), duplicate_source_rows=sum(
+                         row["duplicate_source_row"] is not None for snapshot in snapshots for row in snapshot["rows"]),
+                     existing_core_matches=sum(bool(row["existing_fields"])
+                                               for snapshot in snapshots for row in snapshot["rows"]),
+                     added_to_existing_daily=0))
+
+
 def worksheet_rows(path):
+    if path.name == "wechat-channels-works.xlsx" and not is_zipfile(path):
+        # Channels has also served CSV from the same download control.
+        raw = path.read_bytes()
+        for encoding in ("utf-8-sig", "gb18030"):
+            try:
+                return {"CSV": list(csv.reader(io.StringIO(raw.decode(encoding))))}
+            except UnicodeDecodeError:
+                continue
+        raise ValueError("Unrecognized Channels export encoding")
     with catch_warnings():
         filterwarnings("ignore", message="Workbook contains no default style", module="openpyxl")
         workbook = load_workbook(path, read_only=True, data_only=True)
@@ -206,7 +323,11 @@ def export_batches(directory, bindings, details_by_id):
             continue
         provenance = source(path)
         works = []
-        for sheet, rows in worksheet_rows(path).items():
+        try:
+            sheets = worksheet_rows(path)
+        except (BadZipFile, ValueError, OSError):
+            continue
+        for sheet, rows in sheets.items():
             header = None
             for row_number, row in enumerate(rows, 1):
                 if title_column in row and date_column in row:
@@ -220,11 +341,13 @@ def export_batches(directory, bindings, details_by_id):
                     continue
                 stamp = as_time(raw_date)
                 published = stamp.isoformat() if stamp else None
-                media_format = values.pop("体裁", None)
+                media_format = values.pop("体裁", "视频" if platform == "wechat_channels" else None)
                 state = values.pop("审核状态", None)
                 assigned = binding(bindings, platform, raw_title, published) if "视频" in (media_format or "") else {
                     "project_work_id": None, "platform_work_id": None, "release_key": None,
                 }
+                if platform == "wechat_channels" and values.get("视频ID"):
+                    assigned["platform_work_id"] = str(values.pop("视频ID"))
                 title = CONTACT.sub("[联系信息已隐去]", raw_title) if any(assigned.values()) else None
                 detail = details_by_id.get(assigned["platform_work_id"], {}) if platform == "douyin" else {}
                 works.append(work_record(
@@ -236,7 +359,8 @@ def export_batches(directory, bindings, details_by_id):
                 ))
         batches.append({
             "platform": platform, **provenance, "platform_source": url,
-            "source_view": "创作者中心作品数据导出" if platform == "douyin" else "创作服务平台笔记数据导出",
+            "source_view": {"douyin": "创作者中心作品数据导出", "xiaohongshu": "创作服务平台笔记数据导出",
+                            "wechat_channels": "视频号助手视频数据导出"}[platform],
             "window": "平台导出时显示的作品累计", "rate_unit": "ratio", "works": works,
         })
     return batches

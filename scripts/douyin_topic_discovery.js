@@ -1,13 +1,12 @@
 // Run with the installed ego-browser nodejs -e runtime.
-const name = "Mechanical Video Next 需求研究";
+const name = "君哥拆机器 · 运营与选题";
 const entry = (await listTaskSpaces()).find(space => space.name === name);
-const task = !entry ? await taskSpace(name)
-    : entry.ownership === "agent" ? await taskSpace(entry.id)
-    : entry.ownership === "user" ? await claimTaskSpace(entry.id)
-    : await takeOverTaskSpace(entry.id);
+if (entry && entry.ownership !== "agent") throw new Error("Task space is not agent-controlled");
+const task = !entry ? await createTaskSpace(name) : await useTaskSpace(entry.id);
 const page = entry ? await task.newPage() : task.page("p1");
 try {
-    await page.goto("https://creator.douyin.com/creator-micro/creator-count/", {timeout: 12000});
+    await page.goto("https://creator.douyin.com/creator-micro/creator-count/", {timeout: 12000})
+        .catch(error => { if (error.name !== "PageNavigationTimeoutError") throw error; });
     await page.waitForSelector('text="抖音实时热点"', {state: "visible", timeout: 7000});
     await page.waitForFunction(
         () => document.querySelectorAll('a[href*="arithmetic-index/hot"]').length > 0,

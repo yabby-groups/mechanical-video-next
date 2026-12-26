@@ -4141,7 +4141,7 @@ def main():
                                             args.account_evidence, args.content_experience,
                                             args.discovery_input, args.offline_discovery, args.refresh_discovery,
                                             args.update_topic_register, args.publication_receipt,
-                                            args.mobile_inbox, args.mobile_screenshot)):
+                                            args.mobile_inbox, args.mobile_screenshot, args.operations_brief)):
             parser.error('Topic evidence options apply to --next-topic')
         if args.episode is None and any((args.work_dir, args.env_file, args.edit,
                                         args.preview_shots is not None, args.preview_shot, args.preview_range,
@@ -4150,6 +4150,11 @@ def main():
         if args.next_topic is not None:
             try:
                 result = topic_selection.review(args)
+                if args.operations_brief:
+                    discovery = result['discovery']
+                    result = {k: result[k] for k in ('mode', 'matches', 'decision_needs_review',
+                              'operations', 'local_operations_notes', 'publication_cleanup') if k in result}
+                    result['discovery'] = {k: discovery[k] for k in ('capture', 'douyin_works', 'errors')}
             except (OSError, ValueError) as exc:
                 parser.error(str(exc))
             print(json.dumps(result, ensure_ascii=False, indent=2))

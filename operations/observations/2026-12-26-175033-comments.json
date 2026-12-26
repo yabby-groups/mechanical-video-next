@@ -1,0 +1,19 @@
+[
+  {
+    "platform": "douyin",
+    "source": "output/operations/live-capture/2026-12-26-175033/dy-7722402766257196342-comments.json",
+    "source_sha256": "74593c806529b82ff717e65d17a6a6feeceb83096fd2e8cfdd060f3055b345a8",
+    "observed_at": "2026-12-26T17:51:01+08:00",
+    "platform_source": "https://creator.douyin.com/creator-micro/work-management/work-detail/7722402766257196342",
+    "platform_work_id": "7722402766257196342",
+    "project_work_id": "PS-005",
+    "displayed_total": "1",
+    "comments": [
+      {
+        "displayed_time": "2026-12-23 19:34",
+        "text": "[鼓掌][鼓掌][鼓掌][赞][赞][赞]"
+      }
+    ],
+    "scope": "可见评论采样，昵称及个人标识不入档"
+  }
+]

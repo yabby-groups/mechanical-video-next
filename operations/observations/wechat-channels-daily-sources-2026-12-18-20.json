@@ -1,0 +1,1414 @@
+{
+  "schema": "mechanical_video_next.channels_daily_sources.v1",
+  "platform": "wechat_channels",
+  "existing_daily_observation": "operations/observations/2026-12-21-account-daily.csv",
+  "deduplication": "Identical metric/date/raw fields share source_row_id; each source snapshot and row pointer remains present.",
+  "snapshots": [
+    {
+      "platform": "wechat_channels",
+      "kind": "traffic",
+      "archive_date": "2026-12-18",
+      "source": "docs/plans/evidence/operations-20261218/wechat-video.csv",
+      "source_sha256": "df642c8249a1852bbf569d124ec31e4c25bc3e58be2a09012981f94f15c39602",
+      "source_bytes": 454,
+      "observed_at": "UNKNOWN",
+      "time_basis": "12/18 archive batch; exact CSV export time unavailable",
+      "headers": [
+        "时间",
+        "播放",
+        "推荐",
+        "喜欢",
+        "评论",
+        "分享",
+        "关注"
+      ],
+      "rows": [
+        {
+          "platform_date": "2026-12-17",
+          "source_row": 4,
+          "source_row_id": "e40f8d1e46f33ae6b9ef56f027a4f5a92280a74689079f12285a0827026f7894",
+          "raw_fields": {
+            "时间": "2026/12/17",
+            "播放": "826",
+            "推荐": "1",
+            "喜欢": "0",
+            "评论": "0",
+            "分享": "3",
+            "关注": "0"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "播放",
+            "关注"
+          ],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-16",
+          "source_row": 5,
+          "source_row_id": "64613852e623a5c2aec13471fee2508ec2dcdcf226a29c59cac922aa0049d31b",
+          "raw_fields": {
+            "时间": "2026/12/16",
+            "播放": "822",
+            "推荐": "0",
+            "喜欢": "1",
+            "评论": "0",
+            "分享": "4",
+            "关注": "2"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "播放",
+            "关注"
+          ],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-15",
+          "source_row": 6,
+          "source_row_id": "6f66394fa1d47d6defbf91394958a8bc96a2f9f5031a45bcd6ee9b5f3ceea490",
+          "raw_fields": {
+            "时间": "2026/12/15",
+            "播放": "300",
+            "推荐": "0",
+            "喜欢": "3",
+            "评论": "0",
+            "分享": "1",
+            "关注": "1"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "播放",
+            "关注"
+          ],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-14",
+          "source_row": 7,
+          "source_row_id": "f9f798c9680a67b135f688792fbc329f74f745acb5a5282b47d525bc3fd32af5",
+          "raw_fields": {
+            "时间": "2026/12/14",
+            "播放": "522",
+            "推荐": "0",
+            "喜欢": "2",
+            "评论": "0",
+            "分享": "4",
+            "关注": "1"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "播放",
+            "关注"
+          ],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-13",
+          "source_row": 8,
+          "source_row_id": "bc6ade298fc7cb8cc8b579aa65cc760a4109bff49104c9c1b12432167ec20a9d",
+          "raw_fields": {
+            "时间": "2026/12/13",
+            "播放": "982",
+            "推荐": "0",
+            "喜欢": "2",
+            "评论": "0",
+            "分享": "3",
+            "关注": "2"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-12",
+          "source_row": 9,
+          "source_row_id": "4dcd9115e9de5ad2f8c1ba2249f43fa156bb2a5f11408591a2c57f7332e5d824",
+          "raw_fields": {
+            "时间": "2026/12/12",
+            "播放": "954",
+            "推荐": "2",
+            "喜欢": "2",
+            "评论": "2",
+            "分享": "2",
+            "关注": "0"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-11",
+          "source_row": 10,
+          "source_row_id": "a1b4ad360e75f201ac16c89dbaa13cfbdc4588e501ae309d99162767edd93a21",
+          "raw_fields": {
+            "时间": "2026/12/11",
+            "播放": "856",
+            "推荐": "1",
+            "喜欢": "5",
+            "评论": "1",
+            "分享": "1",
+            "关注": "1"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        }
+      ],
+      "window_start": "2026-12-11",
+      "window_end": "2026-12-17",
+      "row_count": 7
+    },
+    {
+      "platform": "wechat_channels",
+      "kind": "followers",
+      "archive_date": "2026-12-18",
+      "source": "docs/plans/evidence/operations-20261218/wechat-fans.csv",
+      "source_sha256": "9d2854342857f4eb8a5f9fb02db197680b4d12f72c3393e23bbb3ddd57cfa1e1",
+      "source_bytes": 444,
+      "observed_at": "UNKNOWN",
+      "time_basis": "12/18 archive batch; exact CSV export time unavailable",
+      "headers": [
+        "时间",
+        "净增关注",
+        "新增关注",
+        "取消关注",
+        "关注者总数"
+      ],
+      "rows": [
+        {
+          "platform_date": "2026-12-17",
+          "source_row": 4,
+          "source_row_id": "718a4f1a6722d6825bad997de23a96085a6dfe0fdfc883dc8fd6e77566a222a1",
+          "raw_fields": {
+            "时间": "2026/12/17",
+            "净增关注": "0",
+            "新增关注": "0",
+            "取消关注": "0",
+            "关注者总数": "179"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "净增关注",
+            "新增关注",
+            "取消关注",
+            "关注者总数"
+          ],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-16",
+          "source_row": 5,
+          "source_row_id": "8a39c202803d456f9270c898ae8ea2518c980ef200e127521473b1670a7be797",
+          "raw_fields": {
+            "时间": "2026/12/16",
+            "净增关注": "2",
+            "新增关注": "2",
+            "取消关注": "0",
+            "关注者总数": "179"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "净增关注",
+            "新增关注",
+            "取消关注",
+            "关注者总数"
+          ],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-15",
+          "source_row": 6,
+          "source_row_id": "06ae9d56c8796f54ce1e6bdd4e03d23f63a076e872ce5abc4bcec17f295d4287",
+          "raw_fields": {
+            "时间": "2026/12/15",
+            "净增关注": "1",
+            "新增关注": "1",
+            "取消关注": "0",
+            "关注者总数": "177"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "净增关注",
+            "新增关注",
+            "取消关注",
+            "关注者总数"
+          ],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-14",
+          "source_row": 7,
+          "source_row_id": "2d91efc8a21f680e184bb539987ba61eef61689a435bb4412ad7a8a5d6ec2071",
+          "raw_fields": {
+            "时间": "2026/12/14",
+            "净增关注": "1",
+            "新增关注": "1",
+            "取消关注": "0",
+            "关注者总数": "176"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "净增关注",
+            "新增关注",
+            "取消关注",
+            "关注者总数"
+          ],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-13",
+          "source_row": 8,
+          "source_row_id": "877a4c42b926b5415f508569cda1292850024b88bbb3c888658974046bd504cf",
+          "raw_fields": {
+            "时间": "2026/12/13",
+            "净增关注": "2",
+            "新增关注": "2",
+            "取消关注": "0",
+            "关注者总数": "175"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-12",
+          "source_row": 9,
+          "source_row_id": "5c46ccc7905e94175d42e529c1cf7c71f7e7037f9d91c955409633963a22b7e5",
+          "raw_fields": {
+            "时间": "2026/12/12",
+            "净增关注": "0",
+            "新增关注": "0",
+            "取消关注": "0",
+            "关注者总数": "173"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-11",
+          "source_row": 10,
+          "source_row_id": "d7f4ed282e1904a629b8b748e98de550c61f3134a7a5534da445b0f4d6b9c154",
+          "raw_fields": {
+            "时间": "2026/12/11",
+            "净增关注": "1",
+            "新增关注": "1",
+            "取消关注": "0",
+            "关注者总数": "173"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        }
+      ],
+      "window_start": "2026-12-11",
+      "window_end": "2026-12-17",
+      "row_count": 7
+    },
+    {
+      "platform": "wechat_channels",
+      "kind": "traffic",
+      "archive_date": "2026-12-20",
+      "source": "docs/plans/evidence/operations-20261220/wechat-video-30d.csv",
+      "source_sha256": "f11ca5a64a974b67b36efa1852ef1e9f71d1dbc58c1bd091a7170f5209026bc1",
+      "source_bytes": 1099,
+      "observed_at": "UNKNOWN",
+      "time_basis": "12/20 archive batch; exact CSV export time unavailable",
+      "headers": [
+        "时间",
+        "播放",
+        "推荐",
+        "喜欢",
+        "评论",
+        "分享",
+        "关注"
+      ],
+      "rows": [
+        {
+          "platform_date": "2026-12-19",
+          "source_row": 4,
+          "source_row_id": "ee64a7ee84fb3a9060edd09d59a2207dc07e9ffa56900817afd85f8ecbdacb46",
+          "raw_fields": {
+            "时间": "2026/12/19",
+            "播放": "626",
+            "推荐": "0",
+            "喜欢": "0",
+            "评论": "0",
+            "分享": "3",
+            "关注": "2"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "播放",
+            "关注"
+          ],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-18",
+          "source_row": 5,
+          "source_row_id": "bae0278c6760965d3e0f8c40686830f324c1c6427d6e606f037c53f98a150e5d",
+          "raw_fields": {
+            "时间": "2026/12/18",
+            "播放": "713",
+            "推荐": "1",
+            "喜欢": "2",
+            "评论": "2",
+            "分享": "2",
+            "关注": "4"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "播放",
+            "关注"
+          ],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-17",
+          "source_row": 6,
+          "source_row_id": "e40f8d1e46f33ae6b9ef56f027a4f5a92280a74689079f12285a0827026f7894",
+          "raw_fields": {
+            "时间": "2026/12/17",
+            "播放": "826",
+            "推荐": "1",
+            "喜欢": "0",
+            "评论": "0",
+            "分享": "3",
+            "关注": "0"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "播放",
+            "关注"
+          ],
+          "duplicate_source_row": {
+            "source": "docs/plans/evidence/operations-20261218/wechat-video.csv",
+            "source_row": 4
+          }
+        },
+        {
+          "platform_date": "2026-12-16",
+          "source_row": 7,
+          "source_row_id": "64613852e623a5c2aec13471fee2508ec2dcdcf226a29c59cac922aa0049d31b",
+          "raw_fields": {
+            "时间": "2026/12/16",
+            "播放": "822",
+            "推荐": "0",
+            "喜欢": "1",
+            "评论": "0",
+            "分享": "4",
+            "关注": "2"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "播放",
+            "关注"
+          ],
+          "duplicate_source_row": {
+            "source": "docs/plans/evidence/operations-20261218/wechat-video.csv",
+            "source_row": 5
+          }
+        },
+        {
+          "platform_date": "2026-12-15",
+          "source_row": 8,
+          "source_row_id": "6f66394fa1d47d6defbf91394958a8bc96a2f9f5031a45bcd6ee9b5f3ceea490",
+          "raw_fields": {
+            "时间": "2026/12/15",
+            "播放": "300",
+            "推荐": "0",
+            "喜欢": "3",
+            "评论": "0",
+            "分享": "1",
+            "关注": "1"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "播放",
+            "关注"
+          ],
+          "duplicate_source_row": {
+            "source": "docs/plans/evidence/operations-20261218/wechat-video.csv",
+            "source_row": 6
+          }
+        },
+        {
+          "platform_date": "2026-12-14",
+          "source_row": 9,
+          "source_row_id": "f9f798c9680a67b135f688792fbc329f74f745acb5a5282b47d525bc3fd32af5",
+          "raw_fields": {
+            "时间": "2026/12/14",
+            "播放": "522",
+            "推荐": "0",
+            "喜欢": "2",
+            "评论": "0",
+            "分享": "4",
+            "关注": "1"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "播放",
+            "关注"
+          ],
+          "duplicate_source_row": {
+            "source": "docs/plans/evidence/operations-20261218/wechat-video.csv",
+            "source_row": 7
+          }
+        },
+        {
+          "platform_date": "2026-12-13",
+          "source_row": 10,
+          "source_row_id": "bc6ade298fc7cb8cc8b579aa65cc760a4109bff49104c9c1b12432167ec20a9d",
+          "raw_fields": {
+            "时间": "2026/12/13",
+            "播放": "982",
+            "推荐": "0",
+            "喜欢": "2",
+            "评论": "0",
+            "分享": "3",
+            "关注": "2"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": {
+            "source": "docs/plans/evidence/operations-20261218/wechat-video.csv",
+            "source_row": 8
+          }
+        },
+        {
+          "platform_date": "2026-12-12",
+          "source_row": 11,
+          "source_row_id": "4dcd9115e9de5ad2f8c1ba2249f43fa156bb2a5f11408591a2c57f7332e5d824",
+          "raw_fields": {
+            "时间": "2026/12/12",
+            "播放": "954",
+            "推荐": "2",
+            "喜欢": "2",
+            "评论": "2",
+            "分享": "2",
+            "关注": "0"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": {
+            "source": "docs/plans/evidence/operations-20261218/wechat-video.csv",
+            "source_row": 9
+          }
+        },
+        {
+          "platform_date": "2026-12-11",
+          "source_row": 12,
+          "source_row_id": "a1b4ad360e75f201ac16c89dbaa13cfbdc4588e501ae309d99162767edd93a21",
+          "raw_fields": {
+            "时间": "2026/12/11",
+            "播放": "856",
+            "推荐": "1",
+            "喜欢": "5",
+            "评论": "1",
+            "分享": "1",
+            "关注": "1"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": {
+            "source": "docs/plans/evidence/operations-20261218/wechat-video.csv",
+            "source_row": 10
+          }
+        },
+        {
+          "platform_date": "2026-12-10",
+          "source_row": 13,
+          "source_row_id": "32e2d0e5acc1f0a19b4f1459c68d0cf5c55cf1cb97bc642adb07f01f6f07b8d0",
+          "raw_fields": {
+            "时间": "2026/12/10",
+            "播放": "2089",
+            "推荐": "2",
+            "喜欢": "5",
+            "评论": "1",
+            "分享": "3",
+            "关注": "1"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-09",
+          "source_row": 14,
+          "source_row_id": "bd46ad30f028c9975a9cefd7529d450ff1a24739ad277b28e88d4c6b0543271a",
+          "raw_fields": {
+            "时间": "2026/12/09",
+            "播放": "715",
+            "推荐": "1",
+            "喜欢": "2",
+            "评论": "0",
+            "分享": "5",
+            "关注": "1"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-08",
+          "source_row": 15,
+          "source_row_id": "a1776eeb195f7f1b24972ec714e103c202e49402e8c2d2303002213b8b088d8b",
+          "raw_fields": {
+            "时间": "2026/12/08",
+            "播放": "423",
+            "推荐": "0",
+            "喜欢": "0",
+            "评论": "1",
+            "分享": "1",
+            "关注": "0"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-07",
+          "source_row": 16,
+          "source_row_id": "98cbc76b7f423002182b0737ea8f0f91067e403229bfa389e14115799becb512",
+          "raw_fields": {
+            "时间": "2026/12/07",
+            "播放": "584",
+            "推荐": "0",
+            "喜欢": "1",
+            "评论": "0",
+            "分享": "2",
+            "关注": "0"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-06",
+          "source_row": 17,
+          "source_row_id": "9a9dbb0c5a90fa62afa8f5047ed71dda5cc1706d341364bdbe591c926b1e0438",
+          "raw_fields": {
+            "时间": "2026/12/06",
+            "播放": "320",
+            "推荐": "2",
+            "喜欢": "3",
+            "评论": "0",
+            "分享": "1",
+            "关注": "0"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-05",
+          "source_row": 18,
+          "source_row_id": "4c2b9b6886dd8fd86345ab79912f5a1f59f8c5edb898949622d4a9842ddc5537",
+          "raw_fields": {
+            "时间": "2026/12/05",
+            "播放": "752",
+            "推荐": "2",
+            "喜欢": "0",
+            "评论": "0",
+            "分享": "5",
+            "关注": "1"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-04",
+          "source_row": 19,
+          "source_row_id": "df0ee1667b93b14547e3a0d94e805df2d49280c58dcedc46741865aeb7e5e464",
+          "raw_fields": {
+            "时间": "2026/12/04",
+            "播放": "530",
+            "推荐": "1",
+            "喜欢": "3",
+            "评论": "1",
+            "分享": "1",
+            "关注": "2"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-03",
+          "source_row": 20,
+          "source_row_id": "5f89ee72b626b68dd319ff5099f5af1002f7ea271daf3e41243e22680251600c",
+          "raw_fields": {
+            "时间": "2026/12/03",
+            "播放": "530",
+            "推荐": "0",
+            "喜欢": "0",
+            "评论": "0",
+            "分享": "3",
+            "关注": "2"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-02",
+          "source_row": 21,
+          "source_row_id": "0188669ed6ef5d37139d31d9fe7fc973db5ca76dc58a82062779641cc6877974",
+          "raw_fields": {
+            "时间": "2026/12/02",
+            "播放": "987",
+            "推荐": "3",
+            "喜欢": "1",
+            "评论": "3",
+            "分享": "4",
+            "关注": "0"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-01",
+          "source_row": 22,
+          "source_row_id": "73a3105b57bd324716f8b5ed1adf659b535f2e9ef82d11ef99961e83a754982f",
+          "raw_fields": {
+            "时间": "2026/12/01",
+            "播放": "644",
+            "推荐": "0",
+            "喜欢": "1",
+            "评论": "1",
+            "分享": "2",
+            "关注": "1"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-30",
+          "source_row": 23,
+          "source_row_id": "037295177336e24d5b177dd520867911395b19f3f154de7da5b6b81ab3d809f5",
+          "raw_fields": {
+            "时间": "2026/11/30",
+            "播放": "594",
+            "推荐": "0",
+            "喜欢": "1",
+            "评论": "1",
+            "分享": "2",
+            "关注": "1"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-29",
+          "source_row": 24,
+          "source_row_id": "9b72c62233b10b317dc52b5a646722be3410451c1adfe92ae91022d484750de4",
+          "raw_fields": {
+            "时间": "2026/11/29",
+            "播放": "690",
+            "推荐": "1",
+            "喜欢": "3",
+            "评论": "0",
+            "分享": "0",
+            "关注": "1"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-28",
+          "source_row": 25,
+          "source_row_id": "d45bc8e430cc49798e2c9598e1c18b7e7184919e12c882845e6f06a9b24674c0",
+          "raw_fields": {
+            "时间": "2026/11/28",
+            "播放": "537",
+            "推荐": "1",
+            "喜欢": "8",
+            "评论": "0",
+            "分享": "3",
+            "关注": "3"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-27",
+          "source_row": 26,
+          "source_row_id": "173bde432475478d7e77c8ac64d0300c5cffaae12a13053308243ecb0304e8ec",
+          "raw_fields": {
+            "时间": "2026/11/27",
+            "播放": "320",
+            "推荐": "0",
+            "喜欢": "1",
+            "评论": "0",
+            "分享": "2",
+            "关注": "4"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-26",
+          "source_row": 27,
+          "source_row_id": "26f608ff12c004fd2f9464f9932806434ea875fc93889a8d2d99b94cee5dec46",
+          "raw_fields": {
+            "时间": "2026/11/26",
+            "播放": "426",
+            "推荐": "0",
+            "喜欢": "2",
+            "评论": "1",
+            "分享": "2",
+            "关注": "0"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-25",
+          "source_row": 28,
+          "source_row_id": "00724545b3d6e25b6852b4d6e939ae4fdc10e7d1d657d8a02e18587199428f3d",
+          "raw_fields": {
+            "时间": "2026/11/25",
+            "播放": "570",
+            "推荐": "1",
+            "喜欢": "3",
+            "评论": "1",
+            "分享": "1",
+            "关注": "3"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-24",
+          "source_row": 29,
+          "source_row_id": "ac2c1e63c3cee6416f0fbce5b7b37101191397247316dc1a8ad438a241f19166",
+          "raw_fields": {
+            "时间": "2026/11/24",
+            "播放": "598",
+            "推荐": "0",
+            "喜欢": "0",
+            "评论": "0",
+            "分享": "1",
+            "关注": "0"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-23",
+          "source_row": 30,
+          "source_row_id": "c0c7be69892d7b90c7bac918cc07e89c5859f51173cbdb2c0101c82043836c7d",
+          "raw_fields": {
+            "时间": "2026/11/23",
+            "播放": "437",
+            "推荐": "0",
+            "喜欢": "0",
+            "评论": "1",
+            "分享": "1",
+            "关注": "0"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-22",
+          "source_row": 31,
+          "source_row_id": "db0439d68d276416ca6c9404a0e7c028398edd144a061c3a5ed312a1006f2c48",
+          "raw_fields": {
+            "时间": "2026/11/22",
+            "播放": "467",
+            "推荐": "0",
+            "喜欢": "1",
+            "评论": "1",
+            "分享": "1",
+            "关注": "0"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-21",
+          "source_row": 32,
+          "source_row_id": "baa7046d39bcbbb5f656e8ddc0112e8e3f3f00d80cb8e3a37ae4b764bd6c5fd5",
+          "raw_fields": {
+            "时间": "2026/11/21",
+            "播放": "472",
+            "推荐": "1",
+            "喜欢": "3",
+            "评论": "0",
+            "分享": "1",
+            "关注": "1"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-20",
+          "source_row": 33,
+          "source_row_id": "99499db800a1c5c4ebac980daa42d978156ab1a598393c69c6db244066faa9c1",
+          "raw_fields": {
+            "时间": "2026/11/20",
+            "播放": "559",
+            "推荐": "0",
+            "喜欢": "3",
+            "评论": "0",
+            "分享": "3",
+            "关注": "3"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        }
+      ],
+      "window_start": "2026-11-20",
+      "window_end": "2026-12-19",
+      "row_count": 30
+    },
+    {
+      "platform": "wechat_channels",
+      "kind": "followers",
+      "archive_date": "2026-12-20",
+      "source": "docs/plans/evidence/operations-20261220/wechat-fans.csv",
+      "source_sha256": "286a868ddc3a92b39a3b675d4db37f0f077b982b436e60f2e3e87ae2b07e665e",
+      "source_bytes": 996,
+      "observed_at": "UNKNOWN",
+      "time_basis": "12/20 archive batch; exact CSV export time unavailable",
+      "headers": [
+        "时间",
+        "净增关注",
+        "新增关注",
+        "取消关注",
+        "关注者总数"
+      ],
+      "rows": [
+        {
+          "platform_date": "2026-12-19",
+          "source_row": 4,
+          "source_row_id": "553de8b3c1b1265f6747b143bc17e07d8be407746a2e1b58978d51ec65e3478f",
+          "raw_fields": {
+            "时间": "2026/12/19",
+            "净增关注": "2",
+            "新增关注": "2",
+            "取消关注": "0",
+            "关注者总数": "185"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "净增关注",
+            "新增关注",
+            "取消关注",
+            "关注者总数"
+          ],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-18",
+          "source_row": 5,
+          "source_row_id": "4ca6f559cda74044e89710c29e11ffa5ae96cf633a902edc274e3ea94b5a4b4b",
+          "raw_fields": {
+            "时间": "2026/12/18",
+            "净增关注": "4",
+            "新增关注": "4",
+            "取消关注": "0",
+            "关注者总数": "183"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "净增关注",
+            "新增关注",
+            "取消关注",
+            "关注者总数"
+          ],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-17",
+          "source_row": 6,
+          "source_row_id": "718a4f1a6722d6825bad997de23a96085a6dfe0fdfc883dc8fd6e77566a222a1",
+          "raw_fields": {
+            "时间": "2026/12/17",
+            "净增关注": "0",
+            "新增关注": "0",
+            "取消关注": "0",
+            "关注者总数": "179"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "净增关注",
+            "新增关注",
+            "取消关注",
+            "关注者总数"
+          ],
+          "duplicate_source_row": {
+            "source": "docs/plans/evidence/operations-20261218/wechat-fans.csv",
+            "source_row": 4
+          }
+        },
+        {
+          "platform_date": "2026-12-16",
+          "source_row": 7,
+          "source_row_id": "8a39c202803d456f9270c898ae8ea2518c980ef200e127521473b1670a7be797",
+          "raw_fields": {
+            "时间": "2026/12/16",
+            "净增关注": "2",
+            "新增关注": "2",
+            "取消关注": "0",
+            "关注者总数": "179"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "净增关注",
+            "新增关注",
+            "取消关注",
+            "关注者总数"
+          ],
+          "duplicate_source_row": {
+            "source": "docs/plans/evidence/operations-20261218/wechat-fans.csv",
+            "source_row": 5
+          }
+        },
+        {
+          "platform_date": "2026-12-15",
+          "source_row": 8,
+          "source_row_id": "06ae9d56c8796f54ce1e6bdd4e03d23f63a076e872ce5abc4bcec17f295d4287",
+          "raw_fields": {
+            "时间": "2026/12/15",
+            "净增关注": "1",
+            "新增关注": "1",
+            "取消关注": "0",
+            "关注者总数": "177"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "净增关注",
+            "新增关注",
+            "取消关注",
+            "关注者总数"
+          ],
+          "duplicate_source_row": {
+            "source": "docs/plans/evidence/operations-20261218/wechat-fans.csv",
+            "source_row": 6
+          }
+        },
+        {
+          "platform_date": "2026-12-14",
+          "source_row": 9,
+          "source_row_id": "2d91efc8a21f680e184bb539987ba61eef61689a435bb4412ad7a8a5d6ec2071",
+          "raw_fields": {
+            "时间": "2026/12/14",
+            "净增关注": "1",
+            "新增关注": "1",
+            "取消关注": "0",
+            "关注者总数": "176"
+          },
+          "existing_observation": "operations/observations/2026-12-21-account-daily.csv",
+          "existing_fields": [
+            "净增关注",
+            "新增关注",
+            "取消关注",
+            "关注者总数"
+          ],
+          "duplicate_source_row": {
+            "source": "docs/plans/evidence/operations-20261218/wechat-fans.csv",
+            "source_row": 7
+          }
+        },
+        {
+          "platform_date": "2026-12-13",
+          "source_row": 10,
+          "source_row_id": "877a4c42b926b5415f508569cda1292850024b88bbb3c888658974046bd504cf",
+          "raw_fields": {
+            "时间": "2026/12/13",
+            "净增关注": "2",
+            "新增关注": "2",
+            "取消关注": "0",
+            "关注者总数": "175"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": {
+            "source": "docs/plans/evidence/operations-20261218/wechat-fans.csv",
+            "source_row": 8
+          }
+        },
+        {
+          "platform_date": "2026-12-12",
+          "source_row": 11,
+          "source_row_id": "5c46ccc7905e94175d42e529c1cf7c71f7e7037f9d91c955409633963a22b7e5",
+          "raw_fields": {
+            "时间": "2026/12/12",
+            "净增关注": "0",
+            "新增关注": "0",
+            "取消关注": "0",
+            "关注者总数": "173"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": {
+            "source": "docs/plans/evidence/operations-20261218/wechat-fans.csv",
+            "source_row": 9
+          }
+        },
+        {
+          "platform_date": "2026-12-11",
+          "source_row": 12,
+          "source_row_id": "d7f4ed282e1904a629b8b748e98de550c61f3134a7a5534da445b0f4d6b9c154",
+          "raw_fields": {
+            "时间": "2026/12/11",
+            "净增关注": "1",
+            "新增关注": "1",
+            "取消关注": "0",
+            "关注者总数": "173"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": {
+            "source": "docs/plans/evidence/operations-20261218/wechat-fans.csv",
+            "source_row": 10
+          }
+        },
+        {
+          "platform_date": "2026-12-10",
+          "source_row": 13,
+          "source_row_id": "ac8ad5c3075960567d231ebff804b185677af693836e1c0c1e9d557a0f8292eb",
+          "raw_fields": {
+            "时间": "2026/12/10",
+            "净增关注": "1",
+            "新增关注": "1",
+            "取消关注": "0",
+            "关注者总数": "172"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-09",
+          "source_row": 14,
+          "source_row_id": "221954ed2a3447a399c94e3f31d9a3fb75d677fbf7c6717972bbd813d3ba97fc",
+          "raw_fields": {
+            "时间": "2026/12/09",
+            "净增关注": "1",
+            "新增关注": "1",
+            "取消关注": "0",
+            "关注者总数": "171"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-08",
+          "source_row": 15,
+          "source_row_id": "9f456dc9da337d122e2641b98c89d439cf75c5cde8d8cc6d2b4e19dcc626fb46",
+          "raw_fields": {
+            "时间": "2026/12/08",
+            "净增关注": "0",
+            "新增关注": "0",
+            "取消关注": "0",
+            "关注者总数": "170"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-07",
+          "source_row": 16,
+          "source_row_id": "af9196fe0eabf7172acbfb7d169c8a061cbd029ae293619cf15e175d1a7d9485",
+          "raw_fields": {
+            "时间": "2026/12/07",
+            "净增关注": "0",
+            "新增关注": "0",
+            "取消关注": "0",
+            "关注者总数": "170"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-06",
+          "source_row": 17,
+          "source_row_id": "3c62ee3df3cb70b00e28704fca41f0678fe8f809fcc97dcb9487fde0bc00555f",
+          "raw_fields": {
+            "时间": "2026/12/06",
+            "净增关注": "0",
+            "新增关注": "0",
+            "取消关注": "0",
+            "关注者总数": "170"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-05",
+          "source_row": 18,
+          "source_row_id": "77770db73a68bdc3345b855f7cbad91cef49c27bd9db435dc42c98469c64e640",
+          "raw_fields": {
+            "时间": "2026/12/05",
+            "净增关注": "1",
+            "新增关注": "1",
+            "取消关注": "0",
+            "关注者总数": "170"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-04",
+          "source_row": 19,
+          "source_row_id": "2ce52d31d32e9700ed96180d7b1a0129b37cb926c9d2827edf37d292a1134239",
+          "raw_fields": {
+            "时间": "2026/12/04",
+            "净增关注": "2",
+            "新增关注": "2",
+            "取消关注": "0",
+            "关注者总数": "169"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-03",
+          "source_row": 20,
+          "source_row_id": "b7728fdbdc0f17a7c74ae94d1c4f2bce4627eff7f013df053458861c6a1900bb",
+          "raw_fields": {
+            "时间": "2026/12/03",
+            "净增关注": "2",
+            "新增关注": "2",
+            "取消关注": "0",
+            "关注者总数": "167"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-02",
+          "source_row": 21,
+          "source_row_id": "f4f66736848b30c11cbd6a125188947a4e7f2c5fa415c95668eeb760f09c0f80",
+          "raw_fields": {
+            "时间": "2026/12/02",
+            "净增关注": "0",
+            "新增关注": "0",
+            "取消关注": "0",
+            "关注者总数": "165"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-12-01",
+          "source_row": 22,
+          "source_row_id": "024e646dcd251089f3a1fe3c072902da2bf81ac817a7cf1687398ed61a6ca415",
+          "raw_fields": {
+            "时间": "2026/12/01",
+            "净增关注": "1",
+            "新增关注": "1",
+            "取消关注": "0",
+            "关注者总数": "165"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-30",
+          "source_row": 23,
+          "source_row_id": "159c9a5f2bb34d62c2093c2ac3bfee84d750af49138208061672b0c60ff065f3",
+          "raw_fields": {
+            "时间": "2026/11/30",
+            "净增关注": "1",
+            "新增关注": "1",
+            "取消关注": "0",
+            "关注者总数": "164"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-29",
+          "source_row": 24,
+          "source_row_id": "8b467e6e7e020b8a6b43a83acb75d4f450f5aecbf2254cc57ccf262093ba9720",
+          "raw_fields": {
+            "时间": "2026/11/29",
+            "净增关注": "1",
+            "新增关注": "1",
+            "取消关注": "0",
+            "关注者总数": "163"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-28",
+          "source_row": 25,
+          "source_row_id": "17a7c6f31303e6a3ead47068a41d12d953720b147a2188b6ca82d0a5bcf2ab7d",
+          "raw_fields": {
+            "时间": "2026/11/28",
+            "净增关注": "3",
+            "新增关注": "3",
+            "取消关注": "0",
+            "关注者总数": "162"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-27",
+          "source_row": 26,
+          "source_row_id": "16c2cf51e0f42f90265a8a66197d7c5baf7df01123c5fc9fff355a376c301b4f",
+          "raw_fields": {
+            "时间": "2026/11/27",
+            "净增关注": "4",
+            "新增关注": "4",
+            "取消关注": "0",
+            "关注者总数": "159"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-26",
+          "source_row": 27,
+          "source_row_id": "e21bfd70b771bec2b70b737db9a14a09098ef97b2b37e88678dbf31d80b91e9f",
+          "raw_fields": {
+            "时间": "2026/11/26",
+            "净增关注": "0",
+            "新增关注": "0",
+            "取消关注": "0",
+            "关注者总数": "155"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-25",
+          "source_row": 28,
+          "source_row_id": "344de1b8819d65c9d20214899020069bd2a212d51b6211ba9145da6a18e0777d",
+          "raw_fields": {
+            "时间": "2026/11/25",
+            "净增关注": "3",
+            "新增关注": "3",
+            "取消关注": "0",
+            "关注者总数": "155"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-24",
+          "source_row": 29,
+          "source_row_id": "b0829315a90f6a7a6cc53558e5a710f752ffbc6c65636053092aa66dcea3404d",
+          "raw_fields": {
+            "时间": "2026/11/24",
+            "净增关注": "0",
+            "新增关注": "0",
+            "取消关注": "0",
+            "关注者总数": "152"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-23",
+          "source_row": 30,
+          "source_row_id": "718c8c4b04bf5f7c5682914dcfbd3b0f9023b328f049c27415df18d48ae25512",
+          "raw_fields": {
+            "时间": "2026/11/23",
+            "净增关注": "0",
+            "新增关注": "0",
+            "取消关注": "0",
+            "关注者总数": "152"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-22",
+          "source_row": 31,
+          "source_row_id": "c2c82030b086ab3022ba9f58fe5153e91ce330d61f12d426a9bd826b358df001",
+          "raw_fields": {
+            "时间": "2026/11/22",
+            "净增关注": "0",
+            "新增关注": "0",
+            "取消关注": "0",
+            "关注者总数": "152"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-21",
+          "source_row": 32,
+          "source_row_id": "44f250876e9780a5e473c695d82faba6d9da008fe12b648b96acf786758c3081",
+          "raw_fields": {
+            "时间": "2026/11/21",
+            "净增关注": "1",
+            "新增关注": "1",
+            "取消关注": "0",
+            "关注者总数": "152"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        },
+        {
+          "platform_date": "2026-11-20",
+          "source_row": 33,
+          "source_row_id": "0e2d01887221549135bc2318b9f4279cf5b89a8f463af81cb98b6390378dc7b3",
+          "raw_fields": {
+            "时间": "2026/11/20",
+            "净增关注": "3",
+            "新增关注": "3",
+            "取消关注": "0",
+            "关注者总数": "151"
+          },
+          "existing_observation": null,
+          "existing_fields": [],
+          "duplicate_source_row": null
+        }
+      ],
+      "window_start": "2026-11-20",
+      "window_end": "2026-12-19",
+      "row_count": 30
+    }
+  ],
+  "summary": {
+    "snapshots": 4,
+    "source_rows": 74,
+    "unique_metric_date_rows": 60,
+    "duplicate_source_rows": 14,
+    "existing_core_matches": 20,
+    "added_to_existing_daily": 0
+  }
+}

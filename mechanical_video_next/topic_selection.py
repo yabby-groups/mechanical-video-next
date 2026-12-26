@@ -30,6 +30,8 @@ CHANNEL_TIMEZONE = ZoneInfo('Asia/Shanghai')
 
 
 def add_arguments(parser):
+    parser.add_argument('--operations-brief', action='store_true',
+                        help='Print current platform data, issues, creative lessons and recent discovery only')
     parser.add_argument('--topic-register', type=Path, help='Use a different topic register')
     parser.add_argument('--observations', type=Path, action='append',
                         help='Read a feedback JSON export. Repeat to combine snapshots')
@@ -502,9 +504,12 @@ def review(args):
     now = datetime.now(CHANNEL_TIMEZONE)
     cutoff = datetime.combine(args.as_of, time.max, CHANNEL_TIMEZONE) if args.as_of else now
     capture = {'status': 'NOT_REQUESTED'}
+    accounts = {'status': 'NOT_REQUESTED'}
     if not args.next_topic and not (args.as_of or args.topic_register
                                     or not hasattr(args, 'offline_discovery')
                                     or getattr(args, 'offline_discovery', False)):
+        if not (args.account_evidence or args.observations or getattr(args, 'publication_receipt', None)):
+            accounts = operations_archive.collect_current(now, force=args.refresh_discovery)
         capture = topic_discovery.collect(topic_discovery.STORE, now, force=args.refresh_discovery)
         cutoff = datetime.now(CHANNEL_TIMEZONE)
     for batch in getattr(args, 'discovery_input', None) or []:
@@ -557,7 +562,7 @@ def review(args):
     roots = {source.resolve(): source.parent for source in evidence_observations}
     explicit_paths = {source.resolve() for source in args.observations or []}
     paths = {source.resolve(): source for source in [*evidence_observations, *(args.observations or [])]}
-    if not paths and OBSERVATIONS.is_file() and (use_archive or not archived):
+    if not paths and not args.account_evidence and OBSERVATIONS.is_file() and (use_archive or not archived):
         paths = {OBSERVATIONS.resolve(): OBSERVATIONS}
     records = []
     unavailable_media = []
@@ -631,6 +636,8 @@ def review(args):
         imported = [row for row in experience_rows if row.get('observed_at')]
     records.extend([*imported, *archived])
     observation_days = [channel_day(row['observed_at']) for row in records if row.get('observed_at')]
+    if evidence:
+        observation_days.append(channel_day(evidence['observed_at']))
     if archive_day:
         observation_days.append(date.fromisoformat(archive_day))
     as_of = args.as_of or max(observation_days, default=date.fromisoformat(register['operations_as_of']))
@@ -672,6 +679,9 @@ def review(args):
     )
     if archive:
         result['operations_archive'] = archive
+    if use_archive and not args.as_of:
+        from operations.brief import restore
+        result['operations'] = dict(restore(ROOT), collection=accounts)
     if receipts:
         result['publication_cleanup'] = [clean_published(r, productions) for r in receipts]
     if local_notes:
@@ -690,7 +700,7 @@ def review(args):
         productions=productions, outcomes=outcomes, source_cohorts=topic_discovery.compare_outcomes(outcomes),
         producer_next=(
             'Follow the content design and production scope in docs/production-contract.md. '
-            'Check the latest dated operations reviews in docs/plans/ alongside the loaded observations. '
+            'Use operations.platforms, open_issues, experience and research first. Keep samples and platforms separate. '
             'For open selection, start with recent Douyin videos across mechanical science, everyday phenomena, '
             'engineering and product design before choosing a product. Watch breakout and ordinary same-author '
             'or comparable works, record visible metrics, age and viewing coverage, and mark unavailable data UNKNOWN. '
@@ -744,6 +754,8 @@ def review(args):
         current = bool(
             not unavailable_media
             and provenance_current
+            and all(not item.get('observed_at') or datetime.fromisoformat(item['observed_at']) <= cutoff
+                    for item in result.get('operations', {}).get('platforms', {}).values())
             and decision['topic'] in candidate_ids
             and all(row['topic'] in candidate_ids for row in decision['portfolio'])
             and channel_day(evidence['observed_at']) <= as_of

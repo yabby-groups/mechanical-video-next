@@ -4,6 +4,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import re
+import subprocess
 from xml.etree.ElementTree import ParseError
 from zipfile import BadZipFile
 from zoneinfo import ZoneInfo
@@ -13,6 +14,8 @@ from .feedback_import import ALIASES, NUMERIC, normalized_value, read_export, ta
 
 ARCHIVES = Path('docs/plans/evidence')
 TZ = ZoneInfo('Asia/Shanghai')
+ROOT = Path(__file__).resolve().parents[1]
+BROWSER = Path('/Users/lmj/.local/bin/ego-browser')
 WORK_FILES = {'douyin': 'douyin-works.xlsx', 'xiaohongshu': 'xhs-works.xlsx'}
 IMPORT_ERRORS = (OSError, ValueError, KeyError, TypeError, BadZipFile, ParseError)
 DAILY_FILES = {
@@ -226,3 +229,84 @@ def load(as_of=None, *, archive_root=ARCHIVES):
             (row['archive_date'] for row in sources if row['platform'] == platform), default=None)
             for platform in dict.fromkeys((*WORK_FILES, *(row['platform'] for row in sources)))},
         work_exports=sources, account_windows=accounts, errors=errors)
+
+
+def collect_current(now, *, force=False):
+    """Capture private creator exports and append a timestamped public observation."""
+    from .workflow import lock
+
+    if now.tzinfo is None or now.utcoffset() is None:
+        raise ValueError('now must be timezone-aware')
+    store = ROOT / 'output/operations/live-capture'
+    receipt = store / 'latest.json'
+    with lock(ROOT / 'work/creator-observations.lock', wait=True):
+        previous = {}
+        if receipt.is_file():
+            try:
+                previous = json.loads(receipt.read_text())
+            except (OSError, ValueError):
+                previous = {}
+        attempted = previous.get('attempted_at')
+        if attempted and not force:
+            try:
+                age = now - datetime.fromisoformat(attempted)
+            except ValueError:
+                age = timedelta(days=3650)
+            interval = timedelta(hours=6) if previous.get('status') in ('OBSERVED', 'PARTIAL') else timedelta(minutes=10)
+            if timedelta(0) <= age < interval:
+                return dict(status='COOLDOWN', attempted_at=attempted,
+                            last_status=previous.get('status'),
+                            observations=previous.get('observations', {}),
+                            platforms=previous.get('platforms', {}))
+
+        if not BROWSER.is_file():
+            outcome = dict(status='UNAVAILABLE', attempted_at=now.isoformat(), reason='ego-browser unavailable')
+        else:
+            stamp = now.astimezone(TZ).strftime('%Y-%m-%d-%H%M%S')
+            raw = store / stamp
+            raw.mkdir(parents=True, exist_ok=True, mode=0o700)
+            source = (ROOT / 'scripts/creator_observations.js').read_text()
+            script = source.replace('OUTPUT_DIR', json.dumps(str(raw)))
+            try:
+                process = subprocess.run([str(BROWSER), 'nodejs', '-e', script],
+                                         capture_output=True, text=True, timeout=220)
+                prefix = 'CREATOR_CAPTURE '
+                line = next((row[len(prefix):] for row in (process.stdout + '\n' + process.stderr).splitlines()
+                             if row.startswith(prefix)), None)
+                if process.returncode or line is None:
+                    outcome = dict(status='UNAVAILABLE', attempted_at=now.isoformat(),
+                                   reason=f'creator snapshot unavailable (exit {process.returncode})')
+                else:
+                    captured = json.loads(line)
+                    if captured.get('status') != 'OBSERVED':
+                        outcome = dict(status=captured.get('status', 'UNAVAILABLE'),
+                                       attempted_at=now.isoformat(), platforms=captured.get('platforms', {}))
+                    else:
+                        from operations.import_exports import import_exports
+
+                        imported = import_exports(raw, ROOT / 'operations/observations', stamp)
+                        incomplete = any(event.get('status') != 'OBSERVED'
+                                         for rows in captured.get('platforms', {}).values() for event in rows)
+                        state = 'PARTIAL' if incomplete else 'OBSERVED'
+                        outcome = dict(status=state if imported.get('status') == 'imported' else 'UNAVAILABLE',
+                                       attempted_at=now.isoformat(),
+                                       platforms=captured.get('platforms', {}), observations=imported,
+                                       source_dir=str(raw.relative_to(ROOT)))
+            except (subprocess.SubprocessError, *IMPORT_ERRORS) as error:
+                outcome = dict(status='UNAVAILABLE', attempted_at=now.isoformat(),
+                               reason=type(error).__name__)
+            if outcome.get('status') == 'UNAVAILABLE' and any(raw.iterdir()):
+                available = tuple(p.name for p in sorted(raw.iterdir()) if p.is_file())
+                try:
+                    from operations.import_exports import import_exports
+
+                    imported = import_exports(raw, ROOT / 'operations/observations', stamp)
+                except IMPORT_ERRORS:
+                    imported = {'status': 'unavailable', 'outputs': {}}
+                outcome = dict(status='PARTIAL' if imported.get('status') == 'imported' else 'UNAVAILABLE',
+                               attempted_at=now.isoformat(), reason=outcome.get('reason', 'incomplete collection'),
+                               captured_files=available, observations=imported,
+                               source_dir=str(raw.relative_to(ROOT)))
+        store.mkdir(parents=True, exist_ok=True, mode=0o700)
+        content_experience.atomic_write(receipt, outcome)
+        return outcome
