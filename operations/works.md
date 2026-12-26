@@ -1,4 +1,4 @@
-# 君哥拆机器 · 新项目作品登记
+# 君哥拆机器 · 作品与版本登记
 
 旧作品及发布记录见 [历史选题台账](../docs/topics/register.json)、[小红书发布回执](archive/xiaohongshu-workflow/07_运营/posts.json)、[抖音发布回执](archive/xiaohongshu-workflow/07_运营/douyin-posts.json) 和历次三平台观测。题目是否重复以观众问题、核心因果与声画证据为准。平台发布与本地候选分别登记。
 
@@ -12,11 +12,13 @@
 | PS-006 | 卷尺的零点，为什么要做成会滑的？量外宽拉到位，量内宽推到位，尺钩的行程补回一片钩厚 | 本地横版 1080p 成片 80.390 秒，SHA-256 `9a37182bca9dcab8c71625a99ba85ab79a5cf143cfc2567a7ac1696b3a249d8c`。三种封面和三平台文案已制成，真人连续听审与三端发布数据待核 | [制作记录与时码](archive/popsci-3d-explainer/films/tape-measure-zero/制作记录.md) · [传播研究和查重](research/2026-12-23-tape-measure-zero.md) · [发布文案](archive/popsci-3d-explainer/films/tape-measure-zero/三平台发布文案.md) |
 | PS-007 | 齿轮只朝一边转，风扇为什么能来回摇？偏心销和底座固定端之间的定长连杆让机头往返 | 本地横版 1080p 成片 70.633 秒，SHA-256 `42960283fccae394b26db40345d1a81bc83c196dec7265943b5f2770e040a6d8`。三种封面及三平台文案已制成。技术验收 13/13，段格原速听审待完成，未发布 | [制作记录与时码](archive/popsci-3d-explainer/films/fan-oscillation/制作记录.md) · [传播研究和查重](research/2026-12-23-fan-oscillation.md) · [发布文案](archive/popsci-3d-explainer/films/fan-oscillation/三平台发布文案.md) |
 | PS-008 | 水泵钳按一下，为什么就能换挡？按键让转轴沿槽定位，手柄让钳口绕已定位的轴夹紧 | 本地横版 1080p 成片 56.290 秒，SHA-256 `f1cdf273a56ae7119ef6eeb74fdadb3137539f029a7e36267c61969a6efadcc6`。含独立字幕、配音、三种封面和三平台文案，原生验收 13/13，真人原速听审待补，未发布 | [制作记录与实片时码](archive/popsci-3d-explainer/films/cobra-pliers-pivot/制作记录.md) · [在售型号和原厂证据](archive/popsci-3d-explainer/films/cobra-pliers-pivot/数据出处.md) · [选题研究](research/2026-12-23-cobra-pliers-pivot.md) · [发布文案](archive/popsci-3d-explainer/films/cobra-pliers-pivot/三平台发布文案.md) |
-| PS-009 | 发条一直想松开，机械表为什么一格一格走？摆轮定节拍，擒纵机构逐次放能 | 本地正式候选 1920×1080、30 fps、95.667 秒，SHA-256 `b8d7f70a74e8be7017f7b8b3a72d11735825a5075230c96a6359673513ce6389`；原生技术验收 13/13。逐次齿瓦接触/约束独立核验和人工原速听审未完成。未发布，work/ 保留；传播指标 UNKNOWN | [制作记录](archive/popsci-3d-explainer/films/lever-escapement-mechanical-watch/制作记录.md) · [机械来源与第三方资产授权](archive/popsci-3d-explainer/films/lever-escapement-mechanical-watch/数据出处.md) · [候选发布文案及署名](archive/popsci-3d-explainer/films/lever-escapement-mechanical-watch/三平台发布文案.md) |
+| PS-009 | 发条一直想松开，机械表为什么一格一格走？摆轮定节拍，擒纵机构逐次放能 | 本地正式候选 1920×1080、30 fps、95.667 秒，SHA-256 `b8d7f70a74e8be7017f7b8b3a72d11735825a5075230c96a6359673513ce6389`；原生技术验收 13/13。逐次齿瓦接触/约束独立核验和人工原速听审未完成。制片记录当时未发布。12 月 27 日补核抖音 12 月 26 日 18:58:10 首发，作品号 `7723565275462913343`，小红书 18:59:27 首发，平台编号待补。视频号和上传字节未知，保留候选与工作文件。[后台两次观察](observations/2026-12-27.md) | [制作记录](archive/popsci-3d-explainer/films/lever-escapement-mechanical-watch/制作记录.md) · [机械来源与第三方资产授权](archive/popsci-3d-explainer/films/lever-escapement-mechanical-watch/数据出处.md) · [候选发布文案及署名](archive/popsci-3d-explainer/films/lever-escapement-mechanical-watch/三平台发布文案.md) |
+| MV-001 | 暖气从三拧到五，屋里就热得快吗？同一阀口全开与节流的差别 | 修订版 91.967 秒、1080p30，2026-12-27 登记完成。四版有声预演和两版正式片分别保留。三平台均未发布，保留工作文件 | [交付索引](../productions/thermostatic-radiator-valve/delivery.json) · [创作、视听和修订记录](../productions/thermostatic-radiator-valve/operations.md) · [三端文案](../productions/thermostatic-radiator-valve/release-copy.md) |
 
 ## 有明确用户意见的历史版本
 
 - 打印机 EP01 原候选曾由用户否决，技术媒体结果通过。保留返工证据与旧制作版本；打印机 EP04 管路修正版和 EP06 0092 版各有用户接受记录。 [EP01 原始复盘](archive/mechanical-video/docs/series-remake.md) · [历史交接与版本](../docs/plans/remaining-video-plan-20261111.md)
 - 按动笔 v4 已被用户否决。旧根台账仍指向 v4，后来的 v7r2 是 86.9 秒待审片。旧卷尺回卷题 40.4 秒与 95.03 秒版本并存，题意是卷簧蓄能、锁止和释放。后来的 PS-006 是尺钩零点补偿，有独立题号与证据。 [旧交接及冲突](../docs/plans/remaining-video-plan-20261111.md) · [卷尺零点查重](research/2026-12-23-tape-measure-zero.md)
 - 拉链全新方案的旧候选为 FAILED，后续其他拉链版本、发布关联和独立审看状态依各自证据。CoreXY 107.143 秒长版的 1.12 倍节奏及机械声调整有用户选择记录，抖音长讲和 20 秒短版使用不同发布键。 [拉链新方案](../docs/plans/zipper-new-20261111.md) · [CoreXY 用户反馈与修改](archive/mechanical-video/docs/ep03-production-lessons.md)
-- PS-008 的运营和制作文档从源仓 Git 取回。复核时源工作树缺整个该片目录，文档所载最后成片 SHA-256 仍是历史记录。PS-009 可定位在源工作树本地保留目录，发布及连续声画验收按原文档记录。 [媒体恢复索引](media-recovery.json) · [水泵钳源制作记录](archive/popsci-3d-explainer/films/cobra-pliers-pivot/制作记录.md)
+- PS-008 的运营和制作文档从源仓 Git 取回。复核时源工作树缺整个该片目录，文档所载最后成片 SHA-256 仍是历史记录。PS-009 可定位在源工作树本地保留目录。保留原文档的制片时状态，后续发布证据按上表分平台更新。 [媒体恢复索引](media-recovery.json) · [水泵钳源制作记录](archive/popsci-3d-explainer/films/cobra-pliers-pivot/制作记录.md)
+- PS-009 机械表另有[三端文案修订版及 CC BY 4.0 署名](archive/popsci-3d-explainer/films/lever-escapement-mechanical-watch/三平台发布文案-12172b1.md)。源库补交包装后，以独立后台原表核对题名与发布时间。署名沿用该版本，平台上传文件与实际署名显示待核。

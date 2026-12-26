@@ -13,8 +13,8 @@
       "bytes": 4077,
       "retained": "operations/README.md",
       "mode": "imported",
-      "retained_sha256": "bcfca399abd08db0a2291d6a5e03796a025f199b73d7e4a9c5f57568694f8dac",
-      "retained_bytes": 4991
+      "retained_sha256": "4d4019ef5eabcf2f7cf373d78b3f4adc5313960c739232b9bdc2830e2be0e929",
+      "retained_bytes": 5788
     },
     "operations/archive/mechanical-video-next-new/CREATIVE_MANIFESTO.md": {
       "source_repository": "popsci-3d-explainer",
@@ -1234,7 +1234,9 @@
       "sha256": "670c1c486a10a5393bab5f52862ec03350b7e63cc5047fa8f29f20db17c7cb2b",
       "bytes": 155679,
       "retained": "docs/topics/register.json",
-      "mode": "existing_main_file"
+      "mode": "existing_main_file",
+      "retained_sha256": "21ba454d18195ce5bc2be3478cb1e1722b7052e27fffb4018810284a343c1783",
+      "retained_bytes": 183851
     },
     "operations/archive/mechanical-video-next-new/docs/visual-narrative.md": {
       "source_repository": "popsci-3d-explainer",
@@ -8005,7 +8007,8 @@
       "bytes": 6105,
       "retained": "operations/diagnose.py",
       "mode": "imported",
-      "retained_sha256": "ddef6ea8a1c827ddeacccbe9acbbbaa42b9409528807e49b5b2a1d20e87b944c"
+      "retained_sha256": "56c8830b38b7d0088bcd672e9acb336f4a79095c462e7b517a0d974eb60f95b2",
+      "retained_bytes": 11315
     },
     "operations/experience.md": {
       "source_repository": "popsci-3d-explainer",
@@ -8014,7 +8017,8 @@
       "bytes": 4969,
       "retained": "operations/experience.md",
       "mode": "imported",
-      "retained_sha256": "516c7985154e5cb983da372b4f589d474f3d2a7718c8f4b38cfa775ff5310070"
+      "retained_sha256": "714c7af4df3c5cbb4aecab4fe81f7be4d0b7acdaa78121811011f119a403de75",
+      "retained_bytes": 7265
     },
     "operations/issues.md": {
       "source_repository": "popsci-3d-explainer",
@@ -8023,7 +8027,8 @@
       "bytes": 17175,
       "retained": "operations/issues.md",
       "mode": "imported",
-      "retained_sha256": "8491987a660d1d7278e9ae336f4e7410d131ca569bd5f6c428ffb066a9bb36a3"
+      "retained_sha256": "8b5d5061f960f69c99be73104d4a874c1f4dcb61c83888b3ed74b26934c05a71",
+      "retained_bytes": 20157
     },
     "operations/migration-manifest.json": {
       "source_repository": "popsci-3d-explainer",
@@ -8041,8 +8046,8 @@
       "bytes": 6494,
       "retained": "operations/migration.md",
       "mode": "imported",
-      "retained_sha256": "ad251245f428b568677e685472b6d9050bf198fe253889c2a2608c1d726f539f",
-      "retained_bytes": 9371
+      "retained_sha256": "790540caf331d7f86d2c024bbdb8c4983fe88de2ed8ed3a9ccb7ef62294a621e",
+      "retained_bytes": 15018
     },
     "operations/observations/2026-12-21-account-daily.csv": {
       "source_repository": "popsci-3d-explainer",
@@ -8168,7 +8173,8 @@
       "bytes": 139308,
       "retained": "operations/observations/historical-recovery-index.json",
       "mode": "imported",
-      "retained_sha256": "90833e97549e5ddaac9cd7abb9b455b570116e1611c3ebc4865aa28e627722e1"
+      "retained_sha256": "49cdf7bd915e311cb7ef0e38dd57413d6daf55bbf51e84fe2facb2f71c2345cf",
+      "retained_bytes": 140500
     },
     "operations/observations/historical-release-index.jsonl": {
       "source_repository": "popsci-3d-explainer",
@@ -8177,7 +8183,8 @@
       "bytes": 747875,
       "retained": "operations/observations/historical-release-index.jsonl",
       "mode": "imported",
-      "retained_sha256": "d8df170f9a37d06740e0a4720c31bdd527c63600ef9927d9f4883643a53917b6"
+      "retained_sha256": "8a4e115e9fc30039328494f2380e5ae5bb3389385de558e2b403323633b31dd6",
+      "retained_bytes": 922809
     },
     "operations/observations/historical-reports/douyin.jsonl": {
       "source_repository": "popsci-3d-explainer",
@@ -9632,7 +9639,8 @@
       "bytes": 108876,
       "retained": "operations/observations/historical-work-reviews.md",
       "mode": "imported",
-      "retained_sha256": "15fd4ab62eca5e5ae76505d1106253ca070020df823459c316af7934869baab7"
+      "retained_sha256": "305cb194c75a5d329927ba655a896d5cea67c9e4f542939a387c8b0345231eed",
+      "retained_bytes": 109033
     },
     "operations/research/2026-12-21-scooter-clutch.md": {
       "source_repository": "popsci-3d-explainer",
@@ -10666,7 +10674,8 @@
       "bytes": 5602,
       "retained": "operations/works.md",
       "mode": "imported",
-      "retained_sha256": "37e2ca01a14097e12647a051d5df550c5d2fd51ec47553c0231a154be230fd0c"
+      "retained_sha256": "66d806ebeb5de08e27eacddbee10e3aced0a935d7c7abdf678cf1c860dae42f4",
+      "retained_bytes": 8738
     },
     "operations/archive/popsci-3d-explainer/films/PS-004-PS-005-三平台发布文案.md": {
       "source_repository": "popsci-3d-explainer",
@@ -12116,6 +12125,17 @@
       "already_archived": 199,
       "new_records_preserved": 37,
       "unavailable_source_file_count": 4
+    },
+    "operations/archive/popsci-3d-explainer/films/lever-escapement-mechanical-watch/三平台发布文案-12172b1.md": {
+      "source_repository": "popsci-3d-explainer",
+      "source_path": "films/lever-escapement-mechanical-watch/三平台发布文案.md",
+      "source_commit": "12172b109656961e4f8d9aece103a057ec1e4bab",
+      "git_blob": "dd1d9b992f53cfc42a490065bcdfb8847595f36e",
+      "sha256": "8d9f1fc7fab228a506d43a5ab093de8c8e4a3f176b66801b03c44d763b5ecd49",
+      "bytes": 1953,
+      "retained": "operations/archive/popsci-3d-explainer/films/lever-escapement-mechanical-watch/三平台发布文案-12172b1.md",
+      "mode": "imported",
+      "retained_sha256": "8d9f1fc7fab228a506d43a5ab093de8c8e4a3f176b66801b03c44d763b5ecd49"
     }
   }
 }

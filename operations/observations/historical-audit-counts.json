@@ -1,25 +1,27 @@
 {
   "status_counts_topic_register": {
-    "published": 51,
-    "completed": 35,
-    "in_production": 1,
+    "published": 69,
+    "completed": 29,
+    "in_production": 4,
     "deferred": 10,
     "researching": 4,
-    "candidate": 4
+    "candidate": 2
   },
   "platforms": {
     "douyin": {
-      "mechanical_keys": 70,
-      "all_candidate_keys": 216,
+      "mechanical_keys": 71,
+      "all_candidate_keys": 217,
       "missing_platform_work_id": 20,
-      "missing_release_version": 62,
+      "missing_release_version": 63,
       "missing_selected_sample": 0,
-      "with_observation_time": 7,
+      "with_observation_time": 8,
       "first_publication_date": "2026-10-29T20:19:31+08:00",
-      "last_publication_date": "2026-12-23T15:46:53+08:00",
+      "last_publication_date": "2026-12-26T18:58:10+08:00",
       "report_files": 46,
       "report_rows_excluding_sheet_title_row": 3127,
-      "history_source_references": 1029
+      "history_source_references": 1417,
+      "missing_publication_date": 0,
+      "known_sample_or_dated_history": 71
     },
     "wechat_channels": {
       "mechanical_keys": 15,
@@ -32,34 +34,38 @@
       "last_publication_date": "2026-12-22",
       "report_files": 6,
       "report_rows_excluding_sheet_title_row": 98,
-      "history_source_references": 43
+      "history_source_references": 43,
+      "missing_publication_date": 0,
+      "known_sample_or_dated_history": 4
     },
     "xiaohongshu": {
-      "mechanical_keys": 70,
-      "all_candidate_keys": 75,
-      "missing_platform_work_id": 52,
-      "missing_release_version": 65,
+      "mechanical_keys": 71,
+      "all_candidate_keys": 76,
+      "missing_platform_work_id": 53,
+      "missing_release_version": 66,
       "missing_selected_sample": 5,
-      "with_observation_time": 10,
+      "with_observation_time": 11,
       "first_publication_date": "2026-11-03T20:32:12+08:00",
-      "last_publication_date": "2026-12-23T15:47:57+08:00",
+      "last_publication_date": "2026-12-26T18:59:27+08:00",
       "report_files": 30,
       "report_rows_excluding_sheet_title_row": 3178,
-      "history_source_references": 374
+      "history_source_references": 693,
+      "missing_publication_date": 5,
+      "known_sample_or_dated_history": 41
     }
   },
-  "all_candidate_release_keys": 306,
+  "all_candidate_release_keys": 308,
   "duplicate_platform_key_rows": 0,
-  "historical_mechanical_publication_keys": 155,
-  "mechanical_topics_with_publication": 68,
-  "history_source_ref_count": 3918,
+  "historical_mechanical_publication_keys": 157,
+  "mechanical_topics_with_publication": 69,
+  "history_source_ref_count": 4625,
   "release_kinds": {
     "归属或形式待核": 149,
     "非视频": 2,
-    "频道机械视频": 155
+    "频道机械视频": 157
   },
   "other_old_receipts": 16,
-  "recovered_historical_reviews": 94,
+  "recovered_historical_reviews": 95,
   "historical_douyin_observations": 925,
   "historical_douyin_unknown_observed_at": 15,
   "recent_snapshot_work_rows": {
@@ -71,13 +77,65 @@
     "2026-12-23-work-rows.json": {
       "douyin": 32,
       "xiaohongshu": 12
+    },
+    "2026-12-26-165521-work-rows.json": {
+      "xiaohongshu": 40
+    },
+    "2026-12-26-170424-work-rows.json": {
+      "douyin": 215,
+      "xiaohongshu": 40
+    },
+    "2026-12-26-171018-work-rows.json": {
+      "xiaohongshu": 40
+    },
+    "2026-12-26-172400-work-rows.json": {
+      "xiaohongshu": 40
+    },
+    "2026-12-26-175033-work-rows.json": {
+      "douyin": 216,
+      "xiaohongshu": 40
+    },
+    "2026-12-26-work-rows.json": {
+      "douyin": 247,
+      "xiaohongshu": 40
+    },
+    "2026-12-27-013241-work-rows.json": {
+      "douyin": 217,
+      "xiaohongshu": 40
+    },
+    "2026-12-27-022145-work-rows.json": {
+      "douyin": 219,
+      "xiaohongshu": 40
     }
   },
   "retention_points": 165,
-  "import_source_paths": 1414,
+  "import_source_paths": 1415,
   "local_candidate_primary_video_files": 15,
   "local_candidate_primary_video_unique_hashes": 15,
   "legacy_media_recorded_paths": 51,
   "legacy_media_exact_local_or_archive_paths": 26,
-  "legacy_media_any_locatable_candidate_paths": 37
+  "legacy_media_any_locatable_candidate_paths": 37,
+  "import_by_repository": {
+    "popsci-3d-explainer": 1328,
+    "mechanical-video": 13,
+    "mechanical-video-next": 74
+  },
+  "source_map_entries": 1420,
+  "retention_by_file": {
+    "2026-12-23-retention.csv": 165,
+    "2026-12-26-retention.csv": 591,
+    "2026-12-27-022145-retention.csv": 96
+  },
+  "unique_history_references": 4625,
+  "repeated_history_references": 0,
+  "repeated_history_groups": 0,
+  "as_of_local": "2026-12-27 02:21 batch, Asia/Shanghai",
+  "field_scope": {
+    "with_observation_time": "选定样本自带采集时间的机械发布键数。新增观测追加至 history，不替换 sample。",
+    "retention_points": "12 月 23 日的基线。各批次见 retention_by_file，不跨作品、版本或采样时刻合并。",
+    "recent_snapshot_work_rows": "每份快照实际源行总数，含单篇详情和未绑定题材行。",
+    "history_source_ref_count": "全部候选键的原始指针数，包括原有重复指针。",
+    "history_source_references": "该平台机械发布键的来源引用总数。",
+    "import_source_paths": "迁移的档案来源数，另有本轮 5 个直接指针在 source_map_entries 内。"
+  }
 }

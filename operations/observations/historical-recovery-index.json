@@ -663,7 +663,9 @@
       "bytes": 188431,
       "git_blob": "a8f8e21ae0f74d3e188b59eec2a1ce7643b6f07d",
       "original_path": "mechanical-video/docs/analytics/douyin-20261030/main-traffic.png",
-      "treatment": "local_media"
+      "treatment": "local_media",
+      "local_source_repository": "popsci-3d-explainer",
+      "local_source_verified_on": "2026-12-27"
     },
     {
       "source": "operations/versions/mechanical-video/docs/analytics/douyin-20261030/operation-snapshot.d0ddb44c2178.txt",
@@ -1274,7 +1276,9 @@
       "bytes": 52340,
       "git_blob": "ca6a49be21168e846eea88a94390c85b42c1887d",
       "original_path": "xiaohongshu-workflow/07_运营/evidence/research-610f9002/access-block.png",
-      "treatment": "local_media"
+      "treatment": "local_media",
+      "local_source_repository": "popsci-3d-explainer",
+      "local_source_verified_on": "2026-12-27"
     },
     {
       "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/english-links.9d90d944998c.json",
@@ -2269,7 +2273,9 @@
       "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/screenshots/ea3044154e87c4402b425691a910eb0c2559516dbf1792da6ac1c2dcf5113170.jpg",
       "sha256": "ea3044154e87c4402b425691a910eb0c2559516dbf1792da6ac1c2dcf5113170",
       "bytes": 223276,
-      "treatment": "local_media"
+      "treatment": "local_media",
+      "local_source_repository": "popsci-3d-explainer",
+      "local_source_verified_on": "2026-12-27"
     },
     {
       "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/selected-formal.json",

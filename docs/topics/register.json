@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated_at": "2026-12-27",
-  "operations_as_of": "2026-12-20",
+  "operations_as_of": "2026-12-27",
   "applications": [
     "工业制造",
     "工程建筑",
@@ -664,6 +664,18 @@
       "title": "糖葫芦返潮",
       "location": "https://www.douyin.com/search/%E7%B3%96%E8%91%AB%E8%8A%A6%E8%BF%94%E6%BD%AE",
       "finding": "网页搜索可见商户反复谈发黏、塌糖，另有消费者询问预制糖衣；计数不可当作播放。"
+    },
+    "channel-releases": {
+      "kind": "local",
+      "title": "频道发布键及历次观测",
+      "location": "../../operations/observations/historical-release-index.jsonl",
+      "finding": "按索引中的题材、平台、作品号或回退键查证。题材曾发布不等于上传文件与本地版本相同。"
+    },
+    "channel-works": {
+      "kind": "local",
+      "title": "历代作品与本地版本",
+      "location": "../../operations/works.md",
+      "finding": "按 PS 编号追查历史制作记录、版本、用户意见和未核事项。"
     }
   },
   "future": [
@@ -2146,7 +2158,8 @@
         "xhs_mech",
         "month",
         "shimano_rd",
-        "operations_20261217"
+        "operations_20261217",
+        "channel-releases"
       ],
       "audience": "常骑变速自行车、会遇到跳链和链垂的观众",
       "audience_evidence": "小红书历史机构混剪有自行车侧动作追问。后拨长度补偿问题的直接反馈 UNKNOWN。",
@@ -2210,7 +2223,12 @@
       "local_film": "output/rear-derailleur/rear-derailleur-revised-candidate.mp4",
       "causal_mechanism": "导轮架转动补偿后飞轮变速占用的链长",
       "machine_family": "自行车后拨",
-      "status_evidence": "productions/rear-derailleur/revision.md"
+      "status_evidence": "productions/rear-derailleur/revision.md",
+      "publication": [
+        "douyin",
+        "wechat_channels",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "spiral-escalator",
@@ -2278,7 +2296,8 @@
       "question": "两条涡旋怎样把一团气困住并一路挤小？",
       "sources": [
         "ops",
-        "copeland"
+        "copeland",
+        "channel-releases"
       ],
       "audience": "空调使用者与想看到看不见的气体体积变化的观众",
       "audience_evidence": "同账号皂液泵显示部分观众会关注流体机构，但空调压缩单题需求 UNKNOWN。",
@@ -2300,7 +2319,12 @@
           "new_value": "改用移动密封气室，解释气体连贯体积变化"
         }
       ],
-      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。",
+      "publication": [
+        "douyin",
+        "wechat_channels",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "swashplate",
@@ -2326,7 +2350,8 @@
       "sources": [
         "rexroth",
         "peer",
-        "ops"
+        "ops",
+        "channel-releases"
       ],
       "audience": "见过挖掘机动作、想理解液压速度从哪调的人",
       "audience_evidence": "小红书历史加油站评论出现管路疑问，仅邻域信号。机械泵单题需求 UNKNOWN。",
@@ -2352,7 +2377,12 @@
           "new_value": "区分节流面积与每转输出排量"
         }
       ],
-      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。",
+      "publication": [
+        "douyin",
+        "wechat_channels",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "fill-valve",
@@ -2469,7 +2499,7 @@
         "HDD 摇臂",
         "硬盘磁头寻道"
       ],
-      "status": "completed",
+      "status": "published",
       "applications": [
         "数码设备"
       ],
@@ -2481,7 +2511,8 @@
       "question": "盘片高速旋转，磁头如何只去指定的一圈？",
       "sources": [
         "yt_hdd",
-        "ops"
+        "ops",
+        "channel-releases"
       ],
       "audience": "用过硬盘、看过硬盘拆机却想理解读写动作的观众",
       "audience_evidence": "定位 YouTube 同题原作，原页指标、评论和本账号需求 UNKNOWN。",
@@ -2510,7 +2541,11 @@
       "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。",
       "local_film": "output/hard-drive/硬盘磁头怎么找到指定磁道-Neil优化版.mp4",
       "local_film_on": "2026-11-29",
-      "status_evidence": "本地核验实际 MP4。"
+      "status_evidence": "原记录「本地核验实际 MP4。」 2026-12-27 按发布索引 hard-drive 核对同题首发 2026-11-30。上传字节未知。",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "blum-hinge",
@@ -2626,9 +2661,15 @@
       "name": "机械表擒纵与摆轮",
       "aliases": [
         "机械表擒纵叉",
-        "瑞士杠杆擒纵"
+        "瑞士杠杆擒纵",
+        "PS-009",
+        "机械表擒纵",
+        "机械表摆轮",
+        "机械表秒针",
+        "机械表擒纵机构",
+        "lever-escapement-mechanical-watch"
       ],
-      "status": "candidate",
+      "status": "published",
       "applications": [
         "精密仪器"
       ],
@@ -2640,7 +2681,9 @@
       "question": "发条一直想放松，为什么齿轮只能一齿一齿走？",
       "sources": [
         "seiko",
-        "peer"
+        "peer",
+        "channel-releases",
+        "channel-works"
       ],
       "audience": "见过机械表扫秒、好奇滴答声和精度的人",
       "audience_evidence": "同行机构混剪出现对时和机构问题。机械表单题实际需求 UNKNOWN。",
@@ -2666,7 +2709,12 @@
           "new_value": "解锁和冲量由摆轮节拍触发"
         }
       ],
-      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。",
+      "status_evidence": "2026-12-27 按发布索引 PS-009 核对同题首发 2026-12-26。保留早期 Seiko 研究线索，发布版依据 PS-009，未认定为同款机芯。上传字节未知。",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "geneva",
@@ -2675,7 +2723,7 @@
         "日内瓦机构",
         "马耳他十字槽轮"
       ],
-      "status": "completed",
+      "status": "published",
       "applications": [
         "精密仪器"
       ],
@@ -2687,7 +2735,8 @@
       "question": "老式放映机的主动盘一直转，胶片为什么一格一停？",
       "sources": [
         "yt_geneva",
-        "peer"
+        "peer",
+        "channel-releases"
       ],
       "audience": "对电影胶片、精密传动和旧机械好奇的观众",
       "audience_evidence": "12 月 2 日查到胶片间歇送片实物演示约 1.1 万播放和 124 个赞。本账号本题粉丝与非粉丝响应待测。",
@@ -2713,9 +2762,13 @@
         }
       ],
       "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。",
-      "status_evidence": "71 秒 1080p 转场修复版已导出，机械和技术检查通过，用户审片待确认。",
+      "status_evidence": "原记录「71 秒 1080p 转场修复版已导出，机械和技术检查通过，用户审片待确认。」 2026-12-27 按发布索引 geneva 核对同题首发 2026-12-02。上传字节未知。",
       "local_film": "output/geneva-projector/放映机为什么要让胶片停一下-转场修复版.mp4",
-      "local_film_on": "2026-12-02"
+      "local_film_on": "2026-12-02",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "dual-pinion-eps",
@@ -2869,7 +2922,7 @@
         "Selectric 字球",
         "高尔夫球头打字机"
       ],
-      "status": "candidate",
+      "status": "published",
       "applications": [
         "办公文教",
         "精密仪器"
@@ -2882,7 +2935,8 @@
       "question": "按下任何字键，小球怎样先对准字符再敲一下？",
       "sources": [
         "waterloo",
-        "ops"
+        "ops",
+        "channel-releases"
       ],
       "audience": "喜欢复古办公用品和机械计算的观众",
       "audience_evidence": "找到博物馆资料线索。播放、评论和本账号直接反馈 UNKNOWN。",
@@ -2908,7 +2962,13 @@
           "new_value": "机械输入生成输出姿态，而非电子方向判读"
         }
       ],
-      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。"
+      "understanding_difficulty": "可从外观或应用进入，内部关系的解释难度由同件研究及动稿验证。",
+      "status_evidence": "2026-12-27 按发布索引 selectric 核对同题首发 2026-12-19。上传字节未知。",
+      "publication": [
+        "douyin",
+        "wechat_channels",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "clothespin",
@@ -3056,9 +3116,13 @@
       "aliases": [
         "花鼓棘轮",
         "星形棘轮",
-        "DT Swiss 350"
+        "DT Swiss 350",
+        "dt350-freehub",
+        "DT350 花鼓",
+        "DT Swiss 350 山地车花鼓",
+        "双端面棘轮"
       ],
-      "status": "completed",
+      "status": "published",
       "applications": [
         "骑行户外"
       ],
@@ -3069,9 +3133,10 @@
       "question": "停止蹬踏，为什么后轮还能带着车向前走？",
       "sources": [
         "month",
-        "history"
+        "history",
+        "channel-releases"
       ],
-      "status_evidence": "DT Swiss 350 MTB Ratchet System 36 SL 原创三维成片已本地通过机械检查；发布与平台读数 UNKNOWN。",
+      "status_evidence": "原记录「DT Swiss 350 MTB Ratchet System 36 SL 原创三维成片已本地通过机械检查；发布与平台读数 UNKNOWN。」 2026-12-27 按发布索引 dt350-freehub 核对同题首发 2026-12-02。抖音证据关联配乐拆解版。上传字节未知。",
       "similar": [
         {
           "topic": "ratchet",
@@ -3086,7 +3151,11 @@
         "再次踩踏后的同步接合"
       ],
       "local_film": "output/dt350-freehub/自行车后轮为什么还能转.mp4",
-      "local_film_on": "2026-11-30"
+      "local_film_on": "2026-11-30",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "mechanical-timer",
@@ -3123,7 +3192,7 @@
         "Prusa MMU3 自动换料",
         "多材料送料选择器"
       ],
-      "status": "completed",
+      "status": "published",
       "applications": [
         "数码设备"
       ],
@@ -3135,7 +3204,8 @@
       "question": "五路线材怎样轮流进入一条送料路径？",
       "sources": [
         "prusa_mmu3",
-        "ops"
+        "ops",
+        "channel-releases"
       ],
       "audience_evidence": "原厂说明可自动切换五种耗材。本账号同题的直接需求和当前活跃受众 UNKNOWN。",
       "first_discovery": "同机位看到一根耗材退出，选择器转移到另一路并送入新耗材。具体时序待核。",
@@ -3149,7 +3219,11 @@
       ],
       "local_film": "output/multi-filament/3D打印机只有一个喷嘴，怎么自动换色-送料微距版.mp4",
       "local_film_on": "2026-11-30",
-      "status_evidence": "已有通过机械技术检查的本地成片，用户审片待确认。"
+      "status_evidence": "原记录「已有通过机械技术检查的本地成片，用户审片待确认。」 2026-12-27 按发布索引 multi-filament 核对同题首发 2026-12-01。上传字节未知。",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "cassette-transport",
@@ -3195,7 +3269,7 @@
         "Jacobs 6A-33",
         "有钥匙钻夹头"
       ],
-      "status": "completed",
+      "status": "published",
       "applications": [
         "五金工具"
       ],
@@ -3207,14 +3281,19 @@
       "question": "三个夹爪怎么把钻头夹在正中心？",
       "sources": [
         "jacobs_33_service",
-        "ops"
+        "ops",
+        "channel-releases"
       ],
       "audience_evidence": "维修需求有同型号公开拆解样本。本账号同题粉丝与非粉丝响应待测。",
       "first_discovery": "钥匙转动后，三个夹爪沿斜孔前进并向同一轴心合拢。",
       "technical_evidence": "依据原厂维修手册和 6A-33 实物画面制作原创原理模型。核对螺母背牙、三路夹爪的同步行程、两种钻柄的同轴夹持。",
       "local_film": "output/jacobs-chuck/三个夹爪怎么把钻头夹在正中心-换钻镜头优化版.mp4",
       "local_film_on": "2026-12-03",
-      "status_evidence": "66 秒 1080p 优化版已通过机械和技术检查。用户确认原片配音，优化版复用同一音轨。修订画面待用户确认。"
+      "status_evidence": "原记录「66 秒 1080p 优化版已通过机械和技术检查。用户确认原片配音，优化版复用同一音轨。修订画面待用户确认。」 2026-12-27 按发布索引 jacobs-chuck 核对同题首发 2026-12-03。上传字节未知。",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "floor-pump",
@@ -3250,7 +3329,7 @@
         "钢琴复奏机构",
         "琴键部分回位后复奏"
       ],
-      "status": "completed",
+      "status": "published",
       "applications": [
         "精密仪器"
       ],
@@ -3261,13 +3340,18 @@
       ],
       "question": "同一琴键为什么不用完全抬起也能再次击弦？",
       "sources": [
-        "yamaha_grand_action"
+        "yamaha_grand_action",
+        "channel-releases"
       ],
       "first_discovery": "部分松键后槌头就能准备下一击，琴键尚未回到原高度。",
       "technical_evidence": "C3X 外观参照，现代三角琴复奏、制音与踏板按公开资料定性重构。",
-      "status_evidence": "66.8 秒 1080p 本地候选，完整解码及抽样画面复查。连续视听、独立验收和受众理解 UNKNOWN。",
+      "status_evidence": "原记录「66.8 秒 1080p 本地候选，完整解码及抽样画面复查。连续视听、独立验收和受众理解 UNKNOWN。」 2026-12-27 按发布索引 grand-piano-action 核对同题首发 2026-12-04。上传字节未知。",
       "local_film": "output/grand-piano-action/三角钢琴击弦机-candidate.mp4",
-      "local_film_on": "2026-12-03"
+      "local_film_on": "2026-12-03",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "vacuum-flask",
@@ -3278,7 +3362,7 @@
         "暖水瓶",
         "杜瓦瓶"
       ],
-      "status": "completed",
+      "status": "published",
       "applications": [
         "家居生活"
       ],
@@ -3290,13 +3374,18 @@
       "sources": [
         "royal_institution_dewar",
         "thermos_ffx901",
-        "ops"
+        "ops",
+        "channel-releases"
       ],
       "first_discovery": "同一室温下热茶与冰水的热流方向相反，真空夹层同时减少两种方向的传热。",
       "technical_evidence": "馆藏玻璃瓶与现代不锈钢实例，传热定性示意，核证夹层、瓶颈及闭合关系。",
-      "status_evidence": "131.5 秒 1080p 本地候选。完整解码与抽样画面复查完成。连续视听及独立验收 UNKNOWN。",
+      "status_evidence": "原记录「131.5 秒 1080p 本地候选。完整解码与抽样画面复查完成。连续视听及独立验收 UNKNOWN。」 2026-12-27 按发布索引 vacuum-flask 核对同题首发 2026-12-04。上传字节未知。",
       "local_film": "output/vacuum-flask/保温瓶为什么能同时保热和保冷-candidate.mp4",
-      "local_film_on": "2026-12-04"
+      "local_film_on": "2026-12-04",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "toilet-trap",
@@ -3306,7 +3395,7 @@
         "马桶留水",
         "坐便器水封"
       ],
-      "status": "completed",
+      "status": "published",
       "applications": [
         "家居生活"
       ],
@@ -3318,13 +3407,18 @@
       "sources": [
         "kohler_wellworth_trap",
         "trap_seal_research",
-        "ops"
+        "ops",
+        "channel-releases"
       ],
       "first_discovery": "同一座便器剖面中冲水时便池水位快速下降，进气后补回水封。",
       "technical_evidence": "以 Wellworth K-3997 外观为参照，弯管、回补和地漏用教学剖面。完整解码、运动求值及切点对照通过。",
-      "status_evidence": "152.467 秒 1080p 本地候选，连续原速观看、实际听音及独立验收 UNKNOWN。",
+      "status_evidence": "原记录「152.467 秒 1080p 本地候选，连续原速观看、实际听音及独立验收 UNKNOWN。」 2026-12-27 按发布索引 toilet-trap 核对同题首发 2026-12-05。上传字节未知。",
       "local_film": "output/toilet-trap/马桶冲完为什么还要留一汪水-candidate.mp4",
-      "local_film_on": "2026-12-04"
+      "local_film_on": "2026-12-04",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "stereo-record",
@@ -3441,7 +3535,8 @@
       "sources": [
         "quartz_wall_clock_research",
         "ops_report",
-        "ops_20261212_evening"
+        "ops_20261212_evening",
+        "channel-releases"
       ],
       "first_discovery": "同一节拍下，小转子转半圈，秒针只前进六度。",
       "technical_evidence": "两级教学轮系及步进相位用 Blender 求值核对。资料范围见研究记录。",
@@ -3449,7 +3544,8 @@
       "local_film": "output/quartz-wall-clock/石英钟的秒针为什么每秒跳一次-candidate.mp4",
       "local_film_on": "2026-12-06",
       "publication": [
-        "douyin"
+        "douyin",
+        "xiaohongshu"
       ]
     },
     {
@@ -3473,14 +3569,16 @@
       "sources": [
         "scissor_jack_research",
         "ops_20261206_followup",
-        "ops_20261212_evening"
+        "ops_20261212_evening",
+        "channel-releases"
       ],
       "first_discovery": "横丝杆让左右支点靠近，车轮升高。同样转一圈，低位托头升得更高。",
       "status_evidence": "65.6 秒 1080p 成片，机械和编码核证通过。连续原速视听待确认。 12 月 12 日抖音后台导出可核实已发布，上传版本哈希 UNKNOWN。",
       "local_film": "output/scissor-jack/剪式千斤顶为什么刚顶起来最费劲.mp4",
       "local_film_on": "2026-12-06",
       "publication": [
-        "douyin"
+        "douyin",
+        "xiaohongshu"
       ]
     },
     {
@@ -3714,14 +3812,16 @@
       "question": "同一张网被拉长时为什么会变细，怎么靠这个现象拉电缆？",
       "sources": [
         "braided_cable_grip_research",
-        "ops_20261212_evening"
+        "ops_20261212_evening",
+        "channel-releases"
       ],
       "status_evidence": "正式入口生成 72.233 秒 1080p 候选及全程有声预演。全片解码和抽帧核查完成，连续视听及独立验收待确认。证据见 docs/productions/braided-cable-grip-20261211.md。 12 月 12 日抖音后台导出可核实已发布，上传版本哈希 UNKNOWN。",
       "local_film": "output/braided-cable-grip/一个越拉越紧的指套，怎么帮电工拉电缆-candidate.mp4",
       "local_film_on": "2026-12-11",
       "publication": [
         "douyin",
-        "xiaohongshu"
+        "xiaohongshu",
+        "wechat_channels"
       ]
     },
     {
@@ -3742,14 +3842,16 @@
       "question": "偏光墨镜一转，为什么有些屏幕上的字变暗？",
       "sources": [
         "polarized_lcd_research",
-        "ops_20261212_evening"
+        "ops_20261212_evening",
+        "channel-releases"
       ],
       "status_evidence": "正式入口生成 1080p 有声候选及同版全程预演。全片解码和六镜抽帧核查完成，连续视听及独立验收为 UNKNOWN。见 docs/productions/polarized-lcd-20261211.md。 12 月 12 日抖音后台导出可核实已发布，上传版本哈希 UNKNOWN。",
       "local_film": "output/polarized-lcd/偏光墨镜一转，屏幕上的字去哪了-candidate.mp4",
       "local_film_on": "2026-12-11",
       "publication": [
         "douyin",
-        "xiaohongshu"
+        "xiaohongshu",
+        "wechat_channels"
       ]
     },
     {
@@ -3767,11 +3869,13 @@
       ],
       "question": "同一条螺旋轨道怎样形成彩虹，又怎样被读成信号？",
       "sources": [
-        "ops_20261212_evening"
+        "ops_20261212_evening",
+        "channel-releases"
       ],
       "status_evidence": "12 月 12 日抖音后台导出可核实已发布，上传版本哈希 UNKNOWN。",
       "publication": [
-        "douyin"
+        "douyin",
+        "xiaohongshu"
       ]
     },
     {
@@ -3933,7 +4037,8 @@
       ],
       "question": "套筒为什么从连续转动变成一格格跳？",
       "sources": [
-        "operations_20261217"
+        "operations_20261217",
+        "channel-releases"
       ],
       "machine_family": "旋转锤砧冲击机构",
       "causal_mechanism": "锤块周期性脱开再撞击砧座使套筒间歇转动",
@@ -3973,7 +4078,12 @@
       "local_film_on": "2026-12-16",
       "previous_visual": "先比较套筒运动再剖视，旧版内部钢球相交。",
       "local_film": "output/impact-wrench/impact-wrench-candidate.mp4",
-      "status_evidence": "productions/impact-wrench/review.md"
+      "status_evidence": "productions/impact-wrench/review.md",
+      "publication": [
+        "douyin",
+        "wechat_channels",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "cyclone-dust-separator",
@@ -3991,7 +4101,8 @@
       ],
       "question": "吸气方向朝向吸尘器，木屑怎么掉进中间的桶？",
       "sources": [
-        "operations_20261217"
+        "operations_20261217",
+        "channel-releases"
       ],
       "machine_family": "旋风分离器",
       "causal_mechanism": "入口送出旋流使粗颗粒向外迁移并沿壁下落",
@@ -4032,7 +4143,12 @@
       "local_film_on": "2026-12-15",
       "previous_visual": "切向入口、透明轴线及颗粒路径。",
       "local_film": "output/cyclone-dust-separator/cyclone-dust-separator-candidate.mp4",
-      "status_evidence": "productions/cyclone-dust-separator/review.md"
+      "status_evidence": "productions/cyclone-dust-separator/review.md",
+      "publication": [
+        "douyin",
+        "wechat_channels",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "fan-rollbag",
@@ -4051,7 +4167,8 @@
       ],
       "question": "松手时谁带着卷轴转？",
       "sources": [
-        "operations_20261217"
+        "operations_20261217",
+        "channel-releases"
       ],
       "machine_family": "弹簧卷收器",
       "causal_mechanism": "预紧卷簧带卷轴转动并通过出口导向卷回袋布",
@@ -4086,6 +4203,11 @@
           "platform": "xiaohongshu",
           "candidate_match": "UNKNOWN"
         }
+      ],
+      "publication": [
+        "douyin",
+        "wechat_channels",
+        "xiaohongshu"
       ]
     },
     {
@@ -4182,7 +4304,8 @@
       ],
       "question": "尼龙扎带为什么拉得紧，却拽不回去？",
       "sources": [
-        "cable_tie_pawl_research"
+        "cable_tie_pawl_research",
+        "channel-releases"
       ],
       "machine_family": "一体式尼龙扎带",
       "causal_mechanism": "带齿斜面顶起弹性卡舌，齿尖通过后卡舌回落，反拉时带齿陡面抵住卡舌。",
@@ -4199,7 +4322,8 @@
       "status_evidence": "productions/cable-tie-pawl/operations.md",
       "publication": [
         "douyin",
-        "xiaohongshu"
+        "xiaohongshu",
+        "wechat_channels"
       ],
       "history": [
         {
@@ -4236,7 +4360,7 @@
         "自行车快拆",
         "自行车前轮为什么掰一下就夹紧了"
       ],
-      "status": "completed",
+      "status": "published",
       "applications": [
         "骑行户外"
       ],
@@ -4246,7 +4370,8 @@
       ],
       "question": "自行车前轮，为什么掰一下就夹紧了？",
       "sources": [
-        "bicycle_quick_release_research"
+        "bicycle_quick_release_research",
+        "channel-releases"
       ],
       "machine_family": "前轮内藏凸轮式快拆杆",
       "causal_mechanism": "手柄带动偏心凸轮转过半圈，先把壳体推到一侧叉端，再拉贯穿杆，使另一端螺帽夹住对侧叉端。",
@@ -4260,7 +4385,7 @@
       ],
       "local_film": "output/bicycle-quick-release/自行车前轮为什么掰一下就夹紧了.mp4",
       "local_film_on": "2026-12-18",
-      "status_evidence": "productions/bicycle-quick-release/operations.md",
+      "status_evidence": "原记录「productions/bicycle-quick-release/operations.md」 2026-12-27 按发布索引 bicycle-quick-release 核对同题首发 2026-12-18。上传字节未知。",
       "history": [
         {
           "stage": "narration",
@@ -4279,6 +4404,11 @@
           "evidence": "productions/bicycle-quick-release/operations.md",
           "media_sha256": "e65ef47f07b5a2c3639a41748e0c3de9219c3066e4d8c6f96d33242fa49c04a2"
         }
+      ],
+      "publication": [
+        "douyin",
+        "wechat_channels",
+        "xiaohongshu"
       ]
     },
     {
@@ -4347,7 +4477,7 @@
         "齿轮啮合齿对",
         "遥控车换小齿"
       ],
-      "status": "completed",
+      "status": "published",
       "applications": [
         "汽车交通"
       ],
@@ -4358,7 +4488,8 @@
       "question": "遥控车换一颗齿，会改变谁跟谁咬合？",
       "sources": [
         "tt02_gear_pair_douyin",
-        "tt02_gear_pair_tamiya"
+        "tt02_gear_pair_tamiya",
+        "channel-releases"
       ],
       "audience": "好奇齿轮运动、玩过电动玩具或换过遥控车齿比的观众",
       "audience_evidence": "猎齿高互动，可见评论追问互质和磨损。同作者普通片与同类齿轮片提供对照。",
@@ -4381,7 +4512,7 @@
       ],
       "machine_family": "田宫 TT-02 马达至中央传动轴的直齿轮组",
       "causal_mechanism": "同一小齿每转一圈回到啮合位置，大齿轮走的齿位数等于小轮齿数。两轮齿数的公因数决定标记齿能走遍哪些齿位。",
-      "status_evidence": "productions/tt02-gear-pair/operations.md",
+      "status_evidence": "原记录「productions/tt02-gear-pair/operations.md」 2026-12-27 按发布索引 tt02-gear-pair 核对同题首发 2026-12-20。上传字节未知。",
       "history": [
         {
           "stage": "narration",
@@ -4402,7 +4533,12 @@
         }
       ],
       "local_film": "output/tt02-gear-pair/遥控车换一颗齿.mp4",
-      "local_film_on": "2026-12-20"
+      "local_film_on": "2026-12-20",
+      "publication": [
+        "douyin",
+        "wechat_channels",
+        "xiaohongshu"
+      ]
     },
     {
       "id": "offshore-wind-pitch",
@@ -4628,6 +4764,264 @@
           "evidence": "44ce29e1e07e77674c25022639ce25bc846d13bdda8ae8999f2dd19b1ccdd792",
           "media_sha256": "d045a6993f177510116ffe6f05d51f401ecdf19a74cd76f9be2246e2048b0a20"
         }
+      ]
+    },
+    {
+      "id": "PS-001",
+      "name": "四槽外槽轮灌装转盘",
+      "aliases": [
+        "灌装杯盘",
+        "灌装槽轮",
+        "灌装机间歇分度",
+        "geneva-drive-short"
+      ],
+      "status": "published",
+      "applications": [
+        "工业制造"
+      ],
+      "principles": [
+        "运动转换",
+        "锁止"
+      ],
+      "question": "输入轴一直转，灌装杯盘怎样每次只走四分之一圈？",
+      "sources": [
+        "channel-works",
+        "channel-releases"
+      ],
+      "previous_visual": "圆销入槽分度，离槽后圆弧锁住转盘，留出灌装时间。",
+      "similar": [
+        {
+          "topic": "geneva",
+          "overlap": "同样用槽轮作分度和停歇",
+          "new_value": "灌装工位与电影胶片送进是两次独立应用。"
+        }
+      ],
+      "status_evidence": "2026-12-27 按发布索引 PS-001 核对同题首发 2026-12-21。上传字节未知。",
+      "publication": [
+        "douyin",
+        "wechat_channels",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "PS-002",
+      "name": "踏板车离心离合器",
+      "aliases": [
+        "离心离合器",
+        "踏板车怠速",
+        "scooter-centrifugal-clutch"
+      ],
+      "status": "published",
+      "applications": [
+        "汽车交通"
+      ],
+      "principles": [
+        "传动",
+        "摩擦耦合"
+      ],
+      "question": "发动机一直转，踏板车怠速时后轮为什么能不转？",
+      "sources": [
+        "channel-works",
+        "channel-releases"
+      ],
+      "previous_visual": "对着同一位置看蹄块与外鼓的间隙和接合。",
+      "status_evidence": "2026-12-27 按发布索引 PS-002 核对同题首发 2026-12-22。上传字节未知。",
+      "publication": [
+        "douyin",
+        "wechat_channels",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "PS-003",
+      "name": "快递交叉带分拣小车",
+      "aliases": [
+        "交叉带分拣机",
+        "交叉带分拣",
+        "快递分拣",
+        "物流分拣小车"
+      ],
+      "status": "published",
+      "applications": [
+        "工业制造"
+      ],
+      "principles": [
+        "传动",
+        "运动转换"
+      ],
+      "question": "小车一直向前，纸箱怎么只在指定格口横向卸下？",
+      "sources": [
+        "channel-works",
+        "channel-releases"
+      ],
+      "previous_visual": "纸箱经过第一个出口，在第二个出口才随小车的短带横移。",
+      "status_evidence": "2026-12-27 按发布索引 PS-003 核对同题首发 2026-12-22。上传字节未知。",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "PS-004",
+      "name": "缺齿轮落锤",
+      "aliases": [
+        "缺齿轮",
+        "残齿轮提锤",
+        "不完全齿轮落锤"
+      ],
+      "status": "published",
+      "applications": [
+        "工业制造"
+      ],
+      "principles": [
+        "传动",
+        "储能释放"
+      ],
+      "question": "电机转速没变，重锤为什么能突然落下？",
+      "sources": [
+        "channel-works",
+        "channel-releases"
+      ],
+      "previous_visual": "完整轮与缺齿轮对照，末齿脱开后重锤靠自重落下。",
+      "status_evidence": "2026-12-27 按发布索引 PS-004 核对同题首发 2026-12-23。上传字节未知。",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "PS-005",
+      "name": "电动玩具水枪",
+      "aliases": [
+        "玩具水枪",
+        "电动水枪",
+        "水枪一喷一停"
+      ],
+      "status": "published",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "储能释放",
+        "流体机械"
+      ],
+      "question": "电机一直转，水枪为什么一喷一停？",
+      "sources": [
+        "channel-works",
+        "channel-releases"
+      ],
+      "previous_visual": "齿条蓄力，缺口释放，活塞回程。两道单向阀分管进水与出水。",
+      "status_evidence": "2026-12-27 按发布索引 PS-005 核对同题首发 2026-12-23。上传字节未知。",
+      "publication": [
+        "douyin",
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "PS-006",
+      "name": "卷尺尺钩零点补偿",
+      "aliases": [
+        "卷尺零点",
+        "卷尺的零点",
+        "卷尺头松动",
+        "活动尺钩",
+        "tape-measure-zero"
+      ],
+      "status": "completed",
+      "applications": [
+        "五金工具"
+      ],
+      "principles": [
+        "导向限位",
+        "精密控制"
+      ],
+      "question": "卷尺的零点为什么要做成会滑的？",
+      "sources": [
+        "channel-works"
+      ],
+      "previous_visual": "拉与推两种接触面相差一片钩厚，尺钩位移补偿厚度。",
+      "status_evidence": "作品索引 PS-006 留有成片与版本记录。发布与上传文件待核。",
+      "similar": [
+        {
+          "topic": "tape",
+          "overlap": "都涉及卷尺",
+          "new_value": "旧题讲回卷锁止，这次比较两个测量基准面。"
+        }
+      ]
+    },
+    {
+      "id": "PS-007",
+      "name": "电风扇摇头连杆",
+      "aliases": [
+        "风扇摇头",
+        "摇头风扇",
+        "电扇来回摇",
+        "风扇往复摆头"
+      ],
+      "status": "completed",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "运动转换",
+        "传动"
+      ],
+      "question": "齿轮只朝一边转，电风扇为什么能来回摇头？",
+      "sources": [
+        "channel-works"
+      ],
+      "previous_visual": "偏心销、定长连杆和底座固定端限制机头往返。",
+      "status_evidence": "作品索引 PS-007 留有成片与版本记录。发布与上传文件待核。"
+    },
+    {
+      "id": "PS-008",
+      "name": "水泵钳按键调节转轴",
+      "aliases": [
+        "水泵钳",
+        "Cobra 水泵钳",
+        "cobra-pliers-pivot"
+      ],
+      "status": "completed",
+      "applications": [
+        "五金工具"
+      ],
+      "principles": [
+        "锁止",
+        "导向限位",
+        "力的转换"
+      ],
+      "question": "按下按钮怎样调整水泵钳的开口？",
+      "sources": [
+        "channel-works"
+      ],
+      "previous_visual": "先沿槽移动并定位转轴，再绕该轴转动手柄夹紧。源工作树缺片，按历史记录查重。",
+      "status_evidence": "作品索引 PS-008 留有成片与版本记录。发布与上传文件待核。"
+    },
+    {
+      "id": "cesium-clock",
+      "name": "铯原子钟",
+      "aliases": [
+        "原子钟拆解",
+        "原子钟",
+        "铯钟"
+      ],
+      "status": "published",
+      "applications": [
+        "精密仪器"
+      ],
+      "principles": [
+        "精密控制"
+      ],
+      "question": "铯原子钟怎样提供计时基准？",
+      "sources": [
+        "channel-releases"
+      ],
+      "previous_visual": "发布标题确认拆解铯原子钟，具体镜头与上传字节仍待核。",
+      "status_evidence": "2026-12-27 按发布索引 cesium-clock 核对同题首发 2026-12-21。上传字节未知。",
+      "publication": [
+        "douyin",
+        "wechat_channels",
+        "xiaohongshu"
       ]
     }
   ]
