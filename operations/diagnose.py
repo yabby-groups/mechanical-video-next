@@ -148,6 +148,14 @@ def summarize(platform, work, observed_at, rate_unit=None):
     }
     for label, aliases in RATE_FIELDS.items():
         result[label] = percent(metric(metrics, *aliases)[1], rate_unit)
+    # Creator pages round the displayed runtime. Keep this estimate separate
+    # from the platform's own percentage and allow loops beyond one viewing.
+    runtime = re.fullmatch(r"(?:(\d+):)?(\d+):([0-5]\d(?:\.\d+)?)", str(result["片长"]))
+    if runtime and result["平均观看秒数"] is not None:
+        hours, minutes, tail = runtime.groups()
+        duration = int(hours or 0) * 3600 + int(minutes) * 60 + float(tail)
+        if duration > 0 and (hours is None or int(minutes) < 60):
+            result["按显示片长估算的平均观看比例%"] = round(result["平均观看秒数"] * 100 / duration, 3)
     for field, label in zip((*fields, "评论"), ("点赞率%", "归因关注率%", "收藏率%", "分享率%", "评论率%")):
         value = count(metrics, field)
         result[field] = value

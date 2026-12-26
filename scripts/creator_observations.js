@@ -50,6 +50,29 @@ if (!task) {
       return false;
     }
   }
+  async function latestTraffic(detail, id) {
+    await detail.click("text=流量分析");
+    await detail.waitForFunction(() => {
+      const text = document.body.innerText;
+      return text.includes("内容吸引力") && text.includes("平均播放占比") &&
+        /(?:推荐页|朋友页|个人主页|搜索|关注页|其他)\s+[\d.]+%/.test(text.split("流量来源").pop());
+    }, undefined, {timeout: 9000}).catch(() => false);
+    const {text, index} = await detail.evaluate((work) => {
+      if (!location.pathname.endsWith("/" + work)) throw Error("Unexpected work");
+      const text = document.body.innerText.split("搜索关键词")[0];
+      const buttons = [...document.querySelectorAll("button")].filter(b => b.innerText.trim() === "导出");
+      const index = buttons.findIndex(b => !b.disabled &&
+        b.parentElement?.parentElement?.parentElement?.innerText.trim().startsWith("内容吸引力"));
+      return {text, index};
+    }, id);
+    if (!text.includes("内容吸引力")) throw Error("Traffic unavailable");
+    await fs.writeFile(outputDir + "/dy-" + id + "-traffic-settled.txt", text, {mode: 0o600, flag: "wx"});
+    if (index >= 0) {
+      await saveExport(detail, "text=导出 >> nth=" + index, "dy-" + id + "-retention.xlsx", "douyin", "retention");
+    } else {
+      result.platforms.douyin.push({label: "retention", status: "EXPORT_BUTTON_UNAVAILABLE"});
+    }
+  }
   async function latestComments(page) {
     const index = await page.evaluate(() => {
       const all = [...document.querySelectorAll("[data-comment-entry-guide-target]")];
@@ -74,17 +97,23 @@ if (!task) {
             .map(node => node.alt || node.textContent).join("")
         }))
       }));
-      if (!/^\d+$/.test(data.id) || (data.count === null && !data.comments.length)) return;
+      if (!/^\d+$/.test(data.id)) return;
       const prefix = outputDir + "/dy-" + data.id;
-      await fs.writeFile(prefix + "-comments.json", JSON.stringify(data), {mode: 0o600, flag: "wx"});
-      result.platforms.douyin.push({label: "comments", status: "OBSERVED", visible: data.comments.length});
+      if (data.count !== null || data.comments.length) {
+        await fs.writeFile(prefix + "-comments.json", JSON.stringify(data), {mode: 0o600, flag: "wx"});
+        result.platforms.douyin.push({label: "comments", status: "OBSERVED", visible: data.comments.length});
+      } else {
+        result.platforms.douyin.push({label: "comments", status: "UNAVAILABLE"});
+      }
       if ((await detail.snapshot()).includes("总览")) {
         await detail.click("text=总览");
         await detail.waitForFunction(() => document.body.innerText.includes("跳出率"),
-          undefined, {timeout: 8000});
+          undefined, {timeout: 8000}).catch(() => false);
         const overview = await detail.evaluate(() => document.body.innerText.split("有爱评论")[0]);
         await fs.writeFile(prefix + "-overview.txt", overview, {mode: 0o600, flag: "wx"});
       }
+      await latestTraffic(detail, data.id).catch(() =>
+        result.platforms.douyin.push({label: "retention", status: "UNAVAILABLE"}));
     } finally {
       await detail.close().catch(() => {});
     }

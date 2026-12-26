@@ -9,11 +9,48 @@ from unittest.mock import patch, Mock
 from zoneinfo import ZoneInfo
 
 from mechanical_video_next import operations_archive
+from operations.brief import restore
 from operations.import_exports import channel_daily_sources
-from operations.diagnose import account_window
+from operations.diagnose import account_window, summarize
 
 
 class CreatorObservationTests(unittest.TestCase):
+    def test_recent_unbound_video_and_detail_are_visible_without_overwriting_the_export(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            folder = root / 'operations' / 'observations'
+            folder.mkdir(parents=True)
+            latest = dict(published_at='2026-12-26T21:00:00+08:00', platform_work_id='20',
+                          title='未核对的发布标题', platform_format='1-3min视频', metrics_original={'播放量': '10'})
+            older = dict(latest, project_work_id='PS-003', platform_work_id='19',
+                         published_at='2026-12-22T21:00:00+08:00', metrics_original={'播放量': '53'})
+            export = dict(platform='douyin', source_view='作品表', observed_at='2026-12-27T01:00:00+08:00',
+                          works=[older, latest])
+            detail = dict(export, source_view='单篇流量分析', observed_at='2026-12-27T01:00:06+08:00',
+                          works=[dict(latest, metrics_original={'流量来源·推荐页': '98.3%'})])
+            path = folder / '2026-12-27-010000-work-rows.json'
+            path.write_text(json.dumps([export, detail]))
+            item = restore(root)['platforms']['douyin']
+            self.assertEqual(item['latest'][0]['当行观看数'], 53)
+            self.assertIsNone(item['latest'][0]['推荐来源占比%'])
+            self.assertEqual(item['newer_unlinked']['platform_work_id'], '20')
+            self.assertNotIn('title', item['newer_unlinked'])
+            row, = item['single_work_details']
+            self.assertEqual(row['observed_at'], detail['observed_at'])
+            self.assertEqual(row['metrics']['流量来源·推荐页'], '98.3%')
+            self.assertIsNone(row['work'])
+
+    def test_displayed_duration_estimate_keeps_native_rate_separate(self):
+        work = dict(displayed_duration='00:34', metrics_original={'平均播放时长': '6.301818'})
+        estimate = '按显示片长估算的平均观看比例%'
+        row = summarize('douyin', work, None)
+        self.assertEqual(row[estimate], 18.535)
+        self.assertIsNone(row['平均播放占比%'])
+        work['metrics_original']['平均播放占比'] = '18.1%'
+        self.assertEqual(summarize('douyin', work, None)['平均播放占比%'], 18.1)
+        for duration in (None, '00:00', '00:62', '1:80:00'):
+            self.assertNotIn(estimate, summarize('douyin', dict(work, displayed_duration=duration), None))
+
     def test_account_window_separates_snapshot_totals_from_attribution(self):
         data = [['日期', '吸粉量', '脱粉量', '总粉丝量'], ['2026-12-25', 3, 0, 101], ['2026-12-24', 1, 2, 98]]
         sheet = dict(platform='douyin', window_start='2026-12-24', window_end='2026-12-25',

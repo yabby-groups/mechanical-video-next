@@ -31,18 +31,35 @@ def restore(root: Path, *, as_of=None):
 
     # Read dated tables newest first. Never blend a detail, export and account window.
     id_platforms = {}
+    detail_source = {}
+    complete_source = None
     for source, batch in batches('work-rows'):
+        if complete_source and source != complete_source:
+            break
         key, works = batch['platform'], batch.get('works') or []
         for work in works:
             if identifier := work.get('platform_work_id'):
                 id_platforms.setdefault(str(identifier), set()).add(key)
         item = platforms[key]
-        if item.get('export') or not works or batch.get('source_view', '').startswith('单篇'):
+        if batch.get('source_view', '').startswith('单篇'):
+            for work in works:
+                if not isinstance(work.get('metrics_original'), dict):
+                    continue
+                if detail_source.setdefault(key, source) != source:
+                    continue
+                details = item.setdefault('single_work_details', [])
+                details.append(dict(source=source, view=batch['source_view'],
+                                    observed_at=batch.get('observed_at'), batch=batch.get('batch'),
+                                    id=work.get('platform_work_id'), work=work.get('project_work_id'),
+                                    metrics=work['metrics_original']))
+            continue
+        if item.get('export') or not works:
             continue
         try:
+            ordered = sorted((w for w in works if isinstance(w.get('metrics_original'), dict)),
+                             key=lambda w: w.get('published_at') or '', reverse=True)
             rows = [summarize(key, work, batch.get('observed_at'), batch.get('rate_unit'))
-                    for work in sorted(works, key=lambda w: w.get('published_at') or '', reverse=True)
-                    if isinstance(work.get('metrics_original'), dict)]
+                    for work in ordered]
         except (ValueError, TypeError, KeyError, ArithmeticError) as exc:
             warnings.append({'source': source, 'error': str(exc)})
             continue
@@ -55,11 +72,27 @@ def restore(root: Path, *, as_of=None):
         item.update(export=source, observed_at=batch.get('observed_at'), source_view=batch.get('source_view'),
                     window=batch.get('window'), rows=len(rows), linked=len(bound),
                     latest=(bound or rows)[:3], high_reach=[r for r in ranked[:3] if r['当行观看数'] is not None])
-        if all(platforms.values()):
-            break
+        for work in ordered:
+            if work.get('project_work_id'):
+                break
+            if work.get('published_at') and '视频' in (work.get('platform_format') or ''):
+                item['newer_unlinked'] = {k: work.get(k) for k in (
+                    'published_at', 'platform_work_id', 'release_key', 'title_sha256', 'source_row')}
+                break
+        if all(p.get('export') for p in platforms.values()):
+            complete_source = source
+
+    for item in platforms.values():
+        if details := item.get('single_work_details'):
+            details.sort(key=lambda d: d['observed_at'] or '', reverse=True)
+            latest = details[0]
+            key = latest['id'] or latest['work']
+            item['single_work_details'] = [d for d in details
+                                           if (d['id'] or d['work']) == key][:3] if key else [latest]
 
     # A point on a viewer curve is separate from five-second completion in the export.
-    for path in sorted(observations.glob('????-??-??*-retention.csv'), reverse=True):
+    for path in sorted(observations.glob('????-??-??*-retention.csv'),
+                       key=lambda p: p.name.removesuffix('-retention.csv'), reverse=True):
         if path.name[:10] > last:
             continue
         try:
