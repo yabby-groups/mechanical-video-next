@@ -1,4 +1,4 @@
-model = "gpt-6.1-terra"
+model = "gpt-6-luna"
 model_reasoning_effort = "medium"
 name = "research"
 description = "research mechanical production specialist"
