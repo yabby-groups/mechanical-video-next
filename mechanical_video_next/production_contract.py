@@ -33,11 +33,12 @@ CONTRACT_NAMES = {1: NAME, CREATIVE_FIRST_VERSION: CREATIVE_FIRST_NAME, STORY_VE
                   CREATIVE_SELECTION_VERSION: CREATIVE_SELECTION_NAME}
 CREATIVE_DURATION = (1 / 30, 300)
 FORMAL_DURATION_FIELD = 'formal_duration_version'
-FORMAL_DURATION_VERSION = 3
+FORMAL_DURATION_VERSION = 4
 SHORT_FORMAL_DURATION_VERSION = 2
 FORMAL_DURATION_TARGET = 60
 FORMAL_DURATION = (120, 300)
-FORMAL_DURATION_POLICIES = {1: FORMAL_DURATION, 2: CREATIVE_DURATION, 3: (FORMAL_DURATION_TARGET, math.inf)}
+FORMAL_DURATION_POLICIES = {1: FORMAL_DURATION, 2: CREATIVE_DURATION, 3: (FORMAL_DURATION_TARGET, math.inf),
+                            4: (1 / 30, 120)}
 
 
 def formal_duration_bounds(document):
@@ -55,10 +56,11 @@ def formal_duration_enabled(document):
 
 def validate_formal_duration(document, seconds, *, preview=False):
     bounds = formal_duration_bounds(document)
-    if bounds is None or (preview and document.get(FORMAL_DURATION_FIELD) == FORMAL_DURATION_VERSION):
+    if bounds is None or (preview and document.get(FORMAL_DURATION_FIELD) in (3, FORMAL_DURATION_VERSION)):
         return
     if not math.isfinite(seconds) or not bounds[0] - 1e-6 <= seconds <= bounds[1] + 1e-6:
-        messages = {1: '120–300 seconds', 2: '1 frame to 300 seconds', 3: 'at least 60 seconds'}
+        messages = {1: '120–300 seconds', 2: '1 frame to 300 seconds', 3: 'at least 60 seconds',
+                    4: 'at least one frame and at most 120 seconds'}
         raise ValueError(f'Formal film requires {messages[document[FORMAL_DURATION_FIELD]]}')
 PRESENTATION_STYLE = 'presentation_style'
 NATURAL_SCIENCE = 'natural_science'

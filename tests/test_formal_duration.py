@@ -26,17 +26,29 @@ class FormalDurationTests(unittest.TestCase):
                 media_policy_version=1, **kwargs))
 
         ledger = create()
-        self.assertEqual(ledger['formal_duration_version'], 3)
+        self.assertEqual(ledger['formal_duration_version'], 4)
         self.assertEqual(ledger['growth_policy_version'], 2)
         self.assertTrue(pacing.enabled(ledger))
-        self.assertEqual(ledger['duration_policy'], dict(minimum=60, maximum=None,
+        self.assertEqual(ledger['duration_policy'], dict(minimum=1/30, maximum=120,
                          mode='knowledge-driven', requested_seconds=None))
-        for invalid in (0, 59.99):
+        for invalid in (0, 120.01, 300):
             with self.assertRaises(ValueError):
                 create(duration=invalid)
-        for boundary in (60, 119.99, 300, 310):
+        for boundary in (1/30, 12, 60, 119.99, 120):
             self.assertEqual(create(duration=boundary)['duration'], boundary)
         self.assertEqual(create(duration=18.5, allow_short=True)['duration'], 18.5)
+        with self.assertRaises(ValueError):
+            create(duration=121, allow_short=True)
+        self.assertEqual(growth.duration_bounds(self.current), (60, float('inf')))
+
+    def test_overlong_episode_stops_before_recording(self):
+        (self.root / 'edit.json').write_text(json.dumps(
+            {'output': 'test.mp4', 'timeline': 'timeline.json', 'shots': [{}]}))
+        with (patch.object(episode, 'load_joint_edit', return_value=({'plan': {'frame_count': 3601}}, [{}])),
+              patch.object(episode, 'measure_joint_narration') as record,
+              self.assertRaisesRegex(ValueError, 'at most 120')):
+            episode.produce(self.root)
+        record.assert_not_called()
 
     def test_complete_animatic_gate_excludes_short_clock(self):
         def draft(frame_count):

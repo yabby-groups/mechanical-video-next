@@ -16,7 +16,7 @@ import wave
 from . import creative_selection as editorial_policy
 from .production_contract import (
     POSITIONING, PRODUCER_DIRECTED, PRODUCER_DIRECTION, SKILL_DRIVEN, STORY_DEVELOPMENT,
-    FORMAL_DURATION_FIELD, FORMAL_DURATION_VERSION, SHORT_FORMAL_DURATION_VERSION,
+    FORMAL_DURATION_FIELD, FORMAL_DURATION_VERSION,
     formal_duration_enabled, validate_formal_duration,
     directed_story, flexible_story, match_mechanical_scope, mechanism_first, producer_directed,
     skill_driven, story_development,
@@ -372,7 +372,7 @@ def complete_media(data, media, final=True):
             or not audio or audio[0].get('codec_name') != 'aac'):
         raise ValueError('Formal film requires H.264 video and AAC audio')
     policy = data.get('duration_policy') or {'minimum': 30, 'maximum': 45}
-    if not final and data.get(FORMAL_DURATION_FIELD) == FORMAL_DURATION_VERSION:
+    if not final and data.get(FORMAL_DURATION_FIELD) in (3, FORMAL_DURATION_VERSION):
         policy = {'minimum': 1 / 30, 'maximum': None}
     maximum = policy['maximum']
     if (not math.isfinite(duration) or duration < policy['minimum'] - 1 / 30
@@ -1201,6 +1201,10 @@ data for next-episode hypotheses and measured outcomes.
             formal_instruction += 'This historical task requires 120–300 seconds.\n'
         if data.get(FORMAL_DURATION_FIELD) == FORMAL_DURATION_VERSION:
             formal_instruction += (
+                'Open directly on the subject and end on the answer, without a title sequence or outro. '
+                'Keep the complete film within 120 seconds. No minimum, no padding.\n')
+        if data.get(FORMAL_DURATION_FIELD) == 3:
+            formal_instruction += (
                 'The final film needs at least 60 seconds of earned content. Aim for 90–180 seconds '
                 'or 180–300 for a knowledge-rich mechanism. Expand source-backed causal depth, design '
                 'comparisons and practical use before trimming. Judge the moving edit for useful insight, '
@@ -1762,7 +1766,7 @@ def create_task(topic, duration=None, voice=None, config=None, task_id=None, roo
     formal_duration = directed and story_development_version == 2 and not skill_driven_pilot
     minimum_duration, maximum_duration = (30, 45) if protocol_version == 1 else FORMAL_DURATION
     if formal_duration:
-        duration_version = SHORT_FORMAL_DURATION_VERSION if allow_short else FORMAL_DURATION_VERSION
+        duration_version = FORMAL_DURATION_VERSION
         minimum_duration, maximum_duration = FORMAL_DURATION_POLICIES[duration_version]
         if math.isinf(maximum_duration):
             maximum_duration = None

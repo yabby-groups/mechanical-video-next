@@ -1567,6 +1567,15 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
     local_preview = bool(preview_ids) or preview_range is not None
     joint_options = {'local_preview': True} if local_preview else {}
     document, cuts = load_joint_edit(episode, edit, **joint_options) if 'timeline' in edit else (None, edit['shots'])
+    def check_length(frames):
+        if not local_preview and preview_shots is None:
+            from .production_contract import FORMAL_DURATION_VERSION, validate_formal_duration
+            validate_formal_duration({'formal_duration_version': FORMAL_DURATION_VERSION}, frames / FPS)
+
+    if document is not None:
+        check_length(document['plan']['frame_count'])
+    elif all(type(cut.get('frames')) is int for cut in cuts):
+        check_length(sum(cut['frames'] for cut in cuts))
     check_render_text(cuts)
     if document is not None:
         for utterance in document['plan'].get('narration', ()):
@@ -1635,6 +1644,7 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
                                        if row['start_sample'] < slot['end_frame'] * joint.SAMPLES_PER_FRAME
                                        and row['end_sample'] > slot['start_frame'] * joint.SAMPLES_PER_FRAME)
                              for slot in slots]
+        check_length(sum(counts))
         selected = dict(edit, shots=cuts[:preview_shots])
         if visual_pipeline == 3:
             selected['visual_pipeline'] = visual_pipeline

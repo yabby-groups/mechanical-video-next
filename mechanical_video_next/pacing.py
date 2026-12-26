@@ -13,7 +13,7 @@ from . import joint_timeline as joint
 from .growth import (CONTENT_REVIEW_FIELDS, OPENING_CONTEXT_QUESTIONS, OPENING_GOAL_SECONDS,
                      OPPORTUNITIES, opening_goals)
 from .production_contract import (
-    FORMAL_DURATION_FIELD, FORMAL_DURATION_VERSION, SHORT_FORMAL_DURATION_VERSION,
+    FORMAL_DURATION_FIELD, FORMAL_DURATION_VERSION, SHORT_FORMAL_DURATION_VERSION, formal_duration_bounds,
 )
 
 VERSION = 1
@@ -464,7 +464,7 @@ def run_opening(args):
 
 def enabled(document):
     return document.get(FORMAL_DURATION_FIELD) in {
-        SHORT_FORMAL_DURATION_VERSION, FORMAL_DURATION_VERSION,
+        SHORT_FORMAL_DURATION_VERSION, 3, FORMAL_DURATION_VERSION,
     }
 
 
@@ -474,7 +474,7 @@ def text_fields(row, fields):
 
 def validate_brief(brief, task):
     seconds = brief.get('shortest_complete_seconds') if isinstance(brief, dict) else None
-    maximum = math.inf if task.get(FORMAL_DURATION_FIELD) == FORMAL_DURATION_VERSION else 300
+    maximum = (formal_duration_bounds(task) or (0, 300))[1]
     if (not text_fields(brief, BRIEF) or type(seconds) not in (int, float)
             or not math.isfinite(seconds) or not 0 < seconds <= maximum):
         raise ValueError('Pacing brief needs the phenomenon, opening, first result, first answer and shortest complete estimate')
