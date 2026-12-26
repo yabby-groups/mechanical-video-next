@@ -5,6 +5,7 @@ import json
 import math
 from pathlib import Path
 import shutil
+from subprocess import CalledProcessError
 import sys
 from tempfile import TemporaryDirectory
 from time import monotonic
@@ -14,7 +15,9 @@ import wave
 from mechanical_video_next import joint_timeline as joint
 from mechanical_video_next import episode_evidence, pacing, video_review, visual_diagnosis
 from mechanical_video_next.audio_acceptance import decode_aac, verified_cosyvoice_sentence
-from mechanical_video_next.blender_runtime import BlenderFailure, blender_executable, run_blender
+from mechanical_video_next.blender_runtime import (
+    BlenderFailure, blender_executable, blender_slot, render_events, run_blender,
+)
 from mechanical_video_next.director_audio import aac_hash, mux_picture
 from mechanical_video_next.remotion_build import VISUAL_SOURCES, check_render_text, render
 from mechanical_video_next.visual_narrative import validate_graphic
@@ -308,9 +311,21 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
     paths = []
     renders = []
     witnesses = []
+    selected = set(range(len(counts))) if indices is None else set(indices)
+    failures = {}
+
+    def failed(index, phase, error):
+        first = sum(counts[:index])
+        row = {'index': index, 'shot_id': shots[index].get('id', f'shot-{index}'), 'phase': phase,
+               'frame_range': [first, first + counts[index]], 'error': str(error)}
+        blender = error if isinstance(error, BlenderFailure) else error.__cause__
+        if isinstance(blender, BlenderFailure):
+            row.update(classification=blender.result['classification'], report=blender.result['report'])
+        failures[index] = (row, error)
+
     for index, (count, cut) in enumerate(zip(counts, shots, strict=True)):
         witnesses.append(None)
-        if indices is not None and index not in indices:
+        if index not in selected:
             paths.append(None)
             continue
         observed = stats[index] if stats is not None else None
@@ -328,19 +343,24 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
         if type(shot) is not int or shot < 0:
             raise ValueError('scene_shot must be a nonnegative integer')
         source_count = cut.get('source_frames', count)
-        key = {'scene': filehash(scene), 'shot': shot, 'frames': source_count, 'fps': FPS}
-        dependencies = asset_dependencies(episode, cut)
-        if dependencies:
-            key['scene_inputs'] = {name: filehash(episode / name) for name in dependencies}
         mechanics = cut.get('mechanics')
-        if mechanics is not None:
-            executable = blender_executable()
-            inputs = [scene, MECHANICS_SCRIPT, episode / mechanics['evidence']]
-            inputs.extend(episode / name for name in dependencies)
-            key['mechanics'] = {
-                'inputs': {str(path.resolve()): filehash(path) for path in inputs},
-                'blender': [str(executable), executable.stat().st_mtime_ns],
-            }
+        try:
+            key = {'scene': filehash(scene), 'shot': shot, 'frames': source_count, 'fps': FPS}
+            dependencies = asset_dependencies(episode, cut)
+            if dependencies:
+                key['scene_inputs'] = {name: filehash(episode / name) for name in dependencies}
+            if mechanics is not None:
+                executable = blender_executable()
+                inputs = [scene, MECHANICS_SCRIPT, episode / mechanics['evidence']]
+                inputs.extend(episode / name for name in dependencies)
+                key['mechanics'] = {
+                    'inputs': {str(path.resolve()): filehash(path) for path in inputs},
+                    'blender': [str(executable), executable.stat().st_mtime_ns],
+                }
+        except OSError as error:
+            failed(index, 'inputs', error)
+            paths.append(None)
+            continue
         quality = cut.get('render_quality', 'standard') if visual_quality else None
         if quality:
             key['quality'] = {'tier': quality, 'scripts': visual_quality, 'source_crf': 14}
@@ -419,119 +439,250 @@ def picture_sources(episode, speech, work, *, counts=None, shots=None, preview_s
                     try:
                         motion = prepare_motion(scene, command, verification, binding, reviewer=reviewer,
                                                 stats=observed)
-                    except ValueError as error:
-                        start = sum(counts[:index]) / FPS
-                        raise ValueError(f"Shot {cut.get('id', index)} at {start:.4f}s. {error}") from error
+                    except (CalledProcessError, OSError, ValueError) as error:
+                        failed(index, 'preflight', error)
+                        continue
             elif observed is not None:
                 observed['mechanics_cache_hit'] = True
             if observed is not None:
                 observed['mechanics_wall_seconds'] = round(monotonic() - started, 3)
             witnesses[-1] = motion
-        renders.append((path, scene, command, timing, scene_counts, shot, source_count, draft_step,
+        renders.append((index, path, scene, command, timing, scene_counts, shot, source_count, draft_step,
                         motion, verification, key, reviewer, observed))
 
+    reviewed_indices = selected - failures.keys() if failures or indices is not None else None
     findings, _ = video_review.episode_state_findings(shots, counts, witnesses, episode, coverage=coverage,
-                                                       indices=indices)
+                                                       indices=reviewed_indices)
+    formal = coverage is not None and preview_step is None
+    rejected_ids = {row['shot_id'] for row in findings if blocking_finding(row, formal=formal)}
+    rejected = {i for i in selected if f'shot-{i}' in rejected_ids}
     if document is not None:
-        findings.extend(video_review.joint_action_findings(document, shots, witnesses, episode, indices=indices))
-    block_mechanical_errors(findings, findings_path or work / 'mechanics-preflight-failure.json',
-                            formal=coverage is not None and preview_step is None)
+        joint_findings = list(video_review.joint_action_findings(
+            document, shots, witnesses, episode, indices=reviewed_indices))
+        rejected_ids = {row['shot_id'] for row in joint_findings if blocking_finding(row, formal=formal)}
+        rejected.update(i for i in selected if document['plan']['shots'][i]['id'] in rejected_ids)
+        findings.extend(joint_findings)
+    preflight_error = None
+    try:
+        block_mechanical_errors(findings, findings_path or work / 'mechanics-preflight-failure.json', formal=formal)
+    except ValueError as error:
+        preflight_error = error
     for index, (cut, count) in enumerate(zip(shots, counts, strict=True)):
-        if paths[index] is not None or (indices is not None and index not in indices):
+        if paths[index] is not None or index not in selected or index in rejected or index in failures:
             continue
-        if 'graphic' in cut:
-            paths[index] = render_graphic(cut['graphic'], count, work, preview=preview_step is not None)
-        else:
-            recut_options = {'stats': stats[index]} if stats is not None else {}
-            paths[index] = recut_picture(episode, cut['picture'], count, work, **recut_options)
-    for (path, scene, args, timing, scene_counts, shot, count, draft_step, motion,
+        try:
+            if 'graphic' in cut:
+                paths[index] = render_graphic(cut['graphic'], count, work, preview=preview_step is not None)
+            else:
+                recut_options = {'stats': stats[index]} if stats is not None else {}
+                paths[index] = recut_picture(episode, cut['picture'], count, work, **recut_options)
+        except (CalledProcessError, OSError, ValueError) as error:
+            failed(index, 'picture', error)
+    for (index, path, scene, args, timing, scene_counts, shot, count, draft_step, motion,
          verification, key, reviewer, stats_row) in renders:
-        quality = key.get('quality', {}).get('tier')
-        tier = 'draft' if draft_step is not None and quality else quality
-        if (quality_cache_current(path, tier)
-                and (motion is None or picture_motion(path, current=True, draft=draft_step is not None) == motion)):
+        if index in rejected:
+            continue
+        try:
+            render_scene_picture(path, scene, args, timing, scene_counts, shot, count, draft_step, motion,
+                                 verification, key, reviewer, stats_row)
+        except (CalledProcessError, OSError, ValueError) as error:
+            failed(index, 'picture', error)
+    if failures:
+        failure_path = (findings_path or work / 'mechanics-preflight-failure.json').with_name(
+            'picture-render-failure.json')
+        video_review.write_report(failure_path, {'status': 'INCOMPLETE', 'shots': [row for row, _ in failures.values()],
+                                                 'mechanical_preflight': str(preflight_error) if preflight_error else None})
+        row, cause = next(iter(failures.values()))
+        raise ValueError(f"Shot {row['shot_id']} {row['phase']} at {row['frame_range'][0] / FPS:.4f}s. "
+                         f"{row['error']} See {failure_path}") from cause
+    if preflight_error:
+        raise preflight_error
+    return paths
+
+
+def render_scene_picture(path, scene, args, timing, scene_counts, shot, count, draft_step, motion,
+                         verification, key, reviewer, stats_row):
+    quality = key.get('quality', {}).get('tier')
+    tier = 'draft' if draft_step is not None and quality else quality
+    if (quality_cache_current(path, tier)
+            and (motion is None or picture_motion(path, current=True, draft=draft_step is not None) == motion)):
+        if stats_row is not None:
+            stats_row['picture_cache_hit'] = True
+        return
+    with lock(ROOT / 'work/production.lock', wait=True,
+              waiting=f'Picture render for {scene.name} scene shot {shot} needs Blender'):
+        current = quality_cache_current(path, tier)
+        bound = picture_motion(path, current=True, draft=draft_step is not None) if motion else None
+        if current and (motion is None or bound == motion):
             if stats_row is not None:
                 stats_row['picture_cache_hit'] = True
-            continue
-        with lock(ROOT / 'work/production.lock', wait=True,
-                  waiting=f'Picture render for {scene.name} scene shot {shot} needs Blender'):
-            current = quality_cache_current(path, tier)
-            bound = picture_motion(path, current=True, draft=draft_step is not None) if motion else None
-            if current and (motion is None or bound == motion):
+            return
+        prior = picture_motion(path) if current and reviewer and draft_step is None else None
+        previous_binding = (prior or {}).get('binding', {})
+        previous_inputs = previous_binding.get('mechanics', {}).get('inputs', {})
+        if (previous_binding and all(previous_binding.get(name) == value
+                                     for name, value in key.items() if name != 'mechanics')
+                and previous_binding['mechanics'].get('blender') == key['mechanics']['blender']
+                and all(previous_inputs.get(name) == sha for name, sha in key['mechanics']['inputs'].items())):
+            # Reuse the render only after independent replay and a comparison to its current dynamic witness.
+            first, last = motion['preview_range']
+            findings = video_review.pixel_findings(
+                path, verification / 'motion-preview.mp4', first, last, 0, f'shot-{shot}')
+            if not findings:
+                video_review.write_report(path.with_suffix('.motion.json'), {
+                    'picture_sha256': filehash(path), 'motion': motion, 'draft': False, 'preview_step': 1,
+                })
                 if stats_row is not None:
                     stats_row['picture_cache_hit'] = True
-                continue
-            prior = picture_motion(path) if current and reviewer and draft_step is None else None
-            previous_binding = (prior or {}).get('binding', {})
-            previous_inputs = previous_binding.get('mechanics', {}).get('inputs', {})
-            if (previous_binding and all(previous_binding.get(name) == value
-                                         for name, value in key.items() if name != 'mechanics')
-                    and previous_binding['mechanics'].get('blender') == key['mechanics']['blender']
-                    and all(previous_inputs.get(name) == sha
-                            for name, sha in key['mechanics']['inputs'].items())):
-                # Reuse an unchanged render only after independent replay and a
-                # comparison to its current dynamic witness.
-                first, last = motion['preview_range']
-                findings = video_review.pixel_findings(
-                    path, verification / 'motion-preview.mp4', first, last, 0, f'shot-{shot}')
-                if not findings:
-                    video_review.write_report(path.with_suffix('.motion.json'), {
-                        'picture_sha256': filehash(path), 'motion': motion, 'draft': False, 'preview_step': 1,
-                    })
-                    if stats_row is not None:
-                        stats_row['picture_cache_hit'] = True
-                    continue
-            picture = path.parent
-            frames = picture / f'shot-{shot}'
-            quality_receipt = picture / 'render-quality.json'
-            if (motion or tier and not current) and (frames.exists() or path.exists()):
-                # Retry once from the verified scene. Preserve the bad cache and partial evidence.
-                quarantine = picture / f'unverified-{uuid4().hex}'
-                quarantine.mkdir()
-                for item in (frames, path, path.with_suffix('.motion.json'), quality_receipt):
-                    if item.exists():
-                        item.replace(quarantine / item.name)
-            if draft_step is not None:
-                args = [*args, '--preview']
-            step = draft_step or 1
-            launcher = VISUAL_DEFAULTS_SCRIPT if key.get('quality', {}).get('automatic') else QUALITY_SCRIPT
-            prefix, operands = quality_command(tier, args, launcher=launcher)
-            observed = None
-            if not all((frames / f'{frame:05}.jpg').is_file() for frame in range(0, count, step)):
-                writejson(timing, scene_counts)
-                started = monotonic()
+                return
+        picture = path.parent
+        frames = picture / f'shot-{shot}'
+        quality_receipt = picture / 'render-quality.json'
+        quarantine_render_files(path, path.with_suffix('.motion.json'), quality_receipt)
+        if draft_step is not None:
+            args = [*args, '--preview']
+        launcher = VISUAL_DEFAULTS_SCRIPT if key.get('quality', {}).get('automatic') else QUALITY_SCRIPT
+        progress = picture / 'render-progress.json'
+        executable = blender_executable()
+        binding = {
+            'scene': str(scene.resolve()), 'media': key, 'timing': scene_counts, 'step': draft_step or 1,
+            'blender': [str(executable), executable.stat().st_mtime_ns],
+            'mechanics': digest(motion) if motion else None, 'viewer_guard': filehash(VIEWER_TEXT_SCRIPT),
+        }
+        expected = [frames / f'{frame:05}.jpg' for frame in range(0, count, draft_step or 1)]
+        if stats_row is not None:
+            stats_row.update(picture_cache_hit=False, blender_attempts=0, frames_reused=0)
+        started = monotonic()
+        for number in range(2):
+            # An orphaned Blender child retains its runtime lock after its parent exits.
+            with blender_slot():
+                complete, observed, reused = recover_render_frames(progress, frames, expected, binding, tier,
+                                                                    draft=draft_step is not None)
+            if stats_row is not None:
+                stats_row['frames_reused'] = reused
+            if complete:
+                break
+            writejson(timing, scene_counts)
+            attempt = picture / f'blender-{shot}-{uuid4().hex}'
+            video_review.write_report(progress, {'binding': binding, 'attempt': attempt.name,
+                                                  'prior_quality': observed, 'prior_complete': reused == len(expected)})
+            prior_settings = observed
+            prior_quality = observed if reused == len(expected) else None
+            if stats_row is not None:
+                stats_row['blender_attempts'] += 1
+            try:
                 if motion:
                     observed = run_checked_scene(scene, 'render', verification / 'evaluation.json',
                                                  args, picture, timeout=1800, reviewer=reviewer, tier=tier,
-                                                 launcher=launcher)
+                                                 launcher=launcher, attempt=attempt, prior_quality=prior_quality)
                 else:
+                    prefix, operands = quality_command(tier, args, launcher=launcher)
                     result = run_blender(['--python-exit-code', '7', '--python', VIEWER_TEXT_SCRIPT,
                                           *prefix, '--python', scene, '--', *operands],
-                                         name=f'episode-{shot}',
-                                         directory=picture / f'blender-{shot}-{uuid4().hex}', timeout=1800,
-                                         progress_only=True)
-                    observed = verify_render_tier(result, tier)
-                if stats_row is not None:
-                    stats_row['blender_render_wall_seconds'] = round(monotonic() - started, 3)
-            encode_shot(frames, count, path, preview_step=draft_step,
+                                         name=f'episode-{shot}', directory=attempt, timeout=1800, progress_only=True)
+                    observed = verify_render_tier(result, tier, prior=prior_quality)
+                if prior_settings and observed != prior_settings:
+                    quarantine_render_files(frames, progress)
+                    if not number:
+                        continue
+                    raise ValueError(f'Blender render settings changed during recovery: {scene}')
+                break
+            except BlenderFailure as error:
+                if number or not retryable_render_failure(error):
+                    raise
+        if stats_row is not None and stats_row['blender_attempts']:
+            stats_row['blender_render_wall_seconds'] = round(monotonic() - started, 3)
+        with TemporaryDirectory(prefix='.picture-', dir=picture) as staging:
+            candidate = Path(staging) / path.name
+            encode_shot(frames, count, candidate, preview_step=draft_step, retain_frames=True,
                         crf=14 if quality and draft_step is None else 16)
-            if stats_row is not None:
-                stats_row['picture_cache_hit'] = False
-            if observed:
-                writejson(quality_receipt, dict(observed, picture_sha256=filehash(path)))
             if motion and draft_step is None:
                 first, last = motion['preview_range']
                 findings = video_review.pixel_findings(
-                    path, verification / 'motion-preview.mp4', first, last, 0, f'shot-{shot}')
-                block_mechanical_errors(findings, picture / 'mechanics-render-failure.json')
+                    candidate, verification / 'motion-preview.mp4', first, last, 0, f'shot-{shot}')
+                if any(blocking_finding(row, formal=False) for row in findings):
+                    quarantine_render_files(frames, progress)
+                    block_mechanical_errors(findings, picture / 'mechanics-render-failure.json')
+            if motion and not motion_inputs_current(motion):
+                raise ValueError(f'Mechanical scene inputs changed during rendering: {scene}')
+            picture_sha = filehash(candidate)
+            if observed:
+                video_review.write_report(quality_receipt, dict(observed, picture_sha256=picture_sha))
             if motion:
-                if not motion_inputs_current(motion):
-                    raise ValueError(f'Mechanical scene inputs changed during rendering: {scene}')
                 video_review.write_report(path.with_suffix('.motion.json'), {
-                    'picture_sha256': filehash(path), 'motion': motion, 'draft': draft_step is not None,
+                    'picture_sha256': picture_sha, 'motion': motion, 'draft': draft_step is not None,
                     'preview_step': draft_step or 1,
                 })
-    return paths
+            candidate.replace(path)
+        cleanup_frame_sequence(frames, expected)
+
+
+def retryable_render_failure(error):
+    result = error.result
+    return result.get('process_reaped') and (
+        result['status'] == 'TIMEOUT'
+        or (result.get('process_crash') and result['classification'] == 'UNKNOWN_CRASH')
+    )
+
+
+def quarantine_render_files(*paths):
+    existing = [path for path in paths if path.exists() or path.is_symlink()]
+    if not existing:
+        return
+    destination = existing[0].parent / f'unverified-{uuid4().hex}'
+    destination.mkdir()
+    for path in existing:
+        path.replace(destination / path.name)
+
+
+def recover_render_frames(progress, frames, expected, binding, tier, *, draft):
+    """Recover complete JPEGs from the same scene and Blender attempt."""
+    from PIL import Image
+
+    if not frames.exists() and not frames.is_symlink():
+        return False, None, 0
+    try:
+        record = json.loads(progress.read_text())
+        name = record['attempt']
+        if (record['binding'] != binding or not name.startswith('blender-') or Path(name).name != name
+                or frames.is_symlink() or not frames.is_dir()):
+            raise ValueError('Unbound partial render')
+        attempt = progress.with_name(name)
+        receipt = attempt / 'result.json'
+        if receipt.is_file():
+            result = json.loads(receipt.read_text())
+        else:
+            result = {'events': render_events(attempt / 'stdout.log')}
+        prior = record.get('prior_quality')
+        observed = verify_render_tier(result, tier, prior=prior if record.get('prior_complete') else None)
+        if prior and observed != prior:
+            raise ValueError('Partial render quality differs from the previous attempt')
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        quarantine_render_files(frames, progress)
+        return False, None, 0
+
+    size = None if draft else (1920, 1080)
+    invalid = []
+    valid = 0
+    for path in expected:
+        if not path.exists() and not path.is_symlink():
+            continue
+        try:
+            if path.is_symlink() or not path.is_file():
+                raise ValueError('Aliased frame')
+            with Image.open(path) as image:
+                if image.format != 'JPEG' or (size is not None and image.size != size):
+                    raise ValueError('Unexpected frame format or dimensions')
+                image.load()
+                size = image.size
+        except (OSError, ValueError, Image.DecompressionBombError):
+            invalid.append(path)
+        else:
+            valid += 1
+    if draft:
+        invalid.extend(set(frames.glob('*.jpg')) - set(expected))
+    quarantine_render_files(*invalid)
+    return result.get('status') == 'PASS' and valid == len(expected), observed if valid else None, valid
 
 
 def blocking_finding(row, *, formal):
@@ -573,13 +724,15 @@ def quality_command(tier, args, *, launcher=QUALITY_SCRIPT):
     return ['--python', launcher], [tier, *args]
 
 
-def verify_render_tier(result, tier):
+def verify_render_tier(result, tier, *, prior=None):
     if tier is None:
         return
     for row in result['events']:
         if row.get('phase') == 'episode_quality_error':
             raise ValueError(row['error'])
     matches = [row for row in result['events'] if row.get('phase') == 'episode_quality']
+    if not matches and prior and quality_matches(prior, tier):
+        return prior
     if len(matches) != 1 or not quality_matches(matches[0], tier):
         raise ValueError(f'Blender scene did not apply the requested {tier} quality tier')
     return matches[0]
@@ -607,7 +760,7 @@ def quality_cache_current(path, tier):
 
 
 def run_checked_scene(scene, phase, receipt, args, picture, *, timeout, reviewer=None, tier=None,
-                      launcher=QUALITY_SCRIPT):
+                      launcher=QUALITY_SCRIPT, attempt=None, prior_quality=None):
     failure = receipt.with_suffix(f'.{phase}.failure.json')
     if failure.is_file():
         failure.rename(picture / f'{phase}-failure-{uuid4().hex}.json')
@@ -618,9 +771,9 @@ def run_checked_scene(scene, phase, receipt, args, picture, *, timeout, reviewer
         text_guard = ['--python', VIEWER_TEXT_SCRIPT] if phase == 'render' else []
         result = run_blender(['--python-exit-code', '7', *text_guard, *prefix,
                               '--python', script, '--', *operands],
-                             directory=picture / f'blender-{phase}-{uuid4().hex}', timeout=timeout,
+                             directory=attempt or picture / f'blender-{phase}-{uuid4().hex}', timeout=timeout,
                              progress_only=True)
-        return verify_render_tier(result, tier)
+        return verify_render_tier(result, tier, prior=prior_quality)
     except BlenderFailure as error:
         if failure.is_file():
             raise ValueError(json.loads(failure.read_text())['error'] + f' [{scene}]') from error
@@ -653,13 +806,18 @@ def prepare_motion(scene, args, picture, binding, *, reviewer=None, stats=None):
     with TemporaryDirectory(prefix='preflight-', dir=picture) as folder:
         stage = Path(folder)
         candidate = stage / evaluation.name
-        try:
-            run_checked_scene(scene, 'preflight', candidate, args, picture, timeout=300, reviewer=reviewer)
-        except ValueError:
-            failure = candidate.with_suffix('.preflight.failure.json')
-            if failure.is_file():
-                failure.replace(picture / f'preflight-failure-{uuid4().hex}.json')
-            raise
+        for number in range(2):
+            try:
+                run_checked_scene(scene, 'preflight', candidate, args, picture, timeout=300, reviewer=reviewer)
+                break
+            except BlenderFailure as error:
+                if number or not retryable_render_failure(error):
+                    raise
+            except ValueError:
+                failure = candidate.with_suffix('.preflight.failure.json')
+                if failure.is_file():
+                    failure.replace(picture / f'preflight-failure-{uuid4().hex}.json')
+                raise
         motion = json.loads(candidate.read_text())
         run(['ffmpeg', '-v', 'error', '-xerror', '-framerate', FPS,
              '-i', stage / 'motion-preview-frames/%05d.jpg', '-vf', 'scale=trunc(iw/2)*2:trunc(ih/2)*2',
@@ -735,10 +893,10 @@ def recut_picture(episode, reference, count, work, *, stats=None):
     return target
 
 
-def encode_shot(frames, count, output, *, preview_step=None, crf=16):
+def encode_shot(frames, count, output, *, preview_step=None, crf=16, retain_frames=False):
     candidate = output.with_suffix('.tmp.mp4')
     consumed = [frames / f'{frame:05}.jpg' for frame in range(0, count, preview_step or 1)]
-    if frames.is_symlink() or not all(path.is_file() for path in consumed):
+    if frames.is_symlink() or not all(path.is_file() and not path.is_symlink() for path in consumed):
         raise ValueError(f'Incomplete or aliased picture sequence: {frames}')
     source = ['-framerate', FPS, '-start_number', '0', '-start_number_range', '1',
               '-i', frames / '%05d.jpg']
@@ -757,6 +915,11 @@ def encode_shot(frames, count, output, *, preview_step=None, crf=16):
         raise ValueError(f'Incomplete picture sequence: {frames}')
     run(['ffmpeg', '-v', 'error', '-xerror', '-i', candidate, '-map', '0:v:0', '-f', 'null', '-'])
     candidate.replace(output)
+    if not retain_frames:
+        cleanup_frame_sequence(frames, consumed)
+
+
+def cleanup_frame_sequence(frames, consumed):
     for path in consumed:
         try:
             if not path.is_symlink():
@@ -1536,11 +1699,11 @@ def produce(episode, *, work_dir=None, env_file=None, edit_file=None, preview_sh
             writejson(work / 'preview/audience-analysis.json', analysis)
         return output
 
-    if work_dir is None and (document is not None or local_preview):
-        work_dir = ROOT / 'work' / episode.name / 'episode'
     if work_dir is None:
-        with TemporaryDirectory(prefix='mvn-episode-') as temporary:
-            return produce_into(Path(temporary))
+        productions = ROOT / 'productions'
+        location = (episode.relative_to(productions) if episode.is_relative_to(productions)
+                    else Path('external-episodes') / episode.name / digest(str(episode)))
+        work_dir = ROOT / 'work' / location / 'episode'
     work_dir = Path(work_dir).resolve()
     work_dir.mkdir(exist_ok=True, parents=True)
     with lock(work_dir / '.episode.lock', wait=True, waiting='Preparing episode in the same work directory'):

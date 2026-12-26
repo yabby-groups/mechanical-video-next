@@ -12,7 +12,6 @@ import re
 import shutil
 import signal
 import subprocess
-import sys
 import tempfile
 import time
 
@@ -122,19 +121,17 @@ def wait_for_blender(process, timeout, *, progress_logs=()):
     while True:
         if guard:
             guard.check()
+        if progress_logs:
+            current = [path.stat().st_size for path in progress_logs]
+            if current != sizes:
+                deadline = time.monotonic() + timeout
+                sizes = current
         remaining = deadline - time.monotonic()
         if remaining <= 0:
-            if not progress_logs:
-                raise subprocess.TimeoutExpired(process.args, timeout)
-            current = [path.stat().st_size for path in progress_logs]
-            activity = 'logs advanced' if current != sizes else 'no new log output'
-            print(f'Blender still running after a {timeout:g}s interval ({activity}). '
-                  f'Progress log: {progress_logs[0]}', file=sys.stderr, flush=True)
-            sizes = current
-            deadline = time.monotonic() + timeout
-            remaining = timeout
+            raise subprocess.TimeoutExpired(process.args, timeout)
         try:
-            return process.wait(timeout=min(0.25, remaining) if guard else remaining)
+            interval = 0.25 if guard else 1.0 if progress_logs else remaining
+            return process.wait(timeout=min(interval, remaining))
         except subprocess.TimeoutExpired:
             continue
 
@@ -226,7 +223,8 @@ def render_crash_report(result, directory, started, stdout, stderr):
     if result.get('launch_error'):
         result.update(classification='ENVIRONMENT_ERROR', evidence=[result['launch_error']])
     elif result['status'] == 'TIMEOUT':
-        result.update(classification='RESOURCE_ERROR', evidence=[f"Wall-clock timeout {result['timeout_seconds']:g}s"])
+        kind = 'Log inactivity' if result.get('idle_timeout') else 'Wall-clock'
+        result.update(classification='RESOURCE_ERROR', evidence=[f"{kind} timeout {result['timeout_seconds']:g}s"])
     else:
         graphics_stack = 'WM_init_gpu_offscreen' in lines and (
             'GHOST_SystemCocoa' in lines or 'gpu::metal' in lines
@@ -244,14 +242,17 @@ def render_crash_report(result, directory, started, stdout, stderr):
     writejson(directory / 'render_crash_report.json', result)
 
 
-def _markers(stdout):
+def render_events(stdout):
     rows = []
-    for line in stdout.splitlines():
-        if line.startswith('MVN_RENDER '):
-            try:
-                rows.append(json.loads(line.removeprefix('MVN_RENDER ')))
-            except ValueError:
-                continue
+    with stdout.open('rb') as stream:
+        for line in stream:
+            if line.startswith(b'MVN_RENDER '):
+                try:
+                    row = json.loads(line.removeprefix(b'MVN_RENDER '))
+                except (UnicodeDecodeError, ValueError):
+                    continue
+                if isinstance(row, dict):
+                    rows.append(row)
     return rows
 
 
@@ -309,9 +310,7 @@ def run_blender(args, *, name='blender', log=None, directory=None, timeout=None,
     # Large renders can push the version and initial marker out of the tail.
     with stdout.open('rb') as stream:
         header = stream.read(64_000).decode('utf-8', errors='replace')
-    markers = _markers(header)
-    if stdout.stat().st_size > 64_000:
-        markers.extend(row for row in _markers(output) if row not in markers)
+    markers = render_events(stdout)
     version = re.search(r'\bBlender (\d+\.\d+[^\s(]*)', output + '\n' + header)
     native_signal = signal.Signals(-returncode).name if returncode is not None and returncode < 0 else None
     probe = next((m for m in markers if m.get('phase') == 'preflight_start'), {})
@@ -319,7 +318,7 @@ def run_blender(args, *, name='blender', log=None, directory=None, timeout=None,
                   status='CANCELLED' if cancellation else 'TIMEOUT' if timed_out else 'PASS' if returncode == 0 else 'FAIL',
                   returncode=returncode, signal=native_signal, process_crash=bool(native_signal and not timed_out and not cancellation),
                   duration_seconds=round(time.monotonic() - monotonic, 3),
-                  timeout_seconds=None if progress_only else timeout,
+                  timeout_seconds=timeout, idle_timeout=progress_only,
                   blender_version=next((m.get('version') for m in markers if m.get('version')),
                                        version.group(1) if version else None),
                   engine=probe.get('engine', engine), events=markers, environment=environment,

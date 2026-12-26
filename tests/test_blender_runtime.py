@@ -47,6 +47,15 @@ class BlenderRuntimeTests(unittest.TestCase):
             with self.assertRaises(ChildProcessError):
                 os.waitpid(result['pid'], os.WNOHANG)
 
+    def test_progress_watch_stops_a_silent_process(self):
+        with tempfile.TemporaryDirectory() as folder, patch.object(runtime, 'ROOT', Path(folder)), \
+                patch.dict(os.environ, {'BLENDER': sys.executable}):
+            result = runtime.run_blender(['-c', 'import time; time.sleep(60)'], directory=Path(folder)/'silent',
+                                         timeout=0.25, progress_only=True, allow_failure=True)
+            self.assertEqual(result['status'], 'TIMEOUT')
+            self.assertEqual(result['evidence'], ['Log inactivity timeout 0.25s'])
+            self.assertTrue(result['process_reaped'])
+
     def test_graphics_failure_does_not_start_an_engine_fallback(self):
         with tempfile.TemporaryDirectory() as folder, \
                 patch('mechanical_video_next.render_diagnostics.probe_frame') as probe:
