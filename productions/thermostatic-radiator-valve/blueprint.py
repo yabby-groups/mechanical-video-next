@@ -147,7 +147,14 @@ def main():
     writejson(HERE/'edit.json',dict(title=TITLE,output=f'{TITLE}.mp4',visual_pipeline=1,
         composition='ffmpeg',bgm='assets/audio/bgm/君哥拆机器-V7.wav',
         timeline='timeline.json',preview_step=3,shots=cuts))
-    writejson(HERE/'mechanics-plan.json',mechanics(cuts,plan))
+    path=HERE/'mechanics-plan.json'
+    review=mechanics(cuts,plan)
+    # Observations are tied to the exported bytes. Never transfer them to a different film.
+    if path.exists():
+        observed=json.loads(path.read_text(encoding='utf-8')).get('presentation')
+        if observed:
+            review['presentation']=observed
+    writejson(path,review)
     print(f'{cursor} frames, {cursor/30:.3f}s, {len(cuts)} shots, {len(sounds)} sound cues')
 
 

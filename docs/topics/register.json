@@ -4500,7 +4500,7 @@
         "散热器恒温阀",
         "TRV"
       ],
-      "status": "in_production",
+      "status": "completed",
       "applications": [
         "家居生活"
       ],
@@ -4556,8 +4556,16 @@
           "date": "2026-12-26",
           "evidence": "f45157a3bf92969d29f508c1c53c63fe2b1ffb6a62f182d04e91051011eed09d",
           "media_sha256": "af7e561ffc1723f40e0427c5aabe621e940456e97fe8a445cb33b6e129255b15"
+        },
+        {
+          "stage": "formal_candidate",
+          "date": "2026-12-26",
+          "evidence": "f45157a3bf92969d29f508c1c53c63fe2b1ffb6a62f182d04e91051011eed09d",
+          "media_sha256": "f3f5116a70c42791d4d8bd04b80fd4b8b3a402334b17cf0d58db2c7a690e265c"
         }
-      ]
+      ],
+      "local_film_on": "2026-12-26",
+      "local_film": "output/thermostatic-radiator-valve/暖气从三拧到五，屋里就热得快吗？.mp4"
     },
     {
       "id": "candy-glass",
