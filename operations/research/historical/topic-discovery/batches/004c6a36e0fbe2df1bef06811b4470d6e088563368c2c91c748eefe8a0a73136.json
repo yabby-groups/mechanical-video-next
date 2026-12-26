@@ -1,0 +1,298 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-07T09:21:33.130642+08:00",
+  "signals": [
+    {
+      "key": "中国海上风电占全球一半以上",
+      "original": "中国海上风电占全球一半以上",
+      "platform": "douyin",
+      "type": "creator_hot",
+      "observed_at": "2026-12-07T01:09:09.780Z",
+      "url": "https://creator.douyin.com/creator-micro/home",
+      "metrics": {
+        "rank": 3,
+        "index_display": "1182万",
+        "views": "UNKNOWN",
+        "search_volume": "UNKNOWN"
+      },
+      "scope": "创作者首页创作推荐 · 热点榜单显示热度",
+      "credibility": "官方页面所见。关联推断另记。",
+      "evidence": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/creator-hot-list.json",
+        "sha256": "01391b3d029a31017ab0aecadc81699df2a0831bc9436991bc1dc5bc1c2639a8"
+      },
+      "expires_at": "2026-12-08T01:09:09.780000+00:00"
+    },
+    {
+      "key": "大同古城落雪氛围感拉满",
+      "original": "大同古城落雪氛围感拉满",
+      "platform": "douyin",
+      "type": "creator_hot",
+      "observed_at": "2026-12-07T01:09:09.780Z",
+      "url": "https://creator.douyin.com/creator-micro/home",
+      "metrics": {
+        "rank": 4,
+        "index_display": "1154.79万",
+        "views": "UNKNOWN",
+        "search_volume": "UNKNOWN"
+      },
+      "scope": "创作者首页创作推荐 · 热点榜单显示热度",
+      "credibility": "官方页面所见。关联推断另记。",
+      "evidence": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/creator-hot-list.json",
+        "sha256": "01391b3d029a31017ab0aecadc81699df2a0831bc9436991bc1dc5bc1c2639a8"
+      },
+      "expires_at": "2026-12-08T01:09:09.780000+00:00"
+    },
+    {
+      "key": "第十六届中国航展",
+      "original": "第十六届中国航展",
+      "platform": "douyin",
+      "type": "creator_hot",
+      "observed_at": "2026-12-07T01:09:09.780Z",
+      "url": "https://creator.douyin.com/creator-micro/home",
+      "metrics": {
+        "rank": 5,
+        "index_display": "1096.49万",
+        "views": "UNKNOWN",
+        "search_volume": "UNKNOWN"
+      },
+      "scope": "创作者首页创作推荐 · 热点榜单显示热度",
+      "credibility": "官方页面所见。关联推断另记。",
+      "evidence": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/creator-hot-list.json",
+        "sha256": "01391b3d029a31017ab0aecadc81699df2a0831bc9436991bc1dc5bc1c2639a8"
+      },
+      "expires_at": "2026-12-08T01:09:09.780000+00:00"
+    },
+    {
+      "key": "风力发电机为什么会停止转动",
+      "original": "风力发电机为什么会停止转动",
+      "platform": "douyin",
+      "type": "related_search",
+      "observed_at": "2026-12-07T01:13:07.084Z",
+      "url": "https://www.douyin.com/search/%E9%A3%8E%E5%8A%9B%E5%8F%91%E7%94%B5%E6%9C%BA%E4%B8%BA%E4%BB%80%E4%B9%88%E5%81%9C%E8%BD%AC",
+      "metrics": {
+        "search_volume": "UNKNOWN",
+        "growth": "UNKNOWN"
+      },
+      "scope": "公开综合检索结果内相关搜索建议",
+      "credibility": "官方页面所见。关联推断另记。",
+      "evidence": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/douyin-public-wind.json",
+        "sha256": "0c0608e3cca96823e48174f6b136535285a9ae993bdf51b4241c435498134c97"
+      },
+      "expires_at": "2026-12-14T01:13:07.084000+00:00"
+    },
+    {
+      "key": "飞机机翼为何怕结冰",
+      "original": "飞机机翼为何怕结冰",
+      "platform": "douyin",
+      "type": "related_search",
+      "observed_at": "2026-12-07T01:18:42.626Z",
+      "url": "https://www.douyin.com/search/%E9%A3%9E%E6%9C%BA%E6%9C%BA%E7%BF%BC%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E9%99%A4%E5%86%B0",
+      "metrics": {
+        "search_volume": "UNKNOWN",
+        "growth": "UNKNOWN"
+      },
+      "scope": "公开综合检索结果内相关搜索建议",
+      "credibility": "官方页面所见。关联推断另记。",
+      "evidence": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/public-snow.json",
+        "sha256": "964f7d63b22b2eb7f90f2821872eff2ee348cb93ab71a360b12aa2ead30476bf"
+      },
+      "expires_at": "2026-12-14T01:18:42.626000+00:00"
+    },
+    {
+      "key": "飞机起落架怎么收放的",
+      "original": "飞机起落架怎么收放的",
+      "platform": "douyin",
+      "type": "related_search",
+      "observed_at": "2026-12-07T01:18:45.542Z",
+      "url": "https://www.douyin.com/search/%E9%A3%9E%E6%9C%BA%E8%B5%B7%E8%90%BD%E6%9E%B6%E6%80%8E%E4%B9%88%E6%94%B6%E8%BF%9B%E5%8E%BB",
+      "metrics": {
+        "search_volume": "UNKNOWN",
+        "growth": "UNKNOWN"
+      },
+      "scope": "公开综合检索结果内相关搜索建议",
+      "credibility": "官方页面所见。关联推断另记。",
+      "evidence": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/public-airshow.json",
+        "sha256": "61786a34c207054695ca69dbed2ba244480c6d0830a560378d293a430b55c5d1"
+      },
+      "expires_at": "2026-12-14T01:18:45.542000+00:00"
+    },
+    {
+      "key": "7663083196069743914",
+      "original": "大风天风力发电机为什么不转？",
+      "platform": "douyin",
+      "type": "peer_work",
+      "observed_at": "2026-12-07T01:17:33.708Z",
+      "url": "https://www.douyin.com/video/7663083196069743914",
+      "metrics": {
+        "followers": 79,
+        "views": "UNKNOWN",
+        "likes": 79,
+        "comments": 1,
+        "saves": 40,
+        "shares": 8,
+        "published_at": "2026-07-16T19:16:00+08:00",
+        "same_author_baseline": "UNKNOWN"
+      },
+      "scope": "作品详情和作者卡的当前值。可见评论仅简短确认。",
+      "credibility": "官方页面所见。关联推断另记。",
+      "evidence": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/wind-work-direct.json",
+        "sha256": "6428733cf15d7b68db2ffb855a228e1a2945d784273ab0fa50ecde852bb61316"
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "offshore-wind-pitch",
+      "origin": "douyin_demand",
+      "signal_ids": [
+        "signal-f6c07c43ac9492f8ab5b5396",
+        "signal-41e25c4ec9ec394a9057bf45",
+        "signal-18e91da846c57d6a8066d657"
+      ],
+      "audience": "看过风机的公众、工程入门观众",
+      "conversion": "从大风停转进入同一台风机的三个转轴，比较翼型来流、限功率与切出。",
+      "feasibility": "IEA 参考机组规格与美国能源部运动说明互证，精确传动和控制模拟未采用。",
+      "disposition": "本轮制作",
+      "topic": {
+        "id": "offshore-wind-pitch",
+        "name": "海上风机变桨",
+        "aliases": [],
+        "status": "candidate",
+        "question": "海上风机遇到大风，怎么反倒可能停下来？",
+        "applications": [
+          "工业制造",
+          "工程建筑"
+        ],
+        "principles": [
+          "精密控制",
+          "运动转换",
+          "流体机械"
+        ],
+        "sources": [],
+        "first_discovery": "同一海面上旋转的叶轮变慢，接到可沿叶身转动的叶根",
+        "depth": [
+          "来流与翼型夹角",
+          "变桨与偏航",
+          "额定工况和切出条件"
+        ],
+        "technical_evidence": "以 IEA 15 MW 近海参考设计和美国能源部变桨原理为研究来源。",
+        "similar": [
+          {
+            "topic": "point-reyes-light",
+            "overlap": "都从远处可见的工业景观进入",
+            "new_value": "增加随风调节的叶根、气动力和功率边界"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aircraft-wing-ground-icing",
+      "origin": "douyin_demand",
+      "signal_ids": [
+        "signal-53107dcb3a870c2bc5e65246",
+        "signal-21429df6151d7c4062b33477"
+      ],
+      "audience": "冬日飞行乘客、气象与航空入门观众",
+      "conversion": "由降雪接到能看见的机翼薄霜问题，区分清除污染和短时防护。",
+      "feasibility": "同机实拍及不同流体的可信条件需补齐。",
+      "disposition": "延后航空季节题",
+      "topic": {
+        "id": "aircraft-wing-ground-icing",
+        "name": "飞机机翼地面除冰",
+        "aliases": [],
+        "status": "candidate",
+        "question": "机翼结了一层薄霜，为什么也要清掉？",
+        "applications": [
+          "汽车交通",
+          "工业制造"
+        ],
+        "principles": [
+          "流体机械",
+          "UNKNOWN"
+        ],
+        "sources": [],
+        "first_discovery": "干净翼面与带霜翼面在同一来流下对比",
+        "depth": [
+          "微小粗糙度",
+          "洁净机翼",
+          "除冰与防冰工序"
+        ],
+        "technical_evidence": "继续查航空监管机构和 NASA 的地面结冰实证，核对具体机型和流动对比。",
+        "similar": [
+          {
+            "topic": "kettle",
+            "overlap": "都从水的相态和真实使用进入",
+            "new_value": "解释翼面粗糙度和边界层及起飞前条件"
+          }
+        ]
+      }
+    },
+    {
+      "id": "landing-gear-overcenter",
+      "origin": "douyin_demand",
+      "signal_ids": [
+        "signal-9e5ec394488b80b755966917",
+        "signal-d32cd9f93c2a993ebe64cf95"
+      ],
+      "audience": "看航展或好奇飞机收轮的观众",
+      "conversion": "由收轮现象追到落地承力所需的下锁，展示过中心位置与状态反馈。",
+      "feasibility": "具体机型的锁止接触、应急动作证据待核。",
+      "disposition": "延后至能查明同型结构",
+      "topic": {
+        "id": "landing-gear-overcenter",
+        "name": "飞机起落架锁定",
+        "aliases": [],
+        "status": "candidate",
+        "question": "飞机起落架放下来后，什么东西把它锁住？",
+        "applications": [
+          "汽车交通",
+          "工程建筑"
+        ],
+        "principles": [
+          "锁止",
+          "运动转换"
+        ],
+        "sources": [],
+        "first_discovery": "沿机轮伸出动作，近看下锁连杆跨过中心",
+        "depth": [
+          "收放与锁定",
+          "故障备份方式",
+          "状态检测"
+        ],
+        "technical_evidence": "选择有同机型维修图和完整收放演示的民用机。",
+        "similar": [
+          {
+            "topic": "scissor-jack",
+            "overlap": "重载折叠连杆的运动外观相近",
+            "new_value": "追到过中心下锁、解锁和状态指示"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scroll-compressor",
+      "origin": "account_extension",
+      "signal_ids": [],
+      "audience": "关注实用流体机构的家庭用户",
+      "conversion": "将皂液泵明确的可见容积变化转成沿涡旋移动的压缩气室。",
+      "feasibility": "原厂资料入口已有，同型号防自转机构和连续接触待核。",
+      "disposition": "保留旧候选"
+    },
+    {
+      "id": "selectric",
+      "origin": "original_exploration",
+      "signal_ids": [],
+      "audience": "办公室技术史与机械编码爱好者",
+      "conversion": "从只有一个字球如何选择上百个字符进入双轴选择与复位。",
+      "feasibility": "博物馆资料已有，具体代际、完整拉索或连杆传力待核。",
+      "disposition": "保留自主探索"
+    }
+  ]
+}

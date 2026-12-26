@@ -1,0 +1,279 @@
+2026-10-30T14:09:58.210Z
+https://creator.douyin.com/creator-micro/work-management/work-detail/7702063317631782198
+[p1 "抖音创作者中心" | space "douyin-performance-optimization"(2): 1 managed, 0 untracked — p1* "抖音创作者中心"]
+root
+  svg_root
+  container
+    container
+      container
+        button [ref=1]
+          container
+            image
+              svg_root
+            container
+              text "作品发布"
+              image
+                svg_root
+          canvas
+        menu
+          menuitem [ref=2]
+            image
+              svg_root
+            text "首页"
+          menuitem [ref=3]
+            image
+              svg_root
+            text "内容管理"
+          menuitem [ref=4]
+            image
+              svg_root
+            text "数据中心"
+          menuitem [ref=5]
+            image
+              svg_root
+            text "收入变现"
+          list_item [ref=6]
+            menuitem [ref=7]
+              image
+                svg_root
+              text "创作服务"
+              image "chevron_down"
+                svg_root
+      container
+        container
+          image
+          container "智能创作"
+            button [ref=8]
+              svg_root
+              text "首页"
+            button [ref=9]
+              text "AI分身"
+            button [ref=10]
+              text "随变"
+            button [ref=11]
+              text "世界书"
+            button [ref=12]
+              text "造世界"
+            button [ref=13]
+              text "AI工坊"
+          container
+            button "星光余额 0，打开星光浮层" [ref=14, loc=css:button[aria-label="星光余额 0，打开星光浮层"]]
+              image
+              text "0"
+            container [ref=15]
+        container
+          text "数据指标说明"
+          container
+            container
+              image
+                svg_root
+              text "内容管理"
+            container
+              container
+                container
+                  image
+                  image
+                text "0:01:40"
+              container
+                text "3D打印机的线材，是怎么送进喷嘴的？ 一根线材，怎样从送料齿轮走到喷嘴？这期拆开 3D 打印机的工具头，看看齿轮如何夹送线材、热端怎样让材料软�..."
+                text "2026年10月29日 20:19"
+                container
+                  image
+                    svg_root
+                  text "作品状态正常"
+            container
+              tab
+                text "总览"
+              tab
+                text "流量分析"
+              tab
+                text "观众分析"
+              tab
+                text "评论热词"
+              tab
+                text "评论管理"
+            container
+              container
+                container
+                  container
+                    text "内容吸引力"
+                    container [ref=45]
+                      image
+                        svg_root
+                  button [ref=46]
+                    image
+                      svg_root
+                    text "导出"
+                container
+                  container
+                    container
+                      text "完播率"
+                      svg_root
+                    container
+                      text "3.31"
+                      text "%"
+                    text "比往期+100%"
+                  container
+                    text "平均播放时长"
+                    container
+                      text "13"
+                      text "秒"
+                    text "比往期+210.49%"
+                  container
+                    text "2s跳出率"
+                    container
+                      text "22.40"
+                      text "%"
+                    text "比往期-62.04%"
+                  container
+                    text "5s完播率"
+                    container
+                      text "51.72"
+                      text "%"
+                    text "比往期+250.54%"
+                  container
+                    text "平均播放占比"
+                    container
+                      text "12.83"
+                      text "%"
+                    text "比往期+189.51%"
+                container
+                  container
+                    text "观看趋势"
+                    container
+                      text "留存分析"
+                      text "跳出分析"
+                  canvas
+                text "章节点击率"
+                container [ref=52]
+                  svg_root
+                text "1"
+                text "00:34"
+                text "热端软化与挤出"
+                text "50.0%"
+                text "2"
+                text "00:59"
+                text "运动定位"
+                text "50.0%"
+              text "观众参与度"
+              container [ref=47]
+                svg_root
+              button [ref=48]
+                svg_root
+                text "导出"
+              container
+                text "点赞率"
+                text "0.61"
+                text "%"
+                text "比往期+100%"
+                text "评论率"
+                text "0.00"
+                text "%"
+                text "比往期--"
+                text "分享率"
+                text "0.04"
+                text "%"
+                text "比往期+100%"
+                text "收藏率"
+                text "0.33"
+                text "%"
+                text "比往期+100%"
+                text "弹幕量"
+                text "0"
+                text "比往期--"
+                text "不感兴趣率"
+                text "0.00"
+                text "%"
+                text "比往期--"
+              text "弹幕分析"
+              text "弹幕"
+              text "点赞"
+              svg_root
+              text "视频未收到弹幕，暂无分析"
+              container
+                container
+                  container
+                    container
+                      text "流量来源"
+                      container [ref=49]
+                        image
+                          svg_root
+                    button [ref=50]
+                      image
+                        svg_root
+                      text "导出"
+                  table
+                    table_row
+                      table_cell
+                        text "抖音 App"
+                      table_cell
+                        text "来源占比"
+                      table_cell
+                        text "对比7日"
+                    table_row
+                      table_cell
+                        text "推荐页"
+                      table_cell
+                        container
+                          text "99"
+                          text "%"
+                      table_cell
+                        text "+"
+                        text "0.1"
+                        text "%"
+                    table_row
+                      table_cell
+                        text "个人主页"
+                      table_cell
+                        container
+                          text "0.3"
+                          text "%"
+                      table_cell
+                        text "+"
+                        text "0.2"
+                        text "%"
+                    table_row
+                      table_cell
+                        text "朋友页"
+                      table_cell
+                        container
+                          text "0.3"
+                          text "%"
+                      table_cell
+                        text "-0.3"
+                        text "%"
+                    table_row
+                      table_cell
+                        text "搜索"
+                      table_cell
+                        container
+                          text "0.2"
+                          text "%"
+                      table_cell
+                        text "-0.2"
+                        text "%"
+                    table_row
+                      table_cell
+                        text "其他"
+                      table_cell
+                        container
+                          text "0.2"
+                          text "%"
+                      table_cell
+                        text "0"
+                        text "%"
+                  container
+                    text "展开更多"
+                    image
+                      svg_root
+                container
+                  container
+                    text "搜索关键词"
+                    container [ref=51]
+                      image
+                        svg_root
+                  container
+                    svg_root
+                    text "暂无数据"
+    image
+      svg_root

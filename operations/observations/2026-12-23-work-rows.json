@@ -1,0 +1,1109 @@
+[
+  {
+    "platform": "douyin",
+    "source": "operations/current/2026-12-23/douyin-work-list.json",
+    "source_sha256": "e2258502ba291cd343f0cb016e4950b642c0ba8f488be61d721927d5a1fde723",
+    "observed_at": "2026-12-23T11:37:54+08:00",
+    "source_view": "创作者中心内容管理列表，所见 12 行含置顶",
+    "window": "作品列表累计显示",
+    "works": [
+      {
+        "title": "洗衣机一到脱水就减速？一条湿浴巾就能解释 一条湿浴巾贴在滚筒一边，转动半径一样，转速翻倍，偏心力就会变成四倍。再看另一组对照，转速和总重量都一样，把衣物分散开，滚筒受到的拉扯就小了。洗衣机反复「慢下来再试一次」的时候，桶里可能正在发生这件事。 #君哥拆机器 #洗衣机 #机械原理 #三维动画 #生活科普",
+        "published_at": "2026-12-09T21:30+08:00",
+        "age_hours": 326.13,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": "01:18",
+        "metrics_original": {
+          "播放": "1.1万",
+          "点赞": "60",
+          "评论": "0",
+          "分享": "3",
+          "收藏": "17",
+          "完播率": "4.1%",
+          "2秒跳出率": "24.29%",
+          "吸粉量": "2"
+        }
+      },
+      {
+        "title": "游标卡尺的零线卡在两格之间，怎么读出 12.35？ 夹住一根金属销，零线过了 12，还没到 13。往右看，第七根游标刻线刚好跟主尺接上。两排线为什么会在那里对齐？把游标放大，看看每格短的 0.05 毫米是怎么攒成 0.35 的。 #君哥拆机器 #游标卡尺 #机械原理 #三维动画 #五金工具",
+        "published_at": "2026-12-06T16:25+08:00",
+        "age_hours": 403.21,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": "01:30",
+        "metrics_original": {
+          "播放": "2.1万",
+          "点赞": "153",
+          "评论": "13",
+          "分享": "17",
+          "收藏": "101",
+          "完播率": "3.03%",
+          "2秒跳出率": "40.57%",
+          "吸粉量": "15"
+        }
+      },
+      {
+        "title": "只转一台电机，喷头竟然斜着走？ 一台管左右，一台管前后？CoreXY 的两台电机可不是这样分工的。沿着皮带，看两路输入怎样配合，让喷头从斜线走成直线。 君哥拆机器 EP03｜三维机械原理示意，非实机测试。 模型来源：Voron Design contributors / Voron 2.4r2。 #3D打印 #机械原理 #CoreXY #三维动画 #君哥拆机器",
+        "published_at": "2026-10-31T20:29+08:00",
+        "age_hours": 1263.15,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": "01:47",
+        "metrics_original": {
+          "播放": "2.4万",
+          "点赞": "361",
+          "评论": "25",
+          "分享": "62",
+          "收藏": "240",
+          "完播率": "3.01%",
+          "2秒跳出率": "30.24%",
+          "吸粉量": "37"
+        }
+      },
+      {
+        "title": "两边齿轮同速转，为什么只有右边落锤？ 先看右边落下去的重锤，再盯住最后一颗齿。它一脱开，重锤就靠自重落下。左边的齿还在咬着，重锤就继续往上走。下一集，把重锤换成带弹簧的活塞。 #君哥拆机器 #机械原理 #三维动画",
+        "published_at": "2026-12-23T11:24+08:00",
+        "age_hours": 0.23,
+        "platform_work_id": "7722335201082281279",
+        "project_work_id": "PS-004",
+        "release_version": null,
+        "release_version_candidate": "31.60 秒节奏候选，文案与 00:32 一致。上传字节待核",
+        "displayed_duration": "00:32",
+        "metrics_original": {
+          "播放": "14",
+          "点赞": "0",
+          "评论": "0",
+          "分享": "0",
+          "收藏": "1",
+          "完播率": "0%",
+          "2秒跳出率": "33.33%",
+          "吸粉量": "0"
+        }
+      },
+      {
+        "title": "快递到了岔口，怎么自己横着走？ 盯住这只金色纸箱。它经过第一个出口时，小车照常往前跑。到了第二个，车顶那一小截短带才开始横着转。再看后面那辆车，它什么时候才卸货？ #君哥拆机器 #快递分拣 #交叉带分拣 #机械原理 #三维动画",
+        "published_at": "2026-12-22T20:05+08:00",
+        "age_hours": 15.55,
+        "platform_work_id": "7722098253101042970",
+        "project_work_id": "PS-003",
+        "release_version": null,
+        "release_version_candidate": "本地 69.90 秒版，标题、文案与 01:10 一致。上传字节待核",
+        "displayed_duration": "01:10",
+        "metrics_original": {
+          "播放": "545",
+          "点赞": "16",
+          "评论": "0",
+          "分享": "0",
+          "收藏": "4",
+          "完播率": "2.91%",
+          "2秒跳出率": "44.5%",
+          "吸粉量": "1"
+        }
+      },
+      {
+        "title": "发动机在转，后轮怎么不动？ 盯住蓝盘和后轮。一个在转，一个没动。答案就在摩擦片和橙色鼓壁之间那道缝里。给油，摩擦片贴住鼓壁，后轮就被带起来。松油门，弹簧一收，缝又回来了。 #君哥拆机器 #机械原理 #离心离合器 #3D动画",
+        "published_at": "2026-12-22T10:42+08:00",
+        "age_hours": 24.93,
+        "platform_work_id": "7721953182120676649",
+        "project_work_id": "PS-002",
+        "release_version": null,
+        "release_version_candidate": "44.633 秒动作开场版，标题、文案与 00:45 一致。上传字节待核",
+        "displayed_duration": "00:45",
+        "metrics_original": {
+          "播放": "554",
+          "点赞": "15",
+          "评论": "0",
+          "分享": "0",
+          "收藏": "6",
+          "完播率": "3.63%",
+          "2秒跳出率": "40.49%",
+          "吸粉量": "0"
+        }
+      },
+      {
+        "title": "原子钟拆解：50 秒硬核拆解铯原子钟 50秒，把一台铯原子钟拆给你看。十二颗螺栓固定着束管端盖，移开外壳，露出金色的磁屏蔽层，减弱外界磁场对原子的干扰；加热铯炉，让金属铯变成蒸气，原子穿过小孔，在真空中形成原子束；选态磁铁按状态偏转原子，只有选定状态能进入微波腔；电路把石英振荡器的信号转成微波，原子先后两次穿过微波场，微波调到共振频率时跃迁概率最高；第二组磁铁分开原子，探测器数出跃迁个数；电路据探测结果微调石英振荡器，把微波频率锁定在共振峰上。铯133振荡9192631770个周期恰好一秒，这就是秒的定义；铯原子负责校准，石英振荡器负责计时，电路再分频输出秒脉冲，手机上的时间由此对齐。管内还有炉门快门和谐振腔等精密细节，每个部件都服务于把时间准到十亿分之一的目标。全片按音乐节拍卡点剪辑，中文解说字幕全程伴随，从拆解到装回，一镜到底讲清原子钟如何把一秒变得可测量、可锁定、可普及，无需物理基础，跟着节拍看拆解就能看懂。 #原子钟 #铯原子钟 #一秒有多长 #硬核拆解 #君哥拆机器",
+        "published_at": "2026-12-21T22:00+08:00",
+        "age_hours": 37.63,
+        "platform_work_id": "7721756961145883944",
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": "00:50",
+        "metrics_original": {
+          "播放": "651",
+          "点赞": "22",
+          "评论": "0",
+          "分享": "1",
+          "收藏": "7",
+          "完播率": "6.48%",
+          "2秒跳出率": "40.49%",
+          "吸粉量": "4"
+        }
+      },
+      {
+        "title": "电机不停，转盘怎么每次只走 90°？ 盯住蓝盘上的小拨销。它一进槽，银轮就被推过一格。它一出槽，圆弧立刻接手，把轮子扣在下一站。四条槽，每格 90°，杯子就这样一只一只换到喷嘴下。 #机械原理 #槽轮机构 #3D动画 #硬核科普 #君哥拆机器",
+        "published_at": "2026-12-21T16:15+08:00",
+        "age_hours": 43.38,
+        "platform_work_id": "7721668033130908982",
+        "project_work_id": "PS-001",
+        "release_version": null,
+        "release_version_candidate": "本地 119.80 秒版本，标题、日期与 02:00 一致。上传字节待核",
+        "displayed_duration": "02:00",
+        "metrics_original": {
+          "播放": "493",
+          "点赞": "10",
+          "评论": "0",
+          "分享": "0",
+          "收藏": "1",
+          "完播率": "0.79%",
+          "2秒跳出率": "40.26%",
+          "吸粉量": "2"
+        }
+      },
+      {
+        "title": "小齿轮多一齿，为什么黄齿能遇遍大轮？ 盯住小轮上的黄齿。用 22 齿，它只会遇到大轮上的 35 颗齿。换成 23 齿，它能把 70 颗都遇上一遍。看动画里它每转一圈落在哪儿，答案就在这一步。 #君哥拆机器 #齿轮 #机械原理 #遥控车 #三维动画",
+        "published_at": "2026-12-20T21:43+08:00",
+        "age_hours": 61.91,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": "01:32",
+        "metrics_original": {
+          "播放": "517",
+          "点赞": "11",
+          "评论": "0",
+          "分享": "0",
+          "收藏": "1",
+          "完播率": "3.07%",
+          "2秒跳出率": "30.99%",
+          "吸粉量": "0"
+        }
+      },
+      {
+        "title": "这台打字机，为什么要把字刻在一颗球上？ 同一个 A 键，换颗球，打出来的 a 就成了斜体。IBM Selectric II 把一整套凸字装在一颗球上。按下一键，球靠旋转选列、靠倾斜选排。打，字车自己往右挪一格。跟着这个 a 看一遍，就知道这颗球是怎么打字的。 #君哥拆机器 #机械原理 #打字机 #三维动画",
+        "published_at": "2026-12-19T19:13+08:00",
+        "age_hours": 88.42,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": "01:11",
+        "metrics_original": {
+          "播放": "229",
+          "点赞": "3",
+          "评论": "2",
+          "分享": "1",
+          "收藏": "2",
+          "完播率": "4.03%",
+          "2秒跳出率": "51.56%",
+          "吸粉量": "0"
+        }
+      },
+      {
+        "title": "自行车快拆往外掰，怎么还更紧了？ 盯住花鼓中间那根细钢杆。手柄刚往外掰，它反而又被拉长了一点。等凸轮翻过最高点，夹紧力才真正卸下来。 #君哥拆机器 #自行车快拆 #机械原理 #三维动画",
+        "published_at": "2026-12-18T19:25+08:00",
+        "age_hours": 112.22,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": "01:46",
+        "metrics_original": {
+          "播放": "770",
+          "点赞": "28",
+          "评论": "2",
+          "分享": "5",
+          "收藏": "7",
+          "完播率": "3.5%",
+          "2秒跳出率": "32.96%",
+          "吸粉量": "2"
+        }
+      },
+      {
+        "title": "扎带咔哒一声，里面谁在动？ 盯住那颗浅蓝色的齿。往前拉，它把卡舌顶起来，滑过去。往回拽，还是这颗齿，换成陡的那一面顶住卡舌。两面一贴住，带子就停在这一格。 #君哥拆机器 #扎带 #机械原理 #三维动画",
+        "published_at": "2026-12-17T22:23+08:00",
+        "age_hours": 133.25,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": "00:45",
+        "metrics_original": {
+          "播放": "663",
+          "点赞": "8",
+          "评论": "0",
+          "分享": "0",
+          "收藏": "3",
+          "完播率": "4.53%",
+          "2秒跳出率": "32.08%",
+          "吸粉量": "2"
+        }
+      }
+    ]
+  },
+  {
+    "platform": "xiaohongshu",
+    "source": "operations/current/2026-12-23/xhs-work-list.json",
+    "source_sha256": "ae528d57d36ac5c489b718d9df0165c176823de76890bddce7f7ed3aa2ca6350",
+    "observed_at": "2026-12-23T11:38:21+08:00",
+    "source_view": "创作服务平台内容分析 / 笔记数据，第一页",
+    "window": "列表当时可见值，实时观看与其他指标刷新不同步",
+    "works": [
+      {
+        "title": "缺齿轮拆解｜为什么一圈落一次",
+        "published_at": "2026-12-23T11:25+08:00",
+        "age_hours": 0.22,
+        "platform_work_id": "6b2b3f380000000012039da3",
+        "project_work_id": "PS-004",
+        "release_version": null,
+        "release_version_candidate": "同题标题与日期，相隔一分钟发布，未读取时长。上传字节待核",
+        "displayed_duration": null,
+        "metrics_original": {
+          "曝光": "-",
+          "观看": "22",
+          "封面点击率": "-",
+          "点赞": "0",
+          "评论": "0",
+          "收藏": "0",
+          "涨粉": "-",
+          "分享": "0",
+          "人均观看时长": "-",
+          "弹幕": "-"
+        }
+      },
+      {
+        "title": "快递怎么横着进格口？",
+        "published_at": "2026-12-22T20:07+08:00",
+        "age_hours": 15.52,
+        "platform_work_id": "6b2a6804000000000401d87a",
+        "project_work_id": "PS-003",
+        "release_version": null,
+        "release_version_candidate": "同题标题与日期，相隔两分钟发布。上传字节待核",
+        "displayed_duration": null,
+        "metrics_original": {
+          "曝光": "148",
+          "观看": "82",
+          "封面点击率": "8.00%",
+          "点赞": "1",
+          "评论": "0",
+          "收藏": "1",
+          "涨粉": "0",
+          "分享": "1",
+          "人均观看时长": "10s",
+          "弹幕": "0"
+        }
+      },
+      {
+        "title": "踏板车怠速时，后轮为什么不转？",
+        "published_at": "2026-12-22T10:43+08:00",
+        "age_hours": 24.92,
+        "platform_work_id": "6b29e3d6000000002601210c",
+        "project_work_id": "PS-002",
+        "release_version": null,
+        "release_version_candidate": "同题标题与首发日期。上传字节待核",
+        "displayed_duration": null,
+        "metrics_original": {
+          "曝光": "311",
+          "观看": "155",
+          "封面点击率": "12.70%",
+          "点赞": "9",
+          "评论": "0",
+          "收藏": "3",
+          "涨粉": "5",
+          "分享": "0",
+          "人均观看时长": "11s",
+          "弹幕": "0"
+        }
+      },
+      {
+        "title": "原子钟拆解：50 秒硬核拆解铯原子钟",
+        "published_at": "2026-12-21T22:02+08:00",
+        "age_hours": 37.61,
+        "platform_work_id": "6b293183000000002a011331",
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": null,
+        "metrics_original": {
+          "曝光": "434",
+          "观看": "155",
+          "封面点击率": "9.30%",
+          "点赞": "8",
+          "评论": "0",
+          "收藏": "6",
+          "涨粉": "2",
+          "分享": "0",
+          "人均观看时长": "10s",
+          "弹幕": "0"
+        }
+      },
+      {
+        "title": "看懂四槽槽轮：转盘为什么走走停停",
+        "published_at": "2026-12-21T16:17+08:00",
+        "age_hours": 43.36,
+        "platform_work_id": "6b28e08a000000001003edcb",
+        "project_work_id": "PS-001",
+        "release_version": null,
+        "release_version_candidate": "同题标题与首发日期。上传字节待核",
+        "displayed_duration": null,
+        "metrics_original": {
+          "曝光": "449",
+          "观看": "139",
+          "封面点击率": "5.00%",
+          "点赞": "2",
+          "评论": "0",
+          "收藏": "0",
+          "涨粉": "1",
+          "分享": "0",
+          "人均观看时长": "25s",
+          "弹幕": "0"
+        }
+      },
+      {
+        "title": "田宫 TT‑02 换齿轮｜22T 和 23T 怎么选？",
+        "published_at": "2026-12-20T21:45+08:00",
+        "age_hours": 61.89,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": null,
+        "metrics_original": {
+          "曝光": "862",
+          "观看": "229",
+          "封面点击率": "9.00%",
+          "点赞": "10",
+          "评论": "1",
+          "收藏": "7",
+          "涨粉": "1",
+          "分享": "0",
+          "人均观看时长": "32s",
+          "弹幕": "0"
+        }
+      },
+      {
+        "title": "这台打字机，为什么要把字刻在一颗球上？",
+        "published_at": "2026-12-19T19:14+08:00",
+        "age_hours": 88.41,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": null,
+        "metrics_original": {
+          "曝光": "345",
+          "观看": "138",
+          "封面点击率": "7.90%",
+          "点赞": "13",
+          "评论": "0",
+          "收藏": "11",
+          "涨粉": "10",
+          "分享": "0",
+          "人均观看时长": "6s",
+          "弹幕": "0"
+        }
+      },
+      {
+        "title": "自行车前轮快拆，另一头的螺帽有啥用？",
+        "published_at": "2026-12-18T19:26+08:00",
+        "age_hours": 112.21,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": null,
+        "metrics_original": {
+          "曝光": "1276",
+          "观看": "351",
+          "封面点击率": "14.90%",
+          "点赞": "12",
+          "评论": "1",
+          "收藏": "7",
+          "涨粉": "2",
+          "分享": "1",
+          "人均观看时长": "22s",
+          "弹幕": "0"
+        }
+      },
+      {
+        "title": "尼龙扎带为什么越拉越紧？",
+        "published_at": "2026-12-17T22:24+08:00",
+        "age_hours": 133.24,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": null,
+        "metrics_original": {
+          "曝光": "554",
+          "观看": "148",
+          "封面点击率": "5.30%",
+          "点赞": "4",
+          "评论": "0",
+          "收藏": "3",
+          "涨粉": "1",
+          "分享": "0",
+          "人均观看时长": "11s",
+          "弹幕": "0"
+        }
+      },
+      {
+        "title": "自行车换挡，后拨的两个小轮在干嘛？",
+        "published_at": "2026-12-17T10:48+08:00",
+        "age_hours": 144.84,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": null,
+        "metrics_original": {
+          "曝光": "2179",
+          "观看": "407",
+          "封面点击率": "13.00%",
+          "点赞": "8",
+          "评论": "4",
+          "收藏": "4",
+          "涨粉": "3",
+          "分享": "0",
+          "人均观看时长": "32s",
+          "弹幕": "0"
+        }
+      }
+    ]
+  },
+  {
+    "platform": "douyin",
+    "source": "operations/current/2026-12-23/douyin-PS-001-detail.json",
+    "source_sha256": "113dba5cd639d0c943f770df64d7d7fdacb14969d8aa5b6e18fb1c9337acc4d2",
+    "observed_at": "2026-12-23T11:39:52+08:00",
+    "source_view": "单篇作品 / 流量分析",
+    "window": "单篇详情和导出各按当时平台口径",
+    "retention_export": null,
+    "traffic_original": null,
+    "works": [
+      {
+        "title": "电机不停，转盘怎么每次只走 90°？ 盯住蓝盘上的小拨销。它一进槽，银轮就被推过一格。它一出槽，圆弧立刻接手，把轮子扣在下一站。四条槽，每格 90°，杯子就这样一只一只换到喷嘴下。 #机械原理 #槽轮机构 #3D动画 #硬核科普 #君哥拆机器",
+        "published_at": "2026-12-21T16:15+08:00",
+        "age_hours": 43.41,
+        "platform_work_id": "7721668033130908982",
+        "project_work_id": "PS-001",
+        "release_version": null,
+        "release_version_candidate": "本地 119.80 秒版本，标题、日期与 02:00 一致。上传字节待核",
+        "displayed_duration": "02:00",
+        "metrics_original": {
+          "完播率": "0.79%",
+          "平均播放时长": "9秒",
+          "2s跳出率": "40.18%",
+          "5s完播率": "27.52%",
+          "平均播放占比": "7.16%",
+          "点赞率": "2.03%",
+          "评论率": "0.00%",
+          "分享率": "0.00%",
+          "收藏率": "0.20%"
+        }
+      }
+    ]
+  },
+  {
+    "platform": "douyin",
+    "source": "operations/current/2026-12-23/douyin-PS-002-traffic-confirmed.json",
+    "source_sha256": "a4211ed2fe202c57b13298dfaa0697d7fae9f6ae6e521629c2deae0b68217819",
+    "observed_at": "2026-12-23T11:40:29+08:00",
+    "source_view": "单篇作品 / 流量分析",
+    "window": "单篇详情和导出各按当时平台口径",
+    "retention_export": {
+      "source": "operations/current/2026-12-23/douyin-PS-002-attraction.xlsx",
+      "source_sha256": "f8605ed00ee99a21e935b62dd0508f772e9a9d6ad8a68b0bed7282d57761c342",
+      "observed_at": "2026-12-23T11:40:28+08:00"
+    },
+    "traffic_original": {
+      "推荐页": {
+        "来源占比": "93.5%",
+        "对比7日": "+23.8%"
+      },
+      "个人主页": {
+        "来源占比": "3.3%",
+        "对比7日": "0%"
+      },
+      "朋友页": {
+        "来源占比": "2.4%",
+        "对比7日": "+1.8%"
+      },
+      "关注页": {
+        "来源占比": "0.5%",
+        "对比7日": "+0.3%"
+      },
+      "搜索": {
+        "来源占比": "0.4%",
+        "对比7日": "-18.5%"
+      }
+    },
+    "works": [
+      {
+        "title": "发动机在转，后轮怎么不动？ 盯住蓝盘和后轮。一个在转，一个没动。答案就在摩擦片和橙色鼓壁之间那道缝里。给油，摩擦片贴住鼓壁，后轮就被带起来。松油门，弹簧一收，缝又回来了。 #君哥拆机器 #机械原理 #离心离合器 #3D动画",
+        "published_at": "2026-12-22T10:42+08:00",
+        "age_hours": 24.97,
+        "platform_work_id": "7721953182120676649",
+        "project_work_id": "PS-002",
+        "release_version": null,
+        "release_version_candidate": "44.633 秒动作开场版，标题、文案与 00:45 一致。上传字节待核",
+        "displayed_duration": "00:45",
+        "metrics_original": {
+          "完播率": "3.63%",
+          "平均播放时长": "8秒",
+          "2s跳出率": "40.59%",
+          "5s完播率": "34.67%",
+          "平均播放占比": "18.5%",
+          "点赞率": "2.71%",
+          "评论率": "0.00%",
+          "分享率": "0.00%",
+          "收藏率": "1.08%"
+        }
+      }
+    ]
+  },
+  {
+    "platform": "douyin",
+    "source": "operations/current/2026-12-23/douyin-PS-003-traffic.json",
+    "source_sha256": "73d96151d537ac1465bc88310077fe2bc7bdc8924d9cecb8cca9a3886fcfd2b5",
+    "observed_at": "2026-12-23T11:38:41+08:00",
+    "source_view": "单篇作品 / 流量分析",
+    "window": "单篇详情和导出各按当时平台口径",
+    "retention_export": {
+      "source": "operations/current/2026-12-23/douyin-PS-003-attraction.xlsx",
+      "source_sha256": "5f7f7f1bb26776ea337d955aa1b5870696d4bfda0806836390e4c6ed27a1305e",
+      "observed_at": "2026-12-23T11:39:16+08:00"
+    },
+    "traffic_original": {
+      "推荐页": {
+        "来源占比": "96.2%",
+        "对比7日": "+26.5%"
+      },
+      "个人主页": {
+        "来源占比": "2.2%",
+        "对比7日": "-1.1%"
+      },
+      "朋友页": {
+        "来源占比": "0.7%",
+        "对比7日": "+0.1%"
+      },
+      "关注页": {
+        "来源占比": "0.5%",
+        "对比7日": "+0.3%"
+      },
+      "其他": {
+        "来源占比": "0.4%",
+        "对比7日": "-6.6%"
+      }
+    },
+    "works": [
+      {
+        "title": "快递到了岔口，怎么自己横着走？ 盯住这只金色纸箱。它经过第一个出口时，小车照常往前跑。到了第二个，车顶那一小截短带才开始横着转。再看后面那辆车，它什么时候才卸货？ #君哥拆机器 #快递分拣 #交叉带分拣 #机械原理 #三维动画",
+        "published_at": "2026-12-22T20:05+08:00",
+        "age_hours": 15.56,
+        "platform_work_id": "7722098253101042970",
+        "project_work_id": "PS-003",
+        "release_version": null,
+        "release_version_candidate": "本地 69.90 秒版，标题、文案与 01:10 一致。上传字节待核",
+        "displayed_duration": "01:10",
+        "metrics_original": {
+          "完播率": "2.9%",
+          "平均播放时长": "8秒",
+          "2s跳出率": "44.59%",
+          "5s完播率": "28.72%",
+          "平均播放占比": "11.49%",
+          "点赞率": "2.94%",
+          "评论率": "0.00%",
+          "分享率": "0.00%",
+          "收藏率": "0.73%"
+        }
+      }
+    ]
+  },
+  {
+    "platform": "douyin",
+    "source": "operations/current/2026-12-23/douyin-PS-004-detail.json",
+    "source_sha256": "6b102708d288f71ac5713707abb5e239f69db8648fcca6962a3afcec8fb68448",
+    "observed_at": "2026-12-23T11:39:55+08:00",
+    "source_view": "单篇作品 / 流量分析",
+    "window": "单篇详情和导出各按当时平台口径",
+    "retention_export": null,
+    "traffic_original": null,
+    "works": [
+      {
+        "title": "两边齿轮同速转，为什么只有右边落锤？ 先看右边落下去的重锤，再盯住最后一颗齿。它一脱开，重锤就靠自重落下。左边的齿还在咬着，重锤就继续往上走。下一集，把重锤换成带弹簧的活塞。 #君哥拆机器 #机械原理 #三维动画",
+        "published_at": "2026-12-23T11:24+08:00",
+        "age_hours": 0.27,
+        "platform_work_id": "7722335201082281279",
+        "project_work_id": "PS-004",
+        "release_version": null,
+        "release_version_candidate": "31.60 秒节奏候选，文案与 00:32 一致。上传字节待核",
+        "displayed_duration": "00:32",
+        "metrics_original": {
+          "完播率": "0.00%",
+          "平均播放时长": "3秒",
+          "2s跳出率": "33.33%",
+          "5s完播率": "8.33%",
+          "平均播放占比": "8.70%",
+          "点赞率": "0.00%",
+          "评论率": "0.00%",
+          "分享率": "0.00%",
+          "收藏率": "4.76%"
+        }
+      }
+    ]
+  },
+  {
+    "platform": "douyin",
+    "source": "operations/current/2026-12-23/douyin-clock-traffic-confirmed.json",
+    "source_sha256": "fc7051ff03d21d36ea370e0ce7f730d1a1c055857443c3bb150247bea2ad24b7",
+    "observed_at": "2026-12-23T11:40:35+08:00",
+    "source_view": "单篇作品 / 流量分析",
+    "window": "单篇详情和导出各按当时平台口径",
+    "retention_export": {
+      "source": "operations/current/2026-12-23/douyin-clock-attraction.xlsx",
+      "source_sha256": "daa403bb8819dac74e92fd7439c7a192e006d845a477974f9c27704f69247dd4",
+      "observed_at": "2026-12-23T11:40:35+08:00"
+    },
+    "traffic_original": {
+      "推荐页": {
+        "来源占比": "92.5%",
+        "对比7日": "+22.8%"
+      },
+      "个人主页": {
+        "来源占比": "4.5%",
+        "对比7日": "+1.2%"
+      },
+      "朋友页": {
+        "来源占比": "2%",
+        "对比7日": "+1.4%"
+      },
+      "关注页": {
+        "来源占比": "0.4%",
+        "对比7日": "+0.2%"
+      },
+      "其他": {
+        "来源占比": "0.3%",
+        "对比7日": "-6.7%"
+      }
+    },
+    "works": [
+      {
+        "title": "原子钟拆解：50 秒硬核拆解铯原子钟 50秒，把一台铯原子钟拆给你看。十二颗螺栓固定着束管端盖，移开外壳，露出金色的磁屏蔽层，减弱外界磁场对原子的干扰；加热铯炉，让金属铯变成蒸气，原子穿过小孔，在真空中形成原子束；选态磁铁按状态偏转原子，只有选定状态能进入微波腔；电路把石英振荡器的信号转成微波，原子先后两次穿过微波场，微波调到共振频率时跃迁概率最高；第二组磁铁分开原子，探测器数出跃迁个数；电路据探测结果微调石英振荡器，把微波频率锁定在共振峰上。铯133振荡9192631770个周期恰好一秒，这就是秒的定义；铯原子负责校准，石英振荡器负责计时，电路再分频输出秒脉冲，手机上的时间由此对齐。管内还有炉门快门和谐振腔等精密细节，每个部件都服务于把时间准到十亿分之一的目标。全片按音乐节拍卡点剪辑，中文解说字幕全程伴随，从拆解到装回，一镜到底讲清原子钟如何把一秒变得可测量、可锁定、可普及，无需物理基础，跟着节拍看拆解就能看懂。 #原子钟 #铯原子钟 #一秒有多长 #硬核拆解 #君哥拆机器",
+        "published_at": "2026-12-21T22:00+08:00",
+        "age_hours": 37.68,
+        "platform_work_id": "7721756961145883944",
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": "00:50",
+        "metrics_original": {
+          "完播率": "6.48%",
+          "平均播放时长": "7秒",
+          "2s跳出率": "40.43%",
+          "5s完播率": "29.65%",
+          "平均播放占比": "14.99%",
+          "点赞率": "3.38%",
+          "评论率": "0.00%",
+          "分享率": "0.15%",
+          "收藏率": "1.08%"
+        }
+      }
+    ]
+  },
+  {
+    "platform": "xiaohongshu",
+    "source": "operations/current/2026-12-23/xhs-PS-002-detail-confirmed.json",
+    "source_sha256": "e0b5c4c31d5934d33915b9f81cdb0160c0c3c03032dd62253e06b9c00cb10fd0",
+    "observed_at": "2026-12-23T11:40:23+08:00",
+    "source_view": "单篇笔记 / 基础数据和互动数据",
+    "window": "实时字段及后台阶段性更新字段，PS-002 基础数据标注 12-23 00:00，PS-003 有字段统计中",
+    "works": [
+      {
+        "title": "踏板车怠速时，后轮为什么不转？",
+        "published_at": "2026-12-22T10:43+08:00",
+        "age_hours": 24.96,
+        "platform_work_id": "6b29e3d6000000002601210c",
+        "project_work_id": "PS-002",
+        "release_version": null,
+        "release_version_candidate": "同题标题与首发日期。上传字节待核",
+        "displayed_duration": null,
+        "metrics_original": {
+          "曝光数": "311",
+          "观看数": "156",
+          "封面点击率": "12.7%",
+          "平均观看时长": "11.1秒",
+          "完播率": "5.7%",
+          "2秒退出率": "39.2%",
+          "涨粉数": "5",
+          "点赞数": "9",
+          "评论数": "0",
+          "收藏数": "3",
+          "分享数": "0"
+        }
+      }
+    ]
+  },
+  {
+    "platform": "xiaohongshu",
+    "source": "operations/current/2026-12-23/xhs-PS-003-detail.json",
+    "source_sha256": "332c1365d2672779691c5893f1bcb20e207d32ca1b2fa58dbdeb972dba9f3a08",
+    "observed_at": "2026-12-23T11:39:14+08:00",
+    "source_view": "单篇笔记 / 基础数据和互动数据",
+    "window": "实时字段及后台阶段性更新字段，PS-002 基础数据标注 12-23 00:00，PS-003 有字段统计中",
+    "works": [
+      {
+        "title": "快递怎么横着进格口？",
+        "published_at": "2026-12-22T20:07+08:00",
+        "age_hours": 15.54,
+        "platform_work_id": "6b2a6804000000000401d87a",
+        "project_work_id": "PS-003",
+        "release_version": null,
+        "release_version_candidate": "同题标题与日期，相隔两分钟发布。上传字节待核",
+        "displayed_duration": null,
+        "metrics_original": {
+          "曝光数": "148",
+          "观看数": "82",
+          "封面点击率": "8%",
+          "平均观看时长": "11秒",
+          "完播率": "2.1%",
+          "2秒退出率": "37.8%",
+          "涨粉数": "0",
+          "点赞数": "1",
+          "评论数": "0",
+          "收藏数": "1",
+          "分享数": "1"
+        }
+      }
+    ]
+  },
+  {
+    "platform": "douyin",
+    "source": "operations/current/2026-12-23/douyin-recheck-work-list.json",
+    "source_sha256": "0ef5961d60b7fd5dcc4f574fb307728113fa26ba362f8db2ff1db9111824043d",
+    "observed_at": "2026-12-23T14:03:16+08:00",
+    "source_view": "创作者中心内容管理列表，所见 12 行含置顶",
+    "window": "作品列表累计显示",
+    "works": [
+      {
+        "title": "洗衣机一到脱水就减速？一条湿浴巾就能解释 一条湿浴巾贴在滚筒一边，转动半径一样，转速翻倍，偏心力就会变成四倍。再看另一组对照，转速和总重量都一样，把衣物分散开，滚筒受到的拉扯就小了。洗衣机反复「慢下来再试一次」的时候，桶里可能正在发生这件事。 #君哥拆机器 #洗衣机 #机械原理 #三维动画 #生活科普",
+        "published_at": "2026-12-09T21:30+08:00",
+        "age_hours": 328.55,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": "01:18",
+        "metrics_original": {
+          "播放": "1.1万",
+          "点赞": "60",
+          "评论": "0",
+          "分享": "3",
+          "收藏": "17",
+          "完播率": "4.1%",
+          "2秒跳出率": "24.3%",
+          "吸粉量": "2"
+        }
+      },
+      {
+        "title": "游标卡尺的零线卡在两格之间，怎么读出 12.35？ 夹住一根金属销，零线过了 12，还没到 13。往右看，第七根游标刻线刚好跟主尺接上。两排线为什么会在那里对齐？把游标放大，看看每格短的 0.05 毫米是怎么攒成 0.35 的。 #君哥拆机器 #游标卡尺 #机械原理 #三维动画 #五金工具",
+        "published_at": "2026-12-06T16:25+08:00",
+        "age_hours": 405.64,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": "01:30",
+        "metrics_original": {
+          "播放": "2.1万",
+          "点赞": "154",
+          "评论": "13",
+          "分享": "18",
+          "收藏": "102",
+          "完播率": "3.03%",
+          "2秒跳出率": "40.57%",
+          "吸粉量": "15"
+        }
+      },
+      {
+        "title": "只转一台电机，喷头竟然斜着走？ 一台管左右，一台管前后？CoreXY 的两台电机可不是这样分工的。沿着皮带，看两路输入怎样配合，让喷头从斜线走成直线。 君哥拆机器 EP03｜三维机械原理示意，非实机测试。 模型来源：Voron Design contributors / Voron 2.4r2。 #3D打印 #机械原理 #CoreXY #三维动画 #君哥拆机器",
+        "published_at": "2026-10-31T20:29+08:00",
+        "age_hours": 1265.57,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": "01:47",
+        "metrics_original": {
+          "播放": "2.4万",
+          "点赞": "361",
+          "评论": "25",
+          "分享": "62",
+          "收藏": "240",
+          "完播率": "3.01%",
+          "2秒跳出率": "30.24%",
+          "吸粉量": "37"
+        }
+      },
+      {
+        "title": "两边齿轮同速转，为什么只有右边落锤？ 先看右边落下去的重锤，再盯住最后一颗齿。它一脱开，重锤就靠自重落下。左边的齿还在咬着，重锤就继续往上走。下一集，把重锤换成带弹簧的活塞。 #君哥拆机器 #机械原理 #三维动画",
+        "published_at": "2026-12-23T11:24+08:00",
+        "age_hours": 2.65,
+        "platform_work_id": "7722335201082281279",
+        "project_work_id": "PS-004",
+        "release_version": null,
+        "release_version_candidate": "31.60 秒节奏候选，文案与 00:32 一致。上传字节待核",
+        "displayed_duration": "00:32",
+        "metrics_original": {
+          "播放": "503",
+          "点赞": "14",
+          "评论": "2",
+          "分享": "2",
+          "收藏": "3",
+          "完播率": "12.35%",
+          "2秒跳出率": "38.93%",
+          "吸粉量": "2"
+        }
+      },
+      {
+        "title": "快递到了岔口，怎么自己横着走？ 盯住这只金色纸箱。它经过第一个出口时，小车照常往前跑。到了第二个，车顶那一小截短带才开始横着转。再看后面那辆车，它什么时候才卸货？ #君哥拆机器 #快递分拣 #交叉带分拣 #机械原理 #三维动画",
+        "published_at": "2026-12-22T20:05+08:00",
+        "age_hours": 17.97,
+        "platform_work_id": "7722098253101042970",
+        "project_work_id": "PS-003",
+        "release_version": null,
+        "release_version_candidate": "本地 69.90 秒版，标题、文案与 01:10 一致。上传字节待核",
+        "displayed_duration": "01:10",
+        "metrics_original": {
+          "播放": "551",
+          "点赞": "16",
+          "评论": "0",
+          "分享": "0",
+          "收藏": "4",
+          "完播率": "2.86%",
+          "2秒跳出率": "44.46%",
+          "吸粉量": "1"
+        }
+      },
+      {
+        "title": "发动机在转，后轮怎么不动？ 盯住蓝盘和后轮。一个在转，一个没动。答案就在摩擦片和橙色鼓壁之间那道缝里。给油，摩擦片贴住鼓壁，后轮就被带起来。松油门，弹簧一收，缝又回来了。 #君哥拆机器 #机械原理 #离心离合器 #3D动画",
+        "published_at": "2026-12-22T10:42+08:00",
+        "age_hours": 27.35,
+        "platform_work_id": "7721953182120676649",
+        "project_work_id": "PS-002",
+        "release_version": null,
+        "release_version_candidate": "44.633 秒动作开场版，标题、文案与 00:45 一致。上传字节待核",
+        "displayed_duration": "00:45",
+        "metrics_original": {
+          "播放": "560",
+          "点赞": "16",
+          "评论": "0",
+          "分享": "0",
+          "收藏": "6",
+          "完播率": "3.76%",
+          "2秒跳出率": "40.92%",
+          "吸粉量": "0"
+        }
+      },
+      {
+        "title": "原子钟拆解：50 秒硬核拆解铯原子钟 50秒，把一台铯原子钟拆给你看。十二颗螺栓固定着束管端盖，移开外壳，露出金色的磁屏蔽层，减弱外界磁场对原子的干扰；加热铯炉，让金属铯变成蒸气，原子穿过小孔，在真空中形成原子束；选态磁铁按状态偏转原子，只有选定状态能进入微波腔；电路把石英振荡器的信号转成微波，原子先后两次穿过微波场，微波调到共振频率时跃迁概率最高；第二组磁铁分开原子，探测器数出跃迁个数；电路据探测结果微调石英振荡器，把微波频率锁定在共振峰上。铯133振荡9192631770个周期恰好一秒，这就是秒的定义；铯原子负责校准，石英振荡器负责计时，电路再分频输出秒脉冲，手机上的时间由此对齐。管内还有炉门快门和谐振腔等精密细节，每个部件都服务于把时间准到十亿分之一的目标。全片按音乐节拍卡点剪辑，中文解说字幕全程伴随，从拆解到装回，一镜到底讲清原子钟如何把一秒变得可测量、可锁定、可普及，无需物理基础，跟着节拍看拆解就能看懂。 #原子钟 #铯原子钟 #一秒有多长 #硬核拆解 #君哥拆机器",
+        "published_at": "2026-12-21T22:00+08:00",
+        "age_hours": 40.05,
+        "platform_work_id": "7721756961145883944",
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": "00:50",
+        "metrics_original": {
+          "播放": "658",
+          "点赞": "22",
+          "评论": "0",
+          "分享": "1",
+          "收藏": "7",
+          "完播率": "6.42%",
+          "2秒跳出率": "40.32%",
+          "吸粉量": "4"
+        }
+      },
+      {
+        "title": "电机不停，转盘怎么每次只走 90°？ 盯住蓝盘上的小拨销。它一进槽，银轮就被推过一格。它一出槽，圆弧立刻接手，把轮子扣在下一站。四条槽，每格 90°，杯子就这样一只一只换到喷嘴下。 #机械原理 #槽轮机构 #3D动画 #硬核科普 #君哥拆机器",
+        "published_at": "2026-12-21T16:15+08:00",
+        "age_hours": 45.8,
+        "platform_work_id": "7721668033130908982",
+        "project_work_id": "PS-001",
+        "release_version": null,
+        "release_version_candidate": "本地 119.80 秒版本，标题、日期与 02:00 一致。上传字节待核",
+        "displayed_duration": "02:00",
+        "metrics_original": {
+          "播放": "496",
+          "点赞": "10",
+          "评论": "0",
+          "分享": "0",
+          "收藏": "1",
+          "完播率": "0.78%",
+          "2秒跳出率": "40.18%",
+          "吸粉量": "2"
+        }
+      },
+      {
+        "title": "小齿轮多一齿，为什么黄齿能遇遍大轮？ 盯住小轮上的黄齿。用 22 齿，它只会遇到大轮上的 35 颗齿。换成 23 齿，它能把 70 颗都遇上一遍。看动画里它每转一圈落在哪儿，答案就在这一步。 #君哥拆机器 #齿轮 #机械原理 #遥控车 #三维动画",
+        "published_at": "2026-12-20T21:43+08:00",
+        "age_hours": 64.34,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": "01:32",
+        "metrics_original": {
+          "播放": "518",
+          "点赞": "11",
+          "评论": "0",
+          "分享": "0",
+          "收藏": "1",
+          "完播率": "3.06%",
+          "2秒跳出率": "31.05%",
+          "吸粉量": "0"
+        }
+      },
+      {
+        "title": "这台打字机，为什么要把字刻在一颗球上？ 同一个 A 键，换颗球，打出来的 a 就成了斜体。IBM Selectric II 把一整套凸字装在一颗球上。按下一键，球靠旋转选列、靠倾斜选排。打，字车自己往右挪一格。跟着这个 a 看一遍，就知道这颗球是怎么打字的。 #君哥拆机器 #机械原理 #打字机 #三维动画",
+        "published_at": "2026-12-19T19:13+08:00",
+        "age_hours": 90.84,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": "01:11",
+        "metrics_original": {
+          "播放": "231",
+          "点赞": "3",
+          "评论": "2",
+          "分享": "1",
+          "收藏": "2",
+          "完播率": "4.02%",
+          "2秒跳出率": "51.36%",
+          "吸粉量": "0"
+        }
+      },
+      {
+        "title": "自行车快拆往外掰，怎么还更紧了？ 盯住花鼓中间那根细钢杆。手柄刚往外掰，它反而又被拉长了一点。等凸轮翻过最高点，夹紧力才真正卸下来。 #君哥拆机器 #自行车快拆 #机械原理 #三维动画",
+        "published_at": "2026-12-18T19:25+08:00",
+        "age_hours": 114.64,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": "01:46",
+        "metrics_original": {
+          "播放": "774",
+          "点赞": "28",
+          "评论": "2",
+          "分享": "5",
+          "收藏": "7",
+          "完播率": "3.49%",
+          "2秒跳出率": "32.96%",
+          "吸粉量": "2"
+        }
+      },
+      {
+        "title": "扎带咔哒一声，里面谁在动？ 盯住那颗浅蓝色的齿。往前拉，它把卡舌顶起来，滑过去。往回拽，还是这颗齿，换成陡的那一面顶住卡舌。两面一贴住，带子就停在这一格。 #君哥拆机器 #扎带 #机械原理 #三维动画",
+        "published_at": "2026-12-17T22:23+08:00",
+        "age_hours": 135.67,
+        "platform_work_id": null,
+        "project_work_id": null,
+        "release_version": null,
+        "release_version_candidate": null,
+        "displayed_duration": "00:45",
+        "metrics_original": {
+          "播放": "665",
+          "点赞": "8",
+          "评论": "0",
+          "分享": "0",
+          "收藏": "3",
+          "完播率": "4.51%",
+          "2秒跳出率": "32.12%",
+          "吸粉量": "2"
+        }
+      }
+    ],
+    "batch": "2026-12-23T14:03+08:00"
+  },
+  {
+    "platform": "douyin",
+    "source": "https://creator.douyin.com/creator-micro/content/manage",
+    "source_sha256": "76be28217c149f929e3b366e5051f1b7cd6addbbf50faac74c8a313c6f1ef6ed",
+    "observed_at": "2026-12-23T21:32:17+08:00",
+    "source_view": "创作者中心内容管理列表晚间增量，标题、片长、展示指标",
+    "window": "作品列表累计显示",
+    "works": [
+      {
+        "title": "电机一直转，玩具水枪怎么一喷一停？ 水喷出来的那一下，齿轮刚好让出一个缺口。齿条一松，弹簧就把活塞压回去。看剖面里两只阀怎么换班，这一口水就只能往喷嘴走。 #君哥拆机器 #玩具拆解 #机械原理 #科普动画",
+        "published_at": "2026-12-23T15:46+08:00",
+        "age_hours": 5.77,
+        "platform_work_id": null,
+        "project_work_id": "PS-005",
+        "release_version": null,
+        "release_version_candidate": "34.33 秒节奏候选",
+        "displayed_duration": "00:34",
+        "metrics_original": {
+          "播放": "460",
+          "点赞": "4",
+          "评论": "1",
+          "分享": "0",
+          "收藏": "2",
+          "完播率": "3.98%",
+          "2秒跳出率": "32.45%",
+          "吸粉量": "1"
+        }
+      },
+      {
+        "title": "两边齿轮同速转，为什么只有右边落锤？ 先看右边落下去的重锤，再盯住最后一颗齿。它一脱开，重锤就靠自重落下。左边的齿还在咬着，重锤就继续往上走。下一集，把重锤换成带弹簧的活塞。 #君哥拆机器 #机械原理 #三维动画",
+        "published_at": "2026-12-23T11:24+08:00",
+        "age_hours": 10.14,
+        "platform_work_id": "7722335201082281279",
+        "project_work_id": "PS-004",
+        "release_version": null,
+        "release_version_candidate": "31.60 秒节奏候选",
+        "displayed_duration": "00:32",
+        "metrics_original": {
+          "播放": "809",
+          "点赞": "18",
+          "评论": "2",
+          "分享": "2",
+          "收藏": "4",
+          "完播率": "15.78%",
+          "2秒跳出率": "34.52%",
+          "吸粉量": "3"
+        }
+      },
+      {
+        "title": "快递到了岔口，怎么自己横着走？ 盯住这只金色纸箱。它经过第一个出口时，小车照常往前跑。到了第二个，车顶那一小截短带才开始横着转。再看后面那辆车，它什么时候才卸货？ #君哥拆机器 #快递分拣 #交叉带分拣 #机械原理 #三维动画",
+        "published_at": "2026-12-22T20:05+08:00",
+        "age_hours": 25.45,
+        "platform_work_id": "7722098253101042970",
+        "project_work_id": "PS-003",
+        "release_version": null,
+        "release_version_candidate": "69.90 秒本地成片",
+        "displayed_duration": "01:10",
+        "metrics_original": {
+          "播放": "552",
+          "点赞": "16",
+          "评论": "0",
+          "分享": "0",
+          "收藏": "4",
+          "完播率": "3.01%",
+          "2秒跳出率": "44.32%",
+          "吸粉量": "2"
+        }
+      }
+    ]
+  }
+]

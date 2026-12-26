@@ -1,0 +1,16 @@
+{
+  "instruction": "视频不能为了凑时长，而把最关键的漏掉",
+  "status": "synced_verified",
+  "files": [
+    {
+      "source": "$HOME/yuntan/esp32/xiaohongshu-workflow/07_运营/日常机械_月度规划_20261109-20261208.md",
+      "target": "$HOME/yuntan/esp32/mechanical-video/docs/briefs/everyday-mechanisms-month-plan-20261109.md",
+      "sha256": "a792b5b1928229ed0d7e81c3cd108a92f10200639e7e1f0da471b5b992ce59af"
+    },
+    {
+      "source": "$HOME/yuntan/esp32/xiaohongshu-workflow/07_运营/日常机械_选题与增长改进计划_20261109.md",
+      "target": "$HOME/yuntan/esp32/mechanical-video/docs/briefs/everyday-mechanisms-growth-plan-20261109.md",
+      "sha256": "349b16db3742c0accd852c066ea1611dc8f1509a6b9ad7b0658e0e6840fba0a8"
+    }
+  ]
+}

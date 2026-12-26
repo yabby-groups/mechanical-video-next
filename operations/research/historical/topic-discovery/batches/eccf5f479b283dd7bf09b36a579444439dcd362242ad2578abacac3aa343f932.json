@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-10T13:36:18+08:00",
+  "productions": [
+    {
+      "topic": "candy-glass",
+      "format": "video",
+      "timeline": {
+        "path": "operations/archive/mechanical-video-next-new/productions/candy-glass/timeline.json",
+        "sha256": "44ce29e1e07e77674c25022639ce25bc846d13bdda8ae8999f2dd19b1ccdd792"
+      },
+      "media": {
+        "path": "operations/archive/mechanical-video-next-new/output/candy-glass/同样是白糖，一串像玻璃一串像雪-candidate.mp4",
+        "sha256": "d045a6993f177510116ffe6f05d51f401ecdf19a74cd76f9be2246e2048b0a20"
+      }
+    }
+  ]
+}

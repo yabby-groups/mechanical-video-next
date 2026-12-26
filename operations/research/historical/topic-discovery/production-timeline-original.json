@@ -1,0 +1,952 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "farm",
+        "start_frame": 0,
+        "end_frame": 268,
+        "source_start_frame": 0,
+        "action_views": {
+          "farm": 0
+        }
+      },
+      {
+        "id": "root",
+        "start_frame": 268,
+        "end_frame": 525,
+        "source_start_frame": 0,
+        "action_views": {
+          "root": 0
+        }
+      },
+      {
+        "id": "section",
+        "start_frame": 525,
+        "end_frame": 906,
+        "source_start_frame": 0,
+        "action_views": {
+          "section": 0
+        }
+      },
+      {
+        "id": "feather",
+        "start_frame": 906,
+        "end_frame": 1250,
+        "source_start_frame": 0,
+        "action_views": {
+          "feather": 0
+        }
+      },
+      {
+        "id": "yaw",
+        "start_frame": 1250,
+        "end_frame": 1714,
+        "source_start_frame": 0,
+        "action_views": {
+          "yaw": 0
+        }
+      },
+      {
+        "id": "regulate",
+        "start_frame": 1714,
+        "end_frame": 2061,
+        "source_start_frame": 0,
+        "action_views": {
+          "regulate": 0
+        }
+      },
+      {
+        "id": "shutdown",
+        "start_frame": 2061,
+        "end_frame": 2559,
+        "source_start_frame": 0,
+        "action_views": {
+          "shutdown": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 2559,
+        "end_frame": 2909,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      }
+    ],
+    "narration": [
+      {
+        "id": "part-1",
+        "text": "海上风机遇到大风，怎么反倒可能停下来？三片叶子还在那儿，变的是它们迎风的角度。",
+        "start_frame": 3,
+        "deadline_frame": 256,
+        "knowledge_ids": [
+          "farm"
+        ],
+        "subtitles": [
+          {
+            "text": "海上风机遇到大风，",
+            "offset_samples": 0
+          },
+          {
+            "text": "怎么反倒可能停下来？",
+            "offset_samples": 90831
+          },
+          {
+            "text": "三片叶子还在那儿，",
+            "offset_samples": 191754
+          },
+          {
+            "text": "变的是它们迎风的角度。",
+            "offset_samples": 282585
+          }
+        ]
+      },
+      {
+        "id": "part-2",
+        "text": "看叶根这里。叶片一边绕着轮毂转，每一片还有一个自己的转轴，可以沿着长长的叶身转一点。",
+        "start_frame": 273,
+        "deadline_frame": 513,
+        "knowledge_ids": [
+          "root"
+        ],
+        "subtitles": [
+          {
+            "text": "看叶根这里。",
+            "offset_samples": 0
+          },
+          {
+            "text": "叶片一边绕着轮毂转，",
+            "offset_samples": 53211
+          },
+          {
+            "text": "每一片还有一个自己的转轴，",
+            "offset_samples": 141897
+          },
+          {
+            "text": "可以沿着长长的叶身转一点。",
+            "offset_samples": 257189
+          }
+        ]
+      },
+      {
+        "id": "part-3",
+        "text": "把叶片切开看。叶片向下扫的时候，气流相对它是斜着过来的。现在转动这段叶片，气流方向没变，和叶片弦线的夹角却变了。",
+        "start_frame": 530,
+        "deadline_frame": 894,
+        "knowledge_ids": [
+          "section"
+        ],
+        "subtitles": [
+          {
+            "text": "把叶片切开看。",
+            "offset_samples": 0
+          },
+          {
+            "text": "叶片向下扫的时候，",
+            "offset_samples": 71280
+          },
+          {
+            "text": "气流相对它是斜着过来的。",
+            "offset_samples": 162926
+          },
+          {
+            "text": "现在转动这段叶片，",
+            "offset_samples": 285120
+          },
+          {
+            "text": "气流方向没变，",
+            "offset_samples": 376766
+          },
+          {
+            "text": "和叶片弦线的夹角却变了。",
+            "offset_samples": 448046
+          }
+        ]
+      },
+      {
+        "id": "part-4",
+        "text": "这个角度一变，叶片产生的气动力也会变。风太强时，控制系统可以把叶片转向顺桨，减小推动转子继续转的力。",
+        "start_frame": 911,
+        "deadline_frame": 1238,
+        "knowledge_ids": [
+          "feather"
+        ],
+        "subtitles": [
+          {
+            "text": "这个角度一变，",
+            "offset_samples": 0
+          },
+          {
+            "text": "叶片产生的气动力也会变。",
+            "offset_samples": 71501
+          },
+          {
+            "text": "风太强时，",
+            "offset_samples": 194074
+          },
+          {
+            "text": "控制系统可以把叶片转向顺桨，",
+            "offset_samples": 245146
+          },
+          {
+            "text": "减小推动转子继续转的力。",
+            "offset_samples": 388147
+          }
+        ]
+      },
+      {
+        "id": "part-5",
+        "text": "你在远处还会看到另一种转动。塔顶的机舱可以带着整副叶轮转向，让叶轮迎着合适的风向。偏航管的是整台机头的朝向，变桨管的是每片叶子的角度。",
+        "start_frame": 1255,
+        "deadline_frame": 1702,
+        "knowledge_ids": [
+          "yaw"
+        ],
+        "subtitles": [
+          {
+            "text": "你在远处还会看到另一种转动。",
+            "offset_samples": 0
+          },
+          {
+            "text": "塔顶的机舱可以带着整副叶轮转向，",
+            "offset_samples": 146837
+          },
+          {
+            "text": "让叶轮迎着合适的风向。",
+            "offset_samples": 314651
+          },
+          {
+            "text": "偏航管的是整台机头的朝向，",
+            "offset_samples": 430023
+          },
+          {
+            "text": "变桨管的是每片叶子的角度。",
+            "offset_samples": 566371
+          }
+        ]
+      },
+      {
+        "id": "part-6",
+        "text": "同一套变桨动作还有第二个用处。大风还没到停机条件时，风机可以边转边调整叶片，把发电功率控制在设备能持续承受的范围。",
+        "start_frame": 1719,
+        "deadline_frame": 2049,
+        "knowledge_ids": [
+          "regulate"
+        ],
+        "subtitles": [
+          {
+            "text": "同一套变桨动作还有第二个用处。",
+            "offset_samples": 0
+          },
+          {
+            "text": "大风还没到停机条件时，",
+            "offset_samples": 135671
+          },
+          {
+            "text": "风机可以边转边调整叶片，",
+            "offset_samples": 235162
+          },
+          {
+            "text": "把发电功率控制在设备能持续承受",
+            "offset_samples": 343699
+          },
+          {
+            "text": "的范围。",
+            "offset_samples": 479369
+          }
+        ]
+      },
+      {
+        "id": "part-7",
+        "text": "风再强，达到这台机组设定的切出条件，它就可以顺桨停机。海上风场里，远看轮廓一样的两排风机，可能正处在不同的运行状态。单看它没转，还判断不出停机原因。",
+        "start_frame": 2066,
+        "deadline_frame": 2547,
+        "knowledge_ids": [
+          "shutdown"
+        ],
+        "subtitles": [
+          {
+            "text": "风再强，",
+            "offset_samples": 0
+          },
+          {
+            "text": "达到这台机组设定的切出条件，",
+            "offset_samples": 40944
+          },
+          {
+            "text": "它就可以顺桨停机。",
+            "offset_samples": 184250
+          },
+          {
+            "text": "海上风场里，",
+            "offset_samples": 276375
+          },
+          {
+            "text": "远看轮廓一样的两排风机，",
+            "offset_samples": 337792
+          },
+          {
+            "text": "可能正处在不同的运行状态。",
+            "offset_samples": 460625
+          },
+          {
+            "text": "单看它没转，",
+            "offset_samples": 593694
+          },
+          {
+            "text": "还判断不出停机原因。",
+            "offset_samples": 655111
+          }
+        ]
+      },
+      {
+        "id": "part-8",
+        "text": "再看到海上的大风车，可以先看整副叶轮朝哪儿，再看叶片迎风的边是怎么摆的。一个转动找风，另一个转动决定怎样用这阵风。",
+        "start_frame": 2564,
+        "deadline_frame": 2883,
+        "knowledge_ids": [
+          "return"
+        ],
+        "subtitles": [
+          {
+            "text": "再看到海上的大风车，",
+            "offset_samples": 0
+          },
+          {
+            "text": "可以先看整副叶轮朝哪儿，",
+            "offset_samples": 87486
+          },
+          {
+            "text": "再看叶片迎风的边是怎么摆的。",
+            "offset_samples": 192469
+          },
+          {
+            "text": "一个转动找风，",
+            "offset_samples": 314949
+          },
+          {
+            "text": "另一个转动决定怎样用这阵风。",
+            "offset_samples": 376190
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "farm",
+        "start_frame": 0,
+        "end_frame": 268,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "6b93dc408f40ccf3d0267d9f7d1edf3b5c6ff1e42ce9db1f4100e6993508fe57"
+        },
+        "start_state": "海面上的三叶风机",
+        "end_state": "近处风机转慢，后面的风机沿同一方向继续转。",
+        "curve": "按相应轴插值，以近似过程演示控制关系。",
+        "constraints": "各本地转轴保持同轴，三叶保持等距，叶片集体变桨。"
+      },
+      {
+        "id": "root",
+        "start_frame": 268,
+        "end_frame": 525,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "6b93dc408f40ccf3d0267d9f7d1edf3b5c6ff1e42ce9db1f4100e6993508fe57"
+        },
+        "start_state": "叶根与轮毂连接处",
+        "end_state": "黄色叶根法兰沿叶展轴转动，轮毂侧金属环保持原位。",
+        "curve": "按相应轴插值，以近似过程演示控制关系。",
+        "constraints": "各本地转轴保持同轴，三叶保持等距，叶片集体变桨。"
+      },
+      {
+        "id": "section",
+        "start_frame": 525,
+        "end_frame": 906,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "6b93dc408f40ccf3d0267d9f7d1edf3b5c6ff1e42ce9db1f4100e6993508fe57"
+        },
+        "start_state": "叶片切面和相对来流",
+        "end_state": "青色来流固定，黄色弦线随翼型转动，夹角改变。",
+        "curve": "按相应轴插值，以近似过程演示控制关系。",
+        "constraints": "各本地转轴保持同轴，三叶保持等距，叶片集体变桨。"
+      },
+      {
+        "id": "feather",
+        "start_frame": 906,
+        "end_frame": 1250,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "6b93dc408f40ccf3d0267d9f7d1edf3b5c6ff1e42ce9db1f4100e6993508fe57"
+        },
+        "start_state": "顺桨方向与整副叶轮",
+        "end_state": "叶根的桨距变化，伴随转子减速。",
+        "curve": "按相应轴插值，以近似过程演示控制关系。",
+        "constraints": "各本地转轴保持同轴，三叶保持等距，叶片集体变桨。"
+      },
+      {
+        "id": "yaw",
+        "start_frame": 1250,
+        "end_frame": 1714,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "6b93dc408f40ccf3d0267d9f7d1edf3b5c6ff1e42ce9db1f4100e6993508fe57"
+        },
+        "start_state": "塔顶和机舱",
+        "end_state": "机舱绕竖直塔轴转向，同时带动整副叶轮。",
+        "curve": "按相应轴插值，以近似过程演示控制关系。",
+        "constraints": "各本地转轴保持同轴，三叶保持等距，叶片集体变桨。"
+      },
+      {
+        "id": "regulate",
+        "start_frame": 1714,
+        "end_frame": 2061,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "6b93dc408f40ccf3d0267d9f7d1edf3b5c6ff1e42ce9db1f4100e6993508fe57"
+        },
+        "start_state": "运转中的叶轮",
+        "end_state": "叶轮仍在转，三个叶根同步调整。",
+        "curve": "按相应轴插值，以近似过程演示控制关系。",
+        "constraints": "各本地转轴保持同轴，三叶保持等距，叶片集体变桨。"
+      },
+      {
+        "id": "shutdown",
+        "start_frame": 2061,
+        "end_frame": 2559,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "6b93dc408f40ccf3d0267d9f7d1edf3b5c6ff1e42ce9db1f4100e6993508fe57"
+        },
+        "start_state": "同排风机的不同状态",
+        "end_state": "满足设定切出条件的示意机组转慢，形态相近的邻机继续转。",
+        "curve": "按相应轴插值，以近似过程演示控制关系。",
+        "constraints": "各本地转轴保持同轴，三叶保持等距，叶片集体变桨。"
+      },
+      {
+        "id": "return",
+        "start_frame": 2559,
+        "end_frame": 2909,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "6b93dc408f40ccf3d0267d9f7d1edf3b5c6ff1e42ce9db1f4100e6993508fe57"
+        },
+        "start_state": "海面上的机组远近对照",
+        "end_state": "整副叶轮的方向和每片叶身的角度可以分别观察。",
+        "curve": "按相应轴插值，以近似过程演示控制关系。",
+        "constraints": "各本地转轴保持同轴，三叶保持等距，叶片集体变桨。"
+      }
+    ],
+    "frame_count": 2909
+  },
+  "creative": {
+    "question": "海上风机遇到大风，怎么反倒可能停下来？",
+    "phenomenon": "风还在吹，近处转子已经慢下来了。",
+    "decision": "沿叶根找到独立的变桨轴，再把剖面、偏航与运行区间接回海面。",
+    "research": {
+      "path": "research.md",
+      "sha256": "4e5e8ab67d5358fae17e07334fa2f792aac1a0e1c8cbd1599730627953c06ef9"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "59d8f7c85620cc20d2873498f1c56613d96e8a5e54b7c29189bd4b741365d3ea"
+    },
+    "discoveries": [
+      {
+        "id": "farm",
+        "discovery": "近处风机转慢，后面的风机沿同一方向继续转。",
+        "relevance": "海面上的三叶风机",
+        "limitations": "比例参考和定性教学重建的边界见本集研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "4e5e8ab67d5358fae17e07334fa2f792aac1a0e1c8cbd1599730627953c06ef9",
+            "source": "https://www.osti.gov/servlets/purl/1603478",
+            "position": "图 ES-1，海上风机总成"
+          }
+        ]
+      },
+      {
+        "id": "root",
+        "discovery": "黄色叶根法兰沿叶展轴转动，轮毂侧金属环保持原位。",
+        "relevance": "叶根与轮毂连接处",
+        "limitations": "比例参考和定性教学重建的边界见本集研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "4e5e8ab67d5358fae17e07334fa2f792aac1a0e1c8cbd1599730627953c06ef9",
+            "source": "https://www.energy.gov/eere/wind/inside-wind-turbine-0",
+            "position": "Pitch System"
+          }
+        ]
+      },
+      {
+        "id": "section",
+        "discovery": "青色来流固定，黄色弦线随翼型转动，夹角改变。",
+        "relevance": "叶片切面和相对来流",
+        "limitations": "比例参考和定性教学重建的边界见本集研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "4e5e8ab67d5358fae17e07334fa2f792aac1a0e1c8cbd1599730627953c06ef9",
+            "source": "https://www.energy.gov/eere/wind/inside-wind-turbine-0",
+            "position": "Pitch System，叶片相对来流角"
+          }
+        ]
+      },
+      {
+        "id": "feather",
+        "discovery": "叶根的桨距变化，伴随转子减速。",
+        "relevance": "顺桨方向与整副叶轮",
+        "limitations": "比例参考和定性教学重建的边界见本集研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "4e5e8ab67d5358fae17e07334fa2f792aac1a0e1c8cbd1599730627953c06ef9",
+            "source": "https://www.energy.gov/eere/wind/inside-wind-turbine-0",
+            "position": "Pitch System 与 Brake"
+          }
+        ]
+      },
+      {
+        "id": "yaw",
+        "discovery": "机舱绕竖直塔轴转向，同时带动整副叶轮。",
+        "relevance": "塔顶和机舱",
+        "limitations": "比例参考和定性教学重建的边界见本集研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "4e5e8ab67d5358fae17e07334fa2f792aac1a0e1c8cbd1599730627953c06ef9",
+            "source": "https://www.energy.gov/eere/wind/inside-wind-turbine-0",
+            "position": "Yaw System"
+          }
+        ]
+      },
+      {
+        "id": "regulate",
+        "discovery": "叶轮仍在转，三个叶根同步调整。",
+        "relevance": "运转中的叶轮",
+        "limitations": "比例参考和定性教学重建的边界见本集研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "4e5e8ab67d5358fae17e07334fa2f792aac1a0e1c8cbd1599730627953c06ef9",
+            "source": "https://www.osti.gov/servlets/purl/1603478",
+            "position": "第 3.1.1 节，额定以上集体变桨控制"
+          }
+        ]
+      },
+      {
+        "id": "shutdown",
+        "discovery": "满足设定切出条件的示意机组转慢，形态相近的邻机继续转。",
+        "relevance": "同排风机的不同状态",
+        "limitations": "比例参考和定性教学重建的边界见本集研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "4e5e8ab67d5358fae17e07334fa2f792aac1a0e1c8cbd1599730627953c06ef9",
+            "source": "https://www.osti.gov/servlets/purl/1603478",
+            "position": "表 ES-1，切出条件"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "整副叶轮的方向和每片叶身的角度可以分别观察。",
+        "relevance": "海面上的机组远近对照",
+        "limitations": "比例参考和定性教学重建的边界见本集研究。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "4e5e8ab67d5358fae17e07334fa2f792aac1a0e1c8cbd1599730627953c06ef9",
+            "source": "https://www.energy.gov/eere/wind/inside-wind-turbine-0",
+            "position": "Yaw System、Pitch System"
+          }
+        ]
+      }
+    ],
+    "topic_selection": {
+      "decision": {
+        "topic": "offshore-wind-pitch",
+        "primary_platform": "douyin",
+        "mode": "open_discovery",
+        "decided_at": "2026-12-07T09:27:23.096522+08:00",
+        "stock_hypothesis": "保留从真实器物动作进入内部结构的观看习惯。",
+        "growth_hypothesis": "用一眼可辨的风机和两种具体调节动作吸引工程知识新观众。",
+        "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。",
+        "uncertainty": "榜单指标、手机推荐标签、公开相关搜索均使用原统计口径。同题播放量、个性化网页入口及粉丝分层 UNKNOWN。手机推荐补充频道匹配与发布。",
+        "evidence_ids": [
+          "ops",
+          "external"
+        ],
+        "discovery": {
+          "candidate": {
+            "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/a6cb8ea318b73eb7a4641827bf0a36429af007dd97005e1bc71db1e9692a8fcc.json",
+            "sha256": "c60041d72be589e874a5bce6b20472b28ddc26a38b1d6b31c30e8498d2cae0a5"
+          },
+          "signals": {
+            "signal-f6c07c43ac9492f8ab5b5396": {
+              "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/004c6a36e0fbe2df1bef06811b4470d6e088563368c2c91c748eefe8a0a73136.json",
+              "sha256": "bc4cccc736017578a79079da29747293965022797385c83fb38624395ea81658"
+            },
+            "signal-41e25c4ec9ec394a9057bf45": {
+              "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/004c6a36e0fbe2df1bef06811b4470d6e088563368c2c91c748eefe8a0a73136.json",
+              "sha256": "bc4cccc736017578a79079da29747293965022797385c83fb38624395ea81658"
+            },
+            "signal-18e91da846c57d6a8066d657": {
+              "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/004c6a36e0fbe2df1bef06811b4470d6e088563368c2c91c748eefe8a0a73136.json",
+              "sha256": "bc4cccc736017578a79079da29747293965022797385c83fb38624395ea81658"
+            },
+            "signal-e7b4cb8d4ba48e2fea42e6d6": {
+              "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/a6cb8ea318b73eb7a4641827bf0a36429af007dd97005e1bc71db1e9692a8fcc.json",
+              "sha256": "c60041d72be589e874a5bce6b20472b28ddc26a38b1d6b31c30e8498d2cae0a5"
+            },
+            "signal-31960cf5498880ad5cb6bc87": {
+              "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/a6cb8ea318b73eb7a4641827bf0a36429af007dd97005e1bc71db1e9692a8fcc.json",
+              "sha256": "c60041d72be589e874a5bce6b20472b28ddc26a38b1d6b31c30e8498d2cae0a5"
+            }
+          },
+          "origin": "douyin_demand"
+        },
+        "operating_goal": {
+          "stage": "恢复关注增长",
+          "objective": "提高同龄抖音作品的归因新增关注",
+          "core_audience_evidence": "皂液泵归因优于近期马桶水封，对照游标卡尺触达与转化差异。",
+          "metric": "作品归因新增关注与千播归因新增关注",
+          "reason": "近期账号净增较前周回落。",
+          "evidence_ids": [
+            "ops"
+          ]
+        },
+        "compared": [
+          {
+            "topic": "offshore-wind-pitch",
+            "content": "从大风停转进入同一台风机的三个转轴，比较翼型来流、限功率与切出。",
+            "feasibility": "IEA 参考机组规格与美国能源部运动说明互证，精确传动和控制模拟未采用。",
+            "disposition": "本轮制作"
+          },
+          {
+            "topic": "aircraft-wing-ground-icing",
+            "content": "由降雪接到能看见的机翼薄霜问题，区分清除污染和短时防护。",
+            "feasibility": "同机实拍及不同流体的可信条件需补齐。",
+            "disposition": "延后航空季节题"
+          },
+          {
+            "topic": "landing-gear-overcenter",
+            "content": "由收轮现象追到落地承力所需的下锁，展示过中心位置与状态反馈。",
+            "feasibility": "具体机型的锁止接触、应急动作证据待核。",
+            "disposition": "延后至能查明同型结构"
+          },
+          {
+            "topic": "scroll-compressor",
+            "content": "将皂液泵明确的可见容积变化转成沿涡旋移动的压缩气室。",
+            "feasibility": "原厂资料入口已有，同型号防自转机构和连续接触待核。",
+            "disposition": "保留旧候选"
+          },
+          {
+            "topic": "selectric",
+            "content": "从只有一个字球如何选择上百个字符进入双轴选择与复位。",
+            "feasibility": "博物馆资料已有，具体代际、完整拉索或连杆传力待核。",
+            "disposition": "保留自主探索"
+          },
+          {
+            "topic": "brushless-motor-commutation",
+            "content": "电动工具的转子里没电线，电机怎么知道该给哪组线圈通电？",
+            "feasibility": "先核一款可拆实物的磁铁、定子绕组、传感器与驱动接法，资料齐后再制作。",
+            "disposition": "保留下一轮，先核具体产品的可见动作"
+          },
+          {
+            "topic": "machine-coupling-failure-modes",
+            "content": "同样是把轮装到轴上，销、键和花键各能解决什么？",
+            "feasibility": "需要各找一个同等功能的实物实例，避免把销和键概括成只负责一种作用。",
+            "disposition": "保留下一轮，先核具体产品的可见动作"
+          }
+        ],
+        "portfolio": [
+          {
+            "topic": "offshore-wind-pitch",
+            "role": "core",
+            "stock_hypothesis": "由可识别物体进入机制。",
+            "growth_hypothesis": "看过风机的公众、工程入门观众",
+            "mechanical_discovery": "从大风停转进入同一台风机的三个转轴，比较翼型来流、限功率与切出。",
+            "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。"
+          },
+          {
+            "topic": "aircraft-wing-ground-icing",
+            "role": "adjacent",
+            "stock_hypothesis": "由可识别物体进入机制。",
+            "growth_hypothesis": "冬日飞行乘客、气象与航空入门观众",
+            "mechanical_discovery": "由降雪接到能看见的机翼薄霜问题，区分清除污染和短时防护。",
+            "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。"
+          },
+          {
+            "topic": "landing-gear-overcenter",
+            "role": "exploration",
+            "stock_hypothesis": "由可识别物体进入机制。",
+            "growth_hypothesis": "看航展或好奇飞机收轮的观众",
+            "mechanical_discovery": "由收轮现象追到落地承力所需的下锁，展示过中心位置与状态反馈。",
+            "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。"
+          },
+          {
+            "topic": "scroll-compressor",
+            "role": "adjacent",
+            "stock_hypothesis": "由可识别物体进入机制。",
+            "growth_hypothesis": "关注实用流体机构的家庭用户",
+            "mechanical_discovery": "将皂液泵明确的可见容积变化转成沿涡旋移动的压缩气室。",
+            "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。"
+          },
+          {
+            "topic": "selectric",
+            "role": "exploration",
+            "stock_hypothesis": "由可识别物体进入机制。",
+            "growth_hypothesis": "办公室技术史与机械编码爱好者",
+            "mechanical_discovery": "从只有一个字球如何选择上百个字符进入双轴选择与复位。",
+            "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。"
+          }
+        ]
+      },
+      "account_evidence": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/round-account-evidence.json",
+        "sha256": "cd1a591ba81cd0d8bfd6f777279326631a5a3f616f8b44950e1f66aa3c619862"
+      }
+    },
+    "selection_domain": {
+      "primary": "工业制造",
+      "basis": "大型机械与流体控制",
+      "intended_audience": "从公共景观进入工程知识的观众"
+    },
+    "operations": {
+      "observations": [
+        {
+          "source": {
+            "path": "../../docs/plans/operations-growth-review-20261206-followup.md",
+            "sha256": "7dcb19f53672adbf4a8d652d8799a778687841ba08b04461f6f9b930e91d7322"
+          },
+          "location": "晚间作品和同龄对照",
+          "finding": "游标卡尺早期触达高，皂液泵有更高的历史归因关注。",
+          "implication": "用可辨识现象打开后续工程发现，检验能否给观看者明确关注理由。"
+        }
+      ],
+      "uncertainty": "未观察同题同龄作品的频道转化和粉丝分层。",
+      "hypothesis": "用一眼可辨的风机和两种具体调节动作吸引工程知识新观众。",
+      "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。",
+      "shot_ids": [
+        "farm",
+        "root",
+        "section",
+        "regulate"
+      ]
+    }
+  },
+  "pacing": {
+    "farm": {
+      "watch_task": "海面上的三叶风机",
+      "camera_reason": "海面上的三叶风机",
+      "mechanical_event": "近处风机转慢，后面的风机沿同一方向继续转。",
+      "exit_condition": "让观众看到变化完成后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "farm-discovery",
+          "knowledge_id": "farm",
+          "discovery": "近处风机转慢，后面的风机沿同一方向继续转。",
+          "evidence": "https://www.osti.gov/servlets/purl/1603478 图 ES-1，海上风机总成",
+          "frames": [
+            22,
+            264
+          ],
+          "visual": {
+            "target": "海面上的三叶风机",
+            "action": "近处风机转慢，后面的风机沿同一方向继续转。",
+            "payoff": "近处风机转慢，后面的风机沿同一方向继续转。"
+          }
+        }
+      ]
+    },
+    "root": {
+      "watch_task": "叶根与轮毂连接处",
+      "camera_reason": "叶根与轮毂连接处",
+      "mechanical_event": "黄色叶根法兰沿叶展轴转动，轮毂侧金属环保持原位。",
+      "exit_condition": "让观众看到变化完成后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "root-discovery",
+          "knowledge_id": "root",
+          "discovery": "黄色叶根法兰沿叶展轴转动，轮毂侧金属环保持原位。",
+          "evidence": "https://www.energy.gov/eere/wind/inside-wind-turbine-0 Pitch System",
+          "frames": [
+            323,
+            521
+          ],
+          "visual": {
+            "target": "叶根与轮毂连接处",
+            "action": "黄色叶根法兰沿叶展轴转动，轮毂侧金属环保持原位。",
+            "payoff": "黄色叶根法兰沿叶展轴转动，轮毂侧金属环保持原位。"
+          }
+        }
+      ]
+    },
+    "section": {
+      "watch_task": "叶片切面和相对来流",
+      "camera_reason": "叶片切面和相对来流",
+      "mechanical_event": "青色来流固定，黄色弦线随翼型转动，夹角改变。",
+      "exit_condition": "让观众看到变化完成后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "section-discovery",
+          "knowledge_id": "section",
+          "discovery": "青色来流固定，黄色弦线随翼型转动，夹角改变。",
+          "evidence": "https://www.energy.gov/eere/wind/inside-wind-turbine-0 Pitch System，叶片相对来流角",
+          "frames": [
+            685,
+            902
+          ],
+          "visual": {
+            "target": "叶片切面和相对来流",
+            "action": "青色来流固定，黄色弦线随翼型转动，夹角改变。",
+            "payoff": "青色来流固定，黄色弦线随翼型转动，夹角改变。"
+          }
+        }
+      ]
+    },
+    "feather": {
+      "watch_task": "顺桨方向与整副叶轮",
+      "camera_reason": "顺桨方向与整副叶轮",
+      "mechanical_event": "叶根的桨距变化，伴随转子减速。",
+      "exit_condition": "让观众看到变化完成后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "feather-discovery",
+          "knowledge_id": "feather",
+          "discovery": "叶根的桨距变化，伴随转子减速。",
+          "evidence": "https://www.energy.gov/eere/wind/inside-wind-turbine-0 Pitch System 与 Brake",
+          "frames": [
+            985,
+            1246
+          ],
+          "visual": {
+            "target": "顺桨方向与整副叶轮",
+            "action": "叶根的桨距变化，伴随转子减速。",
+            "payoff": "叶根的桨距变化，伴随转子减速。"
+          }
+        }
+      ]
+    },
+    "yaw": {
+      "watch_task": "塔顶和机舱",
+      "camera_reason": "塔顶和机舱",
+      "mechanical_event": "机舱绕竖直塔轴转向，同时带动整副叶轮。",
+      "exit_condition": "让观众看到变化完成后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "yaw-discovery",
+          "knowledge_id": "yaw",
+          "discovery": "机舱绕竖直塔轴转向，同时带动整副叶轮。",
+          "evidence": "https://www.energy.gov/eere/wind/inside-wind-turbine-0 Yaw System",
+          "frames": [
+            1362,
+            1710
+          ],
+          "visual": {
+            "target": "塔顶和机舱",
+            "action": "机舱绕竖直塔轴转向，同时带动整副叶轮。",
+            "payoff": "机舱绕竖直塔轴转向，同时带动整副叶轮。"
+          }
+        }
+      ]
+    },
+    "regulate": {
+      "watch_task": "运转中的叶轮",
+      "camera_reason": "运转中的叶轮",
+      "mechanical_event": "叶轮仍在转，三个叶根同步调整。",
+      "exit_condition": "让观众看到变化完成后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "regulate-discovery",
+          "knowledge_id": "regulate",
+          "discovery": "叶轮仍在转，三个叶根同步调整。",
+          "evidence": "https://www.osti.gov/servlets/purl/1603478 第 3.1.1 节，额定以上集体变桨控制",
+          "frames": [
+            1760,
+            2057
+          ],
+          "visual": {
+            "target": "运转中的叶轮",
+            "action": "叶轮仍在转，三个叶根同步调整。",
+            "payoff": "叶轮仍在转，三个叶根同步调整。"
+          }
+        }
+      ]
+    },
+    "shutdown": {
+      "watch_task": "同排风机的不同状态",
+      "camera_reason": "同排风机的不同状态",
+      "mechanical_event": "满足设定切出条件的示意机组转慢，形态相近的邻机继续转。",
+      "exit_condition": "让观众看到变化完成后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "shutdown-discovery",
+          "knowledge_id": "shutdown",
+          "discovery": "满足设定切出条件的示意机组转慢，形态相近的邻机继续转。",
+          "evidence": "https://www.osti.gov/servlets/purl/1603478 表 ES-1，切出条件",
+          "frames": [
+            2092,
+            2555
+          ],
+          "visual": {
+            "target": "同排风机的不同状态",
+            "action": "满足设定切出条件的示意机组转慢，形态相近的邻机继续转。",
+            "payoff": "满足设定切出条件的示意机组转慢，形态相近的邻机继续转。"
+          }
+        }
+      ]
+    },
+    "return": {
+      "watch_task": "海面上的机组远近对照",
+      "camera_reason": "海面上的机组远近对照",
+      "mechanical_event": "整副叶轮的方向和每片叶身的角度可以分别观察。",
+      "exit_condition": "让观众看到变化完成后的状态。",
+      "observation": [],
+      "events": [],
+      "increments": [
+        {
+          "id": "return-discovery",
+          "knowledge_id": "return",
+          "discovery": "整副叶轮的方向和每片叶身的角度可以分别观察。",
+          "evidence": "https://www.energy.gov/eere/wind/inside-wind-turbine-0 Yaw System、Pitch System",
+          "frames": [
+            2578,
+            2905
+          ],
+          "visual": {
+            "target": "海面上的机组远近对照",
+            "action": "整副叶轮的方向和每片叶身的角度可以分别观察。",
+            "payoff": "整副叶轮的方向和每片叶身的角度可以分别观察。"
+          }
+        }
+      ]
+    }
+  }
+}

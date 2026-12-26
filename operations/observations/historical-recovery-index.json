@@ -1,0 +1,2338 @@
+{
+  "records": [
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/content-experience.966af486e6e3.md",
+      "sha256": "ad0d132bba3d33f28ba66bc5627661f7758ae77a303713939bd4da0fa01f23fd",
+      "bytes": 3731,
+      "git_blob": "966af486e6e3f2af1b788e45579d12f670f16fa3",
+      "original_path": "mechanical-video-next-new/docs/content-experience.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/content-experience.966af486e6e3.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/content-experience.f7477d055a43.md",
+      "sha256": "bd060620d0baad40e9dc1ff6183c4a2a21a5284f8b6a91d420aaf315225ba3c2",
+      "bytes": 4179,
+      "git_blob": "f7477d055a43088cdee0b1fd3204218eabea5fd3",
+      "original_path": "mechanical-video-next-new/docs/content-experience.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/content-experience.f7477d055a43.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/douyin-post-review.02cfb259319a.md",
+      "sha256": "d4f8c0589349ad390ae8142530c6b2d126395d9624380423c9366e79a86f3fd4",
+      "bytes": 7609,
+      "git_blob": "02cfb259319acc4ef42eedd0bad6a9d950912664",
+      "original_path": "mechanical-video-next-new/docs/douyin-post-review.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/douyin-post-review.02cfb259319a.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/douyin-post-review.1e209587b184.md",
+      "sha256": "08751694eaed7e163f1b47609b2bfeef17b28a993dff108ce903dd26b8654ef4",
+      "bytes": 8790,
+      "git_blob": "1e209587b18464550502228522ba09c25269bd18",
+      "original_path": "mechanical-video-next-new/docs/douyin-post-review.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/douyin-post-review.1e209587b184.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/douyin-post-review.416a2ddec5ba.md",
+      "sha256": "8350677e8867872a26d9a85edab428b87fd511233715f59a69c5b4de2af81489",
+      "bytes": 6301,
+      "git_blob": "416a2ddec5ba6bf666d9d66701c66b6bfb48a552",
+      "original_path": "mechanical-video-next-new/docs/douyin-post-review.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/douyin-post-review.416a2ddec5ba.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/douyin-post-review.453798b860cd.md",
+      "sha256": "9e19e50ecd722d8aa14ee2dcb6f93bb32784b19582f6091d334e02f4dd89570d",
+      "bytes": 7965,
+      "git_blob": "453798b860cd68ec54d936ef5d08f13e71fc0fff",
+      "original_path": "mechanical-video-next-new/docs/douyin-post-review.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/douyin-post-review.453798b860cd.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/douyin-post-review.5fb8f5cb74a4.md",
+      "sha256": "be4fdf6cb560caaf7df33aa7431d2218fbdee8884535f29029ae1809497a036b",
+      "bytes": 6911,
+      "git_blob": "5fb8f5cb74a47535dcfc1320b3e31882e6f4cca6",
+      "original_path": "mechanical-video-next-new/docs/douyin-post-review.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/douyin-post-review.5fb8f5cb74a4.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/douyin-post-review.783dcdbf5844.md",
+      "sha256": "2aeb00af76b20c6f34f26f5e71910f30422b6f4b44a415dbfb29d4b9ba64b7ff",
+      "bytes": 8277,
+      "git_blob": "783dcdbf5844a15e9640f7d6405f32c13f8d8873",
+      "original_path": "mechanical-video-next-new/docs/douyin-post-review.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/douyin-post-review.783dcdbf5844.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/douyin-post-review.a1f0f18c61a3.md",
+      "sha256": "329a807eda689f29c44ee29cc60dd684ec61e682c47d7811347610a40097c31d",
+      "bytes": 8747,
+      "git_blob": "a1f0f18c61a36ddbd276a4932aa40e9aaada849f",
+      "original_path": "mechanical-video-next-new/docs/douyin-post-review.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/douyin-post-review.a1f0f18c61a3.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/douyin-post-review.bd9327a4933c.md",
+      "sha256": "9f10305e77cd7b582404958a9e252930e1526febe689fc081f74b788132f4b01",
+      "bytes": 2989,
+      "git_blob": "bd9327a4933cb1e1c46271adede845c70f1041af",
+      "original_path": "mechanical-video-next-new/docs/douyin-post-review.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/douyin-post-review.bd9327a4933c.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/douyin-post-review.cde53a14d86d.md",
+      "sha256": "1c1aa5207d8b7025b4ab83cb344d61070e28dd931a95e13e8535a3de2b6ffc36",
+      "bytes": 9410,
+      "git_blob": "cde53a14d86d06ad923b51e9bece367b43396c7b",
+      "original_path": "mechanical-video-next-new/docs/douyin-post-review.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/douyin-post-review.cde53a14d86d.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/douyin-post-review.f1b41693d05b.md",
+      "sha256": "ba085ce092ded21b5ebc54ee4dbc5ec6b4db143cd34e95fc5306917eb0863515",
+      "bytes": 8966,
+      "git_blob": "f1b41693d05b7f8e65edbb06fe9ffccd320c65d4",
+      "original_path": "mechanical-video-next-new/docs/douyin-post-review.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/douyin-post-review.f1b41693d05b.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/douyin-post-review.fea27e0c5f5a.md",
+      "sha256": "ff664546cc6ea30b2a4142cb00bbb24dc664fdba6c03ccc9313faaba16a19db2",
+      "bytes": 3216,
+      "git_blob": "fea27e0c5f5a631ec999f74e009f9aeea92af06b",
+      "original_path": "mechanical-video-next-new/docs/douyin-post-review.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/douyin-post-review.fea27e0c5f5a.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/plans/operations-growth-review-20261220.0fc2363583cd.md",
+      "sha256": "5b735daae15ba36e77e2d51d5d757e0fcb4120daac1ec16c84b0fa8aa9a6215c",
+      "bytes": 7543,
+      "git_blob": "0fc2363583cd9cdf2c74ffdc753a4db8f17f9c2e",
+      "original_path": "mechanical-video-next-new/docs/plans/operations-growth-review-20261220.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/plans/operations-growth-review-20261220.0fc2363583cd.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.0a7df64e61ef.json",
+      "sha256": "a1a5a850303a81ad684278b40405296d3b00b2d78231418b2a3c2c29982c2a71",
+      "bytes": 104984,
+      "git_blob": "0a7df64e61efbbea75ec3887dfb08be993b50ba5",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.0a7df64e61ef.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.0dacbe0f0753.json",
+      "sha256": "24a7819d90ab8109dfba3bf2d429b7694812d459b5e47870970a4182d918c8a1",
+      "bytes": 149139,
+      "git_blob": "0dacbe0f07539f20de28bed6fe80e3758e375cfe",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.0dacbe0f0753.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.10577fe195ad.json",
+      "sha256": "c6038f8a2b3bbe29729f595d978185d78c45498a50d4e1a4f48d92aea1500c44",
+      "bytes": 117569,
+      "git_blob": "10577fe195ad7814fc50ea131850416e647080c2",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.10577fe195ad.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.189d90c29c0b.json",
+      "sha256": "606b07ef227e9fd4ac32dac6b8a34c488fafed9cc8fc0b5a8f790e6c272c6d87",
+      "bytes": 121759,
+      "git_blob": "189d90c29c0be1b7b62b1c589ede8d5cad6b6499",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.189d90c29c0b.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.2366212aca46.json",
+      "sha256": "062bf79e2b24a5febdda8afa943b639dd8b316aea2b2ca95d1c5cfeb1693e094",
+      "bytes": 107980,
+      "git_blob": "2366212aca46f1bdbdc7f5662da68051937d097c",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.2366212aca46.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.285356f9d332.json",
+      "sha256": "7d068258fb2fc79df292d70bb3f66d95547b65d24f7ae4a0daf11d50b6c012b7",
+      "bytes": 126748,
+      "git_blob": "285356f9d3329345869b019537614aa4fcc798eb",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.285356f9d332.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.28b52919d7f8.json",
+      "sha256": "848730af56338ffc7a6d94a55122c69f4daa1056ec98c92914947d7d6ad2a4f4",
+      "bytes": 108855,
+      "git_blob": "28b52919d7f8b06bb6608e52424fa5619615333a",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.28b52919d7f8.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.30c4d14d5d3c.json",
+      "sha256": "2e27e4f2b8085a17274291b8347a8e822655932206643bfaf1548138a4ea111d",
+      "bytes": 98333,
+      "git_blob": "30c4d14d5d3c62abe081ea6dc457eca6817c4d5e",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.30c4d14d5d3c.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.36c622d4e6bf.json",
+      "sha256": "60c66e8bf28ff1dd5bc40e9064263e6e1b26f09a193cafc15d2b83496527bd97",
+      "bytes": 99980,
+      "git_blob": "36c622d4e6bf476d3c2b2273348c9404c605bdd4",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.36c622d4e6bf.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.3716e43f8d32.json",
+      "sha256": "99ca53013e75ab0a47132be0539e224e810b3628500e3d11a68e9f4db3a93a8e",
+      "bytes": 93970,
+      "git_blob": "3716e43f8d321952947ad22e27929fd84c0fba26",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.3716e43f8d32.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.3d814c3e3bd6.json",
+      "sha256": "991543e5d42c8289d0b2df70ebc57e5d7b76b488ec1b0825775e95876a3240ac",
+      "bytes": 115932,
+      "git_blob": "3d814c3e3bd6a99b33d969f57de7c5aea69fa633",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.3d814c3e3bd6.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.41413a6abc4a.json",
+      "sha256": "fd8f3c528240bbeca92f369900432c905a18337e14699bf4131ec91f42165b99",
+      "bytes": 144179,
+      "git_blob": "41413a6abc4a8b2af2d3452d44a0d8960c89dc63",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.41413a6abc4a.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.420dea0f0b45.json",
+      "sha256": "9c3ff3ca4888def5266588b384f3755b9533176cc18b2149d5c93f57402f03bf",
+      "bytes": 129825,
+      "git_blob": "420dea0f0b45654989fbf6314194719596bacb80",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.420dea0f0b45.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.477392327fe9.json",
+      "sha256": "7752042c6a5a3bf0af719f349840f60a88da5c9d2df4071a144b32c028c1222f",
+      "bytes": 87104,
+      "git_blob": "477392327fe9ea1f589e9d86111528d2c574e3a4",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.477392327fe9.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.5623e133eb75.json",
+      "sha256": "d331f7361052a9afac8608fec2492f3aa0f0b5c2c26c343f984f1d07490250bc",
+      "bytes": 113002,
+      "git_blob": "5623e133eb7568cb31b00a178e3ab0040c4aaa16",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.5623e133eb75.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.5ee6eb808a54.json",
+      "sha256": "3151e89a6f5e82f00d4fda2f82ffe8966d2d83dd86fb9669db1fdda416308eed",
+      "bytes": 143676,
+      "git_blob": "5ee6eb808a5452b4ddfd539faa82f61cc80d858f",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.5ee6eb808a54.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.642a44d4c1ed.json",
+      "sha256": "72ef340708055b5c588c1e5c44a5c48adc8e6ec010b7d9196c49daa6c7c2a357",
+      "bytes": 122678,
+      "git_blob": "642a44d4c1edc5e76bba1773236be0fe58845fee",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.642a44d4c1ed.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.711089c2544d.json",
+      "sha256": "16f24185a7772afd3b036f67504a7ec4ec6fa1cd1a7e97c348833ae9d7435e1e",
+      "bytes": 86978,
+      "git_blob": "711089c2544d8bfc6064b3ddafaee8b0c07c544f",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.711089c2544d.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.7223a0abb1c4.json",
+      "sha256": "e7e460d71ff07930673ee6f8ebe367bd5245b31ed949ac7d10ec13c2addc2f86",
+      "bytes": 104376,
+      "git_blob": "7223a0abb1c4e9133a16df2b644960ea05f49e95",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.7223a0abb1c4.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.74a4e1ab6167.json",
+      "sha256": "474f7927268b21753da1d19f10ec914b12ac3dd9448cc6412d8eee781d69a7ba",
+      "bytes": 118724,
+      "git_blob": "74a4e1ab6167649faf9531698a2dcad33ba66950",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.74a4e1ab6167.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.7cc084206306.json",
+      "sha256": "eb6c86ccfe85e50000c4592622c5729c2e049a022837b53da49265b74aa58c6f",
+      "bytes": 108189,
+      "git_blob": "7cc084206306c4f8285657970a631a360c1c8d52",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.7cc084206306.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.7d4a3e4b0471.json",
+      "sha256": "7f3ceea20db9bd0d6a731db410fa9490f4433c8a2d4eb2afb14866cad8ce1562",
+      "bytes": 119518,
+      "git_blob": "7d4a3e4b0471254681244f854a83fd2ac50d7e9d",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.7d4a3e4b0471.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.82a86ad06dcd.json",
+      "sha256": "f23e1231d4de14f3797749908b5eb8ca273ff5bd5ec227f0950ecfa685384431",
+      "bytes": 152210,
+      "git_blob": "82a86ad06dcdbb922b33f79a3cf946e407b8748e",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.82a86ad06dcd.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.845ecdafcffb.json",
+      "sha256": "9bc645894dd802e758d87ce5d68aef206b6412ccf2490cdf16ac596622c46fe3",
+      "bytes": 110613,
+      "git_blob": "845ecdafcffb4a58f61d3865f7a759c98211d0a9",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.845ecdafcffb.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.8464ebc70dd4.json",
+      "sha256": "33cb0b28699f24b822c428e8753301351e53a60f0c170c89c2cfa829d2c589a2",
+      "bytes": 121685,
+      "git_blob": "8464ebc70dd49a000858969991b8d91931c324e3",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.8464ebc70dd4.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.87223dd27092.json",
+      "sha256": "ba06d6949329c2d9be144833332bda1af572cefc011c65bf8a914d2d3e044f1b",
+      "bytes": 101372,
+      "git_blob": "87223dd27092bf973fc8002ece59d6f126fda99b",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.87223dd27092.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.98c7b9ef5d6d.json",
+      "sha256": "5cb58baa3139fa1c4f4fb2a3b31ad4188532a7298ccb7f77f10e5ba6201baf68",
+      "bytes": 90528,
+      "git_blob": "98c7b9ef5d6df56bf00c7bd610740e9f76bb73d0",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.98c7b9ef5d6d.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.99b4432d6be6.json",
+      "sha256": "89696cbb05ce394e1147431cf2b22b4eb3c6c14cdc94b92994c2d2df3654adc2",
+      "bytes": 123438,
+      "git_blob": "99b4432d6be6173bf09fdd967067e262d1146b93",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.99b4432d6be6.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.9ed6be03a0cd.json",
+      "sha256": "930af5b253331fc56fa1a9bcacb56401d9d9edb3950e34d20ad534fae40affe0",
+      "bytes": 96441,
+      "git_blob": "9ed6be03a0cdee2a43186c38ac470d742735afe6",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.9ed6be03a0cd.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.a133cf9bf9f5.json",
+      "sha256": "c5d08c8fd9944e783eb69e7b43baced3262db93544a5e7a6a423626f5adefa4b",
+      "bytes": 91864,
+      "git_blob": "a133cf9bf9f50a2d28be825e4aca3dfd9c4fedf5",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.a133cf9bf9f5.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.a23b9b84a618.json",
+      "sha256": "2c35cdf0feef699a11247829ca05e4676c7eafa7aad8507e0c1d8772a30850cf",
+      "bytes": 123425,
+      "git_blob": "a23b9b84a618baf4a28771017eb9b23f7cb6f063",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.a23b9b84a618.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.af1d08a1e4b9.json",
+      "sha256": "bb1e8bf473d33d1c8cbd1c04b0a6b90d53b98269243838852c0d55d0b4fe0bd7",
+      "bytes": 93672,
+      "git_blob": "af1d08a1e4b976506a9b5db62de572fbe13ba694",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.af1d08a1e4b9.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.bad177ff47f6.json",
+      "sha256": "7911d0851adf91352b9059713c3ba8636230ca48495fa0969ec3d25434ee90f6",
+      "bytes": 96614,
+      "git_blob": "bad177ff47f6fce1faa042badff76beb64ec29f4",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.bad177ff47f6.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.ca695a9855af.json",
+      "sha256": "7a12ab79770d1beb1b789f9914bb895b23bd1f1da799198488e1909d1904b6e1",
+      "bytes": 117262,
+      "git_blob": "ca695a9855af2651db40dabc1ad40e39eead3b78",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.ca695a9855af.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.da630dbe74ce.json",
+      "sha256": "1c7b041cec4f4fbea5b2d64b8364860869c7a5b9df6bff1606363b67e773bd7f",
+      "bytes": 102798,
+      "git_blob": "da630dbe74cecbf82d11b5b6ae2f052744c6d3a6",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.da630dbe74ce.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.de98d4e3e531.json",
+      "sha256": "5140aeabeaf429e832702d60068dc4546dbed1bf3e4ccb382f7e9a1cc4bb8ce3",
+      "bytes": 112975,
+      "git_blob": "de98d4e3e531c16658f1eb6a44bca258ac4e3b91",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.de98d4e3e531.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.e1ec2c29190b.json",
+      "sha256": "546f028aa529b5041455c0de32670b8b478e6eff8a63a8c01ebbbae1f5b78f12",
+      "bytes": 143175,
+      "git_blob": "e1ec2c29190be44c942857ae8f18a97a879d2e0f",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.e1ec2c29190b.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.e7acc8d57211.json",
+      "sha256": "ee9c2aedd075aa52d0624b952812d1ca98aaa02f6215a1d9d021429f7caca670",
+      "bytes": 102964,
+      "git_blob": "e7acc8d572117ef77943530c0b320263858ffab3",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.e7acc8d57211.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.f238036613e8.json",
+      "sha256": "9289c7297e41117e63dd2a2e4ab3c3fa80827f6abe7c961842452466b4ff90ce",
+      "bytes": 90181,
+      "git_blob": "f238036613e8fc07ef27a5b4ee09fbb0596075cc",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.f238036613e8.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.f46ef7fa1572.json",
+      "sha256": "20fa9ced85f8ae60c852ec18ec82ff3b2cec6060e397caf5ded895103b7dc67e",
+      "bytes": 121746,
+      "git_blob": "f46ef7fa15720ee5b837473c07c7e189f6fd17fd",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.f46ef7fa1572.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.f49d4154a271.json",
+      "sha256": "2a7aae4fad597ddddb847d03c16260f140be4861f159419a865f5a2d054ab7ed",
+      "bytes": 119797,
+      "git_blob": "f49d4154a271c9c3033d916c4660f70b3434bd5c",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.f49d4154a271.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.f8c17a26c528.json",
+      "sha256": "05b77be5897703be6691f5826c0ef9ba252d63d390457f479388e55d89cf9e66",
+      "bytes": 146823,
+      "git_blob": "f8c17a26c528bd2fbd03ea0132f47d841c416fc5",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.f8c17a26c528.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/docs/topics/register.f91fadb69183.json",
+      "sha256": "d98053686a0cfaa81cfb81966eba2e126f34b5067661ded611c572e36f7bc631",
+      "bytes": 120673,
+      "git_blob": "f91fadb691836c06fbcf6ce87d3f089a137c716a",
+      "original_path": "mechanical-video-next-new/docs/topics/register.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/docs/topics/register.f91fadb69183.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/references/creative-cases.17599b5375f7.md",
+      "sha256": "6c0bf7646adf4386070400b7841d26cf1567d89a1f792a2a78d92f122bfb5626",
+      "bytes": 18517,
+      "git_blob": "17599b5375f7f6d20f832632ae3d0ad65b03e5e2",
+      "original_path": "mechanical-video-next-new/references/creative-cases.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/references/creative-cases.17599b5375f7.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/references/creative-cases.1892d8466086.md",
+      "sha256": "14e92e20c6e99f191e06b10d8077b866d9c5413eff1cc67b398f7870f4a4ec00",
+      "bytes": 20885,
+      "git_blob": "1892d8466086ebbf97e1cec136c66149d613a038",
+      "original_path": "mechanical-video-next-new/references/creative-cases.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/references/creative-cases.1892d8466086.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/references/creative-cases.28da67e5bfc7.md",
+      "sha256": "38c9c0b2d17d2288c8358ff7327d9e846fe51c003c3c5bde1df6637fc86315ce",
+      "bytes": 9690,
+      "git_blob": "28da67e5bfc70f0feea218df58f28581de114a75",
+      "original_path": "mechanical-video-next-new/references/creative-cases.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/references/creative-cases.28da67e5bfc7.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/references/creative-cases.334044055a27.md",
+      "sha256": "90da32712adfe4ebe1e101e8008e09aeb8a2d79fef1df471fe4e2e181f63c6e9",
+      "bytes": 11720,
+      "git_blob": "334044055a2754d2ccd54da92cb6759f8710f691",
+      "original_path": "mechanical-video-next-new/references/creative-cases.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/references/creative-cases.334044055a27.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/references/creative-cases.38575675c0fe.md",
+      "sha256": "dc783c0905307a8117827d7ffe1b9da2625a6cecd2404d49b4958420ca16d33a",
+      "bytes": 13440,
+      "git_blob": "38575675c0fe08a9c252ed83912f81fe79db3eb7",
+      "original_path": "mechanical-video-next-new/references/creative-cases.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/references/creative-cases.38575675c0fe.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/references/creative-cases.507222975f6b.md",
+      "sha256": "8597b73fca4256780606c984ad064d2c8ae15f8686a834a63a093e981247313c",
+      "bytes": 19960,
+      "git_blob": "507222975f6b5ef17754aa2db1f065e5a4425190",
+      "original_path": "mechanical-video-next-new/references/creative-cases.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/references/creative-cases.507222975f6b.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/references/creative-cases.54766b20350c.md",
+      "sha256": "7aef1a4ccde24944d972de1d13ccfa5b57c488b5a8b8f0a4ab53eaf75745c0e7",
+      "bytes": 3736,
+      "git_blob": "54766b20350c57c4c25bb2eb86ba7a548036c505",
+      "original_path": "mechanical-video-next-new/references/creative-cases.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/references/creative-cases.54766b20350c.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/references/creative-cases.5f4aa90db6a1.md",
+      "sha256": "eadd7b83cc9189fdc6e44c2edf5afcb2561c4ed988104cc7435762330f840544",
+      "bytes": 12382,
+      "git_blob": "5f4aa90db6a1ca6ff6806c370cd85348605b9099",
+      "original_path": "mechanical-video-next-new/references/creative-cases.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/references/creative-cases.5f4aa90db6a1.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/references/creative-cases.616b01dd2eb9.md",
+      "sha256": "ac32659703ad860c53dff386112d54e287de8e75533a0da57f171efcb72af8a3",
+      "bytes": 14792,
+      "git_blob": "616b01dd2eb9e2e63db45cea26a3b31bc1beb3e4",
+      "original_path": "mechanical-video-next-new/references/creative-cases.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/references/creative-cases.616b01dd2eb9.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/references/creative-cases.893f79cd3e75.md",
+      "sha256": "c80fc68374d3f8e0152bf25545a7723be0d5cfafb2f7fca196f9007719a0e432",
+      "bytes": 12749,
+      "git_blob": "893f79cd3e7567a9aa4a6ea16c433a67272d1846",
+      "original_path": "mechanical-video-next-new/references/creative-cases.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/references/creative-cases.893f79cd3e75.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/references/creative-cases.df24e7153277.md",
+      "sha256": "c7d1e5bd94c943967616912619241a1653e52ba3121bd447f29207e5312a8cbb",
+      "bytes": 20834,
+      "git_blob": "df24e71532770b94e8cef0ffe3dc1786fcb184e6",
+      "original_path": "mechanical-video-next-new/references/creative-cases.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/references/creative-cases.df24e7153277.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video-next-new/references/creative-cases.eafbfa7eb0ea.md",
+      "sha256": "4e10a43ec1e10c09abef83fc81379e0ec7cb75bcf0df640327033fe26e2edb93",
+      "bytes": 4050,
+      "git_blob": "eafbfa7eb0ea16a34d01a1664037d382f34094d1",
+      "original_path": "mechanical-video-next-new/references/creative-cases.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video-next-new/references/creative-cases.eafbfa7eb0ea.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/douyin-20261030/evidence-manifest.3d640604b86e.json",
+      "sha256": "20a87d767f01dbb220d018acfdd4a0d1a43894bc5a2580d971f16fc7141b2501",
+      "bytes": 1954,
+      "git_blob": "3d640604b86e1c675eecab44e2ac176ebd441420",
+      "original_path": "mechanical-video/docs/analytics/douyin-20261030/evidence-manifest.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/douyin-20261030/evidence-manifest.3d640604b86e.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/douyin-20261030/image-post-snapshot.fae7272d5aef.txt",
+      "sha256": "ec123451a50c3f59eef9266fabe74d0dcc83997f2f2ca073e3a656b7ee6eee77",
+      "bytes": 5243,
+      "git_blob": "fae7272d5aef4c594869883b33aa259498ffe813",
+      "original_path": "mechanical-video/docs/analytics/douyin-20261030/image-post-snapshot.txt",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/douyin-20261030/image-post-snapshot.fae7272d5aef.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/douyin-20261030/main-overview-snapshot.d2703dbaa4c5.txt",
+      "sha256": "f0778a6f67d3827063429c0862c825b09a5bc8acfc9b9118822044e2d42e095c",
+      "bytes": 6401,
+      "git_blob": "d2703dbaa4c5fda1cd85772eac33df833a877434",
+      "original_path": "mechanical-video/docs/analytics/douyin-20261030/main-overview-snapshot.txt",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/douyin-20261030/main-overview-snapshot.d2703dbaa4c5.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/douyin-20261030/main-traffic-snapshot.8a1fde6f0ccb.txt",
+      "sha256": "0077117df134d65c5b5c008fa74f411884d1d6fbe952e7360bcac0361c07570d",
+      "bytes": 8909,
+      "git_blob": "8a1fde6f0ccbc62c3f1db6ecea59ead5d475c308",
+      "original_path": "mechanical-video/docs/analytics/douyin-20261030/main-traffic-snapshot.txt",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/douyin-20261030/main-traffic-snapshot.8a1fde6f0ccb.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/douyin-20261030/main-traffic.a8f8e21ae0f7.png",
+      "sha256": "fb4c35ea0e6542e5cb38a675ef8e8342eb3c96e94abac701c840832362114b16",
+      "bytes": 188431,
+      "git_blob": "a8f8e21ae0f74d3e188b59eec2a1ce7643b6f07d",
+      "original_path": "mechanical-video/docs/analytics/douyin-20261030/main-traffic.png",
+      "treatment": "local_media"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/douyin-20261030/operation-snapshot.d0ddb44c2178.txt",
+      "sha256": "de7f25e10ad5d0ea533946fd126e62a525970eac11c05671a2f0110a2c645553",
+      "bytes": 9035,
+      "git_blob": "d0ddb44c217846aa515e89b2b489cafce48462e7",
+      "original_path": "mechanical-video/docs/analytics/douyin-20261030/operation-snapshot.txt",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/douyin-20261030/operation-snapshot.d0ddb44c2178.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/douyin-20261030/retention-tooltips.177ef79bee34.json",
+      "sha256": "2747c4e4486dc093ea397f62c6e9ba154246b877a167a4b553112b719b11bb19",
+      "bytes": 1689,
+      "git_blob": "177ef79bee3444eca8e18b7bee215f8e8f1b9423",
+      "original_path": "mechanical-video/docs/analytics/douyin-20261030/retention-tooltips.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/douyin-20261030/retention-tooltips.177ef79bee34.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/platforms-20261102/douyin-ep03-comments.e83f86d1ff1a.txt",
+      "sha256": "9f2cba1e27e49af583103684ab8d5334dda17e36d392e6a1deab379e5e9de01f",
+      "bytes": 9856,
+      "git_blob": "e83f86d1ff1af5c325a7b1d6f452418f096b92b1",
+      "original_path": "mechanical-video/docs/analytics/platforms-20261102/douyin-ep03-comments.txt",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/platforms-20261102/douyin-ep03-comments.e83f86d1ff1a.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/platforms-20261102/douyin-ep03-detail.21a9920313c2.txt",
+      "sha256": "0993fe7599cab1a030b436a0d3069c261b922a735a04423f0d09f04231e0f44a",
+      "bytes": 5441,
+      "git_blob": "21a9920313c245d020a99b7aac7429fb0defc259",
+      "original_path": "mechanical-video/docs/analytics/platforms-20261102/douyin-ep03-detail.txt",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/platforms-20261102/douyin-ep03-detail.21a9920313c2.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/platforms-20261102/douyin-ep03-traffic.5b62d8fa1706.txt",
+      "sha256": "006a00db4d0e7c612547636d9a8e4fcc0202f8152936f9a1ceaa591f024f72a0",
+      "bytes": 9921,
+      "git_blob": "5b62d8fa17067b697aa1e602e4a2d2cee132b5bc",
+      "original_path": "mechanical-video/docs/analytics/platforms-20261102/douyin-ep03-traffic.txt",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/platforms-20261102/douyin-ep03-traffic.5b62d8fa1706.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/platforms-20261102/douyin-snapshot.78d11dded2e6.txt",
+      "sha256": "8d4536dbcd24f8f9c3a396163f058991452ddfa104e193ff54ab1ae43dc36533",
+      "bytes": 26646,
+      "git_blob": "78d11dded2e68fee6f5e3a73f07b0bb29ba993e9",
+      "original_path": "mechanical-video/docs/analytics/platforms-20261102/douyin-snapshot.txt",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/platforms-20261102/douyin-snapshot.78d11dded2e6.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/platforms-20261102/xiaohongshu-ep03-detail.a2275e482261.txt",
+      "sha256": "f463a216da04ddb54437471704352154c4bd2821e844a42459ce486c860971c0",
+      "bytes": 7264,
+      "git_blob": "a2275e482261a7e6d5960b058a7e4b8c30b583af",
+      "original_path": "mechanical-video/docs/analytics/platforms-20261102/xiaohongshu-ep03-detail.txt",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/platforms-20261102/xiaohongshu-ep03-detail.a2275e482261.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/platforms-20261102/xiaohongshu-snapshot.5912780e34ea.txt",
+      "sha256": "d02bf6c229cf18a89f637d4d68cd3e25cb017d45147d51dd59f675fd37534ffb",
+      "bytes": 13781,
+      "git_blob": "5912780e34ea4000a60c43bbe6f80d0c2a90091a",
+      "original_path": "mechanical-video/docs/analytics/platforms-20261102/xiaohongshu-snapshot.txt",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/platforms-20261102/xiaohongshu-snapshot.5912780e34ea.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/platforms-20261103/MECH_EP01-xhs.31977d55738d.json",
+      "sha256": "09bbfe467c8956c0c833a2d98aaf239c691a35c15c39175842b631fb55d68384",
+      "bytes": 9543,
+      "git_blob": "31977d55738d4c26c56b771875b399ae8eea3cba",
+      "original_path": "mechanical-video/docs/analytics/platforms-20261103/MECH_EP01-xhs.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/platforms-20261103/MECH_EP01-xhs.31977d55738d.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/platforms-20261103/MECH_EP02-xhs.58481c8ebad0.json",
+      "sha256": "59b9ce00074b7fed96aeff4c6eb33c6e4297c621116e60fbd6b694ed3c8bd99f",
+      "bytes": 9541,
+      "git_blob": "58481c8ebad086515114590c93c0e63837a551f5",
+      "original_path": "mechanical-video/docs/analytics/platforms-20261103/MECH_EP02-xhs.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/platforms-20261103/MECH_EP02-xhs.58481c8ebad0.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/platforms-20261103/MECH_EP03-xhs.f96816e6397b.json",
+      "sha256": "72eb608f5b07aa31be0c96847252947810eb0ff701006f5b1edcc3a2757ad796",
+      "bytes": 9549,
+      "git_blob": "f96816e6397b9df0ffb3557e14663964659b2264",
+      "original_path": "mechanical-video/docs/analytics/platforms-20261103/MECH_EP03-xhs.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/platforms-20261103/MECH_EP03-xhs.f96816e6397b.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/platforms-20261103/MECH_EP04-xhs.df2b62e01334.json",
+      "sha256": "51dd6f0e184c7f30827721e2a9f090c8980eef435c0a7cb1bdbc6e98f3040d55",
+      "bytes": 9533,
+      "git_blob": "df2b62e01334a6fd285140bcb6275aa2a6049594",
+      "original_path": "mechanical-video/docs/analytics/platforms-20261103/MECH_EP04-xhs.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/platforms-20261103/MECH_EP04-xhs.df2b62e01334.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/platforms-20261103/MECH_EP05-xhs.57551f887d70.json",
+      "sha256": "96aa169d7883b379540bf593dea66fe87c2d07714214be675d48158139b84e8b",
+      "bytes": 9521,
+      "git_blob": "57551f887d70095137baf5a3952446434dd6bfec",
+      "original_path": "mechanical-video/docs/analytics/platforms-20261103/MECH_EP05-xhs.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/platforms-20261103/MECH_EP05-xhs.57551f887d70.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/platforms-20261103/MECH_EP06-xhs.9c84e34a5924.json",
+      "sha256": "9c3dd57f913efbbf8bae2eebd9ac0af85d8fe06a1fe0529d704bf7960002a378",
+      "bytes": 7302,
+      "git_blob": "9c84e34a5924f088b8e469d823f7a513f95c5e1d",
+      "original_path": "mechanical-video/docs/analytics/platforms-20261103/MECH_EP06-xhs.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/platforms-20261103/MECH_EP06-xhs.9c84e34a5924.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/platforms-20261103/douyin-account.35d74ea59095.json",
+      "sha256": "80134e207385d51d08a034126a32cd59c534dff2af7f2a11fe910ec880917f5a",
+      "bytes": 25745,
+      "git_blob": "35d74ea59095639eb7963791ef0362b3110c2d81",
+      "original_path": "mechanical-video/docs/analytics/platforms-20261103/douyin-account.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/platforms-20261103/douyin-account.35d74ea59095.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/platforms-20261103/douyin-manage.a4926d8396f1.json",
+      "sha256": "e15125e7cbe43f9d601ecb24c2f5aae605b9315b3f918ca50ddc42edc12cf889",
+      "bytes": 27795,
+      "git_blob": "a4926d8396f14da00cae303ba7f8aff370ba6bed",
+      "original_path": "mechanical-video/docs/analytics/platforms-20261103/douyin-manage.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/platforms-20261103/douyin-manage.a4926d8396f1.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/platforms-20261103/summary.ef03c6882461.json",
+      "sha256": "544446d1996d08076ed0344ed62fc9255cb2896f025fded9968a3e2b609be340",
+      "bytes": 10113,
+      "git_blob": "ef03c688246190e2c2be8568d395d9243df52942",
+      "original_path": "mechanical-video/docs/analytics/platforms-20261103/summary.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/platforms-20261103/summary.ef03c6882461.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/platforms-20261103/xiaohongshu-account.a1d79ff44a40.json",
+      "sha256": "886317f701b61b5c1871ac1da71ddca8c7f1a3c76fa02ec61f932c08f6b8699d",
+      "bytes": 12996,
+      "git_blob": "a1d79ff44a4080f68bc2660ff7e1fb8e19594a35",
+      "original_path": "mechanical-video/docs/analytics/platforms-20261103/xiaohongshu-account.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/platforms-20261103/xiaohongshu-account.a1d79ff44a40.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/platforms-20261103/xiaohongshu-cards.06e64da48594.json",
+      "sha256": "72dfc7bbbb112397002ebbaba180ab8e6175ace4f62fe8fe0bd9c305111d1639",
+      "bytes": 1063,
+      "git_blob": "06e64da4859411bb2f87298a093d96af2c94049a",
+      "original_path": "mechanical-video/docs/analytics/platforms-20261103/xiaohongshu-cards.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/platforms-20261103/xiaohongshu-cards.06e64da48594.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/analytics/platforms-20261103/xiaohongshu-manage.d26386378f35.json",
+      "sha256": "e20ea284a86ab49c6e5e3d95fcdaf7779288143174ae2ffc8e0036ab5d57b71f",
+      "bytes": 10377,
+      "git_blob": "d26386378f35cc5d699c0726cd032e8ae74b0a48",
+      "original_path": "mechanical-video/docs/analytics/platforms-20261103/xiaohongshu-manage.json",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/analytics/platforms-20261103/xiaohongshu-manage.d26386378f35.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/production-lessons.4c870a2b3b2e.md",
+      "sha256": "1681d2d8d959ff16ad436dc374bac6b589e7c49f644b26a7e8aab9b3a3bab581",
+      "bytes": 6029,
+      "git_blob": "4c870a2b3b2e290448d9ccf80d8430b26bf4efc7",
+      "original_path": "mechanical-video/docs/production-lessons.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/production-lessons.4c870a2b3b2e.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/production-lessons.7714a555a969.md",
+      "sha256": "0abb968955283cf44f930f3277774865055f53440266dd2832e38d53328bfb7d",
+      "bytes": 7763,
+      "git_blob": "7714a555a969d700b57e7ab66a7f33709969cc55",
+      "original_path": "mechanical-video/docs/production-lessons.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/production-lessons.7714a555a969.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/mechanical-video/docs/production-lessons.f0e8115df6b0.md",
+      "sha256": "f6567c0bcc3463e501050b3ff82b21287198a3981e6124a007b3ea1925f2b5f1",
+      "bytes": 7544,
+      "git_blob": "f0e8115df6b060d6817cf4cf58d2be06afc64d8c",
+      "original_path": "mechanical-video/docs/production-lessons.md",
+      "retained": "operations/observations/historical-revisions/mechanical-video/docs/production-lessons.f0e8115df6b0.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/02_选题池.1b17658d8a4d.md",
+      "sha256": "f03e36947dfbfcfade1948a1d886fde0708a82121fcc8efef6e1315632e413cc",
+      "bytes": 2185,
+      "git_blob": "1b17658d8a4d90ee8f946d4f38a769f0aeaea1dc",
+      "original_path": "xiaohongshu-workflow/02_选题池.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/02_选题池.1b17658d8a4d.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/02_选题池.1dd2b26fb1b7.md",
+      "sha256": "7c1a63c95926178756d781cf35bc1560186303713fa889fe2d9ca3209bea2846",
+      "bytes": 14737,
+      "git_blob": "1dd2b26fb1b7f7ae6ddf454cb5b3a376f51d44e2",
+      "original_path": "xiaohongshu-workflow/02_选题池.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/02_选题池.1dd2b26fb1b7.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/02_选题池.266783816cad.md",
+      "sha256": "510fc7dbb1c1ef6f779e770345713609e0391298ca5b450dd94393900b69553e",
+      "bytes": 9398,
+      "git_blob": "266783816cad91966f430665d6eed31c3c8771f0",
+      "original_path": "xiaohongshu-workflow/02_选题池.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/02_选题池.266783816cad.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/02_选题池.2ac9446294ae.md",
+      "sha256": "1dabecac70e2c7ac46f2c6edc298bf98f926e1d37156f484ff96fd35ebb00c80",
+      "bytes": 45069,
+      "git_blob": "2ac9446294ae1d446e5a2b3497faa8fac344ae82",
+      "original_path": "xiaohongshu-workflow/02_选题池.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/02_选题池.2ac9446294ae.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/02_选题池.4c215fcd9f59.md",
+      "sha256": "55d4ca2e6138d6c1d24b478a7bbec53073b42d8a280b8a4f8bed588d334d7dad",
+      "bytes": 50085,
+      "git_blob": "4c215fcd9f592741087b3b4e2b25e542a23ea818",
+      "original_path": "xiaohongshu-workflow/02_选题池.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/02_选题池.4c215fcd9f59.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/02_选题池.4e42d20f9231.md",
+      "sha256": "c271fad2f7e2b7f6d89a9bd070842e0da06dad1d133bc463fcc45ee0cd4f145c",
+      "bytes": 11196,
+      "git_blob": "4e42d20f9231a0a0f1d838c28f26fcbe52e59608",
+      "original_path": "xiaohongshu-workflow/02_选题池.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/02_选题池.4e42d20f9231.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/02_选题池.9a1b2d21b6f0.md",
+      "sha256": "15980c64eab1210c994e1685baac5b359b2b18fb7d9b3555af92e652e9c9e1b3",
+      "bytes": 4995,
+      "git_blob": "9a1b2d21b6f0e779145a0215437a18e9e6e03141",
+      "original_path": "xiaohongshu-workflow/02_选题池.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/02_选题池.9a1b2d21b6f0.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/02_选题池.dc123ebebb3b.md",
+      "sha256": "219d3f29a8a8d8b5f117364fafef392eb7d908a3b010abc8025f6ea32ae2fdb3",
+      "bytes": 3215,
+      "git_blob": "dc123ebebb3b519ea1709d4d0799cbce61f539e6",
+      "original_path": "xiaohongshu-workflow/02_选题池.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/02_选题池.dc123ebebb3b.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/02_选题池.e69de29bb2d1.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "original_path": "xiaohongshu-workflow/02_选题池.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/02_选题池.e69de29bb2d1.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/03_爆款拆解.538f860b8e53.md",
+      "sha256": "258336e21c9e43735c355a56e8652ff617023c86162fe447ab46c10add4c8193",
+      "bytes": 2772,
+      "git_blob": "538f860b8e53e087204643241cb8aa0ffc2a6fca",
+      "original_path": "xiaohongshu-workflow/03_爆款拆解.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/03_爆款拆解.538f860b8e53.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/03_爆款拆解.6527680e47b8.md",
+      "sha256": "955e0545b4cb34ac3023e5498ea4c47f40b63bea0a5d8cbec6b86ee939f35b81",
+      "bytes": 8361,
+      "git_blob": "6527680e47b8f9a99cd7d85404bf7731e5d71b17",
+      "original_path": "xiaohongshu-workflow/03_爆款拆解.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/03_爆款拆解.6527680e47b8.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/03_爆款拆解.b6c7be6c1430.md",
+      "sha256": "47a9a622977df0fb7c2a3dbc705a064b47ea7a76bd6e31998730b135722896ac",
+      "bytes": 11948,
+      "git_blob": "b6c7be6c1430c720a64876cdf6e5619be781efc5",
+      "original_path": "xiaohongshu-workflow/03_爆款拆解.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/03_爆款拆解.b6c7be6c1430.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/03_爆款拆解.e1a34fdd0f36.md",
+      "sha256": "8a70ddd73f1a5a8c988b3805548f346266d9098e8d2d2f77aaf620220a131aee",
+      "bytes": 832,
+      "git_blob": "e1a34fdd0f367c0bc969dc9ceeda086e37bf7a69",
+      "original_path": "xiaohongshu-workflow/03_爆款拆解.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/03_爆款拆解.e1a34fdd0f36.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/05_数据复盘.1f65bbf4b4fa.md",
+      "sha256": "18abb6e9355943ea9b53e41be5e56e87d51fd140dfe1b253dc2bbfa84157b5ec",
+      "bytes": 841,
+      "git_blob": "1f65bbf4b4fa024cde45a6053f02dacc8d7f919a",
+      "original_path": "xiaohongshu-workflow/05_数据复盘.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/05_数据复盘.1f65bbf4b4fa.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/05_数据复盘.439e04530d00.md",
+      "sha256": "7c4ca2921c6645e969e6a8564288c03f6c704fe4c86925b38789316a98412150",
+      "bytes": 5406,
+      "git_blob": "439e04530d00323a6a1005a19f6964cb88f5ea19",
+      "original_path": "xiaohongshu-workflow/05_数据复盘.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/05_数据复盘.439e04530d00.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/05_数据复盘.5e233fcbf39b.md",
+      "sha256": "2d5c460bcb2034eb305cce5c308f116d7719c7b84a684fd05b50f6117e959b8a",
+      "bytes": 46277,
+      "git_blob": "5e233fcbf39b9ace714ef9c2aac9b571575a93aa",
+      "original_path": "xiaohongshu-workflow/05_数据复盘.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/05_数据复盘.5e233fcbf39b.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/05_数据复盘.6e159d4eab1c.md",
+      "sha256": "0ebba589e5fc0a1085f0fc21cde7b17775e85b4b0793c48cbc1a85c7c903676f",
+      "bytes": 8359,
+      "git_blob": "6e159d4eab1c5a9305b49e03a8b6d909663fe261",
+      "original_path": "xiaohongshu-workflow/05_数据复盘.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/05_数据复盘.6e159d4eab1c.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/05_数据复盘.9605d92ad36c.md",
+      "sha256": "47b754daa39c2cbf83c97a79d8b1998e8ff2cf91b11b496f3995a7dfae48e328",
+      "bytes": 1991,
+      "git_blob": "9605d92ad36c3a06b6df9b319607e2542bf4342d",
+      "original_path": "xiaohongshu-workflow/05_数据复盘.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/05_数据复盘.9605d92ad36c.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/E04-dictionary-20261019.43900ca27026.json",
+      "sha256": "8781c74d1dff2bd7477277185b7cc260ff67e4cc48b6f6dbb995f1ede56da012",
+      "bytes": 683,
+      "git_blob": "43900ca2702626d1800ad9eb918ccd6baf08d8df",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/E04-dictionary-20261019.json",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/E04-dictionary-20261019.43900ca27026.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/E04-history-check-20261019.0637a088a01e.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2,
+      "git_blob": "0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/E04-history-check-20261019.json",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/E04-history-check-20261019.0637a088a01e.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/G01-content-20261020.1627d8f4f920.txt",
+      "sha256": "bacf9c4da9332c19853842076a54506cfb9eb159bbb9eb6906bf2a4446e9b98d",
+      "bytes": 8275,
+      "git_blob": "1627d8f4f920be5beff06f25f46baf77ad277ac5",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/G01-content-20261020.txt",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/G01-content-20261020.1627d8f4f920.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/G01-detail-20261020.1b14be9fdf78.txt",
+      "sha256": "f41ca64a94228b18eeac53176fe2e5c02a97c2599c7cd1a63caddaecd9b5d1c4",
+      "bytes": 6988,
+      "git_blob": "1b14be9fdf789796b7537cf4e2b28b814521c9ae",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/G01-detail-20261020.txt",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/G01-detail-20261020.1b14be9fdf78.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/G01-export-map.2b11de901a62.json",
+      "sha256": "3d0067b968efe7c6cae0ecb5a197e6a96078ee4971c2925351430e829a9ac06d",
+      "bytes": 3403,
+      "git_blob": "2b11de901a62a34436ed0c328c699cc9d02efe54",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/G01-export-map.json",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/G01-export-map.2b11de901a62.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/G01-manager-20261019.44e4e6d560d1.txt",
+      "sha256": "ccf9ad4135fc86d4965173390aa952b86bfde314f90b29916d2644e842cdb86e",
+      "bytes": 9568,
+      "git_blob": "44e4e6d560d1726b7c4dc197e27c214dd83bffcc",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/G01-manager-20261019.txt",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/G01-manager-20261019.44e4e6d560d1.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/G01-public-20261019.91c0d569bda2.txt",
+      "sha256": "e2166288acd9167581b45cdaa97d6a9e9042e788415f35258aa2c0a7f45b1a8d",
+      "bytes": 37482,
+      "git_blob": "91c0d569bda2d89355aa4dfc4b596f440eeecb34",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/G01-public-20261019.txt",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/G01-public-20261019.91c0d569bda2.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/P01-history-check-20261020.85e69be22570.json",
+      "sha256": "945c2896a08ad9a664e2f35f5caf0cbeca39c20ccc6cde7d79d7f4c367e5b31c",
+      "bytes": 5295,
+      "git_blob": "85e69be225703d50e8ecbd6550a617354ae7a210",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/P01-history-check-20261020.json",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/P01-history-check-20261020.85e69be22570.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/P01-history-check-20261020.b3cb5b43bfa4.txt",
+      "sha256": "3d0dd1aa56f01ae41eaf9d6856118b60a0cbe714340993492481be9f5499a8fa",
+      "bytes": 2714,
+      "git_blob": "b3cb5b43bfa4c5e5951af45cc03fe9a8aea0b3bb",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/P01-history-check-20261020.txt",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/P01-history-check-20261020.b3cb5b43bfa4.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/P01-research-20261020.9420a5a01afb.json",
+      "sha256": "ebf3552b6ace0f75d4281b46084dece574c8bcc40275ae58b73114f378ee30e2",
+      "bytes": 1350,
+      "git_blob": "9420a5a01afb6f60838332da416f2b5e90544d4d",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/P01-research-20261020.json",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/P01-research-20261020.9420a5a01afb.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/account-history-20261019.4aef9bd03c0e.json",
+      "sha256": "3d2900a9f590f6ab7146feb62349b253b2af6e7460c9bdc78f613d911f67ea62",
+      "bytes": 15087,
+      "git_blob": "4aef9bd03c0e52461f1004453d55587c84caaf52",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/account-history-20261019.json",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/account-history-20261019.4aef9bd03c0e.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/cases-20261019.4d6df7792962.json",
+      "sha256": "83ef3c25579ad938afb3479fa9ed2d5bf7591f8610dda46ea331ddd005145c02",
+      "bytes": 9446,
+      "git_blob": "4d6df7792962663cb329d696322c83914ee7b200",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/cases-20261019.json",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/cases-20261019.4d6df7792962.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/daily-20261019.37229ec16173.json",
+      "sha256": "3a557618d8a65e188a0ab99bd0e4e4bba4f8d65b4812981d16ca36bf2d259a84",
+      "bytes": 2249,
+      "git_blob": "37229ec161731fa6f6f9b4e8758e811f05c341bf",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/daily-20261019.json",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/daily-20261019.37229ec16173.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/history-backend-20261020.61f12f0fc4eb.txt",
+      "sha256": "84fc0ebb0d8f4f778bc58242391453b1ff4b60b1cc2a65407e62714608a3ca8c",
+      "bytes": 9926,
+      "git_blob": "61f12f0fc4ebdec49c86748327ea18cdaf89bd97",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/history-backend-20261020.txt",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/history-backend-20261020.61f12f0fc4eb.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/history-manager-20261020.77b2a6c6f02c.json",
+      "sha256": "29c096193ed7eec89db421a12e0d9f75e91931ead14443a07d1e8bb034964255",
+      "bytes": 28785,
+      "git_blob": "77b2a6c6f02cd488d7c80763d470e043ef1163c7",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/history-manager-20261020.json",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/history-manager-20261020.77b2a6c6f02c.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/media-export-20261020.3045652cb8bf.json",
+      "sha256": "a68c040ce153ade4ac03b6a9163aa95b9a75405efe86cf4029faffdb26bd6c09",
+      "bytes": 24821,
+      "git_blob": "3045652cb8bfdb3a140e7b474c65c060d0c9609c",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/media-export-20261020.json",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/media-export-20261020.3045652cb8bf.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S01.0087fd4d0e73.txt",
+      "sha256": "eebeb0a1068a33b4de32c4ebd9d9e27e9c8fcb8a799536c720304b6bba726356",
+      "bytes": 60142,
+      "git_blob": "0087fd4d0e73ce0669dab5202ae2568d41db3f62",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/research-610f9002/S01.txt",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S01.0087fd4d0e73.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S02.5555893c30f7.txt",
+      "sha256": "16d76ab40de36eee0e1ecd092fff090754a209f9f6b83a064e795d1bb792f0a4",
+      "bytes": 20199,
+      "git_blob": "5555893c30f763cc33ce48fd215c901e6d953500",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/research-610f9002/S02.txt",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S02.5555893c30f7.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S03.4b4f912d4fb5.txt",
+      "sha256": "49d85c6c21a131b115faeba4c56a372c3a19271140488d8fc15e15e0bc3b299d",
+      "bytes": 16023,
+      "git_blob": "4b4f912d4fb5b9223045f5e191c4bd8b87f8a36c",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/research-610f9002/S03.txt",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S03.4b4f912d4fb5.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S04.d5040a6458e2.txt",
+      "sha256": "c453129025a68d886da945b78b067cade3f28e76a7321bf7efb4faf589daaf23",
+      "bytes": 38730,
+      "git_blob": "d5040a6458e2e16fe30ceaf7179f7b29e2ef6d64",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/research-610f9002/S04.txt",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S04.d5040a6458e2.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S05.f7ad8cb19d75.txt",
+      "sha256": "9bef4e4688894674960ded0ac8ef96833d87fa44a14d32ab19ed2649784551ba",
+      "bytes": 8331,
+      "git_blob": "f7ad8cb19d75229dcdc967f549b9fc0b3eadd268",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/research-610f9002/S05.txt",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S05.f7ad8cb19d75.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S06.6cb636fce686.txt",
+      "sha256": "03f4b95f4f4ede99b2fedd0a7a8dbdc2590c78d14cc86f5b71afb3b02e1bb07c",
+      "bytes": 8331,
+      "git_blob": "6cb636fce686dde851cbade645353b42a1bfcbb2",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/research-610f9002/S06.txt",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S06.6cb636fce686.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S07.185add468fe5.txt",
+      "sha256": "46b055816d91ceb429e14ee8da7a9632130fe3399a468f69ee6cb8bae7305270",
+      "bytes": 8331,
+      "git_blob": "185add468fe5b5e05df10b69bc524c71f1c6e24c",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/research-610f9002/S07.txt",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S07.185add468fe5.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S08.9396f6f03381.txt",
+      "sha256": "611063b2c4a8d8a79fc70683bc9672114d2c9ab4781cdd75a5645ea49e95c271",
+      "bytes": 8285,
+      "git_blob": "9396f6f03381c4fcfac4a81d732433789bcdf948",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/research-610f9002/S08.txt",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S08.9396f6f03381.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S09.334f05de18ea.txt",
+      "sha256": "9293eb7ff730ed31b75371f5418f3c8f57b7792b9f0d8c32dcaabc005461cb13",
+      "bytes": 8331,
+      "git_blob": "334f05de18eafe53d08ce23f789f896dfc829aaa",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/research-610f9002/S09.txt",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S09.334f05de18ea.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S10.6f1e9e4d7d44.txt",
+      "sha256": "aafb40b12e3ec7c8b08164809d4287c4615043ee34fb59627ae0e362a9352d2e",
+      "bytes": 8331,
+      "git_blob": "6f1e9e4d7d44f053f623b16b3e153849f21fd1db",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/research-610f9002/S10.txt",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/S10.6f1e9e4d7d44.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/access-block.ca6a49be2116.png",
+      "sha256": "4161548485ad92bce7e68a084eba13d61d32ed03237fc7e5c0c398cf7ba645fd",
+      "bytes": 52340,
+      "git_blob": "ca6a49be21168e846eea88a94390c85b42c1887d",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/research-610f9002/access-block.png",
+      "treatment": "local_media"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/english-links.9d90d944998c.json",
+      "sha256": "869b711d8b902e6fde63ef1b1e4ad5e265c98b98f9c69c1e3c3e50e9ef3ebd70",
+      "bytes": 3863,
+      "git_blob": "9d90d944998c797459ee713cbf93d72442c6e799",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/research-610f9002/english-links.json",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/english-links.9d90d944998c.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/english-search.8779ef74fb48.txt",
+      "sha256": "8e4ef575279e7a198508f80a8b3404663280141fcfcf5cc37a60d664cc4b5f24",
+      "bytes": 8955,
+      "git_blob": "8779ef74fb48be12f43d1d491a6ffeab1a78ba2d",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/research-610f9002/english-search.txt",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/english-search.8779ef74fb48.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/report.3442caece16a.md",
+      "sha256": "b24c94b09c465c2314fca102fef9fed7513fabde95b76f0180d8def18d976825",
+      "bytes": 2232,
+      "git_blob": "3442caece16a033085653eade99d63e784cf090d",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/research-610f9002/report.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/research-610f9002/report.3442caece16a.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/search-20261019.77fd71eef9f5.json",
+      "sha256": "e90ed1aefe87089619e1c3cb76505aecb93714dafe4673069ff31aa48275749f",
+      "bytes": 9476,
+      "git_blob": "77fd71eef9f5d692a46bcb19d0b53722009dfde7",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/search-20261019.json",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/search-20261019.77fd71eef9f5.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/evidence/weekly-20261019.dc65c86949d2.json",
+      "sha256": "bf5251552fd3969144c9613b63057c9d05f60e703c19aa01f0da1d209327dbc9",
+      "bytes": 14120,
+      "git_blob": "dc65c86949d25bf192418e078238e91333926b03",
+      "original_path": "xiaohongshu-workflow/07_运营/evidence/weekly-20261019.json",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/evidence/weekly-20261019.dc65c86949d2.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/posts.138086b44950.json",
+      "sha256": "36676ddc48a06bf719b31e0e707143baa305ca8349f989b3f77d5998c6051b22",
+      "bytes": 605,
+      "git_blob": "138086b449508af06b60f1d1cd439fd7daef58cd",
+      "original_path": "xiaohongshu-workflow/07_运营/posts.json",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/posts.138086b44950.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/prompts/daily.c9aeb3b6dbeb.md",
+      "sha256": "593bea63e9b6620f6d1a6bcbeb9ac721bfe8acf7523911963d7320a738ca8dd6",
+      "bytes": 2344,
+      "git_blob": "c9aeb3b6dbeb6e6bbc72f9df3ddef0f498637f24",
+      "original_path": "xiaohongshu-workflow/07_运营/prompts/daily.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/prompts/daily.c9aeb3b6dbeb.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/prompts/weekly.3802ec1a09f8.md",
+      "sha256": "947ebce19c1fd7a6d4f96b1c8507974a846626d646e2c9886a6b660b945e9f33",
+      "bytes": 2143,
+      "git_blob": "3802ec1a09f869997497cc27b55f392818dab718",
+      "original_path": "xiaohongshu-workflow/07_运营/prompts/weekly.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/prompts/weekly.3802ec1a09f8.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/prompts/weekly.499d1f99dae2.md",
+      "sha256": "c18a70832cfb4e7f0d940fc1b887324d30d39ac00a969ca53c823dd911c047be",
+      "bytes": 2368,
+      "git_blob": "499d1f99dae21356bbb38a5dbfab77665286e53e",
+      "original_path": "xiaohongshu-workflow/07_运营/prompts/weekly.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/prompts/weekly.499d1f99dae2.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/交付状态.97b25454e38b.md",
+      "sha256": "10caa0fe1899bc286680d19146b0f61d59f4edf92593f2ca30b437d68debcf69",
+      "bytes": 3260,
+      "git_blob": "97b25454e38b462c1d9c09e9b4a88cbbb1e15a2b",
+      "original_path": "xiaohongshu-workflow/07_运营/交付状态.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/交付状态.97b25454e38b.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/交付状态.d2cba570d2f3.md",
+      "sha256": "b5182903e2d6cab541e8c577c38edbb5aafdb962edcb7a622ba08851b5623457",
+      "bytes": 2514,
+      "git_blob": "d2cba570d2f3fc6c06a2208b0bd78f8cf46b836b",
+      "original_path": "xiaohongshu-workflow/07_运营/交付状态.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/交付状态.d2cba570d2f3.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/交付状态.f39bb4cc4693.md",
+      "sha256": "ca2fb26ae4ad64c5af998f5aca021eeb2e099294a9b82a64b9da5d1fa2179c73",
+      "bytes": 17742,
+      "git_blob": "f39bb4cc469353bca71defba9c1e40bd5a8fd8ea",
+      "original_path": "xiaohongshu-workflow/07_运营/交付状态.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/交付状态.f39bb4cc4693.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/四周排期.33cafc5efd49.md",
+      "sha256": "b17fe663c8099cc6a3ad9a03060c5fffff9e7be32f7bfbb6aa4acbed838aded2",
+      "bytes": 3939,
+      "git_blob": "33cafc5efd49a356656e1bb008875fad8352771d",
+      "original_path": "xiaohongshu-workflow/07_运营/四周排期.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/四周排期.33cafc5efd49.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/四周排期.369e56c18d45.md",
+      "sha256": "4baf800c3d08eaedbc28372219d77eddd8013540e70569301050f0f763da1131",
+      "bytes": 1771,
+      "git_blob": "369e56c18d45f910a9a257c96e6cd207d57dad99",
+      "original_path": "xiaohongshu-workflow/07_运营/四周排期.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/四周排期.369e56c18d45.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/四周排期.ab96b4508502.md",
+      "sha256": "87be2894435aa27589b87527e4f2980d8298db0cc0e55dbaa4870d78ac145022",
+      "bytes": 3906,
+      "git_blob": "ab96b45085024b4ca4d09b2f20af502988cbb178",
+      "original_path": "xiaohongshu-workflow/07_运营/四周排期.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/四周排期.ab96b4508502.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/执行手册.17f44ebed6a4.md",
+      "sha256": "7a5fb2e30bc782ca191a72affb635d7e6ce269e9ccc3d51eedfcb250b0f27626",
+      "bytes": 4130,
+      "git_blob": "17f44ebed6a4269f890e5ff35bbda4bd60786ba9",
+      "original_path": "xiaohongshu-workflow/07_运营/执行手册.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/执行手册.17f44ebed6a4.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/versions/xiaohongshu-workflow/07_运营/执行手册.d2013af91e3f.md",
+      "sha256": "e7f0aada148e4d0d1a81461a3b151c9fc7c63fb1d39509aaa296678ce696a5d2",
+      "bytes": 4534,
+      "git_blob": "d2013af91e3f9c4d744c0376869d8cbf0eacbad2",
+      "original_path": "xiaohongshu-workflow/07_运营/执行手册.md",
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/07_运营/执行手册.d2013af91e3f.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261208-stable-breakout/bridge-experiment-receipt.json",
+      "sha256": "a0ccbdd23c7b3c86a2637d44a25d0fcac75d02c915978ce757e907da98558ea2",
+      "bytes": 71983,
+      "retained": "operations/research/historical/20261208-stable-breakout/bridge-experiment-receipt.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261208-stable-breakout/douyin-corexy-comments.json",
+      "sha256": "45cb625096b41df3321a026a7449c7e3731ecccb46c31c1f59659c4a19a33dbe",
+      "bytes": 1860,
+      "retained": "operations/research/historical/20261208-stable-breakout/douyin-corexy-comments.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261208-stable-breakout/douyin-history-read.json",
+      "sha256": "38520ffe3f260a4b85b424d0995de16f8e5342776c0c865c2493adae5e2fdcca",
+      "bytes": 177318,
+      "retained": "operations/research/historical/20261208-stable-breakout/douyin-history-read.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261208-stable-breakout/external-public-work-pages.json",
+      "sha256": "fac3fa9c65f6b2f0aa0198c70bbc1dab1cd5ada6cbd851814e7eef2e1e926d28",
+      "bytes": 29721,
+      "retained": "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261208-stable-breakout/historical-media.json",
+      "sha256": "7007a668745fe261eb53a7ace950019d9c6f586a57d5e9e6257e00da1ab98de8",
+      "bytes": 3614,
+      "retained": "operations/research/historical/20261208-stable-breakout/historical-media.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261208-stable-breakout/platform-read.json",
+      "sha256": "dbab63a090cafbafbd5216fc3a7c8e9f4bc74d6587ed8806cc7e70d3c382f8c6",
+      "bytes": 4069,
+      "retained": "operations/research/historical/20261208-stable-breakout/platform-read.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261208-stable-breakout/washer-experiment-receipt.json",
+      "sha256": "2497f0668c7dff7002032f2253b11cbd0761cce946562953d59b2dd32c227a09",
+      "bytes": 72677,
+      "retained": "operations/research/historical/20261208-stable-breakout/washer-experiment-receipt.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261208-stable-breakout/xiaohongshu-history-read.json",
+      "sha256": "09a1e543ca12dba0935f73962532f641311b8d1395c70b7af5871e52dd26fe9e",
+      "bytes": 30096,
+      "retained": "operations/research/historical/20261208-stable-breakout/xiaohongshu-history-read.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/bili-clicks.json",
+      "sha256": "4651784cbbcd8cf0193cd6f243578e5dc42a385a4dff93afaeb15e9b7d7e5218",
+      "bytes": 24720,
+      "retained": "operations/research/historical/20261210-next-episode/bili-clicks.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/bili-explainer.json",
+      "sha256": "14ed96014cf5fd8bd28ab4719814723d74aab64608f34c80f5e4311881e3377e",
+      "bytes": 13892,
+      "retained": "operations/research/historical/20261210-next-episode/bili-explainer.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/bili-nozzle.json",
+      "sha256": "a9d5e439b87cdf4702bc06fb42f7c1716b2453680df7588e8c32d465e41c2280",
+      "bytes": 14470,
+      "retained": "operations/research/historical/20261210-next-episode/bili-nozzle.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/bili-ordinary.json",
+      "sha256": "a74aef964b07e7a693cf2c4f18627ca1fbed8acd585380888bd9da57944b0429",
+      "bytes": 23343,
+      "retained": "operations/research/historical/20261210-next-episode/bili-ordinary.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/douyin-observations.json",
+      "sha256": "8967199c6886ba1ff0253c693931ad192e26bff0a160df73e6d6a5e93142f1ce",
+      "bytes": 3853,
+      "retained": "operations/research/historical/20261210-next-episode/douyin-observations.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/dy-account.json",
+      "sha256": "c627ee67214c2dd3a4c868c3ea0c3b0fe9cc1087863471c403f3a0dff37576ce",
+      "bytes": 1915,
+      "retained": "operations/research/historical/20261210-next-episode/dy-account.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/dy-cd.json",
+      "sha256": "793c72a3dca19f2d8c736cacf5d922fb3243e469a5e9165afdad684b11dd2525",
+      "bytes": 1144,
+      "retained": "operations/research/historical/20261210-next-episode/dy-cd.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/dy-content-list.json",
+      "sha256": "2484715a42095388f5061b55b486d95e7db9e297d36f22bb3228b2398fe12cb6",
+      "bytes": 1629,
+      "retained": "operations/research/historical/20261210-next-episode/dy-content-list.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/dy-content.json",
+      "sha256": "ae0f0a53ecfaf005f8c914d7155c84f89c7b7c6b3a1a20c58a256b5089ef0fa2",
+      "bytes": 1629,
+      "retained": "operations/research/historical/20261210-next-episode/dy-content.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/dy-drinking-bird.json",
+      "sha256": "528cfd846555bbdc4e2ea860b824970d2ed50553b566d04ef81c92538a14df1d",
+      "bytes": 1440,
+      "retained": "operations/research/historical/20261210-next-episode/dy-drinking-bird.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/dy-fresh.json",
+      "sha256": "51176290bf5ebb443d5144f22ca76b59010c2b5e352f0b6f41ad4012d967d8e5",
+      "bytes": 347,
+      "retained": "operations/research/historical/20261210-next-episode/dy-fresh.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/dy-manage.json",
+      "sha256": "e3369a25e77ebc584d6bb06473e9ebf1b9bc66a80d1bc528e83bb77898119274",
+      "bytes": 7701,
+      "retained": "operations/research/historical/20261210-next-episode/dy-manage.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/dy-nozzle.json",
+      "sha256": "79b2c399bdd9c91a8f707a7ae61602f58b028e850e76c1db2c58fc589816cfe6",
+      "bytes": 15091,
+      "retained": "operations/research/historical/20261210-next-episode/dy-nozzle.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/dy-publication-check.json",
+      "sha256": "ce51adfa22d531a3d69c86d9ab8cb82639e335b01ef06cb9fc724af0dd424fee",
+      "bytes": 7700,
+      "retained": "operations/research/historical/20261210-next-episode/dy-publication-check.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/dy-washer.json",
+      "sha256": "493294558929407f28032a69a8caec7a5932d141e1abe22243612d3926d6c2b2",
+      "bytes": 1448,
+      "retained": "operations/research/historical/20261210-next-episode/dy-washer.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/dy-works.json",
+      "sha256": "ea30ad0a49d658fda77bce8d024a1f67346625174431ecabc260f6b4322aa01b",
+      "bytes": 292,
+      "retained": "operations/research/historical/20261210-next-episode/dy-works.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/g-source.json",
+      "sha256": "3f3c6bfd3d8876c9e5e71dd43b6542029dd7691fb8502bbb5cd1cac4120bfc35",
+      "bytes": 33266,
+      "retained": "operations/research/historical/20261210-next-episode/g-source.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/hows.json",
+      "sha256": "2df647837800622bde723039d065bc91dfcaf92f316e6e56d1dfdb3e0e4a32c3",
+      "bytes": 7857,
+      "retained": "operations/research/historical/20261210-next-episode/hows.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/husky.json",
+      "sha256": "0995f87d749bb4cedcce7c4a501caedd99119904b1a08c62ba23c4bc16660a1b",
+      "bytes": 22238,
+      "retained": "operations/research/historical/20261210-next-episode/husky.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/review.md",
+      "sha256": "9c25009440071ac2ac09e825fd0b78bdadbfded76bfa6b350061eebddb959858",
+      "bytes": 2978,
+      "retained": "operations/research/historical/20261210-next-episode/review.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/xhs-account.json",
+      "sha256": "806b2c08c231acc86950d29b2bc1bec932515b9bb4d92f3397193f4fc0e42369",
+      "bytes": 2494,
+      "retained": "operations/research/historical/20261210-next-episode/xhs-account.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/xhs-manage.json",
+      "sha256": "871219e35dc926cb68ab50d0fd6fc94564fcea567e0edab961db0403e3cbca7e",
+      "bytes": 1257,
+      "retained": "operations/research/historical/20261210-next-episode/xhs-manage.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/xhs-publication-check.json",
+      "sha256": "d0ec1a0f503c505632d4cd232d95659cfff39b4db92d5d34ced4a22d3ed8f68c",
+      "bytes": 1272,
+      "retained": "operations/research/historical/20261210-next-episode/xhs-publication-check.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261210-next-episode/yt-nozzle.json",
+      "sha256": "3041e61f881b2e413d8a6b1bbaea2f4bd882416a4f14fbf13a4c8294edcab80a",
+      "bytes": 26248,
+      "retained": "operations/research/historical/20261210-next-episode/yt-nozzle.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261211-experiment-start/douyin-detail-early.txt",
+      "sha256": "8b97616bd619e376fc2d9b81db297588f654564eed6a0e7c8449985a3c6c6ebd",
+      "bytes": 6103,
+      "retained": "operations/research/historical/20261211-experiment-start/douyin-detail-early.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261211-experiment-start/douyin-early-followup.json",
+      "sha256": "35695f63de2b8b428156d4623185f90f811e286e88f5c4b359765584e86b22f1",
+      "bytes": 685,
+      "retained": "operations/research/historical/20261211-experiment-start/douyin-early-followup.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261211-experiment-start/douyin-manage-refresh.txt",
+      "sha256": "9a4bb088336ad71e7098a2d268743363e0ac56fa8ae75c9d72d1ccd20ef2f7ab",
+      "bytes": 7070,
+      "retained": "operations/research/historical/20261211-experiment-start/douyin-manage-refresh.txt",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/20261211-experiment-start/light-in-water.json",
+      "sha256": "a8b436dd7a898c2c91fb8806bd8556965f9a2a810810f5f935d3eb1028ce836d",
+      "bytes": 1211,
+      "retained": "operations/research/historical/20261211-experiment-start/light-in-water.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/004c6a36e0fbe2df1bef06811b4470d6e088563368c2c91c748eefe8a0a73136.json",
+      "sha256": "bc4cccc736017578a79079da29747293965022797385c83fb38624395ea81658",
+      "bytes": 11720,
+      "retained": "operations/research/historical/topic-discovery/batches/004c6a36e0fbe2df1bef06811b4470d6e088563368c2c91c748eefe8a0a73136.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/027deaa771dec74b2c5259b90b837ca3fb044e83affceb6a7012eb7741b4ce2c.json",
+      "sha256": "268c3bfe7994702926a6c0b8f486692e0a66a3db7620d1a90acd6746eafe9e60",
+      "bytes": 4860,
+      "retained": "operations/research/historical/topic-discovery/batches/027deaa771dec74b2c5259b90b837ca3fb044e83affceb6a7012eb7741b4ce2c.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/0c127095d8450290f20d763de6f396cdd9d1c08ed612e1e2313152be641c4e77.json",
+      "sha256": "a6da2b7b6e156b4e0e5f759fe1e729fa68dbe72f9e9f5f1278adb511adb7fd98",
+      "bytes": 7082,
+      "retained": "productions/light-in-water/discovery-receipt.json",
+      "treatment": "identical_tracked_file",
+      "retained_in_source_archive": "operations/archive/mechanical-video-next-new/productions/light-in-water/discovery-receipt.json"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/213647b1c934e96f6389803faabaa924f546b461df2f357480963da20df3b655.json",
+      "sha256": "11df916ec463b668ce00381835729fd80c0d17f6dfc89e7937118f32507debb2",
+      "bytes": 7898,
+      "retained": "operations/research/historical/topic-discovery/batches/213647b1c934e96f6389803faabaa924f546b461df2f357480963da20df3b655.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/27be5bf18b851c8c6201940bb71c397e8ccb10cae56cf91af8518160b401de9c.json",
+      "sha256": "8b8850a697df986694c7b1d2cbc56e9a6c18e9648fffd674083e821c17c8ee77",
+      "bytes": 642,
+      "retained": "operations/research/historical/topic-discovery/batches/27be5bf18b851c8c6201940bb71c397e8ccb10cae56cf91af8518160b401de9c.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/3774870988f2a19f0b67fe8d08371622307f06172037729baaba650cd5e43a4b.json",
+      "sha256": "fe4546dfa38f5131dff71ae888ef672b521b3d1341ffefa6dc8addb9aea025f9",
+      "bytes": 703,
+      "retained": "operations/research/historical/topic-discovery/batches/3774870988f2a19f0b67fe8d08371622307f06172037729baaba650cd5e43a4b.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/37e5298e58e6c5720d8a942b1c286d50eee2bdaaaf556e52f47ee436888fee1d.json",
+      "sha256": "6b4a5e8b40ea5560c4d95186a7de902f244a4932608db6e5bde7e807b88c6004",
+      "bytes": 4575,
+      "retained": "productions/tt02-gear-pair/discovery.json",
+      "treatment": "identical_tracked_file",
+      "retained_in_source_archive": "operations/archive/mechanical-video-next-new/productions/tt02-gear-pair/discovery.json"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/40a9a328c4e35136f8e91deb212f5e5cd1d356f2b23ecb3aef89ac2e4e2cd39e.json",
+      "sha256": "8b81dfeecdc1576c428cf243cd833ce79f03e62ee24b447fe965a76e4e963c8d",
+      "bytes": 933,
+      "retained": "operations/research/historical/topic-discovery/batches/40a9a328c4e35136f8e91deb212f5e5cd1d356f2b23ecb3aef89ac2e4e2cd39e.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/41050f101ffc0b2208f8503ca946c7198618c5cf979e57f82c05d021e9b7f6e3.json",
+      "sha256": "73507fedab585c060fe8b98a5eb16a2ad3ac7f29545a9e3589e8737625072ea4",
+      "bytes": 5844,
+      "retained": "productions/rail-wheelset/discovery-receipt.json",
+      "treatment": "identical_tracked_file",
+      "retained_in_source_archive": "operations/archive/mechanical-video-next-new/productions/rail-wheelset/discovery-receipt.json"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/72fad39bd8473725fbf7828370f175e2d5d049215bc18033bad8351918014203.json",
+      "sha256": "9a45a1ece94d5a2d917ed0607cdac11c6796f4ecb9950ae9bed1b9e3454b27c7",
+      "bytes": 15537,
+      "retained": "operations/research/historical/topic-discovery/batches/72fad39bd8473725fbf7828370f175e2d5d049215bc18033bad8351918014203.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/90ab7baada411cf72740dc391e02e1fde64bb1a71356dd7fbc96c0cf348123c7.json",
+      "sha256": "0d64cfd3d9afe793cd739eec73e4d671a52e52b6940bbf4d8a474419888c2ed9",
+      "bytes": 9037,
+      "retained": "productions/elevator-counterweight/discovery-receipt.json",
+      "treatment": "identical_tracked_file",
+      "retained_in_source_archive": "operations/archive/mechanical-video-next-new/productions/elevator-counterweight/discovery-receipt.json"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/9d3b85a3444b10154a7181720d977ca8a569b1db3ded262ca00bb8fc2d70e7d8.json",
+      "sha256": "b983fae41422ec3eadd5f22d92bdf1f416531fe0453676f6f5db53e1bd1408c7",
+      "bytes": 647,
+      "retained": "operations/research/historical/topic-discovery/batches/9d3b85a3444b10154a7181720d977ca8a569b1db3ded262ca00bb8fc2d70e7d8.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/9e832bb4f5c1043c21d239512d29cca9e5cd46c6b4630be7d3605b01faaa9a56.json",
+      "sha256": "dbf2805683e335470eba73c3a845586ca5e45242c2ff79084c52e2ca935b70d6",
+      "bytes": 1094,
+      "retained": "productions/swashplate/discovery.json",
+      "treatment": "identical_tracked_file",
+      "retained_in_source_archive": "operations/archive/mechanical-video-next-new/productions/swashplate/discovery.json"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/a3f2da0b26b921e69058eced60c16bd72762040d91bc1b5f9cdb6073be902ff5.json",
+      "sha256": "a5302fa5862aeaef47a1dbb0897e52a2708080dd05cc9d040d455b54676570c8",
+      "bytes": 4860,
+      "retained": "productions/washer-balance/discovery-receipt.json",
+      "treatment": "identical_tracked_file",
+      "retained_in_source_archive": "operations/archive/mechanical-video-next-new/productions/washer-balance/discovery-receipt.json"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/a63d9035eb9b9469feefacf475b81f23e9e072d60cbd57d10bbd3ab5b2171a73.json",
+      "sha256": "b4c651fe0fcc08a356e337a2052f7ced8c1427d3cb56170b92ddfdf358fdaf4c",
+      "bytes": 6918,
+      "retained": "operations/research/historical/topic-discovery/batches/a63d9035eb9b9469feefacf475b81f23e9e072d60cbd57d10bbd3ab5b2171a73.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/a6cb8ea318b73eb7a4641827bf0a36429af007dd97005e1bc71db1e9692a8fcc.json",
+      "sha256": "c60041d72be589e874a5bce6b20472b28ddc26a38b1d6b31c30e8498d2cae0a5",
+      "bytes": 12294,
+      "retained": "operations/research/historical/topic-discovery/batches/a6cb8ea318b73eb7a4641827bf0a36429af007dd97005e1bc71db1e9692a8fcc.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/a8fc39c3f955e6e042863c542595e4de845d5d54c7ba1b7a84a555ca46bb752f.json",
+      "sha256": "153ec35c9df73ea86b2e07f90991e171b40dd2d66d1690cc6fb3edd5f8b80ed1",
+      "bytes": 15316,
+      "retained": "operations/research/historical/topic-discovery/batches/a8fc39c3f955e6e042863c542595e4de845d5d54c7ba1b7a84a555ca46bb752f.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/aaecb7663d57530fc55bae6a39644faf0ddcdb7f3392f6a86b6f56187e8f5bdb.json",
+      "sha256": "c2325ea55fa7bec487194054256223c42c6d40655e3ffe38d8c8eff5e314a613",
+      "bytes": 4476,
+      "retained": "productions/fuel-nozzle-autostop/discovery-receipt.json",
+      "treatment": "identical_tracked_file",
+      "retained_in_source_archive": "operations/archive/mechanical-video-next-new/productions/fuel-nozzle-autostop/discovery-receipt.json"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/b1b7dd7ef5a9dea6e20d54405483d8b7f8356faa7cb8df274afe92234f93db41.json",
+      "sha256": "f0147293b9a09fc543ec663e0b89d8b71c43dda1fddcbb41e1854f5896836fe8",
+      "bytes": 15537,
+      "retained": "operations/research/historical/topic-discovery/batches/b1b7dd7ef5a9dea6e20d54405483d8b7f8356faa7cb8df274afe92234f93db41.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/bdaef10347232f047d8a79ee28cd5f69bfff3a906637c1470e18eb313112c5ac.json",
+      "sha256": "ba0c42bd1c1ef5afefab53895e71e0c5536aa6ad4d994d7626f0d4b06f5f1f96",
+      "bytes": 1098,
+      "retained": "productions/scroll-compressor/discovery.json",
+      "treatment": "identical_tracked_file",
+      "retained_in_source_archive": "operations/archive/mechanical-video-next-new/productions/scroll-compressor/discovery.json"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/browser-capture.json",
+      "sha256": "153ec35c9df73ea86b2e07f90991e171b40dd2d66d1690cc6fb3edd5f8b80ed1",
+      "bytes": 15316,
+      "retained": "operations/research/historical/topic-discovery/batches/a8fc39c3f955e6e042863c542595e4de845d5d54c7ba1b7a84a555ca46bb752f.json",
+      "treatment": "identical_tracked_file"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/browser-latest.json",
+      "sha256": "c0eb3e4ffa4027fd499566c839f4c06e50b55ddb4d991c43fd421b23d2fda920",
+      "bytes": 777,
+      "retained": "operations/research/historical/topic-discovery/batches/browser-latest.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/c60f99b14346b143e7f2650958b6640e7e8a7d2f3c06c2d392415a1c6bc5b0d7.json",
+      "sha256": "8aac1d25a1c22490e368a4c1fe9fddaa525e510ded9e68dbced97033a5e5dc41",
+      "bytes": 658,
+      "retained": "operations/research/historical/topic-discovery/batches/c60f99b14346b143e7f2650958b6640e7e8a7d2f3c06c2d392415a1c6bc5b0d7.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/d8a0e9888404f88817f74eee3190fb9ac73ca855812fe5395c9575733c04613b.json",
+      "sha256": "f010c988c58406485d90500ef3339ed855b0f21a7e7d924632b4763e5c37a9b7",
+      "bytes": 23088,
+      "retained": "productions/candy-glass/discovery-receipt.json",
+      "treatment": "identical_tracked_file",
+      "retained_in_source_archive": "operations/archive/mechanical-video-next-new/productions/candy-glass/discovery-receipt.json"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/d9502adb28cc4af07779ed6a464494cdc3d9e18555fddf99cfaac4b5aa525fa7.json",
+      "sha256": "d07ecadd60728df6a0efae4e074e3b9686c131e5e6f9d38194fc7ceeed6cc11e",
+      "bytes": 718,
+      "retained": "operations/research/historical/topic-discovery/batches/d9502adb28cc4af07779ed6a464494cdc3d9e18555fddf99cfaac4b5aa525fa7.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/db8851126e212ba2d7ecdaa730c4f5cafeeec63c0f992c2f4c72bd89880c2e2f.json",
+      "sha256": "98d91ed0a3be4b1b56d40fa6d6128317825f3beed5fef8ddf80f3d8bf18650ed",
+      "bytes": 9037,
+      "retained": "productions/elevator-counterweight/signal-receipt.json",
+      "treatment": "identical_tracked_file",
+      "retained_in_source_archive": "operations/archive/mechanical-video-next-new/productions/elevator-counterweight/signal-receipt.json"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/eccf5f479b283dd7bf09b36a579444439dcd362242ad2578abacac3aa343f932.json",
+      "sha256": "3fb258eaf6284f5dc23d64a8626bdaad3c7abe552ee25929d99191f4629cbe6b",
+      "bytes": 635,
+      "retained": "operations/research/historical/topic-discovery/batches/eccf5f479b283dd7bf09b36a579444439dcd362242ad2578abacac3aa343f932.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/f1db7eebd6143207a8fc06fbc8554bfc42c986ccf84ec7dda40c80215dedaadc.json",
+      "sha256": "785ffc6aec6df626270e72778573e9661632bd9b07e6c03ad619a688228f1b29",
+      "bytes": 712,
+      "retained": "operations/research/historical/topic-discovery/batches/f1db7eebd6143207a8fc06fbc8554bfc42c986ccf84ec7dda40c80215dedaadc.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/breaker-account-20261207.json",
+      "sha256": "67cdbd62b08e303741022bc3b13f0ed9b24afca2daf025d48fa1a20d29d06dab",
+      "bytes": 1784,
+      "retained": "operations/research/historical/topic-discovery/breaker-account-20261207.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/breaker-account-evidence.json",
+      "sha256": "05116972825240bd76c0137833a1f14aae77a6221cc9d08435f5477ad2fbb448",
+      "bytes": 5224,
+      "retained": "operations/research/historical/topic-discovery/breaker-account-evidence.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/breaker-discovery-input.json",
+      "sha256": "2c4eff61295e795ce459a1db5be2bb75f015d7bc03a78d62614e5674b81819fd",
+      "bytes": 933,
+      "retained": "operations/research/historical/topic-discovery/breaker-discovery-input.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/breaker-search-20261207.json",
+      "sha256": "a94a99c68eae634ed0611b5d00ab0edc662331a3a2b4bd81ca2096c2d2a6343c",
+      "bytes": 12638,
+      "retained": "operations/research/historical/topic-discovery/breaker-search-20261207.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/breaker-selected.json",
+      "sha256": "18c660f9146c89dfe955f38bf200d4a203f77f9d01bca99598654391a2c71c09",
+      "bytes": 696089,
+      "retained": "operations/research/historical/topic-discovery/breaker-selected.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/breaker-xhs-20261207.json",
+      "sha256": "47d82ecaea3d499783f7d9edcfc2a16d48fdd05a7b50bf31cb49e1216e9a385f",
+      "bytes": 1262,
+      "retained": "operations/research/historical/topic-discovery/breaker-xhs-20261207.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/browser-import-formal.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "retained": "operations/observations/historical-revisions/xiaohongshu-workflow/02_选题池.e69de29bb2d1.md",
+      "treatment": "identical_tracked_file"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/creator-featured.json",
+      "sha256": "86f82d00c04f97dd4b3dee1e66dae1c926550977c42e5608c1871eb84e6808d1",
+      "bytes": 4476,
+      "retained": "operations/research/historical/topic-discovery/creator-featured.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/creator-home.json",
+      "sha256": "7e0f7254ddcee1481564ef0563f7a475de921fe0fcb88e27692d6dc4ee917b3a",
+      "bytes": 22040,
+      "retained": "operations/research/historical/topic-discovery/creator-home.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/creator-hot-full.json",
+      "sha256": "908f8e0fc2d3b2cd99411e2e6e47f180a514fb49dac21e92fe93c039e0e926b2",
+      "bytes": 10972,
+      "retained": "operations/research/historical/topic-discovery/creator-hot-full.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/creator-hot-list.json",
+      "sha256": "01391b3d029a31017ab0aecadc81699df2a0831bc9436991bc1dc5bc1c2639a8",
+      "bytes": 23314,
+      "retained": "operations/research/historical/topic-discovery/creator-hot-list.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/creator-related-search.json",
+      "sha256": "dc281b3761724076dcb7d88a9fd204bc941770644ce6287617667c7cce060df4",
+      "bytes": 4016,
+      "retained": "operations/research/historical/topic-discovery/creator-related-search.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/creator-services.json",
+      "sha256": "cea530c50299391e850bc101b6984dcb2a57cb7c2c27ce8c7903ba7115600757",
+      "bytes": 22638,
+      "retained": "operations/research/historical/topic-discovery/creator-services.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/douyin-index.json",
+      "sha256": "76aa66a8c5968a4b6685c6a881035c2cda7d66d458ba54a21ad4e44c98df4d66",
+      "bytes": 16156,
+      "retained": "operations/research/historical/topic-discovery/douyin-index.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/douyin-public-wind.json",
+      "sha256": "0c0608e3cca96823e48174f6b136535285a9ae993bdf51b4241c435498134c97",
+      "bytes": 24368,
+      "retained": "operations/research/historical/topic-discovery/douyin-public-wind.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/experiment-report.md",
+      "sha256": "1d958ece80bc7e4d2844e45cd2c1271c5a142ab0fce8e1360a4819ac96b1225f",
+      "bytes": 10032,
+      "retained": "operations/research/historical/topic-discovery/experiment-report.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/first-formal.json",
+      "sha256": "c48d40e50c47ab097a0f4f88a5468dd4e8a44d3b4e5fc586a32f21196fe1d768",
+      "bytes": 765408,
+      "retained": "operations/research/historical/topic-discovery/first-formal.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/fuel-nozzle-autostop-production-20261210.json",
+      "sha256": "785ffc6aec6df626270e72778573e9661632bd9b07e6c03ad619a688228f1b29",
+      "bytes": 712,
+      "retained": "operations/research/historical/topic-discovery/batches/f1db7eebd6143207a8fc06fbc8554bfc42c986ccf84ec7dda40c80215dedaadc.json",
+      "treatment": "identical_tracked_file"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/history/4e92a0a114dbac4104411136ceee1e4d2c3739fbd2cafeee1628481214739ffd.json",
+      "sha256": "148731724fb61cfb90e0a10b75d915b7d670f145d114b2a9a0b772b829566941",
+      "bytes": 681,
+      "retained": "operations/research/historical/topic-discovery/history/4e92a0a114dbac4104411136ceee1e4d2c3739fbd2cafeee1628481214739ffd.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/mobile-and-web-formal.json",
+      "sha256": "ec66401ddeef7cdc0f3dd695ad22c1c0d86011a3f32de49750e4ecd4bf4edbc1",
+      "bytes": 711438,
+      "retained": "operations/research/historical/topic-discovery/mobile-and-web-formal.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/mobile-bldc-dedup.json",
+      "sha256": "748ac310a31e9ecbc3b198c8261a5c2b258a4a00f4b8beac60d3b789c28f2720",
+      "bytes": 473925,
+      "retained": "operations/research/historical/topic-discovery/mobile-bldc-dedup.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/mobile-equipment-public.json",
+      "sha256": "322e238e29a3c72bdbc98b8a85c42e6b89869b12527504a30b173e6db212fcf1",
+      "bytes": 13191,
+      "retained": "operations/research/historical/topic-discovery/mobile-equipment-public.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/mobile-formal.json",
+      "sha256": "01fbd0cb45ea700c4b830731eaf9a2576310dde67496df018b541d40ffa60a44",
+      "bytes": 901256,
+      "retained": "operations/research/historical/topic-discovery/mobile-formal.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/mobile-mechanics-public.json",
+      "sha256": "8e65c3064c45485910749e76b86bc0f6965d68692071aaae2c9d8bb94bf9a0bd",
+      "bytes": 14645,
+      "retained": "operations/research/historical/topic-discovery/mobile-mechanics-public.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/mobile-round.json",
+      "sha256": "c60041d72be589e874a5bce6b20472b28ddc26a38b1d6b31c30e8498d2cae0a5",
+      "bytes": 12294,
+      "retained": "operations/research/historical/topic-discovery/batches/a6cb8ea318b73eb7a4641827bf0a36429af007dd97005e1bc71db1e9692a8fcc.json",
+      "treatment": "identical_tracked_file"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/mobile-screenshot-formal-20261207.json",
+      "sha256": "a6848afba0ff6312b617c01b91d6b0d375437cd494bd28f95979196062cafeb7",
+      "bytes": 686944,
+      "retained": "operations/research/historical/topic-discovery/mobile-screenshot-formal-20261207.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/mobile-screenshot-intake-20261207.json",
+      "sha256": "a7d31807b1d76fefa1da025e2de8a32b1670d1db2bef88430e6a8d6f900942e8",
+      "bytes": 680261,
+      "retained": "operations/research/historical/topic-discovery/mobile-screenshot-intake-20261207.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/mobile-screenshot-observations-20261207.json",
+      "sha256": "11df916ec463b668ce00381835729fd80c0d17f6dfc89e7937118f32507debb2",
+      "bytes": 7898,
+      "retained": "operations/research/historical/topic-discovery/batches/213647b1c934e96f6389803faabaa924f546b461df2f357480963da20df3b655.json",
+      "treatment": "identical_tracked_file"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/mobile-screenshot-repeat-20261207.json",
+      "sha256": "a6848afba0ff6312b617c01b91d6b0d375437cd494bd28f95979196062cafeb7",
+      "bytes": 686944,
+      "retained": "operations/research/historical/topic-discovery/mobile-screenshot-formal-20261207.json",
+      "treatment": "identical_tracked_file"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/position-20261210/elevator-production-receipt.json",
+      "sha256": "d07ecadd60728df6a0efae4e074e3b9686c131e5e6f9d38194fc7ceeed6cc11e",
+      "bytes": 718,
+      "retained": "operations/research/historical/topic-discovery/batches/d9502adb28cc4af07779ed6a464494cdc3d9e18555fddf99cfaac4b5aa525fa7.json",
+      "treatment": "identical_tracked_file"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/position-20261210/glass-wheel-scoring-production-receipt.json",
+      "sha256": "b5cbfe4b3faba4ecca5524b37bf0968a75f7922e58309a4080794f62dc635e79",
+      "bytes": 2803,
+      "retained": "operations/research/historical/topic-discovery/position-20261210/glass-wheel-scoring-production-receipt.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/position-20261210/mvn-position-market.json",
+      "sha256": "bb74adbaf2aef3a464f0876281b087fd8ddb62f5c7135cd4d576cebd6d190aeb",
+      "bytes": 36465,
+      "retained": "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/position-20261210/mvn-position-samples.json",
+      "sha256": "82224e4b4171ee807f38b8eb54882b51617f21c32fb763418e14d9b2b3186c08",
+      "bytes": 21874,
+      "retained": "operations/research/historical/topic-discovery/position-20261210/mvn-position-samples.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/position-20261210/mvn-position-supplement-authors.json",
+      "sha256": "a1399657a74b5859d016b914c8dbf517c2ac5d2d20e1c704cfa0eff46be2fa6d",
+      "bytes": 11231,
+      "retained": "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-authors.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/position-20261210/mvn-position-supplement-posts.json",
+      "sha256": "32e7236a1fd0a2da06b57a85c3d45f24acea4958bf341e660bed6dfb5a3b8e4f",
+      "bytes": 5414,
+      "retained": "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-posts.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/position-20261210/mvn-position-supplement-search.json",
+      "sha256": "7ba9a9ae87e16c603e522f3d83bd493ab50ac16478ebb590005797b80d2deba2",
+      "bytes": 6110,
+      "retained": "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-search.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/post-production-formal.json",
+      "sha256": "13b3ba965d8442e4327f0ad395cf8e695f2431a6291bcac86a2d587166f50a1e",
+      "bytes": 679582,
+      "retained": "operations/research/historical/topic-discovery/post-production-formal.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/production-receipt-before-archive.json",
+      "sha256": "148731724fb61cfb90e0a10b75d915b7d670f145d114b2a9a0b772b829566941",
+      "bytes": 681,
+      "retained": "operations/research/historical/topic-discovery/history/4e92a0a114dbac4104411136ceee1e4d2c3739fbd2cafeee1628481214739ffd.json",
+      "treatment": "identical_tracked_file"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/production-receipt.json",
+      "sha256": "fe4546dfa38f5131dff71ae888ef672b521b3d1341ffefa6dc8addb9aea025f9",
+      "bytes": 703,
+      "retained": "operations/research/historical/topic-discovery/batches/3774870988f2a19f0b67fe8d08371622307f06172037729baaba650cd5e43a4b.json",
+      "treatment": "identical_tracked_file"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/production-timeline-original.json",
+      "sha256": "1a808d6c0f581bf2ac36788764a9da262309dcf9dec94afedcba56137e070c52",
+      "bytes": 37313,
+      "retained": "operations/research/historical/topic-discovery/production-timeline-original.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/production-treatment-private.md",
+      "sha256": "59d8f7c85620cc20d2873498f1c56613d96e8a5e54b7c29189bd4b741365d3ea",
+      "bytes": 1395,
+      "retained": "operations/research/historical/topic-discovery/production-treatment-private.md",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/public-airshow.json",
+      "sha256": "61786a34c207054695ca69dbed2ba244480c6d0830a560378d293a430b55c5d1",
+      "bytes": 13300,
+      "retained": "operations/research/historical/topic-discovery/public-airshow.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/public-snow.json",
+      "sha256": "964f7d63b22b2eb7f90f2821872eff2ee348cb93ab71a360b12aa2ead30476bf",
+      "bytes": 17290,
+      "retained": "operations/research/historical/topic-discovery/public-snow.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/rail-wheelset-20261208/mvn-data-p1.json",
+      "sha256": "4e4990dd9bd7622ca60dc1074799158caf61e6e4e2e68838f0f5623c445331e5",
+      "bytes": 1277,
+      "retained": "operations/research/historical/topic-discovery/rail-wheelset-20261208/mvn-data-p1.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/rail-wheelset-20261208/mvn-data-p2.json",
+      "sha256": "e29279d78f042ff9636d40d5e98b248be9b2ac8fcf7569d2c70228861f796dd2",
+      "bytes": 1269,
+      "retained": "operations/research/historical/topic-discovery/rail-wheelset-20261208/mvn-data-p2.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/rail-wheelset-20261208/mvn-data-p3.json",
+      "sha256": "50f8d1734d093328069fdd38e6a08cd854586df1bad8fd6c4024e7d55a600011",
+      "bytes": 1121,
+      "retained": "operations/research/historical/topic-discovery/rail-wheelset-20261208/mvn-data-p3.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/rail-wheelset-20261208/mvn-data-p4.json",
+      "sha256": "678ef55e77259378abc2aad934436c17b51fb22d0f630b42d7ec0cc2906046b8",
+      "bytes": 8497,
+      "retained": "operations/research/historical/topic-discovery/rail-wheelset-20261208/mvn-data-p4.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/rail-wheelset-20261208/mvn-final-dy-latest.json",
+      "sha256": "ac50089ecaafec6cb52115213e5877be8a1aae0bc994009fc1950e96259fb656",
+      "bytes": 1896,
+      "retained": "operations/research/historical/topic-discovery/rail-wheelset-20261208/mvn-final-dy-latest.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/rail-wheelset-20261208/mvn-final-index.json",
+      "sha256": "5455f9dc9b59efaa7df725f46323cab66446a61ab0d5ae56add248c6c2dd33fe",
+      "bytes": 650,
+      "retained": "operations/research/historical/topic-discovery/rail-wheelset-20261208/mvn-final-index.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/rail-wheelset-20261208/mvn-history-p1.json",
+      "sha256": "c75cc7856104150463d98fbe4d7ce52261d161ab2b85d1402122ebb0628e3eea",
+      "bytes": 87187,
+      "retained": "operations/research/historical/topic-discovery/rail-wheelset-20261208/mvn-history-p1.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/rail-wheelset-20261208/mvn-history-p2.json",
+      "sha256": "e52ff576d20bd63fc3fd956713f518fbab98249292be6f77ad164e32fbaa76bb",
+      "bytes": 2185,
+      "retained": "operations/research/historical/topic-discovery/rail-wheelset-20261208/mvn-history-p2.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/round-account-evidence.json",
+      "sha256": "cd1a591ba81cd0d8bfd6f777279326631a5a3f616f8b44950e1f66aa3c619862",
+      "bytes": 9011,
+      "retained": "operations/research/historical/topic-discovery/round-account-evidence.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/round-formal.json",
+      "sha256": "648d89b8f347a105a17cf1595157ddfdc05a6de6983af53d9e93945fba7a100c",
+      "bytes": 847027,
+      "retained": "operations/research/historical/topic-discovery/round-formal.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/round.json",
+      "sha256": "bc4cccc736017578a79079da29747293965022797385c83fb38624395ea81658",
+      "bytes": 11720,
+      "retained": "operations/research/historical/topic-discovery/batches/004c6a36e0fbe2df1bef06811b4470d6e088563368c2c91c748eefe8a0a73136.json",
+      "treatment": "identical_tracked_file"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/screenshots/ea3044154e87c4402b425691a910eb0c2559516dbf1792da6ac1c2dcf5113170.jpg",
+      "sha256": "ea3044154e87c4402b425691a910eb0c2559516dbf1792da6ac1c2dcf5113170",
+      "bytes": 223276,
+      "treatment": "local_media"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/selected-formal.json",
+      "sha256": "f5d0592ac49c88d0f9eb0a6a8961602f16bac368fdc76d0cc62c506e87cc23e2",
+      "bytes": 678264,
+      "retained": "operations/research/historical/topic-discovery/selected-formal.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/today-creator-data.json",
+      "sha256": "7f879c63fd0ba17f6c14daae83a29fddf786c4bdf9b9733a3bf2d118de9c9bce",
+      "bytes": 10104,
+      "retained": "operations/research/historical/topic-discovery/today-creator-data.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/trend-reports.json",
+      "sha256": "8abf9171bc69b012d2d80b61f33437587913924e2f2377d5726314f6807994d6",
+      "bytes": 21810,
+      "retained": "operations/research/historical/topic-discovery/trend-reports.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/verified-rankings.json",
+      "sha256": "89ce77c8ea612341dc52e3b329362855af0aff2e142cc401ae028d7aaf7b3526",
+      "bytes": 12776,
+      "retained": "operations/research/historical/topic-discovery/verified-rankings.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/wind-index.json",
+      "sha256": "c68925760e426fd4fd7f226cd190735ec48ac30298064fe644d3a916fcc29f11",
+      "bytes": 4174,
+      "retained": "operations/research/historical/topic-discovery/wind-index.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/wind-publication-screenshot-20261207.json",
+      "sha256": "b442c5edf7f9842f3af635f6f952584fae02b3437f084e633899549e3b064207",
+      "bytes": 248648,
+      "retained": "operations/research/historical/topic-discovery/wind-publication-screenshot-20261207.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/wind-publication.json",
+      "sha256": "8513abfe396657c194604d0cb95afff84df08be517a93f69272e371b1122ff67",
+      "bytes": 452259,
+      "retained": "operations/research/historical/topic-discovery/wind-publication.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/wind-work-direct.json",
+      "sha256": "6428733cf15d7b68db2ffb855a228e1a2945d784273ab0fa50ecde852bb61316",
+      "bytes": 21052,
+      "retained": "operations/research/historical/topic-discovery/wind-work-direct.json",
+      "treatment": "privacy_filtered_text"
+    },
+    {
+      "source": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/wind-work.json",
+      "sha256": "f5863d4b2bff8ca1660c452b0980ccf45315d89c9c8be1ae2c128fad03960599",
+      "bytes": 32672,
+      "retained": "operations/research/historical/topic-discovery/wind-work.json",
+      "treatment": "privacy_filtered_text"
+    }
+  ]
+}

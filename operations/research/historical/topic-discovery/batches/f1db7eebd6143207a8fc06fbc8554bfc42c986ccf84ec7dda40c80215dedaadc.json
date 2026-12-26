@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-10T16:22:45.904953+08:00",
+  "signals": [],
+  "candidates": [],
+  "productions": [
+    {
+      "topic": "fuel-nozzle-autostop",
+      "format": "video",
+      "timeline": {
+        "path": "operations/archive/mechanical-video-next-new/productions/fuel-nozzle-autostop/timeline.json",
+        "sha256": "4ed5c1bf698643169c7fe140fa609d39328b4e4f27050dadd402733503750202"
+      },
+      "media": {
+        "path": "operations/archive/mechanical-video-next-new/output/fuel-nozzle-autostop/油量表还没到满格，加油枪怎么就停了-candidate.mp4",
+        "sha256": "7261f5b9ffad3524ca355f2cc4b9f5a7239628639abc9aa0c508b54c56071ebc"
+      }
+    }
+  ]
+}

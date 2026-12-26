@@ -1,0 +1,31 @@
+{
+  "publication_owner": "user",
+  "content_decisions": {
+    "G10": {
+      "image_source_user_confirmed": "gpt-image-2",
+      "additional_provider_output_rights_documentation": "not_required_by_user",
+      "confirmed_on": "2026-10-21",
+      "user_statement": "不需要这个，这个通过 gpt-image-2 生成的",
+      "scope": "G10现有已验收成片及对应封面；不是供应商条款独立核验或其他稿件的通用授权"
+    },
+    "E04": {
+      "image_source_user_confirmed": "gpt-image-2",
+      "tts_source_user_confirmed": "qwen3-tts-flash",
+      "additional_provider_output_rights_documentation": "not_required_by_user",
+      "content_accepted_by_user": true,
+      "confirmed_on": "2026-10-22",
+      "user_statement": "图片是 gpt-image-2 生成，声音用 qwen3-tts-flash，没有内容的问题，你需要修复一下",
+      "scope": "仅E04现有已验收成片；用户确认来源和内容并要求解除错误阻塞，不代表供应商条款独立核验。字体许可另附现有OFL。"
+    },
+    "E08": {
+      "automation_hold": true,
+      "hold_reason": "用户否定方法卡；改为每天一个白板故事视频，讲故事不说教，最终手动发布",
+      "confirmed_on": "2026-10-22"
+    },
+    "P02": {
+      "automation_hold": true,
+      "hold_reason": "用户否定方法卡；改为每天一个白板故事视频，讲故事不说教，最终手动发布",
+      "confirmed_on": "2026-10-22"
+    }
+  }
+}

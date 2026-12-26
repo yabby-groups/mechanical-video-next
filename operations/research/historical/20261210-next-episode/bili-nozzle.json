@@ -1,0 +1,64 @@
+{
+  "observed_at": "2026-12-10T07:30:11.445Z",
+  "query_url": "https://search.bilibili.com/all?keyword=%E5%8A%A0%E6%B2%B9%E6%9E%AA+%E8%B7%B3%E6%9E%AA",
+  "selected_results": [
+    {
+      "title": "加油时频繁跳枪，是车子出问题了吗？",
+      "observed_values": [
+        "更多筛选",
+        "4.6万",
+        "46",
+        "06:16",
+        "加油时频繁跳枪，是车子出问题了吗？",
+        "备胎说车",
+        "· 2022年9月27日",
+        "238"
+      ],
+      "source_url": "https://www.bilibili.com/video/BV1et4y1P73N/"
+    },
+    {
+      "title": "加油枪跳枪的机械奥秘",
+      "observed_values": [
+        "· 8月23日",
+        "18",
+        "0",
+        "03:30",
+        "加油枪跳枪的机械奥秘",
+        "拆透原理",
+        "· 2天前",
+        "4.1万"
+      ],
+      "source_url": "https://www.bilibili.com/video/BV1AwkRzUEaf/"
+    },
+    {
+      "title": "加油枪是如何知道油加满的？自动跳枪又是什么原理？",
+      "observed_values": [
+        "· 2天前",
+        "4.1万",
+        "2",
+        "03:56",
+        "加油枪是如何知道油加满的？自动跳枪又是什么原理？",
+        "知理工坊",
+        "· 3月13日",
+        "2.3万"
+      ],
+      "source_url": "https://www.bilibili.com/video/BV1ScwnzFEPa/"
+    },
+    {
+      "title": "为什么空油箱加油，也会跳枪？",
+      "observed_values": [
+        "· 2023年7月25日",
+        "2.6万",
+        "2",
+        "00:38",
+        "为什么空油箱加油，也会跳枪？",
+        "中国石化",
+        "· 2023年1月3日",
+        "2463"
+      ],
+      "source_url": "https://www.bilibili.com/video/BV1yW4y1V75T/"
+    }
+  ],
+  "source_snapshot_sha256": "ab6de22b44a5da50db91e8bc0b97503e3986d3ea1417d5e465942074742edd4d",
+  "note": "仅保留与加油枪跳枪选题直接相关的搜索结果；原页面采样快照可在来源仓库按哈希恢复。"
+}

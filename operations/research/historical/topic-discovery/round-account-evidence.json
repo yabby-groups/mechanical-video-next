@@ -1,0 +1,160 @@
+{
+  "version": 3,
+  "observed_at": "2026-12-06T23:20:55+08:00",
+  "sources": {
+    "ops": {
+      "path": "operations/archive/mechanical-video-next-new/docs/plans/operations-growth-review-20261206-followup.md",
+      "sha256": "7dcb19f53672adbf4a8d652d8799a778687841ba08b04461f6f9b930e91d7322"
+    },
+    "external": {
+      "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/a6cb8ea318b73eb7a4641827bf0a36429af007dd97005e1bc71db1e9692a8fcc.json",
+      "sha256": "c60041d72be589e874a5bce6b20472b28ddc26a38b1d6b31c30e8498d2cae0a5"
+    }
+  },
+  "observations": [
+    {
+      "path": "operations/archive/mechanical-video-next-new/docs/plans/evidence/operations-20261206-followup/douyin-matched-observations.json",
+      "sha256": "b423d219f5695f0ccdbedfd1c58f60bd9f2190652987a967c97f33706b746c10"
+    }
+  ],
+  "accounts": {},
+  "decision": {
+    "topic": "offshore-wind-pitch",
+    "primary_platform": "douyin",
+    "mode": "open_discovery",
+    "decided_at": "2026-12-07T09:27:23.096522+08:00",
+    "stock_hypothesis": "保留从真实器物动作进入内部结构的观看习惯。",
+    "growth_hypothesis": "用一眼可辨的风机和两种具体调节动作吸引工程知识新观众。",
+    "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。",
+    "uncertainty": "榜单指标、手机推荐标签、公开相关搜索均使用原统计口径。同题播放量、个性化网页入口及粉丝分层 UNKNOWN。手机推荐补充频道匹配与发布。",
+    "evidence_ids": [
+      "ops",
+      "external"
+    ],
+    "discovery": {
+      "candidate": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/a6cb8ea318b73eb7a4641827bf0a36429af007dd97005e1bc71db1e9692a8fcc.json",
+        "sha256": "c60041d72be589e874a5bce6b20472b28ddc26a38b1d6b31c30e8498d2cae0a5"
+      },
+      "signals": {
+        "signal-f6c07c43ac9492f8ab5b5396": {
+          "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/004c6a36e0fbe2df1bef06811b4470d6e088563368c2c91c748eefe8a0a73136.json",
+          "sha256": "bc4cccc736017578a79079da29747293965022797385c83fb38624395ea81658"
+        },
+        "signal-41e25c4ec9ec394a9057bf45": {
+          "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/004c6a36e0fbe2df1bef06811b4470d6e088563368c2c91c748eefe8a0a73136.json",
+          "sha256": "bc4cccc736017578a79079da29747293965022797385c83fb38624395ea81658"
+        },
+        "signal-18e91da846c57d6a8066d657": {
+          "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/004c6a36e0fbe2df1bef06811b4470d6e088563368c2c91c748eefe8a0a73136.json",
+          "sha256": "bc4cccc736017578a79079da29747293965022797385c83fb38624395ea81658"
+        },
+        "signal-e7b4cb8d4ba48e2fea42e6d6": {
+          "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/a6cb8ea318b73eb7a4641827bf0a36429af007dd97005e1bc71db1e9692a8fcc.json",
+          "sha256": "c60041d72be589e874a5bce6b20472b28ddc26a38b1d6b31c30e8498d2cae0a5"
+        },
+        "signal-31960cf5498880ad5cb6bc87": {
+          "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/batches/a6cb8ea318b73eb7a4641827bf0a36429af007dd97005e1bc71db1e9692a8fcc.json",
+          "sha256": "c60041d72be589e874a5bce6b20472b28ddc26a38b1d6b31c30e8498d2cae0a5"
+        }
+      },
+      "origin": "douyin_demand"
+    },
+    "operating_goal": {
+      "stage": "恢复关注增长",
+      "objective": "提高同龄抖音作品的归因新增关注",
+      "core_audience_evidence": "皂液泵归因优于近期马桶水封，对照游标卡尺触达与转化差异。",
+      "metric": "作品归因新增关注与千播归因新增关注",
+      "reason": "近期账号净增较前周回落。",
+      "evidence_ids": [
+        "ops"
+      ]
+    },
+    "compared": [
+      {
+        "topic": "offshore-wind-pitch",
+        "content": "从大风停转进入同一台风机的三个转轴，比较翼型来流、限功率与切出。",
+        "feasibility": "IEA 参考机组规格与美国能源部运动说明互证，精确传动和控制模拟未采用。",
+        "disposition": "本轮制作"
+      },
+      {
+        "topic": "aircraft-wing-ground-icing",
+        "content": "由降雪接到能看见的机翼薄霜问题，区分清除污染和短时防护。",
+        "feasibility": "同机实拍及不同流体的可信条件需补齐。",
+        "disposition": "延后航空季节题"
+      },
+      {
+        "topic": "landing-gear-overcenter",
+        "content": "由收轮现象追到落地承力所需的下锁，展示过中心位置与状态反馈。",
+        "feasibility": "具体机型的锁止接触、应急动作证据待核。",
+        "disposition": "延后至能查明同型结构"
+      },
+      {
+        "topic": "scroll-compressor",
+        "content": "将皂液泵明确的可见容积变化转成沿涡旋移动的压缩气室。",
+        "feasibility": "原厂资料入口已有，同型号防自转机构和连续接触待核。",
+        "disposition": "保留旧候选"
+      },
+      {
+        "topic": "selectric",
+        "content": "从只有一个字球如何选择上百个字符进入双轴选择与复位。",
+        "feasibility": "博物馆资料已有，具体代际、完整拉索或连杆传力待核。",
+        "disposition": "保留自主探索"
+      },
+      {
+        "topic": "brushless-motor-commutation",
+        "content": "电动工具的转子里没电线，电机怎么知道该给哪组线圈通电？",
+        "feasibility": "先核一款可拆实物的磁铁、定子绕组、传感器与驱动接法，资料齐后再制作。",
+        "disposition": "保留下一轮，先核具体产品的可见动作"
+      },
+      {
+        "topic": "machine-coupling-failure-modes",
+        "content": "同样是把轮装到轴上，销、键和花键各能解决什么？",
+        "feasibility": "需要各找一个同等功能的实物实例，避免把销和键概括成只负责一种作用。",
+        "disposition": "保留下一轮，先核具体产品的可见动作"
+      }
+    ],
+    "portfolio": [
+      {
+        "topic": "offshore-wind-pitch",
+        "role": "core",
+        "stock_hypothesis": "由可识别物体进入机制。",
+        "growth_hypothesis": "看过风机的公众、工程入门观众",
+        "mechanical_discovery": "从大风停转进入同一台风机的三个转轴，比较翼型来流、限功率与切出。",
+        "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。"
+      },
+      {
+        "topic": "aircraft-wing-ground-icing",
+        "role": "adjacent",
+        "stock_hypothesis": "由可识别物体进入机制。",
+        "growth_hypothesis": "冬日飞行乘客、气象与航空入门观众",
+        "mechanical_discovery": "由降雪接到能看见的机翼薄霜问题，区分清除污染和短时防护。",
+        "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。"
+      },
+      {
+        "topic": "landing-gear-overcenter",
+        "role": "exploration",
+        "stock_hypothesis": "由可识别物体进入机制。",
+        "growth_hypothesis": "看航展或好奇飞机收轮的观众",
+        "mechanical_discovery": "由收轮现象追到落地承力所需的下锁，展示过中心位置与状态反馈。",
+        "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。"
+      },
+      {
+        "topic": "scroll-compressor",
+        "role": "adjacent",
+        "stock_hypothesis": "由可识别物体进入机制。",
+        "growth_hypothesis": "关注实用流体机构的家庭用户",
+        "mechanical_discovery": "将皂液泵明确的可见容积变化转成沿涡旋移动的压缩气室。",
+        "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。"
+      },
+      {
+        "topic": "selectric",
+        "role": "exploration",
+        "stock_hypothesis": "由可识别物体进入机制。",
+        "growth_hypothesis": "办公室技术史与机械编码爱好者",
+        "mechanical_discovery": "从只有一个字球如何选择上百个字符进入双轴选择与复位。",
+        "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。"
+      }
+    ]
+  }
+}

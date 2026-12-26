@@ -1,0 +1,66 @@
+{
+  "observed_at": "2026-10-19T21:16:00+08:00",
+  "time_precision": "minute_approximate",
+  "account": "宏哥的爸爸",
+  "source": "https://creator.xiaohongshu.com/new/note-manager 已发布筛选；本人公开页",
+  "posts": [
+    {
+      "client_id": "G01",
+      "post_id": "6ad6136d000000001d02ee52",
+      "status": "published",
+      "public_url": "https://www.xiaohongshu.com/explore/6ad6136d000000001d02ee52",
+      "reads": 74,
+      "comments": 0,
+      "likes": 1,
+      "saves": 1,
+      "shares": 0,
+      "new_follows": null,
+      "average_watch_seconds": null,
+      "completion_rate": null,
+      "node": "same_day",
+      "missing": [
+        "单帖新增关注",
+        "平均观看时长",
+        "完播率"
+      ]
+    }
+  ],
+  "evidence": [
+    "G01-manager-20261019.txt",
+    "G01-public-20261019.txt"
+  ],
+  "note": "同日采样，不是次日或第七天；图标已按眼睛/评论/爱心/星/分享核对。",
+  "local_checks": [
+    {
+      "checked_at": "2026-10-19T22:49:55+08:00",
+      "scheduled_at": "2026-10-19T21:15:00+08:00",
+      "invocation_reported_at": "2026-10-19T22:44:03.563088+08:00",
+      "mode": "reuse_verified_same_day_evidence",
+      "platform_requested": false,
+      "account": "宏哥的爸爸",
+      "source_entry": "https://creator.xiaohongshu.com/new/note-manager",
+      "original_observed_at": "2026-10-19T21:16:00+08:00",
+      "verification": [
+        {
+          "path": "07_运营/evidence/G01-manager-20261019.txt",
+          "sha256": "ccf9ad4135fc86d4965173390aa952b86bfde314f90b29916d2644e842cdb86e"
+        },
+        {
+          "path": "07_运营/evidence/G01-public-20261019.txt",
+          "sha256": "e2166288acd9167581b45cdaa97d6a9e9042e788415f35258aa2c0a7f45b1a8d"
+        }
+      ],
+      "registered_submitted_posts_checked": [
+        "6ad6136d000000001d02ee52"
+      ],
+      "nodes_completed": [],
+      "nodes_pending": [
+        "6ad6136d000000001d02ee52:next_day",
+        "6ad6136d000000001d02ee52:day_7"
+      ],
+      "browser_task_space_id": 52,
+      "browser_finished": true,
+      "note": "Existing same-day sample reused; no new platform observation. Both review nodes are not due. Original observation time and metrics preserved."
+    }
+  ]
+}

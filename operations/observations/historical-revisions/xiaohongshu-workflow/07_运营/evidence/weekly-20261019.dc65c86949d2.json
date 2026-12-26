@@ -1,0 +1,287 @@
+{
+  "observed_date": "2026-10-19",
+  "timezone": "Asia/Shanghai",
+  "status": "completed",
+  "cases": [
+    {
+      "id": "R01",
+      "observed_at": "2026-10-19T13:18:42.342Z",
+      "url": "https://www.xiaohongshu.com/explore/68a1af8b000000001d00a9df",
+      "title": "每天一个睡前绘本故事：第82集《积少成多》",
+      "category": "成语",
+      "likes": 6490,
+      "saves": 3741,
+      "comments_count": 296,
+      "metric_source": "detail counts; likes fall back to same-session search card if detail missing",
+      "observation_scope": "标题、正文结构、前6条已加载评论及可得视频元数据；未完整观看，不作封面视觉或全片评价",
+      "title_structure": "睡前场景＋系列编号＋成语",
+      "content_structure": "正文明确睡前使用场景；并非本次已完整观看视频",
+      "comment_observation": "仅看到造句邀请，其余样本多为空或表情；不推断普遍教育需求",
+      "recommendation": "系列识别和使用场景可借鉴，不借用学习效果承诺",
+      "topic_ids": [
+        "G01",
+        "G06",
+        "G07"
+      ],
+      "observed_at_local": "2026-10-19T21:18:42.342000+08:00",
+      "comment_need": "未观察到可确认的亲子方法需求；评论反馈或核查线索见comment_observation",
+      "source_record": "07_运营/evidence/cases-20261019.json#R01"
+    },
+    {
+      "id": "R02",
+      "observed_at": "2026-10-19T13:18:47.471Z",
+      "url": "https://www.xiaohongshu.com/explore/68d9fe60000000000b011b73",
+      "title": "第23集I每天阅读一个成语故事I《半途而废》",
+      "category": "成语",
+      "likes": 4811,
+      "saves": 2685,
+      "comments_count": 251,
+      "metric_source": "detail counts; likes fall back to same-session search card if detail missing",
+      "observation_scope": "标题、正文结构、前6条已加载评论及可得视频元数据；未完整观看，不作封面视觉或全片评价",
+      "title_structure": "集数＋固定阅读动作＋成语",
+      "content_structure": "正文先解释词义，再讲坚持；样本含好看反馈",
+      "comment_observation": "看到好看、谢谢，未观察到明确共读方法需求",
+      "recommendation": "保留系列编号，避免把换方向或休息说成之前努力白费",
+      "topic_ids": [
+        "G06",
+        "G07"
+      ],
+      "observed_at_local": "2026-10-19T21:18:47.471000+08:00",
+      "comment_need": "未观察到可确认的亲子方法需求；评论反馈或核查线索见comment_observation",
+      "source_record": "07_运营/evidence/cases-20261019.json#R02"
+    },
+    {
+      "id": "R03",
+      "observed_at": "2026-10-19T13:19:07.553Z",
+      "url": "https://www.xiaohongshu.com/explore/6aab91b000000000290172f9",
+      "title": "30秒看懂成语故事｜拒绝过河拆桥❤学会感恩",
+      "category": "成语",
+      "likes": 7,
+      "saves": 5,
+      "comments_count": null,
+      "metric_source": "detail counts; likes fall back to same-session search card if detail missing",
+      "observation_scope": "标题、正文结构、前6条已加载评论及可得视频元数据；未完整观看，不作封面视觉或全片评价",
+      "title_structure": "短时长＋成语＋价值判断",
+      "content_structure": "正文交代动物帮助与背离，约30秒；观察的是页面与元数据",
+      "comment_observation": "页面未显示有效评论文本；不能推断需求",
+      "recommendation": "短时长本身不保证互动，原创故事仍需因果",
+      "topic_ids": [
+        "G01",
+        "G11"
+      ],
+      "observed_at_local": "2026-10-19T21:19:07.553000+08:00",
+      "comment_need": "未观察到可确认的亲子方法需求；评论反馈或核查线索见comment_observation",
+      "source_record": "07_运营/evidence/cases-20261019.json#R03"
+    },
+    {
+      "id": "R04",
+      "observed_at": "2026-10-19T13:19:22.625Z",
+      "url": "https://www.xiaohongshu.com/explore/6abb9539000000001a02ac9f",
+      "title": "成语故事｜愚公移山",
+      "category": "神话/寓言",
+      "likes": 110,
+      "saves": null,
+      "comments_count": null,
+      "metric_source": "detail counts; likes fall back to same-session search card if detail missing",
+      "observation_scope": "标题、正文结构、前6条已加载评论及可得视频元数据；未完整观看，不作封面视觉或全片评价",
+      "title_structure": "品类＋具体故事名",
+      "content_structure": "正文突出坚持；视频元数据约184秒，不等于完整观看",
+      "comment_observation": "一条内容完整/画面好看反馈，另有质疑搬山合理性的表达",
+      "recommendation": "明确神话与现实边界，不承诺只要坚持就成功",
+      "topic_ids": [
+        "G03",
+        "G08",
+        "G10"
+      ],
+      "observed_at_local": "2026-10-19T21:19:22.625000+08:00",
+      "comment_need": "未观察到可确认的亲子方法需求；评论反馈或核查线索见comment_observation",
+      "source_record": "07_运营/evidence/cases-20261019.json#R04"
+    },
+    {
+      "id": "R05",
+      "observed_at": "2026-10-19T13:19:37.699Z",
+      "url": "https://www.xiaohongshu.com/explore/685f2c92000000001201692a",
+      "title": "《愚公移山》先秦·列子",
+      "category": "古文",
+      "likes": 1662,
+      "saves": 949,
+      "comments_count": 467,
+      "metric_source": "detail counts; likes fall back to same-session search card if detail missing",
+      "observation_scope": "标题、正文结构、前6条已加载评论及可得视频元数据；未完整观看，不作封面视觉或全片评价",
+      "title_structure": "作品名＋作者朝代",
+      "content_structure": "正文写初二必学，明显不同于本账号3–8岁受众",
+      "comment_observation": "看到这么长的评论；不足以推断所有观众嫌长",
+      "recommendation": "年龄范围与内容难度要明确，不照搬初中古文结构",
+      "topic_ids": [
+        "G03",
+        "G12"
+      ],
+      "observed_at_local": "2026-10-19T21:19:37.699000+08:00",
+      "comment_need": "未观察到可确认的亲子方法需求；评论反馈或核查线索见comment_observation",
+      "source_record": "07_运营/evidence/cases-20261019.json#R05"
+    },
+    {
+      "id": "R06",
+      "observed_at": "2026-10-19T13:19:42.899Z",
+      "url": "https://www.xiaohongshu.com/explore/69186b4d000000000d037b62",
+      "title": "神话故事 | 《天狗食月》",
+      "category": "神话",
+      "likes": 895,
+      "saves": 545,
+      "comments_count": 46,
+      "metric_source": "detail counts; likes fall back to same-session search card if detail missing",
+      "observation_scope": "标题、正文结构、前6条已加载评论及可得视频元数据；未完整观看，不作封面视觉或全片评价",
+      "title_structure": "品类＋故事名",
+      "content_structure": "正文用故事主题标签；元数据约306秒",
+      "comment_observation": "评论多为表情、玩笑及角色讨论，未见可靠亲子方法需求",
+      "recommendation": "神话需说明想象边界，不据赞数判断适龄性",
+      "topic_ids": [
+        "G05",
+        "G08",
+        "G10"
+      ],
+      "observed_at_local": "2026-10-19T21:19:42.899000+08:00",
+      "comment_need": "未观察到可确认的亲子方法需求；评论反馈或核查线索见comment_observation",
+      "source_record": "07_运营/evidence/cases-20261019.json#R06"
+    },
+    {
+      "id": "R07",
+      "observed_at": "2026-10-19T13:19:44.341Z",
+      "url": "https://www.xiaohongshu.com/explore/69d4fee5000000001a03028b",
+      "title": "100个儿童神话故事《女娲补天》",
+      "category": "神话",
+      "likes": 1430,
+      "saves": 1009,
+      "comments_count": 53,
+      "metric_source": "detail counts; likes fall back to same-session search card if detail missing",
+      "observation_scope": "标题、正文结构、前6条已加载评论及可得视频元数据；未完整观看，不作封面视觉或全片评价",
+      "title_structure": "系列集合＋具体故事",
+      "content_structure": "正文以帮助他人为落点，有结果保证式措辞",
+      "comment_observation": "看到角色脚趾数量质疑；仅作为画面核查线索，不判定错误已证实",
+      "recommendation": "增加角色肢体一致性检查，删除再难也能做到类承诺",
+      "topic_ids": [
+        "G10",
+        "G12"
+      ],
+      "observed_at_local": "2026-10-19T21:19:44.341000+08:00",
+      "comment_need": "未观察到可确认的亲子方法需求；评论反馈或核查线索见comment_observation",
+      "source_record": "07_运营/evidence/cases-20261019.json#R07"
+    },
+    {
+      "id": "R08",
+      "observed_at": "2026-10-19T13:19:49.480Z",
+      "url": "https://www.xiaohongshu.com/explore/6a7087190000000029030c99",
+      "title": "10分钟轻松学会一百个水果单词",
+      "category": "英语",
+      "likes": 2287,
+      "saves": 1828,
+      "comments_count": 49,
+      "metric_source": "detail counts; likes fall back to same-session search card if detail missing",
+      "observation_scope": "标题、正文结构、前6条已加载评论及可得视频元数据；未完整观看，不作封面视觉或全片评价",
+      "title_structure": "时长＋大词量＋学习结果",
+      "content_structure": "正文以英语/水果/亲子标签归类；元数据约555秒",
+      "comment_observation": "看到一条按水果词重复的评论，另有无关文本",
+      "recommendation": "本账号缩到5词1玩法，不采用十分钟学会百词承诺",
+      "topic_ids": [
+        "E01",
+        "E04",
+        "E05"
+      ],
+      "observed_at_local": "2026-10-19T21:19:49.480000+08:00",
+      "comment_need": "未观察到可确认的亲子方法需求；评论反馈或核查线索见comment_observation",
+      "source_record": "07_运营/evidence/cases-20261019.json#R08"
+    },
+    {
+      "id": "R09",
+      "observed_at": "2026-10-19T13:19:50.927Z",
+      "url": "https://www.xiaohongshu.com/explore/690f4b410000000004003254",
+      "title": "英文儿歌100首︱《水果大全-上》英文启蒙",
+      "category": "英语",
+      "likes": 6778,
+      "saves": 2515,
+      "comments_count": 113,
+      "metric_source": "detail counts; likes fall back to same-session search card if detail missing",
+      "observation_scope": "标题、正文结构、前6条已加载评论及可得视频元数据；未完整观看，不作封面视觉或全片评价",
+      "title_structure": "系列儿歌＋主题＋启蒙",
+      "content_structure": "正文按儿歌/水果归类；元数据约43秒",
+      "comment_observation": "一条单词错了评论；未逐词验证，不能断言视频确有错词",
+      "recommendation": "逐词核查图词声音，参考结构而不复用曲调或歌词",
+      "topic_ids": [
+        "E01",
+        "E04",
+        "E05"
+      ],
+      "observed_at_local": "2026-10-19T21:19:50.927000+08:00",
+      "comment_need": "未观察到可确认的亲子方法需求；评论反馈或核查线索见comment_observation",
+      "source_record": "07_运营/evidence/cases-20261019.json#R09"
+    },
+    {
+      "id": "R10",
+      "observed_at": "2026-10-19T13:19:52.293Z",
+      "url": "https://www.xiaohongshu.com/explore/6aa1fb39000000002a02789f",
+      "title": "《水果英文》",
+      "category": "英语",
+      "likes": 1316,
+      "saves": 697,
+      "comments_count": 12,
+      "metric_source": "detail counts; likes fall back to same-session search card if detail missing",
+      "observation_scope": "标题、正文结构、前6条已加载评论及可得视频元数据；未完整观看，不作封面视觉或全片评价",
+      "title_structure": "简短主题名",
+      "content_structure": "正文用儿歌/早教标签；元数据约65秒",
+      "comment_observation": "本次抽样多为无关字符，未观察到可用亲子需求",
+      "recommendation": "单词主题之外补明确家长玩法，评论质量和评论数分开",
+      "topic_ids": [
+        "E01",
+        "E04",
+        "E05"
+      ],
+      "observed_at_local": "2026-10-19T21:19:52.293000+08:00",
+      "comment_need": "未观察到可确认的亲子方法需求；评论反馈或核查线索见comment_observation",
+      "source_record": "07_运营/evidence/cases-20261019.json#R10"
+    }
+  ],
+  "limits": [
+    "仅10条有目的抽样，不代表平台总体",
+    "绝对点赞数不等于阅读或因果效果",
+    "R03/R04/R06是本样本最低3个点赞值，不能称低质",
+    "旧小野听故事过河拆桥直链本次无法浏览，未计入10条",
+    "调度节点为10月18日10:00，实际案例采集为10月19日21:18–21:19；不是调度时刻的历史数据。本次仅复核既有证据。"
+  ],
+  "scheduled_for": "2026-10-18T10:00:00+08:00",
+  "audit_completed_at": "2026-10-19T21:59:09.670886+08:00",
+  "reuse_existing_evidence": true,
+  "verification": {
+    "case_count": 10,
+    "unique_links": 10,
+    "search_card_crosscheck": 10,
+    "sources": [
+      "07_运营/evidence/cases-20261019.json",
+      "07_运营/evidence/search-20261019.json"
+    ],
+    "method": "本地逐条核对既有详情整理记录与搜索卡片帖子ID；未重复导航、未刷新指标",
+    "limits": "cases文件与weekly为同源整理，非独立原始详情快照；不能据此重新确认当前可访问性或逐项指标来源。现有公共链接与同日观察记录可追溯，复用其原采样范围。"
+  },
+  "relative_low_interaction": {
+    "basis": "仅按本样本可见点赞数排序，收藏/评论缺失不计为0",
+    "ids": [
+      "R03",
+      "R04",
+      "R06"
+    ],
+    "likes": [
+      7,
+      110,
+      895
+    ]
+  },
+  "planning_week": "2026-10-19/2026-10-25",
+  "next_calendar_week_check": {
+    "week": "2026-10-26/2026-11-01",
+    "topics": [
+      "G06",
+      "G08",
+      "E05"
+    ],
+    "mix": "两篇国学、一篇英语；仍为候选，不自动确认或制作"
+  }
+}

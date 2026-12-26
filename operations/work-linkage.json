@@ -1,0 +1,483 @@
+[
+  {
+    "id": "faucet",
+    "work": "四分之一转水龙头",
+    "original_local_path": "output/quarter-turn-faucet/水龙头只转一点，水为什么就停了-出水口修正版.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "mouse",
+    "work": "鼠标滚轮",
+    "original_local_path": "output/m185-wheel/鼠标滚轮怎么知道你往哪边滚-观众优化版.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "drawer",
+    "work": "抽屉滑轨",
+    "original_local_path": "output/drawer-slide/抽屉拉到柜口外，为什么还能托得住.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "pepper",
+    "work": "胡椒研磨瓶",
+    "original_local_path": "output/paris-pepper/paris-pepper.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "wrench",
+    "work": "活动扳手",
+    "original_local_path": "output/adjustable-wrench/活动扳手｜一圈螺旋，怎样推动钳口.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [
+      "output/adjustable-wrench/wrench-visual-narrative.mp4"
+    ],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "key-switch",
+    "work": "青轴键盘轴",
+    "original_local_path": "output/mx-blue-switch/青轴的咔哒声从哪里来.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "toaster",
+    "work": "弹跳烤面包机",
+    "original_local_path": "output/pop-up-toaster/弹跳烤面包机｜两片吐司是谁抬起来的-优化版.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [
+      "output/pop-up-toaster/toaster-visual-narrative.mp4"
+    ],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "peeler",
+    "work": "摆头削皮器",
+    "original_local_path": "output/oxo-swivel-peeler/削皮刀一碰到苹果，为什么会自己摆过去？-苹果与刀向修订.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "bell",
+    "work": "旋转自行车铃",
+    "original_local_path": "output/crane-riten/crane-riten.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "container",
+    "work": "四边扣保鲜盒",
+    "original_local_path": "output/locknlock-hpl816/保鲜盒的扣子怎么把密封圈压紧.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "kettle",
+    "work": "电热水壶断电",
+    "original_local_path": "output/kettle-steam-cutoff/电热水壶为什么水开就断电-candidate.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "torque",
+    "work": "咔嗒式扭矩扳手",
+    "original_local_path": "output/click-torque-wrench/扭矩扳手响了怎么还能继续拧-局部复修-candidate.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "open-differential",
+    "work": "开放式差速器",
+    "original_local_path": "output/open-differential-traction/一只轮子拼命转，车怎么还不走-V2.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "cv-joint",
+    "work": "外球笼等速万向节",
+    "original_local_path": "output/outer-cv-joint/outer-cv-joint-candidate.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "rear-derailleur",
+    "work": "自行车后拨链长补偿",
+    "original_local_path": "output/rear-derailleur/rear-derailleur-revised-candidate.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "scroll-compressor",
+    "work": "涡旋压缩机",
+    "original_local_path": "output/scroll-compressor/空调里这两道弯墙，怎么把冷媒挤向中央-candidate.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [
+      "output/scroll-compressor/空调里这两道弯墙，怎么把冷媒挤向中央-画质优化-candidate.mp4"
+    ],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "swashplate",
+    "work": "挖掘机轴向柱塞泵",
+    "original_local_path": "output/swashplate/发动机转速一样，挖掘机的液压泵怎么改变油量-画质优化-candidate.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "fill-valve",
+    "work": "马桶进水阀",
+    "original_local_path": "output/fill-valve/马桶水箱水满了，谁把进水关掉-开场修订版.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "paper-feed",
+    "work": "打印机单张分纸",
+    "original_local_path": "output/paper-feed/打印机为什么每次只抽走一张纸-优化版.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "hard-drive",
+    "work": "机械硬盘磁头执行器",
+    "original_local_path": "output/hard-drive/硬盘磁头怎么找到指定磁道-Neil优化版.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "geneva",
+    "work": "槽轮分度机构",
+    "original_local_path": "output/geneva-projector/放映机为什么要让胶片停一下-转场修复版.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "belt-tensioner",
+    "work": "汽车附件皮带自动张紧器",
+    "original_local_path": "output/tensioner-film/tensioner-film-candidate.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "breaker",
+    "work": "热磁断路器机械脱扣",
+    "original_local_path": "output/breaker/空气开关为什么有时快跳有时慢跳.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [
+      "output/breaker/空气开关为什么有时快跳有时慢跳-修订版.mp4"
+    ],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "bike-freewheel",
+    "work": "自行车飞轮空回",
+    "original_local_path": "output/dt350-freehub/自行车后轮为什么还能转.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "multi-filament",
+    "work": "3D 打印自动多色换料",
+    "original_local_path": "output/multi-filament/3D打印机只有一个喷嘴，怎么自动换色-送料微距版.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "cassette-transport",
+    "work": "磁带恒速走带",
+    "original_local_path": "output/cassette-transport/磁带卷越收越粗，声音怎么没变快-转场修复版.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "jacobs-chuck",
+    "work": "三爪钻夹头",
+    "original_local_path": "output/jacobs-chuck/三个夹爪怎么把钻头夹在正中心-换钻镜头优化版.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "floor-pump",
+    "work": "落地自行车打气筒",
+    "original_local_path": "output/floor-pump-growth/自行车打气筒为什么越打越费劲-优化版.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "grand-piano-action",
+    "work": "三角钢琴击弦机",
+    "original_local_path": "output/grand-piano-action/三角钢琴击弦机-candidate.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "vacuum-flask",
+    "work": "保温瓶",
+    "original_local_path": "output/vacuum-flask/保温瓶为什么能同时保热和保冷-candidate.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "toilet-trap",
+    "work": "虹吸式马桶冲水与水封",
+    "original_local_path": "output/toilet-trap/马桶冲完为什么还要留一汪水-candidate.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [
+      "output/toilet-trap/马桶冲完为什么还要留一汪水-观众体验修订版-candidate.mp4"
+    ],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "stereo-record",
+    "work": "黑胶唱片立体声",
+    "original_local_path": "output/stereo-record/一根唱针怎么读出左右两个声道-candidate.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "point-reyes-light",
+    "work": "雷耶斯角灯塔光学与钟机",
+    "original_local_path": "output/point-reyes-light/灯塔的油灯一直亮着为什么会闪-candidate.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "vernier-caliper",
+    "work": "游标卡尺读数",
+    "original_local_path": "output/vernier-caliper/游标卡尺怎么从两排线读出小数.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "quartz-wall-clock",
+    "work": "石英挂钟的跳秒和扫秒",
+    "original_local_path": "output/quartz-wall-clock/石英钟的秒针为什么每秒跳一次-candidate.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [
+      "output/quartz-wall-clock/石英钟的秒针为什么每秒跳一次-发布版-candidate.mp4"
+    ],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "scissor-jack",
+    "work": "剪式千斤顶",
+    "original_local_path": "output/scissor-jack/剪式千斤顶为什么刚顶起来最费劲.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [
+      "output/scissor-jack/剪式千斤顶为什么刚顶起来最费劲-优化版.mp4"
+    ],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "rail-wheelset",
+    "work": "铁路轮对过弯",
+    "original_local_path": "output/rail-wheelset/火车过弯为什么能用同一根车轴-candidate.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "prince-ruperts-drop",
+    "work": "鲁珀特之泪的裂纹",
+    "original_local_path": "output/prince-ruperts-drop/prince-ruperts-drop-quality-candidate.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "music-box-cylinder",
+    "work": "滚筒八音盒",
+    "original_local_path": "output/music-box-cylinder/music-box-cylinder-candidate.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [
+      "output/music-box-cylinder/music-box-cylinder-ending-revision-candidate.mp4"
+    ],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "bike-corner-reflector",
+    "work": "自行车尾部反光片",
+    "original_local_path": "output/bike-corner-reflector/bike-corner-reflector-candidate.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [
+      "output/bike-corner-reflector/bike-corner-reflector-ending-revision-candidate.mp4"
+    ],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "suction-hook",
+    "work": "吸盘挂钩",
+    "original_local_path": "output/suction-hook/suction-hook-candidate.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "glass-wheel-scoring",
+    "work": "轮式玻璃刀划切",
+    "original_local_path": "output/glass-wheel-scoring/玻璃刀划切-candidate.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "braided-cable-grip",
+    "work": "编织牵引网套",
+    "original_local_path": "output/braided-cable-grip/一个越拉越紧的指套，怎么帮电工拉电缆-candidate.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [
+      "output/braided-cable-grip/local-revision/编织牵引网套-画质优化-1080p.mp4"
+    ],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "polarized-lcd",
+    "work": "偏光镜与液晶屏",
+    "original_local_path": "output/polarized-lcd/偏光墨镜一转，屏幕上的字去哪了-candidate.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [
+      "output/polarized-lcd/偏光墨镜一转，屏幕上的字去哪了-画质优化-1080p.mp4"
+    ],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "concrete-mixer-truck",
+    "work": "混凝土搅拌车滚筒",
+    "original_local_path": "output/concrete-mixer-truck/搅拌车滚筒一反转，混凝土怎么自己爬了出来-candidate.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "impact-wrench",
+    "work": "电动冲击扳手",
+    "original_local_path": "output/impact-wrench/impact-wrench-candidate.mp4",
+    "exact_named_file": false,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "所记版本未在对应源路径找到"
+  },
+  {
+    "id": "cyclone-dust-separator",
+    "work": "旋风分离器",
+    "original_local_path": "output/cyclone-dust-separator/cyclone-dust-separator-candidate.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "cable-tie-pawl",
+    "work": "尼龙扎带",
+    "original_local_path": "output/cable-tie-pawl/尼龙扎带为什么只能越拉越紧.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "bicycle-quick-release",
+    "work": "自行车前轮快拆",
+    "original_local_path": "output/bicycle-quick-release/自行车前轮为什么掰一下就夹紧了.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "dishwasher-spray-arm",
+    "work": "洗碗机下喷臂",
+    "original_local_path": "output/dishwasher-spray-arm/洗碗机喷臂没接电为什么会转.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  },
+  {
+    "id": "tt02-gear-pair",
+    "work": "田宫 TT-02 的齿对轮换",
+    "original_local_path": "output/tt02-gear-pair/遥控车换一颗齿.mp4",
+    "exact_named_file": true,
+    "same_name_other_paths": [],
+    "other_versions_in_folder": [],
+    "identity_status": "源路径存在，待独立核实上传文件"
+  }
+]

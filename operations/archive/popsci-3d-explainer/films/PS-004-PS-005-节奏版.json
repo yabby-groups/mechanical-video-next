@@ -1,0 +1,16 @@
+{
+  "sector-gear-drop": [
+    {"id": "drop_question", "section": "一直转，怎么落", "shot": "S01", "range": [0, 2.8], "narration": "齿轮一直转，重锤怎么掉了？"},
+    {"id": "drop_release", "section": "末齿脱开", "shot": "S03", "range": [0.4, 11.5], "anchors": [[2.1, "一脱开"], [6.43, "落下"], [10.7, "接住"]], "narration": "看这颗末齿。它一脱开，重锤就靠自重落下。缺口转过去，第一颗齿又接住齿条。"},
+    {"id": "drop_compare", "section": "同速对照", "shot": "S02", "range": [3.65, 11.5], "anchors": [[9.2, "转到缺口"]], "narration": "把齿补齐试试。两边转得一样快，左边始终托着重锤，右边转到缺口就落下。"},
+    {"id": "drop_cycle", "section": "一圈落一次", "shot": "S04", "range": [0, 6.1], "narration": "有齿就抬，缺齿就放。一圈只有一个缺口，重锤就落一次。"},
+    {"id": "drop_next", "section": "下集 · 玩具水枪", "film": "toy-water-blaster", "shot": "S04", "range": [0.75, 7], "narration": "下一集，把重锤换成带弹簧的活塞，看看这个缺口怎么让玩具水枪一喷一停。"}
+  ],
+  "toy-water-blaster": [
+    {"id": "pump_question", "section": "一直转，怎么间歇喷", "shot": "S01", "range": [0, 5.9], "anchors": [[4.38, "怎么"]], "narration": "电机一直转，水枪怎么一喷一停？"},
+    {"id": "pump_release", "section": "缺口释放活塞", "shot": "S02", "range": [4.05, 12.5], "anchors": [[7.1, "齿条旁"], [9.3, "弹簧就把"]], "narration": "看右边的缺齿轮。缺口转到齿条旁，弹簧就把活塞推回去，压出一股水。"},
+    {"id": "pump_valves", "section": "两只阀管水路", "shot": "S03", "range": [1.4, 16.6], "anchors": [[4.11, "进水阀打开"], [7.57, "弹簧压回"], [12.05, "出水阀开"], [15.1, "喷嘴出去"]], "narration": "把泵筒剖开看。活塞上提，泵腔变大，进水阀打开，从水箱吸水。弹簧压回活塞时，进水阀关，出水阀开，水只能从喷嘴出去。"},
+    {"id": "pump_cycle", "section": "一圈吸喷各一次", "shot": "S04", "range": [0, 7.01], "narration": "首齿接回，水枪再吸一口。齿轮转一圈，就吸、喷各一次。"},
+    {"id": "pump_next", "section": "下集 · 自行车打气筒", "shot": "S04", "range": [7.03, 13.1], "narration": "接下来拆自行车打气筒，看看单向阀怎么拦住倒流的空气。"}
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-10T15:37:24.345Z",
+  "signals": [],
+  "candidates": [
+    {
+      "id": "glass-wheel-scoring",
+      "origin": "original_exploration",
+      "signal_ids": [],
+      "audience": "对工具和日常材料现象好奇的科普观众",
+      "conversion": "沿同一条划线看清刀轮划过后玻璃仍相连，以及弯曲拉开裂纹后玻璃才分离。",
+      "feasibility": "Bullseye 划切资料与刀轮起裂原位研究支持定性三维剖面。",
+      "disposition": "本集制作",
+      "topic": {
+        "id": "glass-wheel-scoring",
+        "name": "轮式玻璃刀划切",
+        "aliases": [
+          "玻璃刀划切",
+          "玻璃刀只划一道线，玻璃为什么会沿线断开？"
+        ],
+        "status": "candidate",
+        "applications": [
+          "五金工具"
+        ],
+        "principles": [
+          "材料成形"
+        ],
+        "question": "玻璃刀只划一道线，玻璃为什么会沿线断开？",
+        "sources": [],
+        "audience": "对工具和日常材料现象好奇的科普观众",
+        "audience_evidence": "抖音洗衣机和拖把的约 24 小时快照显示播放规模与归因关注表现不同。玻璃刀单题转化待首发后观测。",
+        "first_discovery": "沿同一条划线看清刀轮划过后玻璃仍相连，以及弯曲拉开裂纹后玻璃才分离。",
+        "depth": [
+          "轮缘集中载荷，在细印下留下浅裂纹",
+          "弯曲外弧受拉，裂口张开并贯穿厚度"
+        ],
+        "technical_evidence": "Bullseye 划切资料与刀轮起裂原位研究支持定性三维剖面。",
+        "production_risk": "裂纹、张口和弯曲量为教学放大。模型适用普通可划切平板玻璃。",
+        "portfolio_role": "探索",
+        "similar": [
+          {
+            "topic": "prince-ruperts-drop",
+            "overlap": "同样观察玻璃的裂纹扩展",
+            "new_value": "跟踪刀轮主动起裂及弯曲应力如何使同一条裂纹贯穿平板玻璃"
+          }
+        ],
+        "understanding_difficulty": "在同一条线和横截面上保持位置参照，让观众认出玻璃何时仍相连。"
+      }
+    }
+  ],
+  "productions": [
+    {
+      "topic": "glass-wheel-scoring",
+      "format": "video",
+      "media": {
+        "path": "operations/archive/mechanical-video-next-new/output/glass-wheel-scoring/玻璃刀划切-candidate.mp4",
+        "sha256": "d3f486ad06dfa85ee9f30f9d640180b7753314089d0c03e7d5b40b165b623f03"
+      },
+      "timeline": {
+        "path": "operations/archive/mechanical-video-next-new/productions/glass-wheel-scoring/timeline.json",
+        "sha256": "62c22c3bd4facb824bfd815a87b0da8a9af69692fffe2267eca8f35a7872dcfd"
+      }
+    }
+  ]
+}

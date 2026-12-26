@@ -1,0 +1,347 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-14T02:25:31.815Z",
+  "signals": [
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "一起秒懂G20",
+      "original": "一起秒懂G20",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 1,
+        "index_display": "1211.0万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "四个关键问题带你了解G20",
+      "original": "四个关键问题带你了解G20",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 2,
+        "index_display": "1204.4万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "俄外长拉夫罗夫抵达美国迈阿密",
+      "original": "俄外长拉夫罗夫抵达美国迈阿密",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 3,
+        "index_display": "1130.0万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "水晶宫2:1击败曼联",
+      "original": "水晶宫2:1击败曼联",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 4,
+        "index_display": "822.7万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "共享中国高质量发展新机遇",
+      "original": "共享中国高质量发展新机遇",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 5,
+        "index_display": "822.6万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "直击甘肃会宁地震现场",
+      "original": "直击甘肃会宁地震现场",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 6,
+        "index_display": "784.5万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "万能美萌围巾系法",
+      "original": "万能美萌围巾系法",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 7,
+        "index_display": "782.9万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "吃柚子能减肥吗",
+      "original": "吃柚子能减肥吗",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 8,
+        "index_display": "779.3万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "当年的非主流登上大雅之堂",
+      "original": "当年的非主流登上大雅之堂",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 9,
+        "index_display": "777.4万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "我的脑袋住着一座游乐园",
+      "original": "我的脑袋住着一座游乐园",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 10,
+        "index_display": "777.4万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "穿了和穿搭是两回事",
+      "original": "穿了和穿搭是两回事",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 1,
+        "index_display": "762.6万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "3分钟看完GPT-6.3 Astra的4大升级",
+      "original": "3分钟看完GPT-6.3 Astra的4大升级",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 2,
+        "index_display": "761.9万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "博主用GPT6.3一小时搓出3D游戏",
+      "original": "博主用GPT6.3一小时搓出3D游戏",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 3,
+        "index_display": "761.9万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "黑帮来了个甜心老大",
+      "original": "黑帮来了个甜心老大",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 4,
+        "index_display": "761.8万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "哈尔滨福润食品宰售大量濒死病猪",
+      "original": "哈尔滨福润食品宰售大量濒死病猪",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 5,
+        "index_display": "761.8万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "灵笼二创花样百出",
+      "original": "灵笼二创花样百出",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 6,
+        "index_display": "761.4万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "霍启刚现身霍启山婚礼迎接宾客",
+      "original": "霍启刚现身霍启山婚礼迎接宾客",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 7,
+        "index_display": "744.0万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "AI续写炎帝在大千世界的故事",
+      "original": "AI续写炎帝在大千世界的故事",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 8,
+        "index_display": "743.0万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "2027奥特曼新作商标曝光",
+      "original": "2027奥特曼新作商标曝光",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 9,
+        "index_display": "733.0万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "那英草蜢合唱半点心热舞",
+      "original": "那英草蜢合唱半点心热舞",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-14T02:25:31.815Z",
+      "expires_at": "2026-12-15T02:25:31.815Z",
+      "metrics": {
+        "rank": 10,
+        "index_display": "731.7万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    }
+  ],
+  "candidates": []
+}

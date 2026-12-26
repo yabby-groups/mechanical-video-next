@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-20T18:32:46+08:00",
+  "productions": [
+    {
+      "topic": "tt02-gear-pair",
+      "format": "原创横屏机械原理",
+      "status": "completed",
+      "timeline": {
+        "path": "operations/archive/mechanical-video-next-new/productions/tt02-gear-pair/timeline.json",
+        "sha256": "343991f559f5f7fc4c8d74de7ae2c34be0a8c0d313fbd66386e98e11dd899f00"
+      },
+      "media": {
+        "path": "operations/archive/mechanical-video-next-new/output/tt02-gear-pair/遥控车换一颗齿.mp4",
+        "sha256": "37e8fc348c9c2a2b9ab700acb49fc62e0be5134062134071091bf49b8584281b"
+      }
+    }
+  ]
+}

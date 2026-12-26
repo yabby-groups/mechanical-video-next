@@ -1,0 +1,2609 @@
+{
+  "scope": "Historical research documents and preserved discovery batches; this is the count of linked public work IDs, including ordinary comparisons and other references. It does not assert which were breakout works or infer plays from public likes.",
+  "unique_linked_by_platform": {
+    "bilibili": 105,
+    "youtube": 46,
+    "douyin": 162,
+    "xiaohongshu": 33
+  },
+  "public_work_refs": [
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV11LUKBjEGV",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV122421F7Yk",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV12BwxzgEwc",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV14h411i7St",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV156yPBmE5y",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV15R4y1C7MS",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV15TMszPEde",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV15r1kz5Eod",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV16w2UYfE5C",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV17B4i6TEHh",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV17WmhYyEfv",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV199G46PEJ4",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1AwkRzUEaf",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json",
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1BL411y7Cg",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1BrFUzUETA",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1BrXNB5ECW",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1CFL76cEXJ",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1Cb2uB7Et6",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1Cd8x6REz9",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1Df1vzUE6Y",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1DpnA62EaN",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json",
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1E7HQzEEDY",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1ECjyzSE7u",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1FYsH6tE71",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1Fb421p7eH",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1HD421T7Cy",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1JYSjBzE9s",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1KV4y1e7tJ",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1KW4y1M73R",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1Kb4y1m7m4",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1LG7z6JERN",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1Lr421b7F5",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1MD3v6LE6u",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1MpQdBiE4b",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1Mw411D7Ru",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1N3411d7a8",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1NxAVe5EbV",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1Nz42187Yd",
+      "research_records": [
+        "docs/plans/breakout-growth-review-20261208.md",
+        "docs/plans/breakout-research-20261210.md",
+        "docs/plans/zipper-breakout-shortlist-20261111.md",
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-samples.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1PxQrYZEVq",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1RM4y1s7Aa",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1RN4y1d7yP",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1Rp1eBeEVF",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1S9ui65EWP",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1ScwnzFEPa",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json",
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1U3411F7ek",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1UYae68Ezf",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1Ue7wzUEo6",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1V54y1J7wV",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1VP1FYgEjz",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1Vb1eznEjr",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1WT4y1j7Vv",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1XNcXzXEMK",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1Y5UYzQErF",
+      "research_records": [
+        "operations/research/2026-12-23-fan-oscillation.md"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1YJM46XEV8",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1Z8nV6QETP",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1ZP4y1d7pe",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1aU4y1771C",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1aYbFenETQ",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1bN4y157Pz",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1bS4y1i7gB",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1cyC7BbED1",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1eE4m1Q71k",
+      "research_records": [
+        "docs/plans/zipper-breakout-shortlist-20261111.md"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1ePYr64E8T",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1eRkDzdEez",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1et4y1P73N",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1fT411N7LX",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1fxW36tEu4",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1gx4y187qZ",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1hJtqzVEsr",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1hZ4y1a7Jk",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1hnxDeQEop",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1iTcwzJEYh",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1ikndz9EhR",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1ipjuzjEZF",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1it411J7He",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1jF411977B",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1kjQoBbEUx",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1ktK468Eq5",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1mZTW6KE8z",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1nA6JBWEqE",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1niPuzsEme",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1op4y187CE",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1pGBNY9E3d",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1pUhrzSEEv",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1pay6zUECt",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1qyyJBFEXb",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1re6iBTEaq",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1s6421F7RL",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1s71QzQEZC",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1sc1CzhER8",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1t34y1J7QX",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1tQ4y1S7pE",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1tV411R7ky",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1tp3FzoEo8",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1tsWVeqEBm",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1v64y1P7B5",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1vfMf6jE4N",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1vm5rzaEvb",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1wEsJzuENH",
+      "research_records": [
+        "operations/research/historical/topic-discovery/breaker-selected.json",
+        "operations/research/historical/topic-discovery/first-formal.json",
+        "operations/research/historical/topic-discovery/mobile-and-web-formal.json",
+        "operations/research/historical/topic-discovery/mobile-bldc-dedup.json",
+        "operations/research/historical/topic-discovery/mobile-formal.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-formal-20261207.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-intake-20261207.json",
+        "operations/research/historical/topic-discovery/post-production-formal.json",
+        "operations/research/historical/topic-discovery/round-formal.json",
+        "operations/research/historical/topic-discovery/selected-formal.json",
+        "operations/research/historical/topic-discovery/wind-publication-screenshot-20261207.json",
+        "operations/research/historical/topic-discovery/wind-publication.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1xA4tzuE58",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1yUtizYE7s",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1yW4y1V75T",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-clicks.json",
+        "operations/research/historical/20261210-next-episode/bili-nozzle.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1zRTo67E5M",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1zgs1z6E6i",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-ordinary.json"
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "platform_work_id": "BV1zqwBzbEyA",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/bili-explainer.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "6769488288798559499",
+      "research_records": [
+        "docs/plans/zipper-breakout-shortlist-20261111.md"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "6770234481795255566",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "6869140368940748045",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "6876251844323151104",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "6955307451168066847",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "6967298970229984527",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "6977347289341807884",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "6985696654435405088",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "6994264375158721823",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7004654307882700039",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7004658872732388645",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7022586157590383872",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7035839748396633378",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7051175069552332068",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7063370283670867237",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7079642476125932814",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7102064225228475679",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7108701583562624269",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7126783862767652137",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7128358618402917643",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7137609569433341192",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7138769902910950660",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7150201760261393676",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7172010523502955811",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7174977672471252261",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7206146046681042188",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-authors.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7207044690225483012",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7209262157127617851",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7210368325971496203",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7212571933378923810",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7212935065234394405",
+      "research_records": [
+        "operations/research/historical/topic-discovery/wind-work-direct.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7213935161103191333",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7219002556490517815",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7219050386064166201",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7224142297842076939",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7224425100664147258",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-authors.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7225267553038388541",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-authors.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7232572303790312763",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7236657193540521250",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7242283521950240039",
+      "research_records": [
+        "operations/research/2026-12-21-scooter-clutch.md"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7244213502083157280",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7254548664419503392",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7264511226128944419",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7278982284177427746",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7289449715098340660",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7289682381248777533",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7290328759129869624",
+      "research_records": [
+        "operations/research/historical/topic-discovery/wind-work-direct.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7299628377957207331",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7303468472397286719",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7309786447215725839",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7311256574473866531",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7323923213136710951",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-authors.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7329768484240379174",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7331336732421475593",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-authors.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7335857256405257524",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-authors.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7341340267997433142",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7355764682935766272",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7360257395672567059",
+      "research_records": [
+        "operations/research/historical/topic-discovery/wind-work-direct.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7362089750733327627",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7366663898419776802",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7367291621253123343",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7369061234907368714",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7379453151688002831",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7386870123832823049",
+      "research_records": [
+        "operations/archive/mechanical-video/docs/analytics/mechanical-research-20261106/research.md",
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7392876706668891407",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7406982595101183232",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7409612761749064996",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7413388380018347291",
+      "research_records": [
+        "operations/archive/mechanical-video/docs/analytics/mechanical-research-20261106/research.md",
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7417392370154556681",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7437026634655386892",
+      "research_records": [
+        "operations/archive/mechanical-video/docs/analytics/mechanical-research-20261106/research.md",
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md",
+        "operations/research/historical/topic-discovery/breaker-selected.json",
+        "operations/research/historical/topic-discovery/first-formal.json",
+        "operations/research/historical/topic-discovery/mobile-and-web-formal.json",
+        "operations/research/historical/topic-discovery/mobile-bldc-dedup.json",
+        "operations/research/historical/topic-discovery/mobile-formal.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-formal-20261207.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-intake-20261207.json",
+        "operations/research/historical/topic-discovery/post-production-formal.json",
+        "operations/research/historical/topic-discovery/round-formal.json",
+        "operations/research/historical/topic-discovery/selected-formal.json",
+        "operations/research/historical/topic-discovery/wind-publication-screenshot-20261207.json",
+        "operations/research/historical/topic-discovery/wind-publication.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7439655448195763496",
+      "research_records": [
+        "operations/archive/mechanical-video/docs/analytics/mechanical-research-20261106/research.md",
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md",
+        "operations/research/historical/topic-discovery/breaker-selected.json",
+        "operations/research/historical/topic-discovery/first-formal.json",
+        "operations/research/historical/topic-discovery/mobile-and-web-formal.json",
+        "operations/research/historical/topic-discovery/mobile-bldc-dedup.json",
+        "operations/research/historical/topic-discovery/mobile-formal.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-formal-20261207.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-intake-20261207.json",
+        "operations/research/historical/topic-discovery/post-production-formal.json",
+        "operations/research/historical/topic-discovery/round-formal.json",
+        "operations/research/historical/topic-discovery/selected-formal.json",
+        "operations/research/historical/topic-discovery/wind-publication-screenshot-20261207.json",
+        "operations/research/historical/topic-discovery/wind-publication.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7441459102590520614",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7443387760003566857",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7444130670797966629",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-authors.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7451862116669181247",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7451864682115239187",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7455239697309224211",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7457848983226961204",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json",
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-samples.json",
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-posts.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7460441033206140201",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7463093852379876658",
+      "research_records": [
+        "operations/archive/mechanical-video/docs/analytics/mechanical-research-20261106/research.md",
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md",
+        "operations/research/historical/topic-discovery/breaker-selected.json",
+        "operations/research/historical/topic-discovery/first-formal.json",
+        "operations/research/historical/topic-discovery/mobile-and-web-formal.json",
+        "operations/research/historical/topic-discovery/mobile-bldc-dedup.json",
+        "operations/research/historical/topic-discovery/mobile-formal.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-formal-20261207.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-intake-20261207.json",
+        "operations/research/historical/topic-discovery/post-production-formal.json",
+        "operations/research/historical/topic-discovery/round-formal.json",
+        "operations/research/historical/topic-discovery/selected-formal.json",
+        "operations/research/historical/topic-discovery/wind-publication-screenshot-20261207.json",
+        "operations/research/historical/topic-discovery/wind-publication.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7470020548282584356",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7471915197251276042",
+      "research_records": [
+        "operations/research/historical/topic-discovery/wind-work-direct.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7481190317572607295",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-authors.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7482386234111823114",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-authors.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7494595961017126203",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7495217330822171914",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7502614062875823417",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7508347280253062409",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7509079265876512058",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7513493879488924980",
+      "research_records": [
+        "operations/research/historical/topic-discovery/wind-work-direct.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7518378590874946825",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7524668984545856808",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7525028886451703090",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7531577821517466937",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7544700869180427530",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7550156216123755815",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7550957129125907764",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7557306736240119078",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-authors.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7562930457768234291",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7570258021264280884",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7573586622931864838",
+      "research_records": [
+        "operations/research/historical/topic-discovery/wind-work-direct.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7577429615758884298",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7578827842130997753",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7580639618829536616",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7582856530744085800",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-authors.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7588020502346626930",
+      "research_records": [
+        "operations/research/historical/topic-discovery/wind-work-direct.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7589126639389540987",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-authors.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7591437750797110580",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7593299737248465380",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7596619395809239131",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json",
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-samples.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7596695194625006202",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7598756266231647205",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7602055612423874422",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7611849059578348899",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-authors.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7616719680320916736",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7618517107144313798",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7621028636048544966",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7621492750509689318",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7626586443881181157",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7634463370653011227",
+      "research_records": [
+        "operations/research/2026-12-22-crossbelt-sorter.md"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7635247378689747176",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-authors.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7640509500004855290",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7641909579365817039",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7643813351219288646",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7646271798682110050",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7646593112646618418",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7649677360489350538",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7654167202439413174",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7655875873241562475",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7660891900026572083",
+      "research_records": [
+        "operations/research/2026-12-23-fan-oscillation.md"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7663082416051082048",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7663083196069743914",
+      "research_records": [
+        "operations/research/historical/topic-discovery/batches/004c6a36e0fbe2df1bef06811b4470d6e088563368c2c91c748eefe8a0a73136.json",
+        "operations/research/historical/topic-discovery/breaker-selected.json",
+        "operations/research/historical/topic-discovery/experiment-report.md",
+        "operations/research/historical/topic-discovery/mobile-and-web-formal.json",
+        "operations/research/historical/topic-discovery/mobile-bldc-dedup.json",
+        "operations/research/historical/topic-discovery/mobile-formal.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-formal-20261207.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-intake-20261207.json",
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-posts.json",
+        "operations/research/historical/topic-discovery/post-production-formal.json",
+        "operations/research/historical/topic-discovery/round-formal.json",
+        "operations/research/historical/topic-discovery/selected-formal.json",
+        "operations/research/historical/topic-discovery/wind-publication-screenshot-20261207.json",
+        "operations/research/historical/topic-discovery/wind-publication.json",
+        "operations/research/historical/topic-discovery/wind-work-direct.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7663113672448822580",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7663478516721274127",
+      "research_records": [
+        "operations/research/2026-12-23-fan-oscillation.md"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7663653149353278059",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7666296247514418470",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7672708790307518949",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7673492233610483428",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7675211936569060806",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7675655992830463275",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json",
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-samples.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7682187968441765135",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7690104917989625129",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7696789627228021478",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7702747602713906467",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7703516253234662699",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7707715575900079779",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7707899583779307706",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7707972905904114944",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7709772919043616689",
+      "research_records": [
+        "operations/research/2026-12-22-crossbelt-sorter.md"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7711191092124765440",
+      "research_records": [
+        "operations/research/2026-12-21-scooter-clutch.md"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7711291792968256783",
+      "research_records": [
+        "operations/research/historical/topic-discovery/breaker-selected.json",
+        "operations/research/historical/topic-discovery/first-formal.json",
+        "operations/research/historical/topic-discovery/mobile-and-web-formal.json",
+        "operations/research/historical/topic-discovery/mobile-bldc-dedup.json",
+        "operations/research/historical/topic-discovery/mobile-formal.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-formal-20261207.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-intake-20261207.json",
+        "operations/research/historical/topic-discovery/post-production-formal.json",
+        "operations/research/historical/topic-discovery/round-formal.json",
+        "operations/research/historical/topic-discovery/selected-formal.json",
+        "operations/research/historical/topic-discovery/wind-publication-screenshot-20261207.json",
+        "operations/research/historical/topic-discovery/wind-publication.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7712846975946788131",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7713157155389525289",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7714621820729172219",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/dy-nozzle.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7715730168672800043",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-market.json",
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-samples.json",
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-posts.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7716212537959659942",
+      "research_records": [
+        "operations/research/historical/topic-discovery/wind-work-direct.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7717204628303377354",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-authors.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7717489727368988773",
+      "research_records": [
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-supplement-authors.json"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7717575469856427686",
+      "research_records": [
+        "operations/research/2026-12-22-crossbelt-sorter.md"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7718788348839513344",
+      "research_records": [
+        "operations/research/2026-12-23-tape-measure-zero.md"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7720541672064552234",
+      "research_records": [
+        "operations/research/2026-12-23-tape-measure-zero.md"
+      ]
+    },
+    {
+      "platform": "douyin",
+      "platform_work_id": "7720610433615627643",
+      "research_records": [
+        "operations/research/2026-12-23-tape-measure-zero.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "67e353f7000000000d01476d",
+      "research_records": [
+        "operations/archive/mechanical-video/docs/analytics/mechanical-research-20261106/research.md",
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "68419c7d000000000f03bf3f",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "685f2c92000000001201692a",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "68611e5d000000000d018934",
+      "research_records": [
+        "operations/archive/mechanical-video/docs/analytics/mechanical-research-20261106/research.md",
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md",
+        "operations/research/historical/topic-discovery/breaker-selected.json",
+        "operations/research/historical/topic-discovery/first-formal.json",
+        "operations/research/historical/topic-discovery/mobile-and-web-formal.json",
+        "operations/research/historical/topic-discovery/mobile-bldc-dedup.json",
+        "operations/research/historical/topic-discovery/mobile-formal.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-formal-20261207.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-intake-20261207.json",
+        "operations/research/historical/topic-discovery/post-production-formal.json",
+        "operations/research/historical/topic-discovery/round-formal.json",
+        "operations/research/historical/topic-discovery/selected-formal.json",
+        "operations/research/historical/topic-discovery/wind-publication-screenshot-20261207.json",
+        "operations/research/historical/topic-discovery/wind-publication.json"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "68a1af8b000000001d00a9df",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "68d9fe60000000000b011b73",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "68f9895f000000000301a585",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/02_选题池.md",
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "690f4b410000000004003254",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "69186b4d000000000d037b62",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6977506c000000002800b4c1",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "69d4fee5000000001a03028b",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/02_选题池.md",
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6a7087190000000029030c99",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6a7bcd140000000021022402",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/02_选题池.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6a8cd97a000000002702e9ac",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/02_选题池.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6a9d1f99000000002700b012",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6aa1fb39000000002a02789f",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6aa7e72300000000120266c7",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6aa7fdd1000000002803ab1b",
+      "research_records": [
+        "operations/archive/mechanical-video/docs/analytics/mechanical-research-20261106/research.md",
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6aab91b000000000290172f9",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6abb9539000000001a02ac9f",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6ac3a0ce00000000150007cd",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/02_选题池.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6acd8a2e000000001403a9e9",
+      "research_records": [
+        "operations/research/historical/topic-discovery/breaker-selected.json",
+        "operations/research/historical/topic-discovery/first-formal.json",
+        "operations/research/historical/topic-discovery/mobile-and-web-formal.json",
+        "operations/research/historical/topic-discovery/mobile-bldc-dedup.json",
+        "operations/research/historical/topic-discovery/mobile-formal.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-formal-20261207.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-intake-20261207.json",
+        "operations/research/historical/topic-discovery/post-production-formal.json",
+        "operations/research/historical/topic-discovery/round-formal.json",
+        "operations/research/historical/topic-discovery/selected-formal.json",
+        "operations/research/historical/topic-discovery/wind-publication-screenshot-20261207.json",
+        "operations/research/historical/topic-discovery/wind-publication.json"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6ace1e24000000001a023476",
+      "research_records": [
+        "docs/plans/zipper-breakout-shortlist-20261111.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6acf5964000000001a028577",
+      "research_records": [
+        "operations/archive/mechanical-video/docs/analytics/mechanical-research-20261106/research.md",
+        "operations/archive/xiaohongshu-workflow/02_选题池.md",
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md",
+        "operations/research/historical/topic-discovery/breaker-selected.json",
+        "operations/research/historical/topic-discovery/first-formal.json",
+        "operations/research/historical/topic-discovery/mobile-and-web-formal.json",
+        "operations/research/historical/topic-discovery/mobile-bldc-dedup.json",
+        "operations/research/historical/topic-discovery/mobile-formal.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-formal-20261207.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-intake-20261207.json",
+        "operations/research/historical/topic-discovery/post-production-formal.json",
+        "operations/research/historical/topic-discovery/round-formal.json",
+        "operations/research/historical/topic-discovery/selected-formal.json",
+        "operations/research/historical/topic-discovery/wind-publication-screenshot-20261207.json",
+        "operations/research/historical/topic-discovery/wind-publication.json"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6ad2e68b0000000018007893",
+      "research_records": [
+        "operations/archive/mechanical-video/docs/analytics/mechanical-research-20261106/research.md",
+        "operations/archive/xiaohongshu-workflow/03_爆款拆解.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6ad6136d000000001d02ee52",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/05_数据复盘.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6ad76884000000003100bf72",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/05_数据复盘.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6ad8838c0000000033034e23",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/05_数据复盘.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6ad972100000000024037d20",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/05_数据复盘.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6adb57bc000000003301a1ae",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/05_数据复盘.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6ae338fb000000002503982e",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/05_数据复盘.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6ae49d19000000001b01f21b",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/05_数据复盘.md"
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "platform_work_id": "6aeb3dbc000000000f01d11f",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/05_数据复盘.md"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "0BtXgE6NSYE",
+      "research_records": [
+        "operations/research/historical/topic-discovery/breaker-selected.json",
+        "operations/research/historical/topic-discovery/first-formal.json",
+        "operations/research/historical/topic-discovery/mobile-and-web-formal.json",
+        "operations/research/historical/topic-discovery/mobile-bldc-dedup.json",
+        "operations/research/historical/topic-discovery/mobile-formal.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-formal-20261207.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-intake-20261207.json",
+        "operations/research/historical/topic-discovery/post-production-formal.json",
+        "operations/research/historical/topic-discovery/round-formal.json",
+        "operations/research/historical/topic-discovery/selected-formal.json",
+        "operations/research/historical/topic-discovery/wind-publication-screenshot-20261207.json",
+        "operations/research/historical/topic-discovery/wind-publication.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "0SuL-BgsmAs",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/02_选题池.md"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "0_unXZv7F9w",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "0dMf-JQt0Vc",
+      "research_records": [
+        "docs/plans/breakout-research-20261210.md"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "9ZxeTYY6Ueg",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "9estxx84ITo",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "9kM3mnxrMMM",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "AZXPiTEg6bE",
+      "research_records": [
+        "docs/plans/breakout-research-20261210.md",
+        "operations/research/historical/topic-discovery/position-20261210/mvn-position-samples.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "AxZ9iP5FjQk",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "BFuR9mdtkas",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "COty6_oDEkk",
+      "research_records": [
+        "docs/plans/breakout-research-20261210.md"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "EpqarCB9UD8",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "Inm0T0UrKIw",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "JgZckMCjPwo",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "LeJv3pwJbQI",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "Lv8aTcYV_MI",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "Mrs2kAuRCBk",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "OSRq3w4SpoE",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "PMnQMeWBVoA",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/02_选题池.md"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "QsHSvD0HRnQ",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "RG8s-XHGwtI",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/g-source.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "RMHVQ2P6MyQ",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "SauLYtvwGXc",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "Th6wp8qmxbg",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "U6xN-QnBKlY",
+      "research_records": [
+        "docs/plans/breakout-led-originality-audit-20261219.md",
+        "docs/plans/breakout-research-20261210.md"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "UKiiiCEU8fw",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/g-source.json",
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "WznSaETrycE",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/g-source.json",
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "XvUIzDZm8ec",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "XzgryPhtc1Y",
+      "research_records": [
+        "docs/plans/breakout-growth-review-20261208.md",
+        "docs/plans/breakout-research-20261210.md",
+        "operations/research/historical/topic-discovery/rail-wheelset-20261208/mvn-data-p4.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "aImiZOWK74c",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "bD1twN-lBq0",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "eBynMPeJRZk",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "eaasEkFULKE",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "eoTKtihCtyI",
+      "research_records": [
+        "operations/research/historical/topic-discovery/breaker-selected.json",
+        "operations/research/historical/topic-discovery/first-formal.json",
+        "operations/research/historical/topic-discovery/mobile-and-web-formal.json",
+        "operations/research/historical/topic-discovery/mobile-bldc-dedup.json",
+        "operations/research/historical/topic-discovery/mobile-formal.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-formal-20261207.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-intake-20261207.json",
+        "operations/research/historical/topic-discovery/post-production-formal.json",
+        "operations/research/historical/topic-discovery/round-formal.json",
+        "operations/research/historical/topic-discovery/selected-formal.json",
+        "operations/research/historical/topic-discovery/wind-publication-screenshot-20261207.json",
+        "operations/research/historical/topic-discovery/wind-publication.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "h9Z4oGN89MU",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "m4i1SbIIMaA",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "mvE3sVggNDk",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "pNIdzEzjM1U",
+      "research_records": [
+        "docs/plans/breakout-led-originality-audit-20261219.md",
+        "docs/plans/breakout-research-20261210.md",
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "rKp4pe92ljg",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "s58eg9Oe2qE",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "uScN7KJ5TFw",
+      "research_records": [
+        "operations/archive/xiaohongshu-workflow/02_选题池.md"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "uZvyw74N9xo",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "w6gqjaBy2Vw",
+      "research_records": [
+        "operations/research/historical/20261210-next-episode/yt-nozzle.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "wtdnatmVdIg",
+      "research_records": [
+        "operations/research/historical/topic-discovery/breaker-selected.json",
+        "operations/research/historical/topic-discovery/first-formal.json",
+        "operations/research/historical/topic-discovery/mobile-and-web-formal.json",
+        "operations/research/historical/topic-discovery/mobile-bldc-dedup.json",
+        "operations/research/historical/topic-discovery/mobile-formal.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-formal-20261207.json",
+        "operations/research/historical/topic-discovery/mobile-screenshot-intake-20261207.json",
+        "operations/research/historical/topic-discovery/post-production-formal.json",
+        "operations/research/historical/topic-discovery/round-formal.json",
+        "operations/research/historical/topic-discovery/selected-formal.json",
+        "operations/research/historical/topic-discovery/wind-publication-screenshot-20261207.json",
+        "operations/research/historical/topic-discovery/wind-publication.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "xQBLv3cPUbo",
+      "research_records": [
+        "operations/research/historical/20261208-stable-breakout/external-public-work-pages.json"
+      ]
+    },
+    {
+      "platform": "youtube",
+      "platform_work_id": "y7h4OtFDnYE",
+      "research_records": [
+        "docs/plans/breakout-growth-review-20261208.md",
+        "docs/plans/breakout-research-20261210.md",
+        "operations/research/historical/topic-discovery/rail-wheelset-20261208/mvn-data-p3.json"
+      ]
+    }
+  ]
+}

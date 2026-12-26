@@ -1,0 +1,954 @@
+{
+  "source_root": "relative to the parent of the main checkout",
+  "popsci_films": [
+    {
+      "project_work_id": "PS-001",
+      "source": "popsci-3d-explainer/films/geneva-drive-short/成品/为什么转盘转四分之一圈就停_封面.png",
+      "sha256": "fc80ed711c0d2592d1583b4127147d9e6df6740840623690d8dd4eae56ef5cb3",
+      "bytes": 992795
+    },
+    {
+      "project_work_id": "PS-001",
+      "source": "popsci-3d-explainer/films/geneva-drive-short/成品/为什么转盘转四分之一圈就停_成片.mp4",
+      "sha256": "a294805c8eba822c046960d24673c97316a12e4894c62c58350c8f53826bf0d3",
+      "bytes": 24538515
+    },
+    {
+      "project_work_id": "PS-001",
+      "source": "popsci-3d-explainer/films/geneva-drive-short/成品/字幕.ass",
+      "sha256": "8800e39e7635a628b56b268cb8a873df8e87257e21f09420f7d00adb9dcf2875",
+      "bytes": 44192
+    },
+    {
+      "project_work_id": "PS-001",
+      "source": "popsci-3d-explainer/films/geneva-drive-short/成品/样片_开场30秒.mp4",
+      "sha256": "f4bfd3e56b83d0343c83461867c4f5d8776ece9f4a83f29746cb668ba2a34243",
+      "bytes": 7928466
+    },
+    {
+      "project_work_id": "PS-001",
+      "source": "popsci-3d-explainer/films/geneva-drive-short/成品/样片_结尾.mp4",
+      "sha256": "8dee3d46a988ec568cb330ade9f8482af46b997989d5a9095d90508d0c8c459f",
+      "bytes": 12823699
+    },
+    {
+      "project_work_id": "PS-001",
+      "source": "popsci-3d-explainer/films/geneva-drive-short/成品/槽轮机构_封面_3x4.png",
+      "sha256": "a70c46768a1edb00c299a36ee9377e5b6d413ed535d83949a0918f58138eef71",
+      "bytes": 800987
+    },
+    {
+      "project_work_id": "PS-001",
+      "source": "popsci-3d-explainer/films/geneva-drive-short/成品/槽轮机构_封面_4x3.png",
+      "sha256": "e9772b044f6995d1e4ccb665f1532637b2a474ebe9003be508356b8fd61281db",
+      "bytes": 843565
+    },
+    {
+      "project_work_id": "PS-002",
+      "source": "popsci-3d-explainer/films/scooter-centrifugal-clutch/成品/动作开场版/前2秒对照.jpg",
+      "sha256": "7eb1f11bb8dd1bb6399e06546e41b59b8dbcd418a7690d9aaa027c01776dd2bf",
+      "bytes": 160011
+    },
+    {
+      "project_work_id": "PS-002",
+      "source": "popsci-3d-explainer/films/scooter-centrifugal-clutch/成品/动作开场版/发动机在转，踏板车为什么不走_封面.png",
+      "sha256": "752372951b97097d7808cc822abab3adff25f8182d0e5bcb1c8fbbcb12d02fc5",
+      "bytes": 1348895
+    },
+    {
+      "project_work_id": "PS-002",
+      "source": "popsci-3d-explainer/films/scooter-centrifugal-clutch/成品/动作开场版/发动机在转，踏板车为什么不走_成片.mp4",
+      "sha256": "2047df70c9ffbea9586391e308717d3e33b413b1de634e2eb91be20d5c1d0af9",
+      "bytes": 16482405
+    },
+    {
+      "project_work_id": "PS-002",
+      "source": "popsci-3d-explainer/films/scooter-centrifugal-clutch/成品/动作开场版/踏板车离心离合器_封面_3x4.png",
+      "sha256": "f919ec7a64e1ff1ece8ad5cc7c0958e892bf4a19d384ab5548bdaa8f6a6a16e3",
+      "bytes": 809733
+    },
+    {
+      "project_work_id": "PS-002",
+      "source": "popsci-3d-explainer/films/scooter-centrifugal-clutch/成品/动作开场版/踏板车离心离合器_封面_4x3.png",
+      "sha256": "81e73db73b6f6559b547f4b5978c92c5b16dc697989a4a9d5e1ab822bb36feea",
+      "bytes": 919907
+    },
+    {
+      "project_work_id": "PS-002",
+      "source": "popsci-3d-explainer/films/scooter-centrifugal-clutch/成品/发动机在转，踏板车为什么不走_封面.png",
+      "sha256": "752372951b97097d7808cc822abab3adff25f8182d0e5bcb1c8fbbcb12d02fc5",
+      "bytes": 1348895
+    },
+    {
+      "project_work_id": "PS-002",
+      "source": "popsci-3d-explainer/films/scooter-centrifugal-clutch/成品/发动机在转，踏板车为什么不走_成片.mp4",
+      "sha256": "a9ee3a201190ef95de67812ebd0f312fd2788fff34d99bb42f5dbdf526f9a62d",
+      "bytes": 17591992
+    },
+    {
+      "project_work_id": "PS-003",
+      "source": "popsci-3d-explainer/films/crossbelt-sorter/成品/快递到了岔口，怎么自己横着走_封面.png",
+      "sha256": "ab75a9bd837a1e9a162c94243f930e59fbecd3bfa773494477290e4b91e89c84",
+      "bytes": 956282
+    },
+    {
+      "project_work_id": "PS-003",
+      "source": "popsci-3d-explainer/films/crossbelt-sorter/成品/快递到了岔口，怎么自己横着走_封面_3x4.png",
+      "sha256": "9e8927238399a771a65cb5a963f06bf781fd383c21113751a1bae7b47794d192",
+      "bytes": 979424
+    },
+    {
+      "project_work_id": "PS-003",
+      "source": "popsci-3d-explainer/films/crossbelt-sorter/成品/快递到了岔口，怎么自己横着走_封面_4x3.png",
+      "sha256": "8b3d6c1ee98df5a9b479423cc09d2686e5c56af7aed4c01fc00761f52a7cd0a0",
+      "bytes": 952182
+    },
+    {
+      "project_work_id": "PS-003",
+      "source": "popsci-3d-explainer/films/crossbelt-sorter/成品/快递到了岔口，怎么自己横着走_成片.mp4",
+      "sha256": "5f3d73e682eef24de5cacdc1d9841bea6401aac32dd091da572a4d4b3201dbe9",
+      "bytes": 16203484
+    },
+    {
+      "project_work_id": "PS-004",
+      "source": "popsci-3d-explainer/films/sector-gear-drop/成品/原版/齿轮一直转，重锤为什么往下掉_成片.mp4",
+      "sha256": "f9d44c06bb0e312f5c65403c77e6a3996cb5b4c50e2dcd18f8541ed79e7fe236",
+      "bytes": 13598559
+    },
+    {
+      "project_work_id": "PS-004",
+      "source": "popsci-3d-explainer/films/sector-gear-drop/成品/画质对比.png",
+      "sha256": "8e6411e953e327f10baf2a1e29c634ffc3cc5a0c6e06cfeceed1b21ba0717d82",
+      "bytes": 971162
+    },
+    {
+      "project_work_id": "PS-004",
+      "source": "popsci-3d-explainer/films/sector-gear-drop/成品/缺齿轮落锤_封面_3x4.png",
+      "sha256": "8173b81bf688b987e65c2438494dad9db8884ebbb4172182a9a01323cbed1969",
+      "bytes": 1001467
+    },
+    {
+      "project_work_id": "PS-004",
+      "source": "popsci-3d-explainer/films/sector-gear-drop/成品/缺齿轮落锤_封面_4x3.png",
+      "sha256": "c8c07989aa078d4c8249ae6e6a53fb935846c90c96e0491253ba8c621df922a7",
+      "bytes": 1026619
+    },
+    {
+      "project_work_id": "PS-004",
+      "source": "popsci-3d-explainer/films/sector-gear-drop/成品/缺齿轮落锤_节奏版_封面_3x4.png",
+      "sha256": "9cc31bf3f1e840b6bdad750917f76eb5f7a07c190295e10731ad23a86b3c3d3a",
+      "bytes": 671651
+    },
+    {
+      "project_work_id": "PS-004",
+      "source": "popsci-3d-explainer/films/sector-gear-drop/成品/缺齿轮落锤_节奏版_封面_4x3.png",
+      "sha256": "3311d39000b1a1a519a1b228d00688c534aef4199c03249e0e179037225fd1a4",
+      "bytes": 747006
+    },
+    {
+      "project_work_id": "PS-004",
+      "source": "popsci-3d-explainer/films/sector-gear-drop/成品/齿轮一直转，重锤为什么往下掉_封面.png",
+      "sha256": "068fae3f0c72fc255591e1353484f3f57ad8cd762a77ea400c812933537fae73",
+      "bytes": 982157
+    },
+    {
+      "project_work_id": "PS-004",
+      "source": "popsci-3d-explainer/films/sector-gear-drop/成品/齿轮一直转，重锤为什么往下掉_成片.mp4",
+      "sha256": "71dcecb54f2b645c0f706fef88805f6ffadac384a49a8fca2dea1388020252bc",
+      "bytes": 22420146
+    },
+    {
+      "project_work_id": "PS-004",
+      "source": "popsci-3d-explainer/films/sector-gear-drop/成品/齿轮一直转，重锤为什么往下掉_节奏版.mp4",
+      "sha256": "cb8bd33a9536f47195e8a405d74e459ae84d22ad9ce7c2dbd5279cb3a788eab9",
+      "bytes": 13809101
+    },
+    {
+      "project_work_id": "PS-005",
+      "source": "popsci-3d-explainer/films/toy-water-blaster/成品/原版/玩具水枪的齿轮为什么缺一块_成片.mp4",
+      "sha256": "df0fc9be609423d6bece2eee1b8a5f3e5cbe5e4bf4e8e17642b48ca4eaa7b61c",
+      "bytes": 13327490
+    },
+    {
+      "project_work_id": "PS-005",
+      "source": "popsci-3d-explainer/films/toy-water-blaster/成品/玩具水枪_封面_3x4.png",
+      "sha256": "ff58cf31b9afec4cb68001347d4689a3a9dda635dc325a7a39bb243bfea56ec1",
+      "bytes": 998847
+    },
+    {
+      "project_work_id": "PS-005",
+      "source": "popsci-3d-explainer/films/toy-water-blaster/成品/玩具水枪_封面_4x3.png",
+      "sha256": "3195d7106f43c96263c85e4e476aaa33e0663329c04130ba459a0c38649d1022",
+      "bytes": 912241
+    },
+    {
+      "project_work_id": "PS-005",
+      "source": "popsci-3d-explainer/films/toy-water-blaster/成品/玩具水枪_节奏版_封面_3x4.png",
+      "sha256": "b1b76b908348a69dffca0d612e0a8a0d191bc2ac63320e1390f9a87406e1325c",
+      "bytes": 555057
+    },
+    {
+      "project_work_id": "PS-005",
+      "source": "popsci-3d-explainer/films/toy-water-blaster/成品/玩具水枪_节奏版_封面_4x3.png",
+      "sha256": "985ed1745600a0ec9dde3314ae4de781a70a7e88d6b0a3c0aeaabf511c4e8735",
+      "bytes": 858269
+    },
+    {
+      "project_work_id": "PS-005",
+      "source": "popsci-3d-explainer/films/toy-water-blaster/成品/玩具水枪的齿轮为什么缺一块_封面.png",
+      "sha256": "e154d223ab1e37a9bee653d9eca5b778b512a6a7cf2a76c53b7638aeb7fcc62a",
+      "bytes": 1098834
+    },
+    {
+      "project_work_id": "PS-005",
+      "source": "popsci-3d-explainer/films/toy-water-blaster/成品/玩具水枪的齿轮为什么缺一块_成片.mp4",
+      "sha256": "ed7bf5b0168039b8d06d5a1f600cd160dcbe215b657592b42363674473dfb215",
+      "bytes": 20973807
+    },
+    {
+      "project_work_id": "PS-005",
+      "source": "popsci-3d-explainer/films/toy-water-blaster/成品/玩具水枪的齿轮为什么缺一块_节奏版.mp4",
+      "sha256": "442bfa3bc9306e87139d6f6e5d1b0e80a6a9596c5a1845e631d9a54d56a2a553",
+      "bytes": 13419518
+    },
+    {
+      "project_work_id": "PS-005",
+      "source": "popsci-3d-explainer/films/toy-water-blaster/成品/画质对比.png",
+      "sha256": "567ea81dab39c6130313a033c8d909efb6e13a858e3ae71093978290157deb27",
+      "bytes": 1089792
+    },
+    {
+      "project_work_id": "PS-006",
+      "source": "popsci-3d-explainer/films/tape-measure-zero/成品/卷尺的零点，为什么要做成会滑的？_封面.png",
+      "sha256": "7d64682ddea38f895065ccd9033083c9d1e84ba9b0117fc7c39858c755f8a3b1",
+      "bytes": 854285
+    },
+    {
+      "project_work_id": "PS-006",
+      "source": "popsci-3d-explainer/films/tape-measure-zero/成品/卷尺的零点，为什么要做成会滑的？_封面_3x4.png",
+      "sha256": "6c83cf384aba876275548f77e5a3a314bea07460235007162dd02e879bc5130d",
+      "bytes": 770911
+    },
+    {
+      "project_work_id": "PS-006",
+      "source": "popsci-3d-explainer/films/tape-measure-zero/成品/卷尺的零点，为什么要做成会滑的？_封面_4x3.png",
+      "sha256": "b19c4e07aa008484e223ffd0aeab83846e184b85119e6559646b6eb5d67128e2",
+      "bytes": 899059
+    },
+    {
+      "project_work_id": "PS-006",
+      "source": "popsci-3d-explainer/films/tape-measure-zero/成品/卷尺的零点，为什么要做成会滑的？_成片.mp4",
+      "sha256": "9a37182bca9dcab8c71625a99ba85ab79a5cf143cfc2567a7ac1696b3a249d8c",
+      "bytes": 20085330
+    },
+    {
+      "project_work_id": "PS-007",
+      "source": "popsci-3d-explainer/films/fan-oscillation/成品/齿轮只朝一边转，风扇为什么能来回摇？_封面.png",
+      "sha256": "d888605a7b3316855b5268c53334ed5d515c5e159e604ca3d93537e62625df6d",
+      "bytes": 918901
+    },
+    {
+      "project_work_id": "PS-007",
+      "source": "popsci-3d-explainer/films/fan-oscillation/成品/齿轮只朝一边转，风扇为什么能来回摇？_封面_3x4.png",
+      "sha256": "b5b18188e90c488e7068baeb072b28b40137f228247ea8f4182b208329de22ae",
+      "bytes": 893020
+    },
+    {
+      "project_work_id": "PS-007",
+      "source": "popsci-3d-explainer/films/fan-oscillation/成品/齿轮只朝一边转，风扇为什么能来回摇？_封面_4x3.png",
+      "sha256": "f05bd3a3aa86092263bbaf9656069b1a06a9b0792448b244973ba11fb2bc81a3",
+      "bytes": 831752
+    },
+    {
+      "project_work_id": "PS-007",
+      "source": "popsci-3d-explainer/films/fan-oscillation/成品/齿轮只朝一边转，风扇为什么能来回摇？_成片.mp4",
+      "sha256": "42960283fccae394b26db40345d1a81bc83c196dec7265943b5f2770e040a6d8",
+      "bytes": 22857778
+    },
+    {
+      "project_work_id": "PS-008",
+      "source": "popsci-3d-explainer/films/cobra-pliers-pivot/成品",
+      "sha256": null,
+      "bytes": null,
+      "status": "missing_from_source_worktree"
+    },
+    {
+      "project_work_id": "PS-009",
+      "source": "popsci-3d-explainer/films/lever-escapement-mechanical-watch/成品/发条一直想松开，机械表为什么一格一格走？_封面.png",
+      "sha256": "cf5abfa8b051673a9b075551eafa9156faf143210528e94026474bdceca7581c",
+      "bytes": 1900858
+    },
+    {
+      "project_work_id": "PS-009",
+      "source": "popsci-3d-explainer/films/lever-escapement-mechanical-watch/成品/发条一直想松开，机械表为什么一格一格走？_成片.mp4",
+      "sha256": "b8d7f70a74e8be7017f7b8b3a72d11735825a5075230c96a6359673513ce6389",
+      "bytes": 48120598
+    }
+  ],
+  "legacy_candidates": [
+    {
+      "id": "faucet",
+      "original_local_path": "output/quarter-turn-faucet/水龙头只转一点，水为什么就停了-出水口修正版.mp4",
+      "candidates": []
+    },
+    {
+      "id": "mouse",
+      "original_local_path": "output/m185-wheel/鼠标滚轮怎么知道你往哪边滚-观众优化版.mp4",
+      "candidates": []
+    },
+    {
+      "id": "drawer",
+      "original_local_path": "output/drawer-slide/抽屉拉到柜口外，为什么还能托得住.mp4",
+      "candidates": []
+    },
+    {
+      "id": "pepper",
+      "original_local_path": "output/paris-pepper/paris-pepper.mp4",
+      "candidates": []
+    },
+    {
+      "id": "wrench",
+      "original_local_path": "output/adjustable-wrench/活动扳手｜一圈螺旋，怎样推动钳口.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/adjustable-wrench/wrench-visual-narrative.mp4",
+          "sha256": "34b32c6ac2a0838158058478d2e4b18b6a9ad84605a861a63e3334752a573a0c",
+          "binding": "version_candidate"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/adjustable-wrench/wrench-visual-narrative.mp4",
+          "sha256": "34b32c6ac2a0838158058478d2e4b18b6a9ad84605a861a63e3334752a573a0c",
+          "binding": "version_candidate"
+        }
+      ]
+    },
+    {
+      "id": "key-switch",
+      "original_local_path": "output/mx-blue-switch/青轴的咔哒声从哪里来.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/mx-blue-switch/青轴的咔哒声从哪里来.mp4",
+          "sha256": "ff9ed64797cf3576e895923567fa6e421cc316fe7cc3a46cbdbc38bbedd73bdf",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/mx-blue-switch/青轴的咔哒声从哪里来.mp4",
+          "sha256": "ff9ed64797cf3576e895923567fa6e421cc316fe7cc3a46cbdbc38bbedd73bdf",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "toaster",
+      "original_local_path": "output/pop-up-toaster/弹跳烤面包机｜两片吐司是谁抬起来的-优化版.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/pop-up-toaster/toaster-visual-narrative.mp4",
+          "sha256": "2a211dd3472220cc3c392254df67286b6079304827adda9facb4002a1cdbebb9",
+          "binding": "version_candidate"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/pop-up-toaster/toaster-visual-narrative.mp4",
+          "sha256": "2a211dd3472220cc3c392254df67286b6079304827adda9facb4002a1cdbebb9",
+          "binding": "version_candidate"
+        }
+      ]
+    },
+    {
+      "id": "peeler",
+      "original_local_path": "output/oxo-swivel-peeler/削皮刀一碰到苹果，为什么会自己摆过去？-苹果与刀向修订.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/oxo-swivel-peeler/削皮刀一碰到苹果，为什么会自己摆过去？-苹果与刀向修订.mp4",
+          "sha256": "8b5e4aeeb01eae307b2d11397ab8096f21fc6b6dd495bcafcad0ecde45b5944a",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/oxo-swivel-peeler/削皮刀一碰到苹果，为什么会自己摆过去？-苹果与刀向修订.mp4",
+          "sha256": "8b5e4aeeb01eae307b2d11397ab8096f21fc6b6dd495bcafcad0ecde45b5944a",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "bell",
+      "original_local_path": "output/crane-riten/crane-riten.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/crane-riten/crane-riten.mp4",
+          "sha256": "ac01b7272d3088afd8a1f1bb4a3d37f7bec5b4e7812cfd756a0bffc426aae0a6",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/crane-riten/crane-riten.mp4",
+          "sha256": "ac01b7272d3088afd8a1f1bb4a3d37f7bec5b4e7812cfd756a0bffc426aae0a6",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "container",
+      "original_local_path": "output/locknlock-hpl816/保鲜盒的扣子怎么把密封圈压紧.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/locknlock-hpl816/保鲜盒的扣子怎么把密封圈压紧.mp4",
+          "sha256": "b185969284f3e4f5f84eda001b140a8fd408e2f1a24c051795675cd8209b9812",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/locknlock-hpl816/保鲜盒的扣子怎么把密封圈压紧.mp4",
+          "sha256": "b185969284f3e4f5f84eda001b140a8fd408e2f1a24c051795675cd8209b9812",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "kettle",
+      "original_local_path": "output/kettle-steam-cutoff/电热水壶为什么水开就断电-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/kettle-steam-cutoff/电热水壶为什么水开就断电-candidate.mp4",
+          "sha256": "c98d0e2819cd307f0a8dce1d9da16a79886ad73d7c51f2913aa1d27c4c9e687e",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/kettle-steam-cutoff/电热水壶为什么水开就断电-candidate.mp4",
+          "sha256": "c98d0e2819cd307f0a8dce1d9da16a79886ad73d7c51f2913aa1d27c4c9e687e",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "torque",
+      "original_local_path": "output/click-torque-wrench/扭矩扳手响了怎么还能继续拧-局部复修-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/click-torque-wrench/扭矩扳手响了怎么还能继续拧-局部复修-candidate.mp4",
+          "sha256": "cb4c0abfcd4b6647adf1bedd07ef22e1fb5c7070baf85c710d1822bee57ec607",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/click-torque-wrench/扭矩扳手响了怎么还能继续拧-局部复修-candidate.mp4",
+          "sha256": "cb4c0abfcd4b6647adf1bedd07ef22e1fb5c7070baf85c710d1822bee57ec607",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "open-differential",
+      "original_local_path": "output/open-differential-traction/一只轮子拼命转，车怎么还不走-V2.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/open-differential-traction/一只轮子拼命转，车怎么还不走-V2.mp4",
+          "sha256": "c947b8700dc050f5e4cd35d88458607d40f40677deb6866d3622b263f8a008c2",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/open-differential-traction/一只轮子拼命转，车怎么还不走-V2.mp4",
+          "sha256": "c947b8700dc050f5e4cd35d88458607d40f40677deb6866d3622b263f8a008c2",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "cv-joint",
+      "original_local_path": "output/outer-cv-joint/outer-cv-joint-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/outer-cv-joint/outer-cv-joint-candidate.mp4",
+          "sha256": "ad32fa9a9085e2412b5d804c87c8ed745c042a5d76e2380ec40088d8ccfe8f38",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/outer-cv-joint/outer-cv-joint-candidate.mp4",
+          "sha256": "ad32fa9a9085e2412b5d804c87c8ed745c042a5d76e2380ec40088d8ccfe8f38",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "rear-derailleur",
+      "original_local_path": "output/rear-derailleur/rear-derailleur-revised-candidate.mp4",
+      "candidates": []
+    },
+    {
+      "id": "scroll-compressor",
+      "original_local_path": "output/scroll-compressor/空调里这两道弯墙，怎么把冷媒挤向中央-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/scroll-compressor/空调里这两道弯墙，怎么把冷媒挤向中央-画质优化-candidate.mp4",
+          "sha256": "12c6f59db90774c6e5bf14f951dacd22bf1e645a6f512af2f6db7bcbd1f1de38",
+          "binding": "version_candidate"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/scroll-compressor/空调里这两道弯墙，怎么把冷媒挤向中央-画质优化-candidate.mp4",
+          "sha256": "12c6f59db90774c6e5bf14f951dacd22bf1e645a6f512af2f6db7bcbd1f1de38",
+          "binding": "version_candidate"
+        }
+      ]
+    },
+    {
+      "id": "swashplate",
+      "original_local_path": "output/swashplate/发动机转速一样，挖掘机的液压泵怎么改变油量-画质优化-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/swashplate/发动机转速一样，挖掘机的液压泵怎么改变油量-画质优化-candidate.mp4",
+          "sha256": "7db4b721c39e5c28de85fc6480f216c99e0a0247ae36b07791f7e25ca5943fe2",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/swashplate/发动机转速一样，挖掘机的液压泵怎么改变油量-画质优化-candidate.mp4",
+          "sha256": "7db4b721c39e5c28de85fc6480f216c99e0a0247ae36b07791f7e25ca5943fe2",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "fill-valve",
+      "original_local_path": "output/fill-valve/马桶水箱水满了，谁把进水关掉-开场修订版.mp4",
+      "candidates": []
+    },
+    {
+      "id": "paper-feed",
+      "original_local_path": "output/paper-feed/打印机为什么每次只抽走一张纸-优化版.mp4",
+      "candidates": []
+    },
+    {
+      "id": "hard-drive",
+      "original_local_path": "output/hard-drive/硬盘磁头怎么找到指定磁道-Neil优化版.mp4",
+      "candidates": []
+    },
+    {
+      "id": "geneva",
+      "original_local_path": "output/geneva-projector/放映机为什么要让胶片停一下-转场修复版.mp4",
+      "candidates": []
+    },
+    {
+      "id": "belt-tensioner",
+      "original_local_path": "output/tensioner-film/tensioner-film-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/tensioner-film/tensioner-film-candidate.mp4",
+          "sha256": "90689cc137d5240f90ca9a6e3bb4cfc3e4b807189d9e41ce1110f732adc849c2",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/tensioner-film/tensioner-film-candidate.mp4",
+          "sha256": "90689cc137d5240f90ca9a6e3bb4cfc3e4b807189d9e41ce1110f732adc849c2",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "breaker",
+      "original_local_path": "output/breaker/空气开关为什么有时快跳有时慢跳.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/breaker/空气开关为什么有时快跳有时慢跳-修订版.mp4",
+          "sha256": "9c2d5a2a3a2d5195ecc91fd68e877cac50620a065c4324784364b0eb268c578f",
+          "binding": "version_candidate"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/breaker/空气开关为什么有时快跳有时慢跳-修订版.mp4",
+          "sha256": "9c2d5a2a3a2d5195ecc91fd68e877cac50620a065c4324784364b0eb268c578f",
+          "binding": "version_candidate"
+        }
+      ]
+    },
+    {
+      "id": "bike-freewheel",
+      "original_local_path": "output/dt350-freehub/自行车后轮为什么还能转.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/dt350-freehub/自行车后轮为什么还能转.mp4",
+          "sha256": "677ac02628fe336c267d30582b9790aeed8da16ab4dcba47ea3bd5c25b56dcd2",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/dt350-freehub/自行车后轮为什么还能转.mp4",
+          "sha256": "677ac02628fe336c267d30582b9790aeed8da16ab4dcba47ea3bd5c25b56dcd2",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "multi-filament",
+      "original_local_path": "output/multi-filament/3D打印机只有一个喷嘴，怎么自动换色-送料微距版.mp4",
+      "candidates": []
+    },
+    {
+      "id": "cassette-transport",
+      "original_local_path": "output/cassette-transport/磁带卷越收越粗，声音怎么没变快-转场修复版.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/cassette-transport/磁带卷越收越粗，声音怎么没变快-转场修复版.mp4",
+          "sha256": "b950d3e4bf91ea61c151efa821c0709d9466524b77dd8a4c58ace18800544406",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/cassette-transport/磁带卷越收越粗，声音怎么没变快-转场修复版.mp4",
+          "sha256": "b950d3e4bf91ea61c151efa821c0709d9466524b77dd8a4c58ace18800544406",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "jacobs-chuck",
+      "original_local_path": "output/jacobs-chuck/三个夹爪怎么把钻头夹在正中心-换钻镜头优化版.mp4",
+      "candidates": []
+    },
+    {
+      "id": "floor-pump",
+      "original_local_path": "output/floor-pump-growth/自行车打气筒为什么越打越费劲-优化版.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/floor-pump-growth/自行车打气筒为什么越打越费劲-优化版.mp4",
+          "sha256": "2129641d17a6587f4653878be41f0fbd827b60672150ad16464997cc76b93357",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/floor-pump-growth/自行车打气筒为什么越打越费劲-优化版.mp4",
+          "sha256": "2129641d17a6587f4653878be41f0fbd827b60672150ad16464997cc76b93357",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "grand-piano-action",
+      "original_local_path": "output/grand-piano-action/三角钢琴击弦机-candidate.mp4",
+      "candidates": []
+    },
+    {
+      "id": "vacuum-flask",
+      "original_local_path": "output/vacuum-flask/保温瓶为什么能同时保热和保冷-candidate.mp4",
+      "candidates": []
+    },
+    {
+      "id": "toilet-trap",
+      "original_local_path": "output/toilet-trap/马桶冲完为什么还要留一汪水-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/toilet-trap/马桶冲完为什么还要留一汪水-观众体验修订版-candidate.mp4",
+          "sha256": "8d5c7a9eaf319482420e114e8c51db58c1bfbfec5a6364c89f4a6d9533afdfbe",
+          "binding": "version_candidate"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/toilet-trap/马桶冲完为什么还要留一汪水-观众体验修订版-candidate.mp4",
+          "sha256": "8d5c7a9eaf319482420e114e8c51db58c1bfbfec5a6364c89f4a6d9533afdfbe",
+          "binding": "version_candidate"
+        }
+      ]
+    },
+    {
+      "id": "stereo-record",
+      "original_local_path": "output/stereo-record/一根唱针怎么读出左右两个声道-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/stereo-record/一根唱针怎么读出左右两个声道-candidate.mp4",
+          "sha256": "4d7096e2b56037f3c924b79eefc6aefbe777426d9c60f2ee8b6babcec889a0b9",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/stereo-record/一根唱针怎么读出左右两个声道-candidate.mp4",
+          "sha256": "4d7096e2b56037f3c924b79eefc6aefbe777426d9c60f2ee8b6babcec889a0b9",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "point-reyes-light",
+      "original_local_path": "output/point-reyes-light/灯塔的油灯一直亮着为什么会闪-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/point-reyes-light/灯塔的油灯一直亮着为什么会闪-candidate.mp4",
+          "sha256": "ef767b44e4138cb329ba0aeb2c6c79d5ce5ed5ab428e25503e7ec9c6930c01ef",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/point-reyes-light/灯塔的油灯一直亮着为什么会闪-candidate.mp4",
+          "sha256": "ef767b44e4138cb329ba0aeb2c6c79d5ce5ed5ab428e25503e7ec9c6930c01ef",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "vernier-caliper",
+      "original_local_path": "output/vernier-caliper/游标卡尺怎么从两排线读出小数.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/vernier-caliper/游标卡尺怎么从两排线读出小数.mp4",
+          "sha256": "efed784422c91398a1962e0cc065e204497713cae5ebb642689347beb2c73f7e",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/vernier-caliper/游标卡尺怎么从两排线读出小数.mp4",
+          "sha256": "efed784422c91398a1962e0cc065e204497713cae5ebb642689347beb2c73f7e",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "quartz-wall-clock",
+      "original_local_path": "output/quartz-wall-clock/石英钟的秒针为什么每秒跳一次-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/quartz-wall-clock/石英钟的秒针为什么每秒跳一次-发布版-candidate.mp4",
+          "sha256": "185abd120b2ecb844ffe063340ba1b7c621d718a897577810c2334eb688777fb",
+          "binding": "version_candidate"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/quartz-wall-clock/石英钟的秒针为什么每秒跳一次-发布版-candidate.mp4",
+          "sha256": "185abd120b2ecb844ffe063340ba1b7c621d718a897577810c2334eb688777fb",
+          "binding": "version_candidate"
+        }
+      ]
+    },
+    {
+      "id": "scissor-jack",
+      "original_local_path": "output/scissor-jack/剪式千斤顶为什么刚顶起来最费劲.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/scissor-jack/剪式千斤顶为什么刚顶起来最费劲-优化版.mp4",
+          "sha256": "89f6327ce073974ffd5481fc3d2366dd42c4a2e4c56e2af03cc2e0a6265148e3",
+          "binding": "version_candidate"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/scissor-jack/剪式千斤顶为什么刚顶起来最费劲-优化版.mp4",
+          "sha256": "89f6327ce073974ffd5481fc3d2366dd42c4a2e4c56e2af03cc2e0a6265148e3",
+          "binding": "version_candidate"
+        }
+      ]
+    },
+    {
+      "id": "rail-wheelset",
+      "original_local_path": "output/rail-wheelset/火车过弯为什么能用同一根车轴-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/rail-wheelset/火车过弯为什么能用同一根车轴-candidate.mp4",
+          "sha256": "f28682795fd53c7c7bd255e66cca8bb5e89d773cfa47ce7b5eae6c310dde0235",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/rail-wheelset/火车过弯为什么能用同一根车轴-candidate.mp4",
+          "sha256": "f28682795fd53c7c7bd255e66cca8bb5e89d773cfa47ce7b5eae6c310dde0235",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "prince-ruperts-drop",
+      "original_local_path": "output/prince-ruperts-drop/prince-ruperts-drop-quality-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/prince-ruperts-drop/prince-ruperts-drop-quality-candidate.mp4",
+          "sha256": "ba58526019e68de5e57f1805c705af63df9ff33511848408d3405a42764f9537",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/prince-ruperts-drop/prince-ruperts-drop-quality-candidate.mp4",
+          "sha256": "ba58526019e68de5e57f1805c705af63df9ff33511848408d3405a42764f9537",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "music-box-cylinder",
+      "original_local_path": "output/music-box-cylinder/music-box-cylinder-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/music-box-cylinder/music-box-cylinder-ending-revision-candidate.mp4",
+          "sha256": "5496c88099803529ec0bf43c8cfab3be901fb08e7f1b47216bda45cd999e4689",
+          "binding": "version_candidate"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/music-box-cylinder/music-box-cylinder-ending-revision-candidate.mp4",
+          "sha256": "5496c88099803529ec0bf43c8cfab3be901fb08e7f1b47216bda45cd999e4689",
+          "binding": "version_candidate"
+        }
+      ]
+    },
+    {
+      "id": "bike-corner-reflector",
+      "original_local_path": "output/bike-corner-reflector/bike-corner-reflector-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/bike-corner-reflector/bike-corner-reflector-ending-revision-candidate.mp4",
+          "sha256": "a043a7e475cdb7241ba7615aee10f5c2eeca814f4c771a835c97e71149a9ab90",
+          "binding": "version_candidate"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/bike-corner-reflector/bike-corner-reflector-ending-revision-candidate.mp4",
+          "sha256": "a043a7e475cdb7241ba7615aee10f5c2eeca814f4c771a835c97e71149a9ab90",
+          "binding": "version_candidate"
+        }
+      ]
+    },
+    {
+      "id": "suction-hook",
+      "original_local_path": "output/suction-hook/suction-hook-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/suction-hook/suction-hook-candidate.mp4",
+          "sha256": "40f00f463905558f96f633c4ac4fc033532782f617d7f5d349379427763dca32",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/suction-hook/suction-hook-candidate.mp4",
+          "sha256": "40f00f463905558f96f633c4ac4fc033532782f617d7f5d349379427763dca32",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "glass-wheel-scoring",
+      "original_local_path": "output/glass-wheel-scoring/玻璃刀划切-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/glass-wheel-scoring/玻璃刀划切-candidate.mp4",
+          "sha256": "d3f486ad06dfa85ee9f30f9d640180b7753314089d0c03e7d5b40b165b623f03",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/glass-wheel-scoring/玻璃刀划切-candidate.mp4",
+          "sha256": "d3f486ad06dfa85ee9f30f9d640180b7753314089d0c03e7d5b40b165b623f03",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "braided-cable-grip",
+      "original_local_path": "output/braided-cable-grip/一个越拉越紧的指套，怎么帮电工拉电缆-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/braided-cable-grip/local-revision/编织牵引网套-画质优化-1080p.mp4",
+          "sha256": "9ef1c2a80b999a24fd094b559323847c5d2012190144ae37e18c1430961a78e8",
+          "binding": "version_candidate"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/braided-cable-grip/local-revision/编织牵引网套-画质优化-1080p.mp4",
+          "sha256": "9ef1c2a80b999a24fd094b559323847c5d2012190144ae37e18c1430961a78e8",
+          "binding": "version_candidate"
+        }
+      ]
+    },
+    {
+      "id": "polarized-lcd",
+      "original_local_path": "output/polarized-lcd/偏光墨镜一转，屏幕上的字去哪了-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/polarized-lcd/偏光墨镜一转，屏幕上的字去哪了-画质优化-1080p.mp4",
+          "sha256": "d0729c6931435a629c1f74e95e4a5e954a6ca629c2bff0f0d4e5469c142929b0",
+          "binding": "version_candidate"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/polarized-lcd/偏光墨镜一转，屏幕上的字去哪了-画质优化-1080p.mp4",
+          "sha256": "d0729c6931435a629c1f74e95e4a5e954a6ca629c2bff0f0d4e5469c142929b0",
+          "binding": "version_candidate"
+        }
+      ]
+    },
+    {
+      "id": "concrete-mixer-truck",
+      "original_local_path": "output/concrete-mixer-truck/搅拌车滚筒一反转，混凝土怎么自己爬了出来-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/concrete-mixer-truck/搅拌车滚筒一反转，混凝土怎么自己爬了出来-candidate.mp4",
+          "sha256": "64b0ebfbbab681b14fc58c4cd96a96bd7e58b37a6d4e07fe62784235eaf436fd",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/concrete-mixer-truck/搅拌车滚筒一反转，混凝土怎么自己爬了出来-candidate.mp4",
+          "sha256": "64b0ebfbbab681b14fc58c4cd96a96bd7e58b37a6d4e07fe62784235eaf436fd",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "impact-wrench",
+      "original_local_path": "output/impact-wrench/impact-wrench-candidate.mp4",
+      "candidates": []
+    },
+    {
+      "id": "cyclone-dust-separator",
+      "original_local_path": "output/cyclone-dust-separator/cyclone-dust-separator-candidate.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/cyclone-dust-separator/cyclone-dust-separator-candidate.mp4",
+          "sha256": "78b99e3de30de917c26fdca7ef6b04783511630de9b74c6b7dda4608fff7439e",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/cyclone-dust-separator/cyclone-dust-separator-candidate.mp4",
+          "sha256": "78b99e3de30de917c26fdca7ef6b04783511630de9b74c6b7dda4608fff7439e",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "cable-tie-pawl",
+      "original_local_path": "output/cable-tie-pawl/尼龙扎带为什么只能越拉越紧.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/cable-tie-pawl/尼龙扎带为什么只能越拉越紧.mp4",
+          "sha256": "8f61264e5f1385ae481185edf8f4a2f96ffe9c19c162d3dca37a5fdab4d49364",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/cable-tie-pawl/尼龙扎带为什么只能越拉越紧.mp4",
+          "sha256": "8f61264e5f1385ae481185edf8f4a2f96ffe9c19c162d3dca37a5fdab4d49364",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "bicycle-quick-release",
+      "original_local_path": "output/bicycle-quick-release/自行车前轮为什么掰一下就夹紧了.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/bicycle-quick-release/自行车前轮为什么掰一下就夹紧了.mp4",
+          "sha256": "e65ef47f07b5a2c3639a41748e0c3de9219c3066e4d8c6f96d33242fa49c04a2",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/bicycle-quick-release/自行车前轮为什么掰一下就夹紧了.mp4",
+          "sha256": "e65ef47f07b5a2c3639a41748e0c3de9219c3066e4d8c6f96d33242fa49c04a2",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "dishwasher-spray-arm",
+      "original_local_path": "output/dishwasher-spray-arm/洗碗机喷臂没接电为什么会转.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/dishwasher-spray-arm/洗碗机喷臂没接电为什么会转.mp4",
+          "sha256": "3c246cde57f5e6516603d6a67362749246b0464c99921f5f047a895b89c44c46",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/dishwasher-spray-arm/洗碗机喷臂没接电为什么会转.mp4",
+          "sha256": "3c246cde57f5e6516603d6a67362749246b0464c99921f5f047a895b89c44c46",
+          "binding": "exact_archive_path"
+        }
+      ]
+    },
+    {
+      "id": "tt02-gear-pair",
+      "original_local_path": "output/tt02-gear-pair/遥控车换一颗齿.mp4",
+      "candidates": [
+        {
+          "path": "mechanical-video-next-new/output/tt02-gear-pair/遥控车换一颗齿.mp4",
+          "sha256": "37e8fc348c9c2a2b9ab700acb49fc62e0be5134062134071091bf49b8584281b",
+          "binding": "exact_recorded_path"
+        },
+        {
+          "path": "popsci-3d-explainer/operations/archive/mechanical-video-next-new/output/tt02-gear-pair/遥控车换一颗齿.mp4",
+          "sha256": "37e8fc348c9c2a2b9ab700acb49fc62e0be5134062134071091bf49b8584281b",
+          "binding": "exact_archive_path"
+        }
+      ]
+    }
+  ],
+  "popsci_git_mp4": [],
+  "uploaded_bytes": "UNKNOWN; platform and file evidence are separate"
+}

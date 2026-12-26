@@ -1,0 +1,83 @@
+{
+  "status_counts_topic_register": {
+    "published": 51,
+    "completed": 35,
+    "in_production": 1,
+    "deferred": 10,
+    "researching": 4,
+    "candidate": 4
+  },
+  "platforms": {
+    "douyin": {
+      "mechanical_keys": 70,
+      "all_candidate_keys": 216,
+      "missing_platform_work_id": 20,
+      "missing_release_version": 62,
+      "missing_selected_sample": 0,
+      "with_observation_time": 7,
+      "first_publication_date": "2026-10-29T20:19:31+08:00",
+      "last_publication_date": "2026-12-23T15:46:53+08:00",
+      "report_files": 46,
+      "report_rows_excluding_sheet_title_row": 3127,
+      "history_source_references": 1029
+    },
+    "wechat_channels": {
+      "mechanical_keys": 15,
+      "all_candidate_keys": 15,
+      "missing_platform_work_id": 15,
+      "missing_release_version": 15,
+      "missing_selected_sample": 0,
+      "with_observation_time": 4,
+      "first_publication_date": "2026-12-12",
+      "last_publication_date": "2026-12-22",
+      "report_files": 6,
+      "report_rows_excluding_sheet_title_row": 98,
+      "history_source_references": 43
+    },
+    "xiaohongshu": {
+      "mechanical_keys": 70,
+      "all_candidate_keys": 75,
+      "missing_platform_work_id": 52,
+      "missing_release_version": 65,
+      "missing_selected_sample": 5,
+      "with_observation_time": 10,
+      "first_publication_date": "2026-11-03T20:32:12+08:00",
+      "last_publication_date": "2026-12-23T15:47:57+08:00",
+      "report_files": 30,
+      "report_rows_excluding_sheet_title_row": 3178,
+      "history_source_references": 374
+    }
+  },
+  "all_candidate_release_keys": 306,
+  "duplicate_platform_key_rows": 0,
+  "historical_mechanical_publication_keys": 155,
+  "mechanical_topics_with_publication": 68,
+  "history_source_ref_count": 3918,
+  "release_kinds": {
+    "归属或形式待核": 149,
+    "非视频": 2,
+    "频道机械视频": 155
+  },
+  "other_old_receipts": 16,
+  "recovered_historical_reviews": 94,
+  "historical_douyin_observations": 925,
+  "historical_douyin_unknown_observed_at": 15,
+  "recent_snapshot_work_rows": {
+    "2026-12-22-work-rows.json": {
+      "douyin": 7,
+      "xiaohongshu": 10,
+      "wechat_channels": 9
+    },
+    "2026-12-23-work-rows.json": {
+      "douyin": 32,
+      "xiaohongshu": 12
+    }
+  },
+  "retention_points": 165,
+  "import_source_paths": 1414,
+  "local_candidate_primary_video_files": 15,
+  "local_candidate_primary_video_unique_hashes": 15,
+  "legacy_media_recorded_paths": 51,
+  "legacy_media_exact_local_or_archive_paths": 26,
+  "legacy_media_any_locatable_candidate_paths": 37
+}

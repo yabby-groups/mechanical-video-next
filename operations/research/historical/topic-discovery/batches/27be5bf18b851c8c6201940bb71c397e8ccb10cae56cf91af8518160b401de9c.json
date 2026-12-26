@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-10T12:00:51.791155+08:00",
+  "productions": [
+    {
+      "topic": "light-in-water",
+      "format": "video",
+      "timeline": {
+        "path": "operations/archive/mechanical-video-next-new/productions/light-in-water/timeline.json",
+        "sha256": "1d8ad1a3cf5e04d599be0b9a635e54c249c7032b20d2e2c5a5dfeff8d50e57f7"
+      },
+      "media": {
+        "path": "operations/archive/mechanical-video-next-new/output/light-in-water/关掉这股水，光会照到哪里-candidate.mp4",
+        "sha256": "9850cc3e2222b632024c6c728d4c0abe10b793ad97c9b38405f7308ce729c54d"
+      }
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+2026-10-20T02:52:52.305Z
+[p1 "小红书创作服务平台" | space "G01数据分析20261020"(1): 1 managed, 0 untracked — p1* "小红书创作服务平台"]
+root
+  button "打开创作助手" [ref=1, loc=css:button[aria-label="打开创作助手"]]
+    svg_root
+  container
+    container
+      container
+        svg_root
+        text "创作服务平台"
+      container
+        image
+        text "宏哥的爸爸"
+        image
+    container
+      container
+        container
+          svg_root
+          text "发布笔记"
+          svg_root
+        container
+          container
+            container
+              svg_root
+              text "首页"
+            container
+              svg_root
+              text "笔记管理"
+            container
+              container
+                svg_root
+                text "Builder hub"
+                svg_root
+              container
+                text "小工具"
+                text "Red Skill"
+            container
+              container
+                svg_root
+                text "数据看板"
+                svg_root
+              container
+                text "账号概览"
+                text "内容分析"
+                text "粉丝数据"
+            container
+              svg_root
+              text "活动中心"
+            container
+              svg_root
+              text "笔记灵感"
+            container
+              svg_root
+              text "创作学院"
+            container
+              svg_root
+              text "创作百科"
+          container
+            svg_root
+            text "收起侧边栏"
+      container
+        container
+          text "笔记数据"
+          text "直播数据"
+        container
+          paragraph
+            text "仅支持查看近半年发布的笔记数据 (不含未发布的定时笔记)"
+          container
+            container
+              container [ref=4]
+                text "笔记类型"
+                text "全部"
+                svg_root
+              container
+                text "笔记首发时间"
+                container
+                  textbox [ref=5]
+                    text "2026-09-20"
+                  text "至"
+                  textbox [ref=6]
+                    text "2026-10-20"
+                svg_root
+            button [ref=7]
+              svg_root
+              text "导出数据"
+          container [ref=8]
+            table
+              table_row
+                table_cell
+                  text "笔记基础信息"
+                table_cell
+                  text "曝光"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "观看"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "封面点击率"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "点赞"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "评论"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "收藏"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "涨粉"
+                  svg_root
+                  container
+                    svg_root
+                    svg_root
+                table_cell
+                  text "分享"
+                table_cell
+                  text "操作"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  container
+                    text "和孩子读成语01｜舐犊之爱"
+                    text "发布于2026-10-19 20:56"
+                table_cell
+                  text "310"
+                table_cell
+                  text "139"
+                table_cell
+                  text "2.30%"
+                table_cell
+                  text "1"
+                table_cell
+                  text "0"
+                table_cell
+                  text "1"
+                table_cell
+                  text "0"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=9]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  container
+                    text "老牛索水"
+                    text "发布于2026-10-18 12:07"
+                table_cell
+                  text "241"
+                table_cell
+                  text "152"
+                table_cell
+                  text "1.10%"
+                table_cell
+                  text "1"
+                table_cell
+                  text "0"
+                table_cell
+                  text "1"
+                table_cell
+                  text "1"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=10]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  container
+                    text "对牛弹琴"
+                    text "发布于2026-10-16 15:40"
+                table_cell
+                  text "207"
+                table_cell
+                  text "139"
+                table_cell
+                  text "0.00%"
+                table_cell
+                  text "3"
+                table_cell
+                  text "0"
+                table_cell
+                  text "0"
+                table_cell
+                  text "0"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=11]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  container
+                    text "白板动画愚公移山"
+                    text "发布于2026-10-15 11:28"
+                table_cell
+                  text "366"
+                table_cell
+                  text "129"
+                table_cell
+                  text "3.20%"
+                table_cell
+                  text "0"
+                table_cell
+                  text "0"
+                table_cell
+                  text "0"
+                table_cell
+                  text "0"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=12]
+                    text "分析详情"
+              table_row
+                table_cell
+                  container
+                    image
+                    image
+                  container
+                    text "白板动画大禹治水"
+                    text "发布于2026-10-13 11:53"
+                table_cell
+                  text "316"
+                table_cell
+                  text "117"
+                table_cell
+                  text "1.00%"
+                table_cell
+                  text "1"
+                table_cell
+                  text "0"
+                table_cell
+                  text "0"
+                table_cell
+                  text "0"
+                table_cell
+                  text "0"
+                table_cell
+                  anchor [ref=13]
+                    text "分析详情"
+          container
+            container
+              container [ref=14]
+                text "10 条/页"
+                svg_root
+              text "共 6 条，1 页"
+            container
+              container
+                svg_root
+                text "1"
+                svg_root
+              container
+                text "跳至"
+                textbox [ref=15]
+                text "页"

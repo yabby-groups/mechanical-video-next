@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-07T09:55:54.039015+08:00",
+  "signals": [],
+  "candidates": [],
+  "productions": [
+    {
+      "topic": "offshore-wind-pitch",
+      "format": "video",
+      "timeline": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/production-timeline-original.json",
+        "sha256": "1a808d6c0f581bf2ac36788764a9da262309dcf9dec94afedcba56137e070c52"
+      },
+      "media": {
+        "path": "operations/archive/mechanical-video-next-new/output/offshore-wind-pitch/海上风机为什么会停下来.mp4",
+        "sha256": "ae234dbb8e8aaa0f3560a21b6a8f117bc52cfcf60685f2657db6616da5d30332"
+      }
+    }
+  ]
+}

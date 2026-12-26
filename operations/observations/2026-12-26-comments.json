@@ -1,0 +1,196 @@
+[
+  {
+    "platform": "douyin",
+    "source": "output/operations/20261226-live/dy-7702807987345214754-comments.json",
+    "source_sha256": "a9817dc403425ac7269702233af9224de430c713b55d0f9844b4840f0bc188ad",
+    "observed_at": "2026-12-26T15:44:38+08:00",
+    "platform_source": "https://creator.douyin.com/creator-micro/work-management/work-detail/7702807987345214754",
+    "platform_work_id": "7702807987345214754",
+    "project_work_id": "corexy",
+    "displayed_total": null,
+    "comments": [
+      {
+        "displayed_time": "11月01日 14:18",
+        "text": "现在大多数有封箱的框架型打印机都是这种结构"
+      },
+      {
+        "displayed_time": "11月01日 10:03",
+        "text": "x1c"
+      },
+      {
+        "displayed_time": "11月01日 07:30",
+        "text": "这不corexy架构嘛"
+      },
+      {
+        "displayed_time": "11月01日 06:47",
+        "text": "跑直线龙门架结构走直线打印出来很漂亮，打印圆弧或圆看上不够圆，主播把这两种结构结合起来研究排除其缺陷提高打印质量。"
+      },
+      {
+        "displayed_time": "11月01日 06:37",
+        "text": "这种结构打印内圆外圆都比较光亮打印直线有明显皮带纹有优点明显存在缺陷。"
+      },
+      {
+        "displayed_time": "11月01日 04:59",
+        "text": "Corexy"
+      },
+      {
+        "displayed_time": "10月31日 23:12",
+        "text": "这不是拓竹p1s结构吗[呲牙][呲牙][呲牙]"
+      }
+    ],
+    "scope": "可见评论采样，昵称及个人标识不入档"
+  },
+  {
+    "platform": "douyin",
+    "source": "output/operations/20261226-live/dy-7716104196604448000-comments.json",
+    "source_sha256": "199925400bf7e25c946b190a9fa9b5e18f4408a8e750d4ae5fbcab604e0321b2",
+    "observed_at": "2026-12-26T15:44:24+08:00",
+    "platform_source": "https://creator.douyin.com/creator-micro/work-management/work-detail/7716104196604448000",
+    "platform_work_id": "7716104196604448000",
+    "project_work_id": "vernier-caliper",
+    "displayed_total": "10",
+    "comments": [
+      {
+        "displayed_time": "2026-12-19 02:47",
+        "text": "真听不懂"
+      },
+      {
+        "displayed_time": "2026-12-18 14:16",
+        "text": "12.35 mm"
+      },
+      {
+        "displayed_time": "2026-12-14 08:40",
+        "text": "差不多得了"
+      },
+      {
+        "displayed_time": "2026-12-13 01:52",
+        "text": "可以用游标卡尺量电池吗"
+      },
+      {
+        "displayed_time": "2026-12-13 01:52",
+        "text": "可以用游标卡尺量电池吗[图片表情]"
+      },
+      {
+        "displayed_time": "2026-12-06 22:00",
+        "text": "去买数线卡尺"
+      },
+      {
+        "displayed_time": "2026-12-06 21:33",
+        "text": "学会了[赞]"
+      },
+      {
+        "displayed_time": "2026-12-06 20:54",
+        "text": "1.235cm"
+      },
+      {
+        "displayed_time": "2026-12-06 20:54",
+        "text": "1.235"
+      }
+    ],
+    "scope": "可见评论采样，昵称及个人标识不入档"
+  },
+  {
+    "platform": "douyin",
+    "source": "output/operations/20261226-live/dy-7717296107352608034-comments.json",
+    "source_sha256": "a0d12b00aa0d7e11e9f0cc874168d6e2e33887bbeec3fe724031b8fca43cb12e",
+    "observed_at": "2026-12-26T15:45:03+08:00",
+    "platform_source": "https://creator.douyin.com/creator-micro/work-management/work-detail/7717296107352608034",
+    "platform_work_id": "7717296107352608034",
+    "project_work_id": "washer-balance",
+    "displayed_total": "0",
+    "comments": [],
+    "scope": "可见评论采样，昵称及个人标识不入档"
+  },
+  {
+    "platform": "douyin",
+    "source": "output/operations/20261226-live/dy-7720603546667765019-comments.json",
+    "source_sha256": "a66edeec6ccc8ea119706fa8a118f1dd51af97277b46f1fcb83ccec57bb0008f",
+    "observed_at": "2026-12-26T15:44:58+08:00",
+    "platform_source": "https://creator.douyin.com/creator-micro/work-management/work-detail/7720603546667765019",
+    "platform_work_id": "7720603546667765019",
+    "project_work_id": "bicycle-quick-release",
+    "displayed_total": "2",
+    "comments": [
+      {
+        "displayed_time": "2026-12-19 02:35",
+        "text": "打卡"
+      },
+      {
+        "displayed_time": "2026-12-18 20:49",
+        "text": "[黄脸干杯][黄脸干杯][黄脸干杯]"
+      }
+    ],
+    "scope": "可见评论采样，昵称及个人标识不入档"
+  },
+  {
+    "platform": "douyin",
+    "source": "output/operations/20261226-live/dy-7720971587293400354-comments.json",
+    "source_sha256": "e9c82d917cf0b695779cd3ef0137b7ac049e3aea46b81de01f36355db4d28a1b",
+    "observed_at": "2026-12-26T15:44:53+08:00",
+    "platform_source": "https://creator.douyin.com/creator-micro/work-management/work-detail/7720971587293400354",
+    "platform_work_id": "7720971587293400354",
+    "project_work_id": "selectric",
+    "displayed_total": "2",
+    "comments": [
+      {
+        "displayed_time": "2026-12-20 15:34",
+        "text": "[赞]耶"
+      },
+      {
+        "displayed_time": "2026-12-20 01:38",
+        "text": "打卡"
+      }
+    ],
+    "scope": "可见评论采样，昵称及个人标识不入档"
+  },
+  {
+    "platform": "douyin",
+    "source": "output/operations/20261226-live/dy-7722098253101042970-comments.json",
+    "source_sha256": "24e1de2894befc8b46f95e865077bac692e6f606fd8a44f1ec63b95852d809bf",
+    "observed_at": "2026-12-26T15:44:48+08:00",
+    "platform_source": "https://creator.douyin.com/creator-micro/work-management/work-detail/7722098253101042970",
+    "platform_work_id": "7722098253101042970",
+    "project_work_id": "PS-003",
+    "displayed_total": "0",
+    "comments": [],
+    "scope": "可见评论采样，昵称及个人标识不入档"
+  },
+  {
+    "platform": "douyin",
+    "source": "output/operations/20261226-live/dy-7722335201082281279-comments.json",
+    "source_sha256": "0e3374e90fd34af92817c1e57ee12d8e77158f1984a038f548914333b90912d2",
+    "observed_at": "2026-12-26T15:44:43+08:00",
+    "platform_source": "https://creator.douyin.com/creator-micro/work-management/work-detail/7722335201082281279",
+    "platform_work_id": "7722335201082281279",
+    "project_work_id": "PS-004",
+    "displayed_total": "2",
+    "comments": [
+      {
+        "displayed_time": "2026-12-23 12:27",
+        "text": "[赞][赞]"
+      },
+      {
+        "displayed_time": "2026-12-23 11:44",
+        "text": "[黄脸干杯][黄脸干杯][黄脸干杯]"
+      }
+    ],
+    "scope": "可见评论采样，昵称及个人标识不入档"
+  },
+  {
+    "platform": "douyin",
+    "source": "output/operations/20261226-live/dy-7722402766257196342-comments.json",
+    "source_sha256": "74f523e632a750c3bc8012f7203b6cdfb013f552366edf7ffa88e901c611c48f",
+    "observed_at": "2026-12-26T15:43:12+08:00",
+    "platform_source": "https://creator.douyin.com/creator-micro/work-management/work-detail/7722402766257196342",
+    "platform_work_id": "7722402766257196342",
+    "project_work_id": "PS-005",
+    "displayed_total": "1",
+    "comments": [
+      {
+        "displayed_time": "2026-12-23 19:34",
+        "text": "[鼓掌][鼓掌][鼓掌][赞][赞][赞]"
+      }
+    ],
+    "scope": "可见评论采样，昵称及个人标识不入档"
+  }
+]

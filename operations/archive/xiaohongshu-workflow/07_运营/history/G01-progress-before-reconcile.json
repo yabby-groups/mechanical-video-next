@@ -1,0 +1,33 @@
+{
+  "task_id": "c2dab3460b8747cd47a216beb3608409",
+  "request_id": "JywaUP4S4eMy5TAFWBILg",
+  "status": "running",
+  "files": [
+    "stdout.log",
+    "status.json",
+    "G01-shidu-ai-V2/narration.txt",
+    "G01-shidu-ai-V2/production-notes.md",
+    "G01-shidu-ai-V2/narration-approval.json",
+    "G01-shidu-ai-V2/output/narration-v2.mp3",
+    "G01-shidu-ai-V2/image-prompts.jsonl",
+    "G01-shidu-ai-V2/assets/scene-01-calf-sees-grass.png",
+    "G01-shidu-ai-V2/assets/scene-02-mother-demonstrates.png",
+    "G01-shidu-ai-V2/assets/scene-03-calf-hesitates.png",
+    "G01-shidu-ai-V2/assets/scene-04-calf-crosses.png",
+    "G01-shidu-ai-V2/assets/scene-05-walk-and-reflect.png",
+    "G01-shidu-ai-V2/assets/working/scene-03-calf-hesitates-16x9.png",
+    "G01-shidu-ai-V2/assets/working/scene-01-calf-sees-grass-16x9.png",
+    "G01-shidu-ai-V2/assets/working/scene-02-mother-demonstrates-16x9.png",
+    "G01-shidu-ai-V2/assets/working/scene-04-calf-crosses-16x9.png",
+    "G01-shidu-ai-V2/assets/working/scene-05-walk-and-reflect-16x9.png",
+    "stderr.log"
+  ],
+  "confirmed_narration": true,
+  "issues": [
+    "Transcription provider HTTP 500; no real timestamp alignment available",
+    "Cover image URL download failed; no recoverable URL in current CLI log",
+    "Source images returned 2048x2048; 16:9 working crops exist but need visual validation",
+    "Local audio export failed: decode upload response: invalid character warning symbol"
+  ],
+  "accepted_final": false
+}

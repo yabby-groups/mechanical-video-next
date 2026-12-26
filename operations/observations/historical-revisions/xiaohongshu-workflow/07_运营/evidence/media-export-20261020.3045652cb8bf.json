@@ -1,0 +1,472 @@
+[
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/narration/narration-v1.md",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-01.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-02.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-03.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-04.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-05.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-06.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-07.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-08.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-09.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-10.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-11.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-12.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-13.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-14.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-15.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-16.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-17.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-18.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/prompt-cover.txt",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/prompt-scene-01.txt",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/prompt-scene-02.txt",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/prompt-scene-03.txt",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/prompt-scene-04.txt",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/prompt-scene-05.txt",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/prompt-scene-06.txt",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/prompt-scene-07.txt",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/scene-01.png",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/scene-02.png",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/scene-03.png",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/scene-04.png",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/scene-05.png",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/scene-06.png",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/scene-07.png",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/cover.png",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/seg-19.mp3",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/audio/narration.wav",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/subtitles/timeline.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/scene-02.annotation.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/scene-05.annotation.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/scene-01.annotation.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/scene-06.annotation.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/output/whiteboard/scene-01-preview.mp4",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/output/whiteboard/scene-02-preview.mp4",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/output/whiteboard/scene-05-preview.mp4",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/output/whiteboard/scene-06-preview.mp4",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/scene-03.annotation.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/scene-04.annotation.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/assets/scene-07.annotation.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/output/whiteboard/scene-03-preview.mp4",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/output/whiteboard/scene-04-preview.mp4",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/output/whiteboard/scene-07-preview.mp4",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/preview-tmp/lowres-review-960x540.mp4",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/whiteboard-task.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/output/whiteboard/final.mp4",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/output/whiteboard/final.srt",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/output/whiteboard/subtitle-check.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/output/whiteboard/pipeline-state.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/production-report.md",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "f717ab1243e19dda23cb94255c3be36d",
+    "p": "G10-nvwa-V1-rebuild1/project.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/narration-v1.txt",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/assets/scene-02-squares.png",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/assets/scene-01-cards.png",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/assets/scene-04-bluemark.png",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/assets/scene-05-yellowadd.png",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/narration.wav",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/audio-plan.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/assets/scene-03-redblue-loop.png",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/assets/scene-06-shuffle.png",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/assets/scene-07-room.png",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/transcribe-check.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/assets/measured-components.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/whiteboard-task.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/assets/scene-01-cards.annotation.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/assets/scene-02-squares.annotation.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/assets/scene-03-redblue-loop.annotation.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/assets/scene-04-bluemark.annotation.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/assets/scene-05-yellowadd.annotation.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/assets/scene-06-shuffle.annotation.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/assets/scene-07-room.annotation.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/output/whiteboard/scene-01-preview.mp4",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/output/whiteboard/scene-02-preview.mp4",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/output/whiteboard/scene-03-preview.mp4",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/output/whiteboard/scene-04-preview.mp4",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/output/whiteboard/scene-05-preview.mp4",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/output/whiteboard/scene-06-preview.mp4",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/output/whiteboard/scene-07-preview.mp4",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/output/whiteboard/final.mp4",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/output/whiteboard/final.srt",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/output/whiteboard/subtitle-check.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/output/whiteboard/pipeline-state.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/output/whiteboard/cover.png",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/workfile.json",
+    "location": "[本机路径见原件]"
+  },
+  {
+    "id": "277dbfb58f3f410a108c6982be34ebe1",
+    "p": "E04-colors-V1/production-report.md",
+    "location": "[本机路径见原件]"
+  }
+]

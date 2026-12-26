@@ -1,0 +1,366 @@
+[p2 "小红书创作服务平台" | space "xhs-complete-operations-20261019"(50): 2 managed, 0 untracked — p1 "每天一个睡前绘本故事：第82集《积少成多》 - 小红书", p2* "小红书创作服务平台"]
+root
+  button "打开创作助手" [ref=1, loc=css:button[aria-label="打开创作助手"]]
+    svg_root
+  container
+    container
+      container
+        svg_root
+        text "创作服务平台"
+      container
+        image
+        text "宏哥的爸爸"
+        image
+    container
+      container
+        container
+          svg_root
+          text "发布笔记"
+          svg_root
+        container
+          container
+            container
+              svg_root
+              text "首页"
+            container
+              svg_root
+              text "笔记管理"
+            container
+              container
+                svg_root
+                text "Builder hub"
+                svg_root
+              container
+                text "小工具"
+                text "Red Skill"
+            container
+              svg_root
+              text "数据看板"
+              svg_root
+            container
+              svg_root
+              text "活动中心"
+            container
+              svg_root
+              text "笔记灵感"
+            container
+              svg_root
+              text "创作学院"
+            container
+              svg_root
+              text "创作百科"
+          container
+            svg_root
+            text "收起侧边栏"
+      container
+        container
+          container
+            text "全部 89"
+            text "已发布"
+            text "审核中"
+            text "未通过"
+          container
+            svg_root
+            textbox [ref=2, loc=css:input[placeholder="搜索已发布的笔记"]]
+              text "搜索已发布的笔记"
+        container [ref=4]
+          container
+            container
+              image
+              image
+              container
+                image
+                text "00:48"
+            container
+              container
+                text "和孩子读成语01｜舐犊之爱"
+                container
+                  svg_root
+                  svg_root
+                  image
+                  svg_root
+                  svg_root
+              text "2026-10-19 20:56"
+              container
+                container
+                  svg_root
+                  text "74"
+                container
+                  svg_root
+                  text "0"
+                container
+                  svg_root
+                  text "1"
+                container
+                  svg_root
+                  text "1"
+                container
+                  svg_root
+                  text "0"
+          container
+            container
+              image
+              image
+              container
+                image
+                text "01:59"
+            container
+              container
+                text "老牛索水"
+                container
+                  svg_root
+                  svg_root
+                  image
+                  svg_root
+                  svg_root
+              text "2026-10-18 12:07"
+              container
+                container
+                  svg_root
+                  text "151"
+                container
+                  svg_root
+                  text "0"
+                container
+                  svg_root
+                  text "1"
+                container
+                  svg_root
+                  text "1"
+                container
+                  svg_root
+                  text "0"
+          container
+            container
+              image
+              image
+              container
+                image
+                text "01:15"
+            container
+              container
+                text "对牛弹琴"
+                container
+                  svg_root
+                  svg_root
+                  image
+                  svg_root
+                  svg_root
+              text "2026-10-16 15:40"
+              container
+                container
+                  svg_root
+                  text "139"
+                container
+                  svg_root
+                  text "0"
+                container
+                  svg_root
+                  text "3"
+                container
+                  svg_root
+                  text "0"
+                container
+                  svg_root
+                  text "0"
+          container
+            container
+              image
+              image
+              container
+                image
+                text "01:26"
+            container
+              container
+                text "白板动画愚公移山"
+                container
+                  svg_root
+                  svg_root
+                  image
+                  svg_root
+                  svg_root
+              text "2026-10-15 11:28"
+              container
+                container
+                  svg_root
+                  text "129"
+                container
+                  svg_root
+                  text "0"
+                container
+                  svg_root
+                  text "0"
+                container
+                  svg_root
+                  text "0"
+                container
+                  svg_root
+                  text "0"
+          container
+            container
+              image
+              image
+              container
+                image
+                text "01:26"
+            container
+              container
+                text "白板动画大禹治水"
+                container
+                  svg_root
+                  svg_root
+                  image
+                  svg_root
+                  svg_root
+              text "2026-10-13 11:53"
+              container
+                container
+                  svg_root
+                  text "117"
+                container
+                  svg_root
+                  text "0"
+                container
+                  svg_root
+                  text "1"
+                container
+                  svg_root
+                  text "0"
+                container
+                  svg_root
+                  text "0"
+          container
+            container
+              image
+              image
+              container
+                image
+                text "01:34"
+            container
+              container
+                text "白板动画嫦娥奔月"
+                container
+                  svg_root
+                  svg_root
+                  image
+                  svg_root
+                  svg_root
+              text "2026-10-12 20:47"
+              container
+                container
+                  svg_root
+                  text "126"
+                container
+                  svg_root
+                  text "0"
+                container
+                  svg_root
+                  text "6"
+                container
+                  svg_root
+                  text "0"
+                container
+                  svg_root
+                  text "0"
+          container
+            container
+              image
+              image
+              image
+              text "01:11"
+            container
+              container
+                text "少儿英语认识水果"
+                container
+                  svg_root
+                  svg_root
+                  image
+                  svg_root
+                  svg_root
+              text "2025-09-25 16:19"
+              svg_root
+              text "45"
+              svg_root
+              text "0"
+              svg_root
+              text "0"
+              svg_root
+              text "0"
+              svg_root
+              text "0"
+          container
+            container
+              image
+              image
+              image
+              text "02:04"
+            container
+              container
+                text "少儿英语认识水果"
+                container
+                  svg_root
+                  svg_root
+                  image
+                  svg_root
+                  svg_root
+              text "2025-09-23 15:11"
+              svg_root
+              text "121"
+              svg_root
+              text "0"
+              svg_root
+              text "1"
+              svg_root
+              text "0"
+              svg_root
+              text "1"
+          container
+            container
+              image
+              image
+              image
+              text "02:17"
+            text "少儿英语认识水果"
+            container
+              svg_root
+              svg_root
+              image
+              svg_root
+              svg_root
+            text "2025-09-21 16:38"
+            svg_root
+            text "76"
+            svg_root
+            text "0"
+            svg_root
+            text "0"
+            svg_root
+            text "0"
+            svg_root
+            text "0"
+          container
+            container
+              image
+              image
+              image
+              text "02:16"
+            text "少儿英语认识水果"
+            container
+              svg_root
+              svg_root
+              image
+              svg_root
+              svg_root
+            text "2025-09-19 18:29"
+            svg_root
+            text "305"
+            svg_root
+            text "0"
+            svg_root
+            text "3"
+            svg_root
+            text "2"
+            svg_root
+            text "0"
+          image
+          text "正在加载中..."

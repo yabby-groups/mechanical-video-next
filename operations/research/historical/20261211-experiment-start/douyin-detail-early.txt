@@ -1,0 +1,176 @@
+[p4 "抖音创作者中心" | space "君哥拆机器 12月11日创作与运营"(80): 4 managed, 0 untracked — p1 "抖音创作者中心", p2 "小红书创作服务平台", p3 "怪咖虾的个人空间-怪咖虾个人主页-哔哩哔哩视频", p4* "抖音创作者中心"]
+root
+  svg_root
+  container
+    container
+      container
+        button [ref=1, loc=role:button[name="作品发布"]]
+          image
+            svg_root
+          container
+            text "作品发布"
+            image
+              svg_root
+        menu
+          menuitem [ref=2, loc=role:menuitem[name="首页"]]
+            image
+              svg_root
+            text "首页"
+          menuitem [ref=3, loc=role:menuitem[name="内容管理"]]
+            image
+              svg_root
+            text "内容管理"
+          menuitem [ref=4, loc=role:menuitem[name="数据中心"]]
+            image
+              svg_root
+            text "数据中心"
+          menuitem [ref=5, loc=role:menuitem[name="收入变现"]]
+            image
+              svg_root
+            text "收入变现"
+          list_item [ref=6]
+            menuitem [ref=7, loc=role:menuitem[name="创作服务"]]
+              image
+                svg_root
+              text "创作服务"
+              image "chevron_down"
+                svg_root
+      container
+        container
+          image
+          container "智能创作"
+            button [ref=8, loc=role:button[name="首页"]]
+              svg_root
+              text "首页"
+            button [ref=9, loc=role:button[name="AI分身"]]
+              text "AI分身"
+            button [ref=10, loc=role:button[name="随变"]]
+              text "随变"
+            button [ref=11, loc=role:button[name="世界书"]]
+              text "世界书"
+            button [ref=12, loc=role:button[name="造世界"]]
+              text "造世界"
+            button [ref=13, loc=role:button[name="AI工坊"]]
+              text "AI工坊"
+          container
+            button "星光余额 1000，打开星光浮层" [ref=14, loc=css:button[aria-label="星光余额 1000，打开星光浮层"]]
+              image
+              text "1000"
+            container [ref=15]
+        container
+          text "数据指标说明"
+          container
+            container
+              image
+                svg_root
+              text "内容管理"
+            container
+              button "预览作品" [ref=16, loc=css:button[aria-label="预览作品"]]
+                image
+                text "01:24"
+              container
+                button [ref=17]
+                  text "关掉这股水，光会照到哪里？ 光源没动，关一下水，亮点就从接水盘跳到了挡板上。盯住右边这两个位置，看看水切断的那一刻。顺着这束光再看一眼光纤，就能明白它为什么怕急弯。 #君哥拆机器 #光学实验 #全反射 #三维动画 #科普"
+                text "2026年12月11日 09:56"
+                container
+                  image
+                  text "作品状态正常"
+            container
+              tab
+                text "总览"
+              tab
+                text "流量分析"
+              tab
+                text "观众分析"
+              tab
+                text "评论热词"
+              tab
+                text "评论管理"
+            container
+              container
+                container
+                  container
+                    text "流量"
+                    container [ref=18]
+                      image
+                        svg_root
+                  button [ref=19]
+                    image
+                      svg_root
+                    text "导出"
+                container
+                  container
+                    text "播放量"
+                    text "286"
+                  container
+                    text "点赞量"
+                    text "7"
+                  container
+                    text "评论量"
+                    text "1"
+                  container
+                    text "分享量"
+                    text "0"
+                  container
+                    text "收藏量"
+                    text "0"
+                  container
+                    text "弹幕量"
+                    text "0"
+                  container
+                    text "完播率"
+                    container
+                      text "2.46"
+                      text "%"
+                  container
+                    text "2s跳出率"
+                    container
+                      text "32.01"
+                      text "%"
+                container
+                  container
+                    text "新增"
+                    text "累计"
+                  container
+                    text "每小时"
+                    text "每天"
+                canvas
+              container
+                container
+                  text "粉丝"
+                  button [ref=20]
+                    image
+                      svg_root
+                    text "导出"
+                container
+                  container
+                    text "涨粉量"
+                    text "2"
+                  container
+                    text "脱粉量"
+                    text "0"
+                  container
+                    text "粉丝播放占比"
+                    container
+                      text "2.8"
+                      text "%"
+                container
+                  container
+                    text "新增"
+                    text "累计"
+                  container
+                    text "每小时"
+                    text "每天"
+                canvas
+    image
+      svg_root
+  iframe [ref=21, url=https://creator.douyin.com/community_security/v2/general_appeal/listener]
+    root
+      container [ref=22]
+        dialog "审核通知"
+          heading
+            text "审核通知"
+          button "关闭" [ref=23, loc=css:button[aria-label="关闭"]]
+            svg_root
+          svg_root
+          text "加载中，请稍后^_^"

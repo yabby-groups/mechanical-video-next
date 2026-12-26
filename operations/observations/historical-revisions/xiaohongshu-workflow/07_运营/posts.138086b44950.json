@@ -1,0 +1,23 @@
+{
+  "timezone": "Asia/Shanghai",
+  "posts": [
+    {
+      "client_id": "G01",
+      "post_id": "6ad6136d000000001d02ee52",
+      "title": "和孩子读成语01｜舐犊之爱",
+      "submitted_at": "2026-10-19T20:56:00+08:00",
+      "status": "published",
+      "public_url": "https://www.xiaohongshu.com/explore/6ad6136d000000001d02ee52",
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-10-20T21:15:00+08:00",
+          "status": "pending"
+        },
+        "day_7": {
+          "due_at": "2026-10-26T21:15:00+08:00",
+          "status": "pending"
+        }
+      }
+    }
+  ]
+}

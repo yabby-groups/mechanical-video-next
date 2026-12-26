@@ -1,0 +1,768 @@
+{
+  "schema_version": 1,
+  "platform": "douyin",
+  "account_name": "君哥拆机器",
+  "account_handle": "31402696764",
+  "manage_url": "https://creator.douyin.com/creator-micro/content/manage",
+  "posts": [
+    {
+      "content_id": "MECH_EP04",
+      "platform": "douyin",
+      "title": "床没动，谁把整圈龙门提起来了？",
+      "post_id": null,
+      "public_url": null,
+      "published_at": "2026-11-01T20:39:00+08:00",
+      "publication_method": "manual_by_user",
+      "status": "published",
+      "duration_seconds": 101,
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-11-02T21:15:00+08:00",
+          "status": "completed",
+          "actual_collected_at": "2026-11-03T12:59:15.625Z",
+          "observed_at": "2026-11-03T12:59:15.625Z",
+          "late": true,
+          "sampling_kind": "迟到补采当前累计，非节点当时数据",
+          "metrics": {
+            "plays": 2285,
+            "likes": 32,
+            "comments": 2,
+            "shares": 0,
+            "saves": 8,
+            "completion_rate_percent": 1.24,
+            "two_second_exit_rate_percent": 28.35,
+            "attributed_followers": 2
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261103/douyin-manage.json",
+          "metrics_updated_at": null,
+          "delay_seconds": 85455
+        },
+        "day_7": {
+          "due_at": "2026-11-08T21:15:00+08:00",
+          "status": "pending"
+        }
+      },
+      "identity_basis": "后台标题、实际发布时间、01:41时长和已发布/正常状态匹配；小红书noteId来自管理列表，抖音ID和公开链接未提取",
+      "evidence": [
+        "07_运营/evidence/EP04-publish-20261101/douyin-manage.json"
+      ],
+      "pinned": false,
+      "samples": [
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP04",
+          "kind": "publication_initial_snapshot",
+          "observed_at": "2026-11-01T12:56:44.530Z",
+          "metrics": {
+            "plays": 1,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "completion_rate_percent": 0,
+            "two_second_exit_rate_percent": 100,
+            "attributed_followers": 0
+          },
+          "metrics_updated_at": null,
+          "evidence": "07_运营/evidence/EP04-publish-20261101/douyin-manage.json",
+          "metric_windows": "列表未展示截止时间，当前可见累计；EP04仅1播放，比例无判断意义",
+          "missing_reasons": {
+            "average_watch_seconds": "列表未提供",
+            "five_second_retention": "列表未提供",
+            "exposure": "列表未提供"
+          }
+        },
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP04",
+          "kind": "review_snapshot",
+          "observed_at": "2026-11-03T12:59:15.625Z",
+          "metrics_updated_at": null,
+          "metrics": {
+            "plays": 2285,
+            "likes": 32,
+            "comments": 2,
+            "shares": 0,
+            "saves": 8,
+            "completion_rate_percent": 1.24,
+            "two_second_exit_rate_percent": 28.35,
+            "attributed_followers": 2
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261103/douyin-manage.json",
+          "metric_windows": "列表未展示指标截止时间；当前可见累计；非自然日新增",
+          "missing_reasons": {
+            "average_watch_seconds": "列表未提供",
+            "five_second_retention": "列表未提供",
+            "exposure": "列表未提供"
+          }
+        },
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP04",
+          "observed_at": "2026-11-03T13:28:53.597Z",
+          "metrics_updated_at": null,
+          "metrics": {
+            "plays": 2285,
+            "likes": 32,
+            "comments": 2,
+            "shares": 0,
+            "saves": 8,
+            "completion_rate_percent": 1.24,
+            "two_second_exit_rate_percent": 28.35,
+            "attributed_followers": 2
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261103-refresh/douyin-manage.json",
+          "metric_windows": "列表未标指标截止时刻；可见累计，非自然日新增"
+        }
+      ],
+      "verified_at": "2026-11-03T13:28:53.597Z"
+    },
+    {
+      "platform": "douyin",
+      "content_id": "MECH_EP01",
+      "post_id": null,
+      "public_url": null,
+      "identity_basis": "后台标题、时长、发布时间关联；平台ID及公开链接尚未提取",
+      "title": "3D打印机的线材，是怎么送进喷嘴的？",
+      "published_at": "2026-10-29T20:19:00+08:00",
+      "duration_seconds": 100,
+      "status": "published",
+      "pinned": true,
+      "samples": [
+        {
+          "kind": "onboarding_snapshot",
+          "observed_at": "2026-10-31T01:07:46.830Z",
+          "metrics": {
+            "plays": 2462,
+            "likes": 15,
+            "comments": 0,
+            "shares": 1,
+            "saves": 8,
+            "completion_rate_percent": 3.33,
+            "two_second_exit_rate_percent": 22.32,
+            "attributed_followers": 4
+          },
+          "metrics_updated_at": null,
+          "evidence": "07_运营/evidence/douyin-onboarding-20261031/content-manage.json"
+        },
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP01",
+          "observed_at": "2026-11-01T05:29:56.492Z",
+          "metrics": {
+            "plays": 2497,
+            "likes": 17,
+            "comments": 0,
+            "shares": 1,
+            "saves": 8,
+            "completion_rate_percent": 3.55,
+            "two_second_exit_rate_percent": 22.23,
+            "attributed_followers": 6
+          },
+          "metrics_updated_at": null,
+          "evidence": "07_运营/evidence/mechanical-review-20261101/douyin-manage.json",
+          "missing_metrics": {
+            "average_watch_seconds": "列表未提供",
+            "five_second_retention": "列表未提供",
+            "exposure": "列表未提供",
+            "post_id": "本轮未提取",
+            "public_url": "本轮未提取"
+          },
+          "metric_windows": "列表未标明截止时刻；采样时可见累计值"
+        },
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP01",
+          "kind": "followup_snapshot",
+          "observed_at": "2026-11-01T12:56:44.530Z",
+          "metrics": {
+            "plays": 2516,
+            "likes": 17,
+            "comments": 0,
+            "shares": 1,
+            "saves": 8,
+            "completion_rate_percent": 3.6,
+            "two_second_exit_rate_percent": 22.3,
+            "attributed_followers": 7
+          },
+          "metrics_updated_at": null,
+          "evidence": "07_运营/evidence/EP04-publish-20261101/douyin-manage.json",
+          "metric_windows": "列表未展示截止时间，当前可见累计；EP04仅1播放，比例无判断意义",
+          "missing_reasons": {
+            "average_watch_seconds": "列表未提供",
+            "five_second_retention": "列表未提供",
+            "exposure": "列表未提供"
+          }
+        },
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP01",
+          "kind": "review_snapshot",
+          "observed_at": "2026-11-03T12:59:15.625Z",
+          "metrics_updated_at": null,
+          "metrics": {
+            "plays": 2549,
+            "likes": 18,
+            "comments": 0,
+            "shares": 1,
+            "saves": 8,
+            "completion_rate_percent": 3.55,
+            "two_second_exit_rate_percent": 22.25,
+            "attributed_followers": 7
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261103/douyin-manage.json",
+          "metric_windows": "列表未展示指标截止时间；当前可见累计；非自然日新增",
+          "missing_reasons": {
+            "average_watch_seconds": "列表未提供",
+            "five_second_retention": "列表未提供",
+            "exposure": "列表未提供"
+          }
+        },
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP01",
+          "observed_at": "2026-11-03T13:28:53.597Z",
+          "metrics_updated_at": null,
+          "metrics": {
+            "plays": 2549,
+            "likes": 18,
+            "comments": 0,
+            "shares": 1,
+            "saves": 8,
+            "completion_rate_percent": 3.55,
+            "two_second_exit_rate_percent": 22.25,
+            "attributed_followers": 7
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261103-refresh/douyin-manage.json",
+          "metric_windows": "列表未标指标截止时刻；可见累计，非自然日新增"
+        }
+      ],
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-10-30T21:15:00+08:00",
+          "status": "completed",
+          "note": "接入快照不冒充节点采样；到期按实际时间补采",
+          "late": true,
+          "sampling_kind": "补采当前数据，非节点当时数据",
+          "actual_collected_at": "2026-11-01T05:29:56.492Z",
+          "observed_at": "2026-11-01T05:29:56.492Z",
+          "delay_seconds": 144896,
+          "metrics": {
+            "plays": 2497,
+            "likes": 17,
+            "comments": 0,
+            "shares": 1,
+            "saves": 8,
+            "completion_rate_percent": 3.55,
+            "two_second_exit_rate_percent": 22.23,
+            "attributed_followers": 6
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261101/douyin-manage.json",
+          "metric_windows": "列表未标明截止时刻；采样时可见累计值"
+        },
+        "day_7": {
+          "due_at": "2026-11-05T21:15:00+08:00",
+          "status": "pending"
+        }
+      },
+      "verified_at": "2026-11-03T13:28:53.597Z"
+    },
+    {
+      "platform": "douyin",
+      "content_id": "MECH_EP02",
+      "post_id": null,
+      "public_url": null,
+      "identity_basis": "后台标题、时长、发布时间关联；平台ID及公开链接尚未提取",
+      "title": "3D打印机跑这么快，为什么还能打准？",
+      "published_at": "2026-10-30T21:37:00+08:00",
+      "duration_seconds": 107,
+      "status": "published",
+      "pinned": true,
+      "samples": [
+        {
+          "kind": "onboarding_snapshot",
+          "observed_at": "2026-10-31T01:07:46.830Z",
+          "metrics": {
+            "plays": 451,
+            "likes": 4,
+            "comments": 2,
+            "shares": 0,
+            "saves": 0,
+            "completion_rate_percent": 1.87,
+            "two_second_exit_rate_percent": 18.27,
+            "attributed_followers": 0
+          },
+          "metrics_updated_at": null,
+          "evidence": "07_运营/evidence/douyin-onboarding-20261031/content-manage.json"
+        },
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP02",
+          "observed_at": "2026-11-01T05:29:56.492Z",
+          "metrics": {
+            "plays": 1860,
+            "likes": 10,
+            "comments": 2,
+            "shares": 0,
+            "saves": 1,
+            "completion_rate_percent": 1.51,
+            "two_second_exit_rate_percent": 18.08,
+            "attributed_followers": 2
+          },
+          "metrics_updated_at": null,
+          "evidence": "07_运营/evidence/mechanical-review-20261101/douyin-manage.json",
+          "missing_metrics": {
+            "average_watch_seconds": "列表未提供",
+            "five_second_retention": "列表未提供",
+            "exposure": "列表未提供",
+            "post_id": "本轮未提取",
+            "public_url": "本轮未提取"
+          },
+          "metric_windows": "列表未标明截止时刻；采样时可见累计值"
+        },
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP02",
+          "kind": "followup_snapshot",
+          "observed_at": "2026-11-01T12:56:44.530Z",
+          "metrics": {
+            "plays": 1879,
+            "likes": 10,
+            "comments": 2,
+            "shares": 0,
+            "saves": 1,
+            "completion_rate_percent": 1.55,
+            "two_second_exit_rate_percent": 18.07,
+            "attributed_followers": 2
+          },
+          "metrics_updated_at": null,
+          "evidence": "07_运营/evidence/EP04-publish-20261101/douyin-manage.json",
+          "metric_windows": "列表未展示截止时间，当前可见累计；EP04仅1播放，比例无判断意义",
+          "missing_reasons": {
+            "average_watch_seconds": "列表未提供",
+            "five_second_retention": "列表未提供",
+            "exposure": "列表未提供"
+          }
+        },
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP02",
+          "kind": "review_snapshot",
+          "observed_at": "2026-11-03T12:59:15.625Z",
+          "metrics_updated_at": null,
+          "metrics": {
+            "plays": 1918,
+            "likes": 11,
+            "comments": 2,
+            "shares": 0,
+            "saves": 2,
+            "completion_rate_percent": 1.61,
+            "two_second_exit_rate_percent": 17.99,
+            "attributed_followers": 2
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261103/douyin-manage.json",
+          "metric_windows": "列表未展示指标截止时间；当前可见累计；非自然日新增",
+          "missing_reasons": {
+            "average_watch_seconds": "列表未提供",
+            "five_second_retention": "列表未提供",
+            "exposure": "列表未提供"
+          }
+        },
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP02",
+          "observed_at": "2026-11-03T13:28:53.597Z",
+          "metrics_updated_at": null,
+          "metrics": {
+            "plays": 1918,
+            "likes": 11,
+            "comments": 2,
+            "shares": 0,
+            "saves": 2,
+            "completion_rate_percent": 1.61,
+            "two_second_exit_rate_percent": 17.99,
+            "attributed_followers": 2
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261103-refresh/douyin-manage.json",
+          "metric_windows": "列表未标指标截止时刻；可见累计，非自然日新增"
+        }
+      ],
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-10-31T21:15:00+08:00",
+          "status": "completed",
+          "note": "接入快照不冒充节点采样；到期按实际时间补采",
+          "late": true,
+          "sampling_kind": "补采当前数据，非节点当时数据",
+          "actual_collected_at": "2026-11-01T05:29:56.492Z",
+          "observed_at": "2026-11-01T05:29:56.492Z",
+          "delay_seconds": 58496,
+          "metrics": {
+            "plays": 1860,
+            "likes": 10,
+            "comments": 2,
+            "shares": 0,
+            "saves": 1,
+            "completion_rate_percent": 1.51,
+            "two_second_exit_rate_percent": 18.08,
+            "attributed_followers": 2
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261101/douyin-manage.json",
+          "metric_windows": "列表未标明截止时刻；采样时可见累计值"
+        },
+        "day_7": {
+          "due_at": "2026-11-06T21:15:00+08:00",
+          "status": "pending"
+        }
+      },
+      "verified_at": "2026-11-03T13:28:53.597Z"
+    },
+    {
+      "platform": "douyin",
+      "content_id": "MECH_EP03",
+      "post_id": null,
+      "public_url": null,
+      "identity_basis": "后台标题、时长01:47、实际发布时间唯一匹配；平台ID及公开链接本轮未提取",
+      "title": "只转一台电机，喷头竟然斜着走？",
+      "published_at": "2026-10-31T20:29:00+08:00",
+      "duration_seconds": 107,
+      "status": "published",
+      "pinned": true,
+      "publication_method": "manual_by_user",
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-11-01T21:15:00+08:00",
+          "status": "completed",
+          "actual_collected_at": "2026-11-03T12:59:15.625Z",
+          "observed_at": "2026-11-03T12:59:15.625Z",
+          "late": true,
+          "sampling_kind": "迟到补采当前累计，非节点当时数据",
+          "metrics": {
+            "plays": null,
+            "likes": 263,
+            "comments": 24,
+            "shares": 31,
+            "saves": 150,
+            "completion_rate_percent": 2.54,
+            "two_second_exit_rate_percent": 29.1,
+            "attributed_followers": 24
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261103/douyin-manage.json",
+          "metrics_updated_at": null,
+          "delay_seconds": 171855,
+          "plays_display": "1.8万",
+          "plays_is_approximate": true
+        },
+        "day_7": {
+          "due_at": "2026-11-07T21:15:00+08:00",
+          "status": "pending"
+        }
+      },
+      "samples": [
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP03",
+          "observed_at": "2026-11-01T05:29:56.492Z",
+          "metrics": {
+            "plays": 4527,
+            "likes": 68,
+            "comments": 10,
+            "shares": 7,
+            "saves": 41,
+            "completion_rate_percent": 3.26,
+            "two_second_exit_rate_percent": 27.18,
+            "attributed_followers": 8
+          },
+          "metrics_updated_at": null,
+          "evidence": "07_运营/evidence/mechanical-review-20261101/douyin-manage.json",
+          "missing_metrics": {
+            "average_watch_seconds": "列表未提供",
+            "five_second_retention": "列表未提供",
+            "exposure": "列表未提供",
+            "post_id": "本轮未提取",
+            "public_url": "本轮未提取"
+          },
+          "metric_windows": "列表未标明截止时刻；采样时可见累计值"
+        },
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP03",
+          "kind": "followup_snapshot",
+          "observed_at": "2026-11-01T12:56:44.530Z",
+          "metrics": {
+            "plays": 9138,
+            "likes": 125,
+            "comments": 14,
+            "shares": 13,
+            "saves": 77,
+            "completion_rate_percent": 2.6,
+            "two_second_exit_rate_percent": 28.71,
+            "attributed_followers": 14
+          },
+          "metrics_updated_at": null,
+          "evidence": "07_运营/evidence/EP04-publish-20261101/douyin-manage.json",
+          "metric_windows": "列表未展示截止时间，当前可见累计；EP04仅1播放，比例无判断意义",
+          "missing_reasons": {
+            "average_watch_seconds": "列表未提供",
+            "five_second_retention": "列表未提供",
+            "exposure": "列表未提供"
+          }
+        },
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP03",
+          "kind": "review_snapshot",
+          "observed_at": "2026-11-03T12:59:15.625Z",
+          "metrics_updated_at": null,
+          "metrics": {
+            "plays": null,
+            "likes": 263,
+            "comments": 24,
+            "shares": 31,
+            "saves": 150,
+            "completion_rate_percent": 2.54,
+            "two_second_exit_rate_percent": 29.1,
+            "attributed_followers": 24
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261103/douyin-manage.json",
+          "metric_windows": "列表未展示指标截止时间；当前可见累计；非自然日新增",
+          "missing_reasons": {
+            "average_watch_seconds": "列表未提供",
+            "five_second_retention": "列表未提供",
+            "exposure": "列表未提供",
+            "plays": "列表仅显示1.8万；精确播放量缺失，不写成精确18000"
+          },
+          "plays_display": "1.8万",
+          "plays_is_approximate": true
+        },
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP03",
+          "observed_at": "2026-11-03T13:28:53.597Z",
+          "metrics_updated_at": null,
+          "metrics": {
+            "plays": null,
+            "likes": 265,
+            "comments": 24,
+            "shares": 32,
+            "saves": 151,
+            "completion_rate_percent": 2.54,
+            "two_second_exit_rate_percent": 29.14,
+            "attributed_followers": 24
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261103-refresh/douyin-manage.json",
+          "metric_windows": "列表未标指标截止时刻；可见累计，非自然日新增",
+          "plays_display": "1.8万",
+          "plays_is_approximate": true
+        }
+      ],
+      "verified_at": "2026-11-03T13:28:53.597Z"
+    },
+    {
+      "platform": "douyin",
+      "content_id": "MECH_EP05",
+      "title": "喷嘴一边加热，旁边为什么还要冷却？",
+      "published_at": "2026-11-02T20:21:00+08:00",
+      "duration_seconds": 90,
+      "status": "published",
+      "publication_method": "manual_by_user",
+      "post_id": null,
+      "public_url": null,
+      "identity_basis": "后台标题、实际发布时间、时长与本地发布准备匹配；非视频文件哈希验证",
+      "samples": [
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP05",
+          "kind": "review_snapshot",
+          "observed_at": "2026-11-03T12:59:15.625Z",
+          "metrics_updated_at": null,
+          "metrics": {
+            "plays": 1855,
+            "likes": 16,
+            "comments": 0,
+            "shares": 2,
+            "saves": 5,
+            "completion_rate_percent": 1.4,
+            "two_second_exit_rate_percent": 24.77,
+            "attributed_followers": 5
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261103/douyin-manage.json",
+          "metric_windows": "列表未展示指标截止时间；当前可见累计；非自然日新增",
+          "missing_reasons": {
+            "average_watch_seconds": "列表未提供",
+            "five_second_retention": "列表未提供",
+            "exposure": "列表未提供"
+          }
+        },
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP05",
+          "observed_at": "2026-11-03T13:28:53.597Z",
+          "metrics_updated_at": null,
+          "metrics": {
+            "plays": 1858,
+            "likes": 16,
+            "comments": 0,
+            "shares": 2,
+            "saves": 5,
+            "completion_rate_percent": 1.4,
+            "two_second_exit_rate_percent": 24.76,
+            "attributed_followers": 5
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261103-refresh/douyin-manage.json",
+          "metric_windows": "列表未标指标截止时刻；可见累计，非自然日新增"
+        }
+      ],
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-11-03T21:15:00+08:00",
+          "status": "completed",
+          "late": true,
+          "sampling_kind": "迟到补采当前累计，非节点当时数据",
+          "actual_collected_at": "2026-11-03T13:28:53.597Z",
+          "observed_at": "2026-11-03T13:28:53.597Z",
+          "metrics": {
+            "plays": 1858,
+            "likes": 16,
+            "comments": 0,
+            "shares": 2,
+            "saves": 5,
+            "completion_rate_percent": 1.4,
+            "two_second_exit_rate_percent": 24.76,
+            "attributed_followers": 5
+          },
+          "metrics_updated_at": null,
+          "evidence": "07_运营/evidence/mechanical-review-20261103-refresh/douyin-manage.json",
+          "delay_seconds": 833
+        },
+        "day_7": {
+          "due_at": "2026-11-09T21:15:00+08:00",
+          "status": "pending"
+        }
+      },
+      "evidence": [
+        "07_运营/evidence/mechanical-review-20261103/douyin-manage.json"
+      ],
+      "pinned": false,
+      "verified_at": "2026-11-03T13:28:53.597Z"
+    },
+    {
+      "platform": "douyin",
+      "content_id": "MECH_EP06",
+      "title": "3D打印机的床，下面到底靠什么托住？",
+      "published_at": "2026-11-03T20:34:00+08:00",
+      "duration_seconds": 93,
+      "status": "published",
+      "publication_method": "manual_by_user",
+      "post_id": null,
+      "public_url": null,
+      "identity_basis": "后台标题、实际发布时间、时长与本地发布准备匹配；非视频文件哈希验证",
+      "samples": [
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP06",
+          "kind": "review_snapshot",
+          "observed_at": "2026-11-03T12:59:15.625Z",
+          "metrics_updated_at": null,
+          "metrics": {
+            "plays": 9,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "completion_rate_percent": 0,
+            "two_second_exit_rate_percent": 66.67,
+            "attributed_followers": 0
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261103/douyin-manage.json",
+          "metric_windows": "列表未展示指标截止时间；当前可见累计；非自然日新增",
+          "missing_reasons": {
+            "average_watch_seconds": "列表未提供",
+            "five_second_retention": "列表未提供",
+            "exposure": "列表未提供"
+          }
+        },
+        {
+          "platform": "douyin",
+          "content_id": "MECH_EP06",
+          "observed_at": "2026-11-03T13:28:53.597Z",
+          "metrics_updated_at": null,
+          "metrics": {
+            "plays": 149,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "saves": 2,
+            "completion_rate_percent": 1.57,
+            "two_second_exit_rate_percent": 33.6,
+            "attributed_followers": 0
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261103-refresh/douyin-manage.json",
+          "metric_windows": "列表未标指标截止时刻；可见累计，非自然日新增"
+        }
+      ],
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-11-04T21:15:00+08:00",
+          "status": "pending"
+        },
+        "day_7": {
+          "due_at": "2026-11-10T21:15:00+08:00",
+          "status": "pending"
+        }
+      },
+      "evidence": [
+        "07_运营/evidence/mechanical-review-20261103/douyin-manage.json"
+      ],
+      "pinned": false,
+      "verified_at": "2026-11-03T13:28:53.597Z"
+    },
+    {
+      "platform": "douyin",
+      "content_id": "MECH_EP08",
+      "title": "皮带拉着喷头走，谁来管住方向？",
+      "post_id": null,
+      "public_url": null,
+      "published_at": "2026-11-04T22:15:00+08:00",
+      "duration_seconds": 91,
+      "publication_method": "manual_by_user",
+      "status": "published",
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-11-05T21:15:00+08:00",
+          "status": "pending"
+        },
+        "day_7": {
+          "due_at": "2026-11-11T21:15:00+08:00",
+          "status": "pending"
+        }
+      },
+      "evidence": [
+        "07_运营/evidence/EP08-publish-20261104/douyin-manage.json"
+      ],
+      "verified_at": "2026-11-04T14:20:54.173Z",
+      "identity_basis": "后台标题、01:31时长、实际发布时间及发布状态匹配；非平台媒体文件哈希验证；平台ID与公开链接未提取",
+      "samples": [
+        {
+          "kind": "publication_initial_snapshot",
+          "platform": "douyin",
+          "content_id": "MECH_EP08",
+          "observed_at": "2026-11-04T14:20:54.173Z",
+          "metrics_updated_at": null,
+          "metrics": {
+            "plays": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "completion_rate_percent": 0,
+            "two_second_exit_rate_percent": 0,
+            "attributed_followers": 0
+          },
+          "evidence": "07_运营/evidence/EP08-publish-20261104/douyin-manage.json",
+          "metric_windows": "初始可见累计值，非自然日新增；样本过小不作表现判断；缺失值不作0，抖音0播放下比例为页面占位值"
+        }
+      ]
+    }
+  ]
+}

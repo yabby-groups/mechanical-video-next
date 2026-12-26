@@ -1,0 +1,43 @@
+{
+  "topic_id": "light-in-water",
+  "topic": "水流导光",
+  "sample_number": 1,
+  "observed_at": "2026-12-11T12:27:00+08:00",
+  "observed_at_precision": "approximate minute",
+  "source": "Creator Studio work details read via logged-in browser",
+  "local_package_media_sha256": "c8616a2c0085f9fc514fc015593957d4216b4220c7d9b4954299e377ae7e2797",
+  "platform_upload_sha256": null,
+  "works": [
+    {
+      "platform": "douyin",
+      "post_id": "7717859367609027850",
+      "published_at": "2026-12-11T09:56:00+08:00",
+      "title": "关掉这股水，光会照到哪里？",
+      "metrics": {
+        "views": 229,
+        "likes": 6,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0,
+        "attributed_followers": 2,
+        "unfollows": 0,
+        "follower_view_share": 0.032,
+        "bounce_2s": 0.3361,
+        "completion_rate": 0.0267
+      }
+    },
+    {
+      "platform": "xiaohongshu",
+      "post_id": "6b1b5832000000000d005973",
+      "published_at": "2026-12-11T09:56:00+08:00",
+      "title": "光为什么会跟着水流拐弯？",
+      "metrics": {
+        "views": 91,
+        "likes": 4,
+        "comments": 0,
+        "saves": 1,
+        "shares": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-10T14:30:07.346405+08:00",
+  "signals": [],
+  "candidates": [],
+  "productions": [
+    {
+      "topic": "elevator-counterweight",
+      "format": "video",
+      "media": {
+        "path": "operations/archive/mechanical-video-next-new/output/elevator-counterweight/电梯上楼时，井道里有什么正在往下走-candidate.mp4",
+        "sha256": "6fe3be5bd2de34678e6e86ece2ea963d7d1ae80ba8d709d0ceca766950c14911"
+      },
+      "timeline": {
+        "path": "operations/archive/mechanical-video-next-new/productions/elevator-counterweight/timeline.json",
+        "sha256": "1365dffdecae1f410d0a2d4efba0bad400df78ccce54f71668322a1100a9155d"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# Research 610f9002 receipt evidence
+
+- Job: 610f9002f6897549ef8d5417a377b697a5a02f1ea6b1c3e5b596c4d0be3f114e; stage research; scheduled 2026-10-18 10:00+08, actually observed 2026-10-20 12:01–12:02+08. No backdated measurements.
+- Read AGENTS.md, 04_内容模板.md, 07_运营/执行手册.md, current four-week schedule, and task manifest embedded in automation/runtime/runs/610f9002f6897549ef8d5417a377b697a5a02f1ea6b1c3e5b596c4d0be3f114e-1/prompt.md. Research has no content-specific manifest.
+- Successful details: S01–S04.txt, timestamped UTC snapshots; english-search.txt and english-links.json preserve discovery. Four unique notes, metrics recorded in 03. Did not watch full videos or validate asset rights.
+- S05–S10.txt: six unique prior case links now show current note unavailable and App scan prompt. They are failed access evidence, not successful samples. access-block.png visually confirms the final page.
+- Status blocked: handbook asks 10 successful examples spanning idiom/mythology/English; only four new English details obtained. Old research remains dated historical evidence, not refreshed metrics. No inference of deletion, moderation cause or authentication failure.
+- Recovery: browser space xhs-job-610f9002f6897549, numeric id 9, p1, final URL https://www.xiaohongshu.com/explore/69d4fee5000000001a03028b . User may handle the visible App scan/viewing requirement. After explicit confirmation resume that same handed-off space following ego-browser guide; do not claim a different space or bypass controls. Space handed off, not finished, because browser user action is required. No permission request was added to the workflow.
+- Partial deliverable: updated 02 first, then 03. Next two dates remain 10-21 G10 mythology (already accepted video retained) and 10-22 E08 English game (candidate only). No changes to approved narration or acceptance facts.
+- Account history: reused actual existing 89-title and 83-row samples with their original times; no fresh account-history acquisition or full-video deduplication claimed.
+- No platform interaction, publication, media generation, paid task, automation code/database write, task callback, account change or operations-lock acquisition occurred.

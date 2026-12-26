@@ -1,0 +1,1777 @@
+{
+  "version": 1,
+  "built_at": "2026-12-08T04:37:52.712715+00:00",
+  "evidence_policy": "同龄组用于描述相关性。累计榜单与未知龄期样本用于发掘案例。创作假设由实际发布数据复验。",
+  "coverage": [
+    {
+      "platform": "douyin",
+      "account": "channel-export",
+      "format": "video",
+      "snapshots": 387,
+      "age_windows": {
+        "24": {
+          "posts": 2,
+          "views": {
+            "n": 2,
+            "median": 1527.0
+          },
+          "attributed_followers": {
+            "n": 2,
+            "median": 4.0
+          },
+          "follows_per_thousand_views": {
+            "n": 2,
+            "median": 2.2388823835203553
+          },
+          "reach_milestones": {
+            "2000": {
+              "measured_posts": 2,
+              "posts": 1,
+              "attributed_followers_known_posts": 1,
+              "attributed_followers_sum": 7.0
+            },
+            "10000": {
+              "measured_posts": 2,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            },
+            "50000": {
+              "measured_posts": 2,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            },
+            "100000": {
+              "measured_posts": 2,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            }
+          }
+        },
+        "72": {
+          "posts": 2,
+          "views": {
+            "n": 2,
+            "median": 2901.5
+          },
+          "attributed_followers": {
+            "n": 2,
+            "median": 3.0
+          },
+          "follows_per_thousand_views": {
+            "n": 2,
+            "median": 1.0192157595184441
+          },
+          "reach_milestones": {
+            "2000": {
+              "measured_posts": 2,
+              "posts": 2,
+              "attributed_followers_known_posts": 2,
+              "attributed_followers_sum": 6.0
+            },
+            "10000": {
+              "measured_posts": 2,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            },
+            "50000": {
+              "measured_posts": 2,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            },
+            "100000": {
+              "measured_posts": 2,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            }
+          }
+        },
+        "168": {
+          "posts": 2,
+          "views": {
+            "n": 2,
+            "median": 2127.5
+          },
+          "attributed_followers": {
+            "n": 2,
+            "median": 5.5
+          },
+          "follows_per_thousand_views": {
+            "n": 2,
+            "median": 2.8128647925214683
+          },
+          "reach_milestones": {
+            "2000": {
+              "measured_posts": 2,
+              "posts": 1,
+              "attributed_followers_known_posts": 1,
+              "attributed_followers_sum": 3.0
+            },
+            "10000": {
+              "measured_posts": 2,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            },
+            "50000": {
+              "measured_posts": 2,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            },
+            "100000": {
+              "measured_posts": 2,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            }
+          }
+        }
+      },
+      "unknown_collection_time_posts": 0
+    },
+    {
+      "platform": "douyin",
+      "account": "owned-channel",
+      "format": "video",
+      "snapshots": 278,
+      "age_windows": {
+        "24": {
+          "posts": 4,
+          "views": {
+            "n": 4,
+            "median": 3506.5
+          },
+          "attributed_followers": {
+            "n": 4,
+            "median": 2.0
+          },
+          "follows_per_thousand_views": {
+            "n": 4,
+            "median": 0.5819398340155415
+          },
+          "reach_milestones": {
+            "2000": {
+              "measured_posts": 4,
+              "posts": 2,
+              "attributed_followers_known_posts": 2,
+              "attributed_followers_sum": 17.0
+            },
+            "10000": {
+              "measured_posts": 4,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            },
+            "50000": {
+              "measured_posts": 4,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            },
+            "100000": {
+              "measured_posts": 4,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            }
+          }
+        },
+        "72": {
+          "posts": 5,
+          "views": {
+            "n": 4,
+            "median": 1893.0
+          },
+          "attributed_followers": {
+            "n": 5,
+            "median": 1.0
+          },
+          "follows_per_thousand_views": {
+            "n": 4,
+            "median": 0.5439614858873028
+          },
+          "reach_milestones": {
+            "2000": {
+              "measured_posts": 4,
+              "posts": 2,
+              "attributed_followers_known_posts": 2,
+              "attributed_followers_sum": 3.0
+            },
+            "10000": {
+              "measured_posts": 4,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            },
+            "50000": {
+              "measured_posts": 4,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            },
+            "100000": {
+              "measured_posts": 4,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            }
+          }
+        },
+        "168": {
+          "posts": 3,
+          "views": {
+            "n": 3,
+            "median": 914.0
+          },
+          "attributed_followers": {
+            "n": 3,
+            "median": 1.0
+          },
+          "follows_per_thousand_views": {
+            "n": 3,
+            "median": 1.1668611435239207
+          },
+          "reach_milestones": {
+            "2000": {
+              "measured_posts": 3,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            },
+            "10000": {
+              "measured_posts": 3,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            },
+            "50000": {
+              "measured_posts": 3,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            },
+            "100000": {
+              "measured_posts": 3,
+              "posts": 0,
+              "attributed_followers_known_posts": 0,
+              "attributed_followers_sum": null
+            }
+          }
+        }
+      },
+      "unknown_collection_time_posts": 0
+    }
+  ],
+  "observations": [
+    {
+      "platform": "douyin",
+      "account": "channel-export",
+      "format": "UNKNOWN",
+      "ranking_scope": "collection_time_unknown",
+      "reach_milestones": {
+        "2000": {
+          "measured_posts": 15,
+          "posts": 7,
+          "attributed_followers_known_posts": 7,
+          "attributed_followers_sum": 78.0
+        },
+        "10000": {
+          "measured_posts": 15,
+          "posts": 1,
+          "attributed_followers_known_posts": 1,
+          "attributed_followers_sum": 37.0
+        },
+        "50000": {
+          "measured_posts": 15,
+          "posts": 0,
+          "attributed_followers_known_posts": 0,
+          "attributed_followers_sum": null
+        },
+        "100000": {
+          "measured_posts": 15,
+          "posts": 0,
+          "attributed_followers_known_posts": 0,
+          "attributed_followers_sum": null
+        }
+      },
+      "mechanical_series_reach_milestones": {
+        "2000": {
+          "measured_posts": 0,
+          "posts": 0,
+          "attributed_followers_known_posts": 0,
+          "attributed_followers_sum": null
+        },
+        "10000": {
+          "measured_posts": 0,
+          "posts": 0,
+          "attributed_followers_known_posts": 0,
+          "attributed_followers_sum": null
+        },
+        "50000": {
+          "measured_posts": 0,
+          "posts": 0,
+          "attributed_followers_known_posts": 0,
+          "attributed_followers_sum": null
+        },
+        "100000": {
+          "measured_posts": 0,
+          "posts": 0,
+          "attributed_followers_known_posts": 0,
+          "attributed_followers_sum": null
+        }
+      },
+      "contrasts": {
+        "reach_and_follows": {
+          "measured_posts": 15,
+          "view_median": 1848.0,
+          "metric_median": 4.0,
+          "higher_reach": [],
+          "higher_metric": []
+        },
+        "reach_and_retention_5s": {
+          "measured_posts": 0,
+          "higher_reach": [],
+          "higher_metric": []
+        }
+      },
+      "cases": {
+        "high_views": [
+          {
+            "video_id": "export:d6e4ceed66dcec35a0b06783",
+            "topic": "CoreXY运动原理",
+            "content_family": null,
+            "age_hours": null,
+            "views": 22931.0,
+            "title": "CoreXY运动原理"
+          },
+          {
+            "video_id": "export:97cdfb7985e65a3a4422168d",
+            "topic": "棘轮扳手",
+            "content_family": null,
+            "age_hours": null,
+            "views": 8671.0,
+            "title": "棘轮扳手"
+          }
+        ],
+        "high_follows": [
+          {
+            "video_id": "export:d6e4ceed66dcec35a0b06783",
+            "topic": "CoreXY运动原理",
+            "content_family": null,
+            "age_hours": null,
+            "attributed_followers": 37.0,
+            "title": "CoreXY运动原理"
+          },
+          {
+            "video_id": "export:074530fed6745e61ed46dd8d",
+            "topic": "旋转拖把",
+            "content_family": null,
+            "age_hours": null,
+            "attributed_followers": 9.0,
+            "title": "旋转拖把"
+          }
+        ],
+        "high_follow_efficiency": [
+          {
+            "video_id": "export:3a89226bf6c925246301612d",
+            "topic": "皂液泵",
+            "content_family": null,
+            "age_hours": null,
+            "follows_per_thousand_views": 4.329004329004329,
+            "title": "皂液泵"
+          },
+          {
+            "video_id": "export:d680fee75dc464c563a404c6",
+            "topic": "3D打印机送料",
+            "content_family": null,
+            "age_hours": null,
+            "follows_per_thousand_views": 2.9585798816568047,
+            "title": "3D打印机送料"
+          }
+        ],
+        "high_saves": [],
+        "low_views": [
+          {
+            "video_id": "export:2d66c77179766e9f3a19691a",
+            "topic": "打印机取纸",
+            "content_family": null,
+            "age_hours": null,
+            "views": 479.0,
+            "title": "打印机取纸"
+          },
+          {
+            "video_id": "export:803b2eb865137a895fb144df",
+            "topic": "门把手",
+            "content_family": null,
+            "age_hours": null,
+            "views": 566.0,
+            "title": "门把手"
+          }
+        ]
+      },
+      "case_characteristics": {
+        "high_views": {
+          "domain": {},
+          "principle": {},
+          "strategy": {}
+        },
+        "high_follows": {
+          "domain": {},
+          "principle": {},
+          "strategy": {}
+        },
+        "high_follow_efficiency": {
+          "domain": {},
+          "principle": {},
+          "strategy": {}
+        },
+        "high_saves": {
+          "domain": {},
+          "principle": {},
+          "strategy": {}
+        },
+        "low_views": {
+          "domain": {},
+          "principle": {},
+          "strategy": {}
+        }
+      },
+      "recent_same_age_weeks": {
+        "24": {},
+        "72": {},
+        "168": {}
+      },
+      "recent_same_age_growth": {
+        "24": {},
+        "72": {},
+        "168": {}
+      }
+    },
+    {
+      "platform": "douyin",
+      "account": "channel-export",
+      "format": "video",
+      "ranking_scope": "cumulative_varied_age",
+      "reach_milestones": {
+        "2000": {
+          "measured_posts": 178,
+          "posts": 16,
+          "attributed_followers_known_posts": 16,
+          "attributed_followers_sum": 104.0
+        },
+        "10000": {
+          "measured_posts": 178,
+          "posts": 1,
+          "attributed_followers_known_posts": 1,
+          "attributed_followers_sum": 36.0
+        },
+        "50000": {
+          "measured_posts": 178,
+          "posts": 0,
+          "attributed_followers_known_posts": 0,
+          "attributed_followers_sum": null
+        },
+        "100000": {
+          "measured_posts": 178,
+          "posts": 0,
+          "attributed_followers_known_posts": 0,
+          "attributed_followers_sum": null
+        }
+      },
+      "mechanical_series_reach_milestones": {
+        "2000": {
+          "measured_posts": 33,
+          "posts": 15,
+          "attributed_followers_known_posts": 15,
+          "attributed_followers_sum": 102.0
+        },
+        "10000": {
+          "measured_posts": 33,
+          "posts": 1,
+          "attributed_followers_known_posts": 1,
+          "attributed_followers_sum": 36.0
+        },
+        "50000": {
+          "measured_posts": 33,
+          "posts": 0,
+          "attributed_followers_known_posts": 0,
+          "attributed_followers_sum": null
+        },
+        "100000": {
+          "measured_posts": 33,
+          "posts": 0,
+          "attributed_followers_known_posts": 0,
+          "attributed_followers_sum": null
+        }
+      },
+      "contrasts": {
+        "reach_and_follows": {
+          "measured_posts": 178,
+          "view_median": 126.0,
+          "metric_median": 0.0,
+          "higher_reach": [],
+          "higher_metric": [
+            {
+              "video_id": "7517935190493203747",
+              "title": "绘本故事月夜奇旅 从森林中升起的金色圆月，到小镇窗台洒落的银辉，还有神秘精灵、奇幻图案与破晓晨光。每一帧都是治愈心灵的童话，带你邂逅月光下的浪漫与惊喜 。 ﻿#幼儿故事 ﻿﻿#绘本故事 #冒险故事",
+              "topic": null,
+              "published_at": "2025-06-20T15:48:37+08:00",
+              "observed_at": "2026-11-29T00:37:34.295Z",
+              "age_hours": 12640.815915277779,
+              "duration_seconds": 94,
+              "content_family": "绘本与故事",
+              "principles": null,
+              "creative_strategy": null,
+              "upload_version": null,
+              "production_task": null,
+              "traffic_source": null,
+              "local_media": null,
+              "published_media": null,
+              "export_id": "b024ec9a82fef646df56f3d17633c7efe6482848240aa2d38dba1c04de7fc563",
+              "export_row": 251,
+              "views": 78.0,
+              "bounce_2s": 0.46988,
+              "retention_5s": 0.216867,
+              "completion_rate": 0.012195,
+              "average_watch_seconds": 7.156627,
+              "average_watch_ratio": 0.07613432978723404,
+              "like_rate": 0.01282051282051282,
+              "comment_rate": 0.0,
+              "save_rate": 0.0,
+              "share_rate": 0.0,
+              "attributed_followers": 1.0,
+              "follows_per_thousand_views": 12.820512820512821,
+              "saves": 0.0
+            },
+            {
+              "video_id": "7520054582664236327",
+              "title": "少儿英语日常英语口语 这是一套专为儿童设计的日常英语口语句子集合，涵盖了孩子从早晨到晚上的各种生活场景。每个句子都经过精心设计，使用简单易懂的词汇和语法结构，帮助孩子在真实的生活情境中自然地学习和使用英语。 特点： 每句约15-20个单词，长度适中 涵盖日常生活的主要场景 使用礼貌用语，培养良好的表达习惯 词汇简单，语法基础，适合初学者 ﻿#英语学习 ﻿ ﻿#少儿英语 ﻿#英语口语 #幼儿英语启蒙",
+              "topic": null,
+              "published_at": "2025-06-26T08:52:46+08:00",
+              "observed_at": "2026-11-29T00:37:34.295Z",
+              "age_hours": 12503.74674861111,
+              "duration_seconds": 103,
+              "content_family": "少儿英语",
+              "principles": null,
+              "creative_strategy": null,
+              "upload_version": null,
+              "production_task": null,
+              "traffic_source": null,
+              "local_media": null,
+              "published_media": null,
+              "export_id": "b024ec9a82fef646df56f3d17633c7efe6482848240aa2d38dba1c04de7fc563",
+              "export_row": 255,
+              "views": 57.0,
+              "bounce_2s": 0.7,
+              "retention_5s": 0.14,
+              "completion_rate": 0.041667,
+              "average_watch_seconds": 7.22,
+              "average_watch_ratio": 0.07009708737864077,
+              "like_rate": 0.0,
+              "comment_rate": 0.0,
+              "save_rate": 0.0,
+              "share_rate": 0.0,
+              "attributed_followers": 1.0,
+              "follows_per_thousand_views": 17.54385964912281,
+              "saves": 0.0
+            },
+            {
+              "video_id": "7520458369786858788",
+              "title": "绘本故事浮游的一天 当第一缕阳光穿透水面，金色光斑唤醒了沉睡的浮游生物。它摆动触须游向绚丽的荧光珊瑚，与闪着蓝光的小鱼群共舞，穿越幽蓝发光的水母森林，甚至搭上巨大海龟的 “顺风车”，掠过五彩斑斓的海底花园…… 随着暮色降临，它在发光海底生物的陪伴下返回礁石缝隙的小窝，最终在黑暗中用自身微光点亮一隅，安然入梦。 ﻿#幼儿故事 ﻿﻿#绘本故事 ﻿﻿#冒险故事",
+              "topic": null,
+              "published_at": "2025-06-27T10:59:35+08:00",
+              "observed_at": "2026-11-29T00:37:34.295Z",
+              "age_hours": 12477.6331375,
+              "duration_seconds": 89,
+              "content_family": "绘本与故事",
+              "principles": null,
+              "creative_strategy": null,
+              "upload_version": null,
+              "production_task": null,
+              "traffic_source": null,
+              "local_media": null,
+              "published_media": null,
+              "export_id": "b024ec9a82fef646df56f3d17633c7efe6482848240aa2d38dba1c04de7fc563",
+              "export_row": 256,
+              "views": 30.0,
+              "bounce_2s": 0.724138,
+              "retention_5s": 0.103448,
+              "completion_rate": 0.0,
+              "average_watch_seconds": 2.241379,
+              "average_watch_ratio": 0.025184033707865167,
+              "like_rate": 0.03333333333333333,
+              "comment_rate": 0.0,
+              "save_rate": 0.0,
+              "share_rate": 0.0,
+              "attributed_followers": 1.0,
+              "follows_per_thousand_views": 33.333333333333336,
+              "saves": 0.0
+            }
+          ]
+        },
+        "reach_and_retention_5s": {
+          "measured_posts": 177,
+          "view_median": 133.0,
+          "metric_median": 0.230769,
+          "higher_reach": [
+            {
+              "video_id": "7511363393639501083",
+              "title": "夫妇吵架 一对夫妇吵架了，丈夫吃完晚饭就到卧室休息了。妻子走到床前，在旁边的小桌子上发现了一张纸，上面写着：“孩他妈，——早上七点叫我起床。——孩他爸。” 第二天早上，丈夫醒来，却发现快八点了——抬头看到桌子上多出了一张纸，拿了过来，上面写着：“孩他爸，——起床，七点了。——孩他妈”。#每日一笑 #猴哥讲笑话 #每日笑话 #万物皆有灵性 #美猴王",
+              "topic": null,
+              "published_at": "2025-06-02T22:50:07+08:00",
+              "observed_at": "2026-11-29T00:37:34.295Z",
+              "age_hours": 13065.790915277777,
+              "duration_seconds": 31,
+              "content_family": "段子与生活",
+              "principles": null,
+              "creative_strategy": null,
+              "upload_version": null,
+              "production_task": null,
+              "traffic_source": null,
+              "local_media": null,
+              "published_media": null,
+              "export_id": "b024ec9a82fef646df56f3d17633c7efe6482848240aa2d38dba1c04de7fc563",
+              "export_row": 231,
+              "views": 4692.0,
+              "bounce_2s": 0.522984,
+              "retention_5s": 0.222306,
+              "completion_rate": 0.079687,
+              "average_watch_seconds": 7.214017,
+              "average_watch_ratio": 0.23271022580645162,
+              "like_rate": 0.010230179028132993,
+              "comment_rate": 0.0,
+              "save_rate": 0.0025575447570332483,
+              "share_rate": 0.00042625745950554135,
+              "attributed_followers": 2.0,
+              "follows_per_thousand_views": 0.42625745950554134,
+              "saves": 12.0
+            },
+            {
+              "video_id": "7609893409163136283",
+              "title": "如何优雅地“驯服”一个没有任何资料的工业设备 人呐，千万别贪小便宜……除非你有 OpenClaw！🤪 10 块钱买了个 485 传感器，到手一看：没说明书、没标签、没驱动。客服还让我“技术自理”？ 本以为这 10 块钱打水漂了，但我直接呼叫金牌工程师 OpenClaw！全程盲测读数，暴力重置寄存器地址，强行切换波特率！看我如何把这个“电子板砖”驯化成网关里的核心节点。这种折腾硬件的快感，玩过的人都懂！点赞关注，带你解锁更多硬核姿势！🚀 #硬件折腾 #OpenClaw #Python脚本 #变废为宝 #DIY",
+              "topic": null,
+              "published_at": "2026-02-23T11:13:33+08:00",
+              "observed_at": "2026-11-29T00:37:34.295Z",
+              "age_hours": 6693.400359722223,
+              "duration_seconds": 143,
+              "content_family": "软件、IoT 与电子",
+              "principles": null,
+              "creative_strategy": null,
+              "upload_version": null,
+              "production_task": null,
+              "traffic_source": null,
+              "local_media": null,
+              "published_media": null,
+              "export_id": "b024ec9a82fef646df56f3d17633c7efe6482848240aa2d38dba1c04de7fc563",
+              "export_row": 328,
+              "views": 1147.0,
+              "bounce_2s": 0.134543,
+              "retention_5s": 0.200876,
+              "completion_rate": 0.009709,
+              "average_watch_seconds": 13.883605,
+              "average_watch_ratio": 0.09708814685314685,
+              "like_rate": 0.00959023539668701,
+              "comment_rate": 0.0,
+              "save_rate": 0.0052310374891020054,
+              "share_rate": 0.0,
+              "attributed_followers": 15.0,
+              "follows_per_thousand_views": 13.077593722755013,
+              "saves": 6.0
+            },
+            {
+              "video_id": "7522761335403187495",
+              "title": "少儿英语认识常见水果 每天带孩子认识 10 种常见水果，在趣味中学英语！ 苹果（apple）、香蕉（banana）、草莓（strawberry）…… What is this？ This is an apple. apple apple apple ...#少儿英语#启蒙英语#认识水果",
+              "topic": null,
+              "published_at": "2025-07-05T17:00:00+08:00",
+              "observed_at": "2026-11-29T00:37:34.295Z",
+              "age_hours": 12279.626193055556,
+              "duration_seconds": 115,
+              "content_family": "少儿英语",
+              "principles": null,
+              "creative_strategy": null,
+              "upload_version": null,
+              "production_task": null,
+              "traffic_source": null,
+              "local_media": null,
+              "published_media": null,
+              "export_id": "b024ec9a82fef646df56f3d17633c7efe6482848240aa2d38dba1c04de7fc563",
+              "export_row": 267,
+              "views": 745.0,
+              "bounce_2s": 0.602439,
+              "retention_5s": 0.176829,
+              "completion_rate": 0.020151,
+              "average_watch_seconds": 6.797561,
+              "average_watch_ratio": 0.05910922608695652,
+              "like_rate": 0.012080536912751677,
+              "comment_rate": 0.0013422818791946308,
+              "save_rate": 0.0013422818791946308,
+              "share_rate": 0.0026845637583892616,
+              "attributed_followers": 6.0,
+              "follows_per_thousand_views": 8.053691275167786,
+              "saves": 1.0
+            }
+          ],
+          "higher_metric": [
+            {
+              "video_id": "7510949102130072883",
+              "title": "开车不方便接电话 刚才一个朋友打电话，我说开车不方便接电话，他问你的车是自动的还是手动的，烧油还是烧天然气，我回答说是声控的，烧的空气，他说没见过啊，有这么高档的车，拍照片发过来看看，于是我就拍照发过去，他就把我拉黑了 ，我说错什么了？ #猴哥讲笑话 #每日笑话 #每日一笑 #治愈系 #超萌",
+              "topic": null,
+              "published_at": "2025-06-01T20:02:01+08:00",
+              "observed_at": "2026-11-29T00:37:34.295Z",
+              "age_hours": 13092.592581944446,
+              "duration_seconds": 24,
+              "content_family": "段子与生活",
+              "principles": null,
+              "creative_strategy": null,
+              "upload_version": null,
+              "production_task": null,
+              "traffic_source": null,
+              "local_media": null,
+              "published_media": null,
+              "export_id": "b024ec9a82fef646df56f3d17633c7efe6482848240aa2d38dba1c04de7fc563",
+              "export_row": 230,
+              "views": 54.0,
+              "bounce_2s": 0.233333,
+              "retention_5s": 0.633333,
+              "completion_rate": 0.321429,
+              "average_watch_seconds": 16.45,
+              "average_watch_ratio": 0.6854166666666667,
+              "like_rate": 0.018518518518518517,
+              "comment_rate": 0.0,
+              "save_rate": 0.018518518518518517,
+              "share_rate": 0.0,
+              "attributed_followers": 0.0,
+              "follows_per_thousand_views": 0.0,
+              "saves": 1.0
+            },
+            {
+              "video_id": "7502043812127067419",
+              "title": "普通人如何改变命运 普通人改变命运，其实并不像我们想象的那样遥不可及。关键是要抓住机会，勇于行动。无论是通过学习新技能，还是改变思维方式，最重要的是保持坚持和耐心。每一步的小进步，都会积累成大的改变。命运并不是固定的，生活中的每个选择、每个努力，都会在某个时刻带来不同的结果。不要怕失败，也不要对未来失去信心，普通人一样可以创造属于自己的非凡人生。#普通人 #改变命运 #逆袭 #数字人",
+              "topic": null,
+              "published_at": "2025-05-08T20:05:18+08:00",
+              "observed_at": "2026-11-29T00:37:34.295Z",
+              "age_hours": 13668.537859722222,
+              "duration_seconds": 29,
+              "content_family": "其他历史内容",
+              "principles": null,
+              "creative_strategy": null,
+              "upload_version": null,
+              "production_task": null,
+              "traffic_source": null,
+              "local_media": null,
+              "published_media": null,
+              "export_id": "b024ec9a82fef646df56f3d17633c7efe6482848240aa2d38dba1c04de7fc563",
+              "export_row": 203,
+              "views": 3.0,
+              "bounce_2s": 0.25,
+              "retention_5s": 0.5625,
+              "completion_rate": 0.307692,
+              "average_watch_seconds": 13.875,
+              "average_watch_ratio": 0.47844827586206895,
+              "like_rate": 0.0,
+              "comment_rate": 0.3333333333333333,
+              "save_rate": 0.0,
+              "share_rate": 0.0,
+              "attributed_followers": 0.0,
+              "follows_per_thousand_views": 0.0,
+              "saves": 0.0
+            },
+            {
+              "video_id": "7503893219952921906",
+              "title": "猴哥讲笑话 丈母娘今天说孩子应该头朝北，脚朝南睡。媳妇说你这又是什么迷信？丈母娘说什么叫迷信，这是科学，电视上说的，这样睡不切割磁感线！笑得我一口水喷了出来，然后开始旋转孩子。丈母娘说你在干嘛？我说我在发电。#笑话 #即梦ai #数字人 #猴哥讲笑话",
+              "topic": null,
+              "published_at": "2025-05-13T19:41:42+08:00",
+              "observed_at": "2026-11-29T00:37:34.295Z",
+              "age_hours": 13548.931193055556,
+              "duration_seconds": 24,
+              "content_family": "段子与生活",
+              "principles": null,
+              "creative_strategy": null,
+              "upload_version": null,
+              "production_task": null,
+              "traffic_source": null,
+              "local_media": null,
+              "published_media": null,
+              "export_id": "b024ec9a82fef646df56f3d17633c7efe6482848240aa2d38dba1c04de7fc563",
+              "export_row": 208,
+              "views": 21.0,
+              "bounce_2s": 0.277778,
+              "retention_5s": 0.537037,
+              "completion_rate": 0.243902,
+              "average_watch_seconds": 9.185185,
+              "average_watch_ratio": 0.3827160416666667,
+              "like_rate": 0.0,
+              "comment_rate": 0.0,
+              "save_rate": 0.0,
+              "share_rate": 0.0,
+              "attributed_followers": 0.0,
+              "follows_per_thousand_views": 0.0,
+              "saves": 0.0
+            }
+          ]
+        }
+      },
+      "cases": {
+        "high_views": [
+          {
+            "video_id": "7702807987345214754",
+            "topic": "只转一台电机，喷头竟然斜着走",
+            "content_family": "机械系列",
+            "age_hours": 684.1395263888888,
+            "views": 22880.0,
+            "title": "只转一台电机，喷头竟然斜着走？ 一台管左右，一台管前后？CoreXY 的两台电机可不是这样分工的。沿着皮带，看两路输入怎样配合，让喷头从斜线走成直线。 君哥拆机器 EP0"
+          },
+          {
+            "video_id": "7705404463594474793",
+            "topic": "棘轮扳手怎么做到一程传力、一程空回",
+            "content_family": "机械系列",
+            "age_hours": 516.2111930555556,
+            "views": 8654.0,
+            "title": "棘轮扳手怎么做到一程传力、一程空回？ 咬住时传力，回扳时越齿，再重新咬合。 看懂棘爪，才明白棘轮扳手为什么能来回拧。 日常机械01｜原理教学三维重建，非特定商品实测。AI"
+          }
+        ],
+        "high_follows": [
+          {
+            "video_id": "7702807987345214754",
+            "topic": "只转一台电机，喷头竟然斜着走",
+            "content_family": "机械系列",
+            "age_hours": 684.1395263888888,
+            "attributed_followers": 36.0,
+            "title": "只转一台电机，喷头竟然斜着走？ 一台管左右，一台管前后？CoreXY 的两台电机可不是这样分工的。沿着皮带，看两路输入怎样配合，让喷头从斜线走成直线。 君哥拆机器 EP0"
+          },
+          {
+            "video_id": "7609893409163136283",
+            "topic": null,
+            "content_family": "软件、IoT 与电子",
+            "age_hours": 6693.400359722223,
+            "attributed_followers": 15.0,
+            "title": "如何优雅地“驯服”一个没有任何资料的工业设备 人呐，千万别贪小便宜……除非你有 OpenClaw！🤪 10 块钱买了个 485 传感器，到手一看：没说明书、没标签、没驱动"
+          }
+        ],
+        "high_follow_efficiency": [
+          {
+            "video_id": "7520458369786858788",
+            "topic": null,
+            "content_family": "绘本与故事",
+            "age_hours": 12477.6331375,
+            "follows_per_thousand_views": 33.333333333333336,
+            "title": "绘本故事浮游的一天 当第一缕阳光穿透水面，金色光斑唤醒了沉睡的浮游生物。它摆动触须游向绚丽的荧光珊瑚，与闪着蓝光的小鱼群共舞，穿越幽蓝发光的水母森林，甚至搭上巨大海龟的 "
+          },
+          {
+            "video_id": "7522760377193565483",
+            "topic": null,
+            "content_family": "少儿英语",
+            "age_hours": 12313.126193055556,
+            "follows_per_thousand_views": 19.48051948051948,
+            "title": "少儿英语认识常见水果 每天带孩子认识 10 种常见水果，在趣味中学英语！ 苹果（apple）、香蕉（banana）、草莓（strawberry）…… What is th"
+          }
+        ],
+        "high_saves": [
+          {
+            "video_id": "7702807987345214754",
+            "topic": "只转一台电机，喷头竟然斜着走",
+            "content_family": "机械系列",
+            "age_hours": 684.1395263888888,
+            "saves": 222.0,
+            "title": "只转一台电机，喷头竟然斜着走？ 一台管左右，一台管前后？CoreXY 的两台电机可不是这样分工的。沿着皮带，看两路输入怎样配合，让喷头从斜线走成直线。 君哥拆机器 EP0"
+          },
+          {
+            "video_id": "7705404463594474793",
+            "topic": "棘轮扳手怎么做到一程传力、一程空回",
+            "content_family": "机械系列",
+            "age_hours": 516.2111930555556,
+            "saves": 29.0,
+            "title": "棘轮扳手怎么做到一程传力、一程空回？ 咬住时传力，回扳时越齿，再重新咬合。 看懂棘爪，才明白棘轮扳手为什么能来回拧。 日常机械01｜原理教学三维重建，非特定商品实测。AI"
+          }
+        ],
+        "low_views": [
+          {
+            "video_id": "7697175149489087609",
+            "topic": null,
+            "content_family": "账号运营",
+            "age_hours": 1048.4470263888888,
+            "views": 0.0,
+            "title": "#短视频变现"
+          },
+          {
+            "video_id": "7502043812127067419",
+            "topic": null,
+            "content_family": "其他历史内容",
+            "age_hours": 13668.537859722222,
+            "views": 3.0,
+            "title": "普通人如何改变命运 普通人改变命运，其实并不像我们想象的那样遥不可及。关键是要抓住机会，勇于行动。无论是通过学习新技能，还是改变思维方式，最重要的是保持坚持和耐心。每一步"
+          }
+        ]
+      },
+      "case_characteristics": {
+        "high_views": {
+          "domain": {
+            "机械传动与精密机构": 1,
+            "五金工具": 1,
+            "段子与生活": 1,
+            "精巧日常机构": 1,
+            "家居生活": 1
+          },
+          "principle": {
+            "传动": 4,
+            "运动转换": 1,
+            "锁止": 1,
+            "摩擦耦合": 1
+          },
+          "strategy": {}
+        },
+        "high_follows": {
+          "domain": {
+            "机械传动与精密机构": 2,
+            "家居生活": 2,
+            "软件、IoT 与电子": 1
+          },
+          "principle": {
+            "传动": 3,
+            "运动转换": 2,
+            "密封": 1,
+            "流体机械": 1,
+            "热交换": 1
+          },
+          "strategy": {}
+        },
+        "high_follow_efficiency": {
+          "domain": {
+            "少儿英语": 3,
+            "绘本与故事": 1,
+            "软件、IoT 与电子": 1
+          },
+          "principle": {},
+          "strategy": {}
+        },
+        "high_saves": {
+          "domain": {
+            "家居生活": 3,
+            "机械传动与精密机构": 1,
+            "五金工具": 1
+          },
+          "principle": {
+            "传动": 3,
+            "运动转换": 3,
+            "锁止": 1,
+            "阻尼": 1,
+            "力的转换": 1
+          },
+          "strategy": {}
+        },
+        "low_views": {
+          "domain": {
+            "其他历史内容": 2,
+            "账号运营": 1,
+            "软件、IoT 与电子": 1,
+            "绘本与故事": 1
+          },
+          "principle": {},
+          "strategy": {}
+        }
+      },
+      "recent_same_age_weeks": {
+        "24": {
+          "2026-W47": {
+            "n": 1,
+            "median": 2426.0
+          },
+          "2026-W48": {
+            "n": 1,
+            "median": 628.0
+          }
+        },
+        "72": {
+          "2026-W46": {
+            "n": 2,
+            "median": 2901.5
+          }
+        },
+        "168": {
+          "2026-W46": {
+            "n": 1,
+            "median": 2434.0
+          },
+          "2026-W47": {
+            "n": 1,
+            "median": 1821.0
+          }
+        }
+      },
+      "recent_same_age_growth": {
+        "24": {
+          "2026-W47": {
+            "views": {
+              "n": 1,
+              "median": 2426.0
+            },
+            "attributed_followers": {
+              "n": 1,
+              "median": 7.0
+            },
+            "follows_per_thousand_views": {
+              "n": 1,
+              "median": 2.8854080791426218
+            }
+          },
+          "2026-W48": {
+            "views": {
+              "n": 1,
+              "median": 628.0
+            },
+            "attributed_followers": {
+              "n": 1,
+              "median": 1.0
+            },
+            "follows_per_thousand_views": {
+              "n": 1,
+              "median": 1.5923566878980893
+            }
+          }
+        },
+        "72": {
+          "2026-W46": {
+            "views": {
+              "n": 2,
+              "median": 2901.5
+            },
+            "attributed_followers": {
+              "n": 2,
+              "median": 3.0
+            },
+            "follows_per_thousand_views": {
+              "n": 2,
+              "median": 1.0192157595184441
+            }
+          }
+        },
+        "168": {
+          "2026-W46": {
+            "views": {
+              "n": 1,
+              "median": 2434.0
+            },
+            "attributed_followers": {
+              "n": 1,
+              "median": 3.0
+            },
+            "follows_per_thousand_views": {
+              "n": 1,
+              "median": 1.2325390304026294
+            }
+          },
+          "2026-W47": {
+            "views": {
+              "n": 1,
+              "median": 1821.0
+            },
+            "attributed_followers": {
+              "n": 1,
+              "median": 8.0
+            },
+            "follows_per_thousand_views": {
+              "n": 1,
+              "median": 4.393190554640308
+            }
+          }
+        }
+      }
+    },
+    {
+      "platform": "douyin",
+      "account": "owned-channel",
+      "format": "video",
+      "ranking_scope": "cumulative_varied_age",
+      "reach_milestones": {
+        "2000": {
+          "measured_posts": 188,
+          "posts": 21,
+          "attributed_followers_known_posts": 21,
+          "attributed_followers_sum": 120.0
+        },
+        "10000": {
+          "measured_posts": 188,
+          "posts": 1,
+          "attributed_followers_known_posts": 1,
+          "attributed_followers_sum": 37.0
+        },
+        "50000": {
+          "measured_posts": 188,
+          "posts": 0,
+          "attributed_followers_known_posts": 0,
+          "attributed_followers_sum": null
+        },
+        "100000": {
+          "measured_posts": 188,
+          "posts": 0,
+          "attributed_followers_known_posts": 0,
+          "attributed_followers_sum": null
+        }
+      },
+      "mechanical_series_reach_milestones": {
+        "2000": {
+          "measured_posts": 0,
+          "posts": 0,
+          "attributed_followers_known_posts": 0,
+          "attributed_followers_sum": null
+        },
+        "10000": {
+          "measured_posts": 0,
+          "posts": 0,
+          "attributed_followers_known_posts": 0,
+          "attributed_followers_sum": null
+        },
+        "50000": {
+          "measured_posts": 0,
+          "posts": 0,
+          "attributed_followers_known_posts": 0,
+          "attributed_followers_sum": null
+        },
+        "100000": {
+          "measured_posts": 0,
+          "posts": 0,
+          "attributed_followers_known_posts": 0,
+          "attributed_followers_sum": null
+        }
+      },
+      "contrasts": {
+        "reach_and_follows": {
+          "measured_posts": 188,
+          "view_median": 152.0,
+          "metric_median": 0.0,
+          "higher_reach": [],
+          "higher_metric": [
+            {
+              "video_id": "export:4c13a0073d2b30a27cb76ab7",
+              "title": "这就是 AGI？让 OpenClaw 接管三相电增氧机 OpenClaw这么强 那它能帮我养鱼吗\nAI也能养鱼\n现在不行 但以后一定行\n没关系 我们可以教它\n买来继电器和4G透传网关\n搭建一套物理世界的 神经末梢\n因为增氧机是三相电\n还得加个大家伙三相继电器\n接入我自己开发的物联网平台\n关键点来了 这个平台原生支持MCP协议\n我告诉OpenClaw 来 自己给自己加个技能\n几分钟后 它学会了\n见证奇迹的时刻到了\nOpenClaw 打开增氧机\n竟然真的动了\n叫它关 它绝不敢多转一秒\n今天它学会了开关\n明天它就能学会监控水质自动投喂\n离全自动养鱼 真的不远了",
+              "topic": null,
+              "published_at": "2026-02-12T17:57:20+08:00",
+              "observed_at": "2026-12-04T22:26:10+08:00",
+              "age_hours": 7084.480555555556,
+              "duration_seconds": null,
+              "content_family": null,
+              "principles": null,
+              "creative_strategy": null,
+              "upload_version": null,
+              "production_task": null,
+              "traffic_source": null,
+              "local_media": null,
+              "published_media": null,
+              "export_id": "8b0480082a5a7a16eb25bb1187e103bd4ca50113706ad3bee8094627612e8f25",
+              "export_row": 66,
+              "views": 59.0,
+              "bounce_2s": 0.314286,
+              "retention_5s": 0.257143,
+              "completion_rate": 0.0,
+              "average_watch_seconds": 4.842857,
+              "average_watch_ratio": null,
+              "like_rate": 0.0,
+              "comment_rate": 0.0,
+              "save_rate": 0.0,
+              "share_rate": 0.0,
+              "attributed_followers": 1.0,
+              "follows_per_thousand_views": 16.949152542372882,
+              "saves": 0.0
+            },
+            {
+              "video_id": "export:8f7f9a70893e3f1e097fe06e",
+              "title": "少儿英语认识动物 每天带孩子认识动物，在趣味中学英语！ \n#少儿英语 #启蒙英语 #认识动物 \n壁虎\ngecko\n壁虎是一种能够在墙壁上攀爬的小型爬行动物。\nA gecko is a small reptile that can climb on walls.\n鬣蜥\niguana\n鬣蜥是一种生活在美洲热带地区的大型蜥蜴。\nAn iguana is a large lizard that lives in the tropical regions of the Americas.\n变色龙\nchameleon\n变色龙是一种能够根据环境改变体色的爬行动物。\nA chameleon is a reptile that can change its skin color to match its surroundings.\n蜥蜴\nlizard\n蜥蜴是一种爬行动物，常见于温暖的地区。\nA lizard is a reptile commonly found in warm regions.\n守宫\ngecko\n守宫是一种常见的小型爬行动物，常见于温暖地区。\nA gecko is a common small reptile often found in warm regions.\n石龙子\nskink\n石龙子是一种常见的小型蜥蜴，身体光滑，行动敏捷。\nA skink is a common small lizard with a smooth body and quick movements.\n巨蜥\nmonitor lizard\n巨蜥是一类体型较大的蜥蜴，分布于亚洲、非洲和大洋洲。\nMonitor lizards are large lizards found in Asia, Africa, and Oceania.\n青蛙\nfrog\n青蛙是一种生活在水边的两栖动物。\nA frog is an amphibian that lives near water.\n蟾蜍\ntoad\n蟾蜍是一种皮肤粗糙的两栖动物。\nA toad is an amphibian with rough, bumpy skin.",
+              "topic": null,
+              "published_at": "2025-08-29T19:44:11+08:00",
+              "observed_at": "2026-12-04T22:26:10+08:00",
+              "age_hours": 11090.699722222222,
+              "duration_seconds": null,
+              "content_family": null,
+              "principles": null,
+              "creative_strategy": null,
+              "upload_version": null,
+              "production_task": null,
+              "traffic_source": null,
+              "local_media": null,
+              "published_media": null,
+              "export_id": "8b0480082a5a7a16eb25bb1187e103bd4ca50113706ad3bee8094627612e8f25",
+              "export_row": 85,
+              "views": 116.0,
+              "bounce_2s": 0.57606,
+              "retention_5s": 0.206983,
+              "completion_rate": 0.02963,
+              "average_watch_seconds": 3.339152,
+              "average_watch_ratio": null,
+              "like_rate": 0.008620689655172414,
+              "comment_rate": 0.0,
+              "save_rate": 0.02586206896551724,
+              "share_rate": 0.0,
+              "attributed_followers": 1.0,
+              "follows_per_thousand_views": 8.620689655172415,
+              "saves": 3.0
+            },
+            {
+              "video_id": "export:08dd9f31b69f67a89e9e0515",
+              "title": "绘本故事浮游的一天 当第一缕阳光穿透水面，金色光斑唤醒了沉睡的浮游生物。它摆动触须游向绚丽的荧光珊瑚，与闪着蓝光的小鱼群共舞，穿越幽蓝发光的水母森林，甚至搭上巨大海龟的 “顺风车”，掠过五彩斑斓的海底花园…… 随着暮色降临，它在发光海底生物的陪伴下返回礁石缝隙的小窝，最终在黑暗中用自身微光点亮一隅，安然入梦。 ﻿#幼儿故事 ﻿﻿#绘本故事 ﻿﻿#冒险故事",
+              "topic": null,
+              "published_at": "2025-06-27T10:59:35+08:00",
+              "observed_at": "2026-12-04T22:26:10+08:00",
+              "age_hours": 12611.443055555555,
+              "duration_seconds": null,
+              "content_family": null,
+              "principles": null,
+              "creative_strategy": null,
+              "upload_version": null,
+              "production_task": null,
+              "traffic_source": null,
+              "local_media": null,
+              "published_media": null,
+              "export_id": "8b0480082a5a7a16eb25bb1187e103bd4ca50113706ad3bee8094627612e8f25",
+              "export_row": 135,
+              "views": 30.0,
+              "bounce_2s": 0.724138,
+              "retention_5s": 0.103448,
+              "completion_rate": 0.0,
+              "average_watch_seconds": 2.241379,
+              "average_watch_ratio": null,
+              "like_rate": 0.03333333333333333,
+              "comment_rate": 0.0,
+              "save_rate": 0.0,
+              "share_rate": 0.0,
+              "attributed_followers": 1.0,
+              "follows_per_thousand_views": 33.333333333333336,
+              "saves": 0.0
+            }
+          ]
+        },
+        "reach_and_retention_5s": {
+          "measured_posts": 187,
+          "view_median": 151.0,
+          "metric_median": 0.245763,
+          "higher_reach": [
+            {
+              "video_id": "export:16faca4cd270633d2037c184",
+              "title": "夫妇吵架 一对夫妇吵架了，丈夫吃完晚饭就到卧室休息了。妻子走到床前，在旁边的小桌子上发现了一张纸，上面写着：“孩他妈，——早上七点叫我起床。——孩他爸。”\n第二天早上，丈夫醒来，却发现快八点了——抬头看到桌子上多出了一张纸，拿了过来，上面写着：“孩他爸，——起床，七点了。——孩他妈”。#每日一笑 #猴哥讲笑话 #每日笑话 #万物皆有灵性 #美猴王",
+              "topic": null,
+              "published_at": "2025-06-02T22:50:07+08:00",
+              "observed_at": "2026-12-04T22:26:10+08:00",
+              "age_hours": 13199.600833333334,
+              "duration_seconds": null,
+              "content_family": null,
+              "principles": null,
+              "creative_strategy": null,
+              "upload_version": null,
+              "production_task": null,
+              "traffic_source": null,
+              "local_media": null,
+              "published_media": null,
+              "export_id": "8b0480082a5a7a16eb25bb1187e103bd4ca50113706ad3bee8094627612e8f25",
+              "export_row": 160,
+              "views": 4692.0,
+              "bounce_2s": 0.522984,
+              "retention_5s": 0.222306,
+              "completion_rate": 0.079687,
+              "average_watch_seconds": 7.214017,
+              "average_watch_ratio": null,
+              "like_rate": 0.010230179028132993,
+              "comment_rate": 0.0,
+              "save_rate": 0.0025575447570332483,
+              "share_rate": 0.00042625745950554135,
+              "attributed_followers": 2.0,
+              "follows_per_thousand_views": 0.42625745950554134,
+              "saves": 12.0
+            },
+            {
+              "video_id": "export:39eb3eabc2e6825f8c2f4dd8",
+              "title": "手柄转一圈，搅拌头怎么转了好几圈？ 手柄转一圈，搅拌头却转了好几圈。\n手没变快，速度从哪里来？ \n大齿轮带动小齿轮：大轮送过去的齿多，小轮就得多转几圈。\n转速上去了，但同样输入功率下，可提供的总输出转矩会减小——齿轮不会凭空增加能量。 \n拆开看看，它怎样增速，又怎样让两只搅拌头反向转动。 \n君哥拆机器｜手摇打蛋器\n三维原理示意；本片采用双面锥齿轮结构，48:12为教学示例，不代表所有型号。简化齿形，非接触仿真。AI合成配音。 \n#机械原理  #手摇打蛋器  #齿轮传动  #三维动画  #君哥拆机器",
+              "topic": "手摇打蛋器",
+              "published_at": "2026-11-13T11:02:57+08:00",
+              "observed_at": "2026-12-08T09:40:20+08:00",
+              "age_hours": 598.6230555555555,
+              "duration_seconds": null,
+              "content_family": null,
+              "principles": null,
+              "creative_strategy": null,
+              "upload_version": null,
+              "production_task": null,
+              "traffic_source": null,
+              "local_media": null,
+              "published_media": null,
+              "export_id": "c9bd95654d6bc84e5d514e3da22a6874f9ba57575174cc2d8f4de2ed281844fb",
+              "export_row": 30,
+              "views": 3799.0,
+              "bounce_2s": 0.259898,
+              "retention_5s": 0.241681,
+              "completion_rate": 0.008342,
+              "average_watch_seconds": 5.777508,
+              "average_watch_ratio": null,
+              "like_rate": 0.005790997630955514,
+              "comment_rate": 0.0,
+              "save_rate": 0.0021058173203474598,
+              "share_rate": 0.00026322716504343247,
+              "attributed_followers": 4.0,
+              "follows_per_thousand_views": 1.0529086601737299,
+              "saves": 8.0
+            },
+            {
+              "video_id": "export:72e3b48eed652535d0da0a77",
+              "title": "如何优雅地“驯服”一个没有任何资料的工业设备 人呐，千万别贪小便宜……除非你有 OpenClaw！🤪 10 块钱买了个 485 传感器，到手一看：没说明书、没标签、没驱动。客服还让我“技术自理”？ 本以为这 10 块钱打水漂了，但我直接呼叫金牌工程师 OpenClaw！全程盲测读数，暴力重置寄存器地址，强行切换波特率！看我如何把这个“电子板砖”驯化成网关里的核心节点。这种折腾硬件的快感，玩过的人都懂！点赞关注，带你解锁更多硬核姿势！🚀\n#硬件折腾  #OpenClaw #Python脚本    #变废为宝    #DIY",
+              "topic": null,
+              "published_at": "2026-02-23T11:13:33+08:00",
+              "observed_at": "2026-12-04T22:26:10+08:00",
+              "age_hours": 6827.210277777778,
+              "duration_seconds": null,
+              "content_family": null,
+              "principles": null,
+              "creative_strategy": null,
+              "upload_version": null,
+              "production_task": null,
+              "traffic_source": null,
+              "local_media": null,
+              "published_media": null,
+              "export_id": "8b0480082a5a7a16eb25bb1187e103bd4ca50113706ad3bee8094627612e8f25",
+              "export_row": 63,
+              "views": 1147.0,
+              "bounce_2s": 0.134543,
+              "retention_5s": 0.200876,
+              "completion_rate": 0.009709,
+              "average_watch_seconds": 13.883605,
+              "average_watch_ratio": null,
+              "like_rate": 0.00959023539668701,
+              "comment_rate": 0.0,
+              "save_rate": 0.0052310374891020054,
+              "share_rate": 0.0,
+              "attributed_followers": 15.0,
+              "follows_per_thousand_views": 13.077593722755013,
+              "saves": 6.0
+            }
+          ],
+          "higher_metric": [
+            {
+              "video_id": "export:b08cd0d1d8b3c3498c924496",
+              "title": "开车不方便接电话 刚才一个朋友打电话，我说开车不方便接电话，他问你的车是自动的还是手动的，烧油还是烧天然气，我回答说是声控的，烧的空气，他说没见过啊，有这么高档的车，拍照片发过来看看，于是我就拍照发过去，他就把我拉黑了 ，我说错什么了？\n#猴哥讲笑话 #每日笑话 #每日一笑 #治愈系 #超萌",
+              "topic": null,
+              "published_at": "2025-06-01T20:02:01+08:00",
+              "observed_at": "2026-12-04T22:26:10+08:00",
+              "age_hours": 13226.4025,
+              "duration_seconds": null,
+              "content_family": null,
+              "principles": null,
+              "creative_strategy": null,
+              "upload_version": null,
+              "production_task": null,
+              "traffic_source": null,
+              "local_media": null,
+              "published_media": null,
+              "export_id": "8b0480082a5a7a16eb25bb1187e103bd4ca50113706ad3bee8094627612e8f25",
+              "export_row": 161,
+              "views": 54.0,
+              "bounce_2s": 0.233333,
+              "retention_5s": 0.633333,
+              "completion_rate": 0.321429,
+              "average_watch_seconds": 16.45,
+              "average_watch_ratio": null,
+              "like_rate": 0.018518518518518517,
+              "comment_rate": 0.0,
+              "save_rate": 0.018518518518518517,
+              "share_rate": 0.0,
+              "attributed_followers": 0.0,
+              "follows_per_thousand_views": 0.0,
+              "saves": 1.0
+            },
+            {
+              "video_id": "export:9335ce07c4cce024806ebe4b",
+              "title": "普通人如何改变命运 普通人改变命运，其实并不像我们想象的那样遥不可及。关键是要抓住机会，勇于行动。无论是通过学习新技能，还是改变思维方式，最重要的是保持坚持和耐心。每一步的小进步，都会积累成大的改变。命运并不是固定的，生活中的每个选择、每个努力，都会在某个时刻带来不同的结果。不要怕失败，也不要对未来失去信心，普通人一样可以创造属于自己的非凡人生。#普通人 #改变命运 #逆袭 #数字人",
+              "topic": null,
+              "published_at": "2025-05-08T20:05:18+08:00",
+              "observed_at": "2026-12-04T22:26:10+08:00",
+              "age_hours": 13802.347777777777,
+              "duration_seconds": null,
+              "content_family": null,
+              "principles": null,
+              "creative_strategy": null,
+              "upload_version": null,
+              "production_task": null,
+              "traffic_source": null,
+              "local_media": null,
+              "published_media": null,
+              "export_id": "8b0480082a5a7a16eb25bb1187e103bd4ca50113706ad3bee8094627612e8f25",
+              "export_row": 188,
+              "views": 3.0,
+              "bounce_2s": 0.25,
+              "retention_5s": 0.5625,
+              "completion_rate": 0.307692,
+              "average_watch_seconds": 13.875,
+              "average_watch_ratio": null,
+              "like_rate": 0.0,
+              "comment_rate": 0.3333333333333333,
+              "save_rate": 0.0,
+              "share_rate": 0.0,
+              "attributed_followers": 0.0,
+              "follows_per_thousand_views": 0.0,
+              "saves": 0.0
+            },
+            {
+              "video_id": "export:e52a1232878657e68c3d6a00",
+              "title": "猴哥讲笑话 丈母娘今天说孩子应该头朝北，脚朝南睡。媳妇说你这又是什么迷信？丈母娘说什么叫迷信，这是科学，电视上说的，这样睡不切割磁感线！笑得我一口水喷了出来，然后开始旋转孩子。丈母娘说你在干嘛？我说我在发电。#笑话 #即梦ai #数字人 #猴哥讲笑话",
+              "topic": null,
+              "published_at": "2025-05-13T19:41:42+08:00",
+              "observed_at": "2026-12-04T22:26:10+08:00",
+              "age_hours": 13682.74111111111,
+              "duration_seconds": null,
+              "content_family": null,
+              "principles": null,
+              "creative_strategy": null,
+              "upload_version": null,
+              "production_task": null,
+              "traffic_source": null,
+              "local_media": null,
+              "published_media": null,
+              "export_id": "8b0480082a5a7a16eb25bb1187e103bd4ca50113706ad3bee8094627612e8f25",
+              "export_row": 183,
+              "views": 21.0,
+              "bounce_2s": 0.277778,
+              "retention_5s": 0.537037,
+              "completion_rate": 0.243902,
+              "average_watch_seconds": 9.185185,
+              "average_watch_ratio": null,
+              "like_rate": 0.0,
+              "comment_rate": 0.0,
+              "save_rate": 0.0,
+              "share_rate": 0.0,
+              "attributed_followers": 0.0,
+              "follows_per_thousand_views": 0.0,
+              "saves": 0.0
+            }
+          ]
+        }
+      },
+      "cases": {
+        "high_views": [
+          {
+            "video_id": "export:423d9c6366d4b6c52e4181ad",
+            "topic": null,
+            "content_family": null,
+            "age_hours": 817.9494444444445,
+            "views": 23119.0,
+            "title": "只转一台电机，喷头竟然斜着走？ 一台管左右，一台管前后？CoreXY 的两台电机可不是这样分工的。沿着皮带，看两路输入怎样配合，让喷头从斜线走成直线。\n君哥拆机器 EP0"
+          },
+          {
+            "video_id": "export:353cf4e95d9846d6ac00d5a2",
+            "topic": "棘轮扳手",
+            "content_family": null,
+            "age_hours": 698.9336111111111,
+            "views": 8807,
+            "title": "棘轮扳手怎么做到一程传力、一程空回？ 咬住时传力，回扳时越齿，再重新咬合。\n看懂棘爪，才明白棘轮扳手为什么能来回拧。 \n日常机械01｜原理教学三维重建，非特定商品实测。A"
+          }
+        ],
+        "high_follows": [
+          {
+            "video_id": "export:423d9c6366d4b6c52e4181ad",
+            "topic": null,
+            "content_family": null,
+            "age_hours": 817.9494444444445,
+            "attributed_followers": 37.0,
+            "title": "只转一台电机，喷头竟然斜着走？ 一台管左右，一台管前后？CoreXY 的两台电机可不是这样分工的。沿着皮带，看两路输入怎样配合，让喷头从斜线走成直线。\n君哥拆机器 EP0"
+          },
+          {
+            "video_id": "7702807987345214754",
+            "topic": "Voron CoreXY XY 传动",
+            "content_family": "机械系列",
+            "age_hours": 72.50100694444444,
+            "attributed_followers": 24,
+            "title": "只转一台电机，喷头竟然斜着走？"
+          }
+        ],
+        "high_follow_efficiency": [
+          {
+            "video_id": "export:08dd9f31b69f67a89e9e0515",
+            "topic": null,
+            "content_family": null,
+            "age_hours": 12611.443055555555,
+            "follows_per_thousand_views": 33.333333333333336,
+            "title": "绘本故事浮游的一天 当第一缕阳光穿透水面，金色光斑唤醒了沉睡的浮游生物。它摆动触须游向绚丽的荧光珊瑚，与闪着蓝光的小鱼群共舞，穿越幽蓝发光的水母森林，甚至搭上巨大海龟的 "
+          },
+          {
+            "video_id": "export:8b6ee29569c13a71f2730339",
+            "topic": null,
+            "content_family": null,
+            "age_hours": 12446.93611111111,
+            "follows_per_thousand_views": 19.48051948051948,
+            "title": "少儿英语认识常见水果 每天带孩子认识 10 种常见水果，在趣味中学英语！\n苹果（apple）、香蕉（banana）、草莓（strawberry）…… \nWhat is t"
+          }
+        ],
+        "high_saves": [
+          {
+            "video_id": "export:423d9c6366d4b6c52e4181ad",
+            "topic": null,
+            "content_family": null,
+            "age_hours": 817.9494444444445,
+            "saves": 224.0,
+            "title": "只转一台电机，喷头竟然斜着走？ 一台管左右，一台管前后？CoreXY 的两台电机可不是这样分工的。沿着皮带，看两路输入怎样配合，让喷头从斜线走成直线。\n君哥拆机器 EP0"
+          },
+          {
+            "video_id": "7702807987345214754",
+            "topic": "Voron CoreXY XY 传动",
+            "content_family": "机械系列",
+            "age_hours": 72.50100694444444,
+            "saves": 150,
+            "title": "只转一台电机，喷头竟然斜着走？"
+          }
+        ],
+        "low_views": [
+          {
+            "video_id": "export:8731944849abb25e380922e5",
+            "topic": null,
+            "content_family": null,
+            "age_hours": 1182.2569444444443,
+            "views": 0.0,
+            "title": "#短视频变现"
+          },
+          {
+            "video_id": "export:9335ce07c4cce024806ebe4b",
+            "topic": null,
+            "content_family": null,
+            "age_hours": 13802.347777777777,
+            "views": 3.0,
+            "title": "普通人如何改变命运 普通人改变命运，其实并不像我们想象的那样遥不可及。关键是要抓住机会，勇于行动。无论是通过学习新技能，还是改变思维方式，最重要的是保持坚持和耐心。每一步"
+          }
+        ]
+      },
+      "case_characteristics": {
+        "high_views": {
+          "domain": {},
+          "principle": {},
+          "strategy": {}
+        },
+        "high_follows": {
+          "domain": {},
+          "principle": {},
+          "strategy": {}
+        },
+        "high_follow_efficiency": {
+          "domain": {},
+          "principle": {},
+          "strategy": {}
+        },
+        "high_saves": {
+          "domain": {},
+          "principle": {},
+          "strategy": {}
+        },
+        "low_views": {
+          "domain": {},
+          "principle": {},
+          "strategy": {}
+        }
+      },
+      "recent_same_age_weeks": {
+        "24": {
+          "2026-W44": {
+            "n": 1,
+            "median": 9138
+          },
+          "2026-W49": {
+            "n": 2,
+            "median": 3437.5
+          },
+          "2026-W50": {
+            "n": 1,
+            "median": 1656.0
+          }
+        },
+        "72": {
+          "2026-W44": {
+            "n": 0,
+            "median": null
+          },
+          "2026-W49": {
+            "n": 4,
+            "median": 1893.0
+          }
+        },
+        "168": {
+          "2026-W48": {
+            "n": 1,
+            "median": 737.0
+          },
+          "2026-W49": {
+            "n": 2,
+            "median": 1314.0
+          }
+        }
+      },
+      "recent_same_age_growth": {
+        "24": {
+          "2026-W44": {
+            "views": {
+              "n": 1,
+              "median": 9138
+            },
+            "attributed_followers": {
+              "n": 1,
+              "median": 14
+            },
+            "follows_per_thousand_views": {
+              "n": 1,
+              "median": 1.5320639089516306
+            }
+          },
+          "2026-W49": {
+            "views": {
+              "n": 2,
+              "median": 3437.5
+            },
+            "attributed_followers": {
+              "n": 2,
+              "median": 1.5
+            },
+            "follows_per_thousand_views": {
+              "n": 2,
+              "median": 0.2800074668657831
+            }
+          },
+          "2026-W50": {
+            "views": {
+              "n": 1,
+              "median": 1656.0
+            },
+            "attributed_followers": {
+              "n": 1,
+              "median": 1.0
+            },
+            "follows_per_thousand_views": {
+              "n": 1,
+              "median": 0.6038647342995169
+            }
+          }
+        },
+        "72": {
+          "2026-W44": {
+            "views": {
+              "n": 0,
+              "median": null
+            },
+            "attributed_followers": {
+              "n": 1,
+              "median": 24
+            },
+            "follows_per_thousand_views": {
+              "n": 0,
+              "median": null
+            }
+          },
+          "2026-W49": {
+            "views": {
+              "n": 4,
+              "median": 1893.0
+            },
+            "attributed_followers": {
+              "n": 4,
+              "median": 1.0
+            },
+            "follows_per_thousand_views": {
+              "n": 4,
+              "median": 0.5439614858873028
+            }
+          }
+        },
+        "168": {
+          "2026-W48": {
+            "views": {
+              "n": 1,
+              "median": 737.0
+            },
+            "attributed_followers": {
+              "n": 1,
+              "median": 1.0
+            },
+            "follows_per_thousand_views": {
+              "n": 1,
+              "median": 1.3568521031207599
+            }
+          },
+          "2026-W49": {
+            "views": {
+              "n": 2,
+              "median": 1314.0
+            },
+            "attributed_followers": {
+              "n": 2,
+              "median": 1.0
+            },
+            "follows_per_thousand_views": {
+              "n": 2,
+              "median": 0.5834305717619603
+            }
+          }
+        }
+      }
+    }
+  ],
+  "experiments": [
+    {
+      "id": "wash-towel-balance",
+      "recorded_at": "2026-12-08T04:37:52.712715+00:00",
+      "status": "hypothesis",
+      "topics": [
+        "washer-balance"
+      ],
+      "hypothesis": "湿浴巾使机器反复慢下来的生活经验和两组受控对照，可能产生分享和持续关注。",
+      "basis": "旋转拖把早期 7 归因、皂液泵较高千播关注，前装机可靠的偏载证据。",
+      "decision": "以舷窗内浴巾进入，将转速变化与重量分散各作一次独立比较，再回到使用。",
+      "measure": "在 24、72、168 小时看分享、归因关注、千播关注、留存、主页访问及评论中的经验和解释。"
+    },
+    {
+      "id": "bridge-span-direction",
+      "recorded_at": "2026-12-08T04:37:52.529027+00:00",
+      "status": "hypothesis",
+      "topics": [
+        "3d-print-bridging"
+      ],
+      "hypothesis": "从同一根丝的两端落脚到短边跨度，提供可转述的反差和可保存的切片判断。",
+      "basis": "CoreXY 的可跟随喷头、修正带的落点路径对照，以及原厂桥接资料中的实际缺陷。",
+      "decision": "先用整机和演示孔建立场景，跟一根丝，再在同一长方孔改变铺线方向。",
+      "measure": "在 24、72、168 小时看分享、收藏、播放、非粉触达、归因关注和千播关注，并读评论是否复述落点或短跨。"
+    },
+    {
+      "id": "rail-wheelset-equal-angle",
+      "recorded_at": "2026-12-08T02:57:58.392293+00:00",
+      "status": "hypothesis",
+      "topics": [
+        "rail-wheelset"
+      ],
+      "hypothesis": "同轴、同转角、不同路程的可复述反差，有机会带来铁路话题的新观众，并通过分色距离和紧弯条件增加分享与关注。",
+      "basis": "同题外部高传播原作的公开评论提到此前没想到共轴轮对的转弯差速。CoreXY、旋转拖把和卡尺的同龄数据分别提供触达、转化与低转化反例。",
+      "decision": "首段保留列车场景和两条轨道，迅速转入轮对。用一对色标贯穿轮面、轮轨相对位置及长度对照。保留紧弯横移受限的一段。",
+      "measure": "按作品 ID 比较抖音约24、72、168小时的非粉丝触达、分享、绝对归因关注与千播关注，记录推荐与搜索来源和评论中实际复述的知识。另记录账号周净增及小红书的封面点击、收藏和归因关注。"
+    },
+    {
+      "id": "state-contrast-20261130",
+      "status": "hypothesis",
+      "topics": [
+        "bike-freewheel",
+        "open-differential",
+        "lockstitch",
+        "printer-bed-contact"
+      ],
+      "hypothesis": "用可以辨认的使用动作展示相对运动，把首层因果放在局部运动中揭晓，之后对照另一种工作状态，能提高第一层答案以后的观看和收藏。",
+      "basis": "用户快照中 CoreXY 有 22931 播放和 37 涨粉，棘轮扳手有 8671 播放和 7 涨粉。原厂星形棘轮动画提供同轴接合与越齿的结构依据。各历史样本龄期、曝光、观众组成有缺口。",
+      "decision": "先测试 DT Swiss 350 的轮与飞轮追赶，之后对比接合和越齿。保留皂液泵在 1848 播放获得 8 涨粉这一反例，继续测试可见的使用问题。",
+      "measure": "24、72、168 小时按视频时长分组比较均播、达到首层答案后的留存曲线、收藏、分享及千次播放归因关注。",
+      "recorded_at": "2026-11-30T07:50:20.898437+00:00"
+    },
+    {
+      "id": "early-retention-only-20261130",
+      "status": "mixed",
+      "topics": [],
+      "hypothesis": "改善前五秒会同时改善触达和涨粉。",
+      "basis": "11 月 29 日账号平均观看与 5 秒完播好于前一日，同时播放减少。胡椒的 2 秒与 5 秒指标好于历史过线组中位数，11 月 30 日仅采到累计 573 播放。",
+      "decision": "继续看前段，同时在后段设定独立的观看假设，记录推荐曝光和来源。",
+      "measure": "同龄同类视频的推荐曝光、5 秒后留存、7 日播放和归因关注。",
+      "outcome_evidence": "docs/plans/operations-growth-review-20261130.md，逐篇对照跨龄期，结论为混合观测，因果未知。",
+      "recorded_at": "2026-11-30T07:33:42.238445+00:00"
+    }
+  ]
+}

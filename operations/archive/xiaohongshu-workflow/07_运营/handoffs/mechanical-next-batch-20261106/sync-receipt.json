@@ -1,0 +1,298 @@
+{
+  "status": "synced_verified",
+  "synced_at": "2026-11-06T03:50:40.208257+00:00",
+  "target": "$HOME/yuntan/esp32/mechanical-video",
+  "files": [
+    {
+      "path": "docs/analytics/mechanical-research-20261106/README.md",
+      "sha256": "eb632e8db7be32c34821623c3c92b89f808fb9092bae2fed55d683ef5bd29d8a"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/account-review.md",
+      "sha256": "2b0c1cf35485161f1630d6ee33ef50cebaa9c79f23790637bcad451591da2284"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D01-120s.jpg",
+      "sha256": "35429c3043d75fdad1652200c47f746cfd8aed2a09dc6b386303aa03cce25596"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D01-165s.jpg",
+      "sha256": "b9dd07dff4e22b132e531a2c9e840b654e44222b56370676ba26f94191e5fc0c"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D01-1s.jpg",
+      "sha256": "dbc0b2cf0e9f7e1234b224028922f2b9456f272aa1be30b3c690717489b9001c"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D01-25s.jpg",
+      "sha256": "69d0926f37ad5d6fbbebf53880bfd0c75306d31a2478c2a85720cec7e88d59b1"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D01-45s.jpg",
+      "sha256": "5b0900453919c6f17624749c44b8b628a21ec422c61ba236c092bb3883b702af"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D01-80s.jpg",
+      "sha256": "cc7feef5c02b04a5f7ec615244cff829b613908ccc1a6369ed310af0770f8b01"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D01-8s.jpg",
+      "sha256": "6904a54dcea70f0efd16cc4693baa8f6252be3cbd758b53e0ff56757097a6bf7"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D01-additional.json",
+      "sha256": "82713866c269c3ccd321d2f7dc05d0581c9493319cce227ab3620c8dbf39cac6"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D01-detail.json",
+      "sha256": "f173ee2d8756ca0ed07aba176a6bca8d4fa152d32bd13858555503dda289fa45"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D02-120s.jpg",
+      "sha256": "3167386b23ad83870b311ce72f5abe1b088089e7ad47812f1ce80a097b2540f9"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D02-150s.jpg",
+      "sha256": "8d2f6da0549714d53e50ddef7b80c1f35c940fcf1332d0cbce7b5edd83a28854"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D02-1s.jpg",
+      "sha256": "44d45a4cf505ae7e701245aa33604033a4821da92b8e64edf2e39a99754172fb"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D02-25s.jpg",
+      "sha256": "125bf474b777dde43e58d77d61eca75904f7f5b74f9e1bd662091949e0200075"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D02-45s.jpg",
+      "sha256": "995503d061244dda56d3627c17bf043ef4952cd4299f14da0ad15f7ed408d346"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D02-80s.jpg",
+      "sha256": "48c8b56e851b1bfaf97ae9dccf92685a5869ee1a23c0cd35671d69c737b7445d"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D02-8s.jpg",
+      "sha256": "a1bc28d4a9ac501857373e87b78e08c0f230d4b3e4b0fdbf834eaf1c6b5418c4"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D02-additional.json",
+      "sha256": "18b4d67f175be0e6d81e29705a996b12a6a17d2747f239d9f38e7e49ffbe163b"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D02-detail.json",
+      "sha256": "fb137457da1685cf1d16174e641c2bf646fe7d89dc5215e4c2ce09f7895a9578"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D03-1s.jpg",
+      "sha256": "c781300d076a3786615b22b7ae3fef7d4b0c4feba281c33db04dc11f2035dd30"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D03-25s.jpg",
+      "sha256": "e08a41a14741d4a422dc9caa0811ad19380020061bdfa6bd4b1a041328a7051b"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D03-8s.jpg",
+      "sha256": "63199a772701d3f4c0684d2b429bc00262ddead085b38b707080738ebc005c30"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D03-detail.json",
+      "sha256": "3f0a7b5f3120679fed66ccd1d362ef3ddff99a27b3b386738421fb5e7aea9db7"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D04-1s.jpg",
+      "sha256": "22528dd6bfd41a801c6678160801c8b0a7a314f531e03494dbc8bac7ddf19791"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D04-25s.jpg",
+      "sha256": "c74bb0e4f1e6f93f9d8f4fcd6a3c84609a41e51ea664ffd337d76d4151e8380d"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D04-8s.jpg",
+      "sha256": "8a097d1ac2ce253d387da018b72e6af7a0e66eb317247b79726005b23d29b051"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D04-detail.json",
+      "sha256": "06030b2a3576bdc8ea833aa19a2b495ff568c7db6b2c0aad7f780a412d323071"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D05-1s.jpg",
+      "sha256": "6b1d6ae1532b0693d5f080f0e9d031a56b4d8fa0c4cb3de6db6d9c53f53f09c2"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D05-25s.jpg",
+      "sha256": "f8102f2dcdd523def7b944a9a2254e042d7eb1bfa8882b500933a6ebc63e8440"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D05-8s.jpg",
+      "sha256": "25aff4e1201fa1dba3e5f96a777c666ef990aacde92a4de12815ddb5dd6ffbb7"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/D05-detail.json",
+      "sha256": "8ff3af4fb09592a5482b8f190b208ab39ad5c423c1aced4afc1a00fb9ca2b5a8"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X01-1s.jpg",
+      "sha256": "cac06e9ac661f9879888ecd2120021ff63c4f0f5ae6bfd1f93216987c11444fd"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X01-25s.jpg",
+      "sha256": "2b4e750b8487746d9c28800a938957d7233ec13518d4a28b5e51521f4d837507"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X01-38s.jpg",
+      "sha256": "1e384633b3b3a6205dd329d8d360accfec2a61c2e513e07dd030320579830f9a"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X01-50s.jpg",
+      "sha256": "446ce88b77577a2666b7ab26b44f7ce86390f19db2fd7a01887d9448560bc32c"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X01-8s.jpg",
+      "sha256": "5c980dd2eea5161c557a6aa481b299d9903265049d7d040591f03d398153347b"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X01-additional.json",
+      "sha256": "5532956e6c857e8994dae68b8d9a7a7f3d349d33696d97d1ef0b3e6e885825f1"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X01-detail.json",
+      "sha256": "bae8c71648307e5da10a033b8b020e598f133b4956876e496f2003ef48e1978a"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X02-1s.jpg",
+      "sha256": "7d407033dd643038331000c982ffa39a957153b594d1301c85a893e4cc74c269"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X02-25s.jpg",
+      "sha256": "87a432918ddf9942c9448a798247cf59e759e74e9be9311f7b363a6f09907598"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X02-40s.jpg",
+      "sha256": "18d7f3fb9e3e76886b616c5fe8d1e9a7a4460bf1e9dbd2cb64e08bc3a7a32df0"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X02-60s.jpg",
+      "sha256": "c2fa10f29c085f4ade83f2f0506e9dc74c0951f59645e747675cfd34babbdcd3"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X02-8s.jpg",
+      "sha256": "0d31f905fca23fd4924c94a2f11b203cece86d6e1db6c3be7f9d9d107765eae2"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X02-additional.json",
+      "sha256": "9c51dc872088ce160a5744a5e3007626d558044c6b584116ec8740126bdfed17"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X02-detail.json",
+      "sha256": "b0a4780d24e38e446763ad2fe2d70807765567849d8c9d2aef19b8d5c6276242"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X03-1s.jpg",
+      "sha256": "f66d1fe23da3c3eaff1610838c8bff31c3bbf1372716d8c66462225ca2156a09"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X03-25s.jpg",
+      "sha256": "6ea7042cf7becd016fe3ae964f4c80b2efbaea0b044d2056a27665a290c951d2"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X03-8s.jpg",
+      "sha256": "6b88ae1769d2f2b31ed38fe93dbe83936017d7b74aaf78874ce1d237f91981b1"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X03-detail.json",
+      "sha256": "698ef2d8eb3586e492162672b03650c566a2413065ce390c5208969199c7fae1"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X04-1s.jpg",
+      "sha256": "a9d8b529748f61d2368c8ff6402d9e74e5bebb347c0f8d15c19d30f48bcbdb85"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X04-25s.jpg",
+      "sha256": "ad14b8b544c7e60ae2530260eb2e67e20d6c5ea37eed414a453a5e364f96bf23"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X04-8s.jpg",
+      "sha256": "a4772d1a0143b3dca0dcbc9fddc4aebb50e568b6c63d5be758b2d77f85a88cf9"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X04-detail.json",
+      "sha256": "39df0d6f6fdd2ac8461eb0cc1f7e840c21c721af4426a2c4736f36b4fffddb82"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X05-1s.jpg",
+      "sha256": "3e13db0d2522bc4dac1001b5cd662c3e235e7f91cd1d960a1da01c9a2cc3fd41"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X05-25s.jpg",
+      "sha256": "4e435651c895a25fa2b925ab2792a73daff0d24dcb62d7c341e2dfe442a8b6c7"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X05-8s.jpg",
+      "sha256": "232db1a661388ccc2d42bc85d98c529becf50baa61f73852f3fe3d5fa98eb0b4"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/X05-detail.json",
+      "sha256": "7c08a515a65f74f9bc8968f8c1437f8eaf18096a37c8199247d83d02856d0166"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/capture-limitations.json",
+      "sha256": "74f1dbadddec1cb28fce2e9a7f60bc25898c772a076ef2084647a41e106e681a"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/contact-01.jpg",
+      "sha256": "8c675ca9f83c1b1c0639d768a4d6599eec56472fb11a995dc3469820c92e58c8"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/contact-douyin.jpg",
+      "sha256": "db49c48c65fd7fedd57a93bc87a22d2bb154334fdf5e6a0b98c26adb4b0892f9"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/contact-progression.jpg",
+      "sha256": "2c5af00e9c5c50dd3ec39f0a0befaafc1eb5793898bb37039b25cad3c44a4217"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/contact-xhs.jpg",
+      "sha256": "32a2125d7a9e204154c2709f3de88c7f6fa6fd85218f777ab1d0b3d4f02a9ebb"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/files-sha256.json",
+      "sha256": "7ba247bfab71ccc989cb212a54be0ebdbc65c1f5d33a5e5dca45ceef539e4998"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/p1-search-initial.json",
+      "sha256": "008aa092a03743e3d6dbd8c6bfb442b072538fd13f2263321fe4e310815d650e"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/p2-search-initial.json",
+      "sha256": "50c734a16ae8a534c9bdb6b1d5ba80986432bc98a788487270ed50ffcfee7704"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/evidence/mechanical-research-20261106/summary.json",
+      "sha256": "a51a9d272779cdb512609c9a7367e5b3a8f75d163445beebfea589a8c94c76f6"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/package-manifest.json",
+      "sha256": "af594da351b9166026e61d3623999618d3cb8c662f7b4efb87ee24138c92b28d"
+    },
+    {
+      "path": "docs/analytics/mechanical-research-20261106/research.md",
+      "sha256": "531f0ce02866302dd79a9ac6e250cacc4b5853cc21cff35c0d132e7942fb916e"
+    },
+    {
+      "path": "docs/briefs/everyday-mechanisms-batch-20261106.md",
+      "sha256": "664152b88e9e80cbbe20b260f9ef58e456889691994e375e342000fdc6bb1b63"
+    },
+    {
+      "path": "docs/briefs/everyday-mechanisms-handoff-20261106.md",
+      "sha256": "8436db59bbdc5b027c45e2108b32fd6776ea853100a092445dc7d56405659997"
+    }
+  ],
+  "checks": {
+    "sha256": true,
+    "json_parse": true,
+    "git_diff_check": true
+  },
+  "scope": "planning_only_no_production_or_platform_actions",
+  "entry": "$HOME/yuntan/esp32/mechanical-video/docs/briefs/everyday-mechanisms-handoff-20261106.md"
+}

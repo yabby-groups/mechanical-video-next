@@ -1,0 +1,82 @@
+[
+  {
+    "remote": "G01-shidu-ai-V2/assets/scene-01-calf-sees-grass.png",
+    "local": "06_内容草稿/G01_V2_审阅/source/assets/scene-01-calf-sees-grass.png"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/annotations/scene-01.annotation.json",
+    "local": "06_内容草稿/G01_V2_审阅/source/annotations/scene-01.annotation.json"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/assets/working/scene-02-mother-demonstrates-16x9.png",
+    "local": "06_内容草稿/G01_V2_审阅/source/assets/working/scene-02-mother-demonstrates-16x9.png"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/assets/scene-03-calf-hesitates.png",
+    "local": "06_内容草稿/G01_V2_审阅/source/assets/scene-03-calf-hesitates.png"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/assets/working/scene-05-walk-and-reflect-16x9.png",
+    "local": "06_内容草稿/G01_V2_审阅/source/assets/working/scene-05-walk-and-reflect-16x9.png"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/assets/working/scene-03-calf-hesitates-16x9.png",
+    "local": "06_内容草稿/G01_V2_审阅/source/assets/working/scene-03-calf-hesitates-16x9.png"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/assets/working/scene-01-calf-sees-grass-16x9.png",
+    "local": "06_内容草稿/G01_V2_审阅/source/assets/working/scene-01-calf-sees-grass-16x9.png"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/output/whiteboard/subtitle-check.json",
+    "local": "06_内容草稿/G01_V2_审阅/source/output/whiteboard/subtitle-check.json"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/narration-approval.json",
+    "local": "06_内容草稿/G01_V2_审阅/source/narration-approval.json"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/assets/scene-04-calf-crosses.png",
+    "local": "06_内容草稿/G01_V2_审阅/source/assets/scene-04-calf-crosses.png"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/assets/scene-05-walk-and-reflect.png",
+    "local": "06_内容草稿/G01_V2_审阅/source/assets/scene-05-walk-and-reflect.png"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/annotations/scene-02.annotation.json",
+    "local": "06_内容草稿/G01_V2_审阅/source/annotations/scene-02.annotation.json"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/output/narration-v2-sentences.wav",
+    "local": "06_内容草稿/G01_V2_审阅/source/output/narration-v2-sentences.wav"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/annotations/scene-04.annotation.json",
+    "local": "06_内容草稿/G01_V2_审阅/source/annotations/scene-04.annotation.json"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/annotations/scene-05.annotation.json",
+    "local": "06_内容草稿/G01_V2_审阅/source/annotations/scene-05.annotation.json"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/narration.txt",
+    "local": "06_内容草稿/G01_V2_审阅/source/narration.txt"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/assets/scene-02-mother-demonstrates.png",
+    "local": "06_内容草稿/G01_V2_审阅/source/assets/scene-02-mother-demonstrates.png"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/annotations/scene-03.annotation.json",
+    "local": "06_内容草稿/G01_V2_审阅/source/annotations/scene-03.annotation.json"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/output/whiteboard/pipeline-state.json",
+    "local": "06_内容草稿/G01_V2_审阅/source/output/whiteboard/pipeline-state.json"
+  },
+  {
+    "remote": "G01-shidu-ai-V2/assets/working/scene-04-calf-crosses-16x9.png",
+    "local": "06_内容草稿/G01_V2_审阅/source/assets/working/scene-04-calf-crosses-16x9.png"
+  }
+]

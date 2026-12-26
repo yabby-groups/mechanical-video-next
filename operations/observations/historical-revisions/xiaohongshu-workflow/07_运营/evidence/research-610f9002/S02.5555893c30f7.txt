@@ -1,0 +1,402 @@
+2026-10-20T04:01:27.423Z
+[p1 "《Big and Small》 - 小红书" | space "xhs-job-610f9002f6897549"(9): 1 managed, 0 untracked — p1* "《Big and Small》 - 小红书"]
+root
+  container
+    container
+      anchor [ref=302, loc=href:/explore?channel_type=web_note_detail_r10, url=https://www.xiaohongshu.com/explore
+        image
+      unordered_list [ref=303]
+        container
+          list_item
+            anchor [ref=304, loc=href:/explore?channel_id=homefeed_recommend, url=https://www.xiaohongshu.com/explore
+              svg_root
+              text "首页"
+          list_item
+            anchor [ref=305, loc=href:/ai_chat?from=sidebar&conversationId=, url=https://www.xiaohongshu.com/ai_chat
+              svg_root
+              text "点点"
+              text "ai"
+          list_item
+            anchor [ref=306, loc=href:/red_video, url=https://www.xiaohongshu.com/red_video]
+              svg_root
+              text "RED"
+          list_item
+            anchor [ref=307, loc=href:/livelist?channel_id=&channel_type=web_note_detail_r10, url=https://www.xiaohongshu.com/livelist
+              svg_root
+              text "直播"
+          list_item
+            anchor [ref=308, loc=href:https://creator.xiaohongshu.com/publish/publish url=https://creator.xiaohongshu.com/publish/publish
+              svg_root
+              text "发布"
+          list_item
+            anchor [ref=309, loc=href:/notification, url=https://www.xiaohongshu.com/notification]
+              svg_root
+              text "通知"
+          list_item
+            anchor [ref=310, loc=href:/chat?channel_id=&channel_type=web_note_detail_r10, url=https://www.xiaohongshu.com/chat
+              svg_root
+              text "消息"
+          list_item
+            anchor [ref=311, url=https://www.xiaohongshu.com/user/profile/6824292d000000000a03c4d2]
+              image
+              text "我"
+        container
+          paragraph
+            anchor [ref=312, url=https://beian.miit.gov.cn/]
+              text "沪ICP备13030189号"
+            text "|"
+            anchor [ref=313, url=https://fe-video-qc.xhscdn.com/fe-platform-file/104101b8323gtfdq87a0690nvj5qg0000000003rivl690]
+              text "营业执照"
+            text "|"
+            anchor [ref=314, url=https://www.beian.gov.cn/portal/registerSystemInfo
+              text "2026沪公网安备31010102002533号"
+            text "|"
+            anchor [ref=315, url=https://fe-video-qc.xhscdn.com/fe-platform-file/104101b8323fvnu0anu7690nvj5qg0000000003pqm217o]
+              text "增值电信业务经营许可证：沪B2-20150021"
+            text "|"
+            anchor [ref=316, url=https://fe-video-qc.xhscdn.com/fe-platform/410dce57bc12a6d7e5808060e47644fbe46f68ff.pdf]
+              text "医疗器械网络交易服务第三方平台备案：(沪)网械平台备字[2019]第00006号"
+            text "|"
+            anchor [ref=317, url=https://fe-video-qc.xhscdn.com/fe-platform/f37a08cacc088061beb38329c387c32fc48fc6fe.pdf]
+              text "互联网药品信息服务资格证书：(沪)-经营性-2023-0144"
+            text "|"
+            anchor [ref=318, url=https://fe-video-qc.xhscdn.com/fe-platform-file/104101b83267hojcdl6062u7au7rdm9g007pkcqrshk5s8.pdf]
+              text "药品网络交易服务第三方平台备案：(沪)网药平台备字[2023]第000007-001号"
+            text "|"
+            anchor [ref=319, url=https://www.shjbzx.cn/]
+              text "违法不良信息举报电话：4006676810"
+            text "|"
+            anchor [ref=320, url=https://www.shjbzx.cn/]
+              text "上海市互联网举报中心"
+            text "|"
+            anchor [ref=321, url=https://www.12377.cn/]
+              text "网上有害信息举报专区"
+            text "|"
+            anchor [ref=322, url=https://dc.xhscdn.com/06c2adb0-b353-11e9-9d0c-7be9ff8961c1/%E8%87%AA%E8%90%A5%E7%BB%8F%E8%90%A5%E8%80%85%E4%BF%A1%E6%81%AF%E5%85%AC%E7%A4%BA.pdf]
+              text "自营经营者信息"
+            text "|"
+            anchor [ref=323, url=https://fe-video-qc.xhscdn.com/fe-platform-file/104101b8323fvnuec7u0690nvj5qg0000000003o78obkg]
+              text "网络文化经营许可证：沪网文[2021]1545-113号"
+            text "|"
+            anchor [ref=324]
+              text "个性化推荐算法 网信算备310101216601302230019号"
+          paragraph
+            text "© 2014-2026"
+          paragraph
+            text "行吟信息科技（上海）有限公司"
+          paragraph
+            text "地址：上海市黄浦区马当路388号C座"
+          paragraph
+            text "电话：9501-3888"
+      container
+        container
+          svg_root
+          text "更多"
+        container
+          svg_root
+          text "关于我们"
+        paragraph
+          anchor [ref=325, url=https://beian.miit.gov.cn/]
+            text "沪ICP备13030189号"
+          text "|"
+          anchor [ref=326, url=https://fe-video-qc.xhscdn.com/fe-platform-file/104101b8323gtfdq87a0690nvj5qg0000000003rivl690]
+            text "营业执照"
+          text "|"
+          anchor [ref=327, url=https://www.beian.gov.cn/portal/registerSystemInfo
+            text "2026沪公网安备31010102002533号"
+          text "|"
+          anchor [ref=328, url=https://fe-video-qc.xhscdn.com/fe-platform-file/104101b8323fvnu0anu7690nvj5qg0000000003pqm217o]
+            text "增值电信业务经营许可证：沪B2-20150021"
+          text "|"
+          anchor [ref=329, url=https://fe-video-qc.xhscdn.com/fe-platform/410dce57bc12a6d7e5808060e47644fbe46f68ff.pdf]
+            text "医疗器械网络交易服务第三方平台备案：(沪)网械平台备字[2019]第00006号"
+          text "|"
+          anchor [ref=330, url=https://fe-video-qc.xhscdn.com/fe-platform/f37a08cacc088061beb38329c387c32fc48fc6fe.pdf]
+            text "互联网药品信息服务资格证书：(沪)-经营性-2023-0144"
+          text "|"
+          anchor [ref=331, url=https://fe-video-qc.xhscdn.com/fe-platform-file/104101b83267hojcdl6062u7au7rdm9g007pkcqrshk5s8.pdf]
+            text "药品网络交易服务第三方平台备案：(沪)网药平台备字[2023]第000007-001号"
+          text "|"
+          anchor [ref=332, url=https://www.shjbzx.cn/]
+            text "违法不良信息举报电话：4006676810"
+          text "|"
+          anchor [ref=333, url=https://www.shjbzx.cn/]
+            text "上海市互联网举报中心"
+          text "|"
+          anchor [ref=334, url=https://www.12377.cn/]
+            text "网上有害信息举报专区"
+          text "|"
+          anchor [ref=335, url=https://dc.xhscdn.com/06c2adb0-b353-11e9-9d0c-7be9ff8961c1/%E8%87%AA%E8%90%A5%E7%BB%8F%E8%90%A5%E8%80%85%E4%BF%A1%E6%81%AF%E5%85%AC%E7%A4%BA.pdf]
+            text "自营经营者信息"
+          text "|"
+          anchor [ref=336, url=https://fe-video-qc.xhscdn.com/fe-platform-file/104101b8323fvnuec7u0690nvj5qg0000000003o78obkg]
+            text "网络文化经营许可证：沪网文[2021]1545-113号"
+          text "|"
+          anchor [ref=337]
+            text "个性化推荐算法 网信算备310101216601302230019号"
+        paragraph
+          text "© 2014-2026"
+        paragraph
+          text "行吟信息科技（上海）有限公司"
+        paragraph
+          text "地址：上海市黄浦区马当路388号C座"
+        paragraph
+          text "电话：9501-3888"
+    container
+      container
+        container
+          button [ref=338]
+            svg_root
+          container
+            textbox [ref=339, loc=css:textarea[placeholder="搜索小红书"]]
+              text "搜索小红书"
+            textbox [ref=340, loc=css:textarea[placeholder="与电影夜奔"]]
+              text "与电影夜奔"
+          button [ref=341]
+            svg_root
+            text "问点点"
+            container
+              text "ai"
+              svg_root
+        container
+          button [ref=342]
+            image
+            text "做旅游攻略"
+          button [ref=343]
+            image
+            text "答疑解惑"
+      container
+        container [ref=344]
+          text "推荐"
+        text "推荐"
+        container [ref=345]
+          text "穿搭"
+        text "穿搭"
+        container [ref=346]
+          text "美食"
+        text "美食"
+        container [ref=347]
+          text "彩妆"
+        text "彩妆"
+        container [ref=348]
+          text "影视"
+        text "影视"
+        container [ref=349]
+          text "职场"
+        text "职场"
+        container [ref=350]
+          text "情感"
+        text "情感"
+        container [ref=351]
+          text "家居"
+        text "家居"
+        container [ref=352]
+          text "游戏"
+        text "游戏"
+        container [ref=353]
+          text "旅行"
+        text "旅行"
+        container [ref=354]
+          text "健身"
+        text "健身"
+        container [ref=355]
+          text "视频"
+        text "视频"
+      container
+        svg_root
+        container
+          svg_root
+          svg_root
+        container
+          container
+            container
+              video [ref=356]
+              container
+                container [ref=357]
+                svg_root
+                svg_root
+                svg_root
+                container
+                  container
+                    text "00:00"
+                    text "/"
+                  text "02:21"
+                paragraph
+                  text "倍速"
+                svg_root
+            container
+              container
+                container
+                  anchor [ref=358, url=https://www.xiaohongshu.com/user/profile/5657f7d8e00dd870ae95d07c
+                    image
+                  anchor [ref=359, url=https://www.xiaohongshu.com/user/profile/5657f7d8e00dd870ae95d07c
+                    text "小禾💗（英语启蒙版"
+                button [ref=360]
+                  text "关注"
+              container [ref=361]
+                container
+                  heading
+                    text "《Big and Small》"
+                  container
+                    text "今天学习一下一些反义词 *打开open—关闭shut *大 big—小small *请求please—不客气 no thank you *快fast—慢slow *大声loud—quiet 还有一些习惯用语 peekaboo躲猫猫 ..."
+                    anchor [ref=362, url=https://www.xiaohongshu.com/search_result
+                      text "#早教儿歌howto"
+                    anchor [ref=363, url=https://www.xiaohongshu.com/search_result
+                      text "#英语启蒙儿歌"
+                    anchor [ref=364, url=https://www.xiaohongshu.com/search_result
+                      text "#亲子英语"
+                    anchor [ref=365, url=https://www.xiaohongshu.com/search_result
+                      text "#幼儿英语"
+                    anchor [ref=366, url=https://www.xiaohongshu.com/search_result
+                      text "#sss儿歌"
+                    anchor [ref=367, url=https://www.xiaohongshu.com/search_result
+                      text "#sss儿歌打卡"
+                    anchor [ref=368, url=https://www.xiaohongshu.com/search_result
+                      text "#母婴"
+                    anchor [ref=369, url=https://www.xiaohongshu.com/search_result
+                      text "#sss英语启蒙儿歌"
+                  container
+                    image
+                    container
+                      text "猜你想搜"
+                      text "早教英文儿歌108首合集"
+                  container
+                    text "09-14"
+                    svg_root
+                container
+                  text "共 5 条评论"
+                  container
+                    container
+                      anchor [ref=370, url=https://www.xiaohongshu.com/user/profile/60dd7aa200000000010071aa
+                        image
+                      container
+                        container
+                          anchor [ref=371, url=https://www.xiaohongshu.com/user/profile/60dd7aa200000000010071aa
+                            text "小猪公主"
+                          svg_root
+                        container
+                          text "球"
+                          image
+                        container
+                          container
+                            text "09-21"
+                            text "广东"
+                          container
+                            container
+                              svg_root
+                              text "赞"
+                            container
+                              svg_root
+                              text "回复"
+                    container
+                      anchor [ref=372, url=https://www.xiaohongshu.com/user/profile/5657f7d8e00dd870ae95d07c
+                        image
+                      container
+                        container
+                          container
+                            anchor [ref=373, url=https://www.xiaohongshu.com/user/profile/5657f7d8e00dd870ae95d07c
+                              text "小禾💗（英语启蒙版"
+                            text "作者"
+                          svg_root
+                        text "和我一起儿歌打卡吧"
+                        container
+                          container
+                            text "09-14"
+                            text "广东"
+                          container
+                            container
+                              svg_root
+                              text "赞"
+                            container
+                              svg_root
+                              text "回复"
+                    container
+                      anchor [ref=374, url=https://www.xiaohongshu.com/user/profile/5657f7d8e00dd870ae95d07c
+                        image
+                      container
+                        container
+                          container
+                            anchor [ref=375, url=https://www.xiaohongshu.com/user/profile/5657f7d8e00dd870ae95d07c
+                              text "小禾💗（英语启蒙版"
+                            text "作者"
+                          svg_root
+                        text "关 ➕ 私发 完整资 源"
+                        text "09-14"
+                        text "广东"
+                        container
+                          svg_root
+                          text "1"
+                        container
+                          svg_root
+                          text "回复"
+                    container
+                      anchor [ref=376, url=https://www.xiaohongshu.com/user/profile/648fa11a000000001100120d
+                        image
+                      anchor [ref=377, url=https://www.xiaohongshu.com/user/profile/648fa11a000000001100120d
+                        text "搬运工中的佼佼者"
+                      svg_root
+                      anchor [ref=378, url=https://www.xiaohongshu.com/user/profile/6183ecf0000000001000a284
+                        text "@点点"
+                      text "请给我歌词"
+                      text "2天前"
+                      text "山东"
+                      container
+                        svg_root
+                        text "赞"
+                      container
+                        svg_root
+                        text "1"
+                    container
+                      anchor [ref=379, url=https://www.xiaohongshu.com/user/profile/6183ecf0000000001000a284
+                        image
+                      anchor [ref=380, url=https://www.xiaohongshu.com/user/profile/6183ecf0000000001000a284
+                        text "点点"
+                      svg_root
+                      svg_root
+                      text "Big and small, big and small, big and small, big, big, big, big, small, small, small.Big and small, big and small, big and small, big, big, big, big, small, small, small. Please, no thank you.Please, ..."
+                      text "...展开"
+                      text "2天前"
+                      container
+                        svg_root
+                        text "赞"
+                      container
+                        svg_root
+                        text "回复"
+                  text "- THE END -"
+              container
+                container
+                  container
+                    paragraph [ref=381]
+                    container
+                      image
+                      text "评论"
+                  container
+                    container
+                      container
+                        svg_root
+                        text "380"
+                      container
+                        svg_root
+                        text "346"
+                      container
+                        svg_root
+                        text "5"
+                    svg_root
+                container
+                  svg_root
+                  svg_root
+                  button [ref=382]
+                    text "发送"
+                  button [ref=383]
+                    text "取消"
+          svg_root
+  container
+    button [ref=384]
+      svg_root
+    text "活动"
+    button [ref=385]
+      svg_root
+    button [ref=386]
+      svg_root
+    iframe
+      root

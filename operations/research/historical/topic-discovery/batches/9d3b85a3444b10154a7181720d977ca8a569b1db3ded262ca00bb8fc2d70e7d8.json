@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-08T11:15:24.303911+08:00",
+  "productions": [
+    {
+      "topic": "rail-wheelset",
+      "format": "video",
+      "timeline": {
+        "path": "operations/archive/mechanical-video-next-new/work/rail-wheelset/rendered-timeline.json",
+        "sha256": "c9d7d02e76d65056334c7debc9cd6a8ae20f1917314e0641db149b0a16297f41"
+      },
+      "media": {
+        "path": "operations/archive/mechanical-video-next-new/output/rail-wheelset/火车过弯为什么能用同一根车轴-candidate.mp4",
+        "sha256": "f28682795fd53c7c7bd255e66cca8bb5e89d773cfa47ce7b5eae6c310dde0235"
+      }
+    }
+  ]
+}

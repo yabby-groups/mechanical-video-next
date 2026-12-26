@@ -1,0 +1,179 @@
+2026-10-20T04:01:09.528Z
+[p1 "亲子英语 big small - 小红书搜索" | space "xhs-job-610f9002f6897549"(9): 1 managed, 0 untracked — p1* "亲子英语 big small - 小红书搜索"]
+root
+  container
+    container
+      textbox [ref=70, loc=css:input[placeholder="搜索小红书"]]
+        text "亲子英语 big small"
+      container
+        svg_root
+        image
+    container
+      container
+        anchor [ref=71, loc=href:/explore?channel_type=web_search_result_notes, url=https://www.xiaohongshu.com/explore
+          image
+        unordered_list [ref=72]
+          container
+            list_item
+              anchor [ref=73, url=https://www.xiaohongshu.com/explore
+                svg_root
+                text "首页"
+            list_item
+              anchor [ref=74, loc=href:/ai_chat?from=sidebar&conversationId=, url=https://www.xiaohongshu.com/ai_chat
+                svg_root
+                text "点点"
+                text "ai"
+            list_item
+              anchor [ref=75, loc=href:/red_video, url=https://www.xiaohongshu.com/red_video]
+                svg_root
+                text "RED"
+            list_item
+              anchor [ref=76, url=https://www.xiaohongshu.com/livelist
+                svg_root
+                text "直播"
+            list_item
+              anchor [ref=77, url=https://creator.xiaohongshu.com/publish/publish
+                svg_root
+                text "发布"
+            list_item
+              anchor [ref=78, url=https://www.xiaohongshu.com/notification]
+                svg_root
+                text "通知"
+            list_item
+              anchor [ref=79, url=https://www.xiaohongshu.com/chat
+                svg_root
+                text "消息"
+            list_item
+              anchor [ref=80, url=https://www.xiaohongshu.com/user/profile/6824292d000000000a03c4d2]
+                image
+                text "我"
+        container
+          container
+            svg_root
+            text "更多"
+          container
+            svg_root
+            text "关于我们"
+      container
+        container
+          container
+            text "全部"
+            text "图文"
+            text "视频"
+            text "用户"
+          container
+            text "筛选"
+            svg_root
+        container
+          container
+            anchor [ref=81, url=https://www.xiaohongshu.com/search_result/68f9895f000000000301a585
+              image
+              svg_root
+            container
+              anchor [ref=82, url=https://www.xiaohongshu.com/user/profile/567ab82a03eb8445757dee2e
+                image
+                container
+                  text "小葡萄英语绘本44i"
+                  text "2025-10-23"
+              container
+                svg_root
+                text "2567"
+          container
+            anchor [ref=83, url=https://www.xiaohongshu.com/search_result/6aa7e72300000000120266c7
+              image
+              svg_root
+            container
+              anchor [ref=84, url=https://www.xiaohongshu.com/search_result/6aa7e72300000000120266c7
+                text "《Big and Small》"
+              container
+                anchor [ref=85, url=https://www.xiaohongshu.com/user/profile/5657f7d8e00dd870ae95d07c
+                  image
+                  container
+                    text "小禾💗（英语启蒙版"
+                    text "09-14"
+                container
+                  svg_root
+                  text "380"
+          container
+            anchor [ref=86, url=https://www.xiaohongshu.com/search_result/6977506c000000002800b4c1
+              image
+              svg_root
+            container
+              anchor [ref=87, url=https://www.xiaohongshu.com/search_result/6977506c000000002800b4c1
+                text "今日分享绘本动画《大小高矮胖瘦认知》"
+              container
+                anchor [ref=88, url=https://www.xiaohongshu.com/user/profile/5b84f2101817c4000121b024
+                  image
+                  container
+                    text "啊哈英语学习角"
+                    text "01-26"
+                container
+                  svg_root
+                  text "128"
+          container
+            anchor [ref=89, url=https://www.xiaohongshu.com/search_result/6a9d1f99000000002700b012
+              image
+              svg_root
+            container
+              anchor [ref=90, url=https://www.xiaohongshu.com/user/profile/5922b6d882ec392b2fa570b1
+                image
+                container
+                  text "萌萌窝"
+                  text "09-06"
+              container
+                svg_root
+                text "39"
+          container
+            anchor [ref=91, url=https://www.xiaohongshu.com/search_result/69744e70000000001a030588
+              image
+              svg_root
+            container
+              anchor [ref=92, url=https://www.xiaohongshu.com/user/profile/5b054b5ce8ac2b3374c0f158
+                image
+                container
+                  text "英语不太溜"
+                  text "01-24"
+              container
+                svg_root
+                text "120"
+          container
+            anchor [ref=93, url=https://www.xiaohongshu.com/search_result/6a993849000000000d024f71
+              image
+              svg_root
+            container
+              anchor [ref=94, url=https://www.xiaohongshu.com/search_result/6a993849000000000d024f71
+                text "Big and Small."
+              container
+                anchor [ref=95, url=https://www.xiaohongshu.com/user/profile/56768a5ee00dd86ebe736f21
+                  image
+                  container
+                    text "筱翼"
+                    text "09-03"
+                container
+                  svg_root
+                  text "111"
+          container
+            container
+              svg_root
+              text "相关搜索"
+            container
+              text "bigsmall英文课游戏"
+              text "《big and small》"
+              text "small拼读"
+              text "大和小英语单词"
+          anchor [ref=96, url=https://www.xiaohongshu.com/search_result/6aa689c6000000000b00cc7b
+            image
+            svg_root
+          anchor [ref=97, url=https://www.xiaohongshu.com/search_result/695399d6000000001e0059e4
+            image
+            svg_root
+          anchor [ref=98, url=https://www.xiaohongshu.com/search_result/6ad1e764000000000200d002
+            image
+            svg_root
+          anchor [ref=99, url=https://www.xiaohongshu.com/search_result/68cbed5c000000001301975d
+            image
+            svg_root
+          anchor [ref=100, url=https://www.xiaohongshu.com/search_result/69edcf2200000000360305c0
+            image
+            svg_root
+          svg_root

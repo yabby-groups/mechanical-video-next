@@ -1,0 +1,347 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-07T01:28:03.464Z",
+  "signals": [
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "吴宜泽获斯诺克英锦赛亚军",
+      "original": "吴宜泽获斯诺克英锦赛亚军",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 1,
+        "index_display": "1208.8万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "AG卫冕2026CFS冠军",
+      "original": "AG卫冕2026CFS冠军",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 2,
+        "index_display": "1203.5万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "中国海上风电占全球一半以上",
+      "original": "中国海上风电占全球一半以上",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 3,
+        "index_display": "1177.0万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "大同古城落雪氛围感拉满",
+      "original": "大同古城落雪氛围感拉满",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 4,
+        "index_display": "1148.5万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "第十六届中国航展",
+      "original": "第十六届中国航展",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 5,
+        "index_display": "1068.5万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "纽约数千人集会悼念遇袭华人厨师",
+      "original": "纽约数千人集会悼念遇袭华人厨师",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 6,
+        "index_display": "1064.7万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "王楚钦2:1战胜张本智和",
+      "original": "王楚钦2:1战胜张本智和",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 7,
+        "index_display": "952.0万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "环球影城下雪秒变霍格沃茨",
+      "original": "环球影城下雪秒变霍格沃茨",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 8,
+        "index_display": "945.5万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "美股12月7日启动23小时交易",
+      "original": "美股12月7日启动23小时交易",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 9,
+        "index_display": "944.2万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "hot_index",
+      "key": "热刺1:1阿森纳",
+      "original": "热刺1:1阿森纳",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 10,
+        "index_display": "940.4万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音实时热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "卫冕冠军猎鹰Major出局",
+      "original": "卫冕冠军猎鹰Major出局",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 1,
+        "index_display": "775.6万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "第五人格出版编辑精华时装展示",
+      "original": "第五人格出版编辑精华时装展示",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 2,
+        "index_display": "775.3万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "法拉第未来被纳斯达克通知退市",
+      "original": "法拉第未来被纳斯达克通知退市",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 3,
+        "index_display": "773.0万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "张展硕短池世锦赛一金一银收官",
+      "original": "张展硕短池世锦赛一金一银收官",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 4,
+        "index_display": "772.9万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "中国队混团夺冠赛后采访",
+      "original": "中国队混团夺冠赛后采访",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 5,
+        "index_display": "772.8万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "山东男篮101:99绝杀吉林男篮",
+      "original": "山东男篮101:99绝杀吉林男篮",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 6,
+        "index_display": "771.2万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "王楚钦回应混团世界杯夺冠",
+      "original": "王楚钦回应混团世界杯夺冠",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 7,
+        "index_display": "769.2万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "天赐杯决赛之夜",
+      "original": "天赐杯决赛之夜",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 8,
+        "index_display": "767.6万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "纳斯达克23小时交易对A股影响",
+      "original": "纳斯达克23小时交易对A股影响",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 9,
+        "index_display": "766.8万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "platform": "douyin",
+      "type": "rising_index",
+      "key": "5米高花馍喜狮祝贺中餐申遗成功",
+      "original": "5米高花馍喜狮祝贺中餐申遗成功",
+      "url": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "observed_at": "2026-12-07T01:28:03.464Z",
+      "expires_at": "2026-12-08T01:28:03.464Z",
+      "metrics": {
+        "rank": 10,
+        "index_display": "766.6万",
+        "search_volume": "UNKNOWN",
+        "views": "UNKNOWN"
+      },
+      "scope": "抖音飙升热点网页首屏。index_display 保留页面显示精度",
+      "credibility": "official_visible_ui"
+    }
+  ],
+  "candidates": []
+}

@@ -1,0 +1,52 @@
+{
+  "synced_at": "2026-11-08T15:57:11.393361+00:00",
+  "status": "synced_verified",
+  "files": [
+    {
+      "source": "$HOME/yuntan/esp32/xiaohongshu-workflow/07_运营/日常机械_后续选题与制作交接_20261108.md",
+      "target": "$HOME/yuntan/esp32/mechanical-video/docs/briefs/everyday-mechanisms-plan-20261108.md",
+      "sha256": "46c91687051e07e44c708f5c84d70dc59e101d5168d967a7deec9efb0b71eef5"
+    },
+    {
+      "source": "$HOME/yuntan/esp32/xiaohongshu-workflow/07_运营/机械系列_数据复盘_20261108.md",
+      "target": "$HOME/yuntan/esp32/mechanical-video/docs/analytics/mechanical-review-20261108/review.md",
+      "sha256": "33077d5fd1cd2f85c3505e1f0ae6e1de3a87c38d8df27fae995a885139e8179b"
+    },
+    {
+      "source": "$HOME/yuntan/esp32/xiaohongshu-workflow/07_运营/evidence/mechanical-review-20261108/douyin-account.json",
+      "target": "$HOME/yuntan/esp32/mechanical-video/docs/analytics/mechanical-review-20261108/evidence/douyin-account.json",
+      "sha256": "c0463d8f7eba3e82d54a951fe77c2f5624c79a11bf3eeab43d40868e9a394704"
+    },
+    {
+      "source": "$HOME/yuntan/esp32/xiaohongshu-workflow/07_运营/evidence/mechanical-review-20261108/p1-initial.json",
+      "target": "$HOME/yuntan/esp32/mechanical-video/docs/analytics/mechanical-review-20261108/evidence/p1-initial.json",
+      "sha256": "48a7eff2eae5f984f9c956a8e140cd109e5b385cfa9955f30a29f9e4fc1df01f"
+    },
+    {
+      "source": "$HOME/yuntan/esp32/xiaohongshu-workflow/07_运营/evidence/mechanical-review-20261108/p2-initial.json",
+      "target": "$HOME/yuntan/esp32/mechanical-video/docs/analytics/mechanical-review-20261108/evidence/p2-initial.json",
+      "sha256": "12441ad14d9f5b89dbeaa523426771c32a140efb286a3cbd43394ddfba30c520"
+    },
+    {
+      "source": "$HOME/yuntan/esp32/xiaohongshu-workflow/07_运营/evidence/mechanical-review-20261108/ratchet-xhs.json",
+      "target": "$HOME/yuntan/esp32/mechanical-video/docs/analytics/mechanical-review-20261108/evidence/ratchet-xhs.json",
+      "sha256": "b7fc2d51b69b731f4201784f7b265f60e30f0404cffa519fef523cf9bcbf1ba4"
+    },
+    {
+      "source": "$HOME/yuntan/esp32/xiaohongshu-workflow/07_运营/evidence/mechanical-review-20261108/short-xhs.json",
+      "target": "$HOME/yuntan/esp32/mechanical-video/docs/analytics/mechanical-review-20261108/evidence/short-xhs.json",
+      "sha256": "989b7ae35f9c27acec400ec048139185430de840894ef3bbbc0444d1c69d3c2b"
+    },
+    {
+      "source": "$HOME/yuntan/esp32/xiaohongshu-workflow/07_运营/evidence/mechanical-review-20261108/xhs-account.json",
+      "target": "$HOME/yuntan/esp32/mechanical-video/docs/analytics/mechanical-review-20261108/evidence/xhs-account.json",
+      "sha256": "7bd211f34f7d5e8d6210147862143b3de30d18d3910ccd54f2b7aae03448f14e"
+    },
+    {
+      "source": "$HOME/yuntan/esp32/xiaohongshu-workflow/07_运营/evidence/mechanical-review-20261108/xhs-list.json",
+      "target": "$HOME/yuntan/esp32/mechanical-video/docs/analytics/mechanical-review-20261108/evidence/xhs-list.json",
+      "sha256": "a5e0a6c06503025e90f43d794266be35550eccd3719442597e69aa7ae639d404"
+    }
+  ],
+  "scope": "planning_and_readonly_analytics_only"
+}

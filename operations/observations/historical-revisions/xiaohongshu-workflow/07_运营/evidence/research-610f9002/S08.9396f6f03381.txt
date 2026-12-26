@@ -1,0 +1,171 @@
+2026-10-20T04:02:08.597Z
+[p1 "小红书 - 你访问的页面不见了" | space "xhs-job-610f9002f6897549"(9): 1 managed, 0 untracked — p1* "小红书 - 你访问的页面不见了"]
+root
+  container
+    container
+      textbox [ref=740]
+        text "搜索小红书"
+      image
+    container
+      container
+        anchor [ref=741, loc=href:/explore?channel_type=web_error_page, url=https://www.xiaohongshu.com/explore
+          image
+        unordered_list [ref=742]
+          container
+            list_item
+              anchor [ref=743, url=https://www.xiaohongshu.com/explore
+                svg_root
+                text "首页"
+            list_item
+              anchor [ref=744, loc=href:/ai_chat?from=sidebar&conversationId=, url=https://www.xiaohongshu.com/ai_chat
+                svg_root
+                text "点点"
+                text "ai"
+            list_item
+              anchor [ref=745, loc=href:/red_video, url=https://www.xiaohongshu.com/red_video]
+                svg_root
+                text "RED"
+            list_item
+              anchor [ref=746, url=https://www.xiaohongshu.com/livelist
+                svg_root
+                text "直播"
+            list_item
+              anchor [ref=747, url=https://creator.xiaohongshu.com/publish/publish
+                svg_root
+                text "发布"
+            list_item
+              anchor [ref=748, url=https://www.xiaohongshu.com/notification]
+                svg_root
+                text "通知"
+            list_item
+              anchor [ref=749, url=https://www.xiaohongshu.com/chat
+                svg_root
+                text "消息"
+            list_item
+              anchor [ref=750, url=https://www.xiaohongshu.com/user/profile/6824292d000000000a03c4d2]
+                image
+                text "我"
+          container
+            paragraph
+              anchor [ref=751, url=https://beian.miit.gov.cn/]
+                text "沪ICP备13030189号"
+              text "|"
+              anchor [ref=752, url=https://fe-video-qc.xhscdn.com/fe-platform-file/104101b8323gtfdq87a0690nvj5qg0000000003rivl690]
+                text "营业执照"
+              text "|"
+              anchor [ref=753, url=https://www.beian.gov.cn/portal/registerSystemInfo
+                text "2026沪公网安备31010102002533号"
+              text "|"
+              anchor [ref=754, url=https://fe-video-qc.xhscdn.com/fe-platform-file/104101b8323fvnu0anu7690nvj5qg0000000003pqm217o]
+                text "增值电信业务经营许可证：沪B2-20150021"
+              text "|"
+              anchor [ref=755, url=https://fe-video-qc.xhscdn.com/fe-platform/410dce57bc12a6d7e5808060e47644fbe46f68ff.pdf]
+                text "医疗器械网络交易服务第三方平台备案：(沪)网械平台备字[2019]第00006号"
+              text "|"
+              anchor [ref=756, url=https://fe-video-qc.xhscdn.com/fe-platform/f37a08cacc088061beb38329c387c32fc48fc6fe.pdf]
+                text "互联网药品信息服务资格证书：(沪)-经营性-2023-0144"
+              text "|"
+              anchor [ref=757, url=https://fe-video-qc.xhscdn.com/fe-platform-file/104101b83267hojcdl6062u7au7rdm9g007pkcqrshk5s8.pdf]
+                text "药品网络交易服务第三方平台备案：(沪)网药平台备字[2023]第000007-001号"
+              text "|"
+              anchor [ref=758, url=https://www.shjbzx.cn/]
+                text "违法不良信息举报电话：4006676810"
+              text "|"
+              anchor [ref=759, url=https://www.shjbzx.cn/]
+                text "上海市互联网举报中心"
+              text "|"
+              anchor [ref=760, url=https://www.12377.cn/]
+                text "网上有害信息举报专区"
+              text "|"
+              anchor [ref=761, url=https://dc.xhscdn.com/06c2adb0-b353-11e9-9d0c-7be9ff8961c1/%E8%87%AA%E8%90%A5%E7%BB%8F%E8%90%A5%E8%80%85%E4%BF%A1%E6%81%AF%E5%85%AC%E7%A4%BA.pdf]
+                text "自营经营者信息"
+              text "|"
+              anchor [ref=762, url=https://fe-video-qc.xhscdn.com/fe-platform-file/104101b8323fvnuec7u0690nvj5qg0000000003o78obkg]
+                text "网络文化经营许可证：沪网文[2021]1545-113号"
+              text "|"
+              anchor [ref=763]
+                text "个性化推荐算法 网信算备310101216601302230019号"
+            paragraph
+              text "© 2014-2026"
+            paragraph
+              text "行吟信息科技（上海）有限公司"
+            paragraph
+              text "地址：上海市黄浦区马当路388号C座"
+            paragraph
+              text "电话：9501-3888"
+        container
+          container
+            svg_root
+            text "更多"
+          container
+            svg_root
+            text "关于我们"
+          paragraph
+            anchor [ref=764, url=https://beian.miit.gov.cn/]
+              text "沪ICP备13030189号"
+            text "|"
+            anchor [ref=765, url=https://fe-video-qc.xhscdn.com/fe-platform-file/104101b8323gtfdq87a0690nvj5qg0000000003rivl690]
+              text "营业执照"
+            text "|"
+            anchor [ref=766, url=https://www.beian.gov.cn/portal/registerSystemInfo
+              text "2026沪公网安备31010102002533号"
+            text "|"
+            anchor [ref=767, url=https://fe-video-qc.xhscdn.com/fe-platform-file/104101b8323fvnu0anu7690nvj5qg0000000003pqm217o]
+              text "增值电信业务经营许可证：沪B2-20150021"
+            text "|"
+            anchor [ref=768, url=https://fe-video-qc.xhscdn.com/fe-platform/410dce57bc12a6d7e5808060e47644fbe46f68ff.pdf]
+              text "医疗器械网络交易服务第三方平台备案：(沪)网械平台备字[2019]第00006号"
+            text "|"
+            anchor [ref=769, url=https://fe-video-qc.xhscdn.com/fe-platform/f37a08cacc088061beb38329c387c32fc48fc6fe.pdf]
+              text "互联网药品信息服务资格证书：(沪)-经营性-2023-0144"
+            text "|"
+            anchor [ref=770, url=https://fe-video-qc.xhscdn.com/fe-platform-file/104101b83267hojcdl6062u7au7rdm9g007pkcqrshk5s8.pdf]
+              text "药品网络交易服务第三方平台备案：(沪)网药平台备字[2023]第000007-001号"
+            text "|"
+            anchor [ref=771, url=https://www.shjbzx.cn/]
+              text "违法不良信息举报电话：4006676810"
+            text "|"
+            anchor [ref=772, url=https://www.shjbzx.cn/]
+              text "上海市互联网举报中心"
+            text "|"
+            anchor [ref=773, url=https://www.12377.cn/]
+              text "网上有害信息举报专区"
+            text "|"
+            anchor [ref=774, url=https://dc.xhscdn.com/06c2adb0-b353-11e9-9d0c-7be9ff8961c1/%E8%87%AA%E8%90%A5%E7%BB%8F%E8%90%A5%E8%80%85%E4%BF%A1%E6%81%AF%E5%85%AC%E7%A4%BA.pdf]
+              text "自营经营者信息"
+            text "|"
+            anchor [ref=775, url=https://fe-video-qc.xhscdn.com/fe-platform-file/104101b8323fvnuec7u0690nvj5qg0000000003o78obkg]
+              text "网络文化经营许可证：沪网文[2021]1545-113号"
+            text "|"
+            anchor [ref=776]
+              text "个性化推荐算法 网信算备310101216601302230019号"
+          paragraph
+            text "© 2014-2026"
+          paragraph
+            text "行吟信息科技（上海）有限公司"
+          paragraph
+            text "地址：上海市黄浦区马当路388号C座"
+          paragraph
+            text "电话：9501-3888"
+      container
+        text "当前笔记暂时无法浏览"
+        container
+          container
+            image
+            text "请打开小红书App扫码查看"
+          container
+            svg_root
+            text "小红书如何扫码"
+        container
+          text "问题反馈"
+          text "返回首页"
+  container
+    button [ref=777]
+      svg_root
+    text "活动"
+    button [ref=778]
+      svg_root
+    button [ref=779]
+      svg_root
+    iframe
+      root

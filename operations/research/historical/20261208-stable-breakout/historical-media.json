@@ -1,0 +1,192 @@
+{
+  "corexy": {
+    "file": "operations/archive/xiaohongshu-workflow/06_内容草稿/机械系列_EP03_发布包/EP03.mp4",
+    "sha": "1fa11d7a5240611bd1f4adde237154a10bfab5f7dac41fb1e34eae3d0057351b",
+    "duration": 107.142854,
+    "samples": [
+      0.6,
+      2,
+      5,
+      10,
+      17,
+      28,
+      40,
+      52,
+      68,
+      82,
+      95,
+      105,
+      106.89
+    ],
+    "streams": [
+      "video",
+      "audio"
+    ]
+  },
+  "jack": {
+    "file": "output/scissor-jack/剪式千斤顶为什么刚顶起来最费劲-优化版.mp4",
+    "sha": "89f6327ce073974ffd5481fc3d2366dd42c4a2e4c56e2af03cc2e0a6265148e3",
+    "duration": 60.4,
+    "samples": [
+      0.4,
+      2,
+      5,
+      9,
+      14,
+      23,
+      27,
+      34,
+      41,
+      48,
+      55,
+      59,
+      60.15
+    ],
+    "streams": [
+      "video",
+      "audio"
+    ]
+  },
+  "quartz": {
+    "file": "output/quartz-wall-clock/石英钟的秒针为什么每秒跳一次-发布版-candidate.mp4",
+    "sha": "185abd120b2ecb844ffe063340ba1b7c621d718a897577810c2334eb688777fb",
+    "duration": 136.966667,
+    "samples": [
+      0.5,
+      2,
+      5,
+      10,
+      20,
+      35,
+      53,
+      68,
+      83,
+      97,
+      110,
+      125,
+      136.72
+    ],
+    "streams": [
+      "video",
+      "audio"
+    ]
+  },
+  "caliper": {
+    "file": "output/vernier-caliper/游标卡尺怎么从两排线读出小数.mp4",
+    "sha": "efed784422c91398a1962e0cc065e204497713cae5ebb642689347beb2c73f7e",
+    "duration": 89.9,
+    "samples": [
+      0.5,
+      2,
+      5,
+      10,
+      20,
+      33,
+      45,
+      54,
+      59,
+      63,
+      70,
+      76,
+      89.65
+    ],
+    "streams": [
+      "video",
+      "audio"
+    ]
+  },
+  "mop": {
+    "file": "operations/archive/xiaohongshu-workflow/06_内容草稿/日常机械_旋转拖把_发布包_20261116/旋转拖把_3D_1080p.mp4",
+    "sha": "4686dfd8aef6b8ee731aa5fa9a1e2f90c6c040139956d50920c76ef945930512",
+    "duration": 125.9,
+    "samples": [
+      1,
+      3,
+      6,
+      10,
+      18,
+      27,
+      36,
+      49,
+      58,
+      66,
+      74,
+      85,
+      125.65
+    ],
+    "streams": [
+      "video",
+      "audio"
+    ]
+  },
+  "soap": {
+    "file": "operations/archive/xiaohongshu-workflow/06_内容草稿/日常机械_皂液泵拆解_发布包_20261121/皂液泵拆解_修复版.mp4",
+    "sha": "477a3ad1b4b14ee1144ee3947c14f669cddae4612fe9b0ef1a40edf53e02e736",
+    "duration": 65.4,
+    "samples": [
+      1,
+      4,
+      8,
+      15,
+      25,
+      35,
+      45,
+      55,
+      65,
+      65.15,
+      65.22
+    ],
+    "streams": [
+      "video",
+      "audio"
+    ]
+  },
+  "tape": {
+    "file": "operations/archive/xiaohongshu-workflow/06_内容草稿/日常机械_修正带_发布包_20261119/修正带_V7.mp4",
+    "sha": "fc23c9d7d9f9f1bfcfa2993cace91f04ce31897cbbd05ccdf2702a894526111a",
+    "duration": 125.633333,
+    "samples": [
+      1,
+      4,
+      8,
+      14,
+      24,
+      35,
+      50,
+      67,
+      85,
+      98,
+      113,
+      125,
+      125.38
+    ],
+    "streams": [
+      "video",
+      "audio"
+    ]
+  },
+  "ratchet": {
+    "file": "operations/archive/xiaohongshu-workflow/06_内容草稿/日常机械_EVERYDAY_EP01_发布包/Ratchet-Kai-extended-principle-v2-review.mp4",
+    "sha": "e1318586c0d4c20aa87ade6837472cb599b5f60b23b26a2efc4ff14fae8fdf59",
+    "duration": 36.866667,
+    "samples": [
+      0.5,
+      2,
+      5,
+      8,
+      12,
+      16,
+      20,
+      23,
+      26,
+      29,
+      32,
+      36,
+      36.62
+    ],
+    "streams": [
+      "video",
+      "audio"
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "version": 3,
+  "observed_at": "2026-12-07T13:13:06.706086+08:00",
+  "sources": {
+    "ops": {
+      "path": "operations/archive/mechanical-video-next-new/docs/plans/operations-growth-review-20261206-followup.md",
+      "sha256": "7dcb19f53672adbf4a8d652d8799a778687841ba08b04461f6f9b930e91d7322"
+    },
+    "external": {
+      "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/breaker-search-20261207.json",
+      "sha256": "a94a99c68eae634ed0611b5d00ab0edc662331a3a2b4bd81ca2096c2d2a6343c"
+    },
+    "current_douyin": {
+      "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/breaker-account-20261207.json",
+      "sha256": "67cdbd62b08e303741022bc3b13f0ed9b24afca2daf025d48fa1a20d29d06dab"
+    },
+    "current_xhs": {
+      "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/breaker-xhs-20261207.json",
+      "sha256": "47d82ecaea3d499783f7d9edcfc2a16d48fdd05a7b50bf31cb49e1216e9a385f"
+    }
+  },
+  "observations": [
+    {
+      "path": "operations/archive/mechanical-video-next-new/docs/plans/evidence/operations-20261206-followup/douyin-matched-observations.json",
+      "sha256": "b423d219f5695f0ccdbedfd1c58f60bd9f2190652987a967c97f33706b746c10"
+    }
+  ],
+  "accounts": {},
+  "decision": {
+    "topic": "breaker",
+    "primary_platform": "douyin",
+    "mode": "exploration",
+    "decided_at": "2026-12-07T13:13:06.706086+08:00",
+    "stock_hypothesis": "延续从家庭实际操作追查锁止的观看习惯。",
+    "growth_hypothesis": "把两种跳闸时间差变成左右两条可见路径，借家庭用电拓展非粉丝触达和转粉。",
+    "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。",
+    "uncertainty": "搜索量、同题实际播放与合格分层证据 UNKNOWN，选题属于探索。",
+    "evidence_ids": [
+      "ops",
+      "external",
+      "current_douyin",
+      "current_xhs"
+    ],
+    "operating_goal": {
+      "stage": "恢复关注增长",
+      "objective": "增加作品归因关注",
+      "core_audience_evidence": "用同龄皂液泵和旋转拖把作为家庭操作参照。",
+      "metric": "归因关注与千播归因关注",
+      "reason": "扩大能转化的触达。",
+      "evidence_ids": [
+        "ops",
+        "current_douyin"
+      ]
+    },
+    "compared": [
+      {
+        "topic": "breaker",
+        "content": "熟悉的跳闸动作，热与磁汇到同一触点，开断后再追电弧。",
+        "feasibility": "ABB同型号额定数据及通用原理已查，局部教学重建。",
+        "disposition": "本轮制作"
+      },
+      {
+        "topic": "brushless-motor-commutation",
+        "content": "从电动工具进入定子换相和转子位置。",
+        "feasibility": "缺同款驱动与霍尔接线证据。",
+        "disposition": "保留"
+      },
+      {
+        "topic": "aircraft-wing-ground-icing",
+        "content": "季节性问题，薄霜引出附着流变化。",
+        "feasibility": "同型地面操作和流体比较需要更多证据。",
+        "disposition": "保留"
+      }
+    ],
+    "portfolio": [
+      {
+        "topic": "breaker",
+        "role": "exploration",
+        "stock_hypothesis": "延续从家庭实际操作追查锁止的观看习惯。",
+        "growth_hypothesis": "把两种跳闸时间差变成左右两条可见路径，借家庭用电拓展非粉丝触达和转粉。",
+        "mechanical_discovery": "熟悉的跳闸动作，热与磁汇到同一触点，开断后再追电弧。",
+        "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。"
+      },
+      {
+        "topic": "brushless-motor-commutation",
+        "role": "exploration",
+        "stock_hypothesis": "延续从家庭实际操作追查锁止的观看习惯。",
+        "growth_hypothesis": "把两种跳闸时间差变成左右两条可见路径，借家庭用电拓展非粉丝触达和转粉。",
+        "mechanical_discovery": "从电动工具进入定子换相和转子位置。",
+        "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。"
+      },
+      {
+        "topic": "aircraft-wing-ground-icing",
+        "role": "exploration",
+        "stock_hypothesis": "延续从家庭实际操作追查锁止的观看习惯。",
+        "growth_hypothesis": "把两种跳闸时间差变成左右两条可见路径，借家庭用电拓展非粉丝触达和转粉。",
+        "mechanical_discovery": "季节性问题，薄霜引出附着流变化。",
+        "verification": "按实际抖音作品 ID 采集约 24、72、168 小时归因新增关注和千播归因关注，同时对照留存及非粉丝触达。"
+      }
+    ],
+    "supporting_observations": [
+      {
+        "platform": "xiaohongshu",
+        "finding": "同一日历周账号观看3092，账号诊断涨粉35。",
+        "evidence_ids": [
+          "current_xhs"
+        ]
+      }
+    ]
+  }
+}

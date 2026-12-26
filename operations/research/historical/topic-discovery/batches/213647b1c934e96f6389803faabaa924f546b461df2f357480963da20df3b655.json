@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-07T10:23:31.638092+08:00",
+  "visible_page": {
+    "title": "创作灵感",
+    "active_tab": "为你推荐",
+    "device_clock": "09:10",
+    "captured_date": "UNKNOWN",
+    "other_visible_tabs": [
+      "实时追热",
+      "官方活动",
+      "大家在搜",
+      "粉丝爱…（右侧截断）"
+    ]
+  },
+  "signals": [
+    {
+      "key": "分享设备原理知识",
+      "original": "分享设备原理知识",
+      "platform": "douyin",
+      "type": "mobile_inspiration",
+      "column": "为你推荐",
+      "observation_basis": "screenshot",
+      "credibility": "user_supplied_screenshot",
+      "observed_at": "2026-12-07T10:23:31.638092+08:00",
+      "evidence": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/screenshots/ea3044154e87c4402b425691a910eb0c2559516dbf1792da6ac1c2dcf5113170.jpg",
+        "sha256": "ea3044154e87c4402b425691a910eb0c2559516dbf1792da6ac1c2dcf5113170"
+      },
+      "scope": "附件图像核验。补证前次转录。状态栏 09:10，实际截图日期 UNKNOWN。排序按本图。",
+      "metrics": {
+        "rank": 1,
+        "recommendation_labels": [
+          "高热播放",
+          "高热涨粉"
+        ],
+        "works": 15,
+        "participants": "UNKNOWN"
+      },
+      "expires_at": "2026-12-14T09:22:00+08:00",
+      "visible_cover_text": "挖掘机液压原理"
+    },
+    {
+      "key": "3d打印技巧",
+      "original": "3d打印技巧",
+      "platform": "douyin",
+      "type": "mobile_inspiration",
+      "column": "为你推荐",
+      "observation_basis": "screenshot",
+      "credibility": "user_supplied_screenshot",
+      "observed_at": "2026-12-07T10:23:31.638092+08:00",
+      "evidence": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/screenshots/ea3044154e87c4402b425691a910eb0c2559516dbf1792da6ac1c2dcf5113170.jpg",
+        "sha256": "ea3044154e87c4402b425691a910eb0c2559516dbf1792da6ac1c2dcf5113170"
+      },
+      "scope": "附件图像核验。补证前次转录。状态栏 09:10，实际截图日期 UNKNOWN。排序按本图。",
+      "metrics": {
+        "rank": 2,
+        "recommendation_labels": [],
+        "works": "UNKNOWN",
+        "participants": 3454
+      },
+      "expires_at": "2026-12-14T09:22:00+08:00"
+    },
+    {
+      "key": "机械三维动画",
+      "original": "机械三维动画",
+      "platform": "douyin",
+      "type": "mobile_inspiration",
+      "column": "为你推荐",
+      "observation_basis": "screenshot",
+      "credibility": "user_supplied_screenshot",
+      "observed_at": "2026-12-07T10:23:31.638092+08:00",
+      "evidence": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/screenshots/ea3044154e87c4402b425691a910eb0c2559516dbf1792da6ac1c2dcf5113170.jpg",
+        "sha256": "ea3044154e87c4402b425691a910eb0c2559516dbf1792da6ac1c2dcf5113170"
+      },
+      "scope": "附件图像核验。补证前次转录。状态栏 09:10，实际截图日期 UNKNOWN。排序按本图。",
+      "metrics": {
+        "rank": 3,
+        "recommendation_labels": [
+          "高热播放"
+        ],
+        "works": "UNKNOWN",
+        "participants": 1495
+      },
+      "expires_at": "2026-12-14T09:22:00+08:00"
+    },
+    {
+      "key": "聊聊机械小知识",
+      "original": "聊聊机械小知识",
+      "platform": "douyin",
+      "type": "mobile_inspiration",
+      "column": "为你推荐",
+      "observation_basis": "screenshot",
+      "credibility": "user_supplied_screenshot",
+      "observed_at": "2026-12-07T10:23:31.638092+08:00",
+      "evidence": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/screenshots/ea3044154e87c4402b425691a910eb0c2559516dbf1792da6ac1c2dcf5113170.jpg",
+        "sha256": "ea3044154e87c4402b425691a910eb0c2559516dbf1792da6ac1c2dcf5113170"
+      },
+      "scope": "附件图像核验。补证前次转录。状态栏 09:10，实际截图日期 UNKNOWN。排序按本图。",
+      "metrics": {
+        "rank": 4,
+        "recommendation_labels": [
+          "高热播放",
+          "高热涨粉"
+        ],
+        "works": 17,
+        "participants": "UNKNOWN"
+      },
+      "expires_at": "2026-12-14T09:22:00+08:00"
+    },
+    {
+      "key": "多色3d打印",
+      "original": "多色3d打印",
+      "platform": "douyin",
+      "type": "mobile_inspiration",
+      "column": "为你推荐",
+      "observation_basis": "screenshot",
+      "credibility": "user_supplied_screenshot",
+      "observed_at": "2026-12-07T10:23:31.638092+08:00",
+      "evidence": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/screenshots/ea3044154e87c4402b425691a910eb0c2559516dbf1792da6ac1c2dcf5113170.jpg",
+        "sha256": "ea3044154e87c4402b425691a910eb0c2559516dbf1792da6ac1c2dcf5113170"
+      },
+      "scope": "附件图像核验。补证前次转录。状态栏 09:10，实际截图日期 UNKNOWN。排序按本图。",
+      "metrics": {
+        "rank": 5,
+        "recommendation_labels": [],
+        "works": "UNKNOWN",
+        "participants": 669
+      },
+      "expires_at": "2026-12-14T09:22:00+08:00"
+    },
+    {
+      "key": "3d打印过程",
+      "original": "3d打印过程",
+      "platform": "douyin",
+      "type": "mobile_inspiration",
+      "column": "为你推荐",
+      "observation_basis": "screenshot",
+      "credibility": "user_supplied_screenshot",
+      "observed_at": "2026-12-07T10:23:31.638092+08:00",
+      "evidence": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/screenshots/ea3044154e87c4402b425691a910eb0c2559516dbf1792da6ac1c2dcf5113170.jpg",
+        "sha256": "ea3044154e87c4402b425691a910eb0c2559516dbf1792da6ac1c2dcf5113170"
+      },
+      "scope": "附件图像核验。补证前次转录。状态栏 09:10，实际截图日期 UNKNOWN。排序按本图。",
+      "metrics": {
+        "rank": 6,
+        "recommendation_labels": [
+          "高热播放",
+          "高热点赞"
+        ],
+        "works": "UNKNOWN",
+        "participants": 1575
+      },
+      "expires_at": "2026-12-14T09:22:00+08:00"
+    },
+    {
+      "key": "聊聊你的木磨技巧",
+      "original": "聊聊你的木磨技巧",
+      "platform": "douyin",
+      "type": "mobile_inspiration",
+      "column": "为你推荐",
+      "observation_basis": "screenshot",
+      "credibility": "user_supplied_screenshot",
+      "observed_at": "2026-12-07T10:23:31.638092+08:00",
+      "evidence": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/screenshots/ea3044154e87c4402b425691a910eb0c2559516dbf1792da6ac1c2dcf5113170.jpg",
+        "sha256": "ea3044154e87c4402b425691a910eb0c2559516dbf1792da6ac1c2dcf5113170"
+      },
+      "scope": "附件图像核验。补证前次转录。状态栏 09:10，实际截图日期 UNKNOWN。排序按本图。",
+      "metrics": {
+        "rank": 7,
+        "recommendation_labels": [
+          "高热播放"
+        ],
+        "works": 7,
+        "participants": "UNKNOWN"
+      },
+      "expires_at": "2026-12-14T09:22:00+08:00"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "swashplate",
+      "origin": "douyin_mobile",
+      "signal_ids": [
+        "signal-e7b4cb8d4ba48e2fea42e6d6"
+      ],
+      "audience": "想理解挖掘机动作和液压流量关系的观众",
+      "conversion": "现有轴向柱塞泵候选获得封面线索。用相同转速对比两种斜盘角、柱塞行程及排量。",
+      "feasibility": "需核挖掘机所用具体泵型及斜盘、滑靴、配流盘，封面仅为题材线索。",
+      "disposition": "保留现有候选并补证。单篇播放、涨粉和轴向柱塞泵单题需求 UNKNOWN。"
+    }
+  ]
+}

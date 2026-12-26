@@ -1,0 +1,319 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-07T09:26:50.410788+08:00",
+  "signals": [
+    {
+      "key": "分享设备原理知识",
+      "original": "分享设备原理知识",
+      "type": "mobile_inspiration",
+      "platform": "douyin",
+      "column": "为你推荐",
+      "observation_basis": "user_transcription",
+      "observed_at": "2026-12-07T09:22:00+08:00",
+      "expires_at": "2026-12-14T09:22:00+08:00",
+      "metrics": {
+        "rank": 1,
+        "recommendation_labels": [
+          "高热播放",
+          "高热涨粉"
+        ],
+        "works": 15,
+        "participants": "UNKNOWN"
+      },
+      "scope": "用户提供的页面转录。顺序以转录为准，手机实际截图时间 UNKNOWN；观察时间为本轮登记时间。",
+      "credibility": "user_supplied_transcription"
+    },
+    {
+      "key": "3D打印技巧",
+      "original": "3D打印技巧",
+      "type": "mobile_inspiration",
+      "platform": "douyin",
+      "column": "为你推荐",
+      "observation_basis": "user_transcription",
+      "observed_at": "2026-12-07T09:22:00+08:00",
+      "expires_at": "2026-12-14T09:22:00+08:00",
+      "metrics": {
+        "rank": 2,
+        "recommendation_labels": [],
+        "works": "UNKNOWN",
+        "participants": 3454
+      },
+      "scope": "用户提供的页面转录。顺序以转录为准，手机实际截图时间 UNKNOWN；观察时间为本轮登记时间。",
+      "credibility": "user_supplied_transcription"
+    },
+    {
+      "key": "机械三维动画",
+      "original": "机械三维动画",
+      "type": "mobile_inspiration",
+      "platform": "douyin",
+      "column": "为你推荐",
+      "observation_basis": "user_transcription",
+      "observed_at": "2026-12-07T09:22:00+08:00",
+      "expires_at": "2026-12-14T09:22:00+08:00",
+      "metrics": {
+        "rank": 3,
+        "recommendation_labels": [
+          "高热播放"
+        ],
+        "works": "UNKNOWN",
+        "participants": 1495
+      },
+      "scope": "用户提供的页面转录。顺序以转录为准，手机实际截图时间 UNKNOWN；观察时间为本轮登记时间。",
+      "credibility": "user_supplied_transcription"
+    },
+    {
+      "key": "聊聊机械小知识",
+      "original": "聊聊机械小知识",
+      "type": "mobile_inspiration",
+      "platform": "douyin",
+      "column": "为你推荐",
+      "observation_basis": "user_transcription",
+      "observed_at": "2026-12-07T09:22:00+08:00",
+      "expires_at": "2026-12-14T09:22:00+08:00",
+      "metrics": {
+        "rank": 4,
+        "recommendation_labels": [
+          "高热播放",
+          "高热涨粉"
+        ],
+        "works": 17,
+        "participants": "UNKNOWN"
+      },
+      "scope": "用户提供的页面转录。顺序以转录为准，手机实际截图时间 UNKNOWN；观察时间为本轮登记时间。",
+      "credibility": "user_supplied_transcription"
+    },
+    {
+      "key": "多色3D打印",
+      "original": "多色3D打印",
+      "type": "mobile_inspiration",
+      "platform": "douyin",
+      "column": "为你推荐",
+      "observation_basis": "user_transcription",
+      "observed_at": "2026-12-07T09:22:00+08:00",
+      "expires_at": "2026-12-14T09:22:00+08:00",
+      "metrics": {
+        "rank": 5,
+        "recommendation_labels": [],
+        "works": "UNKNOWN",
+        "participants": 669
+      },
+      "scope": "用户提供的页面转录。顺序以转录为准，手机实际截图时间 UNKNOWN；观察时间为本轮登记时间。",
+      "credibility": "user_supplied_transcription"
+    },
+    {
+      "key": "3D打印过程",
+      "original": "3D打印过程",
+      "type": "mobile_inspiration",
+      "platform": "douyin",
+      "column": "为你推荐",
+      "observation_basis": "user_transcription",
+      "observed_at": "2026-12-07T09:22:00+08:00",
+      "expires_at": "2026-12-14T09:22:00+08:00",
+      "metrics": {
+        "rank": 6,
+        "recommendation_labels": [
+          "高热播放",
+          "高热点赞"
+        ],
+        "works": "UNKNOWN",
+        "participants": 1575
+      },
+      "scope": "用户提供的页面转录。顺序以转录为准，手机实际截图时间 UNKNOWN；观察时间为本轮登记时间。",
+      "credibility": "user_supplied_transcription"
+    },
+    {
+      "key": "聊聊你的木磨技巧",
+      "original": "聊聊你的木磨技巧",
+      "type": "mobile_inspiration",
+      "platform": "douyin",
+      "column": "为你推荐",
+      "observation_basis": "user_transcription",
+      "observed_at": "2026-12-07T09:22:00+08:00",
+      "expires_at": "2026-12-14T09:22:00+08:00",
+      "metrics": {
+        "rank": 7,
+        "recommendation_labels": [
+          "高热播放"
+        ],
+        "works": 7,
+        "participants": "UNKNOWN"
+      },
+      "scope": "用户提供的页面转录。顺序以转录为准，手机实际截图时间 UNKNOWN；观察时间为本轮登记时间。",
+      "credibility": "user_supplied_transcription"
+    },
+    {
+      "key": "分享设备原理知识",
+      "original": "分享设备原理知识",
+      "type": "public_topic_search",
+      "platform": "douyin",
+      "url": "https://www.douyin.com/search/%E5%88%86%E4%BA%AB%E8%AE%BE%E5%A4%87%E5%8E%9F%E7%90%86%E7%9F%A5%E8%AF%86",
+      "observed_at": "2026-12-07T01:25:45.198Z",
+      "evidence": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/mobile-equipment-public.json",
+        "sha256": "322e238e29a3c72bdbc98b8a85c42e6b89869b12527504a30b173e6db212fcf1"
+      },
+      "metrics": {
+        "search_volume": "UNKNOWN"
+      },
+      "scope": "抖音公开视频综合结果。这是相关搜索结果，移动端作品合集成员身份 UNKNOWN。",
+      "credibility": "official_visible_ui"
+    },
+    {
+      "key": "聊聊机械小知识",
+      "original": "聊聊机械小知识",
+      "type": "public_topic_search",
+      "platform": "douyin",
+      "url": "https://www.douyin.com/search/%E8%81%8A%E8%81%8A%E6%9C%BA%E6%A2%B0%E5%B0%8F%E7%9F%A5%E8%AF%86",
+      "observed_at": "2026-12-07T01:25:47.686Z",
+      "evidence": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/mobile-mechanics-public.json",
+        "sha256": "8e65c3064c45485910749e76b86bc0f6965d68692071aaae2c9d8bb94bf9a0bd"
+      },
+      "metrics": {
+        "search_volume": "UNKNOWN"
+      },
+      "scope": "抖音公开视频综合结果。这是相关搜索结果，移动端作品合集成员身份 UNKNOWN。",
+      "credibility": "official_visible_ui"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "offshore-wind-pitch",
+      "origin": "douyin_demand",
+      "signal_ids": [
+        "signal-f6c07c43ac9492f8ab5b5396",
+        "signal-41e25c4ec9ec394a9057bf45",
+        "signal-18e91da846c57d6a8066d657",
+        "signal-e7b4cb8d4ba48e2fea42e6d6",
+        "signal-31960cf5498880ad5cb6bc87"
+      ],
+      "audience": "看过风机的公众、工程入门观众",
+      "conversion": "从大风停转进入同一台风机的三个转轴，比较翼型来流、限功率与切出。",
+      "feasibility": "IEA 参考机组规格与美国能源部运动说明互证，精确传动和控制模拟未采用。",
+      "disposition": "本轮制作",
+      "topic": {
+        "id": "offshore-wind-pitch",
+        "name": "海上风机变桨",
+        "aliases": [],
+        "status": "candidate",
+        "question": "海上风机遇到大风，怎么反倒可能停下来？",
+        "applications": [
+          "工业制造",
+          "工程建筑"
+        ],
+        "principles": [
+          "精密控制",
+          "运动转换",
+          "流体机械"
+        ],
+        "sources": [],
+        "first_discovery": "同一海面上旋转的叶轮变慢，接到可沿叶身转动的叶根",
+        "depth": [
+          "来流与翼型夹角",
+          "变桨与偏航",
+          "额定工况和切出条件"
+        ],
+        "technical_evidence": "以 IEA 15 MW 近海参考设计和美国能源部变桨原理为研究来源。",
+        "similar": [
+          {
+            "topic": "point-reyes-light",
+            "overlap": "都从远处可见的工业景观进入",
+            "new_value": "增加随风调节的叶根、气动力和功率边界"
+          }
+        ]
+      },
+      "publication": {
+        "title": "海上风机遇到大风，怎么反倒可能停下来？",
+        "body": "你看的是整台机头的转向，还是一片叶子的转动？切开叶片看一遍，再回到海面，看看风机怎样靠变桨控制发电，什么时候又会顺桨减速。",
+        "tags": [
+          "#君哥拆机器",
+          "#风力发电",
+          "#机械原理",
+          "#分享设备原理知识"
+        ],
+        "mobile_signal_ids": [
+          "signal-e7b4cb8d4ba48e2fea42e6d6"
+        ],
+        "match_reason": "成片解释一台具体设备的可见动作与控制原理；风机停转需求首先来自网页，手机推荐补充发布话题。"
+      }
+    },
+    {
+      "id": "brushless-motor-commutation",
+      "origin": "douyin_mobile",
+      "audience": "用过电动工具、对电子控制入门感兴趣的观众",
+      "conversion": "电动工具的转子里没电线，电机怎么知道该给哪组线圈通电？",
+      "feasibility": "先核一款可拆实物的磁铁、定子绕组、传感器与驱动接法，资料齐后再制作。",
+      "disposition": "保留下一轮，先核具体产品的可见动作",
+      "signal_ids": [
+        "signal-e7b4cb8d4ba48e2fea42e6d6",
+        "signal-f9e89584b90acc76b2cc5c6e"
+      ],
+      "topic": {
+        "id": "brushless-motor-commutation",
+        "name": "无刷电机换相",
+        "status": "candidate",
+        "question": "电动工具的转子里没电线，电机怎么知道该给哪组线圈通电？",
+        "sources": [],
+        "applications": [
+          "数码设备"
+        ],
+        "principles": [
+          "精密控制"
+        ],
+        "depth": [
+          "三组线圈依次变换，转子跟着磁场转",
+          "霍尔传感器与反电动势两个入口",
+          "低速起动为何不同"
+        ],
+        "similar": [
+          {
+            "topic": "quartz-wall-clock",
+            "overlap": "都观察磁场与电磁驱动",
+            "new_value": "从持续输出追到电子换相与转子位置"
+          }
+        ],
+        "first_discovery": "三组线圈依次变换，转子跟着磁场转",
+        "technical_evidence": "先核一款可拆实物的磁铁、定子绕组、传感器与驱动接法，资料齐后再制作。"
+      }
+    },
+    {
+      "id": "machine-coupling-failure-modes",
+      "origin": "douyin_mobile",
+      "audience": "有动手维修经验或机械入门的观众",
+      "conversion": "同样是把轮装到轴上，销、键和花键各能解决什么？",
+      "feasibility": "需要各找一个同等功能的实物实例，避免把销和键概括成只负责一种作用。",
+      "disposition": "保留下一轮，先核具体产品的可见动作",
+      "signal_ids": [
+        "signal-31960cf5498880ad5cb6bc87",
+        "signal-09d4695929a952e24dc38fd3"
+      ],
+      "topic": {
+        "id": "machine-coupling-failure-modes",
+        "name": "轴上销键花键",
+        "status": "candidate",
+        "question": "同样是把轮装到轴上，销、键和花键各能解决什么？",
+        "sources": [],
+        "applications": [
+          "五金工具"
+        ],
+        "principles": [
+          "传动"
+        ],
+        "depth": [
+          "用同一根轴换三种连接，观察受力接触点移动",
+          "定位销与传力用销的适用条件",
+          "需要轴向滑移时的花键"
+        ],
+        "similar": [
+          {
+            "topic": "jacobs-chuck",
+            "overlap": "都从圆周传力和抓紧同轴零件切入",
+            "new_value": "比较剪切接触、转矩分配和安装移动"
+          }
+        ],
+        "first_discovery": "用同一根轴换三种连接，观察受力接触点移动",
+        "technical_evidence": "需要各找一个同等功能的实物实例，避免把销和键概括成只负责一种作用。"
+      }
+    }
+  ]
+}

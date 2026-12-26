@@ -1,0 +1,6 @@
+{
+  "status": "UNAVAILABLE",
+  "attempted_at": "2026-12-20T14:15:24.284928+08:00",
+  "diagnostic": "2026-12-20 14:15:24.314 ego-browser[24708:4102966] _LSModifyNotification(result->notificationID, keyCount, codesToSet, 0, NULL, NULL, NULL) returned error -50 on line 282 in NotificationTracker *createTrackerForMask(KeyMask, id, CFTypeRef)\n2026-12-20 14:15:24.395 ego-browser[24708:4102974] Connection Invalid error for service com.apple.hiservices-xpcservice.\n2026-12-20 14:15:24.395 ego-browser[24708:4102966] Error received in message reply handler: Connection invalid\nFailed to start ego lite.\nAgent note: if ego-browser runs in the default agent sandbox, retry with Full Access. Otherwise launch ego lite manually.\n",
+  "reason": "ego-browser exited with status 4"
+}

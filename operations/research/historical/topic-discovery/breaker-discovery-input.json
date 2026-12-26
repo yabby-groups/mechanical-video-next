@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-07T13:13:06.706086+08:00",
+  "signals": [
+    {
+      "key": "breaker-trip-timing",
+      "platform": "douyin",
+      "type": "public_topic_search",
+      "original": "空气开关为什么会跳闸",
+      "url": "https://www.douyin.com/search/%E7%A9%BA%E6%B0%94%E5%BC%80%E5%85%B3%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BC%9A%E8%B7%B3%E9%97%B8",
+      "observed_at": "2026-12-07T05:05:07.396Z",
+      "scope": "搜索首屏及相关搜索，多个结果提到立刻跳闸与延迟，播放和搜索量未核。",
+      "credibility": "official_visible_ui",
+      "metrics": {
+        "search_volume": "UNKNOWN"
+      },
+      "evidence": {
+        "path": "operations/archive/mechanical-video-next-new/output/operations/topic-discovery/breaker-search-20261207.json",
+        "sha256": "a94a99c68eae634ed0611b5d00ab0edc662331a3a2b4bd81ca2096c2d2a6343c"
+      }
+    }
+  ],
+  "candidates": []
+}

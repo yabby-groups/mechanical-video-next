@@ -1,0 +1,969 @@
+{
+  "timezone": "Asia/Shanghai",
+  "posts": [
+    {
+      "client_id": "MECH_EP04",
+      "platform": "xiaohongshu",
+      "title": "床不动，3D打印机的龙门怎么升高？",
+      "post_id": "6ae7321f000000001b01c0d1",
+      "public_url": "https://www.xiaohongshu.com/explore/6ae7321f000000001b01c0d1",
+      "submitted_at": "2026-11-01T20:35:00+08:00",
+      "publication_method": "manual_by_user",
+      "status": "published",
+      "duration_seconds": 101,
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-11-02T21:15:00+08:00",
+          "status": "completed",
+          "late": true,
+          "sampling_kind": "迟到补采当前累计，非节点当时数据",
+          "actual_collected_at": "2026-11-03T13:30:19.616Z",
+          "observed_at": "2026-11-03T13:30:19.616Z",
+          "metrics": {
+            "views": 452,
+            "exposure": 2074,
+            "cover_ctr_percent": 14.2,
+            "average_watch_seconds": 19.9,
+            "completion_rate_percent": 4.7,
+            "two_second_exit_rate_percent": 19.7,
+            "followers": 6,
+            "likes": 13,
+            "comments": 0,
+            "collects": 6,
+            "shares": 0
+          },
+          "metrics_updated_at": "2026-11-03T00:00:00+08:00",
+          "evidence": "07_运营/evidence/mechanical-review-20261103-refresh/MECH_EP04-xhs.json",
+          "delay_seconds": 87319
+        },
+        "day_7": {
+          "due_at": "2026-11-08T21:15:00+08:00",
+          "status": "pending"
+        }
+      },
+      "identity_basis": "后台标题、实际发布时间、01:41时长和已发布/正常状态匹配；小红书noteId来自管理列表，抖音ID和公开链接未提取",
+      "evidence": [
+        "07_运营/evidence/EP04-publish-20261101/MECH_EP04-xhs.json"
+      ],
+      "samples": [
+        {
+          "platform": "xiaohongshu",
+          "content_id": "MECH_EP04",
+          "kind": "publication_initial_snapshot",
+          "observed_at": "2026-11-01T12:56:25.042Z",
+          "metrics": {
+            "views": 51,
+            "exposure": null,
+            "cover_ctr_pct": null,
+            "average_watch_seconds": null,
+            "completion_pct": null,
+            "two_second_exit_pct": null,
+            "followers": null,
+            "likes": 2,
+            "comments": 0,
+            "collects": 0,
+            "shares": 0
+          },
+          "evidence": "07_运营/evidence/EP04-publish-20261101/MECH_EP04-xhs.json",
+          "metric_windows": "EP04分析数据未开放，观看/互动为实时，观看不足100；EP03基础/诊断至11-01 00:00、趋势至17:00、画像至18:00，观看/互动实时",
+          "missing_reasons": {
+            "exposure": "后台显示“-”；观看不足100，分析数据尚未生成",
+            "cover_ctr_pct": "后台显示“-”；观看不足100，分析数据尚未生成",
+            "average_watch_seconds": "后台显示“-”；观看不足100，分析数据尚未生成",
+            "completion_pct": "后台显示“-”；观看不足100，分析数据尚未生成",
+            "two_second_exit_pct": "后台显示“-”；观看不足100，分析数据尚未生成",
+            "followers": "后台显示“-”；观看不足100，分析数据尚未生成"
+          }
+        },
+        {
+          "platform": "xiaohongshu",
+          "content_id": "MECH_EP04",
+          "observed_at": "2026-11-03T13:30:19.616Z",
+          "metrics": {
+            "views": 452,
+            "exposure": 2074,
+            "cover_ctr_percent": 14.2,
+            "average_watch_seconds": 19.9,
+            "completion_rate_percent": 4.7,
+            "two_second_exit_rate_percent": 19.7,
+            "followers": 6,
+            "likes": 13,
+            "comments": 0,
+            "collects": 6,
+            "shares": 0
+          },
+          "metrics_updated_at": "2026-11-03T00:00:00+08:00",
+          "evidence": "07_运营/evidence/mechanical-review-20261103-refresh/MECH_EP04-xhs.json",
+          "metric_windows": "观看与互动实时；基础数据至11月3日00:00，EP06分析字段尚未开放；不可拼接严格同批漏斗",
+          "five_second_exit_hint": "超过39%"
+        }
+      ],
+      "verified_at": "2026-11-03T13:30:19.616Z"
+    },
+    {
+      "client_id": "MECH_EP03",
+      "post_id": "6ae5de72000000001e0147d4",
+      "title": "只转一台电机，喷头为什么斜着走？",
+      "submitted_at": "2026-10-31T20:26:00+08:00",
+      "status": "published",
+      "public_url": "https://www.xiaohongshu.com/explore/6ae5de72000000001e0147d4",
+      "publication_method": "manual_by_user",
+      "identity_basis": "管理列表noteId、实际发布时间、标题、时长与详情页笔记状态正常；公开裸链接未另行打开",
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-11-01T21:15:00+08:00",
+          "status": "completed",
+          "late": true,
+          "sampling_kind": "迟到补采当前累计，非节点当时数据",
+          "actual_collected_at": "2026-11-03T13:30:22.907Z",
+          "observed_at": "2026-11-03T13:30:22.907Z",
+          "metrics": {
+            "views": 2724,
+            "exposure": 13428,
+            "cover_ctr_percent": 19,
+            "average_watch_seconds": 27.9,
+            "completion_rate_percent": 5.3,
+            "two_second_exit_rate_percent": 11.5,
+            "followers": 10,
+            "likes": 49,
+            "comments": 1,
+            "collects": 60,
+            "shares": 6
+          },
+          "metrics_updated_at": "2026-11-03T00:00:00+08:00",
+          "evidence": "07_运营/evidence/mechanical-review-20261103-refresh/MECH_EP03-xhs.json",
+          "delay_seconds": 173722
+        },
+        "day_7": {
+          "due_at": "2026-11-07T21:15:00+08:00",
+          "status": "pending"
+        }
+      },
+      "verified_at": "2026-11-03T13:30:22.907Z",
+      "samples": [
+        {
+          "platform": "xiaohongshu",
+          "content_id": "MECH_EP03",
+          "observed_at": "2026-11-01T05:29:16.089Z",
+          "metrics": {
+            "views": 1234,
+            "exposure": 1384,
+            "cover_ctr_pct": 20.8,
+            "average_watch_seconds": 23.6,
+            "completion_pct": 4.6,
+            "two_second_exit_pct": 16.8,
+            "followers": 2,
+            "likes": 28,
+            "collects": 26,
+            "comments": 1,
+            "shares": 4
+          },
+          "five_second_exit_prompt_over_pct": 24,
+          "evidence": "07_运营/evidence/mechanical-review-20261101/MECH_EP03-xhs.json",
+          "metric_windows": {
+            "basic": null,
+            "diagnosis": "2026-11-01T00:00:00+08:00",
+            "views_interactions": "realtime at observed_at",
+            "trend_audience": "2026-11-01T10:00:00+08:00",
+            "note": "EP03基础数据提示部分数据统计中，次日可查看；不假定所有指标同一截止时刻"
+          }
+        },
+        {
+          "platform": "xiaohongshu",
+          "content_id": "MECH_EP03",
+          "kind": "followup_snapshot",
+          "observed_at": "2026-11-01T12:56:26.340Z",
+          "metrics": {
+            "views": 2037,
+            "exposure": 1384,
+            "cover_ctr_pct": 20.8,
+            "average_watch_seconds": 23.6,
+            "completion_pct": 4.6,
+            "two_second_exit_pct": 16.8,
+            "followers": 2,
+            "likes": 40,
+            "comments": 1,
+            "collects": 46,
+            "shares": 6
+          },
+          "evidence": "07_运营/evidence/EP04-publish-20261101/MECH_EP03-xhs.json",
+          "metric_windows": "EP04分析数据未开放，观看/互动为实时，观看不足100；EP03基础/诊断至11-01 00:00、趋势至17:00、画像至18:00，观看/互动实时",
+          "missing_reasons": {}
+        },
+        {
+          "platform": "xiaohongshu",
+          "content_id": "MECH_EP03",
+          "observed_at": "2026-11-03T13:30:22.907Z",
+          "metrics": {
+            "views": 2724,
+            "exposure": 13428,
+            "cover_ctr_percent": 19,
+            "average_watch_seconds": 27.9,
+            "completion_rate_percent": 5.3,
+            "two_second_exit_rate_percent": 11.5,
+            "followers": 10,
+            "likes": 49,
+            "comments": 1,
+            "collects": 60,
+            "shares": 6
+          },
+          "metrics_updated_at": "2026-11-03T00:00:00+08:00",
+          "evidence": "07_运营/evidence/mechanical-review-20261103-refresh/MECH_EP03-xhs.json",
+          "metric_windows": "观看与互动实时；基础数据至11月3日00:00，EP06分析字段尚未开放；不可拼接严格同批漏斗",
+          "five_second_exit_hint": "超过24%"
+        }
+      ]
+    },
+    {
+      "client_id": "MECH_EP02",
+      "post_id": "6ae49d19000000001b01f21b",
+      "title": "3D打印机跑这么快，为什么还能打准？",
+      "submitted_at": "2026-10-30T21:35:00+08:00",
+      "status": "published",
+      "public_url": "https://www.xiaohongshu.com/explore/6ae49d19000000001b01f21b",
+      "publication_method": "manual_by_user",
+      "verified_at": "2026-11-03T13:30:27.494Z",
+      "evidence": [
+        "07_运营/evidence/MECH_EP02-publish-20261030/platform.json",
+        "07_运营/evidence/MECH_EP02-publish-20261030/snapshot.txt"
+      ],
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-10-31T21:15:00+08:00",
+          "status": "completed",
+          "late": true,
+          "sampling_kind": "补采当前数据，非节点当时数据",
+          "actual_collected_at": "2026-11-01T05:29:24.442Z",
+          "observed_at": "2026-11-01T05:29:24.442Z",
+          "delay_seconds": 58464,
+          "metrics": {
+            "views": 638,
+            "exposure": 2345,
+            "cover_ctr_pct": 20.2,
+            "average_watch_seconds": 24.4,
+            "completion_pct": 3.9,
+            "two_second_exit_pct": 13.5,
+            "followers": 7,
+            "likes": 7,
+            "collects": 8,
+            "comments": 0,
+            "shares": 0
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261101/MECH_EP02-xhs.json",
+          "metric_windows": {
+            "basic": "2026-11-01T00:00:00+08:00",
+            "diagnosis": "2026-11-01T00:00:00+08:00",
+            "views_interactions": "realtime at observed_at",
+            "trend_audience": "2026-11-01T10:00:00+08:00",
+            "note": "EP03基础数据提示部分数据统计中，次日可查看；不假定所有指标同一截止时刻"
+          }
+        },
+        "day_7": {
+          "due_at": "2026-11-06T21:15:00+08:00",
+          "status": "pending"
+        }
+      },
+      "initial_observation": {
+        "observed_at": "2026-10-30T21:41:56.990+08:00",
+        "raw_counters": [
+          18,
+          0,
+          0,
+          0,
+          0
+        ],
+        "metric_labels_verified": false,
+        "note": "管理卡片图标计数，未核实标签，不转写为命名指标"
+      },
+      "samples": [
+        {
+          "observed_at": "2026-10-30T13:48:14.094Z",
+          "metrics": {
+            "views": 37,
+            "likes": 0,
+            "collects": 1,
+            "comments": 0,
+            "shares": 0,
+            "exposure": null,
+            "cover_ctr_pct": null,
+            "average_watch_seconds": null,
+            "completion_pct": null,
+            "two_second_exit_pct": null,
+            "followers": null
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261030-night/MECH_EP02.json",
+          "metric_windows": "EP01 basic data through 2026-10-30 00:00, views/interactions realtime, retention trend through 18:00; EP02 analytical metrics missing"
+        },
+        {
+          "platform": "xiaohongshu",
+          "content_id": "MECH_EP02",
+          "observed_at": "2026-11-01T05:29:24.442Z",
+          "metrics": {
+            "views": 638,
+            "exposure": 2345,
+            "cover_ctr_pct": 20.2,
+            "average_watch_seconds": 24.4,
+            "completion_pct": 3.9,
+            "two_second_exit_pct": 13.5,
+            "followers": 7,
+            "likes": 7,
+            "collects": 8,
+            "comments": 0,
+            "shares": 0
+          },
+          "five_second_exit_prompt_over_pct": 24,
+          "evidence": "07_运营/evidence/mechanical-review-20261101/MECH_EP02-xhs.json",
+          "metric_windows": {
+            "basic": "2026-11-01T00:00:00+08:00",
+            "diagnosis": "2026-11-01T00:00:00+08:00",
+            "views_interactions": "realtime at observed_at",
+            "trend_audience": "2026-11-01T10:00:00+08:00",
+            "note": "EP03基础数据提示部分数据统计中，次日可查看；不假定所有指标同一截止时刻"
+          }
+        },
+        {
+          "platform": "xiaohongshu",
+          "content_id": "MECH_EP02",
+          "observed_at": "2026-11-03T13:30:27.494Z",
+          "metrics": {
+            "views": 860,
+            "exposure": 3596,
+            "cover_ctr_percent": 20.5,
+            "average_watch_seconds": 30.9,
+            "completion_rate_percent": 4.4,
+            "two_second_exit_rate_percent": 11.8,
+            "followers": 9,
+            "likes": 9,
+            "comments": 0,
+            "collects": 8,
+            "shares": 0
+          },
+          "metrics_updated_at": "2026-11-03T00:00:00+08:00",
+          "evidence": "07_运营/evidence/mechanical-review-20261103-refresh/MECH_EP02-xhs.json",
+          "metric_windows": "观看与互动实时；基础数据至11月3日00:00，EP06分析字段尚未开放；不可拼接严格同批漏斗",
+          "five_second_exit_hint": "超过23%"
+        }
+      ]
+    },
+    {
+      "client_id": "MECH_EP01",
+      "post_id": "6ae338fb000000002503982e",
+      "title": "3D打印机的线材，是怎么送进喷嘴的？",
+      "submitted_at": "2026-10-29T20:15:00+08:00",
+      "status": "published",
+      "public_url": "https://www.xiaohongshu.com/explore/6ae338fb000000002503982e",
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-10-30T21:15:00+08:00",
+          "status": "completed",
+          "late": true,
+          "actual_collected_at": "2026-10-30T13:48:14.118Z",
+          "sampling_kind": "次日迟到采样，基础指标滞后",
+          "observed_at": "2026-10-30T13:48:14.118Z",
+          "metrics": {
+            "views": 451,
+            "likes": 9,
+            "collects": 7,
+            "comments": 0,
+            "shares": 0,
+            "exposure": 445,
+            "cover_ctr_pct": 7.3,
+            "average_watch_seconds": 22,
+            "completion_pct": 6,
+            "two_second_exit_pct": 19.4,
+            "followers": 3
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261030-night/MECH_EP01.json",
+          "metric_windows": "EP01 basic data through 2026-10-30 00:00, views/interactions realtime, retention trend through 18:00; EP02 analytical metrics missing"
+        },
+        "day_7": {
+          "due_at": "2026-11-05T21:15:00+08:00",
+          "status": "pending"
+        }
+      },
+      "samples": [
+        {
+          "observed_at": "2026-10-30T13:48:14.118Z",
+          "metrics": {
+            "views": 451,
+            "likes": 9,
+            "collects": 7,
+            "comments": 0,
+            "shares": 0,
+            "exposure": 445,
+            "cover_ctr_pct": 7.3,
+            "average_watch_seconds": 22,
+            "completion_pct": 6,
+            "two_second_exit_pct": 19.4,
+            "followers": 3
+          },
+          "evidence": "07_运营/evidence/mechanical-review-20261030-night/MECH_EP01.json",
+          "metric_windows": "EP01 basic data through 2026-10-30 00:00, views/interactions realtime, retention trend through 18:00; EP02 analytical metrics missing"
+        },
+        {
+          "platform": "xiaohongshu",
+          "content_id": "MECH_EP01",
+          "observed_at": "2026-11-01T05:29:25.511Z",
+          "metrics": {
+            "views": 485,
+            "exposure": 1372,
+            "cover_ctr_pct": 10.4,
+            "average_watch_seconds": 31.3,
+            "completion_pct": 5.7,
+            "two_second_exit_pct": 19.1,
+            "followers": 8,
+            "likes": 10,
+            "collects": 7,
+            "comments": 0,
+            "shares": 0
+          },
+          "five_second_exit_prompt_over_pct": 40,
+          "evidence": "07_运营/evidence/mechanical-review-20261101/MECH_EP01-xhs.json",
+          "metric_windows": {
+            "basic": "2026-11-01T00:00:00+08:00",
+            "diagnosis": "2026-11-01T00:00:00+08:00",
+            "views_interactions": "realtime at observed_at",
+            "trend_audience": "2026-11-01T10:00:00+08:00",
+            "note": "EP03基础数据提示部分数据统计中，次日可查看；不假定所有指标同一截止时刻"
+          }
+        },
+        {
+          "platform": "xiaohongshu",
+          "content_id": "MECH_EP01",
+          "observed_at": "2026-11-03T13:30:30.524Z",
+          "metrics": {
+            "views": 550,
+            "exposure": 1796,
+            "cover_ctr_percent": 11.5,
+            "average_watch_seconds": 30.5,
+            "completion_rate_percent": 6.7,
+            "two_second_exit_rate_percent": 19.4,
+            "followers": 8,
+            "likes": 11,
+            "comments": 0,
+            "collects": 9,
+            "shares": 0
+          },
+          "metrics_updated_at": "2026-11-03T00:00:00+08:00",
+          "evidence": "07_运营/evidence/mechanical-review-20261103-refresh/MECH_EP01-xhs.json",
+          "metric_windows": "观看与互动实时；基础数据至11月3日00:00，EP06分析字段尚未开放；不可拼接严格同批漏斗",
+          "five_second_exit_hint": "超过38%"
+        }
+      ],
+      "verified_at": "2026-11-03T13:30:30.524Z"
+    },
+    {
+      "client_id": "G01",
+      "post_id": "6ad6136d000000001d02ee52",
+      "title": "和孩子读成语01｜舐犊之爱",
+      "submitted_at": "2026-10-19T20:56:00+08:00",
+      "status": "published",
+      "public_url": "https://www.xiaohongshu.com/explore/6ad6136d000000001d02ee52",
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-10-20T21:15:00+08:00",
+          "status": "completed",
+          "content_id": "G01",
+          "late": true,
+          "metrics": {
+            "collects": null,
+            "comments": null,
+            "followers": null,
+            "likes": null,
+            "shares": null,
+            "views": null
+          },
+          "missing_reasons": {
+            "collects": "后台卡片仅图标，指标标签未确认",
+            "comments": "后台卡片仅图标，指标标签未确认",
+            "followers": "后台卡片仅图标，指标标签未确认",
+            "likes": "后台卡片仅图标，指标标签未确认",
+            "shares": "后台卡片仅图标，指标标签未确认",
+            "views": "后台卡片仅图标，指标标签未确认"
+          },
+          "node": "next_day",
+          "observed_at": "2026-10-21T04:18:39.731Z",
+          "raw_counters": [
+            "151",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "sampling_kind": "补采"
+        },
+        "day_7": {
+          "due_at": "2026-10-26T21:15:00+08:00",
+          "status": "completed",
+          "actual_collected_at": "2026-10-26T21:15:13.425000+08:00",
+          "content_id": "G01",
+          "late": true,
+          "metrics": {
+            "collects": null,
+            "comments": null,
+            "followers": null,
+            "likes": null,
+            "shares": null,
+            "views": null
+          },
+          "missing_reasons": {
+            "collects": "后台卡片仅图标，指标标签未确认",
+            "comments": "后台卡片仅图标，指标标签未确认",
+            "followers": "后台卡片仅图标，指标标签未确认",
+            "likes": "后台卡片仅图标，指标标签未确认",
+            "shares": "后台卡片仅图标，指标标签未确认",
+            "views": "后台卡片仅图标，指标标签未确认"
+          },
+          "node": "day_7",
+          "observed_at": "2026-10-26T13:15:13.425Z",
+          "raw_counters": [
+            "160",
+            "0",
+            "2",
+            "2",
+            "0"
+          ],
+          "sampling_kind": "补采"
+        }
+      },
+      "evidence": []
+    },
+    {
+      "client_id": "P01",
+      "post_id": "6ad76884000000003100bf72",
+      "status": "published",
+      "submitted_at": "2026-10-20T21:11:00+08:00",
+      "public_url": "https://www.xiaohongshu.com/explore/6ad76884000000003100bf72",
+      "evidence": [
+        "07_运营/evidence/fixed/687272bc1cf5902ddf110d3d258a3a64f096ee1425184156a724e9910078e7bf-4/collection.json",
+        "07_运营/evidence/fixed/687272bc1cf5902ddf110d3d258a3a64f096ee1425184156a724e9910078e7bf-4/platform.json",
+        "automation/runtime/collection/details/6ad76884000000003100bf72.json",
+        "07_运营/evidence/autonomy-20261021/detail-6ad76884000000003100bf72.png"
+      ],
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-10-21T21:15:00+08:00",
+          "status": "completed",
+          "content_id": "P01",
+          "late": true,
+          "metrics": {
+            "collects": null,
+            "comments": null,
+            "followers": null,
+            "likes": null,
+            "shares": null,
+            "views": null
+          },
+          "missing_reasons": {
+            "collects": "后台卡片仅图标，指标标签未确认",
+            "comments": "后台卡片仅图标，指标标签未确认",
+            "followers": "后台卡片仅图标，指标标签未确认",
+            "likes": "后台卡片仅图标，指标标签未确认",
+            "shares": "后台卡片仅图标，指标标签未确认",
+            "views": "后台卡片仅图标，指标标签未确认"
+          },
+          "node": "next_day",
+          "observed_at": "2026-10-21T14:39:28.640Z",
+          "raw_counters": [
+            "13",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          "sampling_kind": "补采"
+        },
+        "day_7": {
+          "due_at": "2026-10-27T21:15:00+08:00",
+          "status": "completed",
+          "actual_collected_at": "2026-10-27T21:15:17.270000+08:00",
+          "content_id": "P01",
+          "late": true,
+          "metrics": {
+            "collects": null,
+            "comments": null,
+            "followers": null,
+            "likes": null,
+            "shares": null,
+            "views": null
+          },
+          "missing_reasons": {
+            "collects": "后台卡片仅图标，指标标签未确认",
+            "comments": "后台卡片仅图标，指标标签未确认",
+            "followers": "后台卡片仅图标，指标标签未确认",
+            "likes": "后台卡片仅图标，指标标签未确认",
+            "shares": "后台卡片仅图标，指标标签未确认",
+            "views": "后台卡片仅图标，指标标签未确认"
+          },
+          "node": "day_7",
+          "observed_at": "2026-10-27T13:15:17.270Z",
+          "raw_counters": [
+            "23",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          "sampling_kind": "补采"
+        }
+      }
+    },
+    {
+      "client_id": "E04",
+      "post_id": "6ad972100000000024037d20",
+      "status": "published",
+      "submitted_at": "2026-10-22T10:16:00+08:00",
+      "public_url": "https://www.xiaohongshu.com/explore/6ad972100000000024037d20",
+      "evidence": [
+        "07_运营/evidence/today-20261022/published-cards.json",
+        "07_运营/evidence/today-20261022/published-cards.png"
+      ],
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-10-23T21:15:00+08:00",
+          "status": "completed",
+          "actual_collected_at": "2026-10-24T22:12:40.971000+08:00",
+          "content_id": "E04",
+          "late": true,
+          "metrics": {
+            "collects": null,
+            "comments": null,
+            "followers": null,
+            "likes": null,
+            "shares": null,
+            "views": null
+          },
+          "missing_reasons": {
+            "collects": "后台卡片仅图标，指标标签未确认",
+            "comments": "后台卡片仅图标，指标标签未确认",
+            "followers": "后台卡片仅图标，指标标签未确认",
+            "likes": "后台卡片仅图标，指标标签未确认",
+            "shares": "后台卡片仅图标，指标标签未确认",
+            "views": "后台卡片仅图标，指标标签未确认"
+          },
+          "node": "next_day",
+          "observed_at": "2026-10-24T14:12:40.971Z",
+          "raw_counters": [
+            "84",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "sampling_kind": "补采"
+        },
+        "day_7": {
+          "due_at": "2026-10-29T21:15:00+08:00",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "client_id": "G10",
+      "post_id": "6ad8838c0000000033034e23",
+      "status": "published",
+      "submitted_at": "2026-10-21T17:19:00+08:00",
+      "public_url": "https://www.xiaohongshu.com/explore/6ad8838c0000000033034e23",
+      "evidence": [
+        "07_运营/evidence/today-20261022/published-cards.json",
+        "07_运营/evidence/today-20261022/published-cards.png"
+      ],
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-10-22T21:15:00+08:00",
+          "status": "completed",
+          "actual_collected_at": "2026-10-23T10:40:57.872000+08:00",
+          "content_id": "G10",
+          "late": true,
+          "metrics": {
+            "collects": null,
+            "comments": null,
+            "followers": null,
+            "likes": null,
+            "shares": null,
+            "views": null
+          },
+          "missing_reasons": {
+            "collects": "后台卡片仅图标，指标标签未确认",
+            "comments": "后台卡片仅图标，指标标签未确认",
+            "followers": "后台卡片仅图标，指标标签未确认",
+            "likes": "后台卡片仅图标，指标标签未确认",
+            "shares": "后台卡片仅图标，指标标签未确认",
+            "views": "后台卡片仅图标，指标标签未确认"
+          },
+          "node": "next_day",
+          "observed_at": "2026-10-23T02:40:57.872Z",
+          "raw_counters": [
+            "89",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          "sampling_kind": "补采"
+        },
+        "day_7": {
+          "due_at": "2026-10-28T21:15:00+08:00",
+          "status": "completed",
+          "actual_collected_at": "2026-10-28T21:15:17.971000+08:00",
+          "content_id": "G10",
+          "late": true,
+          "metrics": {
+            "collects": null,
+            "comments": null,
+            "followers": null,
+            "likes": null,
+            "shares": null,
+            "views": null
+          },
+          "missing_reasons": {
+            "collects": "后台卡片仅图标，指标标签未确认",
+            "comments": "后台卡片仅图标，指标标签未确认",
+            "followers": "后台卡片仅图标，指标标签未确认",
+            "likes": "后台卡片仅图标，指标标签未确认",
+            "shares": "后台卡片仅图标，指标标签未确认",
+            "views": "后台卡片仅图标，指标标签未确认"
+          },
+          "node": "day_7",
+          "observed_at": "2026-10-28T13:15:17.971Z",
+          "raw_counters": [
+            "116",
+            "0",
+            "0",
+            "2",
+            "0"
+          ],
+          "sampling_kind": "补采"
+        }
+      }
+    },
+    {
+      "client_id": "S01",
+      "post_id": "6adb57bc000000003301a1ae",
+      "status": "published",
+      "submitted_at": "2026-10-23T20:49:00+08:00",
+      "public_url": "https://www.xiaohongshu.com/explore/6adb57bc000000003301a1ae",
+      "evidence": [
+        "07_运营/evidence/S01-publish-verify-20261023/published-list.json",
+        "07_运营/evidence/S01-publish-verify-20261023/published-list-snapshot.txt"
+      ],
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-10-24T21:15:00+08:00",
+          "status": "completed",
+          "actual_collected_at": "2026-10-24T22:12:40.971000+08:00",
+          "content_id": "S01",
+          "late": true,
+          "metrics": {
+            "collects": null,
+            "comments": null,
+            "followers": null,
+            "likes": null,
+            "shares": null,
+            "views": null
+          },
+          "missing_reasons": {
+            "collects": "后台卡片仅图标，指标标签未确认",
+            "comments": "后台卡片仅图标，指标标签未确认",
+            "followers": "后台卡片仅图标，指标标签未确认",
+            "likes": "后台卡片仅图标，指标标签未确认",
+            "shares": "后台卡片仅图标，指标标签未确认",
+            "views": "后台卡片仅图标，指标标签未确认"
+          },
+          "node": "next_day",
+          "observed_at": "2026-10-24T14:12:40.971Z",
+          "raw_counters": [
+            "113",
+            "0",
+            "2",
+            "0",
+            "0"
+          ],
+          "sampling_kind": "补采"
+        },
+        "day_7": {
+          "due_at": "2026-10-30T21:15:00+08:00",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "client_id": "MECH_EP05",
+      "platform": "xiaohongshu",
+      "title": "喷嘴要加热，为什么还要两路冷却？",
+      "post_id": "6ae88054000000003501eb46",
+      "public_url": "https://www.xiaohongshu.com/explore/6ae88054000000003501eb46",
+      "submitted_at": "2026-11-02T20:21:00+08:00",
+      "publication_method": "manual_by_user",
+      "status": "published",
+      "duration_seconds": 90,
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-11-03T21:15:00+08:00",
+          "status": "completed",
+          "late": true,
+          "sampling_kind": "迟到补采当前累计，非节点当时数据",
+          "actual_collected_at": "2026-11-03T13:30:16.647Z",
+          "observed_at": "2026-11-03T13:30:16.647Z",
+          "metrics": {
+            "views": 316,
+            "exposure": 551,
+            "cover_ctr_percent": 11.6,
+            "average_watch_seconds": 11.4,
+            "completion_rate_percent": 1.3,
+            "two_second_exit_rate_percent": 19.7,
+            "followers": 1,
+            "likes": 4,
+            "comments": 0,
+            "collects": 6,
+            "shares": 0
+          },
+          "metrics_updated_at": "2026-11-03T00:00:00+08:00",
+          "evidence": "07_运营/evidence/mechanical-review-20261103-refresh/MECH_EP05-xhs.json",
+          "delay_seconds": 916
+        },
+        "day_7": {
+          "due_at": "2026-11-09T21:15:00+08:00",
+          "status": "pending"
+        }
+      },
+      "evidence": [
+        "07_运营/evidence/mechanical-review-20261103-refresh/MECH_EP05-xhs.json"
+      ],
+      "identity_basis": "管理卡片noteId、标题、时长、发布时间与本地发布准备匹配，详情状态正常；非平台视频文件哈希验证",
+      "samples": [
+        {
+          "platform": "xiaohongshu",
+          "content_id": "MECH_EP05",
+          "observed_at": "2026-11-03T13:30:16.647Z",
+          "metrics": {
+            "views": 316,
+            "exposure": 551,
+            "cover_ctr_percent": 11.6,
+            "average_watch_seconds": 11.4,
+            "completion_rate_percent": 1.3,
+            "two_second_exit_rate_percent": 19.7,
+            "followers": 1,
+            "likes": 4,
+            "comments": 0,
+            "collects": 6,
+            "shares": 0
+          },
+          "metrics_updated_at": "2026-11-03T00:00:00+08:00",
+          "evidence": "07_运营/evidence/mechanical-review-20261103-refresh/MECH_EP05-xhs.json",
+          "metric_windows": "观看与互动实时；基础数据至11月3日00:00，EP06分析字段尚未开放；不可拼接严格同批漏斗",
+          "five_second_exit_hint": "超过43%"
+        }
+      ],
+      "verified_at": "2026-11-03T13:30:16.647Z"
+    },
+    {
+      "client_id": "MECH_EP06",
+      "platform": "xiaohongshu",
+      "title": "第一层下面，谁在托着3D打印机的床？",
+      "post_id": "6ae9d44c000000000b022757",
+      "public_url": "https://www.xiaohongshu.com/explore/6ae9d44c000000000b022757",
+      "submitted_at": "2026-11-03T20:32:00+08:00",
+      "publication_method": "manual_by_user",
+      "status": "published",
+      "duration_seconds": 93,
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-11-04T21:15:00+08:00",
+          "status": "pending"
+        },
+        "day_7": {
+          "due_at": "2026-11-10T21:15:00+08:00",
+          "status": "pending"
+        }
+      },
+      "evidence": [
+        "07_运营/evidence/mechanical-review-20261103-refresh/MECH_EP06-xhs.json"
+      ],
+      "identity_basis": "管理卡片noteId、标题、时长、发布时间与本地发布准备匹配，详情状态正常；非平台视频文件哈希验证",
+      "samples": [
+        {
+          "platform": "xiaohongshu",
+          "content_id": "MECH_EP06",
+          "observed_at": "2026-11-03T13:30:15.340Z",
+          "metrics": {
+            "views": 37,
+            "exposure": null,
+            "cover_ctr_percent": null,
+            "average_watch_seconds": null,
+            "completion_rate_percent": null,
+            "two_second_exit_rate_percent": null,
+            "followers": null,
+            "likes": 3,
+            "comments": 0,
+            "collects": 1,
+            "shares": 0
+          },
+          "metrics_updated_at": null,
+          "evidence": "07_运营/evidence/mechanical-review-20261103-refresh/MECH_EP06-xhs.json",
+          "metric_windows": "观看与互动实时；基础数据至11月3日00:00，EP06分析字段尚未开放；不可拼接严格同批漏斗",
+          "missing_reasons": {
+            "exposure": "观看不足100，后台尚未开放分析字段",
+            "cover_ctr_percent": "观看不足100，后台尚未开放分析字段",
+            "average_watch_seconds": "观看不足100，后台尚未开放分析字段",
+            "completion_rate_percent": "观看不足100，后台尚未开放分析字段",
+            "two_second_exit_rate_percent": "观看不足100，后台尚未开放分析字段",
+            "followers": "观看不足100，后台尚未开放分析字段"
+          }
+        }
+      ],
+      "verified_at": "2026-11-03T13:30:15.340Z"
+    },
+    {
+      "platform": "xiaohongshu",
+      "client_id": "MECH_EP08",
+      "title": "喷头沿着横梁走，靠什么管住方向？",
+      "post_id": "6aeb3dbc000000000f01d11f",
+      "public_url": "https://www.xiaohongshu.com/explore/6aeb3dbc000000000f01d11f",
+      "published_at": "2026-11-04T22:14:00+08:00",
+      "duration_seconds": 91,
+      "publication_method": "manual_by_user",
+      "status": "published",
+      "review_nodes": {
+        "next_day": {
+          "due_at": "2026-11-05T21:15:00+08:00",
+          "status": "pending"
+        },
+        "day_7": {
+          "due_at": "2026-11-11T21:15:00+08:00",
+          "status": "pending"
+        }
+      },
+      "evidence": [
+        "07_运营/evidence/EP08-publish-20261104/xiaohongshu-detail.json"
+      ],
+      "verified_at": "2026-11-04T14:21:17.443Z",
+      "identity_basis": "后台标题、01:31时长、实际发布时间及发布状态匹配；非平台媒体文件哈希验证；管理卡片noteId已提取",
+      "samples": [
+        {
+          "kind": "publication_initial_snapshot",
+          "platform": "xiaohongshu",
+          "content_id": "MECH_EP08",
+          "observed_at": "2026-11-04T14:21:17.443Z",
+          "metrics_updated_at": null,
+          "metrics": {
+            "views": 8,
+            "likes": 0,
+            "comments": 0,
+            "collects": 0,
+            "shares": 0,
+            "exposure": null,
+            "cover_ctr_percent": null,
+            "average_watch_seconds": null,
+            "completion_rate_percent": null,
+            "two_second_exit_rate_percent": null,
+            "followers": null
+          },
+          "evidence": "07_运营/evidence/EP08-publish-20261104/xiaohongshu-detail.json",
+          "metric_windows": "初始可见累计值，非自然日新增；样本过小不作表现判断；缺失值不作0，抖音0播放下比例为页面占位值"
+        }
+      ],
+      "submitted_at": "2026-11-04T22:14:00+08:00"
+    }
+  ]
+}

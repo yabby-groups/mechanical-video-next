@@ -1,0 +1,4 @@
+# Restricted creator exports and local recovery material.
+current/
+versions/
+__pycache__/
