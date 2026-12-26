@@ -1,6 +1,6 @@
 {
   "title": "暖气从三拧到五，屋里就热得快吗？",
-  "output": "暖气从三拧到五，屋里就热得快吗？.mp4",
+  "output": "暖气从三拧到五，屋里就热得快吗？-修订版.mp4",
   "visual_pipeline": 1,
   "composition": "ffmpeg",
   "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
@@ -183,7 +183,7 @@
       "id": "reduce",
       "scene": "scene.py",
       "scene_shot": 10,
-      "frames": 99,
+      "frames": 110,
       "source_start_frame": 0,
       "scene_inputs": [
         "product.py",
@@ -200,7 +200,7 @@
       "id": "spring",
       "scene": "scene.py",
       "scene_shot": 11,
-      "frames": 146,
+      "frames": 131,
       "source_start_frame": 0,
       "scene_inputs": [
         "product.py",
@@ -217,7 +217,7 @@
       "id": "passive",
       "scene": "scene.py",
       "scene_shot": 12,
-      "frames": 79,
+      "frames": 88,
       "source_start_frame": 0,
       "scene_inputs": [
         "product.py",
@@ -251,7 +251,7 @@
       "id": "roomwarm",
       "scene": "scene.py",
       "scene_shot": 14,
-      "frames": 111,
+      "frames": 130,
       "source_start_frame": 0,
       "scene_inputs": [
         "product.py",
@@ -268,7 +268,7 @@
       "id": "reserve",
       "scene": "scene.py",
       "scene_shot": 15,
-      "frames": 114,
+      "frames": 97,
       "source_start_frame": 0,
       "scene_inputs": [
         "product.py",

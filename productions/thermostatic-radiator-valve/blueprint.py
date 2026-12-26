@@ -117,7 +117,15 @@ def main():
         start=cursor+(4 if not i else 2)
         deadline=start+ceil((speech['end_sample']-speech['start_sample'])/1600)+1
         end=deadline+(22 if i==len(GROUPS)-1 else 6)
-        starts=[group_start]+[start+f for k,f in parts[1:]]+[end]
+        # Follow the re-recorded words. The spring begins to move 67 frames
+        # after the cut and the dial moves 19 frames into the second turn.
+        phrase_starts=[round(row['offset_samples']/1600) for row in speech['subtitles']]
+        offsets=[f for _,f in parts[1:]]
+        if ids==['reduce','spring','passive']:
+            offsets=[phrase_starts[1]-4,phrase_starts[2]+3]
+        if ids==['roomwarm','reserve']:
+            offsets=[phrase_starts[1]]
+        starts=[group_start]+[start+f for f in offsets]+[end]
         for key,a,b in zip(ids,starts,starts[1:]):
             plan['shots'].append(dict(id=key,start_frame=a,end_frame=b,source_start_frame=0,action_views={key:0}))
             plan['actions'].append(dict(id=key,start_frame=a,end_frame=b,source_start_frame=0,
@@ -128,7 +136,7 @@ def main():
             cuts.append(dict(id=key,scene='scene.py',scene_shot=len(cuts),frames=b-a,
                 source_start_frame=0,scene_inputs=inputs,mechanics={'evidence':'research.md'}))
             for cue in CUES.get(key,()):sounds.append(sound(key,a,*cue))
-        phrase_times=[start+round(row['offset_samples']/1600) for row in speech['subtitles']]+[deadline]
+        phrase_times=[start+f for f in phrase_starts]+[deadline]
         assert len(phrase_times)==last-left+1
         for j in range(left,last):
             plan['narration'].append(dict(id=f'line-{j+1:02}',text=lines[j],
@@ -144,7 +152,7 @@ def main():
              evidence=[dict(bind('research.md'),source='research.md',position='型号与边界')])
              for key,d in DISCOVERIES.items()])
     writejson(HERE/'timeline.json',dict(plan=plan,creative=creative,sounds=sounds))
-    writejson(HERE/'edit.json',dict(title=TITLE,output=f'{TITLE}.mp4',visual_pipeline=1,
+    writejson(HERE/'edit.json',dict(title=TITLE,output=f'{TITLE}-修订版.mp4',visual_pipeline=1,
         composition='ffmpeg',bgm='assets/audio/bgm/君哥拆机器-V7.wav',
         timeline='timeline.json',preview_step=3,shots=cuts))
     path=HERE/'mechanics-plan.json'

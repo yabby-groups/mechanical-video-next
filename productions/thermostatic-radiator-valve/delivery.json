@@ -1,0 +1,446 @@
+{
+  "episode": "thermostatic-radiator-valve",
+  "title": "暖气从三拧到五，屋里就热得快吗？",
+  "recorded_at": "2026-12-27T00:07:42+08:00",
+  "publication": "not_published",
+  "film": {
+    "path": "output/thermostatic-radiator-valve/暖气从三拧到五，屋里就热得快吗？-修订版.mp4",
+    "sha256": "42b2876f55608d5651cef7c5f61cc4bca3f9721153dd75ad43c27b23de5fa21a",
+    "bytes": 147183661
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuvj420p",
+      "r_frame_rate": "30/1",
+      "duration": "91.966667",
+      "nb_frames": "2759"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "91.966667",
+      "nb_frames": "4312"
+    }
+  ],
+  "subtitles": {
+    "path": "output/thermostatic-radiator-valve/暖气从三拧到五，屋里就热得快吗？-修订版.srt",
+    "sha256": "67a749ecc43838a2573de5f4e33ae94f639f17cadae1627697af4a2b3e08dd91",
+    "bytes": 2101
+  },
+  "subtitle_count": 25,
+  "last_subtitle_end_seconds": 91.18,
+  "copy": {
+    "path": "output/thermostatic-radiator-valve/封面与文案/三平台发布文案.md",
+    "sha256": "5d2b5d5696a2583ee880419665d0f56469d11f3f1ca6bc01d95d0a0dc5b310cc",
+    "bytes": 1468
+  },
+  "narration": {
+    "path": "output/thermostatic-radiator-valve/封面与文案/完整旁白.txt",
+    "sha256": "1eb3673514f91b63c8ed3e3dc0319e122f9c6ab56d0ef88f0af26b7c37fb4621",
+    "bytes": 1261
+  },
+  "covers": [
+    {
+      "path": "output/thermostatic-radiator-valve/封面与文案/小红书-暖气刻度-3比4.png",
+      "sha256": "153f73b6fac1963f700894a09f21fbe867596054144c6c3415a0393295e6f2d0",
+      "bytes": 1495121,
+      "pixels": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "path": "output/thermostatic-radiator-valve/封面与文案/抖音-暖气拧到5-3比4.png",
+      "sha256": "82e88385bbc11bca1c1c24b55db0007ca260e455d4e7d63eb3a5ce08e5ff3592",
+      "bytes": 1492552,
+      "pixels": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "path": "output/thermostatic-radiator-valve/封面与文案/视频号-屋里还冷-16比9.png",
+      "sha256": "3b6bef081e8f1880ab9c848e0146f033b9ad50281b27dd34bd08056ac4446fe5",
+      "bytes": 1792815,
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/thermostatic-radiator-valve/封面与文案/视频号-屋里还冷-3比4.png",
+      "sha256": "ef95abbe4adb768fdc49681815a3fe8c937f19a8f5bb1ebf77cf338ee25673d7",
+      "bytes": 1355377,
+      "pixels": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "path": "output/thermostatic-radiator-valve/封面与文案/视频号-屋里还冷-4比3.png",
+      "sha256": "5294c9c1bf8ba7afd8e489703a28a88647a8cc9c2447fae75a12953f676ec4b1",
+      "bytes": 1325622,
+      "pixels": [
+        1440,
+        1080
+      ]
+    }
+  ],
+  "channel_audio": {
+    "voice": "junge-mandarin-v1",
+    "engine": "cosyvoice3",
+    "profile_sha256": "1ed46e414c608edc91537d99e19280546474cf606b7296421ba39e0666d47c7c",
+    "recording_seconds": 88.464458,
+    "segments": [
+      {
+        "id": "line-01",
+        "start_sample": 6400,
+        "end_sample": 336640,
+        "sha256": "bffe312031de64db54b5d307639c8941b02900997cb833002368fa2fbeb23cff"
+      },
+      {
+        "id": "line-03",
+        "start_sample": 352000,
+        "end_sample": 920320,
+        "sha256": "36f6a59c5f65b01e626b8569acf2bf028e415f151d2df88d5294f274b1b4f1d8"
+      },
+      {
+        "id": "line-07",
+        "start_sample": 936000,
+        "end_sample": 1419402,
+        "sha256": "829ba5e61403fda94f2ccf593785248d169f9f984317635fc5e3dfa8cc5c7783"
+      },
+      {
+        "id": "line-11",
+        "start_sample": 1435200,
+        "end_sample": 1955520,
+        "sha256": "f8efff9172d833a3b144b82303e29da74de707f91883b1e1221bc70eb406fde1"
+      },
+      {
+        "id": "line-13",
+        "start_sample": 1971200,
+        "end_sample": 2481920,
+        "sha256": "93871ad9fc62d8a46903aa4d00fec869be40a04c3aa8963a5f8101f5374f24e4"
+      },
+      {
+        "id": "line-16",
+        "start_sample": 2497600,
+        "end_sample": 2822080,
+        "sha256": "a30820eb41eebc7a186ca3dc732507c2fedbd29dfe048ff1aedcd8abbc45eb12"
+      },
+      {
+        "id": "line-18",
+        "start_sample": 2836800,
+        "end_sample": 3184320,
+        "sha256": "1d78781018170d566a1bbc290d6103ff06d2a31248b5424a8fe2879e787384b2"
+      },
+      {
+        "id": "line-20",
+        "start_sample": 3200000,
+        "end_sample": 3887052,
+        "sha256": "8027a164dd684290e1155c4fcbaf1f4113f1e56c769f88e43b3b2ceb5536a99c"
+      },
+      {
+        "id": "line-24",
+        "start_sample": 3902400,
+        "end_sample": 4376640,
+        "sha256": "d3f40fec682a659b04614c2c72c6eb6953aa485c67228ddfc9c0a3efb08fc0a5"
+      }
+    ],
+    "sample_rate": 48000,
+    "bed": "君哥拆机器-V7.wav",
+    "bed_sha256": "5c2eb17207674638be801fb2e5b4afb7e0220592cf54419f038d69ff7228bfa1",
+    "foley_events": 11,
+    "integrated_lufs": -16.6,
+    "loudness_range_lu": 2.1,
+    "true_peak_dbtp": -3.1
+  },
+  "review": {
+    "technical": "PASS",
+    "mechanics": "PASS",
+    "presentation": "mechanics-plan.json",
+    "scene_count": 21,
+    "sample_requested_seconds": [
+      0,
+      0.45,
+      0.78,
+      1.06,
+      1.46,
+      1.66,
+      1.7,
+      2.4,
+      3.8,
+      4.92,
+      5.93,
+      7.22,
+      7.4,
+      8.7,
+      9.3,
+      10.4,
+      10.62,
+      11.51,
+      12.09,
+      12.52,
+      12.63,
+      14.73,
+      16.83,
+      17.19,
+      17.65,
+      18.82,
+      19.67,
+      21.8,
+      22.41,
+      23.64,
+      25.65,
+      27.12,
+      27.51,
+      28.24,
+      29.04,
+      29.81,
+      30.1,
+      31.6,
+      32.53,
+      33.77,
+      34.77,
+      35.53,
+      35.71,
+      36.8,
+      38.1,
+      39.1,
+      40.4,
+      40.95,
+      41.02,
+      41.33,
+      41.57,
+      42.48,
+      43.16,
+      44.04,
+      44.61,
+      44.7,
+      45.38,
+      46.06,
+      46.79,
+      46.89,
+      47.19,
+      47.91,
+      48.33,
+      48.34,
+      48.91,
+      49,
+      49.1,
+      49.69,
+      49.79,
+      50.41,
+      51.18,
+      51.89,
+      52.06,
+      53.25,
+      54.49,
+      55.77,
+      56.34,
+      57.67,
+      58.64,
+      58.99,
+      59.15,
+      59.35,
+      59.89,
+      60.97,
+      61.82,
+      62.38,
+      63.09,
+      63.32,
+      63.33,
+      63.42,
+      63.93,
+      64.15,
+      64.24,
+      64.33,
+      64.68,
+      65.1,
+      65.56,
+      65.97,
+      65.99,
+      66.52,
+      66.74,
+      68.03,
+      69.23,
+      69.89,
+      69.93,
+      70.38,
+      71.33,
+      71.75,
+      72.84,
+      73.45,
+      73.52,
+      74.9,
+      76.15,
+      77.48,
+      77.7,
+      78.58,
+      79.87,
+      80.25,
+      80.99,
+      81.37,
+      82.15,
+      82.62,
+      83.21,
+      84.22,
+      85.92,
+      86.27,
+      87,
+      88.3,
+      89.62,
+      90.79,
+      91.03,
+      91.11,
+      91.23,
+      91.44,
+      91.67,
+      91.91
+    ],
+    "adjacent_four_frame_starts_0_based": [
+      19,
+      48,
+      1167,
+      1338,
+      1427,
+      1469,
+      1926,
+      1948,
+      1983,
+      2096,
+      2477
+    ],
+    "independent_visual_samples": 40,
+    "producer_listening_start_and_length_seconds": [
+      [
+        0,
+        12.65
+      ],
+      [
+        12.49,
+        10.04
+      ],
+      [
+        22.41,
+        11.93
+      ],
+      [
+        34.16,
+        11.31
+      ],
+      [
+        45.3,
+        11.65
+      ],
+      [
+        56.76,
+        10.38
+      ],
+      [
+        66.98,
+        13.68
+      ],
+      [
+        80.51,
+        11.45
+      ],
+      [
+        90.1,
+        1.95
+      ]
+    ],
+    "independent_listening_starts_seconds": [
+      0,
+      11.35,
+      22.95,
+      34.55,
+      46.15,
+      57.75,
+      69.35,
+      80.95
+    ],
+    "listening_scope": "full-duration overlapping 1x excerpts from final AAC decoded to mono 16 kHz",
+    "continuous_audiovisual_viewing": "UNKNOWN",
+    "human_acceptance": "UNKNOWN",
+    "stereo_spatial_listening": "UNKNOWN"
+  },
+  "production": {
+    "first_export_blender_s": 6428.095,
+    "revision_blender_s": 1032.148,
+    "revision_changed_shots": [
+      "reduce",
+      "spring",
+      "passive",
+      "roomwarm",
+      "reserve"
+    ]
+  },
+  "history": [
+    {
+      "version": "v1",
+      "media": {
+        "path": "output/thermostatic-radiator-valve/versions/v1/暖气从三拧到五，屋里就热得快吗？-preview-21.mp4",
+        "sha256": "9b3c0703d8a39dedace60050861104649a901b2927cbd598c830288c65f56b84",
+        "bytes": 15585214
+      },
+      "recorded_at": "2026-12-26T18:41:16+08:00",
+      "timeline": "689b65ac36389120ab2c15d3ab7e08ba820209119e80f56fce7c8e2eb5cd298d"
+    },
+    {
+      "version": "v2",
+      "media": {
+        "path": "output/thermostatic-radiator-valve/versions/v2/暖气从三拧到五，屋里就热得快吗？-preview-21-af7e561ffc1723f40e0427c5aabe621e940456e97fe8a445cb33b6e129255b15.mp4",
+        "sha256": "af7e561ffc1723f40e0427c5aabe621e940456e97fe8a445cb33b6e129255b15",
+        "bytes": 15768411
+      },
+      "recorded_at": "2026-12-26T19:27:00+08:00",
+      "timeline": "f45157a3bf92969d29f508c1c53c63fe2b1ffb6a62f182d04e91051011eed09d"
+    },
+    {
+      "version": "formal",
+      "media": {
+        "path": "output/thermostatic-radiator-valve/暖气从三拧到五，屋里就热得快吗？.mp4",
+        "sha256": "f3f5116a70c42791d4d8bd04b80fd4b8b3a402334b17cf0d58db2c7a690e265c",
+        "bytes": 147001642
+      },
+      "recorded_at": "2026-12-26T22:10:40+08:00",
+      "timeline": "f45157a3bf92969d29f508c1c53c63fe2b1ffb6a62f182d04e91051011eed09d"
+    },
+    {
+      "version": "v3",
+      "media": {
+        "path": "output/thermostatic-radiator-valve/versions/v3/暖气从三拧到五，屋里就热得快吗？-preview-21-bfb2fbe1319b4682b5efccc9470aab91c312577d89cd8fa440cba0589de0380f.mp4",
+        "sha256": "bfb2fbe1319b4682b5efccc9470aab91c312577d89cd8fa440cba0589de0380f",
+        "bytes": 11519456
+      },
+      "recorded_at": "2026-12-26T22:52:33+08:00",
+      "timeline": "b9b8a1799c74e2e5148aad449cadf7e02a7c5210a67d033d685c7d9bfebff94b"
+    },
+    {
+      "version": "v4",
+      "media": {
+        "path": "output/thermostatic-radiator-valve/versions/v4/暖气从三拧到五，屋里就热得快吗？-修订版-preview-21.mp4",
+        "sha256": "6d0a6aee1218e01890af011afd45dfb004c794f5e1665268958e1236731c6623",
+        "bytes": 11541351
+      },
+      "recorded_at": "2026-12-26T23:15:41+08:00",
+      "timeline": "37ed94c3e66bdcde7883188c965e3c3c5e17fd6ba1df17e29d760658879b0b40"
+    },
+    {
+      "version": "revision",
+      "media": {
+        "path": "output/thermostatic-radiator-valve/暖气从三拧到五，屋里就热得快吗？-修订版.mp4",
+        "sha256": "42b2876f55608d5651cef7c5f61cc4bca3f9721153dd75ad43c27b23de5fa21a",
+        "bytes": 147183661
+      },
+      "recorded_at": "2026-12-27T00:07:42+08:00",
+      "timeline": "37ed94c3e66bdcde7883188c965e3c3c5e17fd6ba1df17e29d760658879b0b40"
+    }
+  ]
+}

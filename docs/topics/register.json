@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "operations_as_of": "2026-12-20",
   "applications": [
     "工业制造",
@@ -4562,10 +4562,28 @@
           "date": "2026-12-26",
           "evidence": "f45157a3bf92969d29f508c1c53c63fe2b1ffb6a62f182d04e91051011eed09d",
           "media_sha256": "f3f5116a70c42791d4d8bd04b80fd4b8b3a402334b17cf0d58db2c7a690e265c"
+        },
+        {
+          "stage": "preview",
+          "date": "2026-12-26",
+          "evidence": "b9b8a1799c74e2e5148aad449cadf7e02a7c5210a67d033d685c7d9bfebff94b",
+          "media_sha256": "bfb2fbe1319b4682b5efccc9470aab91c312577d89cd8fa440cba0589de0380f"
+        },
+        {
+          "stage": "preview",
+          "date": "2026-12-26",
+          "evidence": "37ed94c3e66bdcde7883188c965e3c3c5e17fd6ba1df17e29d760658879b0b40",
+          "media_sha256": "6d0a6aee1218e01890af011afd45dfb004c794f5e1665268958e1236731c6623"
+        },
+        {
+          "stage": "formal_candidate",
+          "date": "2026-12-27",
+          "evidence": "37ed94c3e66bdcde7883188c965e3c3c5e17fd6ba1df17e29d760658879b0b40",
+          "media_sha256": "42b2876f55608d5651cef7c5f61cc4bca3f9721153dd75ad43c27b23de5fa21a"
         }
       ],
-      "local_film_on": "2026-12-26",
-      "local_film": "output/thermostatic-radiator-valve/暖气从三拧到五，屋里就热得快吗？.mp4"
+      "local_film_on": "2026-12-27",
+      "local_film": "output/thermostatic-radiator-valve/暖气从三拧到五，屋里就热得快吗？-修订版.mp4"
     },
     {
       "id": "candy-glass",
