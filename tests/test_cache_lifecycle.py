@@ -1,5 +1,6 @@
 """Isolated safety tests; real FFmpeg, no Blender/CAD render or production mutations."""
 import ast
+import fcntl
 import hashlib
 import json
 import os
@@ -19,12 +20,29 @@ from mechanical_video_next import episode, qa_images
 
 
 class LifecycleTests(unittest.TestCase):
+    def publication(self, root, source, *, verified=True):
+        evidence = root/'docs/plans/evidence/platform-export.json'
+        clean.writejson(evidence, {'video_id': 'the-live-platform-id'})
+        upload = clean.filehash(source)
+        publication = dict(topic='episode', platform='douyin', video_id='the-live-platform-id',
+                           title='Title', published_at='2026-12-16T12:00:00+08:00',
+                           evidence=str(evidence.relative_to(root)), uploaded_sha256=upload)
+        receipt = root/'publication.json'
+        clean.writejson(receipt, publication)
+        clean.writejson(root/'docs/topics/register.json', {'topics': [{'id': 'episode', 'history': [
+            {'stage': 'formal_candidate', 'media_sha256': upload},
+            dict(publication, stage='published', evidence_sha256=clean.filehash(evidence),
+                 candidate_match='verified' if verified else 'UNKNOWN'),
+        ]}]})
+        return receipt
+
     def test_automatic_maintenance_requires_obsolete_qa_with_verified_source(self):
         with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
+            root = Path(tmp).resolve()
             folder = root/'work/qa-images'
             folder.mkdir(parents=True)
-            source = root/'original.png'
+            source = root/'output/episode/film.mp4'
+            source.parent.mkdir(parents=True)
             source.write_bytes(b'original')
             shot = root/'work/cache/shots'/('f'*64)
             shot.mkdir(parents=True)
@@ -49,11 +67,72 @@ class LifecycleTests(unittest.TestCase):
             treatment.parent.mkdir(parents=True)
             treatment.write_text(f'For visual verification, see {folder/("d"*64+".webp")}')
             with patch.object(clean, 'ROOT', root):
-                self.assertEqual(len(clean.cleanup(apply=True, automatic=True)), 2)
                 self.assertEqual(clean.cleanup(apply=True, automatic=True), [])
+                self.assertTrue((folder/('a'*64+'.webp')).exists())
+                receipt = self.publication(root, source, verified=False)
+                with self.assertRaisesRegex(ValueError, 'missing a verified match'):
+                    clean.cleanup(apply=True, automatic=True, publication_receipt=receipt, exported=source)
+                receipt = self.publication(root, source)
+                self.assertEqual(len(clean.cleanup(apply=True, automatic=True, publication_receipt=receipt,
+                                                   exported=source)), 2)
+                self.assertEqual(clean.cleanup(apply=True, automatic=True, publication_receipt=receipt,
+                                               exported=source), [])
             self.assertTrue(shot.is_dir())
             self.assertEqual({p.stem for p in folder.iterdir()}, {c*64 for c in 'bcde'})
-            self.assertFalse((root/'work/cleanup-reports').exists())
+            self.assertEqual(len(list((root/'work/cleanup-reports').glob('*/publication.json'))), 1)
+
+    def test_publication_cleanup_matches_episode_and_preserves_recovery_and_references(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp).resolve()
+            source = root/'output/episode/film.mp4'
+            source.parent.mkdir(parents=True)
+            source.write_bytes(b'published-film')
+            receipt = self.publication(root, source)
+            review = {'preview': False, 'technical_status': 'PASS', 'edit_sha256': 'a'*64,
+                      'media': {'sha256': clean.filehash(source)}, 'intervals': []}
+            work = root/'work/episode/episode'
+            folders = {}
+            for digit in 'bcd':
+                key = {'shot': 0, 'frames': 1, 'scene': digit*64, 'fps': 30}
+                folder = folders[digit] = work/clean.digest(key)
+                rendered = folder/'shot-0.mp4'
+                frames = folder/'shot-0'
+                frames.mkdir(parents=True)
+                rendered.write_bytes(digit.encode())
+                (frames/'00000.jpg').write_bytes(b'JPEG')
+                (frames/'lighting.txt').write_bytes(b'Keep evidence')
+                review['intervals'].append({'picture_sha256': clean.filehash(rendered)})
+                attempt = 'blender-0-' + digit*32
+                clean.writejson(folder/'render-progress.json', {
+                    'attempt': attempt, 'binding': {'step': 1, 'media': key},
+                })
+                clean.writejson(folder/attempt/'result.json', {'status': 'FAIL' if digit == 'c' else 'PASS'})
+            clean.writejson(source.with_suffix('.mechanics.json'), review)
+            for index in range(3):
+                preview = source.with_stem(f'film-preview-{index + 1}')
+                preview.write_bytes(b'preview bytes')
+                clean.writejson(preview.with_suffix('.mechanics.json'), dict(
+                    review, preview=True, media={'filename': preview.name, 'sha256': clean.filehash(preview)}))
+            (root/'docs/keep.md').write_text(f'Review points to film-preview-3.mp4 and {folders["d"]}')
+            wrong = source.with_name('unrelated.mp4')
+            wrong.write_bytes(b'different bytes')
+            with patch.object(clean, 'ROOT', root):
+                with self.assertRaisesRegex(ValueError, 'does not match the local MP4'):
+                    clean.cleanup(apply=True, automatic=True, publication_receipt=receipt, exported=wrong)
+                with (work/'.episode.lock').open('a') as lock:
+                    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                    with self.assertRaisesRegex(RuntimeError, 'Resource already locked'):
+                        clean.cleanup(apply=True, automatic=True, publication_receipt=receipt, exported=source)
+                self.assertTrue(source.with_name('film-preview-2.mp4').exists())
+                rows = clean.cleanup(apply=True, automatic=True, publication_receipt=receipt, exported=source)
+            self.assertEqual({Path(row['path']).name for row in rows if row['delete']},
+                             {'film-preview-2.mp4', '00000.jpg'})
+            for digit in 'cd':
+                self.assertTrue((folders[digit]/'shot-0/00000.jpg').exists())
+            for digit in 'bcd':
+                self.assertTrue((folders[digit]/'shot-0/lighting.txt').exists())
+                self.assertTrue((folders[digit]/'shot-0.mp4').exists())
+            self.assertTrue(source.is_file())
 
     def test_episode_encoding_leaves_unconsumed_evidence_and_keeps_frames_on_decode_failure(self):
         with tempfile.TemporaryDirectory() as tmp:

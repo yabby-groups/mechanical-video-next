@@ -196,6 +196,17 @@ def apply_production_links(topics, links):
     return changed
 
 
+def publication_source(platform, path, *, root=None):
+    root = root or ROOT
+    if platform not in {*operations_archive.WORK_FILES, 'wechat_channels'}:
+        raise ValueError('Unsupported publication platform')
+    path = (root / path).resolve()
+    if not path.is_file() or not any(path.is_relative_to((root / folder).resolve())
+                                     for folder in (operations_archive.ARCHIVES, 'operations/observations')):
+        raise ValueError('Publication requires an existing repository operations source')
+    return path
+
+
 def record_publication(topics, receipt, cutoff):
     event = json.loads(receipt.read_text())
     required = ('topic', 'platform', 'video_id', 'title', 'published_at', 'evidence')
@@ -203,12 +214,11 @@ def record_publication(topics, receipt, cutoff):
             and event[key].strip() for key in required)):
         raise ValueError(f'Publication receipt requires {", ".join(required)}')
     topic = topics.get(event['topic'])
-    if topic is None or event['platform'] not in operations_archive.WORK_FILES:
+    if topic is None:
         raise ValueError('Use a registered topic and a supported publication platform')
     published = topic_discovery.timestamp(event['published_at'])
-    evidence = ROOT / event['evidence']
-    if (published > cutoff or not evidence.resolve().is_relative_to(operations_archive.ARCHIVES.resolve())
-            or not evidence.is_file()):
+    evidence = publication_source(event['platform'], event['evidence'])
+    if published > cutoff:
         raise ValueError('Publication requires an existing repository operations source and a past date')
     evidence_sha = filehash(evidence)
     expected = event.get('evidence_sha256')
@@ -256,6 +266,22 @@ def record_publication(topics, receipt, cutoff):
         history[matched] = updated
     topic['status'] = 'published'
     return True
+
+
+def clean_published(receipt, productions):
+    """Publication is durable even if this machine lacks the exact film or is rendering."""
+    from scripts.clean import cleanup
+    try:
+        event = json.loads(receipt.read_text())
+        media = productions.get(event['topic'], {}).get('media', {})
+        path = event.get('export') or media.get('path')
+        if not event.get('uploaded_sha256') or not path:
+            return dict(status='SKIPPED', reason='No exact local upload binding')
+        rows = cleanup(automatic=True, apply=True, publication_receipt=receipt, exported=Path(path))
+        return dict(status='CHECKED', deleted_bytes=sum(r.get('deleted_bytes', 0) for r in rows),
+                    failures=[r['error'] for r in rows if 'error' in r])
+    except (OSError, RuntimeError, TypeError, KeyError, ValueError) as error:
+        return dict(status='SKIPPED', reason=str(error))
 
 
 def bind_archived_publications(records, topics):
@@ -535,6 +561,7 @@ def review(args):
         paths = {OBSERVATIONS.resolve(): OBSERVATIONS}
     records = []
     unavailable_media = []
+    unverified = Counter()
     seen = set()
     for resolved, source in paths.items():
         data = json.loads(source.read_text())
@@ -542,6 +569,13 @@ def review(args):
             raise ValueError(f'{source} must contain a list of feedback observations')
         for row in data:
             root = roots.get(resolved, Path('.'))
+            # Local retrospective exports can reference another checkout. A missing source
+            # disqualifies that observation only. Explicit replay still verifies every row.
+            ref = row.get('platform_evidence') or {}
+            if (source == OBSERVATIONS and resolved not in explicit_paths and not args.account_evidence
+                    and ref.get('path') and ref.get('sha256') and not (root / ref['path']).is_file()):
+                unverified[ref['sha256']] += 1
+                continue
             try:
                 observation = feedback.ingest(row, root=root)
             except ValueError as error:
@@ -562,6 +596,9 @@ def review(args):
             if key not in seen:
                 records.append(observation)
                 seen.add(key)
+    if unverified:
+        local_notes.append(dict(source=str(OBSERVATIONS), status='missing_platform_evidence_excluded',
+                                rows_by_source_sha256=dict(unverified)))
     names = names_for(topics)
     experience_path = getattr(args, 'content_experience', None) or content_experience.STORE
     experience_rows = []
@@ -635,6 +672,8 @@ def review(args):
     )
     if archive:
         result['operations_archive'] = archive
+    if receipts:
+        result['publication_cleanup'] = [clean_published(r, productions) for r in receipts]
     if local_notes:
         result['local_operations_notes'] = local_notes
     if unavailable_media:

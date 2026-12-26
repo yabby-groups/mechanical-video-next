@@ -16,17 +16,19 @@ import time
 if __package__ in (None, ''):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from scripts.common import CleanupBusy, ROOT, treebytes, filehash, writejson
+from scripts.common import CleanupBusy, ROOT, treebytes, filehash, writejson, digest
 
-REFERENCE_BASES = ('output', 'config', 'docs', 'productions', 'references', 'assets', 'work',
+REFERENCE_BASES = ('output', 'config', 'docs', 'productions', 'references', 'assets', 'work', 'operations',
                    'scripts', 'mechanical_video_next', 'blender', 'remotion/src', '.agents')
 REFERENCE_SUFFIXES = {'.json', '.jsonl', '.md', '.txt', '.log', '.yaml', '.yml',
-                      '.py', '.sh', '.toml', '.js', '.jsx', '.ts', '.tsx'}
+                      '.py', '.sh', '.toml', '.js', '.jsx', '.ts', '.tsx', '.csv', '.html', '.srt'}
 REFERENCE_EXCLUSIONS = {'work/qa-images', 'work/cleanup-reports', 'work/uv-cache', 'work/npm-cache'}
 
 @contextmanager
 def production_lock():
     path = ROOT/'work/production.lock'
+    if path.parent.is_symlink():
+        raise ValueError('Refuse symlink work root')
     path.parent.mkdir(parents=True, exist_ok=True)
     if path.is_symlink():
         raise ValueError('Refuse symlink production lock')
@@ -48,6 +50,10 @@ def production_lock():
 
 def reference_hashes(bases):
     """Stream references with ripgrep; large compiled geometry JSON never enters Python memory."""
+    return reference_matches(bases, [r'\b[0-9a-f]{64}\b'])
+
+
+def reference_matches(bases, patterns, *, literal=False, excluded=()):
     files = []
     for base in bases:
         root = ROOT/base
@@ -61,7 +67,7 @@ def reference_hashes(bases):
                           if (folder/name).relative_to(ROOT).as_posix() not in REFERENCE_EXCLUSIONS]
             for name in names:
                 path = folder/name
-                if path.suffix not in REFERENCE_SUFFIXES:
+                if path.suffix not in REFERENCE_SUFFIXES or path in excluded:
                     continue
                 # Mix completion receipts contain their own cache key. External mixing
                 # references live in the production's audio direction and output records.
@@ -73,10 +79,14 @@ def reference_hashes(bases):
                 if path.is_file():
                     files.append(str(path))
     result = set()
+    command = ['rg', '--no-config', '--text', '--no-filename', '--only-matching']
+    if literal:
+        command.append('--fixed-strings')
+    for pattern in patterns:
+        command.extend(['-e', pattern])
     for start in range(0, len(files), 128):
-        command = ['rg', '--no-config', '--text', '--no-filename', '--only-matching',
-                   r'\b[0-9a-f]{64}\b', '--'] + files[start:start+128]
-        process = subprocess.run(command, capture_output=True, text=True)
+        args = command + ['--'] + files[start:start+128]
+        process = subprocess.run(args, capture_output=True, text=True)
         if process.returncode not in {0, 1}:
             raise RuntimeError('Reference scan failed; cleanup skipped: ' + process.stderr)
         result.update(process.stdout.splitlines())
@@ -119,7 +129,7 @@ def candidates(older_hours, only_keys=None):
     protected = referenced_keys()
     return [folder for folder in result if folder.name not in protected]
 
-def qa_candidates(older_hours=168, *, obsolete_only=False):
+def qa_candidates(older_hours=168, *, obsolete_only=False, source_media=None):
     """Only paired compressed images produced by qa_images; all external references pin them."""
     root = ROOT/'work/qa-images'
     if root.is_symlink():
@@ -136,6 +146,8 @@ def qa_candidates(older_hours=168, *, obsolete_only=False):
             source = Path(data.get('source_path', ''))
             if source.parent == root:
                 derived_sources.add(source.stem)
+            if source_media is not None and source != source_media:
+                continue
             if marker.stat().st_mtime >= cutoff:
                 continue
             image = Path(data['qa_path'])
@@ -162,13 +174,153 @@ def qa_candidates(older_hours=168, *, obsolete_only=False):
     return [path for marker, image, digest in result if not {marker.stem, digest} & refs
             for path in (image, marker)]
 
-def cleanup(older_hours=720, apply=False, only_keys=None, task=None, pressure=False, *, automatic=False):
+
+def verified_publication(receipt, exported):
+    """Bind the exact local film to the publication already verified in the topic register."""
+    from mechanical_video_next.topic_selection import publication_source
+
+    exported = ROOT / exported
+    if (exported.suffix != '.mp4' or exported != exported.resolve() or not exported.is_file()
+            or not exported.is_relative_to(ROOT / 'output')):
+        raise ValueError('Publication cleanup requires a regular MP4 under output/')
+    event = json.loads((ROOT / receipt).read_text())
+    register = json.loads((ROOT / 'docs/topics/register.json').read_text())
+    uploaded = filehash(exported)
+    fields = ('platform', 'video_id', 'title', 'published_at', 'evidence')
+    if (not isinstance(event, dict) or event.get('uploaded_sha256') != uploaded
+            or not all(isinstance(event.get(key), str) and event[key].strip() for key in fields)):
+        raise ValueError('Publication receipt does not match the local MP4')
+    evidence = publication_source(event['platform'], event['evidence'], root=ROOT)
+    evidence_sha = filehash(evidence)
+    for topic in register['topics']:
+        if topic['id'] != event.get('topic'):
+            continue
+        history = topic.get('history', [])
+        if (any(row['stage'] in {'formal_candidate', 'revised_candidate'}
+                and row.get('media_sha256') == uploaded for row in history)
+                and any(row['stage'] == 'published' and row.get('candidate_match') == 'verified'
+                        and row.get('uploaded_sha256') == uploaded and row.get('evidence_sha256') == evidence_sha
+                        and all(row.get(key) == event[key] for key in fields) for row in history)):
+            return exported, uploaded
+    raise ValueError('Publication receipt is missing a verified match in the topic register')
+
+
+def read_review(path):
+    if path.is_symlink() or not path.is_file():
+        return {}
+    try:
+        row = json.loads(path.read_text())
+    except (OSError, ValueError):
+        return {}
+    return row if isinstance(row, dict) else {}
+
+
+def publication_candidates(exported, uploaded, owned):
+    if (exported.parent / '.protected').exists():
+        return {}
+    planned = {path: 'obsolete QA derivative of the published film'
+               for path in qa_candidates(obsolete_only=True, source_media=exported)}
+    final = read_review(exported.with_suffix('.mechanics.json'))
+    if (final.get('media', {}).get('sha256') != uploaded or final.get('preview') is not False
+            or final.get('technical_status') != 'PASS'):
+        return planned
+
+    # Treat one full preview as evidence. Only remove additional byte-identical copies.
+    copies = {}
+    for candidate in sorted(exported.parent.glob('*-preview-*.mp4')):
+        if candidate.is_symlink() or not candidate.is_file() or candidate == exported:
+            continue
+        marker = candidate.with_suffix('.mechanics.json')
+        review = read_review(marker)
+        media = review.get('media', {})
+        if (review.get('preview') is True and review.get('technical_status') == 'PASS'
+                and review.get('edit_sha256') and review['edit_sha256'] == final.get('edit_sha256')
+                and all(review.get(key) in {None, 'UNKNOWN'} for key in (
+                    'independent_acceptance', 'continuous_viewing', 'perceptual_listening'))
+                and media.get('filename') == candidate.name and media.get('sha256') == filehash(candidate)):
+            copies.setdefault(media['sha256'], []).append((candidate, marker))
+
+    duplicates = {sha: entries for sha, entries in copies.items() if len(entries) > 1}
+    if duplicates:
+        names = [path.name for entries in duplicates.values() for path, _ in entries]
+        used = reference_matches((*REFERENCE_BASES, 'work/qa-images'), [*duplicates, *names], literal=True,
+                                 excluded={marker for entries in duplicates.values() for _, marker in entries})
+        for sha, entries in duplicates.items():
+            if sha not in used:
+                for candidate, _ in entries[1:]:
+                    if candidate.name not in used:
+                        planned[candidate] = 'byte-identical duplicate of a retained preview for the published edit'
+
+    picture_hashes = {row.get('picture_sha256') for row in final.get('intervals', [])}
+    frames_by_key = {}
+    receipts = set()
+    for folder in owned.iterdir() if owned.is_dir() else ():
+        if (folder.is_symlink() or not re.fullmatch(r'[0-9a-f]{64}', folder.name)
+                or any((folder / name).exists() for name in ('.lock', '.protected'))):
+            continue
+        progress = folder / 'render-progress.json'
+        binding = read_review(progress)
+        attempt = binding.get('attempt', '')
+        media = binding.get('binding', {}).get('media', {})
+        shot, count = media.get('shot'), media.get('frames')
+        if (not isinstance(attempt, str) or not re.fullmatch(r'blender-[0-9]+-[0-9a-f]{32}', attempt)
+                or type(shot) is not int or shot < 0 or type(count) is not int or count < 1
+                or binding['binding'].get('step') != 1 or digest(media) != folder.name
+                or (folder / attempt).is_symlink()):
+            continue
+        result = folder / attempt / 'result.json'
+        picture = folder / f'shot-{shot}.mp4'
+        directory = picture.with_suffix('')
+        if (read_review(result).get('status') != 'PASS' or directory.is_symlink() or not directory.is_dir()
+                or picture.is_symlink() or not picture.is_file() or filehash(picture) not in picture_hashes):
+            continue
+        frames = [path for path in directory.glob('*.jpg') if not path.is_symlink() and path.is_file()
+                  and re.fullmatch(r'[0-9]{5}', path.stem) and int(path.stem) < count
+                  and path.stat().st_mtime_ns <= result.stat().st_mtime_ns]
+        if frames:
+            frames_by_key[folder.name] = frames
+            receipts.update([progress, result, folder / attempt / 'stdout.log', folder / attempt / 'stderr.log'])
+    if frames_by_key:
+        used = reference_matches((*REFERENCE_BASES, 'work/qa-images'), [r'\b[0-9a-f]{64}\b'], excluded=receipts)
+        for key, frames in frames_by_key.items():
+            if key not in used:
+                local_names = reference_matches(((owned / key).relative_to(ROOT),),
+                                                [r'\b[0-9]{5}\.jpg\b'], excluded=receipts)
+                planned.update({path: 'consumed temporary frame with retained verified shot and film'
+                                for path in frames if path.name not in local_names and filehash(path) not in used})
+    return planned
+
+
+def cleanup(older_hours=720, apply=False, only_keys=None, task=None, pressure=False, *, automatic=False,
+            publication_receipt=None, exported=None, work_dir=None):
     """Serialize with production and retain locks, handoff references and failed work."""
     rows = []
-    with production_lock():
+    if automatic and publication_receipt is None and exported is None and work_dir is None:
+        return rows
+    if (publication_receipt is not None or exported is not None or work_dir is not None) and (
+            not automatic or publication_receipt is None or exported is None):
+        raise ValueError('Use automatic cleanup with both a publication receipt and its local MP4')
+    with production_lock(), ExitStack() as locks:
         planned = [] if automatic else candidates(older_hours, only_keys)
+        reasons = {}
         if automatic:
-            planned = qa_candidates(obsolete_only=True)
+            from mechanical_video_next.workflow import lock
+
+            exported, uploaded = verified_publication(publication_receipt, exported)
+            owned = ROOT / work_dir if work_dir else (
+                ROOT / 'work' / exported.parent.relative_to(ROOT / 'output') / 'episode')
+            if owned != owned.resolve() or not owned.is_relative_to(ROOT / 'work') or owned == ROOT / 'work':
+                raise ValueError('Publication cleanup work directory must be below work/')
+            if owned.is_dir():
+                if (owned / '.episode.lock').is_symlink():
+                    raise ValueError('Refuse symlink episode lock')
+                locks.enter_context(lock(owned / '.episode.lock'))
+            output_lock = ROOT / 'work/episode-locks' / digest(str(exported.parent))
+            if output_lock.is_symlink() or output_lock.parent.is_symlink():
+                raise ValueError('Refuse symlink export lock')
+            locks.enter_context(lock(output_lock))
+            reasons = publication_candidates(exported, uploaded, owned)
+            planned = list(reasons)
         elif only_keys is None:
             planned += qa_candidates()
         # Legacy entries have no reliable task ownership: task filtering must fail closed.
@@ -191,13 +343,18 @@ def cleanup(older_hours=720, apply=False, only_keys=None, task=None, pressure=Fa
         for p in planned:
             if p.is_symlink() or any((ROOT/parent).is_symlink() for parent in p.relative_to(ROOT).parents):
                 raise ValueError('Refuse symlink ancestor')
+        if automatic and planned and filehash(exported) != uploaded:
+            raise ValueError('Published local MP4 changed during cleanup planning')
         audit = ROOT/'work/cleanup-reports'/str(time.time_ns())
-        save_audit = apply and bool(planned) and not automatic
+        save_audit = apply and bool(planned)
         if save_audit:
             audit.mkdir(parents=True)
             (audit/'plan.json').write_text(json.dumps([str(p.relative_to(ROOT)) for p in planned]))
+            if automatic:
+                writejson(audit/'publication.json', {'receipt': str(publication_receipt),
+                                                    'export': str(exported), 'uploaded_sha256': uploaded})
         for p in planned:
-            row = {'path':str(p.relative_to(ROOT)), 'bytes':(treebytes(p) if p.is_dir() else p.stat().st_size), 'delete':False, 'reason':('obsolete QA derivative with verified source' if automatic else 'unreferenced completed regenerable cache'), 'lifecycle':('OBSOLETE' if automatic else 'REUSABLE')}
+            row = {'path':str(p.relative_to(ROOT)), 'bytes':(treebytes(p) if p.is_dir() else p.stat().st_size), 'delete':False, 'reason':reasons.get(p, 'unreferenced completed regenerable cache'), 'lifecycle':('OBSOLETE' if automatic else 'REUSABLE')}
             if apply:
                 row['deleted_bytes'] = 0
                 row['deleted_files'] = 0
@@ -346,11 +503,13 @@ def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--older-hours',type=float,default=720)
     ap.add_argument('--apply',action='store_true',help='Apply to reviewed --only-key entries or an explicit cache operation')
-    ap.add_argument('--auto',action='store_true',help='Remove unreferenced obsolete QA derivatives backed by a verified source')
+    ap.add_argument('--auto',action='store_true',help='Clean proven derivatives of an exact verified publication')
     ap.add_argument('--npm-cache-only', action='store_true',
                     help='Explicit disposable npm download cache only; leaves node_modules and media intact')
     ap.add_argument('--archive-composition', help='Cache key whose exact decoded export replaces its duplicate video')
     ap.add_argument('--export', type=Path, help='Protected identical MP4 under output/')
+    ap.add_argument('--publication-receipt', type=Path, help='Publication receipt recorded in the topic register')
+    ap.add_argument('--work-dir', type=Path, help='Existing episode work directory for publication cleanup')
     ap.add_argument('--only-key', action='append', default=None,
                     help='Restrict eligible entries to this SHA256 key; repeat for multiple keys. Age, completion, locks, protections and references still apply')
     ap.add_argument('--dry-run', action='store_true')
@@ -362,6 +521,9 @@ def main():
     if args.older_hours<0: ap.error('Age must be nonnegative')
     if args.auto and (args.only_key or args.task or args.archive_composition or args.npm_cache_only):
         ap.error('--auto cannot be combined with an explicit cache selection')
+    if (args.publication_receipt or args.work_dir or (args.auto and args.export)) and (
+            not args.auto or not args.publication_receipt or not args.export):
+        ap.error('Publication cleanup requires --auto --publication-receipt RECEIPT --export MP4')
     if args.apply and not (args.dry_run or args.auto or args.only_key or args.archive_composition or args.npm_cache_only):
         ap.error('Review a dry run, then select confirmed obsolete entries with --only-key or use --auto')
     try:
@@ -374,12 +536,18 @@ def main():
         else:
             rows = (cleanup_npm_cache(args.apply and not args.dry_run) if args.npm_cache_only else
                     cleanup(args.older_hours, (args.apply or args.auto) and not args.dry_run,
-                            args.only_key, args.task, args.pressure, automatic=args.auto))
-    except RuntimeError as exc:
+                            args.only_key, args.task, args.pressure, automatic=args.auto,
+                            publication_receipt=args.publication_receipt, exported=args.export if args.auto else None,
+                            work_dir=args.work_dir))
+    except (RuntimeError, OSError, ValueError, KeyError, TypeError) as exc:
+        if not args.auto and not isinstance(exc, RuntimeError):
+            raise
         print(json.dumps({'status':'SKIPPED', 'reason':str(exc), 'deleted_bytes':0}))
         return
     if args.report:
-        print(json.dumps({'status':'APPLIED' if (args.apply or args.auto) and not args.dry_run else 'DRY_RUN',
+        status = ('SKIPPED' if args.auto and not args.publication_receipt
+                  else 'APPLIED' if (args.apply or args.auto) and not args.dry_run else 'DRY_RUN')
+        print(json.dumps({'status':status,
                           'candidates':len(rows), 'candidate_bytes':sum(r['bytes'] for r in rows),
                           'deleted_bytes':sum(r.get('deleted_bytes', 0) for r in rows),
                           'failures':[r for r in rows if 'error' in r]}))
