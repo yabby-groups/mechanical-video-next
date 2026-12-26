@@ -307,7 +307,8 @@ def production_links(store, *, as_of):
                 old = results.get(row['topic'])
                 if old is None or recorded >= timestamp(old['recorded_at']):
                     results[row['topic']] = dict(row, status=row.get('status', 'in_production'),
-                                                 origin=discovery['origin'], recorded_at=batch['recorded_at'])
+                                                 origin=discovery['origin'], recorded_at=batch['recorded_at'],
+                                                 candidate_sha256=discovery['candidate']['sha256'])
         except (ValueError, OSError, KeyError, TypeError):
             continue
     return results

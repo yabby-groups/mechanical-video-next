@@ -45,7 +45,7 @@ def add_arguments(parser):
     parser.add_argument('--offline-discovery', action='store_true',
                         help='Review saved discovery evidence without opening the browser')
     parser.add_argument('--update-topic-register', action='store_true',
-                        help='Persist verified local production links for registered topics')
+                        help='Register an evidenced new production or append its verified media revision')
     parser.add_argument('--publication-receipt', type=Path, action='append',
                         help='Record a verified publication for an existing topic')
     parser.add_argument('--refresh-discovery', action='store_true',
@@ -177,6 +177,26 @@ def compare_history(topic, history):
     return sorted(results, key=lambda row: (row['comparison'] is None, row['topic']))
 
 
+def register_new_productions(persisted, register, linked, links):
+    """Promote only a candidate bound to an actual local preview or completed cut."""
+    existing = validate_register(persisted)
+    for topic in register['topics']:
+        key = topic['id']
+        if key in existing or key not in links or key not in linked:
+            continue
+        candidate = linked[key]
+        if candidate['batch']['sha256'] != links[key].get('candidate_sha256'):
+            continue
+        for ref in topic['sources']:
+            source = dict(register['sources'][ref])
+            if source.get('kind') == 'local' and Path(source['location']).is_absolute():
+                local = Path(source['location']).resolve()
+                source['location'] = str(local.relative_to(ROOT)) if local.is_relative_to(ROOT) else ref
+            persisted['sources'].setdefault(ref, source)
+        persisted['topics'].append(dict(topic))
+    return validate_register(persisted)
+
+
 def apply_production_links(topics, links):
     changed = []
     for key in sorted(links.keys() & topics.keys()):
@@ -194,6 +214,9 @@ def apply_production_links(topics, links):
             topic['status'] = stage
         if stage == 'completed':
             topic['local_film_on'] = max(topic.get('local_film_on', ''), event['date'])
+            media = Path(link['media'].get('path', '')).resolve()
+            if media.is_file() and media.is_relative_to(ROOT) and event['date'] == topic['local_film_on']:
+                topic['local_film'] = str(media.relative_to(ROOT))
         changed.append(key)
     return changed
 
@@ -528,6 +551,8 @@ def review(args):
         from .workflow import lock
         with lock(ROOT / 'work/topic-register.lock', wait=True):
             persisted, registered = load_register(path)
+            if getattr(args, 'update_topic_register', False):
+                registered = register_new_productions(persisted, register, linked, productions)
             changed = apply_production_links(registered, productions)
             publications = [record_publication(registered, receipt, cutoff) for receipt in receipts]
             if changed or any(publications):

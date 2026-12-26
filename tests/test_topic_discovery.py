@@ -149,6 +149,24 @@ class TopicDiscoveryTest(unittest.TestCase):
         self.assertIn('kettle', result['discovery']['research']['duplicate-kettle']['duplicate_of'])
         self.assertEqual(result['discovery']['capture']['status'], 'NOT_REQUESTED')
 
+    def test_register_only_the_new_candidate_bound_to_the_rendered_batch(self):
+        from copy import deepcopy
+        register, topics = topic_selection.load_register(topic_selection.REGISTER)
+        persisted = deepcopy(register)
+        new = dict(topics['kettle'], id='my-new-valve', name='阀门', status='candidate', history=[])
+        register['topics'].append(new)
+        key = new['id']
+        linked = {key: {'batch': {'sha256': 'v1'}}}
+        links = {key: dict(candidate_sha256='another', recorded_at=self.now.isoformat(),
+                           timeline=dict(sha256='timeline'), media=dict(sha256='preview'))}
+        promote = lambda: topic_selection.register_new_productions(persisted, register, linked, links)
+        self.assertNotIn(key, promote())
+        links[key]['candidate_sha256'] = 'v1'
+        self.assertEqual(topic_selection.apply_production_links(promote(), links), [key])
+        self.assertEqual(topic_selection.apply_production_links(promote(), links), [])
+        self.assertEqual(promote()[key]['status'], 'in_production')
+        self.assertEqual(len(promote()[key]['history']), 1)
+
     def test_recent_douyin_works_distinguishes_video_from_search_and_other_platforms(self):
         work = dict(platform='douyin', type='peer_work', freshness='CURRENT',
                     url='https://www.douyin.com/video/123', published_at=self.now.isoformat())
