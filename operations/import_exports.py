@@ -424,7 +424,7 @@ def account_batches(directory):
 
 
 def retention_data(directory, works):
-    header = ("平台作品号", "项目作品号", "导出时间", "时间", "留存", "同类作品", "导出SHA-256", "源表行")
+    header = ("平台作品号", "项目作品号", "导出时间", "时间", "留存", "同类作品", "导出SHA-256", "源表行", "platform")
     rows, batches = [], []
     for path in sorted(directory.glob("dy-*-retention.xlsx")):
         match = re.fullmatch(r"dy-(\d+)-retention\.xlsx", path.name)
@@ -443,7 +443,8 @@ def retention_data(directory, works):
                 if all(key in values for key in ("时间", "留存", "同类作品")):
                     if values["时间"] is not None:
                         rows.append((work_id, assigned["project_work_id"], provenance["observed_at"],
-                                     values["时间"], values["留存"], values["同类作品"], provenance["source_sha256"], line))
+                                     values["时间"], values["留存"], values["同类作品"], provenance["source_sha256"],
+                                     line, "douyin"))
                 elif {"完播率", "5s完播率"} <= values.keys():
                     batches.append({
                         "platform": "douyin", **provenance, "platform_source": DOUYIN_DETAIL + work_id,

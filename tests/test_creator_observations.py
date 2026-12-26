@@ -10,9 +10,26 @@ from zoneinfo import ZoneInfo
 
 from mechanical_video_next import operations_archive
 from operations.import_exports import channel_daily_sources
+from operations.diagnose import account_window
 
 
 class CreatorObservationTests(unittest.TestCase):
+    def test_account_window_separates_snapshot_totals_from_attribution(self):
+        data = [['日期', '吸粉量', '脱粉量', '总粉丝量'], ['2026-12-25', 3, 0, 101], ['2026-12-24', 1, 2, 98]]
+        sheet = dict(platform='douyin', window_start='2026-12-24', window_end='2026-12-25',
+                     sheets=dict(Sheet1=data))
+        totals = account_window(sheet)
+        self.assertEqual((totals['粉丝净增'], totals['期末粉丝']), (2, 101))
+        self.assertIsNone(totals['收益原值'])
+        data[2][2] = None
+        self.assertNotIn('粉丝净增', account_window(sheet))
+        data[2][0] = data[1][0]
+        self.assertFalse(account_window(sheet)['window_complete'])
+        note = dict(platform='xiaohongshu', sheets={
+            '账号总体观看数据': [['指标', '数值'], ['观看', 16], ['观看环比(%)', 5]],
+            '观看趋势': [['日期', '数值'], ['2026-12-25', 16]]})
+        self.assertEqual(account_window(note), {'观看': 16, '收益原值': None})
+
     def test_browser_capture_imports_a_new_timestamped_batch(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

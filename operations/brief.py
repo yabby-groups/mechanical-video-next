@@ -1,9 +1,10 @@
 """Restore a small producer brief from the latest independent platform observations."""
+import csv
 import json
 from pathlib import Path
 import re
 
-from .diagnose import COUNT_FIELDS, summarize
+from .diagnose import COUNT_FIELDS, account_window, summarize
 
 
 def restore(root: Path, *, as_of=None):
@@ -29,8 +30,12 @@ def restore(root: Path, *, as_of=None):
                 warnings.append({'source': path.name, 'error': str(exc)})
 
     # Read dated tables newest first. Never blend a detail, export and account window.
+    id_platforms = {}
     for source, batch in batches('work-rows'):
         key, works = batch['platform'], batch.get('works') or []
+        for work in works:
+            if identifier := work.get('platform_work_id'):
+                id_platforms.setdefault(str(identifier), set()).add(key)
         item = platforms[key]
         if item.get('export') or not works or batch.get('source_view', '').startswith('单篇'):
             continue
@@ -53,12 +58,39 @@ def restore(root: Path, *, as_of=None):
         if all(platforms.values()):
             break
 
+    # A point on a viewer curve is separate from five-second completion in the export.
+    for path in sorted(observations.glob('????-??-??*-retention.csv'), reverse=True):
+        if path.name[:10] > last:
+            continue
+        try:
+            samples = {}
+            with path.open(encoding='utf-8-sig') as stream:
+                for row in csv.DictReader(stream):
+                    stamp, point = row['导出时间'], row['时间']
+                    if stamp[:10] > last or point not in {'00:02', '00:05', '00:15'}:
+                        continue
+                    # Older exports lack the platform column. Resolve only a unique
+                    # cross-reference, never infer a platform from an ID's format.
+                    matches = id_platforms.get(row['平台作品号'], set())
+                    platform = row.get('platform') or (next(iter(matches)) if len(matches) == 1 else None)
+                    key = (platform, row['平台作品号'], stamp, row['导出SHA-256'])
+                    points = samples.setdefault(key, dict(id=key[1], work=row.get('项目作品号'),
+                                                         observed_at=stamp, points={}))
+                    points['points'][point] = [row['留存'], row.get('同类作品')]
+            for (platform, *_), sample in samples.items():
+                if platform in platforms and platforms[platform].get('curve_source', path.name) == path.name:
+                    platforms[platform]['curve_source'] = path.name
+                    platforms[platform].setdefault('curves', []).append(sample)
+        except (OSError, KeyError, TypeError, csv.Error, UnicodeError) as exc:
+            warnings.append({'source': path.name, 'error': str(exc)})
+
     for source, batch in batches('account'):
         item = platforms[batch['platform']]
         if item.get('account_source') and item['account_source'] != source:
             continue
         item['account_source'] = source
         info = {k: batch.get(k) for k in ('window_start', 'window_end', 'observed_at', 'source_view')}
+        info['totals'] = account_window(batch)
         info['latest_rows'] = {}
         for name, sheet in batch.get('sheets', {}).items():
             if not isinstance(sheet, list) or len(sheet) < 2:
@@ -70,14 +102,35 @@ def restore(root: Path, *, as_of=None):
             else:
                 info['latest_rows'][name] = sheet[:6]
         item.setdefault('account_windows', []).append(info)
+
+    # A fall-back daily export retains its own source date. It is not a new observation.
+    for path in sorted(observations.glob('????-??-??*-account-daily.csv'), reverse=True):
+        if path.name[:10] > last:
+            continue
+        try:
+            with path.open(encoding='utf-8-sig') as stream:
+                for row in csv.DictReader(stream):
+                    item = platforms.get(row.get('platform'))
+                    if item is None or 'account_windows' in item:
+                        continue
+                    previous = item.get('last_archived_day', {}).get('platform_date_asia_shanghai', '')
+                    if previous < row.get('platform_date_asia_shanghai', '') <= last:
+                        item['last_archived_day'] = dict(row, source=str(path.relative_to(root)))
+        except (OSError, TypeError, csv.Error, UnicodeError) as exc:
+            warnings.append({'source': path.name, 'error': str(exc)})
+
+    seen_comments = set()
     for source, batch in batches('comments'):
         item = platforms[batch['platform']]
-        if item.get('comment_source') and item['comment_source'] != source:
+        identifier = (batch['platform'], batch.get('platform_work_id') or batch.get('project_work_id'))
+        if identifier in seen_comments or len(item.get('comments', [])) >= 8:
             continue
-        item['comment_source'] = source
-        item.setdefault('comments', []).append(dict(id=batch.get('platform_work_id'),
-                                                   observed_at=batch.get('observed_at'),
-                                                   visible=len(batch.get('comments', []))))
+        seen_comments.add(identifier)
+        item.setdefault('comment_source', source)
+        texts = [str(c.get('text') or '')[:90] for c in batch.get('comments', []) if isinstance(c, dict)]
+        examples = [c for c in texts if len(re.sub(r'\[[^\]]+\]|\s', '', c)) >= 3]
+        item.setdefault('comments', []).append(dict(id=identifier[1], source=source,
+                observed_at=batch.get('observed_at'), visible=len(texts), examples=examples[:2]))
 
     def lines(name):
         path = archive / name

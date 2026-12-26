@@ -4,6 +4,7 @@ import argparse
 import json
 import re
 from collections import defaultdict
+from datetime import date
 from decimal import Decimal
 from pathlib import Path
 
@@ -82,6 +83,47 @@ def seconds(value):
     return float(match[1]) if match else None
 
 
+def revenue(metrics):
+    """Keep original units and settlement scope. Missing is not zero."""
+    return {name: value for name, value in metrics.items()
+            if re.search(r'收益|收入|结算金额', name) and value not in ('', '-', '--', None)} or None
+
+
+def account_window(batch):
+    """Never add attributed follows from individual works to infer account net growth."""
+    sheets = batch.get('sheets', {})
+    if batch['platform'] == 'xiaohongshu':
+        # Headline totals and trends in the same export must not be added together.
+        totals = {name: value for title, rows in sheets.items() if title.startswith('账号总体')
+                  for name, value in rows[1:] if '环比' not in name}
+        return dict(totals, 收益原值=revenue(totals))
+    if batch['platform'] != 'douyin':
+        return {}
+    rows = sheets.get('Sheet1') or []
+    if not rows or not rows[0] or rows[0][0] != '日期':
+        return {}
+    try:
+        start, stop = (date.fromisoformat(batch[key]) for key in ('window_start', 'window_end'))
+        dates = [date.fromisoformat(str(row[0])[:10]) for row in rows[1:]]
+    except (ValueError, TypeError, KeyError, IndexError):
+        return {}
+    expected = (stop - start).days + 1
+    if not dates or len(dates) != expected or len(set(dates)) != expected or min(dates) != start or max(dates) != stop:
+        return {'window_complete': False}
+    daily = [dict(zip(rows[0], row)) for row in rows[1:]]
+    result = {'window_complete': True, 'days': len(daily)}
+    for field in ('总播放量', '总点赞量', '总评论量', '总分享量', '投稿量', '吸粉量', '脱粉量'):
+        if field in rows[0]:
+            cells = [count(row, field) for row in daily]
+            result[field] = sum(cells) if None not in cells else None
+    if '总粉丝量' in rows[0]:
+        result['期末粉丝'] = count(daily[dates.index(stop)], '总粉丝量')
+    if result.get('吸粉量') is not None and result.get('脱粉量') is not None:
+        result['粉丝净增'] = result['吸粉量'] - result['脱粉量']
+    result['收益原值'] = [dict(日期=row['日期'], **r) for row in daily if (r := revenue(row))] or None
+    return result
+
+
 def summarize(platform, work, observed_at, rate_unit=None):
     metrics = work["metrics_original"]
     denominator, *fields = COUNT_FIELDS[platform]
@@ -101,6 +143,7 @@ def summarize(platform, work, observed_at, rate_unit=None):
         "当行观看数": views,
         "曝光": count(metrics, "曝光"),
         "脱粉": count(metrics, "脱粉"),
+        "收益原值": revenue(metrics),
         "平均观看秒数": seconds(metric(metrics, "平均播放时长", "平均观看时长", "人均观看时长")[1]),
     }
     for label, aliases in RATE_FIELDS.items():
