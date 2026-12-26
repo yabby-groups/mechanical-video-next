@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-26",
   "operations_as_of": "2026-12-20",
   "applications": [
     "工业制造",
@@ -526,6 +526,144 @@
       "title": "田宫 TT-02 手册第 19 页",
       "location": "https://www.tamiya.com/cms/english/rc/rcmanual/tt02.pdf#page=19",
       "finding": "540 马达、70T 大齿轮配置中，22T 用 G 孔、总减速比 8.27:1，23T 用 H 孔、总减速比 7.91:1。"
+    },
+    "signal-f6c07c43ac9492f8ab5b5396": {
+      "kind": "url",
+      "title": "中国海上风电占全球一半以上",
+      "location": "https://creator.douyin.com/creator-micro/home",
+      "finding": "创作者首页创作推荐 · 热点榜单显示热度"
+    },
+    "signal-41e25c4ec9ec394a9057bf45": {
+      "kind": "url",
+      "title": "风力发电机为什么会停止转动",
+      "location": "https://www.douyin.com/search/%E9%A3%8E%E5%8A%9B%E5%8F%91%E7%94%B5%E6%9C%BA%E4%B8%BA%E4%BB%80%E4%B9%88%E5%81%9C%E8%BD%AC",
+      "finding": "公开综合检索结果内相关搜索建议"
+    },
+    "signal-18e91da846c57d6a8066d657": {
+      "kind": "url",
+      "title": "大风天风力发电机为什么不转？",
+      "location": "https://www.douyin.com/video/7663083196069743914",
+      "finding": "作品详情和作者卡的当前值。可见评论仅简短确认。"
+    },
+    "signal-e7b4cb8d4ba48e2fea42e6d6": {
+      "kind": "local",
+      "title": "分享设备原理知识",
+      "location": "output/operations/topic-discovery/batches/213647b1c934e96f6389803faabaa924f546b461df2f357480963da20df3b655.json",
+      "finding": "附件图像核验。补证前次转录。状态栏 09:10，实际截图日期 UNKNOWN。排序按本图。"
+    },
+    "signal-31960cf5498880ad5cb6bc87": {
+      "kind": "local",
+      "title": "聊聊机械小知识",
+      "location": "output/operations/topic-discovery/batches/213647b1c934e96f6389803faabaa924f546b461df2f357480963da20df3b655.json",
+      "finding": "附件图像核验。补证前次转录。状态栏 09:10，实际截图日期 UNKNOWN。排序按本图。"
+    },
+    "signal-391773b27dfdac8e667a66a0": {
+      "kind": "url",
+      "title": "抖音站内跳枪搜索结果",
+      "location": "https://www.douyin.com/search/%E5%8A%A0%E6%B2%B9%E6%9E%AA%20%E8%87%AA%E5%8A%A8%E8%B7%B3%E6%9E%AA?type=video",
+      "finding": "当天搜索结果，未确认卡片数字口径"
+    },
+    "signal-f08b7f5575ce331d0d32d889": {
+      "kind": "url",
+      "title": "加油枪是如何知道油加满的？自动跳枪又是什么原理？",
+      "location": "https://www.bilibili.com/video/BV1ScwnzFEPa/",
+      "finding": "公开原页，2026-03-13，累计显示值"
+    },
+    "signal-f867630b2d226b5d7bf7211b": {
+      "kind": "url",
+      "title": "加油枪跳枪的机械奥秘",
+      "location": "https://www.bilibili.com/video/BV1AwkRzUEaf/",
+      "finding": "公开原页，2026-12-08，累计显示值"
+    },
+    "signal-21f93abdb0020ec0f20ab3a3": {
+      "kind": "url",
+      "title": "为什么空油箱加油，也会跳枪？",
+      "location": "https://www.bilibili.com/video/BV1yW4y1V75T/",
+      "finding": "公开原页，2023-01-03，累计显示值"
+    },
+    "signal-f3c29b6fa5d9c7d21610abd7": {
+      "kind": "url",
+      "title": "How a Gas Nozzle Stops the Fuel",
+      "location": "https://www.youtube.com/watch?v=WznSaETrycE",
+      "finding": "公开原页，页面显示约一个月，累计显示值"
+    },
+    "signal-a286186433911baa7213e561": {
+      "kind": "url",
+      "title": "科普说《暖气片摸了几十年，你真的知道它是怎么工作的吗？》",
+      "location": "https://www.douyin.com/video/7721075211352739087",
+      "finding": "室内熟悉物件引出供热系统。约 2.99 / 5.45 / 9.44 秒实帧及可见评论。"
+    },
+    "signal-7db3620537a35bc0d50b3c2f": {
+      "kind": "url",
+      "title": "家装拆解所《暖气片里的水，到底是怎么走的？》",
+      "location": "https://www.douyin.com/video/7720659898123472155",
+      "finding": "同类普通对照。可见并联水道，播放器时间定位不可靠。"
+    },
+    "signal-ebf9580cd51844b7393173cb": {
+      "kind": "url",
+      "title": "金旗舰暖通小助手《装了温控阀，暖气还是不热？正确调节方法来了》",
+      "location": "https://www.douyin.com/video/7719042204781530395",
+      "finding": "约 3.54 / 5.52 / 9.46 秒实帧，口播使用误区。"
+    },
+    "signal-d45ab83b2c7e5b25b36ead20": {
+      "kind": "url",
+      "title": "山河筑记《这样的技术你学会了吗》",
+      "location": "https://www.douyin.com/video/7721259825941728548",
+      "finding": "低粉高互动钢轨接头。约 2.31 / 6.81 / 9.23 秒实帧，拆去夹板仍能找回原位置。"
+    },
+    "signal-cb542bfc8b7c2c3aab732f1f": {
+      "kind": "url",
+      "title": "科普说 北方气温明明零下了，为什么却冻不住自来水？",
+      "location": "https://www.douyin.com/video/7722183695527890214",
+      "finding": "同作者作品页相邻普通对照，未取得可靠发布日期。"
+    },
+    "signal-cdaa26a929e373c745d92e78": {
+      "kind": "url",
+      "title": "科普说 为啥男生都拒绝不了高端显卡？看完内部结构懂了",
+      "location": "https://www.douyin.com/video/7720285886608313651",
+      "finding": "同作者作品页相邻普通对照，未取得可靠发布日期。"
+    },
+    "signal-e32dca77a54c551ef7359f59": {
+      "kind": "url",
+      "title": "山河筑记 为什么工人要加热三角形来矫正弯曲的钢梁?",
+      "location": "https://www.douyin.com/video/7722078195888966950",
+      "finding": "同作者作品页相邻普通对照，未取得可靠发布日期。"
+    },
+    "signal-a966b7ea188ebca80207368c": {
+      "kind": "url",
+      "title": "山河筑记 为什么这座桥能感受到你的重量，却感受不到一艘1000吨的船?",
+      "location": "https://www.douyin.com/video/7719088125426797860",
+      "finding": "同作者作品页相邻普通对照，未取得可靠发布日期。"
+    },
+    "signal-4caec5a70d8cca3415201411": {
+      "kind": "url",
+      "title": "苹果糖成新晋热门甜品",
+      "location": "https://creator.douyin.com/creator-micro/creator-count/arithmetic-index/hot",
+      "finding": "抖音创作中心网页实时榜"
+    },
+    "signal-adaada0ebd0c9bf203ffb2fa": {
+      "kind": "url",
+      "title": "糖葫芦一进屋，为什么就化了？",
+      "location": "https://www.douyin.com/video/7698744634050186505",
+      "finding": "旧同题科普，2026-10-20 21:41。"
+    },
+    "signal-997e57978277bbb922d6417b": {
+      "kind": "url",
+      "title": "一口糖葫芦，为什么先听见“咔嚓”？",
+      "location": "https://www.bilibili.com/video/BV1gPCqz7EKc/",
+      "finding": "B 站作品页，2026-12-09 19:00。"
+    },
+    "signal-41f7c41d7a6fee7748ab7395": {
+      "kind": "url",
+      "title": "诡秘 我就吃一串冰糖葫芦",
+      "location": "https://www.bilibili.com/video/BV18oyfz5EGu/",
+      "finding": "B 站作品页，2026-11-24 16:14，播放保留展示精度。"
+    },
+    "signal-13fc2eb18db89fc33d70eb0d": {
+      "kind": "url",
+      "title": "糖葫芦返潮",
+      "location": "https://www.douyin.com/search/%E7%B3%96%E8%91%AB%E8%8A%A6%E8%BF%94%E6%BD%AE",
+      "finding": "网页搜索可见商户反复谈发黏、塌糖，另有消费者询问预制糖衣；计数不可当作播放。"
     }
   },
   "future": [
@@ -4265,6 +4403,206 @@
       ],
       "local_film": "output/tt02-gear-pair/遥控车换一颗齿.mp4",
       "local_film_on": "2026-12-20"
+    },
+    {
+      "id": "offshore-wind-pitch",
+      "name": "海上风机变桨",
+      "aliases": [],
+      "status": "in_production",
+      "question": "海上风机遇到大风，怎么反倒可能停下来？",
+      "applications": [
+        "工业制造",
+        "工程建筑"
+      ],
+      "principles": [
+        "精密控制",
+        "运动转换",
+        "流体机械"
+      ],
+      "sources": [
+        "signal-f6c07c43ac9492f8ab5b5396",
+        "signal-41e25c4ec9ec394a9057bf45",
+        "signal-18e91da846c57d6a8066d657",
+        "signal-e7b4cb8d4ba48e2fea42e6d6",
+        "signal-31960cf5498880ad5cb6bc87"
+      ],
+      "first_discovery": "同一海面上旋转的叶轮变慢，接到可沿叶身转动的叶根",
+      "depth": [
+        "来流与翼型夹角",
+        "变桨与偏航",
+        "额定工况和切出条件"
+      ],
+      "technical_evidence": "以 IEA 15 MW 近海参考设计和美国能源部变桨原理为研究来源。",
+      "similar": [
+        {
+          "topic": "point-reyes-light",
+          "overlap": "都从远处可见的工业景观进入",
+          "new_value": "增加随风调节的叶根、气动力和功率边界"
+        }
+      ],
+      "history": [
+        {
+          "stage": "preview",
+          "date": "2026-12-07",
+          "evidence": "1a808d6c0f581bf2ac36788764a9da262309dcf9dec94afedcba56137e070c52",
+          "media_sha256": "ae234dbb8e8aaa0f3560a21b6a8f117bc52cfcf60685f2657db6616da5d30332"
+        }
+      ]
+    },
+    {
+      "id": "fuel-nozzle-autostop",
+      "name": "加油枪自动跳枪",
+      "aliases": [
+        "加油枪的小孔怎样关掉主阀？"
+      ],
+      "status": "in_production",
+      "applications": [
+        "汽车交通"
+      ],
+      "principles": [
+        "运动转换"
+      ],
+      "question": "加油枪的小孔怎样关掉主阀？",
+      "sources": [
+        "signal-391773b27dfdac8e667a66a0",
+        "signal-f08b7f5575ce331d0d32d889",
+        "signal-f867630b2d226b5d7bf7211b",
+        "signal-21f93abdb0020ec0f20ab3a3",
+        "signal-f3c29b6fa5d9c7d21610abd7"
+      ],
+      "audience": "普通原理科普受众",
+      "audience_evidence": "同场景的状态改变可能触发转述。",
+      "first_discovery": "从液面封住传感小孔追到气路和机械脱扣。",
+      "depth": [
+        "从液面封住传感小孔追到气路和机械脱扣。",
+        "加油枪的小孔怎样关掉主阀？"
+      ],
+      "technical_evidence": "同型号旁路和复位未完整核对。",
+      "production_risk": "教学几何及平台表现分开记录。",
+      "portfolio_role": "探索",
+      "similar": [],
+      "understanding_difficulty": "让首次观看者有整机参照。",
+      "history": [
+        {
+          "stage": "preview",
+          "date": "2026-12-10",
+          "evidence": "4ed5c1bf698643169c7fe140fa609d39328b4e4f27050dadd402733503750202",
+          "media_sha256": "7261f5b9ffad3524ca355f2cc4b9f5a7239628639abc9aa0c508b54c56071ebc"
+        }
+      ]
+    },
+    {
+      "id": "thermostatic-radiator-valve",
+      "name": "暖气片机械温控阀",
+      "aliases": [
+        "暖气片温控头",
+        "暖气拧到五",
+        "散热器恒温阀",
+        "TRV"
+      ],
+      "status": "in_production",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "精密控制",
+        "热交换",
+        "流体机械"
+      ],
+      "question": "暖气从三拧到五，屋里就热得快吗？",
+      "sources": [
+        "signal-a286186433911baa7213e561",
+        "signal-7db3620537a35bc0d50b3c2f",
+        "signal-ebf9580cd51844b7393173cb",
+        "signal-d45ab83b2c7e5b25b36ead20",
+        "signal-cb542bfc8b7c2c3aab732f1f",
+        "signal-cdaa26a929e373c745d92e78",
+        "signal-e32dca77a54c551ef7359f59",
+        "signal-a966b7ea188ebca80207368c"
+      ],
+      "audience": "用过暖气片、想让冷屋快点热起来的人，也包括好奇不用电怎样自动关小阀门的观众。",
+      "audience_evidence": "暖气片原理与同作者普通作品互动差别明显，阀门使用疑问可见。公开作品真实播放未知。",
+      "first_discovery": "同一个旋钮从三转到五。全开时阀口不变，原来正在节流时阀口又能变大。",
+      "depth": [
+        "同一阀座对照开度",
+        "液体、波纹管、阀杆、阀瓣和复位簧怎样构成温度反馈",
+        "厚窗帘造成局部感温误差"
+      ],
+      "technical_evidence": "原厂 K 6000-00.500 内置充液感温头与 Standard 2201-02.000 DN15 角式阀的图纸、温标与安装图，已取得两件在售证据。",
+      "production_risk": "K 家族剖面中的 Eclipse 不能代替 Standard 阀体。位移放大，具体行程及温度变化时间未知。",
+      "portfolio_role": "机械核心",
+      "understanding_difficulty": "温度目标和瞬时开度要分开，固定参照是同一阀座。",
+      "similar": [
+        {
+          "topic": "fill-valve",
+          "overlap": "无需电子控制的流量调节",
+          "new_value": "用局部温度闭环调流，提供全开与节流两种初态"
+        },
+        {
+          "topic": "kettle",
+          "overlap": "感温控制",
+          "new_value": "感温液连续推压与弹簧回程，输出是阀口大小。"
+        }
+      ],
+      "history": [
+        {
+          "stage": "preview",
+          "date": "2026-12-26",
+          "evidence": "689b65ac36389120ab2c15d3ab7e08ba820209119e80f56fce7c8e2eb5cd298d",
+          "media_sha256": "9b3c0703d8a39dedace60050861104649a901b2927cbd598c830288c65f56b84"
+        },
+        {
+          "stage": "preview",
+          "date": "2026-12-26",
+          "evidence": "f45157a3bf92969d29f508c1c53c63fe2b1ffb6a62f182d04e91051011eed09d",
+          "media_sha256": "af7e561ffc1723f40e0427c5aabe621e940456e97fe8a445cb33b6e129255b15"
+        }
+      ]
+    },
+    {
+      "id": "candy-glass",
+      "name": "糖葫芦与糖雪球的糖衣",
+      "aliases": [],
+      "status": "in_production",
+      "applications": [
+        "家居生活"
+      ],
+      "principles": [
+        "材料成形"
+      ],
+      "question": "同样用白糖，为什么一层像玻璃，一层像雪？",
+      "sources": [
+        "signal-4caec5a70d8cca3415201411",
+        "signal-adaada0ebd0c9bf203ffb2fa",
+        "signal-997e57978277bbb922d6417b",
+        "signal-41f7c41d7a6fee7748ab7395",
+        "signal-13fc2eb18db89fc33d70eb0d"
+      ],
+      "audience": "容易注意到日常细节、想知道原因的普通观众",
+      "audience_evidence": "观察范围见本批次原始信号。",
+      "first_discovery": "先摆出透明硬壳和白色糖霜，追踪同一种蔗糖形成两种结构，再看水分怎样让硬壳发黏。",
+      "depth": [
+        "同样用白糖，为什么一层像玻璃，一层像雪？",
+        "先摆出透明硬壳和白色糖霜，追踪同一种蔗糖形成两种结构，再看水分怎样让硬壳发黏。"
+      ],
+      "technical_evidence": "硬糖综述及蔗糖结晶实验支持结构和吸湿机理。画面用教学模型。",
+      "production_risk": "硬糖综述及蔗糖结晶实验支持结构和吸湿机理。画面用教学模型。",
+      "portfolio_role": "探索",
+      "similar": [
+        {
+          "topic": "light-in-water",
+          "overlap": "熟悉现象与可见状态变化",
+          "new_value": "新材料或新用途，核心因果独立"
+        }
+      ],
+      "history": [
+        {
+          "stage": "preview",
+          "date": "2026-12-10",
+          "evidence": "44ce29e1e07e77674c25022639ce25bc846d13bdda8ae8999f2dd19b1ccdd792",
+          "media_sha256": "d045a6993f177510116ffe6f05d51f401ecdf19a74cd76f9be2246e2048b0a20"
+        }
+      ]
     }
   ]
 }

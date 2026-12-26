@@ -1,0 +1,295 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-26T17:08:48+08:00",
+  "signals": [
+    {
+      "platform": "douyin",
+      "type": "peer_work",
+      "key": "7721075211352739087",
+      "original": "科普说《暖气片摸了几十年，你真的知道它是怎么工作的吗？》",
+      "url": "https://www.douyin.com/video/7721075211352739087",
+      "observed_at": "2026-12-26T08:38:45.050Z",
+      "published_at": "2026-12-20T01:55:00+08:00",
+      "credibility": "公开页原样展示。时间到分，粉丝为采样时展示值，互动不等同于播放。",
+      "scope": "室内熟悉物件引出供热系统。约 2.99 / 5.45 / 9.44 秒实帧及可见评论。",
+      "metrics": {
+        "likes": "18.2万",
+        "comments": "3218",
+        "saves": "4.9万",
+        "shares": "2.9万",
+        "views": "UNKNOWN",
+        "followers_at_observation": "16.8万",
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "platform": "douyin",
+      "type": "peer_work",
+      "key": "7720659898123472155",
+      "original": "家装拆解所《暖气片里的水，到底是怎么走的？》",
+      "url": "https://www.douyin.com/video/7720659898123472155",
+      "observed_at": "2026-12-26T08:38:44.911Z",
+      "published_at": "2026-12-18T23:03:00+08:00",
+      "credibility": "公开页原样展示。时间到分，粉丝为采样时展示值，互动不等同于播放。",
+      "scope": "同类普通对照。可见并联水道，播放器时间定位不可靠。",
+      "metrics": {
+        "likes": "43",
+        "comments": "1",
+        "saves": "17",
+        "shares": "14",
+        "views": "UNKNOWN",
+        "followers_at_observation": "37",
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "platform": "douyin",
+      "type": "peer_work",
+      "key": "7719042204781530395",
+      "original": "金旗舰暖通小助手《装了温控阀，暖气还是不热？正确调节方法来了》",
+      "url": "https://www.douyin.com/video/7719042204781530395",
+      "observed_at": "2026-12-26T08:43:05.321Z",
+      "published_at": "2026-12-14T14:26:00+08:00",
+      "credibility": "公开页原样展示。时间到分，粉丝为采样时展示值，互动不等同于播放。",
+      "scope": "约 3.54 / 5.52 / 9.46 秒实帧，口播使用误区。",
+      "metrics": {
+        "likes": "667",
+        "comments": "59",
+        "saves": "45",
+        "shares": "9",
+        "views": "UNKNOWN",
+        "followers_at_observation": "1.2万",
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "platform": "douyin",
+      "type": "peer_work",
+      "key": "7721259825941728548",
+      "original": "山河筑记《这样的技术你学会了吗》",
+      "url": "https://www.douyin.com/video/7721259825941728548",
+      "observed_at": "2026-12-26T08:42:26.406Z",
+      "published_at": "2026-12-20T13:51:00+08:00",
+      "credibility": "公开页原样展示。时间到分，粉丝为采样时展示值，互动不等同于播放。",
+      "scope": "低粉高互动钢轨接头。约 2.31 / 6.81 / 9.23 秒实帧，拆去夹板仍能找回原位置。",
+      "metrics": {
+        "likes": "9659",
+        "comments": "216",
+        "saves": "2171",
+        "shares": "687",
+        "views": "UNKNOWN",
+        "followers_at_observation": "4021",
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "platform": "douyin",
+      "type": "peer_work",
+      "key": "7722408573263072859",
+      "original": "视觉重工《一个反着的e，怎么造出打字机？》",
+      "url": "https://www.douyin.com/video/7722408573263072859",
+      "observed_at": "2026-12-26T08:43:50.827Z",
+      "published_at": "2026-12-23T16:09:00+08:00",
+      "credibility": "公开页原样展示。时间到分，粉丝为采样时展示值，互动不等同于播放。",
+      "scope": "跨题公开作品页，机械原理与熟悉的字符。",
+      "metrics": {
+        "likes": "12.5万",
+        "comments": "5638",
+        "saves": "1.8万",
+        "shares": "8634",
+        "views": "UNKNOWN",
+        "followers_at_observation": "10.0万",
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "platform": "douyin",
+      "type": "peer_work",
+      "key": "7723187344567815459",
+      "original": "科普姐说《2分钟看懂，水稻收割机是怎么完成收割、脱粒和筛选的？》",
+      "url": "https://www.douyin.com/video/7723187344567815459",
+      "observed_at": "2026-12-26T08:42:59.993Z",
+      "published_at": "2026-12-25T18:31:00+08:00",
+      "credibility": "公开页原样展示。时间到分，粉丝为采样时展示值，互动不等同于播放。",
+      "scope": "跨题公开作品页，整机长链条。",
+      "metrics": {
+        "likes": "1.9万",
+        "comments": "817",
+        "saves": "4834",
+        "shares": "2466",
+        "views": "UNKNOWN",
+        "followers_at_observation": "40.3万",
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "platform": "douyin",
+      "type": "peer_work",
+      "key": "7722630933139950889",
+      "original": "星星科普《如何做一台不用电也能工作的水锤泵》",
+      "url": "https://www.douyin.com/video/7722630933139950889",
+      "observed_at": "2026-12-26T08:42:59.426Z",
+      "published_at": "2026-12-24T09:50:00+08:00",
+      "credibility": "公开页原样展示。时间到分，粉丝为采样时展示值，互动不等同于播放。",
+      "scope": "跨题公开作品页，无电与有动力的反差。",
+      "metrics": {
+        "likes": "14.3万",
+        "comments": "2963",
+        "saves": "4.4万",
+        "shares": "1.6万",
+        "views": "UNKNOWN",
+        "followers_at_observation": "28.7万",
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "platform": "douyin",
+      "type": "peer_work",
+      "key": "7719667619612165306",
+      "original": "乡村老登《螺母接杆》",
+      "url": "https://www.douyin.com/video/7719667619612165306",
+      "observed_at": "2026-12-26T08:43:48.140Z",
+      "published_at": "2026-12-16T06:53:00+08:00",
+      "credibility": "公开页原样展示。时间到分，粉丝为采样时展示值，互动不等同于播放。",
+      "scope": "跨题公开作品页，实用工具。",
+      "metrics": {
+        "likes": "4853",
+        "comments": "127",
+        "saves": "927",
+        "shares": "84",
+        "views": "UNKNOWN",
+        "followers_at_observation": "5.1万",
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "platform": "douyin",
+      "type": "peer_work",
+      "key": "7722183695527890214",
+      "original": "科普说 北方气温明明零下了，为什么却冻不住自来水？",
+      "observed_at": "2026-12-26T08:39:35.305Z",
+      "published_at": "UNKNOWN",
+      "url": "https://www.douyin.com/video/7722183695527890214",
+      "scope": "同作者作品页相邻普通对照，未取得可靠发布日期。",
+      "credibility": "公开卡片，计数随时间变化。",
+      "metrics": {
+        "likes": "1108",
+        "views": "UNKNOWN",
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "platform": "douyin",
+      "type": "peer_work",
+      "key": "7720285886608313651",
+      "original": "科普说 为啥男生都拒绝不了高端显卡？看完内部结构懂了",
+      "observed_at": "2026-12-26T08:39:35.305Z",
+      "published_at": "UNKNOWN",
+      "url": "https://www.douyin.com/video/7720285886608313651",
+      "scope": "同作者作品页相邻普通对照，未取得可靠发布日期。",
+      "credibility": "公开卡片，计数随时间变化。",
+      "metrics": {
+        "likes": "890",
+        "views": "UNKNOWN",
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "platform": "douyin",
+      "type": "peer_work",
+      "key": "7722078195888966950",
+      "original": "山河筑记 为什么工人要加热三角形来矫正弯曲的钢梁?",
+      "observed_at": "2026-12-26T08:46:46.800Z",
+      "published_at": "UNKNOWN",
+      "url": "https://www.douyin.com/video/7722078195888966950",
+      "scope": "同作者作品页相邻普通对照，未取得可靠发布日期。",
+      "credibility": "公开卡片，计数随时间变化。",
+      "metrics": {
+        "likes": "113",
+        "views": "UNKNOWN",
+        "followers_at_publication": "UNKNOWN"
+      }
+    },
+    {
+      "platform": "douyin",
+      "type": "peer_work",
+      "key": "7719088125426797860",
+      "original": "山河筑记 为什么这座桥能感受到你的重量，却感受不到一艘1000吨的船?",
+      "observed_at": "2026-12-26T08:46:46.800Z",
+      "published_at": "UNKNOWN",
+      "url": "https://www.douyin.com/video/7719088125426797860",
+      "scope": "同作者作品页相邻普通对照，未取得可靠发布日期。",
+      "credibility": "公开卡片，计数随时间变化。",
+      "metrics": {
+        "likes": "194",
+        "views": "UNKNOWN",
+        "followers_at_publication": "UNKNOWN"
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "thermostatic-radiator-valve",
+      "origin": "peer_work",
+      "signal_ids": [
+        "signal-a286186433911baa7213e561",
+        "signal-7db3620537a35bc0d50b3c2f",
+        "signal-ebf9580cd51844b7393173cb",
+        "signal-d45ab83b2c7e5b25b36ead20",
+        "signal-cb542bfc8b7c2c3aab732f1f",
+        "signal-cdaa26a929e373c745d92e78",
+        "signal-e32dca77a54c551ef7359f59",
+        "signal-a966b7ea188ebca80207368c"
+      ],
+      "audience": "用过暖气片、想让冷屋快点热起来的人，也包括好奇不用电怎样自动关小阀门的观众。",
+      "conversion": "同一个旋钮从三转到五。全开时阀口不变，原来正在节流时阀口又能变大。",
+      "feasibility": "原厂 K 6000-00.500 内置充液感温头与 Standard 2201-02.000 DN15 角式阀的图纸、温标与安装图，已取得两件在售证据。",
+      "disposition": "本轮制作",
+      "topic": {
+        "id": "thermostatic-radiator-valve",
+        "name": "暖气片机械温控阀",
+        "aliases": [
+          "暖气片温控头",
+          "暖气拧到五",
+          "散热器恒温阀",
+          "TRV"
+        ],
+        "status": "candidate",
+        "applications": [
+          "家居生活"
+        ],
+        "principles": [
+          "精密控制",
+          "热交换",
+          "流体机械"
+        ],
+        "question": "暖气从三拧到五，屋里就热得快吗？",
+        "sources": [],
+        "audience": "用过暖气片、想让冷屋快点热起来的人，也包括好奇不用电怎样自动关小阀门的观众。",
+        "audience_evidence": "暖气片原理与同作者普通作品互动差别明显，阀门使用疑问可见。公开作品真实播放未知。",
+        "first_discovery": "同一个旋钮从三转到五。全开时阀口不变，原来正在节流时阀口又能变大。",
+        "depth": [
+          "同一阀座对照开度",
+          "液体、波纹管、阀杆、阀瓣和复位簧怎样构成温度反馈",
+          "厚窗帘造成局部感温误差"
+        ],
+        "technical_evidence": "原厂 K 6000-00.500 内置充液感温头与 Standard 2201-02.000 DN15 角式阀的图纸、温标与安装图，已取得两件在售证据。",
+        "production_risk": "K 家族剖面中的 Eclipse 不能代替 Standard 阀体。位移放大，具体行程及温度变化时间未知。",
+        "portfolio_role": "机械核心",
+        "understanding_difficulty": "温度目标和瞬时开度要分开，固定参照是同一阀座。",
+        "similar": [
+          {
+            "topic": "fill-valve",
+            "overlap": "无需电子控制的流量调节",
+            "new_value": "用局部温度闭环调流，提供全开与节流两种初态"
+          },
+          {
+            "topic": "kettle",
+            "overlap": "感温控制",
+            "new_value": "感温液连续推压与弹簧回程，输出是阀口大小。"
+          }
+        ]
+      }
+    }
+  ]
+}

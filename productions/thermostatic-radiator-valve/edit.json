@@ -1,0 +1,374 @@
+{
+  "title": "暖气从三拧到五，屋里就热得快吗？",
+  "output": "暖气从三拧到五，屋里就热得快吗？.mp4",
+  "visual_pipeline": 1,
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "preview_step": 3,
+  "shots": [
+    {
+      "id": "turn",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 51,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py",
+        "room.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "open",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 167,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "passage",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 97,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "elbow",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 62,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "limit",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 206,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "numbers",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 88,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "slots",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 151,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py",
+        "room.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "capsule",
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "frames": 73,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "expand",
+      "scene": "scene.py",
+      "scene_shot": 8,
+      "frames": 173,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "pin",
+      "scene": "scene.py",
+      "scene_shot": 9,
+      "frames": 162,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "reduce",
+      "scene": "scene.py",
+      "scene_shot": 10,
+      "frames": 99,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "spring",
+      "scene": "scene.py",
+      "scene_shot": 11,
+      "frames": 146,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "passive",
+      "scene": "scene.py",
+      "scene_shot": 12,
+      "frames": 79,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "target",
+      "scene": "scene.py",
+      "scene_shot": 13,
+      "frames": 212,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "roomwarm",
+      "scene": "scene.py",
+      "scene_shot": 14,
+      "frames": 111,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "reserve",
+      "scene": "scene.py",
+      "scene_shot": 15,
+      "frames": 114,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "draw",
+      "scene": "scene.py",
+      "scene_shot": 16,
+      "frames": 148,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py",
+        "room.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "pocket",
+      "scene": "scene.py",
+      "scene_shot": 17,
+      "frames": 183,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py",
+        "room.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "early",
+      "scene": "scene.py",
+      "scene_shot": 18,
+      "frames": 108,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "uncover",
+      "scene": "scene.py",
+      "scene_shot": 19,
+      "frames": 146,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py",
+        "room.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "local",
+      "scene": "scene.py",
+      "scene_shot": 20,
+      "frames": 176,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "product.py",
+        "studio.py",
+        "story.py",
+        "graphics.py",
+        "../../blender/cinematic.py",
+        "room.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}

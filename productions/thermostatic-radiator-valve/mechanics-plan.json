@@ -1,0 +1,769 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44"
+  },
+  "verifier_sha256": "0a6ea83e03c232a005d5a334900dca0ce94c5394d79d690dc1479b0a27b2737a",
+  "claims": {
+    "dial": {
+      "source": "research.md",
+      "quote": "刻度是室温目标，影响阀在什么温度开始收小。",
+      "expectation": "固定三角指针与可动刻度分离，3 约 20°C，5 约 28°C。"
+    },
+    "seat": {
+      "source": "research.md",
+      "quote": "黑色 EPDM 阀瓣向固定金属座移动",
+      "expectation": "阀瓣与杆同轴，开度不越限。复位簧接触随动挡肩，最小螺距仍大于线径。"
+    },
+    "bulb": {
+      "source": "research.md",
+      "quote": "经波纹管与执行件推动阀杆",
+      "expectation": "波纹管活动端与推杆同步，安全簧抵住推杆。"
+    },
+    "cloth": {
+      "source": "research.md",
+      "quote": "帘子把散热器与感温头包在一处",
+      "expectation": "布边跨过阀头的投影，拉开后不再遮住阀头。"
+    },
+    "airway": {
+      "source": "research.md",
+      "quote": "流通的空气有助于这个位置更接近室温",
+      "expectation": "室内空气接近白壳长孔时刻度不改变。"
+    }
+  },
+  "shots": {
+    "2d2bcdb8a5100a2e1df9c2b02bb500df2dc222cf43dcaa7e5ce75728b044240e": {
+      "kind": "core",
+      "relations": {
+        "dial": {
+          "channels": [
+            "setting"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "setting": [
+                  2.982,
+                  3.018
+                ]
+              }
+            },
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "setting": [
+                  4.982,
+                  5.018
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "6a0256189b45483a0a5d26074bf49ea2c6869566fdf005c90837f6abe6a0dafb": {
+      "kind": "core",
+      "relations": {
+        "seat": {
+          "channels": [
+            "gap",
+            "spring_length",
+            "contact_error",
+            "coil_clearance"
+          ],
+          "events": [
+            {
+              "hold_frames": 166,
+              "ranges": {
+                "gap": [
+                  3.799,
+                  3.801
+                ]
+              }
+            }
+          ]
+        },
+        "dial": {
+          "channels": [
+            "setting"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "setting": [
+                  4.982,
+                  5.018
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "cdecfddab8fe99baddd83959e560ea7b9b4117c6c5d9f9d8a0090206f1af80d3": {
+      "kind": "core",
+      "relations": {
+        "seat": {
+          "channels": [
+            "gap",
+            "spring_length",
+            "contact_error",
+            "coil_clearance"
+          ],
+          "events": []
+        }
+      }
+    },
+    "4099dedbb1064012430ead1f1300e25ff0245ae5a42a3b10cd8c5e0959bf88a1": {
+      "kind": "core",
+      "relations": {
+        "seat": {
+          "channels": [
+            "gap",
+            "spring_length",
+            "contact_error",
+            "coil_clearance"
+          ],
+          "events": []
+        }
+      }
+    },
+    "69e41b8a11da814585ce89eda6cef6e1e5e7bc7b4396eaf751f64f831b96969b": {
+      "kind": "core",
+      "relations": {
+        "seat": {
+          "channels": [
+            "gap",
+            "spring_length",
+            "contact_error",
+            "coil_clearance"
+          ],
+          "events": [
+            {
+              "hold_frames": 205,
+              "ranges": {
+                "gap": [
+                  3.799,
+                  3.801
+                ]
+              }
+            }
+          ]
+        },
+        "dial": {
+          "channels": [
+            "setting"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "setting": [
+                  2.982,
+                  3.018
+                ]
+              }
+            },
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "setting": [
+                  4.982,
+                  5.018
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "eed1b853c30e34a531467cdbda274f7992d6b4cff6b536b5241aeddad52ecf7e": {
+      "kind": "core",
+      "relations": {
+        "dial": {
+          "channels": [
+            "setting"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "setting": [
+                  4.982,
+                  5.018
+                ]
+              }
+            },
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "setting": [
+                  2.982,
+                  3.018
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "ac849991a9696ac6c9393c5002cf2cc04d0742ccbee5a3040873d8dd91a1d272": {
+      "kind": "core",
+      "relations": {
+        "dial": {
+          "channels": [
+            "setting"
+          ],
+          "events": []
+        },
+        "airway": {
+          "channels": [
+            "outer_air",
+            "setting"
+          ],
+          "events": []
+        }
+      }
+    },
+    "28fe3d3e0dafe7962eab7cde426aff05f23b3aebd87a8a212481dd3378ed778c": {
+      "kind": "core",
+      "relations": {
+        "seat": {
+          "channels": [
+            "gap",
+            "spring_length",
+            "contact_error",
+            "coil_clearance"
+          ],
+          "events": []
+        },
+        "bulb": {
+          "channels": [
+            "span",
+            "rod",
+            "plate_error"
+          ],
+          "events": []
+        }
+      }
+    },
+    "fc8d66d7c6f3e4be22cfa7b680da853f8803e1d1233a2b02a7e45ca24e95f0ce": {
+      "kind": "core",
+      "relations": {
+        "seat": {
+          "channels": [
+            "gap",
+            "spring_length",
+            "contact_error",
+            "coil_clearance"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "gap": [
+                  3.782,
+                  3.8179999999999996
+                ]
+              }
+            },
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "gap": [
+                  2.782,
+                  2.8179999999999996
+                ]
+              }
+            }
+          ]
+        },
+        "bulb": {
+          "channels": [
+            "span",
+            "rod",
+            "plate_error"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "span": [
+                  29.732,
+                  29.768
+                ]
+              }
+            },
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "span": [
+                  28.732,
+                  28.768
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "8a6b73165b16ff261449f689a6e5d3c8a3867da763d0d75eb4760716adf5e8bd": {
+      "kind": "core",
+      "relations": {
+        "seat": {
+          "channels": [
+            "gap",
+            "spring_length",
+            "contact_error",
+            "coil_clearance"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "gap": [
+                  2.782,
+                  2.8179999999999996
+                ]
+              }
+            },
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "gap": [
+                  0.602,
+                  0.638
+                ]
+              }
+            }
+          ]
+        },
+        "bulb": {
+          "channels": [
+            "span",
+            "rod",
+            "plate_error"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "span": [
+                  28.732,
+                  28.768
+                ]
+              }
+            },
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "span": [
+                  26.552,
+                  26.588
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "02e40ba2691c02a42959b28ec4647f03135c6cb0a44613071b05ae02f9f1a06f": {
+      "kind": "core",
+      "relations": {
+        "seat": {
+          "channels": [
+            "gap",
+            "spring_length",
+            "contact_error",
+            "coil_clearance"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "gap": [
+                  0.602,
+                  0.638
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "dd7117666bf8aae4fc419c0181e49adcf8b0abba2883e24e5705aae5d5b0425c": {
+      "kind": "core",
+      "relations": {
+        "seat": {
+          "channels": [
+            "gap",
+            "spring_length",
+            "contact_error",
+            "coil_clearance"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "gap": [
+                  0.602,
+                  0.638
+                ]
+              }
+            },
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "gap": [
+                  3.782,
+                  3.8179999999999996
+                ]
+              }
+            }
+          ]
+        },
+        "bulb": {
+          "channels": [
+            "span",
+            "rod",
+            "plate_error"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "span": [
+                  26.552,
+                  26.588
+                ]
+              }
+            },
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "span": [
+                  29.732,
+                  29.768
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "e5e7c05c7c6e67110acbe5186664e18aa7c67987346c0da30b23fd4aa2a868f5": {
+      "kind": "core",
+      "relations": {
+        "seat": {
+          "channels": [
+            "gap",
+            "spring_length",
+            "contact_error",
+            "coil_clearance"
+          ],
+          "events": []
+        },
+        "bulb": {
+          "channels": [
+            "span",
+            "rod",
+            "plate_error"
+          ],
+          "events": []
+        }
+      }
+    },
+    "d8805f980dbfa3b631756eafc5c0f0edb7d55c9a742ba4669fe3823e6383e015": {
+      "kind": "core",
+      "relations": {
+        "dial": {
+          "channels": [
+            "setting"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "setting": [
+                  2.982,
+                  3.018
+                ]
+              }
+            },
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "setting": [
+                  4.982,
+                  5.018
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "a0f924020b4a60fc42a4e11f24131489789c4d52a6a0bac581bed76dd57d7122": {
+      "kind": "core",
+      "relations": {
+        "seat": {
+          "channels": [
+            "gap",
+            "spring_length",
+            "contact_error",
+            "coil_clearance"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "gap": [
+                  3.782,
+                  3.8179999999999996
+                ]
+              }
+            },
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "gap": [
+                  0.602,
+                  0.638
+                ]
+              }
+            }
+          ]
+        },
+        "dial": {
+          "channels": [
+            "setting"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "setting": [
+                  2.982,
+                  3.018
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "8c0e4ec94dd78884ed56b00e7ddda4b512ae5de69eaa4741469014c0182a9676": {
+      "kind": "core",
+      "relations": {
+        "seat": {
+          "channels": [
+            "gap",
+            "spring_length",
+            "contact_error",
+            "coil_clearance"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "gap": [
+                  0.602,
+                  0.638
+                ]
+              }
+            },
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "gap": [
+                  3.782,
+                  3.8179999999999996
+                ]
+              }
+            }
+          ]
+        },
+        "dial": {
+          "channels": [
+            "setting"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "setting": [
+                  2.982,
+                  3.018
+                ]
+              }
+            },
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "setting": [
+                  4.982,
+                  5.018
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "079883a51a54b6f992237d5799b1f00e5d6f8571fd3ac0132b1f595194fc572e": {
+      "kind": "core",
+      "relations": {
+        "dial": {
+          "channels": [
+            "setting"
+          ],
+          "events": []
+        },
+        "cloth": {
+          "channels": [
+            "pulled",
+            "edge_y"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "pulled": [
+                  -0.018,
+                  0.018
+                ]
+              }
+            },
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "pulled": [
+                  0.982,
+                  1.018
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b0061be6ac6cb1a8f6cbac600d3369f217cc53331d0ba07c821e82960611c5f1": {
+      "kind": "core",
+      "relations": {
+        "dial": {
+          "channels": [
+            "setting"
+          ],
+          "events": []
+        },
+        "cloth": {
+          "channels": [
+            "pulled",
+            "edge_y"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "pulled": [
+                  0.982,
+                  1.018
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "0838b1a3eb44ea3e580498b35a4286ef1b6bfa6025547480bdc21273b7348e17": {
+      "kind": "core",
+      "relations": {
+        "seat": {
+          "channels": [
+            "gap",
+            "spring_length",
+            "contact_error",
+            "coil_clearance"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "gap": [
+                  3.782,
+                  3.8179999999999996
+                ]
+              }
+            },
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "gap": [
+                  0.602,
+                  0.638
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "d4049889203044a69ba681e6b90066fb833a7591763ac291ed7157f8cbbd5cbb": {
+      "kind": "core",
+      "relations": {
+        "dial": {
+          "channels": [
+            "setting"
+          ],
+          "events": []
+        },
+        "cloth": {
+          "channels": [
+            "pulled",
+            "edge_y"
+          ],
+          "events": [
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "pulled": [
+                  0.982,
+                  1.018
+                ]
+              }
+            },
+            {
+              "hold_frames": 2,
+              "ranges": {
+                "pulled": [
+                  -0.018,
+                  0.018
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "035d6cd11036bc3a1b8400c918d8ee646da87c6d659afc9e89d30a7f5e2abbe6": {
+      "kind": "core",
+      "relations": {
+        "dial": {
+          "channels": [
+            "setting"
+          ],
+          "events": []
+        },
+        "airway": {
+          "channels": [
+            "outer_air",
+            "setting"
+          ],
+          "events": []
+        }
+      }
+    }
+  }
+}

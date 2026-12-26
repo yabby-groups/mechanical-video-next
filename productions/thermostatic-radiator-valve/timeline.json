@@ -1,0 +1,1444 @@
+{
+  "plan": {
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "暖气从三拧到五，阀门居然没动。",
+        "start_frame": 4,
+        "deadline_frame": 114,
+        "knowledge_ids": [
+          "turn",
+          "open"
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "想让屋里快点暖和，拧到底也没用吗？",
+        "start_frame": 114,
+        "deadline_frame": 212,
+        "knowledge_ids": [
+          "turn",
+          "open"
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "看这道缝。",
+        "start_frame": 220,
+        "deadline_frame": 258,
+        "knowledge_ids": [
+          "passage",
+          "elbow",
+          "limit"
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "热水从这儿挤过去，拐个弯，流进暖气片。",
+        "start_frame": 258,
+        "deadline_frame": 377,
+        "knowledge_ids": [
+          "passage",
+          "elbow",
+          "limit"
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "刚才屋里冷，拧到三，阀门就已经全开了。",
+        "start_frame": 377,
+        "deadline_frame": 494,
+        "knowledge_ids": [
+          "passage",
+          "elbow",
+          "limit"
+        ]
+      },
+      {
+        "id": "line-06",
+        "text": "再拧到五，这道缝也宽不了。",
+        "start_frame": 494,
+        "deadline_frame": 577,
+        "knowledge_ids": [
+          "passage",
+          "elbow",
+          "limit"
+        ]
+      },
+      {
+        "id": "line-07",
+        "text": "那这几个数，调的到底是什么？",
+        "start_frame": 585,
+        "deadline_frame": 673,
+        "knowledge_ids": [
+          "numbers",
+          "slots",
+          "capsule"
+        ]
+      },
+      {
+        "id": "line-08",
+        "text": "看旋钮上这一圈长孔。",
+        "start_frame": 673,
+        "deadline_frame": 749,
+        "knowledge_ids": [
+          "numbers",
+          "slots",
+          "capsule"
+        ]
+      },
+      {
+        "id": "line-09",
+        "text": "屋里的空气能从这儿钻进去。",
+        "start_frame": 749,
+        "deadline_frame": 828,
+        "knowledge_ids": [
+          "numbers",
+          "slots",
+          "capsule"
+        ]
+      },
+      {
+        "id": "line-10",
+        "text": "里面藏着一小包液体。",
+        "start_frame": 828,
+        "deadline_frame": 889,
+        "knowledge_ids": [
+          "numbers",
+          "slots",
+          "capsule"
+        ]
+      },
+      {
+        "id": "line-11",
+        "text": "屋里一暖，液体膨胀，通过波纹管，把这根细杆往里推。",
+        "start_frame": 897,
+        "deadline_frame": 1070,
+        "knowledge_ids": [
+          "expand",
+          "pin"
+        ]
+      },
+      {
+        "id": "line-12",
+        "text": "再往前看，黑色的橡胶阀瓣，正一点点靠近阀座。",
+        "start_frame": 1070,
+        "deadline_frame": 1224,
+        "knowledge_ids": [
+          "expand",
+          "pin"
+        ]
+      },
+      {
+        "id": "line-13",
+        "text": "缝变窄了，流进暖气片的热水也就少了。",
+        "start_frame": 1232,
+        "deadline_frame": 1331,
+        "knowledge_ids": [
+          "reduce",
+          "spring",
+          "passive"
+        ]
+      },
+      {
+        "id": "line-14",
+        "text": "屋里一凉，液体收缩，弹簧又把阀瓣顶开。",
+        "start_frame": 1331,
+        "deadline_frame": 1475,
+        "knowledge_ids": [
+          "reduce",
+          "spring",
+          "passive"
+        ]
+      },
+      {
+        "id": "line-15",
+        "text": "这一推一放，连电都不用接。",
+        "start_frame": 1475,
+        "deadline_frame": 1548,
+        "knowledge_ids": [
+          "reduce",
+          "spring",
+          "passive"
+        ]
+      },
+      {
+        "id": "line-16",
+        "text": "这款温控头，三档想守住的室温，大约是二十度。",
+        "start_frame": 1556,
+        "deadline_frame": 1691,
+        "knowledge_ids": [
+          "target"
+        ]
+      },
+      {
+        "id": "line-17",
+        "text": "五档呢，大约是二十八度。",
+        "start_frame": 1691,
+        "deadline_frame": 1760,
+        "knowledge_ids": [
+          "target"
+        ]
+      },
+      {
+        "id": "line-18",
+        "text": "可等屋里快到二十度，三档下的阀门已经关小了。",
+        "start_frame": 1768,
+        "deadline_frame": 1880,
+        "knowledge_ids": [
+          "roomwarm",
+          "reserve"
+        ]
+      },
+      {
+        "id": "line-19",
+        "text": "这会儿再拧到五，阀门就有余地开大了。",
+        "start_frame": 1880,
+        "deadline_frame": 1985,
+        "knowledge_ids": [
+          "roomwarm",
+          "reserve"
+        ]
+      },
+      {
+        "id": "line-20",
+        "text": "可有样东西，能骗过它。",
+        "start_frame": 1993,
+        "deadline_frame": 2067,
+        "knowledge_ids": [
+          "draw",
+          "pocket",
+          "early"
+        ]
+      },
+      {
+        "id": "line-21",
+        "text": "把这层厚窗帘一拉。",
+        "start_frame": 2067,
+        "deadline_frame": 2141,
+        "knowledge_ids": [
+          "draw",
+          "pocket",
+          "early"
+        ]
+      },
+      {
+        "id": "line-22",
+        "text": "沙发这边还冷着，帘子后头的热气，先把温控头捂热了。",
+        "start_frame": 2141,
+        "deadline_frame": 2322,
+        "knowledge_ids": [
+          "draw",
+          "pocket",
+          "early"
+        ]
+      },
+      {
+        "id": "line-23",
+        "text": "你正嫌屋里冷，它倒把热水给关小了。",
+        "start_frame": 2322,
+        "deadline_frame": 2424,
+        "knowledge_ids": [
+          "draw",
+          "pocket",
+          "early"
+        ]
+      },
+      {
+        "id": "line-24",
+        "text": "所以，碰上这种温控头，先看看窗帘有没有挡住它。",
+        "start_frame": 2432,
+        "deadline_frame": 2580,
+        "knowledge_ids": [
+          "uncover",
+          "local"
+        ]
+      },
+      {
+        "id": "line-25",
+        "text": "它能感觉到的，就只有自己身边这一小团空气。",
+        "start_frame": 2580,
+        "deadline_frame": 2730,
+        "knowledge_ids": [
+          "uncover",
+          "local"
+        ]
+      }
+    ],
+    "shots": [
+      {
+        "id": "turn",
+        "start_frame": 0,
+        "end_frame": 51,
+        "source_start_frame": 0,
+        "action_views": {
+          "turn": 0
+        }
+      },
+      {
+        "id": "open",
+        "start_frame": 51,
+        "end_frame": 218,
+        "source_start_frame": 0,
+        "action_views": {
+          "open": 0
+        }
+      },
+      {
+        "id": "passage",
+        "start_frame": 218,
+        "end_frame": 315,
+        "source_start_frame": 0,
+        "action_views": {
+          "passage": 0
+        }
+      },
+      {
+        "id": "elbow",
+        "start_frame": 315,
+        "end_frame": 377,
+        "source_start_frame": 0,
+        "action_views": {
+          "elbow": 0
+        }
+      },
+      {
+        "id": "limit",
+        "start_frame": 377,
+        "end_frame": 583,
+        "source_start_frame": 0,
+        "action_views": {
+          "limit": 0
+        }
+      },
+      {
+        "id": "numbers",
+        "start_frame": 583,
+        "end_frame": 671,
+        "source_start_frame": 0,
+        "action_views": {
+          "numbers": 0
+        }
+      },
+      {
+        "id": "slots",
+        "start_frame": 671,
+        "end_frame": 822,
+        "source_start_frame": 0,
+        "action_views": {
+          "slots": 0
+        }
+      },
+      {
+        "id": "capsule",
+        "start_frame": 822,
+        "end_frame": 895,
+        "source_start_frame": 0,
+        "action_views": {
+          "capsule": 0
+        }
+      },
+      {
+        "id": "expand",
+        "start_frame": 895,
+        "end_frame": 1068,
+        "source_start_frame": 0,
+        "action_views": {
+          "expand": 0
+        }
+      },
+      {
+        "id": "pin",
+        "start_frame": 1068,
+        "end_frame": 1230,
+        "source_start_frame": 0,
+        "action_views": {
+          "pin": 0
+        }
+      },
+      {
+        "id": "reduce",
+        "start_frame": 1230,
+        "end_frame": 1329,
+        "source_start_frame": 0,
+        "action_views": {
+          "reduce": 0
+        }
+      },
+      {
+        "id": "spring",
+        "start_frame": 1329,
+        "end_frame": 1475,
+        "source_start_frame": 0,
+        "action_views": {
+          "spring": 0
+        }
+      },
+      {
+        "id": "passive",
+        "start_frame": 1475,
+        "end_frame": 1554,
+        "source_start_frame": 0,
+        "action_views": {
+          "passive": 0
+        }
+      },
+      {
+        "id": "target",
+        "start_frame": 1554,
+        "end_frame": 1766,
+        "source_start_frame": 0,
+        "action_views": {
+          "target": 0
+        }
+      },
+      {
+        "id": "roomwarm",
+        "start_frame": 1766,
+        "end_frame": 1877,
+        "source_start_frame": 0,
+        "action_views": {
+          "roomwarm": 0
+        }
+      },
+      {
+        "id": "reserve",
+        "start_frame": 1877,
+        "end_frame": 1991,
+        "source_start_frame": 0,
+        "action_views": {
+          "reserve": 0
+        }
+      },
+      {
+        "id": "draw",
+        "start_frame": 1991,
+        "end_frame": 2139,
+        "source_start_frame": 0,
+        "action_views": {
+          "draw": 0
+        }
+      },
+      {
+        "id": "pocket",
+        "start_frame": 2139,
+        "end_frame": 2322,
+        "source_start_frame": 0,
+        "action_views": {
+          "pocket": 0
+        }
+      },
+      {
+        "id": "early",
+        "start_frame": 2322,
+        "end_frame": 2430,
+        "source_start_frame": 0,
+        "action_views": {
+          "early": 0
+        }
+      },
+      {
+        "id": "uncover",
+        "start_frame": 2430,
+        "end_frame": 2576,
+        "source_start_frame": 0,
+        "action_views": {
+          "uncover": 0
+        }
+      },
+      {
+        "id": "local",
+        "start_frame": 2576,
+        "end_frame": 2752,
+        "source_start_frame": 0,
+        "action_views": {
+          "local": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "turn",
+        "start_frame": 0,
+        "end_frame": 51,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "turn",
+        "end_state": "暖气片旁的温控头从三转到五，固定三角指针没有转。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "open",
+        "start_frame": 51,
+        "end_frame": 218,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "open",
+        "end_state": "刻度停在五，放大看，黑色阀瓣与金属阀座之间仍有间隙。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "passage",
+        "start_frame": 218,
+        "end_frame": 315,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "passage",
+        "end_state": "水从左侧来，在固定座与橡胶阀瓣之间转向。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "elbow",
+        "start_frame": 315,
+        "end_frame": 377,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "elbow",
+        "end_state": "沿同一条流道追到垂直于来水的暖气片接头。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "limit",
+        "start_frame": 377,
+        "end_frame": 583,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "limit",
+        "end_state": "冷房间、原来已全开时，重看三到五，阀口停在原位。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "numbers",
+        "start_frame": 583,
+        "end_frame": 671,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "numbers",
+        "end_state": "回转刻度，留下目标温度和实际开度的区别。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "slots",
+        "start_frame": 671,
+        "end_frame": 822,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "slots",
+        "end_state": "旋钮长孔连通室内空气，空气从开孔接近感温包。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "capsule",
+        "start_frame": 822,
+        "end_frame": 895,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "capsule",
+        "end_state": "切开白壳，琥珀色区域是感温液，和供暖水隔开。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "expand",
+        "start_frame": 895,
+        "end_frame": 1068,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "expand",
+        "end_state": "感温液受热，波纹管收短，推杆朝阀体移动。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "pin",
+        "start_frame": 1068,
+        "end_frame": 1230,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "pin",
+        "end_state": "跟随推杆靠近橡胶阀瓣，阀瓣沿轴线靠向固定座。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "reduce",
+        "start_frame": 1230,
+        "end_frame": 1329,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "reduce",
+        "end_state": "水路最窄处缩小，过水量下降。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "spring",
+        "start_frame": 1329,
+        "end_frame": 1475,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "spring",
+        "end_state": "气温下降、推力减小，阀体里的复位簧将阀瓣顶回。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "passive",
+        "start_frame": 1475,
+        "end_frame": 1554,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "passive",
+        "end_state": "把阀瓣、复位簧、推杆和波纹管连成一条传力链。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "target",
+        "start_frame": 1554,
+        "end_frame": 1766,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "target",
+        "end_state": "同一个指针对应三和五，在这款 K 头上约为二十和二十八摄氏度。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "roomwarm",
+        "start_frame": 1766,
+        "end_frame": 1877,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "roomwarm",
+        "end_state": "接近原来的目标温度时，三档下的开度已经变小。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "reserve",
+        "start_frame": 1877,
+        "end_frame": 1991,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "reserve",
+        "end_state": "这次调高设定，复位簧可以让阀口开得更大。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "draw",
+        "start_frame": 1991,
+        "end_frame": 2139,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "draw",
+        "end_state": "厚窗帘从暖气片和阀头前面拉过。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "pocket",
+        "start_frame": 2139,
+        "end_frame": 2322,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "pocket",
+        "end_state": "转到侧面，帘子隔开沙发和阀头，阀头一侧的暖空气先升温。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "early",
+        "start_frame": 2322,
+        "end_frame": 2430,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "early",
+        "end_state": "温控头所在处先热，阀门已经开始节流。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "uncover",
+        "start_frame": 2430,
+        "end_frame": 2576,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "uncover",
+        "end_state": "把窗帘拨开，露出感温头的通风孔。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      },
+      {
+        "id": "local",
+        "start_frame": 2576,
+        "end_frame": 2752,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "a21976451de561519d91b1dcd9456c84cd64b9c9af4b9a5b9cca7c5c74adc110"
+        },
+        "start_state": "local",
+        "end_state": "温控头只响应周围的小范围空气温度。",
+        "curve": "按已录语音的帧位置推进机械行程和镜头，起止平滑",
+        "constraints": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。"
+      }
+    ],
+    "frame_count": 2752
+  },
+  "creative": {
+    "question": "暖气从三拧到五，屋里就热得快吗？",
+    "phenomenon": "同一只阀从三调到五，冷房间里没有动，接近设定室温时却开大了。",
+    "decision": "让观众先观察同一个阀口，追一次机械传力和回程，再回到家中厚窗帘挡住感温头的情境。",
+    "research": {
+      "path": "research.md",
+      "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "59648f0226b3c8951f74460b7a3e6404428ce2eecae3784eb4d1556f02876a7e"
+    },
+    "topic_selection": {
+      "decision": {
+        "topic": "thermostatic-radiator-valve",
+        "mode": "open_discovery",
+        "primary_platform": "douyin",
+        "decided_at": "2026-12-26T17:08:48+08:00",
+        "evidence_ids": [
+          "ops",
+          "discovery",
+          "research",
+          "works",
+          "account",
+          "channels"
+        ],
+        "stock_hypothesis": "把 CoreXY 的运动追踪和卡尺读数转化成一次能预测、能复看、能在家验证的判断。",
+        "growth_hypothesis": "暖气片不热是当季具体疑问。用一只阀门两种结果和帘后误差争取五秒留存、收藏和转述。",
+        "verification": "按实际版本跟踪各端约 24 小时、72 小时、7 天表现。看首次揭示、阀口对照和窗帘段留存，比较同平台同龄片的分享收藏及归因关注。",
+        "uncertainty": "作品互动不等于播放。视频号本次登录失效，保留 22 日记录。所用温标限对应型号。混杂因素包括供热地区及天气。",
+        "operating_goal": {
+          "stage": "日常机械科普",
+          "objective": "把真实使用问题变成可复述的机械判断，观察留存和归因关注。",
+          "core_audience_evidence": "水枪与落锤同龄二秒跳出接近，五秒留存差距较大。长尾作品各自有不同的转粉效率。",
+          "metric": "同平台的两秒跳出、五秒完播、归因与每千播归因关注，另看账号净增。",
+          "reason": "让观众先发现同一旋钮的不同结果，再自己判断帘子内外。",
+          "evidence_ids": [
+            "ops",
+            "works",
+            "account"
+          ]
+        },
+        "supporting_observations": [
+          {
+            "platform": "wechat_channels",
+            "finding": "登录页，最近可核快照中踏板车 755 播、槽轮 411 播。用家庭共用暖气的情境检验分享。",
+            "evidence_ids": [
+              "channels"
+            ]
+          },
+          {
+            "platform": "xiaohongshu",
+            "finding": "水枪 201 看、7 收藏、4 涨粉，封面清楚显示使用条件。",
+            "evidence_ids": [
+              "works"
+            ]
+          }
+        ],
+        "compared": [
+          {
+            "topic": "thermostatic-radiator-valve",
+            "content": "同一个旋钮从三转到五。全开时阀口不变，原来正在节流时阀口又能变大。",
+            "feasibility": "原厂 K 6000-00.500 内置充液感温头与 Standard 2201-02.000 DN15 角式阀的图纸、温标与安装图，已取得两件在售证据。",
+            "disposition": "制作"
+          },
+          {
+            "topic": "rail-wheelset",
+            "content": "轮轨交界为什么要绝缘，拆去夹板后缝隙如何保留？",
+            "feasibility": "必须区分普通与绝缘接头，已有轮对片。",
+            "disposition": "保留新问题，待核接头实物。"
+          },
+          {
+            "topic": "selectric",
+            "content": "倒写的字母怎样在纸上印正？",
+            "feasibility": "已有 IBM 字球题，需先区分老款字杆和字球的动作。",
+            "disposition": "避免与近期作品挤在一起。"
+          }
+        ],
+        "portfolio": [
+          {
+            "topic": "thermostatic-radiator-valve",
+            "role": "core",
+            "stock_hypothesis": "把 CoreXY 的运动追踪和卡尺读数转化成一次能预测、能复看、能在家验证的判断。",
+            "growth_hypothesis": "暖气片不热是当季具体疑问。用一只阀门两种结果和帘后误差争取五秒留存、收藏和转述。",
+            "mechanical_discovery": "同一个旋钮从三转到五。全开时阀口不变，原来正在节流时阀口又能变大。",
+            "verification": "按实际版本跟踪各端约 24 小时、72 小时、7 天表现。看首次揭示、阀口对照和窗帘段留存，比较同平台同龄片的分享收藏及归因关注。"
+          }
+        ],
+        "discovery": {
+          "candidate": {
+            "path": "discovery.json",
+            "sha256": "25b616b85df53b827aad133c0fcc8c6e757d1d85638c3d7129be1d44dacc2dc0"
+          },
+          "signals": {
+            "signal-a286186433911baa7213e561": {
+              "path": "discovery.json",
+              "sha256": "25b616b85df53b827aad133c0fcc8c6e757d1d85638c3d7129be1d44dacc2dc0"
+            },
+            "signal-7db3620537a35bc0d50b3c2f": {
+              "path": "discovery.json",
+              "sha256": "25b616b85df53b827aad133c0fcc8c6e757d1d85638c3d7129be1d44dacc2dc0"
+            },
+            "signal-ebf9580cd51844b7393173cb": {
+              "path": "discovery.json",
+              "sha256": "25b616b85df53b827aad133c0fcc8c6e757d1d85638c3d7129be1d44dacc2dc0"
+            },
+            "signal-d45ab83b2c7e5b25b36ead20": {
+              "path": "discovery.json",
+              "sha256": "25b616b85df53b827aad133c0fcc8c6e757d1d85638c3d7129be1d44dacc2dc0"
+            },
+            "signal-cb542bfc8b7c2c3aab732f1f": {
+              "path": "discovery.json",
+              "sha256": "25b616b85df53b827aad133c0fcc8c6e757d1d85638c3d7129be1d44dacc2dc0"
+            },
+            "signal-cdaa26a929e373c745d92e78": {
+              "path": "discovery.json",
+              "sha256": "25b616b85df53b827aad133c0fcc8c6e757d1d85638c3d7129be1d44dacc2dc0"
+            },
+            "signal-e32dca77a54c551ef7359f59": {
+              "path": "discovery.json",
+              "sha256": "25b616b85df53b827aad133c0fcc8c6e757d1d85638c3d7129be1d44dacc2dc0"
+            },
+            "signal-a966b7ea188ebca80207368c": {
+              "path": "discovery.json",
+              "sha256": "25b616b85df53b827aad133c0fcc8c6e757d1d85638c3d7129be1d44dacc2dc0"
+            }
+          },
+          "origin": "peer_work"
+        }
+      },
+      "account_evidence": {
+        "path": "account-evidence.json",
+        "sha256": "b96f103b136530cef8d3cf923a58325450a4c55f5ac29438dd5fb2f10022e395"
+      }
+    },
+    "discoveries": [
+      {
+        "id": "turn",
+        "discovery": "暖气片旁的温控头从三转到五，固定三角指针没有转。",
+        "relevance": "暖气片旁的温控头从三转到五，固定三角指针没有转。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "open",
+        "discovery": "刻度停在五，放大看，黑色阀瓣与金属阀座之间仍有间隙。",
+        "relevance": "刻度停在五，放大看，黑色阀瓣与金属阀座之间仍有间隙。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "passage",
+        "discovery": "水从左侧来，在固定座与橡胶阀瓣之间转向。",
+        "relevance": "水从左侧来，在固定座与橡胶阀瓣之间转向。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "elbow",
+        "discovery": "沿同一条流道追到垂直于来水的暖气片接头。",
+        "relevance": "沿同一条流道追到垂直于来水的暖气片接头。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "limit",
+        "discovery": "冷房间、原来已全开时，重看三到五，阀口停在原位。",
+        "relevance": "冷房间、原来已全开时，重看三到五，阀口停在原位。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "numbers",
+        "discovery": "回转刻度，留下目标温度和实际开度的区别。",
+        "relevance": "回转刻度，留下目标温度和实际开度的区别。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "slots",
+        "discovery": "旋钮长孔连通室内空气，空气从开孔接近感温包。",
+        "relevance": "旋钮长孔连通室内空气，空气从开孔接近感温包。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "capsule",
+        "discovery": "切开白壳，琥珀色区域是感温液，和供暖水隔开。",
+        "relevance": "切开白壳，琥珀色区域是感温液，和供暖水隔开。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "expand",
+        "discovery": "感温液受热，波纹管收短，推杆朝阀体移动。",
+        "relevance": "感温液受热，波纹管收短，推杆朝阀体移动。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "pin",
+        "discovery": "跟随推杆靠近橡胶阀瓣，阀瓣沿轴线靠向固定座。",
+        "relevance": "跟随推杆靠近橡胶阀瓣，阀瓣沿轴线靠向固定座。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "reduce",
+        "discovery": "水路最窄处缩小，过水量下降。",
+        "relevance": "水路最窄处缩小，过水量下降。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "spring",
+        "discovery": "气温下降、推力减小，阀体里的复位簧将阀瓣顶回。",
+        "relevance": "气温下降、推力减小，阀体里的复位簧将阀瓣顶回。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "passive",
+        "discovery": "把阀瓣、复位簧、推杆和波纹管连成一条传力链。",
+        "relevance": "把阀瓣、复位簧、推杆和波纹管连成一条传力链。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "target",
+        "discovery": "同一个指针对应三和五，在这款 K 头上约为二十和二十八摄氏度。",
+        "relevance": "同一个指针对应三和五，在这款 K 头上约为二十和二十八摄氏度。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "roomwarm",
+        "discovery": "接近原来的目标温度时，三档下的开度已经变小。",
+        "relevance": "接近原来的目标温度时，三档下的开度已经变小。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "reserve",
+        "discovery": "这次调高设定，复位簧可以让阀口开得更大。",
+        "relevance": "这次调高设定，复位簧可以让阀口开得更大。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "draw",
+        "discovery": "厚窗帘从暖气片和阀头前面拉过。",
+        "relevance": "厚窗帘从暖气片和阀头前面拉过。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "pocket",
+        "discovery": "转到侧面，帘子隔开沙发和阀头，阀头一侧的暖空气先升温。",
+        "relevance": "转到侧面，帘子隔开沙发和阀头，阀头一侧的暖空气先升温。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "early",
+        "discovery": "温控头所在处先热，阀门已经开始节流。",
+        "relevance": "温控头所在处先热，阀门已经开始节流。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "uncover",
+        "discovery": "把窗帘拨开，露出感温头的通风孔。",
+        "relevance": "把窗帘拨开，露出感温头的通风孔。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "local",
+        "discovery": "温控头只响应周围的小范围空气温度。",
+        "relevance": "温控头只响应周围的小范围空气温度。",
+        "limitations": "K 6000-00.500 与 Standard DN15，热水条件相同。阀口位移放大，热响应时间压缩，流量和空气轨迹仅作定性说明。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "52443acf72b31bf5fb55d3dbfdc73f59ad06d8276130544b325e76fefd5a7c44",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      }
+    ]
+  },
+  "sounds": [
+    {
+      "id": "turn-knob-turn",
+      "action_id": "turn",
+      "kind": "slide",
+      "start_frame": 10,
+      "end_frame": 31,
+      "event": "手轮旋转",
+      "sample": {
+        "path": "work/thermostatic-radiator-valve/foley/knob-turn.wav",
+        "sha256": "66595eacd55e3391f0fc201d439cbebed2b6425639b8ff42ece75a68105d0d2f"
+      },
+      "witness": {
+        "channel": "review.dial.setting",
+        "previous_range": [
+          2.999,
+          3.001
+        ],
+        "range": [
+          3.0011,
+          3.07
+        ]
+      }
+    },
+    {
+      "id": "limit-knob-turn",
+      "action_id": "limit",
+      "kind": "slide",
+      "start_frame": 503,
+      "end_frame": 524,
+      "event": "手轮旋转",
+      "sample": {
+        "path": "work/thermostatic-radiator-valve/foley/knob-turn.wav",
+        "sha256": "66595eacd55e3391f0fc201d439cbebed2b6425639b8ff42ece75a68105d0d2f"
+      },
+      "witness": {
+        "channel": "review.dial.setting",
+        "previous_range": [
+          2.999,
+          3.001
+        ],
+        "range": [
+          3.0011,
+          3.07
+        ]
+      }
+    },
+    {
+      "id": "numbers-knob-turn",
+      "action_id": "numbers",
+      "kind": "slide",
+      "start_frame": 624,
+      "end_frame": 645,
+      "event": "手轮旋转",
+      "sample": {
+        "path": "work/thermostatic-radiator-valve/foley/knob-turn.wav",
+        "sha256": "66595eacd55e3391f0fc201d439cbebed2b6425639b8ff42ece75a68105d0d2f"
+      },
+      "witness": {
+        "channel": "review.dial.setting",
+        "previous_range": [
+          4.999,
+          5.001
+        ],
+        "range": [
+          4.94,
+          4.9989
+        ]
+      }
+    },
+    {
+      "id": "pin-flow-down-cc0",
+      "action_id": "pin",
+      "kind": "contact",
+      "start_frame": 1155,
+      "end_frame": 1193,
+      "event": "阀口收窄，热水声减弱",
+      "sample": {
+        "path": "work/thermostatic-radiator-valve/foley/flow-down-cc0.wav",
+        "sha256": "a67d39ec98f55abcc4f556f699a3a1742e01e4d6960d9d81d5ffdeb3542453f4"
+      },
+      "witness": {
+        "channel": "review.seat.gap",
+        "previous_range": [
+          2.7995,
+          2.8005
+        ],
+        "range": [
+          2.79,
+          2.7994
+        ]
+      }
+    },
+    {
+      "id": "spring-flow-up-cc0",
+      "action_id": "spring",
+      "kind": "release",
+      "start_frame": 1396,
+      "end_frame": 1434,
+      "event": "阀口回开，水声增强",
+      "sample": {
+        "path": "work/thermostatic-radiator-valve/foley/flow-up-cc0.wav",
+        "sha256": "cf81adc2c4b0c65466888a8df4a297f6d16c835b056f0ed2b3aa963a12c3ee48"
+      },
+      "witness": {
+        "channel": "review.seat.gap",
+        "previous_range": [
+          0.6195,
+          0.6205
+        ],
+        "range": [
+          0.62055,
+          0.633
+        ]
+      }
+    },
+    {
+      "id": "target-knob-turn",
+      "action_id": "target",
+      "kind": "slide",
+      "start_frame": 1677,
+      "end_frame": 1698,
+      "event": "手轮旋转",
+      "sample": {
+        "path": "work/thermostatic-radiator-valve/foley/knob-turn.wav",
+        "sha256": "66595eacd55e3391f0fc201d439cbebed2b6425639b8ff42ece75a68105d0d2f"
+      },
+      "witness": {
+        "channel": "review.dial.setting",
+        "previous_range": [
+          2.999,
+          3.001
+        ],
+        "range": [
+          3.0011,
+          3.07
+        ]
+      }
+    },
+    {
+      "id": "reserve-knob-turn",
+      "action_id": "reserve",
+      "kind": "slide",
+      "start_frame": 1896,
+      "end_frame": 1917,
+      "event": "手轮旋转",
+      "sample": {
+        "path": "work/thermostatic-radiator-valve/foley/knob-turn.wav",
+        "sha256": "66595eacd55e3391f0fc201d439cbebed2b6425639b8ff42ece75a68105d0d2f"
+      },
+      "witness": {
+        "channel": "review.dial.setting",
+        "previous_range": [
+          2.999,
+          3.001
+        ],
+        "range": [
+          3.0011,
+          3.07
+        ]
+      }
+    },
+    {
+      "id": "reserve-flow-up-cc0",
+      "action_id": "reserve",
+      "kind": "release",
+      "start_frame": 1908,
+      "end_frame": 1946,
+      "event": "阀口回开，水声增强",
+      "sample": {
+        "path": "work/thermostatic-radiator-valve/foley/flow-up-cc0.wav",
+        "sha256": "cf81adc2c4b0c65466888a8df4a297f6d16c835b056f0ed2b3aa963a12c3ee48"
+      },
+      "witness": {
+        "channel": "review.seat.gap",
+        "previous_range": [
+          0.6195,
+          0.6205
+        ],
+        "range": [
+          0.62055,
+          0.633
+        ]
+      }
+    },
+    {
+      "id": "draw-curtain-draw-cc0",
+      "action_id": "draw",
+      "kind": "slide",
+      "start_frame": 2076,
+      "end_frame": 2109,
+      "event": "窗帘滑动",
+      "sample": {
+        "path": "work/thermostatic-radiator-valve/foley/curtain-draw-cc0.wav",
+        "sha256": "0496b10a59c2dd7005697cd128f36c08c24d3971aab465afc72f0df58627a5c5"
+      },
+      "witness": {
+        "channel": "review.cloth.pulled",
+        "previous_range": [
+          0,
+          0.0001
+        ],
+        "range": [
+          0.00011,
+          0.004
+        ]
+      }
+    },
+    {
+      "id": "early-flow-down-cc0",
+      "action_id": "early",
+      "kind": "contact",
+      "start_frame": 2363,
+      "end_frame": 2401,
+      "event": "阀口收窄，热水声减弱",
+      "sample": {
+        "path": "work/thermostatic-radiator-valve/foley/flow-down-cc0.wav",
+        "sha256": "a67d39ec98f55abcc4f556f699a3a1742e01e4d6960d9d81d5ffdeb3542453f4"
+      },
+      "witness": {
+        "channel": "review.seat.gap",
+        "previous_range": [
+          3.7995,
+          3.8005
+        ],
+        "range": [
+          3.79,
+          3.7994
+        ]
+      }
+    },
+    {
+      "id": "uncover-curtain-draw-cc0",
+      "action_id": "uncover",
+      "kind": "slide",
+      "start_frame": 2452,
+      "end_frame": 2485,
+      "event": "窗帘滑动",
+      "sample": {
+        "path": "work/thermostatic-radiator-valve/foley/curtain-draw-cc0.wav",
+        "sha256": "0496b10a59c2dd7005697cd128f36c08c24d3971aab465afc72f0df58627a5c5"
+      },
+      "witness": {
+        "channel": "review.cloth.pulled",
+        "previous_range": [
+          0.9999,
+          1
+        ],
+        "range": [
+          0.996,
+          0.99989
+        ]
+      }
+    }
+  ]
+}
