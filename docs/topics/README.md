@@ -19,6 +19,8 @@
 
 ## 默认入口与本地证据
 
+每轮用 `uv run python -m mechanical_video_next produce --next-topic --operations-brief` 恢复三端最新可用数据、未解决问题、历史经验及外部研究。仅查看本地快照加 `--offline-discovery`。完整来源、候选比较和制作交接用下列命令。对照[作品及问题台账](../../operations/README.md)的时间、平台和版本。片长和制作节奏沿用[制作契约](../production-contract.md)，阶段比例只供复盘。
+
 ```sh
 uv run python -m mechanical_video_next produce --next-topic
 uv run python -m mechanical_video_next produce --next-topic '咔嗒式扭矩扳手'
