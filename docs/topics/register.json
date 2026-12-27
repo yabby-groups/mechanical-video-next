@@ -4636,7 +4636,7 @@
         "散热器恒温阀",
         "TRV"
       ],
-      "status": "completed",
+      "status": "published",
       "applications": [
         "家居生活"
       ],
@@ -4716,6 +4716,28 @@
           "date": "2026-12-27",
           "evidence": "37ed94c3e66bdcde7883188c965e3c3c5e17fd6ba1df17e29d760658879b0b40",
           "media_sha256": "42b2876f55608d5651cef7c5f61cc4bca3f9721153dd75ad43c27b23de5fa21a"
+        },
+        {
+          "platform": "douyin",
+          "video_id": "7723794763199122724",
+          "title": "暖气从 3 拧到 5，屋里会热得更快吗？",
+          "published_at": "2026-12-27T09:48:39+08:00",
+          "evidence": "operations/observations/2026-12-27-214000-work-rows.json",
+          "stage": "published",
+          "date": "2026-12-27",
+          "evidence_sha256": "5ae3a2f380b7c5fe3ddfcd54960c20913c2e7f8732f603fe2f7452f64aa60486",
+          "candidate_match": "UNKNOWN"
+        },
+        {
+          "platform": "xiaohongshu",
+          "video_id": "6b306f85000000000d03a3f0",
+          "title": "暖气的 3 档和 5 档，该怎么选？",
+          "published_at": "2026-12-27T09:53:10+08:00",
+          "evidence": "operations/observations/2026-12-27-214000-work-rows.json",
+          "stage": "published",
+          "date": "2026-12-27",
+          "evidence_sha256": "5ae3a2f380b7c5fe3ddfcd54960c20913c2e7f8732f603fe2f7452f64aa60486",
+          "candidate_match": "UNKNOWN"
         }
       ],
       "local_film_on": "2026-12-27",

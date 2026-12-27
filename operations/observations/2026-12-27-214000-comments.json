@@ -1,0 +1,67 @@
+[
+  {
+    "platform": "douyin",
+    "source": "output/operations/live-capture/2026-12-27-214000/dy-7723565275462913343-comments.json",
+    "source_sha256": "df1032fcc6e2f3b04bc5e14aee8557205350776bec819d6df532af2bf1ed291b",
+    "observed_at": "2026-12-27T21:42:52+08:00",
+    "platform_source": "https://creator.douyin.com/creator-micro/work-management/work-detail/7723565275462913343",
+    "platform_work_id": "7723565275462913343",
+    "project_work_id": "PS-009",
+    "displayed_total": "0",
+    "comments": [],
+    "scope": "可见评论采样，昵称及个人标识不入档"
+  },
+  {
+    "platform": "douyin",
+    "source": "output/operations/live-capture/2026-12-27-214000/dy-7723794763199122724-comments.json",
+    "source_sha256": "3bb9b38c2b8d4ac6d59333dede14f7ab8ea56a926e9dee782abfab1822820ac8",
+    "observed_at": "2026-12-27T21:42:48+08:00",
+    "platform_source": "https://creator.douyin.com/creator-micro/work-management/work-detail/7723794763199122724",
+    "platform_work_id": "7723794763199122724",
+    "project_work_id": "MV-001",
+    "displayed_total": "21",
+    "comments": [
+      {
+        "displayed_time": "2026-12-27 21:34",
+        "text": "真tm没用"
+      },
+      {
+        "displayed_time": "2026-12-27 21:15",
+        "text": "直接给他加冰块冷敷[捂脸]"
+      },
+      {
+        "displayed_time": "2026-12-27 21:08",
+        "text": "多余了[尬笑]，用不上啊[尬笑]"
+      },
+      {
+        "displayed_time": "2026-12-27 20:58",
+        "text": "自己换成球阀 算了"
+      },
+      {
+        "displayed_time": "2026-12-27 20:18",
+        "text": "用二年水垢都堵住了！"
+      },
+      {
+        "displayed_time": "2026-12-27 19:59",
+        "text": "它离暖气最近"
+      },
+      {
+        "displayed_time": "2026-12-27 19:50",
+        "text": "给它吹点凉风会不会开大"
+      },
+      {
+        "displayed_time": "2026-12-27 19:44",
+        "text": "要我直接摘了，热了开点窗户，家庭用不着精准控温"
+      },
+      {
+        "displayed_time": "2026-12-27 19:24",
+        "text": "多余设计"
+      },
+      {
+        "displayed_time": "2026-12-27 19:11",
+        "text": "好家伙……那拆了得了"
+      }
+    ],
+    "scope": "可见评论采样，昵称及个人标识不入档"
+  }
+]

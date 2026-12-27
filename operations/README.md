@@ -8,7 +8,7 @@
 | 历史作品与创作经验 | [作品及版本登记](works.md)、[逐部复盘](observations/historical-work-reviews.md)、[历史高表现与近作反例](observations/2026-12-23-historical-review.md)、[制作经验](experience.md) |
 | 运营数据与持续学习 | [问题台账](issues.md)、[发布索引](observations/historical-release-index.jsonl)、[旧发布回执](observations/historical-publication-receipts.json)、[本轮整合统计与恢复办法](migration.md) |
 
-最新精读见 [12 月 27 日早间的分发、涨粉和下一集取舍](observations/2026-12-27-morning-review.md)。凌晨的[机械表开场复看](observations/2026-12-27.md)和 [12 月 26 日暖气阀选题依据](observations/2026-12-26.md)继续作为版本证据。视频号助手仍需登录，沿用最近有日期的作品和日表。历史累计核到 69 个有发布证据的题材、157 个机械发布键、95 项历史复盘。[统计及缺口](observations/historical-audit-counts.json)
+最新精读见 [12 月 27 日晚间暖气阀首发、推荐流量和转粉复盘](observations/2026-12-27-evening-review.md)。保留[同日早间分布](observations/2026-12-27-morning-review.md)、[机械表开场复看](observations/2026-12-27.md)及[暖气阀选题依据](observations/2026-12-26.md)。视频号助手仍需登录，沿用最近有日期的作品和日表。12 月 27 日凌晨历史迁移基线为 69 个有发布证据的题材、157 个机械发布键、95 项历史复盘。[统计及缺口](observations/historical-audit-counts.json)
 
 历史迁移基线为 [12 月 23 日抖音和小红书](observations/2026-12-23.md)及 [12 月 22 日视频号](observations/2026-12-22.md)。另已增量追加 [12 月 26 日可取得的账号数据](observations/2026-12-26-account.json)、[作品行](observations/2026-12-26-work-rows.json)、[评论](observations/2026-12-26-comments.json)及[抖音逐秒留存](observations/2026-12-26-retention.csv)，采样时刻和原始文件 SHA-256 见各记录及[来源映射](source-map.json)。视频号助手本次仍停在登录页。针对同一作品继续保留不同观察时间，按实际平台发布键找版本和采样行。`sample` 指向所选快照，`history` 保留源行。历史路径日期、源内统计窗口和采集时间分别使用各字段。
 
