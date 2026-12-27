@@ -1,0 +1,709 @@
+{
+  "plan": {
+    "narration": [
+      {
+        "id": "line-01",
+        "text": "沙发这边还冷，暖气怎么自己关小了？",
+        "start_frame": 3,
+        "deadline_frame": 111,
+        "knowledge_ids": [
+          "reveal",
+          "pocket"
+        ]
+      },
+      {
+        "id": "line-02",
+        "text": "看窗帘后面，那只白色的温控头。",
+        "start_frame": 111,
+        "deadline_frame": 197,
+        "knowledge_ids": [
+          "reveal",
+          "pocket"
+        ]
+      },
+      {
+        "id": "line-03",
+        "text": "它感受的是自己身边的温度。",
+        "start_frame": 206,
+        "deadline_frame": 278,
+        "knowledge_ids": [
+          "slots",
+          "partition"
+        ]
+      },
+      {
+        "id": "line-04",
+        "text": "厚窗帘一挡，暖气片和温控头就被围在同一边。沙发那头还冷，帘子里却可能先暖起来。",
+        "start_frame": 278,
+        "deadline_frame": 574,
+        "knowledge_ids": [
+          "slots",
+          "partition"
+        ]
+      },
+      {
+        "id": "line-05",
+        "text": "碰上这种摆法，刻度先别动，把窗帘拉到旁边，让空气能从温控头周围走。",
+        "start_frame": 583,
+        "deadline_frame": 751,
+        "knowledge_ids": [
+          "uncover"
+        ]
+      },
+      {
+        "id": "line-06",
+        "text": "为什么隔一层布，阀门就变了？看白壳里这包感温液。",
+        "start_frame": 760,
+        "deadline_frame": 895,
+        "knowledge_ids": [
+          "liquid",
+          "thrust",
+          "throat"
+        ]
+      },
+      {
+        "id": "line-07",
+        "text": "它受热膨胀，借波纹管把细杆往里推。",
+        "start_frame": 895,
+        "deadline_frame": 1048,
+        "knowledge_ids": [
+          "liquid",
+          "thrust",
+          "throat"
+        ]
+      },
+      {
+        "id": "line-08",
+        "text": "黑色阀瓣朝固定的阀座靠近，热水能走的缝就窄了。",
+        "start_frame": 1048,
+        "deadline_frame": 1206,
+        "knowledge_ids": [
+          "liquid",
+          "thrust",
+          "throat"
+        ]
+      },
+      {
+        "id": "line-09",
+        "text": "还是这道缝。要是阀头周围凉下来，推力减小，弹簧会把阀瓣顶回去。",
+        "start_frame": 1215,
+        "deadline_frame": 1436,
+        "knowledge_ids": [
+          "return",
+          "draft"
+        ]
+      },
+      {
+        "id": "line-10",
+        "text": "所以窗边漏进一股冷风，只要先吹凉阀头，阀就可能开大。",
+        "start_frame": 1436,
+        "deadline_frame": 1600,
+        "knowledge_ids": [
+          "return",
+          "draft"
+        ]
+      },
+      {
+        "id": "line-11",
+        "text": "这种温控头横着装，就能避开一部分从热阀体往上窜的热气。",
+        "start_frame": 1609,
+        "deadline_frame": 1754,
+        "knowledge_ids": [
+          "horizontal"
+        ]
+      },
+      {
+        "id": "line-12",
+        "text": "暖气片要是只能藏在罩子里，还有一种办法：用带远传感温器的型号。",
+        "start_frame": 1763,
+        "deadline_frame": 1975,
+        "knowledge_ids": [
+          "remote",
+          "remote-detail"
+        ]
+      },
+      {
+        "id": "line-13",
+        "text": "阀还在暖气片旁，感温的那一端放到罩子外，细管把它的变化传回阀门。",
+        "start_frame": 1975,
+        "deadline_frame": 2195,
+        "knowledge_ids": [
+          "remote",
+          "remote-detail"
+        ]
+      }
+    ],
+    "shots": [
+      {
+        "id": "reveal",
+        "start_frame": 0,
+        "end_frame": 111,
+        "source_start_frame": 0,
+        "action_views": {
+          "reveal": 0
+        }
+      },
+      {
+        "id": "pocket",
+        "start_frame": 111,
+        "end_frame": 203,
+        "source_start_frame": 0,
+        "action_views": {
+          "pocket": 0
+        }
+      },
+      {
+        "id": "slots",
+        "start_frame": 203,
+        "end_frame": 278,
+        "source_start_frame": 0,
+        "action_views": {
+          "slots": 0
+        }
+      },
+      {
+        "id": "partition",
+        "start_frame": 278,
+        "end_frame": 580,
+        "source_start_frame": 0,
+        "action_views": {
+          "partition": 0
+        }
+      },
+      {
+        "id": "uncover",
+        "start_frame": 580,
+        "end_frame": 757,
+        "source_start_frame": 0,
+        "action_views": {
+          "uncover": 0
+        }
+      },
+      {
+        "id": "liquid",
+        "start_frame": 757,
+        "end_frame": 895,
+        "source_start_frame": 0,
+        "action_views": {
+          "liquid": 0
+        }
+      },
+      {
+        "id": "thrust",
+        "start_frame": 895,
+        "end_frame": 1048,
+        "source_start_frame": 0,
+        "action_views": {
+          "thrust": 0
+        }
+      },
+      {
+        "id": "throat",
+        "start_frame": 1048,
+        "end_frame": 1212,
+        "source_start_frame": 0,
+        "action_views": {
+          "throat": 0
+        }
+      },
+      {
+        "id": "return",
+        "start_frame": 1212,
+        "end_frame": 1436,
+        "source_start_frame": 0,
+        "action_views": {
+          "return": 0
+        }
+      },
+      {
+        "id": "draft",
+        "start_frame": 1436,
+        "end_frame": 1606,
+        "source_start_frame": 0,
+        "action_views": {
+          "draft": 0
+        }
+      },
+      {
+        "id": "horizontal",
+        "start_frame": 1606,
+        "end_frame": 1760,
+        "source_start_frame": 0,
+        "action_views": {
+          "horizontal": 0
+        }
+      },
+      {
+        "id": "remote",
+        "start_frame": 1760,
+        "end_frame": 1975,
+        "source_start_frame": 0,
+        "action_views": {
+          "remote": 0
+        }
+      },
+      {
+        "id": "remote-detail",
+        "start_frame": 1975,
+        "end_frame": 2211,
+        "source_start_frame": 0,
+        "action_views": {
+          "remote-detail": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "reveal",
+        "start_frame": 0,
+        "end_frame": 111,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "64c33f0b62dd40655142a50e86b7fe5600821ff0546632ef5fbceb05b9667dcf"
+        },
+        "start_state": "reveal",
+        "end_state": "厚窗帘前的座椅和帘后的暖气片分属两个空气环境。",
+        "curve": "保留固定参照，动作在实录的知识句内发生",
+        "constraints": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。"
+      },
+      {
+        "id": "pocket",
+        "start_frame": 111,
+        "end_frame": 203,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "64c33f0b62dd40655142a50e86b7fe5600821ff0546632ef5fbceb05b9667dcf"
+        },
+        "start_state": "pocket",
+        "end_state": "帘边和散热器之间能找到靠近暖气片的白色 K 感温头。",
+        "curve": "保留固定参照，动作在实录的知识句内发生",
+        "constraints": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。"
+      },
+      {
+        "id": "slots",
+        "start_frame": 203,
+        "end_frame": 278,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "64c33f0b62dd40655142a50e86b7fe5600821ff0546632ef5fbceb05b9667dcf"
+        },
+        "start_state": "slots",
+        "end_state": "白色外壳的长孔把感温元件暴露给当地空气的温度。",
+        "curve": "保留固定参照，动作在实录的知识句内发生",
+        "constraints": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。"
+      },
+      {
+        "id": "partition",
+        "start_frame": 278,
+        "end_frame": 580,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "64c33f0b62dd40655142a50e86b7fe5600821ff0546632ef5fbceb05b9667dcf"
+        },
+        "start_state": "partition",
+        "end_state": "固定在原地的感温头与沙发周围可以同时处于不同热环境。",
+        "curve": "保留固定参照，动作在实录的知识句内发生",
+        "constraints": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。"
+      },
+      {
+        "id": "uncover",
+        "start_frame": 580,
+        "end_frame": 757,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "64c33f0b62dd40655142a50e86b7fe5600821ff0546632ef5fbceb05b9667dcf"
+        },
+        "start_state": "uncover",
+        "end_state": "窗帘移至暖气片一侧，露出原位未调档的温控头。",
+        "curve": "保留固定参照，动作在实录的知识句内发生",
+        "constraints": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。"
+      },
+      {
+        "id": "liquid",
+        "start_frame": 757,
+        "end_frame": 895,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "64c33f0b62dd40655142a50e86b7fe5600821ff0546632ef5fbceb05b9667dcf"
+        },
+        "start_state": "liquid",
+        "end_state": "壳内密封感温液与供暖水分开。",
+        "curve": "保留固定参照，动作在实录的知识句内发生",
+        "constraints": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。"
+      },
+      {
+        "id": "thrust",
+        "start_frame": 895,
+        "end_frame": 1048,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "64c33f0b62dd40655142a50e86b7fe5600821ff0546632ef5fbceb05b9667dcf"
+        },
+        "start_state": "thrust",
+        "end_state": "受热后，感温机构驱动细杆向阀体推进。",
+        "curve": "保留固定参照，动作在实录的知识句内发生",
+        "constraints": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。"
+      },
+      {
+        "id": "throat",
+        "start_frame": 1048,
+        "end_frame": 1212,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "64c33f0b62dd40655142a50e86b7fe5600821ff0546632ef5fbceb05b9667dcf"
+        },
+        "start_state": "throat",
+        "end_state": "在固定金属阀座旁，黑色阀瓣收窄过水间隙。",
+        "curve": "保留固定参照，动作在实录的知识句内发生",
+        "constraints": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。"
+      },
+      {
+        "id": "return",
+        "start_frame": 1212,
+        "end_frame": 1436,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "64c33f0b62dd40655142a50e86b7fe5600821ff0546632ef5fbceb05b9667dcf"
+        },
+        "start_state": "return",
+        "end_state": "相同机位下，复位簧让阀瓣离开阀座。",
+        "curve": "保留固定参照，动作在实录的知识句内发生",
+        "constraints": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。"
+      },
+      {
+        "id": "draft",
+        "start_frame": 1436,
+        "end_frame": 1606,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "64c33f0b62dd40655142a50e86b7fe5600821ff0546632ef5fbceb05b9667dcf"
+        },
+        "start_state": "draft",
+        "end_state": "不同来源的空气可能改变温控头附近的温度。",
+        "curve": "保留固定参照，动作在实录的知识句内发生",
+        "constraints": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。"
+      },
+      {
+        "id": "horizontal",
+        "start_frame": 1606,
+        "end_frame": 1760,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "64c33f0b62dd40655142a50e86b7fe5600821ff0546632ef5fbceb05b9667dcf"
+        },
+        "start_state": "horizontal",
+        "end_state": "横向感温头的位置偏离阀体正上方的热气通路。",
+        "curve": "保留固定参照，动作在实录的知识句内发生",
+        "constraints": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。"
+      },
+      {
+        "id": "remote",
+        "start_frame": 1760,
+        "end_frame": 1975,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "64c33f0b62dd40655142a50e86b7fe5600821ff0546632ef5fbceb05b9667dcf"
+        },
+        "start_state": "remote",
+        "end_state": "原厂有通过细管连接的远传感温产品。",
+        "curve": "保留固定参照，动作在实录的知识句内发生",
+        "constraints": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。"
+      },
+      {
+        "id": "remote-detail",
+        "start_frame": 1975,
+        "end_frame": 2211,
+        "source_start_frame": 0,
+        "source": {
+          "path": "scene.py",
+          "sha256": "64c33f0b62dd40655142a50e86b7fe5600821ff0546632ef5fbceb05b9667dcf"
+        },
+        "start_state": "remote-detail",
+        "end_state": "房间空气通过远端感温器影响原位置的阀门开度。",
+        "curve": "保留固定参照，动作在实录的知识句内发生",
+        "constraints": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。"
+      }
+    ],
+    "frame_count": 2211
+  },
+  "creative": {
+    "question": "温控阀就装在暖气片旁边，它怎么知道屋里有多冷？",
+    "phenomenon": "房间里还冷，窗帘围住的温控头却能让暖气提前减流。",
+    "decision": "先看同一房间的两处空气，再固定机位比较阀口的缩小与回开，最后把测温点移出罩子。",
+    "research": {
+      "path": "research.md",
+      "sha256": "f9aef243e3bcf623f5993fc2fd3d91cc4d59e8c6c8749424ba92208d6f11bfec"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "1ae354e39ad7d1f6a864bc7b49ea8e1ae1c76e172c9208c8488a466c36a27db0"
+    },
+    "discoveries": [
+      {
+        "id": "reveal",
+        "discovery": "厚窗帘前的座椅和帘后的暖气片分属两个空气环境。",
+        "relevance": "厚窗帘前的座椅和帘后的暖气片分属两个空气环境。",
+        "limitations": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f9aef243e3bcf623f5993fc2fd3d91cc4d59e8c6c8749424ba92208d6f11bfec",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "pocket",
+        "discovery": "帘边和散热器之间能找到靠近暖气片的白色 K 感温头。",
+        "relevance": "帘边和散热器之间能找到靠近暖气片的白色 K 感温头。",
+        "limitations": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f9aef243e3bcf623f5993fc2fd3d91cc4d59e8c6c8749424ba92208d6f11bfec",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "slots",
+        "discovery": "白色外壳的长孔把感温元件暴露给当地空气的温度。",
+        "relevance": "白色外壳的长孔把感温元件暴露给当地空气的温度。",
+        "limitations": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f9aef243e3bcf623f5993fc2fd3d91cc4d59e8c6c8749424ba92208d6f11bfec",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "partition",
+        "discovery": "固定在原地的感温头与沙发周围可以同时处于不同热环境。",
+        "relevance": "固定在原地的感温头与沙发周围可以同时处于不同热环境。",
+        "limitations": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f9aef243e3bcf623f5993fc2fd3d91cc4d59e8c6c8749424ba92208d6f11bfec",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "uncover",
+        "discovery": "窗帘移至暖气片一侧，露出原位未调档的温控头。",
+        "relevance": "窗帘移至暖气片一侧，露出原位未调档的温控头。",
+        "limitations": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f9aef243e3bcf623f5993fc2fd3d91cc4d59e8c6c8749424ba92208d6f11bfec",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "liquid",
+        "discovery": "壳内密封感温液与供暖水分开。",
+        "relevance": "壳内密封感温液与供暖水分开。",
+        "limitations": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f9aef243e3bcf623f5993fc2fd3d91cc4d59e8c6c8749424ba92208d6f11bfec",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "thrust",
+        "discovery": "受热后，感温机构驱动细杆向阀体推进。",
+        "relevance": "受热后，感温机构驱动细杆向阀体推进。",
+        "limitations": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f9aef243e3bcf623f5993fc2fd3d91cc4d59e8c6c8749424ba92208d6f11bfec",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "throat",
+        "discovery": "在固定金属阀座旁，黑色阀瓣收窄过水间隙。",
+        "relevance": "在固定金属阀座旁，黑色阀瓣收窄过水间隙。",
+        "limitations": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f9aef243e3bcf623f5993fc2fd3d91cc4d59e8c6c8749424ba92208d6f11bfec",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "discovery": "相同机位下，复位簧让阀瓣离开阀座。",
+        "relevance": "相同机位下，复位簧让阀瓣离开阀座。",
+        "limitations": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f9aef243e3bcf623f5993fc2fd3d91cc4d59e8c6c8749424ba92208d6f11bfec",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "draft",
+        "discovery": "不同来源的空气可能改变温控头附近的温度。",
+        "relevance": "不同来源的空气可能改变温控头附近的温度。",
+        "limitations": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f9aef243e3bcf623f5993fc2fd3d91cc4d59e8c6c8749424ba92208d6f11bfec",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "horizontal",
+        "discovery": "横向感温头的位置偏离阀体正上方的热气通路。",
+        "relevance": "横向感温头的位置偏离阀体正上方的热气通路。",
+        "limitations": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f9aef243e3bcf623f5993fc2fd3d91cc4d59e8c6c8749424ba92208d6f11bfec",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "remote",
+        "discovery": "原厂有通过细管连接的远传感温产品。",
+        "relevance": "原厂有通过细管连接的远传感温产品。",
+        "limitations": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f9aef243e3bcf623f5993fc2fd3d91cc4d59e8c6c8749424ba92208d6f11bfec",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      },
+      {
+        "id": "remote-detail",
+        "discovery": "房间空气通过远端感温器影响原位置的阀门开度。",
+        "relevance": "房间空气通过远端感温器影响原位置的阀门开度。",
+        "limitations": "K 6000-00.500 + Standard DN15 2201-02.000。开度位移放大，热响应压缩，空气和水流仅作定性示意。远传构型用外部轮廓和路径图解。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "f9aef243e3bcf623f5993fc2fd3d91cc4d59e8c6c8749424ba92208d6f11bfec",
+            "source": "research.md",
+            "position": "型号与边界"
+          }
+        ]
+      }
+    ]
+  },
+  "sounds": [
+    {
+      "id": "uncover-foley",
+      "action_id": "uncover",
+      "kind": "slide",
+      "start_frame": 630,
+      "end_frame": 663,
+      "event": "窗帘滑开",
+      "sample": {
+        "path": "work/thermostatic-radiator-valve-sensing/foley/curtain-draw-cc0.wav",
+        "sha256": "0496b10a59c2dd7005697cd128f36c08c24d3971aab465afc72f0df58627a5c5"
+      },
+      "witness": {
+        "channel": "review.cloth.pulled",
+        "previous_range": [
+          0.9999,
+          1
+        ],
+        "range": [
+          0.99,
+          0.9998
+        ]
+      }
+    },
+    {
+      "id": "throat-foley",
+      "action_id": "throat",
+      "kind": "release",
+      "start_frame": 1065,
+      "end_frame": 1103,
+      "event": "阀口开始收窄",
+      "sample": {
+        "path": "work/thermostatic-radiator-valve-sensing/foley/flow-down-cc0.wav",
+        "sha256": "a67d39ec98f55abcc4f556f699a3a1742e01e4d6960d9d81d5ffdeb3542453f4"
+      },
+      "witness": {
+        "channel": "review.seat.gap",
+        "previous_range": [
+          2.4998,
+          2.5002
+        ],
+        "range": [
+          2.47,
+          2.4997
+        ]
+      }
+    },
+    {
+      "id": "return-foley",
+      "action_id": "return",
+      "kind": "release",
+      "start_frame": 1351,
+      "end_frame": 1389,
+      "event": "阀瓣回程，间隙增大",
+      "sample": {
+        "path": "work/thermostatic-radiator-valve-sensing/foley/flow-up-cc0.wav",
+        "sha256": "cf81adc2c4b0c65466888a8df4a297f6d16c835b056f0ed2b3aa963a12c3ee48"
+      },
+      "witness": {
+        "channel": "review.seat.gap",
+        "previous_range": [
+          0.6198,
+          0.6202
+        ],
+        "range": [
+          0.6203,
+          0.65
+        ]
+      }
+    }
+  ]
+}

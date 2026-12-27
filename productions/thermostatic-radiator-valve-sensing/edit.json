@@ -1,0 +1,258 @@
+{
+  "title": "温控阀就装在暖气片旁边，它怎么知道屋里有多冷？",
+  "output": "温控阀感受哪里的温度.mp4",
+  "visual_pipeline": 1,
+  "composition": "ffmpeg",
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "timeline": "timeline.json",
+  "preview_step": 3,
+  "shots": [
+    {
+      "id": "reveal",
+      "scene": "scene.py",
+      "scene_shot": 0,
+      "frames": 111,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "story.py",
+        "../thermostatic-radiator-valve/product.py",
+        "../thermostatic-radiator-valve/studio.py",
+        "../thermostatic-radiator-valve/room.py",
+        "../thermostatic-radiator-valve/graphics.py",
+        "../thermostatic-radiator-valve/mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "pocket",
+      "scene": "scene.py",
+      "scene_shot": 1,
+      "frames": 92,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "story.py",
+        "../thermostatic-radiator-valve/product.py",
+        "../thermostatic-radiator-valve/studio.py",
+        "../thermostatic-radiator-valve/room.py",
+        "../thermostatic-radiator-valve/graphics.py",
+        "../thermostatic-radiator-valve/mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "slots",
+      "scene": "scene.py",
+      "scene_shot": 2,
+      "frames": 75,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "story.py",
+        "../thermostatic-radiator-valve/product.py",
+        "../thermostatic-radiator-valve/studio.py",
+        "../thermostatic-radiator-valve/room.py",
+        "../thermostatic-radiator-valve/graphics.py",
+        "../thermostatic-radiator-valve/mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "partition",
+      "scene": "scene.py",
+      "scene_shot": 3,
+      "frames": 302,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "story.py",
+        "../thermostatic-radiator-valve/product.py",
+        "../thermostatic-radiator-valve/studio.py",
+        "../thermostatic-radiator-valve/room.py",
+        "../thermostatic-radiator-valve/graphics.py",
+        "../thermostatic-radiator-valve/mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "uncover",
+      "scene": "scene.py",
+      "scene_shot": 4,
+      "frames": 177,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "story.py",
+        "../thermostatic-radiator-valve/product.py",
+        "../thermostatic-radiator-valve/studio.py",
+        "../thermostatic-radiator-valve/room.py",
+        "../thermostatic-radiator-valve/graphics.py",
+        "../thermostatic-radiator-valve/mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "liquid",
+      "scene": "scene.py",
+      "scene_shot": 5,
+      "frames": 138,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "story.py",
+        "../thermostatic-radiator-valve/product.py",
+        "../thermostatic-radiator-valve/studio.py",
+        "../thermostatic-radiator-valve/room.py",
+        "../thermostatic-radiator-valve/graphics.py",
+        "../thermostatic-radiator-valve/mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "thrust",
+      "scene": "scene.py",
+      "scene_shot": 6,
+      "frames": 153,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "story.py",
+        "../thermostatic-radiator-valve/product.py",
+        "../thermostatic-radiator-valve/studio.py",
+        "../thermostatic-radiator-valve/room.py",
+        "../thermostatic-radiator-valve/graphics.py",
+        "../thermostatic-radiator-valve/mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "throat",
+      "scene": "scene.py",
+      "scene_shot": 7,
+      "frames": 164,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "story.py",
+        "../thermostatic-radiator-valve/product.py",
+        "../thermostatic-radiator-valve/studio.py",
+        "../thermostatic-radiator-valve/room.py",
+        "../thermostatic-radiator-valve/graphics.py",
+        "../thermostatic-radiator-valve/mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "return",
+      "scene": "scene.py",
+      "scene_shot": 8,
+      "frames": 224,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "story.py",
+        "../thermostatic-radiator-valve/product.py",
+        "../thermostatic-radiator-valve/studio.py",
+        "../thermostatic-radiator-valve/room.py",
+        "../thermostatic-radiator-valve/graphics.py",
+        "../thermostatic-radiator-valve/mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "draft",
+      "scene": "scene.py",
+      "scene_shot": 9,
+      "frames": 170,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "story.py",
+        "../thermostatic-radiator-valve/product.py",
+        "../thermostatic-radiator-valve/studio.py",
+        "../thermostatic-radiator-valve/room.py",
+        "../thermostatic-radiator-valve/graphics.py",
+        "../thermostatic-radiator-valve/mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "horizontal",
+      "scene": "scene.py",
+      "scene_shot": 10,
+      "frames": 154,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "story.py",
+        "../thermostatic-radiator-valve/product.py",
+        "../thermostatic-radiator-valve/studio.py",
+        "../thermostatic-radiator-valve/room.py",
+        "../thermostatic-radiator-valve/graphics.py",
+        "../thermostatic-radiator-valve/mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "remote",
+      "scene": "scene.py",
+      "scene_shot": 11,
+      "frames": 215,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "story.py",
+        "../thermostatic-radiator-valve/product.py",
+        "../thermostatic-radiator-valve/studio.py",
+        "../thermostatic-radiator-valve/room.py",
+        "../thermostatic-radiator-valve/graphics.py",
+        "../thermostatic-radiator-valve/mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "remote-detail",
+      "scene": "scene.py",
+      "scene_shot": 12,
+      "frames": 236,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "story.py",
+        "../thermostatic-radiator-valve/product.py",
+        "../thermostatic-radiator-valve/studio.py",
+        "../thermostatic-radiator-valve/room.py",
+        "../thermostatic-radiator-valve/graphics.py",
+        "../thermostatic-radiator-valve/mechanics_review.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    }
+  ]
+}
