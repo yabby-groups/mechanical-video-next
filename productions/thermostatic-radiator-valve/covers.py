@@ -63,6 +63,16 @@ def typeset():
     def draw_one(file, size, subject, lines, tag, accent, ink, colors, *, lift=0):
         w,h=size
         tall=h>w
+        # On the exterior views keep the inlet below the question and the dial clear.
+        if tall:
+            width,cx,cy=.93,.50,.666
+            top,tag_size,gap,title_size,limit=.093,.032,.056,.126,.895
+        elif subject in ('five','scale'):
+            width,cx,cy=.65,.635,.655 if subject=='five' else .67
+            top,tag_size,gap,title_size,limit=.078,.024,.067,.09,.434
+        else:
+            width,cx,cy=.565,.693,.542
+            top,tag_size,gap,title_size,limit=.295,.020,.088,.067,.342
         xx,yy=np.meshgrid(np.linspace(0,1,w,dtype=np.float32),np.linspace(0,1,h,dtype=np.float32))
         d=((xx-(.70 if tall else .78))**2*.75+(yy-(.66 if tall else .55))**2)**.5
         blur=np.exp(-d**2*4.9)
@@ -72,11 +82,11 @@ def typeset():
         canvas=Image.fromarray(field.clip(0,255).astype('uint8'))
         img=Image.open(ART/f'{subject}.png').convert('RGBA')
         art=img.crop(img.getbbox())
-        piece_w=round(w*(.93 if tall else .565))
+        piece_w=round(w*width)
         piece_h=round(h*(.516 if tall else .77))
         art.thumbnail((piece_w,piece_h),Image.Resampling.LANCZOS)
-        px=round(w*(.50 if tall else .693)-art.width*.5)
-        py=round(h*(.666 if tall else .542)-art.height*.5+lift)
+        px=round(w*cx-art.width*.5)
+        py=round(h*cy-art.height*.5+lift)
         alpha=Image.new('L',size,0)
         alpha.paste(art.getchannel('A'),(px+int(w*.009),py+int(w*.025)))
         alpha=alpha.filter(ImageFilter.GaussianBlur(round(w*.032))).point(lambda a:a*.28)
@@ -87,14 +97,13 @@ def typeset():
         def line(string,x,y,f,fill):
             pen.text((x,y),string,font=f,fill=fill,anchor='lt')
         x=round(w*(.072 if tall else .052))
-        y=round(h*(.093 if tall else .295))
-        small=font(w*(.032 if tall else .020),False)
+        y=round(h*top)
+        small=font(w*tag_size,False)
         line(tag,x,y,small,ink)
-        fs=w*(.126 if tall else .067)
-        limit=w*(.895 if tall else .342)
-        while max(pen.textlength(line_,font=font(fs)) for line_ in lines)>limit:fs-=1
+        fs=w*title_size
+        while max(pen.textlength(line_,font=font(fs)) for line_ in lines)>w*limit:fs-=1
         a=font(fs)
-        y+=round((.056 if tall else .088)*h)
+        y+=round(gap*h)
         for i,string in enumerate(lines):
             line(string,x-3,y+round(i*fs*1.255),a,accent if i==0 else ink)
         path=DELIVERY/file
@@ -102,16 +111,17 @@ def typeset():
         print(path.name,size,art.size,px,py,'bounds',img.getbbox())
     warm=((15,32,45),(44,81,96))
     light=((180,199,209),(232,235,230))
-    draw_one('抖音-暖气拧到5-3比4.png',(1080,1440),'five',
-             ('暖气拧到5','热得更快吗？'),'拆开暖气片温控阀','#ffbd56','#f7f5ed',warm)
+    for ratio,size in [('3比4',(1080,1440)),('4比3',(1440,1080))]:
+        draw_one(f'抖音-暖气拧到5-{ratio}.png',size,'five',
+                 ('暖气拧到5','热得更快吗？'),'拆开暖气片温控阀','#ffbd56','#f7f5ed',warm)
+        draw_one(f'小红书-暖气刻度-{ratio}.png',size,'scale',
+                 ('暖气上的数字','到底怎么调？'),'温控头使用指南','#ab4619','#132d3b',light)
     draw_one('视频号-屋里还冷-4比3.png',(1440,1080),'body',
              ('屋里还冷','阀门却关小了'),'拆开暖气片温控阀','#a44313','#132f3b',light)
     draw_one('视频号-屋里还冷-16比9.png',(1920,1080),'body',
              ('屋里还冷','阀门却关小了'),'拆开暖气片温控阀','#a44313','#132f3b',light)
     draw_one('视频号-屋里还冷-3比4.png',(1080,1440),'body',
              ('屋里还冷','阀门却关小了'),'拆开暖气片温控阀','#a44313','#132f3b',light,lift=-27)
-    draw_one('小红书-暖气刻度-3比4.png',(1080,1440),'scale',
-             ('暖气上的数字','到底怎么调？'),'温控头使用指南','#ab4619','#132d3b',light)
 
 
 def main():

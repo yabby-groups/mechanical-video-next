@@ -55,12 +55,30 @@
       ]
     },
     {
+      "path": "output/thermostatic-radiator-valve/封面与文案/小红书-暖气刻度-4比3.png",
+      "sha256": "50033691fb8371c9c854da6f15a111c0615e687acc26bdf6928c9b1204b8e3bf",
+      "bytes": 1486863,
+      "pixels": [
+        1440,
+        1080
+      ]
+    },
+    {
       "path": "output/thermostatic-radiator-valve/封面与文案/抖音-暖气拧到5-3比4.png",
       "sha256": "82e88385bbc11bca1c1c24b55db0007ca260e455d4e7d63eb3a5ce08e5ff3592",
       "bytes": 1492552,
       "pixels": [
         1080,
         1440
+      ]
+    },
+    {
+      "path": "output/thermostatic-radiator-valve/封面与文案/抖音-暖气拧到5-4比3.png",
+      "sha256": "7133e9404b47ffed97c4771bf8ba35ab955f965572ede0e69626b972db62ae2c",
+      "bytes": 1480979,
+      "pixels": [
+        1440,
+        1080
       ]
     },
     {
