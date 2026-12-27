@@ -1,0 +1,153 @@
+{
+  "observed_at": "2026-12-28T00:01:34+08:00",
+  "sample_window_end": "2026-12-28T00:02+08:00",
+  "capture_method": "已登录抖音创作者中心详情页、数据中心和内容管理的可见字段，公开搜索页人工记录。未保存截图。工作台没有导出可精确表行，本文件保留页面显示精度，不把取整数当成精确底数。",
+  "douyin_mv001_detail": {
+    "platform_work_id": "7723794763199122724",
+    "project_work_id": "MV-001",
+    "title": "暖气从 3 拧到 5，屋里会热得更快吗？",
+    "published_at_displayed": "2026-12-27 09:48",
+    "duration_displayed": "01:32",
+    "observed_at": "2026-12-28T00:01+08:00",
+    "metrics_displayed": {
+      "views": "14.42万",
+      "likes": 382,
+      "comments": 34,
+      "shares": 107,
+      "favorites": 184,
+      "completion_rate": "8.12%",
+      "two_second_exit_rate": "26.52%",
+      "average_watch_seconds": "25.32秒",
+      "average_watch_percent": "27.53%",
+      "attributed_follows": 27,
+      "attributed_unfollows": 1,
+      "follower_view_share": "0%"
+    },
+    "interpretation": "14.42万是单篇页舍入显示，尚未到用户口述的约15万。该时间之后是否达到15万，本快照无法确认。"
+  },
+  "douyin_content_management_rows": {
+    "observed_at": "2026-12-28T00:02+08:00",
+    "source_view": "抖音创作者中心 / 内容管理 / 作品行。页面没有提供本次可读取的精确xlsx行。",
+    "works": [
+      {
+        "project_work_id": "MV-001",
+        "platform_work_id": "7723794763199122724",
+        "title": "暖气从 3 拧到 5，屋里会热得更快吗？",
+        "duration": "01:32",
+        "views_displayed": "14.4万",
+        "likes": 383,
+        "comments": 34,
+        "shares": 107,
+        "favorites": 184,
+        "completion_rate": "8.12%",
+        "two_second_exit_rate": "26.52%",
+        "attributed_follows": 27
+      },
+      {
+        "project_work_id": "PS-009",
+        "platform_work_id": "7723565275462913343",
+        "title": "发条一直想松开，机械表为什么一格一格走？",
+        "duration": "01:36",
+        "views": 428,
+        "likes": 15,
+        "comments": 0,
+        "shares": 0,
+        "favorites": 5,
+        "completion_rate": "0.75%",
+        "two_second_exit_rate": "45.54%",
+        "attributed_follows": 2
+      },
+      {
+        "project_work_id": "vernier-caliper",
+        "title": "游标卡尺的零线卡在两格之间，怎么读出 12.35？",
+        "duration": "01:30",
+        "views_displayed": "2.6万",
+        "likes": 193,
+        "comments": 14,
+        "shares": 22,
+        "favorites": 136,
+        "completion_rate": "3.69%",
+        "two_second_exit_rate": "40.6%",
+        "attributed_follows": 23
+      },
+      {
+        "project_work_id": "corexy",
+        "title": "只转一台电机，喷头竟然斜着走？",
+        "duration": "01:47",
+        "views_displayed": "2.4万",
+        "likes": 366,
+        "comments": 25,
+        "shares": 62,
+        "favorites": 243,
+        "completion_rate": "3.03%",
+        "two_second_exit_rate": "30.33%",
+        "attributed_follows": 37
+      }
+    ],
+    "note": "MV-001详情页显示382赞，内容管理行显示383赞。两个页面各自保留。内容管理页顶部导出数据按钮没有产生可见弹窗或下载，未再尝试。"
+  },
+  "douyin_account_data_center": {
+    "observed_at": "2026-12-28T00:01+08:00",
+    "displayed_window": "2026-12-21 至 2026-12-27",
+    "summary_cards": {
+      "views": "1.57万",
+      "engagement_rate": "2.0%",
+      "completion_rate": "6.5%",
+      "posts": 8,
+      "net_new_followers": 38
+    },
+    "works_card": {
+      "posts": 8,
+      "views": "1.57万",
+      "likes": 201,
+      "shares": 13,
+      "comments": 9,
+      "five_second_completion_rate": "44.93%",
+      "two_second_exit_rate": "42.38%",
+      "cover_click_rate": "5.9%",
+      "average_watch_seconds": "16.39秒"
+    },
+    "followers_card": {
+      "total_followers": 314,
+      "net_new": 38,
+      "new_follows": 39,
+      "unfollows": 1,
+      "returning_followers": 7
+    },
+    "interpretation": "页面说明每日10点更新前一日。窗口标签移动到12/21–12/27，但8条作品和1.57万播放仍不含12/27暖气阀爆发流量，当前账号汇总未同步包含MV-001首发。"
+  },
+  "public_douyin_search": {
+    "observed_at": "2026-12-28T00:01+08:00",
+    "query": "暖气片温控阀",
+    "url": "https://www.douyin.com/search/%E6%9A%96%E6%B0%94%E7%89%87%E6%B8%A9%E6%8E%A7%E9%98%80",
+    "visible_items": [
+      {
+        "title": "暖气片上的温控阀门顺时针旋转为关闭状态，逆时针旋转打开的状态",
+        "duration": "00:22",
+        "card_number_displayed": 1635,
+        "page_date_displayed": "2022年11月27日"
+      },
+      {
+        "title": "关于暖气片的阀门，有这么几个误区你一定要知道",
+        "duration": "01:27",
+        "card_number_displayed": 168,
+        "page_date_displayed": "2024年2月22日"
+      },
+      {
+        "title": "拆掉温控阀的阀芯儿，你家的采暖温度就会提高两三度",
+        "duration": "00:47",
+        "card_number_displayed": 4328,
+        "page_date_displayed": "11月11日（年份未显示）"
+      },
+      {
+        "title": "地暖不热之温控阀，拆了它，过水量就是以前的三倍到四倍",
+        "duration": "00:21",
+        "card_number_displayed": 530,
+        "page_date_displayed": "10月17日（年份未显示）"
+      }
+    ],
+    "limits": "公开搜索页的卡片数字没有清晰可见的指标名称，不标作播放或点赞。搜索页还显示平台生成的安装和拆卸建议，其中含未经本轮工程核实的说法。本轮只将题名和可见讨论方向作为发现线索，不采用其拆装建议作为使用指导。页面结果不等于当日热榜，也未保存作者个人信息。"
+  },
+  "public_search_other_platforms": "本轮未再检索其他平台。",
+  "screenshots": "未保存。"
+}

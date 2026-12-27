@@ -1,0 +1,177 @@
+{
+  "observed_at": "2026-12-27T22:54+08:00",
+  "capture_method": "已登录的抖音创作者中心和小红书创作服务平台页面可见字段，人工去标识摘录。非平台原始导出，未保存截图、昵称或账号标识。",
+  "douyin": {
+    "platform_work_id": "7723794763199122724",
+    "project_work_id": "MV-001",
+    "title": "暖气从 3 拧到 5，屋里会热得更快吗？",
+    "published_at_displayed": "2026-12-27 09:48",
+    "duration_displayed": "01:32",
+    "metrics": {
+      "views_displayed": "13.24万",
+      "likes": 350,
+      "comments_total": 32,
+      "shares": 92,
+      "favorites": 168,
+      "completion_rate": "8.14%",
+      "two_second_exit_rate": "26.51%",
+      "five_second_completion_rate": "56.16%",
+      "average_watch_seconds_displayed": 25,
+      "average_watch_percent": "27.54%",
+      "work_attributed_follows": 23,
+      "work_attributed_unfollows": 1,
+      "follower_view_share": "0%",
+      "recommend_source_share": "99.3%",
+      "other_source_share": "0.6%",
+      "search_source": "暂无数据",
+      "profile_visits": "UNKNOWN",
+      "impressions": "UNKNOWN",
+      "follower_vs_nonfollower_breakdown": "UNKNOWN"
+    },
+    "comment_management": {
+      "page_displayed_total": 24,
+      "visible_sample_count": 10,
+      "sample_scope": "最新可见评论的一次人工采样，部分评论仅有留言未获赞；不代表全部32条作品评论，也不代表意见比例。",
+      "comments": [
+        "我拆了，根本不是这原理",
+        "供暖企业应该按照最高温度供暖。用户可以自行调低",
+        "弄个冰袋套上",
+        "装这个干嘛",
+        "直接给他加冰块冷敷",
+        "多余了，用不上啊",
+        "自己换成球阀 算了",
+        "用二年水垢都堵住了！",
+        "它离暖气最近",
+        "给它吹点凉风会不会开大"
+      ],
+      "note": "文本摘录评论管理页可见的10条留言。"
+    },
+    "retention_detail": {
+      "sample": "2026-12-27T21:42:48+08:00",
+      "available_seconds": "UNKNOWN",
+      "note": "当前页面提供汇总留存指标，未导出本次逐秒曲线。沿用 21:42 原曲线文件，未覆盖。"
+    }
+  },
+  "xiaohongshu": {
+    "platform_work_id": "6b306f85000000000d03a3f0",
+    "project_work_id": "MV-001",
+    "title": "暖气的 3 档和 5 档，该怎么选？",
+    "published_at_displayed": "2026-12-27 09:53",
+    "duration_displayed": "UNKNOWN",
+    "work_metrics": {
+      "views": 346,
+      "likes": 5,
+      "comments": 0,
+      "favorites": 10,
+      "shares": 0,
+      "attributed_follows_displayed": 0
+    },
+    "account_metrics_window": {
+      "window": "2026-12-20 至 2026-12-26",
+      "impressions_displayed": "1.4万",
+      "views": 3123,
+      "cover_ctr": "9.4%",
+      "completion_rate": "15.1%",
+      "favorites": 80,
+      "shares": 12,
+      "new_follows": 43,
+      "unfollows": 0,
+      "net_follows": 43,
+      "account_follower_count_displayed": 317
+    },
+    "note": "作品数据列表与账号面板可见。单篇页面导出和评论未取得。账号窗口不包含12月27日。"
+  },
+  "wechat_channels": {
+    "latest_attempt_at": "2026-12-27T22:53:30+08:00",
+    "state": "登录页；二维码页加载失败，需微信登录",
+    "metrics": "UNKNOWN",
+    "latest_prior_verified_observation": "2026-12-22"
+  },
+  "followup_exports": {
+    "douyin_work_detail": {
+      "observed_at": "2026-12-27T23:16+08:00",
+      "page": "抖音创作者中心 MV-001 作品详情 / 流量分析",
+      "source": "output/operations/live-capture/2026-12-27-231500/dy-mv001-content-attraction.xlsx",
+      "sha256": "3d181a6389e2ae3e78b8ded3e31d9af9bb3e576e3c0100f9477a5d734703e4be",
+      "bytes": 29064,
+      "engagement_export": {
+        "source": "output/operations/live-capture/2026-12-27-231500/dy-mv001-audience-engagement.xlsx",
+        "sha256": "4db81ba21dd11996cde0534d4d9fd22125e6aefb3736984405e2f522e56aaf51",
+        "bytes": 16573,
+        "likes_rate": "0.26%",
+        "comments_rate": "0.02%",
+        "shares_rate": "0.07%",
+        "favorites_rate": "0.13%",
+        "bullet_comments": 0,
+        "not_interested_rate": "0.05%"
+      },
+      "traffic_export": {
+        "source": "output/operations/live-capture/2026-12-27-231500/dy-mv001-traffic-source.xlsx",
+        "sha256": "265859d0dc738ee4fdbfd740a037d75d0cbb2b9e8bc0eecfe19742c9b96206ef",
+        "bytes": 16321,
+        "recommend": "99.3%",
+        "other": "0.6%",
+        "comparison_7d_recommend": "+27.3%",
+        "search": "暂无数据"
+      },
+      "retention_curve": {
+        "seconds_1": "90.96%",
+        "seconds_2": "73.53%",
+        "seconds_5": "56.20%",
+        "seconds_10": "43.21%",
+        "seconds_15": "37.87%",
+        "seconds_30": "32.05%",
+        "seconds_45": "25.60%",
+        "seconds_58": "18.30%",
+        "seconds_60": "17.22%",
+        "seconds_65": "13.74%",
+        "seconds_66": "13.44%",
+        "seconds_67": "13.10%",
+        "seconds_75": "11.48%",
+        "seconds_80": "9.18%",
+        "seconds_85": "7.36%",
+        "seconds_90": "5.42%",
+        "comparable_at_90": "5.72%"
+      },
+      "note": "该原始工作表从详情页“内容吸引力”卡的导出按钮取得。导出保留逐秒留存曲线。同期页面汇总为完播8.14%、均播25秒、2秒跳出26.51%、5秒完播56.16%、平均播放占比27.54%。不同页面所见和导出原表各自保留。"
+    },
+    "douyin_account_7day": {
+      "observed_at": "2026-12-27T23:23+08:00",
+      "window_start": "2026-12-20",
+      "window_end": "2026-12-26",
+      "source_view": "抖音创作者中心数据中心，投稿和粉丝数据“近7天”导出",
+      "works_file": {
+        "source": "output/operations/live-capture/2026-12-27-232300/dy-account-works.xlsx",
+        "sha256": "ea46f6891beba5406ab48ca05ad66a77173a3163246cd310ddfc42373b15dffe",
+        "bytes": 18378
+      },
+      "followers_file": {
+        "source": "output/operations/live-capture/2026-12-27-232300/dy-account-followers.xlsx",
+        "sha256": "7cb29660a42d0905410547b6cee50e7b14aca9935b1c92d45d566899065ac764",
+        "bytes": 17216
+      },
+      "works_summary": {
+        "posts": 8,
+        "views": 15737,
+        "likes": 201,
+        "shares": 13,
+        "comments": 9,
+        "five_second_completion": "44.93%",
+        "two_second_exit": "42.38%",
+        "cover_ctr": "5.9%",
+        "average_watch_seconds": "16.39"
+      },
+      "followers_summary": {
+        "total_followers": 314,
+        "net_new": 38,
+        "new_follows": 39,
+        "unfollows": 1,
+        "returning_followers": 7
+      },
+      "note": "统计窗口不含 MV-001 于12月27日的首发。数据中心卡片顶部另显示0值，作品数据和粉丝数据卡及其导出表有实际值，因此保留为异常/口径限制，不把顶部0值当作账号真实表现。"
+    },
+    "comment_page_precision": "22:54页面观测按分钟记录，评论管理页总数24、可见文本10条。未导出评论工作表。",
+    "screenshot": "未保存截图"
+  },
+  "observed_at_precision": "minute only; the page read did not preserve seconds"
+}
