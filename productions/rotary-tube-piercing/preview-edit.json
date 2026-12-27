@@ -1,0 +1,9 @@
+{
+  "title": "斜轧穿孔的顶头与管坯",
+  "output": "piercing-action.mp4",
+  "narration": "preview-narration.txt",
+  "preview_step": 5,
+  "shots": [
+    {"id": "plug-pass", "frames": 151}
+  ]
+}

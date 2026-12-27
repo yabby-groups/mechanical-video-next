@@ -15,6 +15,10 @@
 | PS-009 | 发条一直想松开，机械表为什么一格一格走？摆轮定节拍，擒纵机构逐次放能 | 本地正式候选 1920×1080、30 fps、95.667 秒，SHA-256 `b8d7f70a74e8be7017f7b8b3a72d11735825a5075230c96a6359673513ce6389`；原生技术验收 13/13。逐次齿瓦接触/约束独立核验和人工原速听审未完成。制片记录当时未发布。12 月 27 日补核抖音 12 月 26 日 18:58:10 首发，作品号 `7723565275462913343`，小红书 18:59:27 首发，平台编号待补。视频号和上传字节未知，保留候选与工作文件。[后台两次观察](observations/2026-12-27.md) | [制作记录](archive/popsci-3d-explainer/films/lever-escapement-mechanical-watch/制作记录.md) · [机械来源与第三方资产授权](archive/popsci-3d-explainer/films/lever-escapement-mechanical-watch/数据出处.md) · [候选发布文案及署名](archive/popsci-3d-explainer/films/lever-escapement-mechanical-watch/三平台发布文案.md) |
 | MV-001 | 暖气从三拧到五，屋里就热得快吗？同一阀口全开与节流的差别 | 修订版 91.967 秒、1080p30，2026-12-27 登记完成。四版有声预演和两版正式片分别保留。三平台均未发布，保留工作文件 | [交付索引](../productions/thermostatic-radiator-valve/delivery.json) · [创作、视听和修订记录](../productions/thermostatic-radiator-valve/operations.md) · [三端文案](../productions/thermostatic-radiator-valve/release-copy.md) |
 
+## 制作中
+
+- **双辊斜轧穿孔机。** 12 月 27 日启动，完整旁白初稿和分镜已写，完成 5.033 秒无声核心动作预演。下一步补同型号侧向导向证据，进入联合时间轴。 [研究及外部原片](../productions/rotary-tube-piercing/research.md) · [预演与实际帧复查](../productions/rotary-tube-piercing/treatment.md#12-月-27-日局部动稿)
+
 ## 有明确用户意见的历史版本
 
 - 打印机 EP01 原候选曾由用户否决，技术媒体结果通过。保留返工证据与旧制作版本；打印机 EP04 管路修正版和 EP06 0092 版各有用户接受记录。 [EP01 原始复盘](archive/mechanical-video/docs/series-remake.md) · [历史交接与版本](../docs/plans/remaining-video-plan-20261111.md)

@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-27T08:53:00+08:00",
+  "signals": [
+    {
+      "key": "7723264728651057999",
+      "platform": "douyin",
+      "type": "peer_work",
+      "original": "从外面挤压钢棒，为什么中间会裂开一个洞",
+      "url": "https://www.douyin.com/video/7723264728651057999",
+      "published_at": "2026-12-26T00:29:00+08:00",
+      "observed_at": "2026-12-27T08:41:49+08:00",
+      "scope": "当天精选网页推荐后复开原页，当前账号及公开作品计数",
+      "credibility": "公开原页和取画，累计播放未知",
+      "metrics": {"likes": "1.8万", "comments": 1076, "saves": 5369, "shares": 1835, "views": "UNKNOWN", "followers_at_observation": "35.6万", "followers_at_publication": "UNKNOWN"}
+    },
+    {
+      "key": "7712014432729074985",
+      "platform": "douyin",
+      "type": "peer_work",
+      "original": "第一人称视角！带你观看无缝钢管穿孔全流程！",
+      "url": "https://www.douyin.com/video/7712014432729074985",
+      "published_at": "2026-11-25T19:30:00+08:00",
+      "observed_at": "2026-12-27T08:48:05+08:00",
+      "scope": "同题检索中的低互动工厂实拍，当前公开计数及画面抽样",
+      "credibility": "作品原页和取画，发布日期前粉丝未知",
+      "metrics": {"likes": 16, "comments": 5, "saves": 10, "shares": 1, "views": "UNKNOWN", "followers_at_observation": 665, "followers_at_publication": "UNKNOWN"}
+    },
+    {
+      "key": "7569163970762919168",
+      "platform": "douyin",
+      "type": "peer_work",
+      "original": "近距离看无缝钢管穿孔 ，这顶头是真硬！把圆钢穿出个洞！",
+      "url": "https://www.douyin.com/video/7569163970762919168",
+      "published_at": "2025-11-05T17:02:00+08:00",
+      "observed_at": "2026-12-27T08:44:45+08:00",
+      "scope": "同题现场近景，当前公开计数及画面抽样",
+      "credibility": "作品原页和取画，累计播放未知",
+      "metrics": {"likes": "1.5万", "comments": 2362, "saves": 2826, "shares": 833, "views": "UNKNOWN", "followers_at_observation": 2946, "followers_at_publication": "UNKNOWN"}
+    }
+  ],
+  "candidates": [
+    {
+      "id": "rotary-tube-piercing",
+      "origin": "peer_work",
+      "signal_ids": ["signal-300991fe94e0078fc316e7c0", "signal-3c919337800d87686eaa3f1a", "signal-d19f68533fa18988b7623543"],
+      "audience": "好奇钢管内孔怎样做出来的人，及看过频道中运动转换题材的观众。",
+      "conversion": "同框比较实心入料和中空出料，保持顶头位置，跟踪同一工件旋转前进。",
+      "feasibility": "原厂双辊锥形穿孔机与论文剖面共同支撑机构动稿。具体装机外貌和同型号导向组件仍待核。",
+      "disposition": "本轮开始制作",
+      "topic": {
+        "id": "rotary-tube-piercing",
+        "name": "双辊斜轧穿孔机",
+        "aliases": ["实心钢坯怎么轧成空心管", "无缝钢管穿孔", "曼内斯曼斜轧穿孔"],
+        "status": "candidate",
+        "applications": ["工业制造"],
+        "principles": ["材料成形", "运动转换", "导向限位"],
+        "question": "顶头留在机器里，整根实心钢怎么从它外面走成一截管？",
+        "sources": [],
+        "first_discovery": "同框看实心入口和中空出口，再沿同一方向看到管坯从顶头通过。",
+        "causal_mechanism": "斜辊使热钢坯旋转并前进，中心出现损伤后沿顶头外轮廓形成贯通内孔。",
+        "depth": ["斜辊产生周向和轴向速度", "积累中心损伤与顶头扩孔", "顶头位置影响磨损和内壁质量"],
+        "portfolio_role": "机械核心",
+        "technical_evidence": "SMS group 无缝管线和 ISIJ International 双辊斜轧穿孔研究图 1。",
+        "production_risk": "装机外貌和同型号细节待核，先验动作，受力图和初稿尺寸只用于定性。",
+        "status_evidence": "productions/rotary-tube-piercing/research.md"
+      }
+    }
+  ]
+}
