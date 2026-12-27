@@ -1,0 +1,155 @@
+{
+  "id": "MV-002",
+  "episode": "thermostatic-radiator-valve-sensing",
+  "title": "温控阀就装在暖气片旁边，它怎么知道屋里有多冷？",
+  "recorded_at": "2026-12-28T01:11:47+08:00",
+  "publication": "未发布",
+  "film": {
+    "path": "output/thermostatic-radiator-valve-sensing/发布包/温控阀感受哪里的温度.mp4",
+    "bytes": 106591824,
+    "sha256": "baecd503e9fdca1ce5e852140b1b6309060bee7fbe3ec56c99558a2d7385fe44",
+    "seconds": 73.7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 2211,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2
+  },
+  "subtitles": {
+    "path": "output/thermostatic-radiator-valve-sensing/发布包/温控阀感受哪里的温度.srt",
+    "bytes": 1604,
+    "sha256": "fdbba6bfce2a7f924ce87c53f3839d8cd6629a7802fe3adc4d6d616a2df45f2c",
+    "cues": 18,
+    "last_end": "00:01:13,087"
+  },
+  "narration": {
+    "text": {
+      "path": "output/thermostatic-radiator-valve-sensing/发布包/完整中文旁白.txt",
+      "bytes": 997,
+      "sha256": "33236b66ba56e9f0b333076501c199506927744df77be456db4f468ff5729807"
+    },
+    "audio": {
+      "path": "output/thermostatic-radiator-valve-sensing/发布包/正式旁白-CosyVoice3.wav",
+      "bytes": 7075244,
+      "sha256": "79bcee39462bbcd89c2fab34f219fd6fcf682de2b56177a3dbe015bb1db4cf0b"
+    },
+    "engine": "CosyVoice 3.0",
+    "segments": 7,
+    "alignment": "SenseVoiceSmall"
+  },
+  "mix": {
+    "path": "output/thermostatic-radiator-valve-sensing/发布包/正式混音.m4a",
+    "bytes": 1862627,
+    "sha256": "5e8f4af7ce6113fab120dc188264e65d6b6e1140a6ebba9d2499d46da07dec53",
+    "bgm": {
+      "path": "assets/audio/bgm/君哥拆机器-V7.wav",
+      "bytes": 11171600,
+      "sha256": "5c2eb17207674638be801fb2e5b4afb7e0220592cf54419f038d69ff7228bfa1"
+    },
+    "foley_cues": 3,
+    "integrated_lufs": -16.36,
+    "true_peak_dbtp": -2.85
+  },
+  "covers": [
+    {
+      "path": "output/thermostatic-radiator-valve-sensing/发布包/封面/小红书-3比4.png",
+      "bytes": 1211305,
+      "sha256": "5e66f48dc9a234178e8f8408dbe2daab888b1d1dedce8ee1d55b5b5ad88d0af3",
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "path": "output/thermostatic-radiator-valve-sensing/发布包/封面/小红书-4比3.png",
+      "bytes": 1456029,
+      "sha256": "bcf7bd38eaf5363c68d2849548b403ee6de3b22b0b7c2f873d879a6e3005359d",
+      "width": 1440,
+      "height": 1080
+    },
+    {
+      "path": "output/thermostatic-radiator-valve-sensing/发布包/封面/抖音-3比4.png",
+      "bytes": 1233481,
+      "sha256": "846e5a6a4920f241951584ca56d5978e6c2c5b8c6283d0063b8818e7bea9538b",
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "path": "output/thermostatic-radiator-valve-sensing/发布包/封面/抖音-4比3.png",
+      "bytes": 1353630,
+      "sha256": "d74f1ac436dd2c716fa17b601ddb06ab9b4df6def20548cb83cdeb2a8733c042",
+      "width": 1440,
+      "height": 1080
+    },
+    {
+      "path": "output/thermostatic-radiator-valve-sensing/发布包/封面/视频号-16比9.png",
+      "bytes": 1867268,
+      "sha256": "ee624a758a5c303ef07c3bc6db3aa5d473205f677c649b9d285294df6ff611c2",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "path": "output/thermostatic-radiator-valve-sensing/发布包/封面/视频号-3比4.png",
+      "bytes": 1225159,
+      "sha256": "11512cef822247395c26de9dd0037feedd57e52d4a232de42feee3b4726fea1d",
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "path": "output/thermostatic-radiator-valve-sensing/发布包/封面/视频号-4比3.png",
+      "bytes": 1340682,
+      "sha256": "151c5a4d0ce1f66c101a2fe33b3e270f5d9339fbddd0a3e03e66e3e08d0d486c",
+      "width": 1440,
+      "height": 1080
+    }
+  ],
+  "release_copy": {
+    "path": "output/thermostatic-radiator-valve-sensing/发布包/三平台发布文案.md",
+    "bytes": 1613,
+    "sha256": "63786b171ecfcb158555e33c12919712a2f75c3d25b91525acde7045ada09302"
+  },
+  "checksum_manifest": {
+    "path": "output/thermostatic-radiator-valve-sensing/发布包/SHA256SUMS.txt",
+    "bytes": 1205,
+    "sha256": "3c20594a8ab556f1037a540f93e7d0fb031b71fb75f7e6e6987b0b8146d25c82"
+  },
+  "preview": {
+    "path": "output/thermostatic-radiator-valve-sensing/温控阀感受哪里的温度-preview-13.mp4",
+    "bytes": 11257489,
+    "sha256": "b6f1f4e0cdbcb3fb38dc48bae3173d5816c9c357a0aa59643b974b53e0019adc"
+  },
+  "native_review": {
+    "path": "output/thermostatic-radiator-valve-sensing/温控阀感受哪里的温度.mechanics.json",
+    "bytes": 1079399,
+    "sha256": "3f32f682e5d4a1e861f499fcae5b696174d924a01dd2ee5ea682fc39ae53876e"
+  },
+  "review": {
+    "decoded_audio_and_video": "PASS",
+    "exact_picture_and_mechanics": "PASS",
+    "publisher_cover_sizes": "PASS",
+    "findings": [],
+    "producer_picture_samples": 20,
+    "independent_picture_samples": 27,
+    "independent_extra_end_shot_samples": 9,
+    "independent_audio_transcription_segments": 7,
+    "independent_review_audio_match": "dbb46e2e564651b8c8b51e6a96c2cf95930a2c6f703e8c04253c9efe6c768b44",
+    "continuous_view_at_1x": "UNKNOWN",
+    "perceptual_listening": "UNKNOWN",
+    "publication_metrics": "PENDING_PUBLICATION",
+    "review_scope": "独立 QA 抽看正式 MP4 全 13 镜、独立 SRT 与末镜多点；全程解码并扫描黑场、冻结和静音。实际混音 AAC 散列与完整预演相同，复用七段混音转写结论。"
+  },
+  "local_work": "work/thermostatic-radiator-valve-sensing/episode",
+  "source_assets": [
+    "productions/thermostatic-radiator-valve/product.py",
+    "productions/thermostatic-radiator-valve/room.py",
+    "productions/thermostatic-radiator-valve/studio.py",
+    "productions/thermostatic-radiator-valve/graphics.py",
+    "productions/thermostatic-radiator-valve/mechanics_review.py"
+  ],
+  "citations": [
+    "productions/thermostatic-radiator-valve-sensing/research.md",
+    "operations/observations/2026-12-27-mv002-followup.md",
+    "operations/observations/2026-12-28-003300-mv001-recheck.json"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "observed_at": "2026-12-28T00:33+08:00",
+  "platform": "douyin",
+  "platform_work_id": "7723794763199122724",
+  "project_work_id": "MV-001",
+  "title": "暖气从 3 拧到 5，屋里会热得更快吗？",
+  "published_at_displayed": "2026-12-27 09:48",
+  "duration_displayed": "01:32",
+  "detail_page_displayed": {
+    "views": "14.69万",
+    "likes": 388,
+    "comments": 34,
+    "shares": 107,
+    "favorites": 187,
+    "completion_rate": "8.16%",
+    "two_second_exit_rate": "26.52%",
+    "average_watch_seconds": "25.34秒",
+    "average_watch_percent": "27.55%",
+    "attributed_follows": 28,
+    "attributed_unfollows": 1,
+    "follower_view_share": "0%"
+  },
+  "note": "单篇详情页显示值。播放量按万位显示，00:33尚未到15万。没有保存截图或导出文件。"
+}
