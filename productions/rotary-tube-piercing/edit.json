@@ -1,0 +1,90 @@
+{
+  "title": "实心钢坯不用钻，怎么变成空心管？",
+  "output": "实心钢坯怎么变成空心管.mp4",
+  "timeline": "timeline.json",
+  "visual_pipeline": 1,
+  "composition": "ffmpeg",
+  "preview_step": 3,
+  "bgm": "assets/audio/bgm/君哥拆机器-V7.wav",
+  "shots": [
+    {
+      "id": "samples",
+      "scene": "film_scene.py",
+      "scene_shot": 0,
+      "frames": 115,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "scene.py",
+        "../../blender/cinematic.py"
+      ]
+    },
+    {
+      "id": "through",
+      "scene": "film_scene.py",
+      "scene_shot": 1,
+      "frames": 248,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "scene.py",
+        "../../blender/cinematic.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "feed",
+      "scene": "retakes.py",
+      "scene_shot": 2,
+      "frames": 260,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "scene.py",
+        "../../blender/cinematic.py",
+        "film_scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "section",
+      "scene": "retakes.py",
+      "scene_shot": 3,
+      "frames": 301,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "scene.py",
+        "../../blender/cinematic.py",
+        "film_scene.py"
+      ]
+    },
+    {
+      "id": "forming",
+      "scene": "retakes.py",
+      "scene_shot": 4,
+      "frames": 332,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "scene.py",
+        "../../blender/cinematic.py",
+        "film_scene.py"
+      ],
+      "mechanics": {
+        "evidence": "research.md"
+      }
+    },
+    {
+      "id": "outlet",
+      "scene": "retakes.py",
+      "scene_shot": 5,
+      "frames": 253,
+      "source_start_frame": 0,
+      "scene_inputs": [
+        "scene.py",
+        "../../blender/cinematic.py",
+        "film_scene.py"
+      ]
+    }
+  ]
+}

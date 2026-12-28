@@ -1,0 +1,73 @@
+{
+  "evidence": {
+    "path": "research.md",
+    "sha256": "78d86b949178dd818b5ead4af8189d15ed5c7c7a1ca0fe8d2fd6ad2e9484b236"
+  },
+  "verifier_sha256": "eb909297e4711a27ffdfdee1ee66492b50704feb7e4bbe74b0f24b4d96873c32",
+  "claims": {
+    "pass": {
+      "source": "research.md",
+      "quote": "顶头沿轴向受顶杆支撑，论文所用顶头可自由旋转",
+      "expectation": "钢坯向前，顶头轴向固定，钢环不穿过顶头实体，双辊接触侧均向前带料。"
+    }
+  },
+  "shots": {
+    "057a9cba436a5ee46780ee6122da4c72da79e31f0647d28acad553872defb8d7": {
+      "kind": "auxiliary",
+      "basis": "实心圆坯与带通孔的管坯，同轴端面直接对照"
+    },
+    "1f9b6ffaef85305da3ed5935c357e053bba0a07f702a31badaec8dca9e5d9e77": {
+      "kind": "core",
+      "relations": {
+        "pass": {
+          "channels": [
+            "front",
+            "tip",
+            "contact",
+            "bore",
+            "feed_sign"
+          ],
+          "events": []
+        }
+      }
+    },
+    "4f654310d263a3a62d7c6a0d3c34343dfe93beeffed5b3b7f8828b617d730338": {
+      "kind": "core",
+      "relations": {
+        "pass": {
+          "channels": [
+            "front",
+            "tip",
+            "contact",
+            "bore",
+            "feed_sign"
+          ],
+          "events": []
+        }
+      }
+    },
+    "a1c87e4c6e29f8426f17c72cc8ca9f9b73e18599570304ee0b9fa8b1f97c9875": {
+      "kind": "auxiliary",
+      "basis": "在受控工况下，轴心因多轴应力和延性损伤先出现空穴"
+    },
+    "61345809816a002e94071074ed01af290c75dc89dd287071a49a62e1b80e3692": {
+      "kind": "core",
+      "relations": {
+        "pass": {
+          "channels": [
+            "front",
+            "tip",
+            "contact",
+            "bore",
+            "feed_sign"
+          ],
+          "events": []
+        }
+      }
+    },
+    "4f5b6d25f93a5adc5a353af815a78c8df8068a760b4157a052b0cfe1d57ca5d8": {
+      "kind": "auxiliary",
+      "basis": "穿孔产出管坯，后续轧管和定径"
+    }
+  }
+}

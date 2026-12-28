@@ -1,0 +1,276 @@
+{
+  "plan": {
+    "shots": [
+      {
+        "id": "samples",
+        "start_frame": 0,
+        "end_frame": 115,
+        "source_start_frame": 0
+      },
+      {
+        "id": "through",
+        "start_frame": 115,
+        "end_frame": 363,
+        "source_start_frame": 0,
+        "action_views": {
+          "through": 0
+        }
+      },
+      {
+        "id": "feed",
+        "start_frame": 363,
+        "end_frame": 623,
+        "source_start_frame": 0,
+        "action_views": {
+          "feed": 0
+        }
+      },
+      {
+        "id": "section",
+        "start_frame": 623,
+        "end_frame": 924,
+        "source_start_frame": 0
+      },
+      {
+        "id": "forming",
+        "start_frame": 924,
+        "end_frame": 1256,
+        "source_start_frame": 0,
+        "action_views": {
+          "forming": 0
+        }
+      },
+      {
+        "id": "outlet",
+        "start_frame": 1256,
+        "end_frame": 1509,
+        "source_start_frame": 0
+      }
+    ],
+    "actions": [
+      {
+        "id": "through",
+        "start_frame": 115,
+        "end_frame": 363,
+        "source_start_frame": 0,
+        "source": {
+          "path": "film_scene.py",
+          "sha256": "1a581314f1ed259cc9cb35397cfbfb288af8cfeedcb9b7854580c7b11ecfd6e5"
+        },
+        "start_state": "through",
+        "end_state": "顶头轴向位置没有变化，热钢向前从顶头外面通过",
+        "curve": "保持机位参照，按镜头的实际时长推进。",
+        "constraints": "以 ISIJ 论文图 1 的双辊布置和固定导向鞋变体为依据。非精确装机复刻，无生产参数或仿真值。"
+      },
+      {
+        "id": "feed",
+        "start_frame": 363,
+        "end_frame": 623,
+        "source_start_frame": 0,
+        "source": {
+          "path": "retakes.py",
+          "sha256": "ff7e59a577d70e1c171d43a2c77a831b164228e716704dd3e59379455c1a711a"
+        },
+        "start_state": "feed",
+        "end_state": "两只斜辊让钢坯同时旋转和轴向前进",
+        "curve": "保持机位参照，按镜头的实际时长推进。",
+        "constraints": "以 ISIJ 论文图 1 的双辊布置和固定导向鞋变体为依据。非精确装机复刻，无生产参数或仿真值。"
+      },
+      {
+        "id": "forming",
+        "start_frame": 924,
+        "end_frame": 1256,
+        "source_start_frame": 0,
+        "source": {
+          "path": "retakes.py",
+          "sha256": "ff7e59a577d70e1c171d43a2c77a831b164228e716704dd3e59379455c1a711a"
+        },
+        "start_state": "forming",
+        "end_state": "顶头扩孔，固定导向鞋限制非受辊方向的鼓出",
+        "curve": "保持机位参照，按镜头的实际时长推进。",
+        "constraints": "以 ISIJ 论文图 1 的双辊布置和固定导向鞋变体为依据。非精确装机复刻，无生产参数或仿真值。"
+      }
+    ],
+    "narration": [
+      {
+        "id": "samples-line",
+        "text": "这根钢坯进去是实心的，出来却有个孔。钻头在哪儿？",
+        "start_frame": 3,
+        "deadline_frame": 143,
+        "knowledge_ids": [
+          "samples"
+        ]
+      },
+      {
+        "id": "through-line",
+        "text": "看这块金色的顶头。它留在原位，烧红的钢坯转着从它外面挤过去。",
+        "start_frame": 152,
+        "deadline_frame": 357,
+        "knowledge_ids": [
+          "through"
+        ]
+      },
+      {
+        "id": "feed-line",
+        "text": "再看钢坯上的亮标。两只斜辊咬住钢坯，带着它转。每转一圈，还往前走一段。",
+        "start_frame": 366,
+        "deadline_frame": 617,
+        "knowledge_ids": [
+          "feed"
+        ]
+      },
+      {
+        "id": "section-line",
+        "text": "上下往里挤，轴心却有向左右拉开的趋势。钢坯边转边挤，中心就可能先裂出个小口。",
+        "start_frame": 626,
+        "deadline_frame": 918,
+        "knowledge_ids": [
+          "section"
+        ]
+      },
+      {
+        "id": "forming-line",
+        "text": "顶头接住这个小口，热钢顺着斜面向外铺开。导向块收住外形，顶头撑出内壁。孔就这么一截一截成形。",
+        "start_frame": 927,
+        "deadline_frame": 1250,
+        "knowledge_ids": [
+          "forming"
+        ]
+      },
+      {
+        "id": "outlet-line",
+        "text": "这还是管坯，接下来还要轧长，把外径做准。原来钢坯中间的钢，也成了管壁的一部分。",
+        "start_frame": 1259,
+        "deadline_frame": 1494,
+        "knowledge_ids": [
+          "outlet"
+        ]
+      }
+    ],
+    "frame_count": 1509
+  },
+  "creative": {
+    "question": "实心钢坯不用钻，怎么变成空心管？",
+    "phenomenon": "实心圆坯与带通孔的管坯，同轴端面直接对照",
+    "decision": "先给端面反差，再沿不动的顶头与移动亮标看机械动作。",
+    "research": {
+      "path": "research.md",
+      "sha256": "78d86b949178dd818b5ead4af8189d15ed5c7c7a1ca0fe8d2fd6ad2e9484b236"
+    },
+    "treatment": {
+      "path": "treatment.md",
+      "sha256": "ff87950c8e3a0c5165678b2c1ff1d22a7d8f0a73538da20683259c4128edb4bd"
+    },
+    "discoveries": [
+      {
+        "id": "samples",
+        "discovery": "实心圆坯与带通孔的管坯，同轴端面直接对照",
+        "relevance": "实心圆坯与带通孔的管坯，同轴端面直接对照",
+        "limitations": "以 ISIJ 论文图 1 的双辊布置和固定导向鞋变体为依据。非精确装机复刻，无生产参数或仿真值。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "78d86b949178dd818b5ead4af8189d15ed5c7c7a1ca0fe8d2fd6ad2e9484b236",
+            "source": "research.md",
+            "position": "设备及可入片的事实"
+          }
+        ]
+      },
+      {
+        "id": "through",
+        "discovery": "顶头轴向位置没有变化，热钢向前从顶头外面通过",
+        "relevance": "顶头轴向位置没有变化，热钢向前从顶头外面通过",
+        "limitations": "以 ISIJ 论文图 1 的双辊布置和固定导向鞋变体为依据。非精确装机复刻，无生产参数或仿真值。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "78d86b949178dd818b5ead4af8189d15ed5c7c7a1ca0fe8d2fd6ad2e9484b236",
+            "source": "research.md",
+            "position": "设备及可入片的事实"
+          }
+        ]
+      },
+      {
+        "id": "feed",
+        "discovery": "两只斜辊让钢坯同时旋转和轴向前进",
+        "relevance": "两只斜辊让钢坯同时旋转和轴向前进",
+        "limitations": "以 ISIJ 论文图 1 的双辊布置和固定导向鞋变体为依据。非精确装机复刻，无生产参数或仿真值。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "78d86b949178dd818b5ead4af8189d15ed5c7c7a1ca0fe8d2fd6ad2e9484b236",
+            "source": "research.md",
+            "position": "设备及可入片的事实"
+          }
+        ]
+      },
+      {
+        "id": "section",
+        "discovery": "在受控工况下，轴心因多轴应力和延性损伤先出现空穴",
+        "relevance": "在受控工况下，轴心因多轴应力和延性损伤先出现空穴",
+        "limitations": "以 ISIJ 论文图 1 的双辊布置和固定导向鞋变体为依据。非精确装机复刻，无生产参数或仿真值。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "78d86b949178dd818b5ead4af8189d15ed5c7c7a1ca0fe8d2fd6ad2e9484b236",
+            "source": "research.md",
+            "position": "设备及可入片的事实"
+          }
+        ]
+      },
+      {
+        "id": "forming",
+        "discovery": "顶头扩孔，固定导向鞋限制非受辊方向的鼓出",
+        "relevance": "顶头扩孔，固定导向鞋限制非受辊方向的鼓出",
+        "limitations": "以 ISIJ 论文图 1 的双辊布置和固定导向鞋变体为依据。非精确装机复刻，无生产参数或仿真值。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "78d86b949178dd818b5ead4af8189d15ed5c7c7a1ca0fe8d2fd6ad2e9484b236",
+            "source": "research.md",
+            "position": "设备及可入片的事实"
+          }
+        ]
+      },
+      {
+        "id": "outlet",
+        "discovery": "穿孔产出管坯，后续轧管和定径",
+        "relevance": "穿孔产出管坯，后续轧管和定径",
+        "limitations": "以 ISIJ 论文图 1 的双辊布置和固定导向鞋变体为依据。非精确装机复刻，无生产参数或仿真值。",
+        "evidence": [
+          {
+            "path": "research.md",
+            "sha256": "78d86b949178dd818b5ead4af8189d15ed5c7c7a1ca0fe8d2fd6ad2e9484b236",
+            "source": "research.md",
+            "position": "设备及可入片的事实"
+          }
+        ]
+      }
+    ]
+  },
+  "sounds": [
+    {
+      "id": "feed-roll",
+      "action_id": "feed",
+      "kind": "contact",
+      "start_frame": 411,
+      "end_frame": 437,
+      "event": "热坯进入斜辊接触段",
+      "sample": {
+        "path": "work/rotary-tube-piercing/foley/feed.wav",
+        "sha256": "d262a5984e14eb73bc7d11bb7adfedc74426d47785c8ac9b8592c0d17177036a"
+      },
+      "witness": {
+        "channel": "review.pass.front",
+        "previous_range": [
+          -1.2090038610038611,
+          -1.089103861003861
+        ],
+        "range": [
+          -1.089003861003861,
+          -0.969003861003861
+        ]
+      }
+    }
+  ]
+}

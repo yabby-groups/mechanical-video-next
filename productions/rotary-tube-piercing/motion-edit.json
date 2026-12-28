@@ -1,0 +1,15 @@
+{
+  "title": "穿孔顶头与管坯复看",
+  "output": "pinned-plug-motion.mp4",
+  "narration": "preview-narration.txt",
+  "preview_step": 3,
+  "shots": [
+    {
+      "id": "through",
+      "frames": 151,
+      "scene": "film_scene.py",
+      "scene_shot": 1,
+      "scene_inputs": ["scene.py", "../../blender/cinematic.py"]
+    }
+  ]
+}
