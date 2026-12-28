@@ -1,0 +1,182 @@
+{
+  "id": "MV-003",
+  "episode": "rotary-tube-piercing",
+  "title": "实心钢坯不用钻，怎么变成空心管？",
+  "recorded_at": "2026-12-28T20:38:19+08:00",
+  "publication": "未发布",
+  "film": {
+    "path": "output/rotary-tube-piercing/发布包/实心钢坯怎么变成空心管.mp4",
+    "bytes": 136413675,
+    "sha256": "b90045d4f821e0fd6eb2ec6a5b6e1e76cbad95d5004d756b773910349350fd35",
+    "seconds": 50.3,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 1509,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2
+  },
+  "subtitles": {
+    "path": "output/rotary-tube-piercing/发布包/实心钢坯怎么变成空心管.srt",
+    "bytes": 1011,
+    "sha256": "7dec300c64f6c11a431b66fd2b5d4e8775d76da3e7d118ef32ca2ddfbc8beee6",
+    "cues": 11,
+    "last_end": "00:00:49,727",
+    "burned_in": true
+  },
+  "narration": {
+    "text": {
+      "path": "output/rotary-tube-piercing/发布包/完整中文旁白.txt",
+      "bytes": 642,
+      "sha256": "286df52b858e45556986b970b9ab3cdeed87172633a5db29ee28b07c2eaa2f05"
+    },
+    "audio": {
+      "path": "output/rotary-tube-piercing/发布包/正式旁白-CosyVoice3.wav",
+      "bytes": 4828844,
+      "sha256": "7a258a3bb02e68998e0285abc33657e4abf9cb19d210b80e022b01abdfd80777"
+    },
+    "engine": "CosyVoice 3.0",
+    "segments": 6,
+    "alignment": "SenseVoiceSmall"
+  },
+  "mix": {
+    "path": "output/rotary-tube-piercing/发布包/正式混音.m4a",
+    "bytes": 1282945,
+    "sha256": "2d505b20e3a2cac8adbd473469aa15127d67f6dfcbd28b3c3ef022c35ffa6579",
+    "bgm": {
+      "path": "assets/audio/bgm/君哥拆机器-V7.wav",
+      "bytes": 11171600,
+      "sha256": "5c2eb17207674638be801fb2e5b4afb7e0220592cf54419f038d69ff7228bfa1"
+    },
+    "foley": {
+      "path": "work/rotary-tube-piercing/foley/feed.wav",
+      "bytes": 81644,
+      "sha256": "d262a5984e14eb73bc7d11bb7adfedc74426d47785c8ac9b8592c0d17177036a"
+    },
+    "integrated_lufs": -16.6,
+    "true_peak_dbtp": -3.0
+  },
+  "covers": [
+    {
+      "path": "output/rotary-tube-piercing/发布包/封面/小红书-3比4.png",
+      "bytes": 1379897,
+      "sha256": "c3364b59ecfb8fc1a1de82cfa19d354973f65262d6d0970cfe1e28f59787a836",
+      "width": 1080,
+      "height": 1440,
+      "platform": "小红书"
+    },
+    {
+      "path": "output/rotary-tube-piercing/发布包/封面/小红书-4比3.png",
+      "bytes": 1101316,
+      "sha256": "e3b463fa6246d8f5ac0c97bf3a9f6703b4b5459aa6026bb6f09af90745d0a9e2",
+      "width": 1440,
+      "height": 1080,
+      "platform": "小红书"
+    },
+    {
+      "path": "output/rotary-tube-piercing/发布包/封面/抖音-3比4.png",
+      "bytes": 1371652,
+      "sha256": "ee9283419da85a74e5f8712a5231e46fce4857996d4c61b18bac26aefa521ba5",
+      "width": 1080,
+      "height": 1440,
+      "platform": "抖音"
+    },
+    {
+      "path": "output/rotary-tube-piercing/发布包/封面/抖音-4比3.png",
+      "bytes": 1099260,
+      "sha256": "6408b87b6162a7137a6e9e790fa8b87b8a98acb5de25ed060d3099f69675afce",
+      "width": 1440,
+      "height": 1080,
+      "platform": "抖音"
+    },
+    {
+      "path": "output/rotary-tube-piercing/发布包/封面/视频号-16比9.png",
+      "bytes": 1562200,
+      "sha256": "f4ac4e4242e7b30797273a675588e55efe0dc9f3c92b0a9545d29eb1aa3bed03",
+      "width": 1920,
+      "height": 1080,
+      "platform": "视频号"
+    },
+    {
+      "path": "output/rotary-tube-piercing/发布包/封面/视频号-3比4.png",
+      "bytes": 1371049,
+      "sha256": "3d79f2cbfcc654172909fa26341dcfd54a2e96575b672b87c6c662f5c9e1aa7d",
+      "width": 1080,
+      "height": 1440,
+      "platform": "视频号"
+    },
+    {
+      "path": "output/rotary-tube-piercing/发布包/封面/视频号-4比3.png",
+      "bytes": 1099260,
+      "sha256": "6408b87b6162a7137a6e9e790fa8b87b8a98acb5de25ed060d3099f69675afce",
+      "width": 1440,
+      "height": 1080,
+      "platform": "视频号"
+    }
+  ],
+  "release_copy": {
+    "path": "output/rotary-tube-piercing/发布包/三平台发布文案.md",
+    "bytes": 1373,
+    "sha256": "c716ee986573841b77829c3b8dc773969d654ed7b0f1056b1c855b857d865588"
+  },
+  "previews": {
+    "original_core_motion": {
+      "path": "output/rotary-tube-piercing/斜轧穿孔-核心动作预演.mp4",
+      "bytes": 508312,
+      "sha256": "4981e37ddaa027e5d296b323d5d188d706375c06d194e5b30bda36b57fef527d"
+    },
+    "first_complete_voiced": {
+      "path": "output/rotary-tube-piercing/实心钢坯怎么变成空心管-preview-6.mp4",
+      "bytes": 8103775,
+      "sha256": "b1367ac0629e8798ef25057e88a1f589287c6951edc10aaa063282057842fd6d"
+    },
+    "revised_complete_voiced": {
+      "path": "output/rotary-tube-piercing/实心钢坯怎么变成空心管-preview-6-3783befb07e3779e1f9c02d438dca7e88304e4859e9f0e99d830be4226806e9e.mp4",
+      "bytes": 8598645,
+      "sha256": "3783befb07e3779e1f9c02d438dca7e88304e4859e9f0e99d830be4226806e9e"
+    }
+  },
+  "production_inputs": {
+    "narration.txt": {
+      "path": "productions/rotary-tube-piercing/narration.txt",
+      "bytes": 642,
+      "sha256": "286df52b858e45556986b970b9ab3cdeed87172633a5db29ee28b07c2eaa2f05"
+    },
+    "edit.json": {
+      "path": "productions/rotary-tube-piercing/edit.json",
+      "bytes": 1959,
+      "sha256": "d01c3688ba59a9bcdec4d9d3c7a69df28f15f92282d73ce992101512b60500fe"
+    },
+    "timeline.json": {
+      "path": "productions/rotary-tube-piercing/timeline.json",
+      "bytes": 9641,
+      "sha256": "29780616644ef3569a97e9091e76d595f85891d634f236f775f8ef64f3a1601b"
+    },
+    "mechanics-plan.json": {
+      "path": "productions/rotary-tube-piercing/mechanics-plan.json",
+      "bytes": 2744,
+      "sha256": "8c5be4d845d12065050647dfc792df9ac9a0b65ab4cca983081c4349024f8eda"
+    }
+  },
+  "quality_evidence": {
+    "native_report": {
+      "path": "output/rotary-tube-piercing/实心钢坯怎么变成空心管.mechanics.json",
+      "bytes": 468228,
+      "sha256": "e2f71b10a24e0e0225cf03d5ae9ead7cd25ee396e9fcaf9db5c697f5f99c200c"
+    },
+    "technical_status": "PASS",
+    "file_decoding": "PASS",
+    "decoded_picture_status": "PASS",
+    "mechanical_evaluation": "PASS",
+    "mechanical_presentation": {
+      "1": "Sol High 独立手机尺寸抽看 4.000、6.667、8.667、11.333 秒，金色顶头及顶杆与机床刻线保持参照，钢坯沿轴越过顶头，橙色环沿顶杆外形成。",
+      "2": "Sol High 独立手机尺寸抽看 12.667、14.000、15.333、17.333、18.667、20.667 秒，亮标依次绕外圆露出和转走，同时沿轴前移；固定顶头与杆可辨。",
+      "4": "Sol High 独立手机尺寸抽看 31.333、32.000、34.667、36.667、39.333、41.333 秒，顶头接住小口并扩张，青色导向鞋指示明确，恢复剖视时环壁绕过顶杆。"
+    },
+    "continuous_viewing": "UNKNOWN",
+    "perceptual_listening": "UNKNOWN",
+    "qualified_visual_scope": "See episode operations.md for the independent timecode review."
+  }
+}

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27",
-  "operations_as_of": "2026-12-27",
+  "updated_at": "2026-12-28",
+  "operations_as_of": "2026-12-28",
   "applications": [
     "工业制造",
     "工程建筑",
@@ -676,6 +676,12 @@
       "title": "历代作品与本地版本",
       "location": "../../operations/works.md",
       "finding": "按 PS 编号追查历史制作记录、版本、用户意见和未核事项。"
+    },
+    "2026-12-28-open-topic": {
+      "kind": "local",
+      "title": "12 月 28 日开放选题与知识查重",
+      "location": "../../operations/research/2026-12-28-open-topic.md",
+      "finding": "比较斜轧穿孔、卷尺零点和水泵钳，保留实看样本的来源和缺项。"
     }
   },
   "future": [
@@ -5045,6 +5051,31 @@
         "wechat_channels",
         "xiaohongshu"
       ]
+    },
+    {
+      "id": "rotary-tube-piercing",
+      "name": "双辊斜轧穿孔",
+      "aliases": [
+        "实心钢坯变空心管",
+        "无缝钢管穿孔",
+        "钢管不用钻"
+      ],
+      "status": "completed",
+      "applications": [
+        "工业制造"
+      ],
+      "principles": [
+        "材料成形",
+        "运动转换",
+        "导向限位"
+      ],
+      "question": "实心钢坯不用钻，怎么变成空心管？",
+      "sources": [
+        "channel-works",
+        "2026-12-28-open-topic"
+      ],
+      "previous_visual": "实心和中空端面对照，斜辊进给和转动，轴心先产生损伤，热钢沿固定轴向位置的顶头扩孔。",
+      "status_evidence": "作品索引 MV-003 已有 50.300 秒 1080p30 交付版及七张三端封面，平台未发布。"
     }
   ]
 }

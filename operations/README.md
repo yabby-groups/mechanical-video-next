@@ -8,7 +8,7 @@
 | 历史作品与创作经验 | [作品及版本登记](works.md)、[逐部复盘](observations/historical-work-reviews.md)、[历史高表现与近作反例](observations/2026-12-23-historical-review.md)、[制作经验](experience.md) |
 | 运营数据与持续学习 | [问题台账](issues.md)、[发布索引](observations/historical-release-index.jsonl)、[旧发布回执](observations/historical-publication-receipts.json)、[本轮整合统计与恢复办法](migration.md) |
 
-最新为 [12 月 28 日晚间后台观察](observations/2026-12-28-evening-live-snapshot.json) 与 [暖气阀首集和续集对照](observations/2026-12-28-radiator-valve-comparison.md)。晚间列表、18:55 用户提供的后台观察和 [12:51 午间原表](observations/2026-12-28-midday-review.md) 分开使用。抖音和小红书账号原表此前核到 12 月 27 日。视频号晚间访问未取到新值。复盘按实际声画核查首集的同操作对照，以及续集 2–5 秒、10–19 秒掉点与先前已讲过的窗帘知识。[本轮开放选题](research/2026-12-28-open-topic.md)
+最新为 [12 月 28 日晚间后台观察](observations/2026-12-28-evening-live-snapshot.json) 与 [暖气阀首集和续集对照](observations/2026-12-28-radiator-valve-comparison.md)。晚间列表、18:55 用户提供的后台观察和 [12:51 午间原表](observations/2026-12-28-midday-review.md) 分开使用。抖音和小红书账号原表此前核到 12 月 27 日。视频号晚间访问未取到新值。复盘按实际声画核查首集的同操作对照，以及续集 2–5 秒、10–19 秒掉点与先前已讲过的窗帘知识。[本轮开放选题](research/2026-12-28-open-topic.md) · [MV-003 斜轧穿孔交付与复验](../productions/rotary-tube-piercing/operations.md)
 
 12 月 27 日凌晨历史迁移基线为 69 个有发布证据的题材、157 个机械发布键、95 项历史复盘。 [统计及缺口](observations/historical-audit-counts.json) · [早间分布](observations/2026-12-27-morning-review.md) · [机械表开场复看](observations/2026-12-27.md)
 

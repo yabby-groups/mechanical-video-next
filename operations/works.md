@@ -15,10 +15,7 @@
 | PS-009 | 发条一直想松开，机械表为什么一格一格走？摆轮定节拍，擒纵机构逐次放能 | 本地正式候选 1920×1080、30 fps、95.667 秒，SHA-256 `b8d7f70a74e8be7017f7b8b3a72d11735825a5075230c96a6359673513ce6389`；原生技术验收 13/13。逐次齿瓦接触/约束独立核验和人工原速听审未完成。制片记录当时未发布。12 月 27 日补核抖音 12 月 26 日 18:58:10 首发，作品号 `7723565275462913343`，小红书 18:59:27 首发，笔记 ID `6b2f9e0f000000000d03b904`。视频号和上传字节未知，保留候选与工作文件。[晚间复盘](observations/2026-12-27-evening-review.md) | [制作记录](archive/popsci-3d-explainer/films/lever-escapement-mechanical-watch/制作记录.md) · [机械来源与第三方资产授权](archive/popsci-3d-explainer/films/lever-escapement-mechanical-watch/数据出处.md) · [候选发布文案及署名](archive/popsci-3d-explainer/films/lever-escapement-mechanical-watch/三平台发布文案.md) |
 | MV-001 | 暖气从三拧到五，屋里就热得快吗？同一阀口全开与节流的差别 | 修订版 91.967 秒、1080p30，2026-12-27 登记完成。抖音 12 月 27 日 09:48:39 首发，作品号 `7723794763199122724`。小红书同日 09:53:10 首发，笔记 ID `6b306f85000000000d03a3f0`。视频号与上传字节未知。四版有声预演、两版正式片及工作文件分别保留。 [首发复盘](observations/2026-12-27-evening-review.md) | [交付索引](../productions/thermostatic-radiator-valve/delivery.json) · [创作、视听和修订记录](../productions/thermostatic-radiator-valve/operations.md) · [三端文案](../productions/thermostatic-radiator-valve/release-copy.md) |
 | MV-002 | 温控阀就装在暖气片旁边，它怎么知道屋里有多冷？帘后局部偏暖会让阀提前节流，远传感温器把测温位置移到罩外 | 本地正式版 73.700 秒，1080p30，SHA-256 `baecd503e9fdca1ce5e852140b1b6309060bee7fbe3ec56c99558a2d7385fe44`。独立抽样复核，原速连续观看和真人听感 UNKNOWN。12 月 28 日抖音 09:02:58 发布，作品号 `7724154104842423590`，片长显示 01:14。小红书 09:02:51 发布，笔记 ID `6b31b53b000000001201f314`。视频号与上传字节 UNKNOWN | [正式交付索引](../productions/thermostatic-radiator-valve-sensing/delivery.json) · [制作与审片](../productions/thermostatic-radiator-valve-sensing/operations.md) · [首轮发布复盘](observations/2026-12-28-midday-review.md) |
-
-## 暂缓，可恢复
-
-- **双辊斜轧穿孔机。** 12 月 27 日启动，完整旁白初稿和分镜已写，完成 5.033 秒无声核心动作预演。暖气阀 MV-002 优先制作期间暂缓。研究、分镜、场景代码、几何生成、动稿和有效缓存继续保存在原制作、工作及输出目录。恢复时先补同型号侧向导向证据，再进入联合时间轴。 [研究及外部原片](../productions/rotary-tube-piercing/research.md) · [预演与实际帧复查](../productions/rotary-tube-piercing/treatment.md#12-月-27-日局部动稿)
+| MV-003 | 实心钢坯不用钻，怎么变成空心管？斜辊使钢坯边转边进，热钢绕着顶头成形 | 本地正式版 50.300 秒、1080p30，SHA-256 `b90045d4f821e0fd6eb2ec6a5b6e1e76cbad95d5004d756b773910349350fd35`。技术、三处核心机械求值及独立画面抽查通过，原速连续视听及主观听感待核。未发布 | [正式交付索引](../productions/rotary-tube-piercing/delivery.json) · [制作与审片记录](../productions/rotary-tube-piercing/operations.md) · [三端文案](../productions/rotary-tube-piercing/release-copy.md) |
 
 ## 有明确用户意见的历史版本
 
