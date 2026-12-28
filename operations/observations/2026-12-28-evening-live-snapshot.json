@@ -130,5 +130,49 @@
     "Douyin's 26.1万 display is rounded by the page and is not an exact cumulative total.",
     "The Douyin MV-002 displayed counters matched the user-supplied 18:55 observation when this pass was made, but the browser observation is separately retained.",
     "No new retention curve or account-level daily totals were obtained."
-  ]
+  ],
+  "later_direct_detail_export": {
+    "observed_at": "2026-12-28T19:37:00+08:00",
+    "platform": "douyin",
+    "work_id": "7723794763199122724",
+    "source_view": "official creator work-detail page, 流量 export",
+    "export_name": "流量数据.xlsx",
+    "export_local_path": "output/operations/live-capture/20261228-193700/douyin-mv001-traffic.xlsx",
+    "export_sha256": "4a266928e2ef8a70c85f149b925f2dc34c8ae98465ec6bdf2d8b9fdb1529e031",
+    "export_metrics": {
+      "plays": 261766,
+      "likes": 630,
+      "comments": 58,
+      "shares": 231,
+      "favorites": 372,
+      "danmu": 4,
+      "completion_rate": "7.33%",
+      "two_second_bounce_rate": "27.25%"
+    },
+    "page_follower_metrics": {
+      "attributed_follows": 48,
+      "unfollows": 2
+    },
+    "hourly_export_last_rows": [
+      {"hour": "2026-12-28 17:00", "plays": 2775, "douyin": 2642, "xigua": 0, "douyin_selection": 133},
+      {"hour": "2026-12-28 18:00", "plays": 1643, "douyin": 1587, "xigua": 0, "douyin_selection": 56},
+      {"hour": "2026-12-28 19:00", "plays": 458, "douyin": 425, "xigua": 0, "douyin_selection": 33}
+    ],
+    "scope_notes": [
+      "The direct-detail export is a later independent cumulative snapshot and must not replace earlier 12:51 or 19:20 observations.",
+      "The 19:00 hourly bucket may be incomplete at the time of export.",
+      "No updated per-second retention or homepage visits were present in this export."
+    ]
+  },
+  "additional_direct_detail_attempts": {
+    "mv002_and_priority_historical_works": "Not completed. ego-browser reported that the user had taken control of the task space while opening the MV-002 direct-detail page. The skill requires stopping and waiting for the user, so no further browser operations were attempted.",
+    "works_pending": ["MV-002", "Vernier caliper", "CoreXY", "washer imbalance", "mechanical watch"]
+  },
+  "native_agent_receipt": {
+    "role": "research",
+    "runtime_model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "basis": "This child was launched as the native research role, whose project role config selects Luna Medium; the runtime system identified the current model as gpt-6-luna.",
+    "token_and_cost_telemetry": "UNAVAILABLE to this agent"
+  }
 }
