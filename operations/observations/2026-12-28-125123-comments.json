@@ -1,0 +1,67 @@
+[
+  {
+    "platform": "douyin",
+    "source": "output/operations/live-capture/2026-12-28-125123/dy-7723794763199122724-comments.json",
+    "source_sha256": "10458ce3802b867d6aa42bd01f52112db6c9fb992c118de56ccce42a8bae5337",
+    "observed_at": "2026-12-28T12:53:14+08:00",
+    "platform_source": "https://creator.douyin.com/creator-micro/work-management/work-detail/7723794763199122724",
+    "platform_work_id": "7723794763199122724",
+    "project_work_id": "MV-001",
+    "displayed_total": "35",
+    "comments": [
+      {
+        "displayed_time": "2026-12-28 12:27",
+        "text": "高低给他装个冰块"
+      },
+      {
+        "displayed_time": "2026-12-28 11:22",
+        "text": "真的假的"
+      },
+      {
+        "displayed_time": "2026-12-28 11:07",
+        "text": "费什么劲！直接拆了，装个阀门[捂脸]"
+      },
+      {
+        "displayed_time": "2026-12-28 10:21",
+        "text": "还温控呢，屋里能到20都费劲"
+      },
+      {
+        "displayed_time": "2026-12-28 09:50",
+        "text": "循环没有压差  把所有街头都拆了 也没用"
+      },
+      {
+        "displayed_time": "2026-12-28 09:05",
+        "text": "直接拆了，换"
+      },
+      {
+        "displayed_time": "2026-12-28 07:58",
+        "text": "加这玩意儿就是多余"
+      },
+      {
+        "displayed_time": "2026-12-28 07:35",
+        "text": "这破玩意儿装暖气的第一天就给他拆了。"
+      },
+      {
+        "displayed_time": "2026-12-28 02:39",
+        "text": "这是给早年供暖用的那时候进水五六十度，太热"
+      },
+      {
+        "displayed_time": "2026-12-27 23:24",
+        "text": "锈住后，狞到底也没用"
+      }
+    ],
+    "scope": "可见评论采样，昵称及个人标识不入档"
+  },
+  {
+    "platform": "douyin",
+    "source": "output/operations/live-capture/2026-12-28-125123/dy-7724154104842423590-comments.json",
+    "source_sha256": "d4e13766100c888fabb0a1fdbe65d0df05427c6b4351efaaddeaf0398f3db83d",
+    "observed_at": "2026-12-28T12:51:36+08:00",
+    "platform_source": "https://creator.douyin.com/creator-micro/work-management/work-detail/7724154104842423590",
+    "platform_work_id": "7724154104842423590",
+    "project_work_id": "MV-002",
+    "displayed_total": "0",
+    "comments": [],
+    "scope": "可见评论采样，昵称及个人标识不入档"
+  }
+]
