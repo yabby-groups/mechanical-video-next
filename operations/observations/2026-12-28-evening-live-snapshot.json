@@ -1,0 +1,134 @@
+{
+  "observed_at": "2026-12-28T19:20:00+08:00",
+  "capture_method": "ego-browser read-only observation of already signed-in creator dashboards; no official export downloaded in this pass",
+  "platforms": {
+    "douyin": {
+      "page": "creator.douyin.com/creator-micro/content/manage",
+      "scope": "visible work-list counters; rounded display values where shown",
+      "works": [
+        {
+          "project_work_id": "MV-001",
+          "platform_work_id": "7723794763199122724",
+          "published_at": "2026-12-27 09:48",
+          "duration_display": "01:32",
+          "plays_display": "26.1万",
+          "likes": 629,
+          "comments": 58,
+          "shares": 231,
+          "favorites": 370,
+          "completion_rate": "7.33%",
+          "two_second_bounce_rate": "27.23%",
+          "attributed_follows": 48,
+          "unknown": ["homepage_visits", "hourly_sources", "updated per-second retention"]
+        },
+        {
+          "project_work_id": "MV-002",
+          "platform_work_id": "7724154104842423590",
+          "published_at": "2026-12-28 09:02",
+          "duration_display": "01:14",
+          "plays": 853,
+          "likes": 4,
+          "comments": 1,
+          "shares": 0,
+          "favorites": 2,
+          "completion_rate": "3.22%",
+          "two_second_bounce_rate": "24.52%",
+          "attributed_follows": 0,
+          "unknown": ["homepage_visits", "hourly_sources", "updated per-second retention"]
+        },
+        {
+          "project_work_id": "Vernier-caliper",
+          "title": "游标卡尺的零线卡在两格之间，怎么读出 12.35？",
+          "published_at": "2026-12-06 16:25",
+          "plays_display": "2.6万",
+          "likes": 195,
+          "comments": 14,
+          "shares": 22,
+          "favorites": 138,
+          "completion_rate": "3.79%",
+          "two_second_bounce_rate": "40.63%",
+          "attributed_follows": 25
+        },
+        {
+          "project_work_id": "CoreXY",
+          "title": "只转一台电机，喷头竟然斜着走？",
+          "published_at": "2026-10-31 20:29",
+          "plays_display": "2.4万",
+          "likes": 366,
+          "comments": 25,
+          "shares": 62,
+          "favorites": 243,
+          "completion_rate": "3.04%",
+          "two_second_bounce_rate": "30.35%",
+          "attributed_follows": 37
+        }
+      ]
+    },
+    "xiaohongshu": {
+      "page": "creator.xiaohongshu.com/statistics/data-analysis?source=official",
+      "scope": "visible first page of note list; latest displayed counters",
+      "works": [
+        {
+          "project_work_id": "MV-002",
+          "title": "暖气不够热？先看看温控头有没有被窗帘挡住",
+          "published_at": "2026-12-28 09:02",
+          "exposure": "-",
+          "views": 106,
+          "cover_ctr": "-",
+          "likes": 5,
+          "comments": 0,
+          "favorites": 4,
+          "follows": "-",
+          "shares": 0,
+          "average_watch_seconds": "-"
+        },
+        {
+          "project_work_id": "MV-001",
+          "title": "暖气的 3 档和 5 档，该怎么选？",
+          "published_at": "2026-12-27 09:53",
+          "exposure": 764,
+          "views": 770,
+          "cover_ctr": "8.90%",
+          "likes": 8,
+          "comments": 0,
+          "favorites": 14,
+          "follows": 3,
+          "shares": 0,
+          "average_watch_seconds": 29
+        }
+      ]
+    },
+    "wechat_channels": {
+      "attempt": "Opened https://channels.weixin.qq.com/platform in the current browser task space at 19:20 China time. The visible document body and snapshot were empty, so no current metrics were read.",
+      "latest_confirmed_existing_snapshot": "operations/observations/2026-12-22.md",
+      "current_metrics": "UNKNOWN"
+    }
+  },
+  "account_level": {
+    "douyin": "No newer account dashboard values were visible in this pass. Latest confirmed official account export remains the 12:51 snapshot for 2026-12-21 through 2026-12-27.",
+    "xiaohongshu": "No newer account dashboard values were visible in this pass. Latest confirmed official account export remains the 12:51 snapshot for 2026-12-21 through 2026-12-27.",
+    "wechat_channels": "UNKNOWN"
+  },
+  "user_supplied_observation": {
+    "platform": "douyin",
+    "work_id": "7724154104842423590",
+    "observed_at": "2026-12-28T18:55:00+08:00",
+    "source": "user-provided creator-dashboard screenshot values in the task message; local image original was not available",
+    "plays": 853,
+    "likes": 4,
+    "comments": 1,
+    "shares": 0,
+    "favorites": 2,
+    "completion_rate": "3.22%",
+    "two_second_bounce_rate": "24.52%",
+    "attributed_follows": 0,
+    "image_path": null,
+    "image_hash": null
+  },
+  "provenance_notes": [
+    "Dashboard list values are a separate browser observation from the 12:51-12:56 official downloadable exports. No fields have been backfilled across sources.",
+    "Douyin's 26.1万 display is rounded by the page and is not an exact cumulative total.",
+    "The Douyin MV-002 displayed counters matched the user-supplied 18:55 observation when this pass was made, but the browser observation is separately retained.",
+    "No new retention curve or account-level daily totals were obtained."
+  ]
+}

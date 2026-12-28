@@ -8,7 +8,7 @@
 | 历史作品与创作经验 | [作品及版本登记](works.md)、[逐部复盘](observations/historical-work-reviews.md)、[历史高表现与近作反例](observations/2026-12-23-historical-review.md)、[制作经验](experience.md) |
 | 运营数据与持续学习 | [问题台账](issues.md)、[发布索引](observations/historical-release-index.jsonl)、[旧发布回执](observations/historical-publication-receipts.json)、[本轮整合统计与恢复办法](migration.md) |
 
-最新为 [12 月 28 日午间后台复盘](observations/2026-12-28-midday-review.md)。抖音和小红书账号日表已更新至 12 月 27 日，新增暖气阀首集约 27 小时、续集约 4 小时的两端作品数据，补齐续集作品号、抖音分时播放、留存及评论。视频号助手仍需微信登录，沿用最近可核的作品及日表。 [12 月 27 日暖气阀首发与续集选题](observations/2026-12-27-mv002-followup.md) · [00:33 单篇复采](observations/2026-12-28-003300-mv001-recheck.json) · [当日首发观察](observations/2026-12-27-evening-review.md)
+最新为 [12 月 28 日晚间后台观察](observations/2026-12-28-evening-live-snapshot.json) 与 [暖气阀首集和续集对照](observations/2026-12-28-radiator-valve-comparison.md)。晚间列表、18:55 用户提供的后台观察和 [12:51 午间原表](observations/2026-12-28-midday-review.md) 分开使用。抖音和小红书账号原表此前核到 12 月 27 日。视频号晚间访问未取到新值。复盘按实际声画核查首集的同操作对照，以及续集 2–5 秒、10–19 秒掉点与先前已讲过的窗帘知识。[本轮开放选题](research/2026-12-28-open-topic.md)
 
 12 月 27 日凌晨历史迁移基线为 69 个有发布证据的题材、157 个机械发布键、95 项历史复盘。 [统计及缺口](observations/historical-audit-counts.json) · [早间分布](observations/2026-12-27-morning-review.md) · [机械表开场复看](observations/2026-12-27.md)
 
