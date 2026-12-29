@@ -1,0 +1,19 @@
+{
+  "id": "MV-004",
+  "title": "开口扳手为什么偏了 15°？",
+  "sha256": "4225b2daef4eb9bcf969ef032de54ffab057ef2babd64062ca540d6e74ec38e0",
+  "size": 37394809,
+  "frames": 1080,
+  "fps": 30,
+  "duration": 36,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "audio": [
+    "V7",
+    "foley"
+  ],
+  "speech": false,
+  "published": false
+}
