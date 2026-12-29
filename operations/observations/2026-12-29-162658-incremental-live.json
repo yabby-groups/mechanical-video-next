@@ -1,0 +1,201 @@
+{
+  "observed_at": "2026-12-29T16:26:58+08:00",
+  "capture_method": "ego-browser, independent task space operations-intake-2026-12-29-151446-followup; visible creator dashboards only. No posting, editing, boosting, or paid actions.",
+  "prior_capture": "2026-12-29-151446",
+  "douyin": {
+    "source": "https://creator.douyin.com/creator-micro/content/manage",
+    "source_view": "内容管理作品行，页面舍入显示",
+    "observed_at": "2026-12-29T16:21+08:00",
+    "works": [
+      {
+        "project_work_id": "MV-001",
+        "platform_work_id": "7723794763199122724",
+        "published_at_displayed": "2026-12-27 09:48",
+        "status": "作品行可见，显示为已发布内容",
+        "duration": "01:32",
+        "views_displayed": "26.7万",
+        "likes": 645,
+        "comments": 60,
+        "shares": 244,
+        "favorites": 381,
+        "completion_rate": "7.34%",
+        "two_second_exit_rate": "27.31%",
+        "attributed_follows": 52
+      },
+      {
+        "project_work_id": "MV-002",
+        "platform_work_id": "7724154104842423590",
+        "published_at_displayed": "2026-12-28 09:02",
+        "status": "作品行可见，显示为已发布内容",
+        "duration": "01:14",
+        "views_displayed": "880",
+        "likes": 4,
+        "comments": 1,
+        "shares": 0,
+        "favorites": 2,
+        "completion_rate": "3.13%",
+        "two_second_exit_rate": "25.05%",
+        "attributed_follows": 0
+      },
+      {
+        "project_work_id": "MV-003",
+        "platform_work_id": null,
+        "status": "UNKNOWN",
+        "note": "现存 2026-12-29-151446 作品导出及当前可见行未匹配到 MV-003；不猜测作品键、状态或数据。"
+      },
+      {
+        "project_work_id": "MV-004",
+        "platform_work_id": "7724576658392452402",
+        "published_at_displayed": "2026-12-29 12:22",
+        "status": "作品行可见，显示为已发布内容",
+        "duration": "00:36",
+        "views_displayed": "1.1万",
+        "likes": 67,
+        "comments": 5,
+        "shares": 11,
+        "favorites": 5,
+        "completion_rate": "40.1%",
+        "two_second_exit_rate": "19.86%",
+        "attributed_follows": 5
+      }
+    ],
+    "featured_and_recent_rows": [
+      {
+        "project_work_id": "vernier-caliper",
+        "platform_work_id": "7716104196604448000",
+        "title": "游标卡尺的零线卡在两格之间，怎么读出 12.35？",
+        "published_at_displayed": "2026-12-06 16:25",
+        "status": "作品行可见，显示为已发布内容",
+        "views_displayed": "2.7万",
+        "likes": 199,
+        "comments": 14,
+        "shares": 22,
+        "favorites": 142,
+        "completion_rate": "3.86%",
+        "two_second_exit_rate": "40.54%",
+        "attributed_follows": 28
+      },
+      {
+        "project_work_id": "corexy",
+        "platform_work_id": "7702807987345214754",
+        "title": "只转一台电机，喷头竟然斜着走？",
+        "published_at_displayed": "2026-10-31 20:29",
+        "status": "作品行可见，显示为已发布内容",
+        "views_displayed": "2.4万",
+        "likes": 366,
+        "comments": 25,
+        "shares": 62,
+        "favorites": 244,
+        "completion_rate": "3.03%",
+        "two_second_exit_rate": "30.41%",
+        "attributed_follows": 37
+      },
+      {
+        "project_work_id": "washer-balance",
+        "platform_work_id": "7717296107352608034",
+        "title": "洗衣机一到脱水就减速？一条湿浴巾就能解释",
+        "published_at": "2026-12-09T21:30:33+08:00",
+        "status": "此前官方作品导出记录为已发布；本轮未在可见 viewport 重新定位",
+        "source_view": "2026-12-29-151446 创作者中心作品数据导出",
+        "views": 10974,
+        "likes": 62,
+        "comments": 0,
+        "shares": 4,
+        "favorites": 18,
+        "completion_rate": "4.11%",
+        "two_second_exit_rate": "24.30%",
+        "average_watch_seconds": "15.12",
+        "attributed_follows": 3
+      },
+      {
+        "project_work_id": "watch-escapement",
+        "platform_work_id": "UNKNOWN",
+        "title": "发条一直想松开，机械表为什么一格一格走？",
+        "published_at_displayed": "2026-12-26 18:58",
+        "status": "作品行可见，显示为已发布内容",
+        "views_displayed": "468",
+        "likes": 16,
+        "comments": 0,
+        "shares": 0,
+        "favorites": 6,
+        "completion_rate": "0.7%",
+        "two_second_exit_rate": "45.07%",
+        "attributed_follows": 2
+      },
+      {
+        "project_work_id": "toy-water-gun",
+        "platform_work_id": "UNKNOWN",
+        "title": "电机一直转，玩具水枪怎么一喷一停？",
+        "published_at_displayed": "2026-12-23 15:46",
+        "status": "作品行可见，显示为已发布内容",
+        "views_displayed": "849",
+        "likes": 7,
+        "comments": 1,
+        "shares": 1,
+        "favorites": 3,
+        "completion_rate": "4.71%",
+        "two_second_exit_rate": "34.49%",
+        "attributed_follows": 1
+      },
+      {
+        "project_work_id": "weight-drop",
+        "platform_work_id": "UNKNOWN",
+        "title": "两边齿轮同速转，为什么只有右边落锤？",
+        "published_at_displayed": "2026-12-23 11:24",
+        "status": "作品行可见，显示为已发布内容",
+        "views_displayed": "1,060",
+        "likes": 18,
+        "comments": 2,
+        "shares": 2,
+        "favorites": 4,
+        "completion_rate": "17.78%",
+        "two_second_exit_rate": "33.63%",
+        "attributed_follows": 3
+      }
+    ],
+    "comments": "当前未重新进入单篇评论页，评论内容 UNKNOWN。"
+  },
+  "xiaohongshu": {
+    "source": "https://creator.xiaohongshu.com/new/home",
+    "source_view": "账号首页近7日笔记数据总览",
+    "observed_at": "2026-12-29T16:22+08:00",
+    "window": "2026-12-22 至 2026-12-28",
+    "profile": {
+      "following": 12,
+      "followers": 324,
+      "likes_and_saves_displayed": 1649,
+      "profile_handle": "omitted"
+    },
+    "metrics": {
+      "impressions_displayed": "1.6万",
+      "views": 3994,
+      "cover_click_rate": "9%",
+      "video_completion_rate": "13.4%",
+      "likes": 83,
+      "comments": 4,
+      "favorites": 83,
+      "shares": 10,
+      "net_followers": 45,
+      "new_follows": 45,
+      "unfollows": 0,
+      "profile_visitors": 50
+    },
+    "latest_note": {
+      "title": "扳手卡在窄缝里，翻个面就能接着拧？",
+      "published_at_displayed": "2026-12-29 12:47",
+      "status": "笔记管理已发布列表可见",
+      "visible_unlabelled_metric_cells": ["155", "0", "10", "9", "0"],
+      "metric_labels": "UNKNOWN; labels were icon-only in this view"
+    },
+    "comments": "本轮未打开评论管理，内容 UNKNOWN。"
+  },
+  "wechat_channels": {
+    "source": "https://channels.weixin.qq.com/login.html",
+    "observed_at": "2026-12-29T16:23+08:00",
+    "login_attempt": "login page opened; displayed existing profile label and quick-login control was clicked",
+    "result": "QR login iframe showed 加载失败，点击重试; quick-login button became disabled; creator dashboard inaccessible",
+    "account_metrics": "UNKNOWN",
+    "work_keys_and_status": "UNKNOWN",
+    "comments_and_retention": "UNKNOWN"
+  }
+}
