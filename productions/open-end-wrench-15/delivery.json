@@ -2,7 +2,7 @@
   "id": "MV-004",
   "title": "开口扳手为什么偏了 15°？",
   "version": "voiced-1",
-  "recorded_at": "2026-12-29T10:55:41+08:00",
+  "recorded_at": "2026-12-29T10:57:15+08:00",
   "published": false,
   "production": {
     "creative_lead_and_approval": "gpt-6.3-astra high",
@@ -80,8 +80,8 @@
       "sha256": "6b7234310af5d760504f83bd750bf354b024a8aace8ccae35c1a83a6b4ea0a52"
     },
     "voiced-review.md": {
-      "bytes": 1528,
-      "sha256": "38fad39c56c9aa3fe998e93c4a234dc52d68656ce7e81bca8dd1ec09178d1554"
+      "bytes": 3126,
+      "sha256": "3f8f351885f2b68450b2cadf537828edd7cab374928add701354a79a6b914b69"
     },
     "三平台发布文案.md": {
       "bytes": 936,
