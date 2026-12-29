@@ -1,0 +1,380 @@
+{
+  "id": "MV-004",
+  "version": "voiced-1",
+  "final_mp4_sha256": "9f8126aede62afec2573a7236a0578edf065ab8530cdacd47495ae08a9cdb826",
+  "profile": "junge-mandarin-v1",
+  "voice_profile_sha256": "1ed46e414c608edc91537d99e19280546474cf606b7296421ba39e0666d47c7c",
+  "synthesis_basis": "channel-continuous-v1",
+  "actual_engine": "cosyvoice3",
+  "model_speed": 1,
+  "processing_speed": 1,
+  "sample_rate": 48000,
+  "duration_s": 36,
+  "recorded_pcm_s": 34.48,
+  "placed_pcm_s": 33.442,
+  "timeline_note": "start_s / end_s 为配音剪辑入出点。SenseVoiceSmall 字词落点与段内低电平区间为影片秒数，识别文本保留原始误判。pause_edits_source_s 为原始段内 [起点, 终点, 改后静音秒数]，breath_gain_source_s_db 为原始段内 [起点, 终点, 增益 dB]，边缘淡化 25 ms。",
+  "mix": {
+    "voice_each_channel_db": -2.6,
+    "existing_stereo_db": -13.6,
+    "contact_gain_db": 3.6,
+    "contact_s": [
+      0.53,
+      2.34,
+      2.93,
+      6.28,
+      9.51,
+      31.98,
+      34.7,
+      35.83
+    ],
+    "envelope_offsets_s": [
+      -0.128,
+      -0.055,
+      0.085,
+      0.19
+    ],
+    "levels": {
+      "source": {
+        "LUFS_I": -15.92,
+        "dBTP": -2.07,
+        "LRA_LU": 3.1
+      },
+      "voice_mono": {
+        "LUFS_I": -16.54,
+        "dBTP": -1.39,
+        "LRA_LU": 1.8
+      },
+      "bed_after_gain": {
+        "LUFS_I": -29.29,
+        "dBTP": -13.04,
+        "LRA_LU": 2.7
+      },
+      "stereo_mix": {
+        "LUFS_I": -16.01,
+        "dBTP": -2.72,
+        "LRA_LU": 1.7
+      },
+      "final_AAC": {
+        "LUFS_I": -16.04,
+        "dBTP": -2.52,
+        "LRA_LU": 1.7
+      }
+    },
+    "correlations": {
+      "mix_vs_AAC": 0.999761,
+      "voice_vs_AAC_minus_bed": 0.999783
+    }
+  },
+  "segments": [
+    {
+      "shot": "S01",
+      "text": "扳手顶住了？翻个面，接着拧。",
+      "seed": 1444117661,
+      "take": "channel-recovery-v1",
+      "input_wav_sha256": "8ecbb49dc3a2e5df7816b5665d41502c8bc91b206474abea7fae996643198591",
+      "speaker_cosine": 0.7612,
+      "input_seconds": 3.0,
+      "pause_edits_source_s": [
+        [
+          1.215,
+          1.34,
+          0
+        ]
+      ],
+      "breath_gain_source_s_db": [
+        [
+          1.045,
+          1.38,
+          -9
+        ]
+      ],
+      "start_s": 0.015,
+      "end_s": 2.89,
+      "asr_voice": "扳手顶住了翻个面接着拧",
+      "asr_final_aac": "扳手顶住了翻个面接着拧",
+      "voice_token_s": "扳0.075 手0.255 顶0.495 住0.675 了0.795 翻1.395 个1.575 面1.695 接2.235 着2.415 拧2.595",
+      "quiet_ranges_s": [
+        [
+          1.049,
+          1.361
+        ],
+        [
+          2.085,
+          2.285
+        ]
+      ]
+    },
+    {
+      "shot": "S02",
+      "text": "看这两根柱子，扳手在中间只能摆三十度。",
+      "seed": 2637610857,
+      "take": "initial",
+      "input_wav_sha256": "8c3f4e3c0f08b5be99a8af4aca863b4c4bf35dd7e6baaba37b10d9c727dccef3",
+      "speaker_cosine": 0.7782,
+      "input_seconds": 3.28,
+      "pause_edits_source_s": [
+        [
+          1.418,
+          1.418,
+          0.125
+        ]
+      ],
+      "breath_gain_source_s_db": [
+        [
+          1.08,
+          1.38,
+          -12
+        ]
+      ],
+      "start_s": 3.18,
+      "end_s": 6.585,
+      "asr_voice": "看着两根柱子扳手在中间只能摆三十度",
+      "asr_final_aac": "看着两根柱子扳手在中间只能摆三十度",
+      "voice_token_s": "看3.240 着3.360 两3.540 根3.660 柱3.840 子4.020 扳4.680 手4.860 在5.100 中5.220 间5.340 只5.580 能5.700 摆5.820 三6.000 十6.120 度6.300",
+      "quiet_ranges_s": [
+        [
+          4.206,
+          4.778
+        ]
+      ]
+    },
+    {
+      "shot": "S03",
+      "text": "拿下来，原样退回去，开口刚好撞上螺母的尖角。",
+      "seed": 1451839671,
+      "take": "channel-recovery-v1",
+      "input_wav_sha256": "d28e0c01ae0c6dd3f393508afa6ba74ab07ec9d9562f1616ba98eb13b38ff34c",
+      "speaker_cosine": 0.725,
+      "input_seconds": 4.32,
+      "pause_edits_source_s": [
+        [
+          0.694,
+          0.826,
+          0
+        ],
+        [
+          1.877,
+          1.985,
+          0
+        ]
+      ],
+      "breath_gain_source_s_db": [
+        [
+          1.86,
+          2.04,
+          -8
+        ]
+      ],
+      "start_s": 7.014,
+      "end_s": 11.094,
+      "asr_voice": "拿下来远羊退回去开口刚好撞上螺母的尖角",
+      "asr_final_aac": "拿下来远洋退回去开口刚好撞上螺母的尖角",
+      "voice_token_s": "拿7.134 下7.254 来7.434 远7.794 羊7.914 退8.154 回8.334 去8.454 开8.874 口9.114 刚9.414 好9.594 撞9.834 上10.014 螺10.194 母10.314 的10.494 尖10.674 角10.794",
+      "quiet_ranges_s": [
+        [
+          7.683,
+          7.79
+        ],
+        [
+          8.681,
+          8.918
+        ]
+      ]
+    },
+    {
+      "shot": "S04",
+      "text": "六角螺母每隔六十度，才换到下一对平行的面。",
+      "seed": 2773071353,
+      "take": "initial",
+      "input_wav_sha256": "c0a645df8414c85f0690f3c7181835c2f192cc296b5f9bafab89ae84bdef9dae",
+      "speaker_cosine": 0.7682,
+      "input_seconds": 4.68,
+      "pause_edits_source_s": [
+        [
+          2.275,
+          2.466,
+          0
+        ]
+      ],
+      "breath_gain_source_s_db": [
+        [
+          2.31,
+          2.52,
+          -8
+        ]
+      ],
+      "start_s": 11.432,
+      "end_s": 15.921,
+      "asr_voice": "六角螺母每隔六十度才换到下一对平行的面",
+      "asr_final_aac": "六角螺母每隔六十度才换到下一对平行的面",
+      "voice_token_s": "六11.552 角11.672 螺12.032 母12.152 每12.692 隔12.872 六13.172 十13.292 度13.472 才13.772 换14.072 到14.252 下14.492 一14.732 对14.852 平15.152 行15.272 的15.512 面15.632",
+      "quiet_ranges_s": [
+        [
+          12.509,
+          12.652
+        ],
+        [
+          13.729,
+          13.851
+        ]
+      ]
+    },
+    {
+      "shot": "S05",
+      "text": "再看这把扳手，开口跟手柄偏了十五度。",
+      "seed": 3544743968,
+      "take": "channel-recovery-v1",
+      "input_wav_sha256": "515748d6c88557e2cd4d31b60f546c36008f50dcef814314332247339c9ae2e0",
+      "speaker_cosine": 0.7336,
+      "input_seconds": 3.64,
+      "pause_edits_source_s": [],
+      "breath_gain_source_s_db": [
+        [
+          1.253,
+          1.45,
+          -7
+        ]
+      ],
+      "start_s": 16.18,
+      "end_s": 19.82,
+      "asr_voice": "再看这把扳手开扣跟手柄偏了十五度",
+      "asr_final_aac": "再看这把扳手开扣跟手柄偏了十五度",
+      "voice_token_s": "再16.240 看16.420 这16.660 把16.780 扳17.020 手17.200 开17.740 扣17.980 跟18.280 手18.460 柄18.580 偏18.880 了19.120 十19.240 五19.360 度19.540",
+      "quiet_ranges_s": [
+        [
+          17.412,
+          17.724
+        ]
+      ]
+    },
+    {
+      "shot": "S06",
+      "text": "把手柄对齐，翻个面，开口就偏到了另一边。",
+      "seed": 1335100139,
+      "take": "initial",
+      "input_wav_sha256": "64da3362ea304166768468df04d7519f84269e52484367bed4bbd4a882591f31",
+      "speaker_cosine": 0.699,
+      "input_seconds": 4.04,
+      "pause_edits_source_s": [],
+      "breath_gain_source_s_db": [
+        [
+          2.076,
+          2.34,
+          -10
+        ]
+      ],
+      "start_s": 20.07,
+      "end_s": 24.11,
+      "asr_voice": "把手柄对齐翻个面开口就偏到了另一边",
+      "asr_final_aac": "把手柄对齐翻个面开口就偏到了另一边",
+      "voice_token_s": "把20.130 手20.310 柄20.430 对20.670 齐20.910 翻21.510 个21.690 面21.810 开22.470 口22.650 就22.890 偏23.070 到23.250 了23.370 另23.490 一23.670 边23.790",
+      "quiet_ranges_s": [
+        [
+          21.361,
+          21.499
+        ],
+        [
+          22.34,
+          22.496
+        ]
+      ]
+    },
+    {
+      "shot": "S07",
+      "text": "这边十五度，那边十五度，正好补上差的三十度。",
+      "seed": 2857972404,
+      "take": "initial",
+      "input_wav_sha256": "a7a9001c5526a93a640101cad1849547000c83d6bf83c69deaad03dc73614160",
+      "speaker_cosine": 0.7391,
+      "input_seconds": 4.24,
+      "pause_edits_source_s": [
+        [
+          2.333,
+          2.46,
+          0
+        ]
+      ],
+      "breath_gain_source_s_db": [],
+      "start_s": 24.486,
+      "end_s": 28.599,
+      "asr_voice": "这边十五度那边十五度正好补上差的三十度",
+      "asr_final_aac": "这边十五度那边十五度正好补上差的三十度",
+      "voice_token_s": "这24.546 边24.726 十24.906 五25.086 度25.326 那25.806 边26.046 十26.226 五26.406 度26.586 正27.006 好27.246 补27.426 上27.546 差27.786 的27.966 三28.086 十28.206 度28.386",
+      "quiet_ranges_s": [
+        [
+          25.669,
+          25.823
+        ],
+        [
+          26.751,
+          26.893
+        ]
+      ]
+    },
+    {
+      "shot": "S08",
+      "text": "所以下次碰上这种窄缝，拧一下，抽出来，翻个面。看，第二下又拧上了。",
+      "seed": 3920835190,
+      "take": "channel-recovery-v1",
+      "input_wav_sha256": "6f38a0b4a63befa0e54ec3fe499ec86989dec439530b0360c83fc073363c3543",
+      "speaker_cosine": 0.7021,
+      "input_seconds": 7.28,
+      "pause_edits_source_s": [
+        [
+          3.07,
+          3.07,
+          0.06
+        ],
+        [
+          3.733,
+          3.733,
+          0.09
+        ],
+        [
+          4.417,
+          4.717,
+          0
+        ],
+        [
+          5.39,
+          5.72,
+          0
+        ]
+      ],
+      "breath_gain_source_s_db": [
+        [
+          1.949,
+          2.135,
+          -7
+        ]
+      ],
+      "start_s": 29.095,
+      "end_s": 35.895,
+      "asr_voice": "所以下次碰上这种窄缝拧一下抽出来翻个面看第二下又拧上了",
+      "asr_final_aac": "所以下次碰上这种窄缝拧一下抽出来翻个面看第二下又拧上了",
+      "voice_token_s": "所29.155 以29.275 下29.455 次29.695 碰29.875 上30.055 这30.235 种30.355 窄30.535 缝30.775 拧31.495 一31.735 下31.855 抽32.335 出32.515 来32.695 翻33.115 个33.235 面33.355 看33.955 第34.375 二34.555 下34.735 又34.975 拧35.275 上35.455 了35.575",
+      "quiet_ranges_s": [
+        [
+          31.114,
+          31.477
+        ],
+        [
+          32.139,
+          32.262
+        ],
+        [
+          32.836,
+          33.054
+        ],
+        [
+          33.584,
+          33.953
+        ],
+        [
+          34.313,
+          34.422
+        ]
+      ]
+    }
+  ]
+}

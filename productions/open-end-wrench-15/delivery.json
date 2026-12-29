@@ -1,8 +1,43 @@
 {
   "id": "MV-004",
   "title": "开口扳手为什么偏了 15°？",
-  "sha256": "4225b2daef4eb9bcf969ef032de54ffab057ef2babd64062ca540d6e74ec38e0",
-  "size": 37394809,
+  "version": "voiced-1",
+  "recorded_at": "2026-12-29T10:55:41+08:00",
+  "published": false,
+  "production": {
+    "creative_lead_and_approval": "gpt-6.3-astra high",
+    "workspace_and_packaging": "gpt-6.3-astra medium",
+    "environment": "macOS 27.4 arm64, uv 0.9.16, FFmpeg 9.0.2",
+    "source_zip_sha256": "0cdd82fa85f7829628f4e945be64c81aa6094c2d2b29b3845addfce4f8221c6a"
+  },
+  "history": [
+    {
+      "id": "MV-004",
+      "title": "开口扳手为什么偏了 15°？",
+      "sha256": "4225b2daef4eb9bcf969ef032de54ffab057ef2babd64062ca540d6e74ec38e0",
+      "size": 37394809,
+      "frames": 1080,
+      "fps": 30,
+      "duration": 36,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "audio": [
+        "V7",
+        "foley"
+      ],
+      "speech": false,
+      "published": false,
+      "version": "cloud-captioned",
+      "commit": "8cf7280b3c09abc9c4d5af5aa3552484eaa6f77b",
+      "file": "开口扳手为什么偏了15度.mp4"
+    }
+  ],
+  "output_dir": "output/open-end-wrench-15",
+  "film": "开口扳手为什么偏了15度-正式有声版.mp4",
+  "sha256": "9f8126aede62afec2573a7236a0578edf065ab8530cdacd47495ae08a9cdb826",
+  "size": 37499238,
   "frames": 1080,
   "fps": 30,
   "duration": 36,
@@ -10,10 +45,96 @@
     1920,
     1080
   ],
+  "video_codec": "H.264",
+  "video_stream_copy": true,
+  "video_stream_sha256": "af8f240ae8f8c976dcfbcef8e2be5e460a415bfea2ae7fe0ad52bd5018a74b9f",
+  "subtitles": "17 original burned-in cues, unchanged sidecar SRT",
   "audio": [
+    "CosyVoice 3.0",
     "V7",
     "foley"
   ],
-  "speech": false,
-  "published": false
+  "audio_codec": "AAC 48000 Hz stereo",
+  "speech": true,
+  "channel_audio": {
+    "voice": "junge-mandarin-v1",
+    "profile_sha256": "1ed46e414c608edc91537d99e19280546474cf606b7296421ba39e0666d47c7c",
+    "engine": "Fun-CosyVoice3-0.5B-2512",
+    "speed": 1.0,
+    "alignment": "voice-alignment.json",
+    "recorded_pcm_seconds": 34.48,
+    "timeline_seconds": 36,
+    "segments_seconds_including_internal_pauses": 33.442,
+    "first_segment_start": 0.015,
+    "last_segment_end": 35.895,
+    "retakes": [
+      "S01",
+      "S03",
+      "S05",
+      "S08"
+    ]
+  },
+  "files": {
+    "voice-alignment.json": {
+      "bytes": 10663,
+      "sha256": "6b7234310af5d760504f83bd750bf354b024a8aace8ccae35c1a83a6b4ea0a52"
+    },
+    "voiced-review.md": {
+      "bytes": 1528,
+      "sha256": "38fad39c56c9aa3fe998e93c4a234dc52d68656ce7e81bca8dd1ec09178d1554"
+    },
+    "三平台发布文案.md": {
+      "bytes": 936,
+      "sha256": "e8e73c05c5b9a4414909f1da0e6867524abe9c684dc35f741f80ce73ae6f6a4c"
+    },
+    "完整原创文案.txt": {
+      "bytes": 515,
+      "sha256": "8ef564e03d799c95d18331085fe901087bb7a38c7357314437e8d35c1c73b026"
+    },
+    "封面/横版-16x9.jpg": {
+      "bytes": 387580,
+      "sha256": "bfdb9e8aa52e71f25eab208ba2482f254e1999052c7c1a7ca08f65a33bac970f"
+    },
+    "封面/竖版-3x4.jpg": {
+      "bytes": 298591,
+      "sha256": "4de88d94e7e4fce8633394aff467346958044c00490ba85524a299986fc41996"
+    },
+    "封面/竖版-9x16.jpg": {
+      "bytes": 383235,
+      "sha256": "d0dec79da7f3a78c58ba551b795bbc5d491e62f6c9b0d7d505f003a05d9067f5"
+    },
+    "开口扳手为什么偏了15度-正式旁白.wav": {
+      "bytes": 3456044,
+      "sha256": "d93f37a6f1578ebd5e705a39aa42b43a19f611e43790e1794cabe3acb9157e0f"
+    },
+    "开口扳手为什么偏了15度-正式有声版.mp4": {
+      "bytes": 37499238,
+      "sha256": "9f8126aede62afec2573a7236a0578edf065ab8530cdacd47495ae08a9cdb826"
+    },
+    "开口扳手为什么偏了15度-正式混音.wav": {
+      "bytes": 6912044,
+      "sha256": "61a7d6a4534bef0fa2589c196f9fd3a880bddc75442e0e64b5309caddfe346ad"
+    },
+    "开口扳手为什么偏了15度.srt": {
+      "bytes": 1020,
+      "sha256": "c38b8beff0d680a0c563c57f298deeef46cd9e127d37d685aade2e1f95bba0a0"
+    }
+  },
+  "mix": {
+    "source": "one original V7 + foley track",
+    "bed_gain_db": -13.6,
+    "contact_lift_db": 3.6,
+    "voice_gain_db": -2.6,
+    "final_aac_integrated_lufs": -16.0,
+    "ebur128_lra_lu": 1.9,
+    "true_peak_dbtp": -2.5
+  },
+  "review": {
+    "report": "voiced-review.md",
+    "full_decode_frames": 1080,
+    "black_detected": false,
+    "preview_identical_to_final": true,
+    "continuous_realtime_av_viewing": "UNKNOWN",
+    "publication_metrics": "UNKNOWN"
+  }
 }
