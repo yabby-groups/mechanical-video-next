@@ -20,6 +20,7 @@
 | MV-005 | 钢球比缝大，怎么装进轴承的？ | 29.200000 s，已交付，三端待发布。缓存 work/bearing-conrad | 观察剖面能否带来第二次发现 · [成片索引](../productions/bearing-conrad/delivery.json) · [审片](../productions/bearing-conrad/voiced-review.md) |
 | MV-006 | 生料带顺时针缠，是从哪边看？ | 22.266667 s，已交付，三端待发布。缓存 work/ptfe-wrap | 观察方向技巧的收藏与复述 · [成片索引](../productions/ptfe-wrap/delivery.json) · [审片](../productions/ptfe-wrap/voiced-review.md) |
 | MV-007 | 新洗衣机，为什么开机前得拆运输螺栓？ | 29.466667 s，已交付，三端待发布。缓存 work/washer-shipping | 关注安装与搬家提醒带来的分享 · [成片索引](../productions/washer-shipping/delivery.json) · [审片](../productions/washer-shipping/voiced-review.md) |
+| MV-008 | 柜板合不上，偏心扣的箭头该朝哪？ | 22.933333 s，已交付，三端待发布。缓存 work/cam-entry | 观察首次装配正误对照的收藏率 · [成片索引](../productions/cam-entry/delivery.json) · [审片](../productions/cam-entry/voiced-review.md) |
 
 ## 有明确用户意见的历史版本
 
