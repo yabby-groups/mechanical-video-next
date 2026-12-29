@@ -1,0 +1,19 @@
+[
+  {
+    "platform": "douyin",
+    "source": "output/operations/live-capture/2026-12-29-151446/dy-7724576658392452402-comments.json",
+    "source_sha256": "dafe9c2d2c8ef8b695c2a3937e5d7086b93e6b67bd634bba395b1b7307f3ecaf",
+    "observed_at": "2026-12-29T15:21:57+08:00",
+    "platform_source": "https://creator.douyin.com/creator-micro/work-management/work-detail/7724576658392452402",
+    "platform_work_id": "7724576658392452402",
+    "project_work_id": "MV-004",
+    "displayed_total": "1",
+    "comments": [
+      {
+        "displayed_time": "2026-12-29 12:28",
+        "text": "学会了，还有这种用法"
+      }
+    ],
+    "scope": "可见评论采样，昵称及个人标识不入档"
+  }
+]
