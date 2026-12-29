@@ -1,0 +1,79 @@
+{
+  "id": "MV-009",
+  "title": "光杆搓出螺纹，沟里的钢去哪儿了？",
+  "version": "1.0",
+  "started": "2026-12-29T23:07:16+08:00",
+  "completed": "2026-12-30T00:16:08+08:00",
+  "publication": "未发布",
+  "preview_sha256": "798a536a4d970d1dd3ecfe3228d8617c064a757a6b98455eb92ee90c11325da2",
+  "batch": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/batches/2026-12-29-astra-5/05-平板搓丝",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "nb_frames": "772"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "nb_frames": "1208"
+      }
+    ],
+    "format": {
+      "duration": "25.733333"
+    }
+  },
+  "LUFS": "-16.35",
+  "dBTP": "-3.17",
+  "audio": "junge-mandarin-v1 / channel-continuous-v1 / CosyVoice 3.0 / V7 / original foley",
+  "review": "独立审片与主创修订通过，正式版全解码、抽帧及分段听审。人工连续观看听审 UNKNOWN",
+  "files": [
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/flat-die-rolling/三平台发布文案.md",
+      "bytes": 664,
+      "sha256": "14fc3ea6694e64039da0399d124d720594f4706dc6edb88b6b199b20720c2a30"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/flat-die-rolling/完整原创文案.txt",
+      "bytes": 388,
+      "sha256": "f22ea4fe68be544e8d310a9e2eb469df4c79a49daa40378870c336959553b71c"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/flat-die-rolling/封面-3x4.jpg",
+      "bytes": 455537,
+      "sha256": "d6d989df287ef9441a19a181e7a02ce4d7390c44c481201bfecb896dd4c9c1a8"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/flat-die-rolling/封面-4x3.jpg",
+      "bytes": 393813,
+      "sha256": "bc1415bd896b6894f9c92e134b087acbe407088731f20bff76d715cf2656ddfa"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/flat-die-rolling/正式字幕.srt",
+      "bytes": 904,
+      "sha256": "d4100ef2beb92e03f3d7ee5820a7a0d674fd997f3f018206fa1176d8de6b209d"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/flat-die-rolling/正式旁白.wav",
+      "bytes": 2470444,
+      "sha256": "6436f1bc2f3431cec63c5b9011ef990a28dcf315cb8f83aec67cc8ef5b094624"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/flat-die-rolling/正式有声版.mp4",
+      "bytes": 19002096,
+      "sha256": "8b6d815b183a5bc0c7812886789dd9ac6e3f34948e8924af8a4f0d18ff6c9da0"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/flat-die-rolling/正式混音.wav",
+      "bytes": 4940844,
+      "sha256": "d8a544a992f673f48fa0f6a04785d6667c2a74cf32ad93b191b24e1b2cc86df3"
+    }
+  ]
+}
