@@ -1,0 +1,79 @@
+{
+  "id": "MV-007",
+  "title": "新洗衣机，为什么开机前得拆运输螺栓？",
+  "version": "1.0",
+  "started": "2026-12-29T18:20:11+08:00",
+  "completed": "2026-12-29T20:02:01+08:00",
+  "publication": "未发布",
+  "preview_sha256": "812199030b0f93bbcd560d0a98bef7f202d63d1a404e6127a3541a3a9c57bc6f",
+  "batch": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/batches/2026-12-29-astra-5/03-洗衣机运输螺栓",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "nb_frames": "884"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "nb_frames": "1383"
+      }
+    ],
+    "format": {
+      "duration": "29.466667"
+    }
+  },
+  "LUFS": "-16.38",
+  "dBTP": "-3.04",
+  "audio": "junge-mandarin-v1 / channel-continuous-v1 / CosyVoice 3.0 / V7 / original foley",
+  "review": "独立审片与主创修订通过，正式版全解码、抽帧及分段听审。人工连续观看听审 UNKNOWN",
+  "files": [
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/washer-shipping/三平台发布文案.md",
+      "bytes": 736,
+      "sha256": "7bd8d3b743b32dd10290b91296f17db93a5124007e2622e94f9875a66f8b8f2e"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/washer-shipping/完整原创文案.txt",
+      "bytes": 434,
+      "sha256": "f11aa90d68f8d71b05602f8aac8a990c2e34451684b525ec46543fafa26f7ec4"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/washer-shipping/封面-3x4.jpg",
+      "bytes": 374229,
+      "sha256": "9b6c3a9890dd4592d9d8bb03880bc4c8fce8b4211eb82b218405e4f57619410b"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/washer-shipping/封面-4x3.jpg",
+      "bytes": 295441,
+      "sha256": "e8f2942b8bfc6522650238f76ff2fa95a946473c21e60ce5b68fcbaf57690ce9"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/washer-shipping/正式字幕.srt",
+      "bytes": 931,
+      "sha256": "09cc732467454e44b4e8430b1bb13391a06fce79a96a14801098fb364777b38a"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/washer-shipping/正式旁白.wav",
+      "bytes": 2828844,
+      "sha256": "af5b87dda0b1040944e613eb91f825d2e65a03775e32e06b45e5d352d5359b14"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/washer-shipping/正式有声版.mp4",
+      "bytes": 24935070,
+      "sha256": "2aeaa76d05f7868432b258e50bb994742a2df1d1b35f6a6bd0c4ce4800ce53ff"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/washer-shipping/正式混音.wav",
+      "bytes": 5657644,
+      "sha256": "401fea10e9b8d0437087e39450e4342256ab390a1064c0a9934f4c3bbc271034"
+    }
+  ]
+}

@@ -19,6 +19,7 @@
 | MV-004 | 开口扳手为什么偏了 15°？同一位置对照不翻面与翻面后套入 | Astra High 主创，有声版 36 秒，1080p30，CosyVoice 3.0、中文字幕、V7 与拟音。12 月 29 日抖音 12:22:44 发布，作品号 `7724576658392452402`，时长显示 00:36。小红书 12:47:48 发布，笔记号 `6b333b74000000000202fdc6`。视频号与上传字节 UNKNOWN | [首轮数据](observations/2026-12-29-afternoon-capture.md) · [制作记录](../productions/open-end-wrench-15/operations.md) · [交付索引](../productions/open-end-wrench-15/delivery.json) · [三端文案](../productions/open-end-wrench-15/pack/release-copy.md) |
 | MV-005 | 钢球比缝大，怎么装进轴承的？ | 29.200000 s，已交付，三端待发布。缓存 work/bearing-conrad | 观察剖面能否带来第二次发现 · [成片索引](../productions/bearing-conrad/delivery.json) · [审片](../productions/bearing-conrad/voiced-review.md) |
 | MV-006 | 生料带顺时针缠，是从哪边看？ | 22.266667 s，已交付，三端待发布。缓存 work/ptfe-wrap | 观察方向技巧的收藏与复述 · [成片索引](../productions/ptfe-wrap/delivery.json) · [审片](../productions/ptfe-wrap/voiced-review.md) |
+| MV-007 | 新洗衣机，为什么开机前得拆运输螺栓？ | 29.466667 s，已交付，三端待发布。缓存 work/washer-shipping | 关注安装与搬家提醒带来的分享 · [成片索引](../productions/washer-shipping/delivery.json) · [审片](../productions/washer-shipping/voiced-review.md) |
 
 ## 有明确用户意见的历史版本
 
