@@ -1,0 +1,79 @@
+{
+  "id": "MV-005",
+  "title": "钢球比缝大，怎么装进轴承的？",
+  "version": "1.0",
+  "started": "2026-12-29T16:32:57+08:00",
+  "completed": "2026-12-29T17:13:42+08:00",
+  "publication": "未发布",
+  "preview_sha256": "652c2a7ba807fc3ddcdef771864e9b123cbdf4db779a9ce0135b8ff885cf6575",
+  "batch": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/batches/2026-12-29-astra-5/01-轴承装球",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "nb_frames": "876"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "nb_frames": "1370"
+      }
+    ],
+    "format": {
+      "duration": "29.200000"
+    }
+  },
+  "LUFS": "-16.63",
+  "dBTP": "-3.13",
+  "audio": "junge-mandarin-v1 / channel-continuous-v1 / CosyVoice 3.0 / V7 / original foley",
+  "review": "独立审片与主创修订通过，正式版全解码、抽帧及分段听审。人工连续观看听审 UNKNOWN",
+  "files": [
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/bearing-conrad/三平台发布文案.md",
+      "bytes": 679,
+      "sha256": "3cbffbe8d090b8ee41d586fc1d80bdd58e7be689661bca9e56dde0c9fbc58761"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/bearing-conrad/完整原创文案.txt",
+      "bytes": 407,
+      "sha256": "3471214c4178147e2aafa2680b5702cd5c68fe5d0aa1ebfc886fe1bdee8e255a"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/bearing-conrad/封面-3x4.jpg",
+      "bytes": 478919,
+      "sha256": "767dcb2f918fc387a03110714b6fb5fae6c75fd120849bdf87c14cfe6aa72483"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/bearing-conrad/封面-4x3.jpg",
+      "bytes": 367672,
+      "sha256": "ba3c79005af3cb2ef2f4124a478d7aae6358d67eadb4d55c670227ee6af3abda"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/bearing-conrad/正式字幕.srt",
+      "bytes": 910,
+      "sha256": "ef2ca5e35d8ab9fda4b7e0f47063570e6dd017231858a60f704eb8ee92fe06a3"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/bearing-conrad/正式旁白.wav",
+      "bytes": 2803244,
+      "sha256": "9d98ad14019602f7e467307f59e8204ab614f75438b96f0c738aaa6d3cc540a8"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/bearing-conrad/正式有声版.mp4",
+      "bytes": 17412053,
+      "sha256": "a9efbab1e8e00491802cb9b2dae87eaf49eb052161d96245cee2c119248bf346"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/bearing-conrad/正式混音.wav",
+      "bytes": 5606444,
+      "sha256": "3cd178e28ce6789be847841b13ea1f3529dc0207ec900fc74e1bdee67108773b"
+    }
+  ]
+}
