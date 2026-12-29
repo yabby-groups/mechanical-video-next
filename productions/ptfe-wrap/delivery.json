@@ -1,0 +1,79 @@
+{
+  "id": "MV-006",
+  "title": "生料带顺时针缠，是从哪边看？",
+  "version": "1.0",
+  "started": "2026-12-29T17:17:21+08:00",
+  "completed": "2026-12-29T18:14:29+08:00",
+  "publication": "未发布",
+  "preview_sha256": "488702651ff65bee89ab19bf191b6ad151fe23876c7fb0efa552089de278932e",
+  "batch": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/batches/2026-12-29-astra-5/02-生料带怎么缠",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "nb_frames": "668"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "nb_frames": "1045"
+      }
+    ],
+    "format": {
+      "duration": "22.266667"
+    }
+  },
+  "LUFS": "-16.13",
+  "dBTP": "-3.55",
+  "audio": "junge-mandarin-v1 / channel-continuous-v1 / CosyVoice 3.0 / V7 / original foley",
+  "review": "独立审片与主创修订通过，正式版全解码、抽帧及分段听审。人工连续观看听审 UNKNOWN",
+  "files": [
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/ptfe-wrap/三平台发布文案.md",
+      "bytes": 682,
+      "sha256": "2bafa8ad77064abbd23622b6adbf737168ec20df2c1375920ea9fc8d746de0e9"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/ptfe-wrap/完整原创文案.txt",
+      "bytes": 349,
+      "sha256": "bc5cbb31081f0a62f532bf4dc2b10e161e64a57af30fa248385ceeaf3a9c66d4"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/ptfe-wrap/封面-3x4.jpg",
+      "bytes": 474681,
+      "sha256": "75e5671bc713cb1c7abac22b1075a5846d7c5a4347c1faf92d51a1833d73b703"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/ptfe-wrap/封面-4x3.jpg",
+      "bytes": 463767,
+      "sha256": "d94d23c57f1955117d158445d7de0efb03e270a4f509275e01068e9c43e3f0c5"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/ptfe-wrap/正式字幕.srt",
+      "bytes": 786,
+      "sha256": "747131436f875017002beeb7ee41dd567527e3a27587eca768074ac16aa10ce0"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/ptfe-wrap/正式旁白.wav",
+      "bytes": 2137644,
+      "sha256": "bb52827b27149ab6d7b03bb0b156a69ecc27a6b12546c502ec0c4578621e5cc4"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/ptfe-wrap/正式有声版.mp4",
+      "bytes": 9908320,
+      "sha256": "b4b6975e2d6998123e7fc686c5cfdc034ca4c12371bf215afbce695d7bfd46d1"
+    },
+    {
+      "path": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/ptfe-wrap/正式混音.wav",
+      "bytes": 4275244,
+      "sha256": "f55e82c46bdf4ddfb47c23e415f90c7d4ac03cf29f0f97421fc7ada39882675f"
+    }
+  ]
+}
