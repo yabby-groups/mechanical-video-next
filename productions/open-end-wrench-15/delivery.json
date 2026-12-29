@@ -91,17 +91,9 @@
       "bytes": 515,
       "sha256": "8ef564e03d799c95d18331085fe901087bb7a38c7357314437e8d35c1c73b026"
     },
-    "封面/横版-16x9.jpg": {
-      "bytes": 387580,
-      "sha256": "bfdb9e8aa52e71f25eab208ba2482f254e1999052c7c1a7ca08f65a33bac970f"
-    },
     "封面/竖版-3x4.jpg": {
       "bytes": 298591,
       "sha256": "4de88d94e7e4fce8633394aff467346958044c00490ba85524a299986fc41996"
-    },
-    "封面/竖版-9x16.jpg": {
-      "bytes": 383235,
-      "sha256": "d0dec79da7f3a78c58ba551b795bbc5d491e62f6c9b0d7d505f003a05d9067f5"
     },
     "开口扳手为什么偏了15度-正式旁白.wav": {
       "bytes": 3456044,
@@ -118,6 +110,10 @@
     "开口扳手为什么偏了15度.srt": {
       "bytes": 1020,
       "sha256": "c38b8beff0d680a0c563c57f298deeef46cd9e127d37d685aade2e1f95bba0a0"
+    },
+    "封面/横版-4x3.jpg": {
+      "bytes": 192368,
+      "sha256": "96694ee72d90ffa66061dacb2562b38eeb566e59abd7804da113f944f1c4d9fc"
     }
   },
   "mix": {
