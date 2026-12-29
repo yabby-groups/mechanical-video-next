@@ -11,16 +11,16 @@ import tomllib
 
 PROJECT = Path(__file__).resolve().parents[1] / ".codex"
 MODES = {
-    "astra": ("gpt-6.3-astra", "persistent"),
+    "astra": ("gpt-6.3-astra", "high"),
     "sol": ("gpt-6.2-sol", "high"),
     "luna": ("gpt-6-luna", "medium"),
 }
-AUXILIARY = {"research", "viral_research", "asset", "default_subagent"}
+AUXILIARY = {"research", "viral_research", "mechanical_research", "asset", "default_subagent"}
 
 
 def target(mode, role):
     if mode == "mixed":
-        mode = "luna" if role in AUXILIARY else "sol"
+        mode = "luna" if role in AUXILIARY else "astra"
     return MODES[mode]
 
 

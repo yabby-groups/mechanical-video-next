@@ -6,13 +6,13 @@
 
 | Responsibility | Model | Reasoning effort |
 | --- | --- | --- |
-| Producer | gpt-6.2-sol | high |
-| 机械核验、CAD、动画、导演剪辑与独立审核 | gpt-6.2-sol | high |
-| 运营与辅助研究、资料整理、资产查找 | gpt-6-luna | medium |
+| Producer | gpt-6.3-astra | high |
+| 机械裁定、CAD、动画、导演剪辑与独立审核 | gpt-6.3-astra | high |
+| 运营与机械资料等辅助研究、资料整理、资产查找 | gpt-6-luna | medium |
 
 上表是 MIXED。按需要使用 Codex 原生角色，默认最多两个助手并行。一个渲染锁只运行一个 Blender。写入责任按文件或镜头分开，独立 QA 对实际媒体给出时码、可见问题与未覆盖项。
 
-在仓库根目录运行 `uv run python scripts/model_mode.py mixed`。末尾也可用 `luna`（全 Luna Medium）、`sol`（全 Sol High）或 `astra`（全 GPT-6.3-Astra Persistent）。例如 `uv run python scripts/model_mode.py sol --role qa` 只调整独立审核。加 `--dry-run` 只看拟改值。脚本只改本库 `.codex/config.toml` 和 `.codex/agents/*.toml` 现有模型字段，供新会话和新角色使用。原稿、镜头、声轨、缓存与运营资料独立保存。用户要求临时切换时，保留本机选择，不把它夹带进作品提交。
+在仓库根目录运行 `uv run python scripts/model_mode.py mixed`。末尾也可用 `luna`（全 Luna Medium）、`sol`（全 Sol High）或 `astra`（全 GPT-6.3-Astra High）。例如 `uv run python scripts/model_mode.py astra --role qa` 只调整独立审核。加 `--dry-run` 只看拟改值。脚本只改本库 `.codex/config.toml` 和 `.codex/agents/*.toml` 现有模型字段，供新会话和新角色使用。原稿、镜头、声轨、缓存与运营资料独立保存。用户要求临时切换时，保留本机选择，不把它夹带进作品提交。
 
 当前会话的模型不会因配置落盘自动切换。在客户端选择对应模型和档位，或加载项目配置打开新会话后说“继续未完成的视频”。用 `uv run python scripts/model_mode.py --expect mixed` 核验当前会话；可加 `--thread 子会话ID --role qa` 核验指定工作。只读本机最近一次原生 turn_context 的模型与档位。DIFFERENT 即不一致，UNKNOWN 即未核到。随时可看新的原生可选模型表，目标不可用要明说。切换前保存本集工作和实际进展，不臆测上游供应商内部路由。
 
@@ -41,7 +41,7 @@ localized follow-up. The Producer resolves edit and render choices.
 3. Specify responsibility, exact input paths and hashes, relevant timecodes, owned output path, and verification method. Supply compact context and the relevant immutable handoff, not the full conversation history; use `fork_turns="none"` when supported.
 4. Reuse research only when topic, concrete mechanism, source content hashes and research versions match; retain timestamps and freshness limits. An input change invalidates affected evidence and dependent QA. Repair only the affected delta and preserve prior results and defect history.
 
-Luna collects bounded source or asset evidence and reports unknowns; complex conflicting mechanical evidence goes to Sol for resolution. After repeated Terra failure, submit the evidence, attempted strategies and relevant diff to Sol for diagnosis; do not repeat an unchanged failure or lower acceptance requirements.
+Luna collects source and asset evidence and reports unknowns. Astra resolves conflicting evidence, authors the film and decides delivery after independent review.
 
 Record assignments, starts, completions, errors and measured counters through existing `agent_runs` and event mechanisms. Use available actual telemetry; token and cost values are `null` when unavailable. Bind outputs through existing versioned, hash-checked handoffs. A successful start or technical check does not itself establish perceptual or mechanical acceptance.
 
