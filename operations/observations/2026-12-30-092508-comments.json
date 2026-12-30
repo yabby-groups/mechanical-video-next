@@ -1,0 +1,35 @@
+[
+  {
+    "platform": "douyin",
+    "source": "output/operations/live-capture/2026-12-30-092508/dy-7724576658392452402-comments.json",
+    "source_sha256": "502dba30c4a7c152e1a19830de592cc87b04bedcf3d4e7ba508dbeafb0682b0d",
+    "observed_at": "2026-12-30T09:25:18+08:00",
+    "platform_source": "https://creator.douyin.com/creator-micro/work-management/work-detail/7724576658392452402",
+    "platform_work_id": "7724576658392452402",
+    "project_work_id": "MV-004",
+    "displayed_total": "5",
+    "comments": [
+      {
+        "displayed_time": "2026-12-29 22:40",
+        "text": "为什么不从左边拧呢"
+      },
+      {
+        "displayed_time": "2026-12-29 18:52",
+        "text": "万一扳手放进去根本摆不动呢"
+      },
+      {
+        "displayed_time": "2026-12-29 18:04",
+        "text": "[提及已隐去] [联系信息已隐去]，"
+      },
+      {
+        "displayed_time": "2026-12-29 16:24",
+        "text": "子恒？"
+      },
+      {
+        "displayed_time": "2026-12-29 12:28",
+        "text": "学会了，还有这种用法"
+      }
+    ],
+    "scope": "可见评论采样，昵称及个人标识不入档"
+  }
+]
