@@ -1,0 +1,57 @@
+{
+  "id": "MV-006",
+  "version": "2.0",
+  "title": "接头一拧，生料带为什么反而卷起来？",
+  "v1": "productions/ptfe-wrap/delivery.json",
+  "source": "productions/ptfe-wrap/v2",
+  "batch": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/batches/astra-5-v2/05-生料带-V2",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "duration": "83.566667",
+        "nb_frames": "2507"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "83.566667",
+        "nb_frames": "3919"
+      }
+    ],
+    "format": {
+      "duration": "83.566667",
+      "size": "49055855"
+    }
+  },
+  "preview_sha256": "f6055120122f94e18c39d79a63da8e252dcd33f80575efaa5f99fdb83b28bcf1",
+  "profile": "1ed46e414c608edc91537d99e19280546474cf606b7296421ba39e0666d47c7c",
+  "master": "5c2eb17207674638be801fb2e5b4afb7e0220592cf54419f038d69ff7228bfa1",
+  "lufs": -16.5,
+  "true_peak_dbtp": -3.0,
+  "last_subtitle": 83.507,
+  "review": "分段实听全片，定时及动作加密抽帧，连续合看和原声道 UNKNOWN",
+  "publication": "未发布",
+  "completed": "2026-12-30T20:05:08+08:00",
+  "files": {
+    "三平台发布文案-V2.md": "54118b59cecc2eb954b930fe4fa0b6974c3b65fe6f51a76483940ab731810b87",
+    "完整原创文案-V2.txt": "7a9a55f08a2b6490f01ab4ed6debb658d4ec23a6efa9da1a1e6e9c485a8b9ccf",
+    "封面-3x4-V2.jpg": "8681181f0dbfd32084c77c5be7356eee2427c031d7a401ac8cc29e3ee959071d",
+    "封面-4x3-V2.jpg": "e6accdd2839fd8ec27fc738bddbbb5e3639e6e49c6716ca39bf4778247435efc",
+    "有声审片与修改记录.md": "4761e7ba8178cab3282f85ee346322627930f0d034fe3f6742777da7c68f6acf",
+    "正式字幕-V2.srt": "19d283e708349e2dfffbac0668038f46e1d898e456f1697f379e3ce4cdd241f6",
+    "正式旁白-V2.wav": "a24747645f4f3bbc4d7c85a2724b643beae6b99c952771998bff3c1e3fa74973",
+    "正式有声版-V2.mp4": "5863665347f357656441c1f024b2dab1a3c1906479cfb5f5113e1cc6492449a9",
+    "正式混音-V2.wav": "f204c7aac6d0146b6627fd005de84be595e9c06245e1c62295d9b0ae01b58b20",
+    "独立审片.md": "78389d39c76a9a40c93912a4d089022bc47738193354cd9bd439e653108a42fb"
+  }
+}
