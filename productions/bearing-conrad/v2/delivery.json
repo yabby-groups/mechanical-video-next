@@ -1,0 +1,57 @@
+{
+  "id": "MV-005",
+  "version": "2.0",
+  "title": "钢球比缝还大，怎么装进轴承又掉不出来？",
+  "v1": "productions/bearing-conrad/delivery.json",
+  "source": "productions/bearing-conrad/v2",
+  "batch": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/batches/astra-5-v2/02-轴承装球-V2",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "duration": "93.500000",
+        "nb_frames": "2805"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "93.500000",
+        "nb_frames": "4384"
+      }
+    ],
+    "format": {
+      "duration": "93.500000",
+      "size": "67956786"
+    }
+  },
+  "preview_sha256": "a80eeadf8a36a2619ca6450d9b504b974bc0e002fc73da1f750658545b5ee25a",
+  "profile": "1ed46e414c608edc91537d99e19280546474cf606b7296421ba39e0666d47c7c",
+  "master": "5c2eb17207674638be801fb2e5b4afb7e0220592cf54419f038d69ff7228bfa1",
+  "lufs": -16.3,
+  "true_peak_dbtp": -3.1,
+  "last_subtitle": 93.44,
+  "review": "分段实听全片，定时及动作加密抽帧，连续合看和原声道 UNKNOWN",
+  "publication": "未发布",
+  "completed": "2026-12-30T11:51:27+08:00",
+  "files": {
+    "三平台发布文案-V2.md": "e4d318ba69ef6939dda012e0bb501f630c218808df3af3895ca0558bd77e27d3",
+    "完整原创文案-V2.txt": "93b775b559082f5d23035e66c95c869714ab5f60a95d02f077edc7a848d0461e",
+    "封面-3x4-V2.jpg": "417d234f2d75fc53d180e578250bc22ebdeb2d05f124496652c67abfa38deae6",
+    "封面-4x3-V2.jpg": "152e8c3e563dce01023a4df8cfdd2c136d6df732da07cfe1fd34bb072176bf12",
+    "有声审片与修改记录.md": "90e628f9b72520b3ba6fb3659323ce9e5c6e03c94acbaba2545f6e047168455d",
+    "正式字幕-V2.srt": "a49bce41c22c17df44a0562e7f7b2f98ba74183ba2345a5752ae0e0505a2a2a8",
+    "正式旁白-V2.wav": "37aeb461219c957971be4c0d4a38a643d8a5417220563482f19402bba50e8868",
+    "正式有声版-V2.mp4": "e8f651346dc1188488d4c43c8e6b73a2410f30e070a41b9ef27a15b0db62edc7",
+    "正式混音-V2.wav": "2b48333ad04df47d3c1976e7399acee3c10c6e8af6afd08c97ec77b7ff176c26",
+    "独立审片.md": "993094b503e709fbb058fc0c801f32233289e49e2b59a7cf37715bff6a6b66a2"
+  }
+}
