@@ -1,0 +1,57 @@
+{
+  "id": "MV-007",
+  "version": "2.0",
+  "title": "洗衣机运输时要固定，为什么开机前反而要拆？",
+  "v1": "productions/washer-shipping/delivery.json",
+  "source": "productions/washer-shipping/v2",
+  "batch": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/batches/astra-5-v2/03-洗衣机运输螺栓-V2",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "duration": "87.333333",
+        "nb_frames": "2620"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "87.333333",
+        "nb_frames": "4095"
+      }
+    ],
+    "format": {
+      "duration": "87.333333",
+      "size": "84656422"
+    }
+  },
+  "preview_sha256": "8ff5784df8afe1c6be3d4358a9c7d458a3e0362e04aeab07ad72216449fa1013",
+  "profile": "1ed46e414c608edc91537d99e19280546474cf606b7296421ba39e0666d47c7c",
+  "master": "5c2eb17207674638be801fb2e5b4afb7e0220592cf54419f038d69ff7228bfa1",
+  "lufs": -16.3,
+  "true_peak_dbtp": -3.2,
+  "last_subtitle": 87.273,
+  "review": "分段实听全片，定时及动作加密抽帧，连续合看和原声道 UNKNOWN",
+  "publication": "未发布",
+  "completed": "2026-12-30T14:02:37+08:00",
+  "files": {
+    "三平台发布文案-V2.md": "0ffa6fd9b0ba96103340d226742da8183972ccde4fad4868c573dbac7189a449",
+    "完整原创文案-V2.txt": "f29790bf3a2051d082b42bbcae300f2b428cb144839b26bbb89afd8b42961e36",
+    "封面-3x4-V2.jpg": "d5fec9b73c4bb9da9ab1e07aec2acdd997a9af3d2eeac27c30804863addd4b39",
+    "封面-4x3-V2.jpg": "8859167ba40c2f4c8febd27afefff1ca077a81321a188a8744e202c0c8ed5967",
+    "有声审片与修改记录.md": "7418ad92d540300efa445a74bd3429982eeee8d97d6ee8174ac04d8eff488b16",
+    "正式字幕-V2.srt": "b23875176453fc099b7051128dc3a26e5310489f20a8b6a7387aa2602c8c97a2",
+    "正式旁白-V2.wav": "0c3ebb41e400e61925c38618b001ff3d5f8e0820bb3256b62039c47bf420a3e3",
+    "正式有声版-V2.mp4": "0d2bb9a1c91011acc268e7bf20f70c8d60e1bd19b40c2d960a74068ff8e5a658",
+    "正式混音-V2.wav": "43427603d3692ab830976cd07077a0df5010d23231a6fda21e5d1f57c01d97ed",
+    "独立审片.md": "b9ec7e935f15693509a5df375e45385ba35785ed50fe6ef8d9386503f8b6f317"
+  }
+}
