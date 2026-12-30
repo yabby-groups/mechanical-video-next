@@ -1,0 +1,57 @@
+{
+  "id": "MV-009",
+  "version": "2.0",
+  "title": "光杆搓出螺纹，为什么反倒变粗了？",
+  "v1": "productions/flat-die-rolling/delivery.json",
+  "source": "productions/flat-die-rolling/v2",
+  "batch": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/batches/astra-5-v2/04-搓螺纹-V2",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "duration": "94.700000",
+        "nb_frames": "2841"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "94.700000",
+        "nb_frames": "4441"
+      }
+    ],
+    "format": {
+      "duration": "94.700000",
+      "size": "50539392"
+    }
+  },
+  "preview_sha256": "7ee14e3df6bf66d563e4ce3a0631132d4d39b7db0613e188366a6f0054c1ab27",
+  "profile": "1ed46e414c608edc91537d99e19280546474cf606b7296421ba39e0666d47c7c",
+  "master": "5c2eb17207674638be801fb2e5b4afb7e0220592cf54419f038d69ff7228bfa1",
+  "lufs": -16.4,
+  "true_peak_dbtp": -3.3,
+  "last_subtitle": 94.64,
+  "review": "分段实听全片，定时及动作加密抽帧，连续合看和原声道 UNKNOWN",
+  "publication": "未发布",
+  "completed": "2026-12-30T16:24:41+08:00",
+  "files": {
+    "三平台发布文案-V2.md": "a5f01148842e85e1bc58536066301469f7e81c7263bf055999130ca4ae0f28e1",
+    "完整原创文案-V2.txt": "f00e1e73a712f9530a30c350398c2c05ae42451be4db6be7ca4e754d6eb84313",
+    "封面-3x4-V2.jpg": "0829f91731bf3eced1ef554b53a25f8144e0b319b1c38bccedd2e0ff4913904e",
+    "封面-4x3-V2.jpg": "bcd36ec19fba62693927c26e7afb2c17e23bf8a08889a91e66ad5f48f17e5f36",
+    "有声审片与修改记录.md": "8da8aefde03fb18657a92c9b4a964174724931558460728c401b2c4817955c85",
+    "正式字幕-V2.srt": "a5d7dec771547de9f3958a20f064033db116d7a632836ddeba18284bc902958e",
+    "正式旁白-V2.wav": "62730f3428addbee6d2db9e23d8131dcab69cff59e5b919a20f12d3d37a0bc2b",
+    "正式有声版-V2.mp4": "3d7551534333c46b4b52b6fda78e05ef29e63def7b49bf6895a5d525f202cfe1",
+    "正式混音-V2.wav": "8a01202df59a4a9a7e3c159c159726c4a00af4a1abb5dcc2afedd414263cbf02",
+    "独立审片.md": "493c11b510bbb7dc59a1c1d8611d21bc3d7df6d1c32e52bf8e51241f8d7320a9"
+  }
+}
