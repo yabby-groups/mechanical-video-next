@@ -1,0 +1,57 @@
+{
+  "id": "MV-008",
+  "version": "2.0",
+  "title": "拧的是圆扣，为什么旁边的柜板会动？",
+  "v1": "productions/cam-entry/delivery.json",
+  "source": "productions/cam-entry/v2",
+  "batch": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/batches/astra-5-v2/01-偏心扣-V2",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "duration": "77.900000",
+        "nb_frames": "2337"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "77.900000",
+        "nb_frames": "3653"
+      }
+    ],
+    "format": {
+      "duration": "77.900000",
+      "size": "68736999"
+    }
+  },
+  "preview_sha256": "e81fad50e40348e40a34b999ffe897d63c906b1972fea63ebad32208d9bcdece",
+  "profile": "1ed46e414c608edc91537d99e19280546474cf606b7296421ba39e0666d47c7c",
+  "master": "5c2eb17207674638be801fb2e5b4afb7e0220592cf54419f038d69ff7228bfa1",
+  "lufs": -16.5,
+  "true_peak_dbtp": -3.3,
+  "last_subtitle": 77.84,
+  "review": "分段实听全片，定时及动作加密抽帧，连续合看和原声道 UNKNOWN",
+  "publication": "未发布",
+  "completed": "2026-12-30T10:22:42+08:00",
+  "files": {
+    "三平台发布文案-V2.md": "cb337150093a8db6ca4bc62d3547e3682c49b2fa2c57632b87a09539e1b0a5a7",
+    "完整原创文案-V2.txt": "1ff4a693d6c5175d0d752c0f11f245d114cb5a671e656fb935b7878cfcf82d07",
+    "封面-3x4-V2.jpg": "4edee46064c4535e49a68545c027ddcec8856f6a9742d090b6319e5a077c8f9b",
+    "封面-4x3-V2.jpg": "4c1c43068d8dd3152bb61009fcdcba37b0a7e7df16d7a8c3baa17fdc863a5f6c",
+    "有声审片与修改记录.md": "aefd3df3a1cd1c1fb514ac7b3c52326a59ce22421193ddf67891ab2c95c3b496",
+    "正式字幕-V2.srt": "92f6dedd0c32479fd812a745336cb1f348f790fde08d7c7d34c612dae380582e",
+    "正式旁白-V2.wav": "b82c437dca5405fa09e96abf9a40e46dde4a20eafd84ab398fb81f95c0a9ac9b",
+    "正式有声版-V2.mp4": "5c3ce72cb560c8b148cad7a1d14fc4f5c2c2142a55dbe70a7c4e90f2f895b938",
+    "正式混音-V2.wav": "e70ffe2838616ca79cf3cfc6a3c2e46d65af4b1504a719f87420eb31c22811f5",
+    "独立审片.md": "49bc5e18fec8b54c1c6413767fa1d65adae938da6426a8be0e343ac306e6b844"
+  }
+}
