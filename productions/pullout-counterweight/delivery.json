@@ -1,0 +1,69 @@
+{
+  "id": "MV-011",
+  "title": "抽拉龙头怎么还差一截？",
+  "source": "productions/pullout-counterweight",
+  "batch": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/batches/astra-original-20/MV-011-抽拉龙头差一截",
+  "seconds": 62.03333333333333,
+  "frames": 1861,
+  "first_discovery_s": 1.8,
+  "docking_s": 5.28,
+  "publication": "UNPUBLISHED",
+  "continuous_av": "UNKNOWN",
+  "audio_review_s": [
+    0,
+    62.03333333333333
+  ],
+  "checked": "2026-12-31T19:39:16.631001+08:00",
+  "files": [
+    {
+      "file": "三平台发布文案.md",
+      "bytes": 1181,
+      "sha256": "9cd6211ef307513bd23a8588e79bdcd41e4458f75938045441d8e99f98b457af"
+    },
+    {
+      "file": "完整原创文案.txt",
+      "bytes": 971,
+      "sha256": "9f0a3ee454c2e421d3a213716ed6ba02646d688dd6094df554dbc73768ebb4d4"
+    },
+    {
+      "file": "封面-3x4.jpg",
+      "bytes": 443564,
+      "sha256": "ba492b239475d450fe869e75e91e61c454d6fc27f96748123874a47af217d557"
+    },
+    {
+      "file": "封面-4x3.jpg",
+      "bytes": 406687,
+      "sha256": "45669a5fd60fc6f121519d935bf2e0f186186c6cb5de38edfe67758e034da794"
+    },
+    {
+      "file": "有声审片与修改记录.md",
+      "bytes": 1945,
+      "sha256": "f6bf351861aa2d8793ba2ae55303854e76c5dd182ff3da4b2142693767f3d2a5"
+    },
+    {
+      "file": "正式字幕.srt",
+      "bytes": 2172,
+      "sha256": "1b2034c74b9a09d69694e62718097bbcb368922653a4a645bcee04f3703a9894"
+    },
+    {
+      "file": "正式旁白.wav",
+      "bytes": 5955244,
+      "sha256": "4687101d032aff533bb1e01c743bb9b9929c9ca46991055bd01f5093fd396d46"
+    },
+    {
+      "file": "正式有声版.mp4",
+      "bytes": 50202298,
+      "sha256": "2b24340e5c89237b40357a87a49d0c3127d67958077e8ee92b4862fc72188d5e"
+    },
+    {
+      "file": "正式混音.wav",
+      "bytes": 11910444,
+      "sha256": "748b739fdfd83e731e0ce04d2d8f945818ee0c293e6c2d066ea9a007d13581f0"
+    },
+    {
+      "file": "独立审片.md",
+      "bytes": 2811,
+      "sha256": "de5a0f20e8c2b00b88e6bc487c138da7800c96466ff668a3d750d3f01c491f18"
+    }
+  ]
+}
