@@ -1,0 +1,79 @@
+{
+  "id": "MV-005",
+  "title": "钢球比缝还大，轴承厂怎么把它装进去的？",
+  "version": "2.1",
+  "source": "productions/bearing-conrad/v2.1",
+  "batch": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/batches/astra-5-v2/02-轴承装球-V2.1",
+  "prior": "productions/bearing-conrad/v2/delivery.json",
+  "prior_picture_sha256": "90d77c8730da3d8ddf74fad07c314c7a4bbb033c55abe03cf57c333e6d038bf3",
+  "prior_duration": 93.5,
+  "preview_sha256": "a433bd425c49f077726a1f85bb83e3817ec244d517a525e0656da6f3bfacc0e7",
+  "revised_preview_sha256": "38f6144b272e98952a00eb6139ff3222226a15d1184a85def70b99c48c317022",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "duration": "62.533333",
+        "nb_frames": "1876"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "62.533333",
+        "nb_frames": "2933"
+      }
+    ],
+    "format": {
+      "duration": "62.533333",
+      "size": "48272824"
+    }
+  },
+  "profile": "1ed46e414c608edc91537d99e19280546474cf606b7296421ba39e0666d47c7c",
+  "engine": "cosyvoice3",
+  "voice": "junge-mandarin-v1",
+  "basis": "channel-continuous-v1",
+  "master": "5c2eb17207674638be801fb2e5b4afb7e0220592cf54419f038d69ff7228bfa1",
+  "lufs": -16.2,
+  "true_peak_dbtp": -3.3,
+  "subtitle_count": 37,
+  "last_subtitle": 62.473,
+  "black_intervals": 0,
+  "publication": "未发布",
+  "review": "主创原速单声道分段实听预演和正式全片、画面抽检。独审覆盖见 independent.md。连续合看、双声道听感和手机实机 UNKNOWN。",
+  "completed": "2026-12-31T10:56:23+08:00",
+  "files": {
+    "三平台发布文案-V2.1.md": "0f5cd9c8ecb87c78305da20178eff2eb98fc0e4da26ce85f55c8b945c5152cdc",
+    "完整原创文案-V2.1.txt": "b5caffc62b0764c55558b0064cab6fc33d02bc42931115498b07424870cdacc9",
+    "封面-3x4-V2.1.jpg": "1546da87a295dd5d1d5b67b87e073f799adfc18b3c19ef291832b7ba58c0abac",
+    "封面-4x3-V2.1.jpg": "16e01183c6eca5105f4ae9a0d22ce533356540fa320ce64627e8c5ce571c879a",
+    "有声审片与修改记录.md": "8da6a47a46a8aee30444ba1bc93b68c15059d93a065e09baafc5f3dbd48ffc0e",
+    "正式字幕-V2.1.srt": "709d67e2f269a5f515290dd2e75aaef6b3849f831a602b2ba6340539405ee02f",
+    "正式旁白-V2.1.wav": "1ac155406c25c7153d36f679fd1e6a01e748f5a80061e3fb05d4a39f2730131c",
+    "正式有声版-V2.1.mp4": "06590f484eea40db65db55fcd49c664ae81d1683e97645fcfb1c950e2f50537f",
+    "正式混音-V2.1.wav": "1417a861072be490ef926ccbd582fc8265409b360b4d20717388032b8654989d",
+    "独立审片.md": "00a70ddd7b1e7e17e6e70880eaaa1db35d18e0aa8cb42157a1274e290147431a"
+  },
+  "models": {
+    "producer": {
+      "last_turn": [
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "verification": "MATCH"
+    },
+    "qa": {
+      "last_turn": [
+        "gpt-6.3-astra",
+        "high"
+      ],
+      "verification": "MATCH"
+    }
+  }
+}
