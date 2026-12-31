@@ -1,0 +1,68 @@
+{
+  "id": "MV-012",
+  "title": "水平尺摔过，还能不能信？",
+  "source": "productions/level-reversal",
+  "batch": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/batches/astra-original-20/MV-012-水平尺调头自检",
+  "seconds": 76.96666666666667,
+  "frames": 2309,
+  "first_discovery_s": 6.02,
+  "publication": "UNPUBLISHED",
+  "continuous_av": "UNKNOWN",
+  "audio_review_s": [
+    0,
+    76.96666666666667
+  ],
+  "checked": "2026-12-31T21:49:41.053350+08:00",
+  "files": [
+    {
+      "file": "三平台发布文案.md",
+      "bytes": 1313,
+      "sha256": "6700d90cde690935610c134066c5c6a02ec7a13b9c53b2640430a06551a21b74"
+    },
+    {
+      "file": "完整原创文案.txt",
+      "bytes": 1063,
+      "sha256": "91495f6272fb808c37268fa54fbeb813d16b3eb1e722250a20219b2f640b2260"
+    },
+    {
+      "file": "封面-3x4.jpg",
+      "bytes": 354959,
+      "sha256": "4116a1630afd6ab0f859173065a242ec86d4eba55db2349bf6f72d407cc57161"
+    },
+    {
+      "file": "封面-4x3.jpg",
+      "bytes": 355487,
+      "sha256": "4291554afffd6ba6f47931c0a5bdb0ad73176e74904412e7b581f6ad7e884969"
+    },
+    {
+      "file": "有声审片与修改记录.md",
+      "bytes": 1660,
+      "sha256": "7606153696b72ffe17aff97d3e08777f85784ad1fbbaee0c68aa3d836ab7660e"
+    },
+    {
+      "file": "正式字幕.srt",
+      "bytes": 2390,
+      "sha256": "fda936ebcb0e79f5195a21ebd4034b5024fd40e5ca5126bf11c76bad9e7e0d19"
+    },
+    {
+      "file": "正式旁白.wav",
+      "bytes": 7388844,
+      "sha256": "2c62bcf8c02fd9bfa7aa538be4ad6371dfca8fae303057a963415dd0923101cf"
+    },
+    {
+      "file": "正式有声版.mp4",
+      "bytes": 42137873,
+      "sha256": "808e141f47b814cdcb57408eb1db66386ed7ff326d615766769d0fcf33e5478d"
+    },
+    {
+      "file": "正式混音.wav",
+      "bytes": 14777644,
+      "sha256": "9b265b2124b453f8bdfc4314781173f683321e6f308176f2523fdbece3d49a14"
+    },
+    {
+      "file": "独立审片.md",
+      "bytes": 2914,
+      "sha256": "9c27c1a12765fa53d4a803c102a173fcff2a7b253b190c528ea31bc06945b20c"
+    }
+  ]
+}

@@ -24,6 +24,7 @@
 | MV-009 | 光杆搓出螺纹，沟里的钢去哪儿了？ | 25.733333 s，已交付，三端待发布。缓存 work/flat-die-rolling | 比较剖面与初段的留存、分享 · [成片索引](../productions/flat-die-rolling/delivery.json) · [审片](../productions/flat-die-rolling/voiced-review.md) · [V2 候选 94.70 s](../productions/flat-die-rolling/v2/delivery.json) · [独审](../productions/flat-die-rolling/v2/independent.md) |
 | MV-010 | 螺丝进去了，板缝怎么还在？ | 79.00 s，astra-original-20 第 1 条，未发布 | 同转一圈与上板过孔对照 · [索引](../productions/screw-clearance/delivery.json) · [审片](../productions/screw-clearance/voiced-review.md) |
 | MV-011 | 抽拉龙头怎么还差一截？ | 62.033 s，astra-original-20 第 2 条，未发布 | 配重受阻与弯管半程 · [索引](../productions/pullout-counterweight/delivery.json) · [审片](../productions/pullout-counterweight/voiced-review.md) |
+| MV-012 | 水平尺摔过，还能不能信？ | 76.967 s，astra-original-20 第 3 条，未发布 | 同一底边原位调头 · [索引](../productions/level-reversal/delivery.json) · [审片](../productions/level-reversal/voiced-review.md) |
 
 ## 有明确用户意见的历史版本
 
