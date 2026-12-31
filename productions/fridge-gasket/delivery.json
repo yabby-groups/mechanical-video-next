@@ -1,0 +1,68 @@
+{
+  "id": "MV-013",
+  "title": "冰箱门夹不住纸，就得换胶条吗？",
+  "source": "productions/fridge-gasket",
+  "batch": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/batches/astra-original-20/MV-013-冰箱门夹纸自检",
+  "seconds": 80.83333333333333,
+  "frames": 2425,
+  "first_discovery_s": 1.8,
+  "publication": "UNPUBLISHED",
+  "continuous_av": "UNKNOWN",
+  "audio_review_s": [
+    0,
+    80.83333333333333
+  ],
+  "checked": "2027-01-01T07:46:19.556713+08:00",
+  "files": [
+    {
+      "file": "三平台发布文案.md",
+      "bytes": 1604,
+      "sha256": "2a475ca2c071838fa1fc3015a4760c4a0998d4bd39049b2c062abe4954965d99"
+    },
+    {
+      "file": "完整原创文案.txt",
+      "bytes": 1184,
+      "sha256": "6fac449a08cd4623e3d8c8c3a881ac4aa6ae943266c2afadc689b79a41bd403b"
+    },
+    {
+      "file": "封面-3x4.jpg",
+      "bytes": 353197,
+      "sha256": "29826dcd6839d820fe780ea3cecba4c9309d634b5df3b15ffcb38dc913de764d"
+    },
+    {
+      "file": "封面-4x3.jpg",
+      "bytes": 365973,
+      "sha256": "8ecb1059a7d9fb5b0139a5465a9336d8119a7d4b94e1b8e7bf0bf84a5f050882"
+    },
+    {
+      "file": "有声审片与修改记录.md",
+      "bytes": 2404,
+      "sha256": "3a900c70930f865418b26d2cb5406beb632ed38f6a3ebff653112179f0e95451"
+    },
+    {
+      "file": "正式字幕.srt",
+      "bytes": 2539,
+      "sha256": "2151431c538847415d1029b03b8c37a5b703a539f2d3cd400d7c59343c500970"
+    },
+    {
+      "file": "正式旁白.wav",
+      "bytes": 7760044,
+      "sha256": "d1f0d42d73efa49563951d92fbb7e9406ec0eec6c957177a35f02d30237b72d6"
+    },
+    {
+      "file": "正式有声版.mp4",
+      "bytes": 56321428,
+      "sha256": "41b2b7b45edad05c1c8ddd9d6e94fbcb50ff8a1e2fe069ffd2bf55a654014848"
+    },
+    {
+      "file": "正式混音.wav",
+      "bytes": 15520044,
+      "sha256": "865b30bd443c522f8a33c8fe1785b22e4e08b4dd7bc7af716091330550395625"
+    },
+    {
+      "file": "独立审片.md",
+      "bytes": 2570,
+      "sha256": "416752bab2cae3623b60c2e0df29174cb80226b38f4100b777f6d839a2cc7c3a"
+    }
+  ]
+}

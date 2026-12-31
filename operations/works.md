@@ -25,6 +25,7 @@
 | MV-010 | 螺丝进去了，板缝怎么还在？ | 79.00 s，astra-original-20 第 1 条，未发布 | 同转一圈与上板过孔对照 · [索引](../productions/screw-clearance/delivery.json) · [审片](../productions/screw-clearance/voiced-review.md) |
 | MV-011 | 抽拉龙头怎么还差一截？ | 62.033 s，astra-original-20 第 2 条，未发布 | 配重受阻与弯管半程 · [索引](../productions/pullout-counterweight/delivery.json) · [审片](../productions/pullout-counterweight/voiced-review.md) |
 | MV-012 | 水平尺摔过，还能不能信？ | 76.967 s，astra-original-20 第 3 条，未发布 | 同一底边原位调头 · [索引](../productions/level-reversal/delivery.json) · [审片](../productions/level-reversal/voiced-review.md) |
+| MV-013 | 冰箱门夹不住纸，就得换胶条吗？ | 80.833 s，astra-original-20 第 4 条，未发布 | 局部抽拉阻力与门未对齐 · [索引](../productions/fridge-gasket/delivery.json) · [审片](../productions/fridge-gasket/voiced-review.md) |
 
 ## 有明确用户意见的历史版本
 
