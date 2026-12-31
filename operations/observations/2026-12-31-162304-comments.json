@@ -1,0 +1,14 @@
+[
+  {
+    "platform": "douyin",
+    "source": "output/operations/live-capture/2026-12-31-162304/dy-7725307749986274611-comments.json",
+    "source_sha256": "033e60671d36e9c6a6085c634469ef25c5497c0e5eca1f96f3bdebd37ccb669f",
+    "observed_at": "2026-12-31T16:23:24+08:00",
+    "platform_source": "https://creator.douyin.com/creator-micro/work-management/work-detail/7725307749986274611",
+    "platform_work_id": "7725307749986274611",
+    "project_work_id": null,
+    "displayed_total": "0",
+    "comments": [],
+    "scope": "可见评论采样，昵称及个人标识不入档"
+  }
+]

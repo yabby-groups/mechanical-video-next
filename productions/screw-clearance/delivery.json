@@ -1,0 +1,69 @@
+{
+  "id": "MV-010",
+  "title": "螺丝进去了，板缝怎么还在？",
+  "source": "productions/screw-clearance",
+  "batch": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/batches/astra-original-20/MV-010-螺钉越拧板缝还在",
+  "seconds": 79,
+  "frames": 2370,
+  "first_discovery_s": 1.63,
+  "closure_s": 6.83,
+  "publication": "UNPUBLISHED",
+  "continuous_av": "UNKNOWN",
+  "audio_review_s": [
+    0,
+    79
+  ],
+  "checked": "2026-12-31T17:28:44.208047+08:00",
+  "files": [
+    {
+      "file": "三平台发布文案.md",
+      "bytes": 1341,
+      "sha256": "4ee8448b234af1fecd480bcf94515c61fa87a9d094d236523900bb0a44b55a81"
+    },
+    {
+      "file": "完整原创文案.txt",
+      "bytes": 1123,
+      "sha256": "1159ceb6b9d0136ecb42e9c63dcea57bf307b0e91f11d8d0490dd51a12987489"
+    },
+    {
+      "file": "封面-3x4.jpg",
+      "bytes": 450742,
+      "sha256": "3ab3f3ceb35b6e8ce20d50b5636c9ffb0cf9d5a558d14c2aefcd0574122bd5fa"
+    },
+    {
+      "file": "封面-4x3.jpg",
+      "bytes": 418079,
+      "sha256": "a5dc8db3e70c6b32f5f949bbad6b9ac858362365b5a1d95fda3b63b16fadfe48"
+    },
+    {
+      "file": "有声审片与修改记录.md",
+      "bytes": 2155,
+      "sha256": "be9770086e759334e35373faa0237ba6c7be4fe4bb7c70a56cbf28d4f45d1fb8"
+    },
+    {
+      "file": "正式字幕.srt",
+      "bytes": 2520,
+      "sha256": "ca5a69b6262d6f5c11a61083cede16ef803af18442048d319695987b0d8d3e43"
+    },
+    {
+      "file": "正式旁白.wav",
+      "bytes": 7584044,
+      "sha256": "9cb5a989c553762619937f798019ee17c2a92557fbef414ccbefb44eeaf75584"
+    },
+    {
+      "file": "正式有声版.mp4",
+      "bytes": 86418801,
+      "sha256": "f8c09be48db7c455651423c77198c828cf655c723b3482772389f27a1c1536dc"
+    },
+    {
+      "file": "正式混音.wav",
+      "bytes": 15168044,
+      "sha256": "b7cbe63ca53b6f6c252714d05e68a21c0fd6b0c021be5b7301d8f8a30ed6a3c1"
+    },
+    {
+      "file": "独立审片.md",
+      "bytes": 2888,
+      "sha256": "88b1fbcd85d0f300ab89ad4dfef7c36dcb082bfccb760d7bd45b31021490c3b3"
+    }
+  ]
+}

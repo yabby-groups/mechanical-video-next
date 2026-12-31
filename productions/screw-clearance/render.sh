@@ -1,0 +1,12 @@
+set -euo pipefail
+cd "$(dirname "$0")"
+w=../../work/screw-clearance
+src=../open-end-wrench-15/visual/spanner.cpp
+mkdir -p "$w"
+sed '/^constexpr int duration/,$d' "$src" | sed 's/-7.5;$/-34.0;/;s/28,48,70/29,44,49/; /case BRASS:/c\
+         case BRASS:case POST:{float h=pos.z+.44f*sinf(pos.x*.18f+pos.y*.09f)+.19f*sinf(pos.x*.4f+pos.y*.15f+pos.z);float grain=.044f*sinf(h*6+1.3f*sinf(h*1.3f))+.018f*sinf(h*22+pos.x*.57f)+.038f*sinf(pos.y*4+pos.x*.22f+pos.z);colour=(p.m==BRASS?V{237,172,107}:V{176,94,57})*(.79f+.17f*n.z-.07f*n.x+.085f*soft+grain);break;}
+/case POST:colour/d' > "$w/studio.h"
+sed -n '/^int main/,$p' "$src" > "$w/writer.h"
+g++-15 -std=c++17 -O3 -ffast-math -fopenmp -I"$w" scene.cpp -o "$w/scene"
+export OMP_NUM_THREADS=5
+"$w/scene" "$1" "$2" "$3" | ffmpeg -nostdin -loglevel error -y -f rawvideo -s "$1x$(($1*9/16))" -pix_fmt rgb24 -r 30 -i - -vf format=yuv420p -c:v libx264 -threads 3 -crf 13 -preset veryfast "$w/$4.mp4"

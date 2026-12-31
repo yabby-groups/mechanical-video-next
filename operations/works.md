@@ -22,6 +22,7 @@
 | MV-007 | 新洗衣机，为什么开机前得拆运输螺栓？ | 29.466667 s，已交付，三端待发布。缓存 work/washer-shipping | 关注安装与搬家提醒带来的分享 · [成片索引](../productions/washer-shipping/delivery.json) · [审片](../productions/washer-shipping/voiced-review.md) · [V2 候选 87.33 s](../productions/washer-shipping/v2/delivery.json) · [独审](../productions/washer-shipping/v2/independent.md) |
 | MV-008 | 柜板合不上，偏心扣的箭头该朝哪？ | V1 22.933333 s 已交付，未确认发布。V2 抖音与小红书[已见发布记录](observations/2026-12-30-2134-cam.md)，视频号 UNKNOWN。缓存 work/cam-entry | 观察首次装配正误对照的收藏率 · [成片索引](../productions/cam-entry/delivery.json) · [审片](../productions/cam-entry/voiced-review.md) · [V2 候选 77.90 s](../productions/cam-entry/v2/delivery.json) · [独审](../productions/cam-entry/v2/independent.md) |
 | MV-009 | 光杆搓出螺纹，沟里的钢去哪儿了？ | 25.733333 s，已交付，三端待发布。缓存 work/flat-die-rolling | 比较剖面与初段的留存、分享 · [成片索引](../productions/flat-die-rolling/delivery.json) · [审片](../productions/flat-die-rolling/voiced-review.md) · [V2 候选 94.70 s](../productions/flat-die-rolling/v2/delivery.json) · [独审](../productions/flat-die-rolling/v2/independent.md) |
+| MV-010 | 螺丝进去了，板缝怎么还在？ | 79.00 s，astra-original-20 第 1 条，未发布 | 同转一圈与上板过孔对照 · [索引](../productions/screw-clearance/delivery.json) · [审片](../productions/screw-clearance/voiced-review.md) |
 
 ## 有明确用户意见的历史版本
 
