@@ -1,0 +1,19 @@
+[
+  {
+    "platform": "douyin",
+    "source": "output/operations/live-capture/2026-12-31-085328/dy-7724931947671194906-comments.json",
+    "source_sha256": "de6af8dc728357ce053ee55aad23f313910deac5c2b0b07ef985d40eeefb0501",
+    "observed_at": "2026-12-31T08:53:38+08:00",
+    "platform_source": "https://creator.douyin.com/creator-micro/work-management/work-detail/7724931947671194906",
+    "platform_work_id": "7724931947671194906",
+    "project_work_id": "MV-008",
+    "displayed_total": "1",
+    "comments": [
+      {
+        "displayed_time": "2026-12-30 13:03",
+        "text": "[赞][赞][赞][赞][赞][赞][赞][赞][赞]"
+      }
+    ],
+    "scope": "可见评论采样，昵称及个人标识不入档"
+  }
+]
