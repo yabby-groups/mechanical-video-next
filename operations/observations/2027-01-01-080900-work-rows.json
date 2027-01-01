@@ -1,0 +1,217 @@
+[
+  {
+    "platform": "douyin",
+    "observed_at": "2027-01-01T08:09:00+08:00",
+    "precision": "约至分钟，秒为占位",
+    "batch": "2027-01-01-080900",
+    "source_view": "首页最新作品",
+    "source": "创作者后台页面直接读取，部分行，未导出文件",
+    "platform_source": "https://creator.douyin.com/creator-micro/home",
+    "window": "页面作品累计，非当日新增",
+    "binding_source": "2026-12-31-162304-work-rows.json",
+    "rate_unit": "percent",
+    "works": [
+      {
+        "platform_work_id": "7725307749986274611",
+        "release_key": "7725307749986274611",
+        "title": "钢球比缝还大，轴承厂怎么把它装进去的？ 盯住金色那颗球。装进去以后，内圈一回正，两边都敞着，怎么又掉不出来了？#君哥拆机器  #轴承  #机械原理",
+        "published_at": "2026-12-31T11:39:41+08:00",
+        "project_work_id": "MV-005",
+        "release_version_candidate": "V2.1，上传字节 UNKNOWN",
+        "displayed_duration": "01:03",
+        "duration_source": "2026-12-31-162304-work-rows.json",
+        "age_hours": 20.49,
+        "metrics_original": {
+          "播放量": 2712,
+          "点赞量": 16,
+          "评论量": 0,
+          "分享量": 0
+        }
+      }
+    ]
+  },
+  {
+    "platform": "douyin",
+    "observed_at": "2027-01-01T08:09:00+08:00",
+    "precision": "约至分钟，秒为占位",
+    "batch": "2027-01-01-080900",
+    "source_view": "内容管理列表，部分字段",
+    "source": "创作者后台页面直接读取，部分行，未导出文件",
+    "platform_source": "https://creator.douyin.com/creator-micro/content/manage",
+    "window": "页面作品累计，非当日新增",
+    "binding_source": "2026-12-31-162304-work-rows.json",
+    "rate_unit": "percent",
+    "works": [
+      {
+        "platform_work_id": "7723794763199122724",
+        "release_key": "7723794763199122724",
+        "title": "暖气从 3 拧到 5，屋里会热得更快吗？ 盯住黑色阀瓣前面那道缝。两次从 3 拧到 5，第一次缝没变，第二次却变宽了。差别就藏在你拧之前。 \n#君哥拆机器  #暖气片  #机械原理  #温控阀  #三维动画",
+        "published_at": "2026-12-27T09:48:39+08:00",
+        "project_work_id": "MV-001",
+        "age_hours": 118.34,
+        "metrics_original": {
+          "播放": "27.6万",
+          "点赞": 687,
+          "评论": 60,
+          "分享": 254,
+          "收藏": 417,
+          "完播率": "7.39%",
+          "2s跳出率": "27.38%",
+          "吸粉量": 55
+        }
+      },
+      {
+        "platform_work_id": "7725307749986274611",
+        "release_key": "7725307749986274611",
+        "title": "钢球比缝还大，轴承厂怎么把它装进去的？ 盯住金色那颗球。装进去以后，内圈一回正，两边都敞着，怎么又掉不出来了？#君哥拆机器  #轴承  #机械原理",
+        "published_at": "2026-12-31T11:39:41+08:00",
+        "project_work_id": "MV-005",
+        "release_version_candidate": "V2.1，上传字节 UNKNOWN",
+        "displayed_duration": "01:03",
+        "duration_source": "2026-12-31-162304-work-rows.json",
+        "observed_at": "2027-01-01T08:10:00+08:00",
+        "age_hours": 20.51,
+        "metrics_original": {
+          "播放": 2713,
+          "评论": 0
+        }
+      },
+      {
+        "platform_work_id": "7724931947671194906",
+        "release_key": "7724931947671194906",
+        "title": "拧的是圆扣，为什么旁边的柜板会动？ 看蓝色卡边兜住杆头，再盯住两块板中间的细缝。卡住和拉紧，差在这最后一小段。 #君哥拆机器  #家具安装",
+        "published_at": "2026-12-30T11:21:25+08:00",
+        "project_work_id": "MV-008",
+        "observed_at": "2027-01-01T08:10:00+08:00",
+        "age_hours": 44.81,
+        "metrics_original": {
+          "播放": 2340,
+          "评论": 1
+        }
+      },
+      {
+        "platform_work_id": "7724576658392452402",
+        "release_key": "7724576658392452402",
+        "title": "开口扳手为什么偏了 15°？ 扳手只能转 30°，第二下怎么拧？同一颗六角螺母，原样退回去会顶住角，翻个面却能重新咬住。看开口朝哪边偏，就明白了。 \n#君哥拆机器  #扳手  #机械原理  #工具技巧",
+        "published_at": "2026-12-29T12:22:44+08:00",
+        "project_work_id": "MV-004",
+        "observed_at": "2027-01-01T08:10:00+08:00",
+        "age_hours": 67.79,
+        "metrics_original": {
+          "播放": "1.3万",
+          "评论": 10
+        }
+      },
+      {
+        "platform_work_id": "7724154104842423590",
+        "release_key": "7724154104842423590",
+        "title": "温控阀就装在暖气片旁边，它怎么知道屋里有多冷？ 上次有条评论说「它离暖气最近」。这个位置确实会影响它的判断。沙发那边还冷，帘后的感温头却可能先暖起来。用同一道阀口的收窄和回开，看看它到底在听谁的。 \n#君哥拆机器  #暖气片  #温控阀  #机械原理  #三维动画",
+        "published_at": "2026-12-28T09:02:58+08:00",
+        "project_work_id": "MV-002",
+        "observed_at": "2027-01-01T08:10:00+08:00",
+        "age_hours": 95.12,
+        "metrics_original": {
+          "播放": 909,
+          "评论": 1
+        }
+      }
+    ]
+  },
+  {
+    "platform": "xiaohongshu",
+    "observed_at": "2027-01-01T08:10:00+08:00",
+    "precision": "约至分钟，秒为占位",
+    "batch": "2027-01-01-080900",
+    "source_view": "内容分析 · 笔记数据",
+    "source": "创作者后台页面直接读取，部分行，未导出文件",
+    "platform_source": "https://creator.xiaohongshu.com/statistics/data-analysis",
+    "window": "页面作品累计，非当日新增",
+    "binding_source": "2026-12-31-162304-work-rows.json",
+    "rate_unit": "percent",
+    "works": [
+      {
+        "platform_work_id": null,
+        "release_key": null,
+        "title": "拆开轴承，才看清钢球卡在哪儿",
+        "published_at": "2026-12-31T11:41:14+08:00",
+        "project_work_id": "MV-005",
+        "release_version_candidate": "V2.1，上传字节 UNKNOWN",
+        "title_sha256": "cb628b49b0b0a6c28b70a59257327ad8a154fe0ce4985873d171f346047bbedb",
+        "match": "标题 SHA-256 与前批第 3 行一致，发布时间同分钟，笔记号 UNKNOWN",
+        "age_hours": 20.48,
+        "metrics_original": {
+          "曝光": 468,
+          "观看": 257,
+          "封面点击率": "9.30%",
+          "点赞": 9,
+          "评论": 0,
+          "收藏": 5,
+          "涨粉": 3,
+          "分享": 0,
+          "人均观看时长": "25s",
+          "弹幕": 0
+        }
+      },
+      {
+        "platform_work_id": "6b3480fa000000002a006263",
+        "release_key": "6b3480fa000000002a006263",
+        "title": "自己拼柜子，分清这两种卡顿",
+        "published_at": "2026-12-30T11:56:42+08:00",
+        "project_work_id": "MV-008",
+        "age_hours": 44.22,
+        "metrics_original": {
+          "曝光": 590,
+          "观看": 203,
+          "封面点击率": "14.70%",
+          "点赞": 9,
+          "评论": 0,
+          "收藏": 4,
+          "涨粉": 2,
+          "分享": 0,
+          "人均观看时长": "27s",
+          "弹幕": 0
+        }
+      },
+      {
+        "platform_work_id": "6b333b74000000000202fdc6",
+        "release_key": "6b333b74000000000202fdc6",
+        "title": "扳手卡在窄缝里，翻个面就能接着拧？",
+        "published_at": "2026-12-29T12:47:48+08:00",
+        "project_work_id": "MV-004",
+        "age_hours": 67.37,
+        "metrics_original": {
+          "曝光": 974,
+          "观看": 374,
+          "封面点击率": "9.40%",
+          "点赞": 27,
+          "评论": 0,
+          "收藏": 16,
+          "涨粉": 11,
+          "分享": 0,
+          "人均观看时长": "18s",
+          "弹幕": 0
+        }
+      },
+      {
+        "platform_work_id": "6b31b53b000000001201f314",
+        "release_key": "6b31b53b000000001201f314",
+        "title": "暖气不够热？先看看温控头有没有被窗帘挡住",
+        "published_at": "2026-12-28T09:02:51+08:00",
+        "project_work_id": "MV-002",
+        "age_hours": 95.12,
+        "metrics_original": {
+          "曝光": 530,
+          "观看": 153,
+          "封面点击率": "6.30%",
+          "点赞": 6,
+          "评论": 0,
+          "收藏": 4,
+          "涨粉": 1,
+          "分享": 0,
+          "人均观看时长": "5s",
+          "弹幕": 0
+        }
+      }
+    ]
+  }
+]

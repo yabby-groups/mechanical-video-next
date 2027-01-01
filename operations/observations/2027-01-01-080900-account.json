@@ -1,0 +1,53 @@
+[
+  {
+    "platform": "douyin",
+    "observed_at": "2027-01-01T08:09:00+08:00",
+    "precision": "约至分钟，秒为占位",
+    "platform_source": "https://creator.douyin.com/creator-micro/home",
+    "source_view": "君哥拆机器 · 首页近7日与资料卡，页面读数，未取得新日表",
+    "window_start": "2026-12-25",
+    "window_end": "2026-12-31",
+    "metrics_original": {
+      "播放量": "29.76万",
+      "主页访问量": 511,
+      "作品点赞": 850,
+      "作品分享": 270,
+      "作品评论": 75,
+      "净增粉丝": 96
+    },
+    "profile_original": {
+      "粉丝指数": 401,
+      "获赞": 2921
+    }
+  },
+  {
+    "platform": "xiaohongshu",
+    "observed_at": "2027-01-01T08:09:00+08:00",
+    "precision": "约至分钟，秒为占位",
+    "platform_source": "https://creator.xiaohongshu.com/new/home",
+    "source_view": "君哥拆机器 · 首页近7日与资料卡，页面读数，未取得新日表",
+    "window_start": "2026-12-24",
+    "window_end": "2026-12-30",
+    "metrics_original": {
+      "曝光数": "1.9万",
+      "观看数": 7978,
+      "封面点击率": "9.1%",
+      "视频完播率": "11.1%",
+      "点赞数": 95,
+      "评论数": 3
+    },
+    "profile_original": {
+      "粉丝数": 341,
+      "获赞与收藏": 1726,
+      "成长旅程粉丝": 339
+    }
+  },
+  {
+    "platform": "wechat_channels",
+    "observed_at": "2027-01-01T08:09:00+08:00",
+    "precision": "约至分钟，秒为占位",
+    "platform_source": "https://channels.weixin.qq.com/login.html",
+    "status": "LOGIN_REQUIRED",
+    "scope": "刷新后仍显示登录及加载失败，账号与作品 UNKNOWN"
+  }
+]

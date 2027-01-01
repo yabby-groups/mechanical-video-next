@@ -8,7 +8,9 @@
 | 历史作品与创作经验 | [作品及版本登记](works.md)、[逐部复盘](observations/historical-work-reviews.md)、[历史高表现与近作反例](observations/2026-12-23-historical-review.md)、[制作经验](experience.md) |
 | 运营数据与持续学习 | [问题台账](issues.md)、[发布索引](observations/historical-release-index.jsonl)、[旧发布回执](observations/historical-publication-receipts.json)、[本轮整合统计与恢复办法](migration.md) |
 
-最新为 [12 月 29 日下午后台采集](observations/2026-12-29-afternoon-capture.md)。已核开口扳手 MV-004 抖音、小红书发布及首轮数据，账号日表截至 12 月 28 日。视频号助手仍在登录页。
+最新为 [1 月 1 日早间复盘](observations/2027-01-01-080900-morning.md)。抖音和小红书已见轴承发布，保留两端页面快照、约 21 小时的三片对照和昨天的轴承逐秒曲线。视频号仍需登录。[12 月 31 日早间偏心扣](observations/2026-12-31-085328-morning.md) · [12 月 31 日下午首轮轴承数据](observations/2026-12-31-162304-work-rows.json)
+
+[12 月 29 日下午后台采集](observations/2026-12-29-afternoon-capture.md)。已核开口扳手 MV-004 抖音、小红书发布及首轮数据，账号日表截至 12 月 28 日。视频号助手仍在登录页。
 
 [12 月 28 日晚间后台观察](observations/2026-12-28-evening-live-snapshot.json)、18:55 用户提供的后台观察和 [12:51 午间原表](observations/2026-12-28-midday-review.md) 分开使用。[暖气阀首集和续集对照](observations/2026-12-28-radiator-valve-comparison.md) 按实际声画核查首集的同操作对照，以及续集 2–5 秒、10–19 秒掉点与先前已讲过的窗帘知识。[开放选题](research/2026-12-28-open-topic.md) · [MV-003 斜轧穿孔交付与复验](../productions/rotary-tube-piercing/operations.md)
 
