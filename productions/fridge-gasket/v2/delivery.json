@@ -1,0 +1,74 @@
+{
+  "id": "MV-013",
+  "version": "V2",
+  "title": "冰箱门夹不住纸，就得换胶条？",
+  "source": "productions/fridge-gasket/v2",
+  "batch": "/Users/lmj/yuntan/esp32/mechanical-video-next-new/output/batches/astra-original-20/MV-013-冰箱门夹纸自检-V2",
+  "prior": "productions/fridge-gasket/delivery.json",
+  "seconds": 59.1,
+  "frames": 1773,
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "subtitle_count": 37,
+  "publication": "UNPUBLISHED",
+  "continuous_av": "UNKNOWN",
+  "audio_review_s": [
+    0,
+    59.1
+  ],
+  "files": [
+    {
+      "file": "三平台发布文案.md",
+      "bytes": 1224,
+      "sha256": "edbf688c02aec7b4d68682a6230d0b0c97f8ef821951fd84323a3273a33683ef"
+    },
+    {
+      "file": "完整原创文案.txt",
+      "bytes": 893,
+      "sha256": "1bb729719819f46f4594a38809f109571d2f01f6ff4bf792c9bc067331bfda12"
+    },
+    {
+      "file": "封面-3x4.jpg",
+      "bytes": 453735,
+      "sha256": "f9245c623bab78805a9405d6ef00bbfa0ed5770c2bc4b6922ff82727b15acabf"
+    },
+    {
+      "file": "封面-4x3.jpg",
+      "bytes": 426449,
+      "sha256": "27d0a8521cb2d08f16e19ec66dcdd79cf318bd4551db7ba782bad58bcf8378ed"
+    },
+    {
+      "file": "有声审片与修改记录.md",
+      "bytes": 2868,
+      "sha256": "382f46b8bff4fc201fad8bda1e861250423ff5209cefa4d121290df8a56ffd12"
+    },
+    {
+      "file": "正式字幕.srt",
+      "bytes": 2065,
+      "sha256": "33006f0147fc9dadcf35625d290b2eb9d8916246ca2e36690af4853b2e2d4786"
+    },
+    {
+      "file": "正式旁白.wav",
+      "bytes": 5673644,
+      "sha256": "b6bd6ddd50efa23e9ab1cb01ffc9a9f25a661de8d34167a52d065008dacb6beb"
+    },
+    {
+      "file": "正式有声版-V2.mp4",
+      "bytes": 42015531,
+      "sha256": "85b06163d6ba63ea3ee84cd58305e3f9e39b9ef501ca1ea02dfc68930233d8de"
+    },
+    {
+      "file": "正式混音.wav",
+      "bytes": 11347244,
+      "sha256": "157fa08563dbf10bf3b8de97248fcefbd3c059312699d6a0d090df412dcbe215"
+    },
+    {
+      "file": "独立审片.md",
+      "bytes": 2591,
+      "sha256": "deeb1f3d876389b2799b0ab11a1a239865cbd038afed3cb16cb94df382435e33"
+    }
+  ]
+}
